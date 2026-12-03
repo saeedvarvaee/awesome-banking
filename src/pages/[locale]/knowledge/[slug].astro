@@ -6,6 +6,7 @@ import { locales } from '../../../data/locales';
 import { localizedCategoryTitle, localizedCategoryDescription } from '../../../data/category-locales';
 import { localizedResourceDescription, hasLocalizedResourceDescription } from '../../../data/resource-locales';
 import { categoryGuides } from '../../../data/category-guides';
+import { bankingBooks } from '../../../data/books';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => categories.map((category) => ({
@@ -99,6 +100,38 @@ const accessLabels = {
       </div>
     </section>
   </main>
+  {category.id === 'books' ? (
+    <section class="book-library" aria-labelledby="book-library-title">
+      <div class="book-library-inner">
+        <p class="section-kicker">03 / CURATED READING ROOM</p>
+        <h2 id="book-library-title">{locale === 'fa' ? 'کتابخانه تاریخ و مدیریت بانکداری' : 'Banking History, Finance & Leadership Library'}</h2>
+        <p class="book-library-intro">{locale === 'fa' ? 'زندگی‌نامه، خاطرات مدیران، تاریخ خاندان‌های مالی، بحران‌های بانکی و کتاب‌های مرجع. جلدها برای شناسایی نسخه‌اند. دسترسی هر عنوان جداگانه مشخص شده است.' : 'Biographies, executive memoirs, financial dynasties, banking crises and institutional history. Covers identify editions; access terms are stated for each title.'}</p>
+        <div class="book-grid">
+          {bankingBooks.map((book) => (
+            <article class="book-card">
+              <a class="book-cover" href={book.sourceUrl} target="_blank" rel="noopener noreferrer" aria-label={book.title}>
+                <img src={book.cover} alt={book.title + ' book cover'} loading="lazy" />
+              </a>
+              <div class="book-copy">
+                <p class="book-meta">{book.year} · {book.format} · {book.readingLevel}</p>
+                <h3><a href={book.pdfUrl ?? book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.title}</a></h3>
+                {book.subtitle ? <p class="book-subtitle">{book.subtitle}</p> : null}
+                <p class="book-author">{book.author} · {book.publisher}</p>
+                <p>{locale === 'fa' ? book.descriptionFa : book.description}</p>
+                <div class="book-tags">{book.themes.map((theme) => <span>{theme}</span>)}</div>
+                <div class="book-actions">
+                  <a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceLabel} ↗</a>
+                  {book.pdfUrl ? <a class="book-pdf" href={book.pdfUrl} target="_blank" rel="noopener noreferrer">{book.pdfLabel ?? 'PDF'} ↓</a> : null}
+                  {book.freeReadUrl ? <a href={book.freeReadUrl} target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مطالعه رایگان' : 'Read free'} ↗</a> : null}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="book-editorial-note">{locale === 'fa' ? 'سیاست دسترسی: فایل PDF فقط وقتی با برچسب PDF آمده که نسخه آزاد یا عمومی آن از منبع معتبر شناسایی شده باشد. برای آثار دارای حق نشر، لینک ناشر یا رکورد کتاب‌شناختی ارائه شده است. این فهرست به معنی تأیید دیدگاه نویسندگان نیست.' : 'Access policy: a PDF link is shown only when a legitimate open or public-domain copy was identified. Copyrighted titles link to publisher or bibliographic records. Inclusion does not imply endorsement of an author’s claims.'}</p>
+      </div>
+    </section>
+  ) : null}
   {locale === 'en' && guide ? (
     <section class="field-guide" aria-labelledby="field-guide-title">
       <div class="field-guide-inner">
@@ -130,7 +163,7 @@ const accessLabels = {
 </BaseLayout>
 
 <style>
-.field-guide,.related-fields{background:#f5f6f8;color:#101827;padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2))}
+.book-library{background:#101827;color:#f5f7fa;padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2))}.book-library-inner{max-width:var(--content-width);margin-inline:auto}.book-library h2{max-width:900px;margin:.6rem 0 1rem;font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.04em}.book-library-intro{max-width:760px;color:#b8c2d1;line-height:1.8;margin-bottom:2rem}.book-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.book-card{display:grid;grid-template-columns:116px minmax(0,1fr);gap:1.1rem;padding:1rem;border:1px solid #29364a;background:#151f30;align-items:start}.book-cover{display:block;background:#26344a;aspect-ratio:2/3;overflow:hidden}.book-cover img{width:100%;height:100%;object-fit:cover;display:block}.book-copy h3{margin:.25rem 0 .3rem;font-size:1.05rem;line-height:1.4}.book-copy h3 a{color:#f5f7fa;text-decoration:none}.book-copy>p{font-size:.84rem;line-height:1.7;color:#c3ccda}.book-meta,.book-author,.book-subtitle{margin:.2rem 0;color:#d6b879!important;font-size:.74rem!important}.book-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin:.7rem 0}.book-tags span{font-size:.68rem;color:#c5cfdd;border:1px solid #3a485d;padding:.2rem .4rem}.book-actions{display:flex;flex-wrap:wrap;gap:.45rem .8rem;margin-top:.7rem}.book-actions a{font-size:.75rem;color:#e3c27b;text-decoration:none}.book-actions .book-pdf{color:#fff;background:#775b2e;padding:.35rem .55rem}.book-editorial-note{margin-top:1.5rem;color:#9eabbc;font-size:.78rem;line-height:1.8}.field-guide,.related-fields{background:#f5f6f8;color:#101827;padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2))}
 .field-guide-inner,.related-fields-inner{max-width:var(--content-width);margin-inline:auto}
 .field-guide h2,.related-fields h2{max-width:850px;margin:.6rem 0 2rem;font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.04em}
 .guide-focus,.guide-example,.guide-grid article{padding:1.4rem;border:1px solid #dfe4eb;background:#fff}
@@ -146,6 +179,6 @@ const accessLabels = {
 .related-fields-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
 .related-fields-grid a{display:flex;justify-content:space-between;gap:1rem;padding:1rem;border:1px solid #dfe4eb;background:#fff;color:#344054;text-decoration:none}
 .related-fields-grid a:hover{border-color:#c9a96b}
-@media(max-width:760px){.guide-grid,.related-fields-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr}}@media(max-width:760px){.guide-grid,.related-fields-grid{grid-template-columns:1fr}.book-card{grid-template-columns:92px minmax(0,1fr);gap:.8rem}}
 </style>
 
