@@ -1,0 +1,82 @@
+
+cff-version: 1.2.0
+message: "If you use Awesome Banking in your research, academic work, or professional publications, please cite this project."
+title: "Awesome Banking: The Global Banking Knowledge and Technology Hub"
+type: software
+authors:
+  - family-names: Varvaee
+    given-names: Saeed
+    affiliation: "Independent Open-Source Project"
+repository-code: "https://github.com/saeedvarvaee/awesome-banking"
+url: "https://github.com/saeedvarvaee/awesome-banking"
+license: CC0-1.0
+version: 0.1.0
+abstract: >-
+  An open-source, multilingual knowledge repository covering the global
+  banking and financial services ecosystem, including banking fundamentals,
+  financial institutions, regulation, risk management, digital banking,
+  financial technology, payments, artificial intelligence, blockchain,
+  tokenization, research, datasets, and banking technology.
+keywords:
+  - Banking
+  - Financial Services
+  - Financial Technology
+  - FinTech
+  - Digital Banking
+  - Banking Regulation
+  - Risk Management
+  - Open Banking
+  - Artificial Intelligence
+  - Blockchain
+  - Asset Tokenization
+  - Financial Infrastructure
+  - Open Source
+  - Financial Research
+  - Financial Education
+```
+
+**Commit message**
+
+`Add citation metadata for academic and research references`
+
+نکته: مقدار `type: software` در اینجا به معنای قابل استناد بودن پروژه و مخزن نرم‌افزاری است، نه اینکه Awesome Banking خودش یک سامانه بانکی باشد. اگر بعداً پروژه به یک پایگاه داده یا محصول نرم‌افزاری مستقل تبدیل شد، می‌توانیم مشخصات استنادی را دقیق‌تر کنیم.
+
+---
+
+## ۵. بعد از ساخت این چهار فایل
+
+ساختار ریشه مخزن باید تقریباً به این شکل باشد:
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center" gap={2}>
+    <icon name="folder-git-2" />
+    **awesome-banking/**
+  </row>
+  {#each [{n:"README.md",d:"نقشه اصلی دانش بانکداری"},{n:"CONTRIBUTING.md",d:"راهنمای مشارکت"},{n:"CODE_OF_CONDUCT.md",d:"استاندارد رفتار جامعه"},{n:"CHANGELOG.md",d:"تاریخچه تغییرات"},{n:"SECURITY.md",d:"سیاست امنیت"},{n:"GOVERNANCE.md",d:"ساختار مدیریت"},{n:"AUTHORS.md",d:"بنیان‌گذار و مشارکت‌کنندگان"},{n:"CITATION.cff",d:"اطلاعات ارجاع علمی"},{n:"LICENSE",d:"مجوز پروژه"}] as f}
+    <row align="center" gap={2}>
+      <icon name="file-text" color="secondary"/>
+      <box flex="1" gap={0}>
+        **{f.n}**
+        <text color="secondary" size="xs">{f.d}</text>
+      </box>
+    </row>
+  {/each}
+</box>
+
+## ۶. اسناد بعدی که ارزش ساخت دارند
+
+بعد از این مرحله، دیگر نیازی نیست بی‌هدف فایل‌های مدیریتی بیشتری اضافه کنیم. باید زیرساخت مشارکت و کیفیت‌سنجی را بسازیم.
+
+| فایل یا بخش | کاربرد |
+|---|---|
+| `SUPPORT.md` | روش دریافت پشتیبانی |
+| `.github/ISSUE_TEMPLATE/` | قالب گزارش ایراد و پیشنهاد |
+| `.github/PULL_REQUEST_TEMPLATE.md` | استاندارد ارسال تغییرات |
+| `.github/FUNDING.yml` | اعلام حمایت مالی، در صورت نیاز |
+| `.github/workflows/` | بررسی خودکار لینک‌ها و کیفیت فایل‌ها |
+| `docs/` | مستندات ساختاریافته پروژه |
+| `resources/` | دسته‌بندی منابع تخصصی بانکداری |
+
+**یک تصمیم معماری مهم:** از اینجا به بعد بهتر است توسعه محتوایی را شروع کنیم. اگر ده‌ها سند مدیریتی بسازیم اما منابع معتبر، دسته‌بندی‌های دقیق و توضیحات تخصصی نداشته باشیم، مخزن از بیرون حرفه‌ای به نظر می‌رسد اما ارزش مرجع بودن پیدا نمی‌کند.
+
+پیشنهاد من این است که بعد از ثبت چهار فایل بالا، سراغ ساخت `.github/ISSUE_TEMPLATE/` و قالب Pull Request برویم و سپس اولین بخش محتوایی یعنی `resources/banking-fundamentals/` را با منابع دانشگاهی، کتاب‌های مرجع، دوره‌ها و نهادهای معتبر تکمیل کنیم.
