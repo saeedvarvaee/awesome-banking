@@ -3,7 +3,7 @@
   <img src="public/favicon.svg" width="72" height="72" alt="Awesome Banking mark" />
   <h1>Awesome Banking</h1>
   <p><strong>Open Knowledge for the Global Financial Ecosystem</strong></p>
-  <p><a href="https://saeedvarvaee.github.io/awesome-banking/en/knowledge/">Explore the Knowledge Hub</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/resources/">Browse the Resource Library</a></p>
+  <p><a href="https://saeedvarvaee.github.io/awesome-banking/en/">Visit the Website</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/knowledge/">Explore the Knowledge Hub</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/resources/">Browse the Resource Library</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/research/">Research &amp; Data</a></p>
 </div>
 
 
@@ -13,10 +13,15 @@
 
 ### The Global Banking Knowledge & Technology Hub
 
-**A curated, open-source map of the global banking ecosystem.**
+**A curated, multilingual, open-source map of the global banking ecosystem.**
+
+Explore banking resources, central banks, financial regulation, risk management, treasury and ALM, payments, open banking, FinTech, financial data, AI in banking, blockchain, tokenization, research and open-source banking software.
+
+The project connects authoritative institutional sources, datasets, standards, research publications and practical technology references across 35 banking fields and seven languages.
 
 Banking · Finance · Economics · Regulation · Risk · Technology · Research · Innovation
 
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&style=for-the-badge&label=website)](https://saeedvarvaee.github.io/awesome-banking/en/)
 [![GitHub Stars](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/network/members)
 [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?style=for-the-badge)](LICENSE)
@@ -27,6 +32,7 @@ Banking · Finance · Economics · Regulation · Risk · Technology · Research 
 · [Institutions](#-global-banking-institutions)
 · [Technology](#-banking-technology--software)
 · [Research](#-research--publications)
+· [Research & Data Desk](https://saeedvarvaee.github.io/awesome-banking/en/research/)
 · [Learning](#-education--learning)
 · [Contribute](#-contributing)
 
@@ -61,7 +67,7 @@ To make high-quality banking knowledge discoverable, structured, accessible, and
 
 We aim to connect banking theory, financial institutions, regulation, technology, research, and practical implementation in one continuously improving resource.
 
-### Research and technical reference guides
+### Research, data and technical reference guides
 
 - [International benchmark and project positioning](docs/INTERNATIONAL_BENCHMARK.md)
 - [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
@@ -69,6 +75,7 @@ We aim to connect banking theory, financial institutions, regulation, technology
 - [Content model](docs/CONTENT_MODEL.md)
 - [Taxonomy and classification standard](docs/TAXONOMY.md)
 - [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
+- [Search visibility and project discovery](docs/SEO_AND_DISCOVERY.md)
 
 
 ---
