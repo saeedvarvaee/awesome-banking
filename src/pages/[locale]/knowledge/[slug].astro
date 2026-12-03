@@ -53,6 +53,15 @@ const typeLabels = {
   hi: { institution: 'संस्थान', standard: 'मानक', research: 'शोध', data: 'डेटा', tool: 'उपकरण / सॉफ्टवेयर', learning: 'शिक्षण' },
   fr: { institution: 'Institution', standard: 'Norme', research: 'Recherche', data: 'Données', tool: 'Outil / logiciel', learning: 'Formation' },
 }[locale] ?? { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' };
+const resourceLanguageLabels = {
+  en: { multilingual: 'Multilingual', english: 'English' },
+  fa: { multilingual: 'چندزبانه', english: 'انگلیسی' },
+  ar: { multilingual: 'متعدد اللغات', english: 'الإنجليزية' },
+  'zh-cn': { multilingual: '多语言', english: '英语' },
+  es: { multilingual: 'Multilingüe', english: 'Inglés' },
+  hi: { multilingual: 'बहुभाषी', english: 'अंग्रेज़ी' },
+  fr: { multilingual: 'Multilingue', english: 'Anglais' },
+}[locale] ?? { multilingual: 'Multilingual', english: 'English' };
 const accessLabels = {
   en: { open: 'Open access', mixed: 'Check publisher terms' },
   fa: { open: 'دسترسی آزاد', mixed: 'بررسی شرایط ناشر' },
@@ -79,7 +88,7 @@ const accessLabels = {
         <p class="section-kicker">02 / LIBRARY</p><h2>{copy.resources}</h2>
         {related.length ? related.map((resource) => (
           <article class="resource-card">
-            <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? 'Multilingual' : 'English'}</span></div>
+            <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
             <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3>
             <p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
             <div class="resource-meta"><span>{copy.publisher}: {resource.publisher}</span><span>{copy.access}: {resource.access === 'open' ? accessLabels.open : accessLabels.mixed}</span><span>{copy.review}: {resource.lastEditorialReview ?? copy.notReviewed}</span></div>
