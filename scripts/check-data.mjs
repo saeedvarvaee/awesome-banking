@@ -28,7 +28,8 @@ for (const match of localizedArrays) {
 const guideIds = [...guideSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{/gm)].map((match) => match[1] ?? match[2]);
 if (guideIds.length !== categoryIds.length || categoryIds.some((id) => !guideIds.includes(id))) failures.push('Practical field-guide coverage must match all 35 categories.');
 const localizedResourceBlocks = [...resourceLocaleSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{([\s\S]*?)\n  \},/gm)];
-if (localizedResourceBlocks.length < 20) failures.push('Expected localized summaries for at least 20 priority resources.');
+if (localizedResourceBlocks.length !== resources.length) failures.push('Expected localized summaries for all ' + resources.length + ' resources; found ' + localizedResourceBlocks.length + '.');
+const localizedResourceIds = localizedResourceBlocks.map((match) => match[1] ?? match[2]);
 for (const match of localizedResourceBlocks) for (const locale of ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
   const id = match[1] ?? match[2];
   const block = match[3];
@@ -42,6 +43,8 @@ const unique = (values, label) => {
 unique(categoryIds, 'category id');
 unique(resources.map((resource) => resource.id), 'resource id');
 unique(resources.map((resource) => resource.url), 'resource URL');
+unique(localizedResourceIds, 'localized resource id');
+for (const resource of resources) if (!localizedResourceIds.includes(resource.id)) failures.push('Missing localized resource summary: ' + resource.id);
 const categorySet = new Set(categoryIds);
 for (const resource of resources) {
   if (!resource.title.trim() || !resource.publisher.trim()) failures.push('Missing title or publisher: ' + resource.id);
