@@ -89,7 +89,7 @@ These institutions provide primary research, policy material, supervisory standa
 
 - 35 banking categories have localized titles and descriptions in six non-English languages.
 - 62 curated resource summaries have translations in all six non-English languages.
-- 35 analyst field guides cover operating focus, metrics, controls and practitioner questions in English.
+- 35 analyst field guides cover operating focus, a formula or analytical measure, clearly labeled illustrative examples, metrics, controls and practitioner questions in English.
 - Related-category links are generated from shared resource relationships.
 - A weekly external-link monitor detects confirmed 404/410 responses and opens or updates an issue.
 - Editorial review dates are not fabricated; HTTP reachability is kept separate from human content verification.
