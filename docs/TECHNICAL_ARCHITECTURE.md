@@ -7,7 +7,7 @@
 **Primary deployment target:** GitHub Pages  
 **Primary implementation language:** TypeScript  
 **Reference language:** English  
-**Supported content locales:** English, Persian, Arabic, Simplified Chinese
+**Supported content locales:** English, Persian, Arabic, Simplified Chinese, Spanish, Hindi, French
 
 ---
 
@@ -19,7 +19,7 @@ Awesome Banking is intended to be a durable, multilingual, curated knowledge res
 
 The architecture is deliberately static-first. The initial product should be fast, secure, inexpensive to operate, straightforward to contribute to, and easy to maintain by a small team. A server, database, user-account system, or always-on application runtime is not part of the initial architecture.
 
-This document is normative for implementation. Where a requirement is marked **MUST**, it is required for conformance to this architecture. **SHOULD** identifies a strong default that may be changed with a documented reason. **MAY** identifies an optional capability.
+This document defines the intended engineering constraints. Its status is a proposed architecture baseline, so a requirement is considered implemented only when repository code, workflows, settings or tests demonstrate it. Where a requirement is marked **MUST**, it is required for conformance to this architecture. **SHOULD** identifies a strong default that may be changed with a documented reason. **MAY** identifies an optional capability.
 
 The architecture is a baseline, not a claim that every control has already been implemented. Actual implementation and conformance must be demonstrated by code, automated checks, and review.
 
@@ -31,7 +31,7 @@ The system is designed around the following objectives.
 
 1. Make authoritative and useful banking knowledge discoverable across disciplines, regions, and levels of expertise.
 2. Keep the distinction between an original source, an interpretation, a translation, and an editorial description clear.
-3. Support four locales without creating four unrelated websites.
+3. Support seven locales without creating seven unrelated websites.
 4. Make it possible to add, update, review, and retire resources through ordinary Git workflows.
 5. Give readers useful navigation and search without requiring an account or collecting unnecessary personal information.
 6. Preserve stable resource identities and links as the catalogue grows.
@@ -243,89 +243,44 @@ Design tokens must be consumed through semantic CSS variables or a clearly mappe
 
 ## 6. Repository and application structure
 
-The structure below is the target organization. It may be introduced incrementally. A directory must not be added merely to make the repository look complete; each directory should contain a real, owned responsibility.
+The directory map below reflects the current repository. It is intentionally smaller than a conventional full-stack application because the site is statically generated and maintained through Git.
 
-    awesome-banking/
-    ├── .github/
-    │   ├── ISSUE_TEMPLATE/
-    │   ├── workflows/
-    │   ├── PULL_REQUEST_TEMPLATE.md
-    │   └── dependabot.yml
-    ├── docs/
-    │   ├── ACCESSIBILITY.md
-    │   ├── BRAND_GUIDELINES.md
-    │   ├── DESIGN_TOKENS.md
-    │   ├── TECHNICAL_ARCHITECTURE.md
-    │   ├── adr/
-    │   └── editorial/
-    ├── public/
-    │   ├── favicon.svg
-    │   ├── icons/
-    │   └── images/
-    ├── src/
-    │   ├── components/
-    │   │   ├── navigation/
-    │   │   ├── resource/
-    │   │   ├── search/
-    │   │   ├── data-display/
-    │   │   └── ui/
-    │   ├── content/
-    │   │   ├── config.ts
-    │   │   ├── resources/
-    │   │   │   ├── en/
-    │   │   │   ├── fa/
-    │   │   │   ├── ar/
-    │   │   │   └── zh-cn/
-    │   │   ├── institutions/
-    │   │   └── guides/
-    │   ├── data/
-    │   │   ├── locales.ts
-    │   │   ├── navigation.ts
-    │   │   └── taxonomies/
-    │   ├── layouts/
-    │   ├── pages/
-    │   │   ├── en/
-    │   │   ├── fa/
-    │   │   ├── ar/
-    │   │   └── zh-cn/
-    │   ├── styles/
-    │   │   ├── global.css
-    │   │   └── tokens.css
-    │   └── utils/
-    ├── tests/
-    │   ├── unit/
-    │   ├── integration/
-    │   └── fixtures/
-    ├── scripts/
-    │   ├── validate-content.ts
-    │   ├── validate-locales.ts
-    │   └── validate-links.ts
-    ├── .editorconfig
-    ├── .gitignore
-    ├── astro.config.mjs
-    ├── package.json
-    ├── package-lock.json
-    ├── tsconfig.json
-    ├── CONTRIBUTING.md
-    ├── SECURITY.md
-    ├── GOVERNANCE.md
-    ├── LICENSE
-    └── README.md
+```text
+.
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   └── workflows/
+├── docs/
+│   ├── adr/
+│   └── assets/
+├── public/
+├── scripts/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── layouts/
+│   ├── pages/
+│   │   └── [locale]/
+│   └── styles/
+├── README*.md
+├── package.json
+├── package-lock.json
+├── astro.config.mjs
+└── tsconfig.json
+```
 
 ### 6.1 Directory ownership
 
-- **src/components:** reusable presentation components. Components must not own editorial data or silently fetch remote content.
-- **src/content:** source records and long-form editorial content.
-- **src/data:** controlled application configuration, locale definitions, navigation, and taxonomy registries.
+- **src/components:** reusable Astro presentation components. Components should not become hidden owners of the canonical resource registry.
+- **src/data:** current source of truth for banking categories, resource records, locale metadata, localized category labels, localized resource summaries and practical category guides.
 - **src/layouts:** shared page shells and document-level structure.
-- **src/pages:** route definitions and page composition.
-- **src/styles:** global styles and design-token integration.
-- **src/utils:** pure functions that have a clear cross-component use.
-- **scripts:** repository validation and maintenance tasks that are not part of the browser bundle.
-- **tests:** tests organized by the behavior and boundary being verified.
+- **src/pages:** static route definitions and localized page composition, including the [locale] knowledge, resource and research routes.
+- **src/styles:** global styles and design tokens.
+- **scripts:** repository validation, social-preview generation and maintenance tasks that do not belong in the browser bundle.
 - **docs/adr:** architecture decisions and their supersession history.
+- **.github/workflows:** CI, citation validation, Pages deployment and scheduled resource monitoring.
 
-Do not put content records in component files. Do not put page-specific layout logic in the content schema. Do not create a generic abstraction layer before at least two real use cases demonstrate the need.
+The current implementation does not contain an Astro Content Collections directory, a database, a server-side API, or a separate test framework. Do not document these as shipped components. A future migration to Content Collections or a dedicated test suite requires a concrete benefit, a migration plan and an updated architecture decision.
 
 ## 7. Content architecture and data model
 
@@ -333,7 +288,7 @@ Do not put content records in component files. Do not put page-specific layout l
 
 Every resource must be represented by a validated record. A resource must not be added as an unstructured link buried in a long page.
 
-The initial content system should use Astro Content Collections with a schema that validates required metadata at build time. The schema must be defined centrally and imported by validation scripts where practical, so the build and standalone checks do not drift into separate definitions.
+The current content registry is implemented as typed TypeScript data in src/data/knowledge.ts, with supporting locale and guide data in adjacent files under src/data/. Build-time checks in scripts/check-data.mjs validate category IDs, resource IDs and URLs, category references, localized coverage and guide coverage. Astro and TypeScript diagnostics run separately through npm run check. Astro Content Collections are not currently used. Their adoption is a possible future refactor, not a description of the shipped system.
 
 ### 7.2 Resource identity
 
@@ -357,7 +312,7 @@ The first schema should be intentionally strict about identity and provenance, w
 | Field | Type | Requirement | Meaning |
 |---|---|---|---|
 | id | string | Required | Stable project-wide resource identity |
-| locale | enum | Required | en, fa, ar, or zh-cn |
+| locale | enum | Required | en, fa, ar, zh-cn, es, hi, or fr |
 | translationKey | string | Required | Connects localized representations |
 | title | string | Required | Localized display title where appropriate |
 | description | string | Required | Concise, factual explanation of the resource |
@@ -482,16 +437,19 @@ For changing material such as regulations, supervisory guidance, statistics, and
 
 ### 8.1 Locale registry
 
-The initial supported locales are:
+The current site publishes seven locale routes:
 
-| Locale | Language | Direction | Role |
-|---|---|---|---|
-| en | English | LTR | Reference language |
-| fa | Persian | RTL | Localized edition |
-| ar | Arabic | RTL | Localized edition |
-| zh-cn | Simplified Chinese | LTR | Localized edition |
+| Locale | Language | Direction |
+|---|---|---|
+| en | English | LTR |
+| fa | Persian | RTL |
+| ar | Arabic | RTL |
+| zh-cn | Simplified Chinese | LTR |
+| es | Spanish | LTR |
+| hi | Hindi | LTR |
+| fr | French | LTR |
 
-Locale identifiers must be used consistently in routes, metadata, content records, language attributes, and translation checks.
+Locale identifiers must be used consistently in routes, metadata, language attributes, localized records, alternate-language links and validation checks. Translation completeness is content-specific and must not be inferred from the existence of a locale route.
 
 ### 8.2 Route convention
 
