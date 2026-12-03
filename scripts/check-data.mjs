@@ -9,7 +9,7 @@ const resourceBlock = source.split('export const resources: BankingResource[] = 
 const failures = [];
 const categoryIds = [...categoryBlock.matchAll(/\{ id: '([^']+)', title:/g)].map((match) => match[1]);
 const editorialReviewDates = [...source.matchAll(/lastEditorialReview: '([^']+)'/g)].map((match) => match[1]);
-for (const date of editorialReviewDates) if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(date) || Number.isNaN(Date.parse(date))) failures.push('Invalid editorial review date: ' + date + '. Use YYYY-MM-DD.');
+for (const date of editorialReviewDates) if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date))) failures.push('Invalid editorial review date: ' + date + '. Use YYYY-MM-DD.');
 
 const resourcePattern = /\{ id: '([^']+)', title: '([^']+)', publisher: '([^']+)', url: '([^']+)', type: '(institution|standard|research|data|tool|learning)', description: '([^']+)', categories: \[([^\]]*)\], language: '(en|multilingual)', access: '(open|mixed)' \}/g;
 const resources = [...resourceBlock.matchAll(resourcePattern)].map((match) => ({
