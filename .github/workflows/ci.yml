@@ -12,6 +12,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: site-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Type check and production build
@@ -23,10 +27,17 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version-file: .nvmrc
       - name: Install dependencies
         run: npm install --no-audit --no-fund
       - name: Run Astro type checks
         run: npm run check
       - name: Build static site
         run: npm run build
+      - name: Verify localized output
+        run: |
+          test -f dist/index.html
+          test -f dist/en/index.html
+          test -f dist/fa/index.html
+          test -f dist/ar/index.html
+          test -f dist/zh-cn/index.html
