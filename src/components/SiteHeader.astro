@@ -10,6 +10,7 @@ interface Props {
 
 const { locale, homeLabel, aboutLabel, languageLabel } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const knowledgeLabel = locale === 'fa' ? 'مرکز دانش' : locale === 'ar' ? 'مركز المعرفة' : locale === 'zh-cn' ? '知识中心' : 'Knowledge Hub';
 ---
 <header class="site-header">
   <div class="header-inner">
@@ -19,6 +20,7 @@ const base = import.meta.env.BASE_URL;
     </a>
     <nav class="primary-nav" aria-label="Primary navigation">
       <a href={base + locale + '/'}>{homeLabel}</a>
+      <a href={base + locale + '/knowledge/'}>{knowledgeLabel}</a>
       <a href={base + locale + '/#about'}>{aboutLabel}</a>
     </nav>
     <details class="language-menu">
