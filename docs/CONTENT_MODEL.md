@@ -145,75 +145,70 @@ The Persian record would use the same resourceId and a distinct recordId, with l
 
 This distinction resolves the difference between a single real-world resource and multiple localized records. Do not use the translated title as the identity key.
 
-## 5. Content directory and file conventions
+## 5. Current implementation and file conventions
 
-The target content layout follows the repository architecture:
+The current production registry is TypeScript-based. The examples below describe the repository as it exists, not a proposed future content-collection layout.
 
-    src/
-    ├── content/
-    │   ├── config.ts
-    │   ├── resources/
-    │   │   ├── en/
-    │   │   ├── fa/
-    │   │   ├── ar/
-    │   │   └── zh-cn/
-    │   ├── institutions/
-    │   └── guides/
-    └── data/
-        ├── locales.ts
-        └── taxonomies/
-            ├── categories.ts
-            ├── topics.ts
-            ├── resource-types.ts
-            ├── regions.ts
-            ├── jurisdictions.ts
-            ├── access.ts
-            └── formats.ts
+```text
+src/
+├── data/
+│   ├── knowledge.ts
+│   ├── locales.ts
+│   ├── category-locales.ts
+│   ├── resource-locales.ts
+│   └── category-guides.ts
+├── components/
+├── layouts/
+├── pages/
+│   ├── [locale]/
+│   │   ├── knowledge/
+│   │   ├── resources/
+│   │   └── research/
+│   ├── en/
+│   ├── fa/
+│   ├── ar/
+│   ├── es/
+│   ├── fr/
+│   ├── hi/
+│   └── zh-cn/
+└── styles/
+```
 
-### 5.1 Resource files
+### 5.1 Canonical source files
 
-Each localized resource record should be stored in the directory for its locale.
+- `src/data/knowledge.ts` contains the canonical category and resource registries.
+- `src/data/locales.ts` defines supported locale metadata and route-related configuration.
+- `src/data/category-locales.ts` contains localized category titles and descriptions.
+- `src/data/resource-locales.ts` contains localized resource summaries.
+- `src/data/category-guides.ts` contains the practical category guides. These guides are currently authored in English.
+- `scripts/check-data.mjs` validates registry structure and cross-file coverage. `npm run check` separately runs Astro and TypeScript diagnostics.
 
-    src/content/resources/en/bis-annual-economic-report-2024.md
-    src/content/resources/fa/bis-annual-economic-report-2024.md
-    src/content/resources/ar/bis-annual-economic-report-2024.md
-    src/content/resources/zh-cn/bis-annual-economic-report-2024.md
+Do not edit generated files in `dist/`. Changes to canonical data belong in the source files above and must pass the repository validation workflow.
 
-The filename should normally use the stable record slug, not a translated title. This makes cross-locale record matching and maintenance easier.
+### 5.2 Future content-collection design
 
-The content collection may derive the locale from the directory, but the record should still validate locale consistency. If the schema stores locale explicitly, the validation script must verify that the field matches the directory.
+The resource and institution entities defined in this document are the target conceptual model. A future migration could introduce Astro Content Collections and files such as:
 
-### 5.2 Institution files
+```text
+src/content/
+├── config.ts
+├── resources/
+│   ├── en/
+│   ├── fa/
+│   ├── ar/
+│   ├── zh-cn/
+│   ├── es/
+│   ├── hi/
+│   └── fr/
+├── institutions/
+└── guides/
+```
 
-Institution records should use stable identifiers:
+This layout is not present in the current repository and must not be treated as an implemented feature. Before adopting it, maintainers must document the migration, define a single schema source, preserve stable IDs and routes, update validation and contributor guidance, and prove that the migration reduces maintenance cost or improves data integrity.
 
-    src/content/institutions/bank-for-international-settlements.md
-    src/content/institutions/bank-of-england.md
-    src/content/institutions/central-bank-of-iran.md
+### 5.3 File and identity conventions
 
-Localized institution profiles may be added when there is a clear editorial need. If institution localization is introduced, it should follow the same identity and localized-record distinction as resources rather than duplicating institutions under unrelated IDs.
-
-### 5.3 Guide files
-
-Guides are original project-authored content:
-
-    src/content/guides/en/tokenised-deposits.md
-    src/content/guides/fa/tokenised-deposits.md
-    src/content/guides/ar/tokenised-deposits.md
-    src/content/guides/zh-cn/tokenised-deposits.md
-
-A guide must not be used as a disguised resource listing. It should have a clear editorial purpose, author or responsible editor, evidence base, review date, and references.
-
-### 5.4 Filename rules
-
-- Use lowercase ASCII filenames.
-- Use hyphens between words.
-- Do not use spaces.
-- Do not include publication status in the filename.
-- Do not include a category name unless it is genuinely part of a stable identity.
-- Do not rename a published file solely because its title has changed.
-- Keep file extensions consistent.
-- Avoid duplicate files that differ only by letter case.
+For any future file-backed content, use lowercase ASCII filenames with hyphens, stable identifiers, and explicit locale metadata. Do not use translated titles as identity keys or rename published routes without a redirect or compatibility plan.
 
 ## 6. Resource entity
 
@@ -374,7 +369,7 @@ A practical target is one to three short sentences. Longer descriptions require 
 
 ### 7.1 Localization model
 
-The source itself may exist in one or more original languages. The project may publish editorial descriptions in four interface locales. These are separate facts.
+The source itself may exist in one or more original languages. The project may publish editorial descriptions in seven interface locales. These are separate facts.
 
 The languages field describes languages available in the underlying source. The locale field describes the language of the project's record.
 
@@ -742,7 +737,7 @@ A source may have multiple jurisdictions. Where relevant, the record should expl
 
 ### 10.10 Languages
 
-Use BCP 47 language tags where applicable. The project locale registry is limited to the four supported interface locales, but the original source language registry may contain additional languages.
+Use BCP 47 language tags where applicable. The project locale registry is limited to the seven supported interface locales, but the original source language registry may contain additional languages.
 
 Examples:
 
@@ -1172,11 +1167,11 @@ This is an illustrative structure. Confirm the organization's official descripti
 
 The example is a template, not an approved article. The author field should identify a real responsible author or an approved editorial identity.
 
-## 18. Astro collection and schema implementation
+## 18. Future Astro collection and schema design
 
 ### 18.1 Schema ownership
 
-The authoritative runtime schema should live in src/content/config.ts or the current Astro collection configuration location supported by the installed Astro version.
+If Astro Content Collections are adopted in a future migration, their authoritative runtime schema should live in src/content/config.ts or the configuration location supported by the installed Astro version. This is not the current runtime schema.
 
 Do not maintain separate, manually duplicated definitions for content collection validation, contributor documentation, search facets, taxonomy labels, or cross-record scripts.
 
@@ -1205,7 +1200,7 @@ The following is a conceptual implementation example. It must be adapted to the 
 
     import { defineCollection, z } from "astro:content";
 
-    const localeValues = ["en", "fa", "ar", "zh-cn"] as const;
+    const localeValues = ["en", "fa", "ar", "zh-cn", "es", "hi", "fr"] as const;
 
     const resourceCollection = defineCollection({
       type: "content",
@@ -1313,7 +1308,7 @@ The following rules should be implemented in scripts/validate-content.ts and rel
 ### 19.2 Translation groups
 
 - Each locale may have at most one active record for a resourceId.
-- A translation group may contain fewer than four locales.
+- A translation group may contain fewer than seven locales.
 - All records in a group must agree on shared source facts.
 - Locale-specific editorial text may differ.
 - Missing locale records must not produce broken switcher links.
@@ -1548,15 +1543,20 @@ Do not remove a field or taxonomy value in the same change that introduces a rep
 
 If a field is deprecated, document its replacement and remove it only after all active records have migrated.
 
-## 27. Recommended implementation files
+## 27. Proposed future implementation files
 
-| Path | Responsibility |
+This table is a proposed target for a future migration. It is not a map of files currently present in the repository. The current source files are documented in Section 5.
+
+| Path | Proposed responsibility |
 |---|---|
 | src/content/config.ts | Astro collection definitions and record schemas |
 | src/content/resources/en/ | English resource records |
 | src/content/resources/fa/ | Persian resource records |
 | src/content/resources/ar/ | Arabic resource records |
 | src/content/resources/zh-cn/ | Simplified Chinese resource records |
+| src/content/resources/es/ | Spanish resource records |
+| src/content/resources/hi/ | Hindi resource records |
+| src/content/resources/fr/ | French resource records |
 | src/content/institutions/ | Institution records |
 | src/content/guides/ | Project-authored guides |
 | src/data/locales.ts | Locale registry and direction metadata |
@@ -1666,7 +1666,7 @@ Until these decisions are resolved, use the simplest implementation that preserv
 **Editorial authority:** Maintainers and designated editors under GOVERNANCE.md  
 **Technical authority:** Maintainers responsible for the content schema and validation pipeline  
 **Reference language:** English  
-**Initial locales:** en, fa, ar, zh-cn  
+**Current interface locales:** en, fa, ar, zh-cn, es, hi, fr  
 **Review triggers:** Schema changes, new content entities, new locales, taxonomy restructuring, changes to publication lifecycle, and recurring data-quality defects.
 
 Changes to the model should be reviewed for reader value, editorial burden, migration impact, translation implications, search and navigation behavior, accessibility, data integrity, security and privacy, and long-term maintenance.

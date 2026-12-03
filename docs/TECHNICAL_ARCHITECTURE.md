@@ -7,7 +7,7 @@
 **Primary deployment target:** GitHub Pages  
 **Primary implementation language:** TypeScript  
 **Reference language:** English  
-**Supported content locales:** English, Persian, Arabic, Simplified Chinese
+**Supported content locales:** English, Persian, Arabic, Simplified Chinese, Spanish, Hindi, French
 
 ---
 
@@ -19,7 +19,7 @@ Awesome Banking is intended to be a durable, multilingual, curated knowledge res
 
 The architecture is deliberately static-first. The initial product should be fast, secure, inexpensive to operate, straightforward to contribute to, and easy to maintain by a small team. A server, database, user-account system, or always-on application runtime is not part of the initial architecture.
 
-This document is normative for implementation. Where a requirement is marked **MUST**, it is required for conformance to this architecture. **SHOULD** identifies a strong default that may be changed with a documented reason. **MAY** identifies an optional capability.
+This document defines the intended engineering constraints. Its status is a proposed architecture baseline, so a requirement is considered implemented only when repository code, workflows, settings or tests demonstrate it. Where a requirement is marked **MUST**, it is required for conformance to this architecture. **SHOULD** identifies a strong default that may be changed with a documented reason. **MAY** identifies an optional capability.
 
 The architecture is a baseline, not a claim that every control has already been implemented. Actual implementation and conformance must be demonstrated by code, automated checks, and review.
 
@@ -31,7 +31,7 @@ The system is designed around the following objectives.
 
 1. Make authoritative and useful banking knowledge discoverable across disciplines, regions, and levels of expertise.
 2. Keep the distinction between an original source, an interpretation, a translation, and an editorial description clear.
-3. Support four locales without creating four unrelated websites.
+3. Support seven locales without creating seven unrelated websites.
 4. Make it possible to add, update, review, and retire resources through ordinary Git workflows.
 5. Give readers useful navigation and search without requiring an account or collecting unnecessary personal information.
 6. Preserve stable resource identities and links as the catalogue grows.
@@ -120,7 +120,6 @@ The primary actors and external systems are:
 - **GitHub:** source control, pull requests, issue tracking, and repository automation.
 - **Build system:** validates content and produces the static site.
 - **GitHub Pages:** serves the published static output.
-- **Pagefind:** creates a static search index from generated pages.
 - **External publishers:** central banks, regulators, international organizations, universities, standards bodies, research publishers, financial institutions, and other resource owners.
 
 The project does not control external publishers or guarantee the availability, accuracy, licensing, or permanence of their material. It records useful provenance and makes reasonable checks, while keeping responsibility boundaries explicit.
@@ -129,12 +128,12 @@ The project does not control external publishers or guarantee the availability, 
 
 The system consists of the following layers:
 
-1. **Editorial source layer:** Markdown or MDX resource documents, structured metadata, taxonomies, and project documentation stored in Git.
+1. **Editorial source layer:** typed TypeScript category and resource registries, localized metadata, practical category guides, and project documentation stored in Git.
 2. **Content validation layer:** schemas, cross-record checks, locale integrity checks, internal-link checks, and editorial rules.
 3. **Presentation layer:** Astro layouts, pages, components, styles, and localized route handling.
-4. **Build layer:** Astro static generation, asset processing, and Pagefind indexing.
+4. **Build layer:** Astro static generation, asset processing, and generated-output validation.
 5. **Delivery layer:** GitHub Actions build and verification jobs, followed by GitHub Pages deployment.
-6. **Reader layer:** browser-delivered static documents, navigation, filters, and search.
+6. **Reader layer:** browser-delivered static documents, navigation, category guides, resource listings and research references.
 
 ### 4.3 Data flow
 
@@ -172,9 +171,8 @@ The initial deployment topology is intentionally simple:
         |
         +--> Content validation
         +--> Type and build checks
-        +--> Tests and accessibility checks
-        +--> Static output
-        +--> Pagefind index
+        +--> Citation metadata validation
+        +--> Static output validation
         |
         v
     GitHub Pages
@@ -186,26 +184,23 @@ GitHub Pages is a static host. The site must not assume server-side rendering, s
 
 ## 5. Technology choices
 
-### 5.1 Approved baseline
+### 5.1 Current technology baseline
 
-| Concern | Baseline | Architectural reason |
+The table records technologies verified in the current repository. It does not list aspirational tools as if they were installed or in production.
+
+| Concern | Current implementation | Evidence / boundary |
 |---|---|---|
-| Web framework | Astro | Content-oriented static generation with limited client JavaScript |
-| Language | TypeScript | Typed interfaces and safer application code |
-| Content format | Markdown, with MDX only when justified | Reviewable, portable, version-controlled content |
-| Content validation | Astro Content Collections and schema validation | Fail early when metadata is malformed |
-| Styling | Tailwind CSS | Consistent utility-based styling and design-token integration |
-| Search | Pagefind | Static search without a search server |
-| Source control | Git and GitHub | Review history, issues, pull requests, and collaboration |
-| CI/CD | GitHub Actions | Repository-native validation and deployment |
-| Hosting | GitHub Pages | Static hosting with low operational overhead |
-| Unit testing | Vitest or an equivalent lightweight runner | Fast tests for pure functions and validation logic |
-| Browser testing | Playwright, when interaction coverage warrants it | Verify real rendered behavior |
-| Accessibility testing | axe-core integration plus manual review | Automated detection complemented by human testing |
-| Formatting | Prettier | Consistent formatting of code and supported content |
-| Linting | ESLint with TypeScript-aware rules | Catch common code defects and unsafe patterns |
+| Static site framework | Astro 7.4.14 | `package.json`; static output in `astro.config.mjs` |
+| Application language | TypeScript | Astro pages, components and data registries |
+| Styling | Tailwind CSS v4 through Vite, plus CSS custom properties | `package.json`, `astro.config.mjs`, `src/styles/` |
+| Canonical content data | Typed TypeScript registries | `src/data/knowledge.ts` and adjacent locale/guide files |
+| Validation | Astro checks, registry checks, generated-site checks and citation validation | `npm run check`, `npm run test:data`, `npm run test:site`, GitHub Actions |
+| Package management | npm with committed lockfile | `package-lock.json`; automation uses `npm ci` |
+| CI/CD | GitHub Actions | `.github/workflows/ci.yml` and `deploy.yml` |
+| Hosting | GitHub Pages | Static artifact deployed from `main` |
+| External-link monitoring | Scheduled Node.js script | `scripts/check-resource-links.mjs`; HTTP reachability only |
 
-The project MUST use supported, mutually compatible releases at implementation time. This document intentionally does not freeze package versions. The package manifest and lockfile define the exact installed versions and must be reviewed as part of dependency updates.
+No dedicated Pagefind, Vitest, Playwright, axe-core, Prettier or ESLint dependency is declared in the current package manifest. These tools are not part of the shipped baseline. Introduce one only when a concrete testing or product need justifies its maintenance cost and the repository is updated to use it.
 
 ### 5.2 Framework selection rules
 
@@ -243,89 +238,44 @@ Design tokens must be consumed through semantic CSS variables or a clearly mappe
 
 ## 6. Repository and application structure
 
-The structure below is the target organization. It may be introduced incrementally. A directory must not be added merely to make the repository look complete; each directory should contain a real, owned responsibility.
+The directory map below reflects the current repository. It is intentionally smaller than a conventional full-stack application because the site is statically generated and maintained through Git.
 
-    awesome-banking/
-    ├── .github/
-    │   ├── ISSUE_TEMPLATE/
-    │   ├── workflows/
-    │   ├── PULL_REQUEST_TEMPLATE.md
-    │   └── dependabot.yml
-    ├── docs/
-    │   ├── ACCESSIBILITY.md
-    │   ├── BRAND_GUIDELINES.md
-    │   ├── DESIGN_TOKENS.md
-    │   ├── TECHNICAL_ARCHITECTURE.md
-    │   ├── adr/
-    │   └── editorial/
-    ├── public/
-    │   ├── favicon.svg
-    │   ├── icons/
-    │   └── images/
-    ├── src/
-    │   ├── components/
-    │   │   ├── navigation/
-    │   │   ├── resource/
-    │   │   ├── search/
-    │   │   ├── data-display/
-    │   │   └── ui/
-    │   ├── content/
-    │   │   ├── config.ts
-    │   │   ├── resources/
-    │   │   │   ├── en/
-    │   │   │   ├── fa/
-    │   │   │   ├── ar/
-    │   │   │   └── zh-cn/
-    │   │   ├── institutions/
-    │   │   └── guides/
-    │   ├── data/
-    │   │   ├── locales.ts
-    │   │   ├── navigation.ts
-    │   │   └── taxonomies/
-    │   ├── layouts/
-    │   ├── pages/
-    │   │   ├── en/
-    │   │   ├── fa/
-    │   │   ├── ar/
-    │   │   └── zh-cn/
-    │   ├── styles/
-    │   │   ├── global.css
-    │   │   └── tokens.css
-    │   └── utils/
-    ├── tests/
-    │   ├── unit/
-    │   ├── integration/
-    │   └── fixtures/
-    ├── scripts/
-    │   ├── validate-content.ts
-    │   ├── validate-locales.ts
-    │   └── validate-links.ts
-    ├── .editorconfig
-    ├── .gitignore
-    ├── astro.config.mjs
-    ├── package.json
-    ├── package-lock.json
-    ├── tsconfig.json
-    ├── CONTRIBUTING.md
-    ├── SECURITY.md
-    ├── GOVERNANCE.md
-    ├── LICENSE
-    └── README.md
+```text
+.
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   └── workflows/
+├── docs/
+│   ├── adr/
+│   └── assets/
+├── public/
+├── scripts/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── layouts/
+│   ├── pages/
+│   │   └── [locale]/
+│   └── styles/
+├── README*.md
+├── package.json
+├── package-lock.json
+├── astro.config.mjs
+└── tsconfig.json
+```
 
 ### 6.1 Directory ownership
 
-- **src/components:** reusable presentation components. Components must not own editorial data or silently fetch remote content.
-- **src/content:** source records and long-form editorial content.
-- **src/data:** controlled application configuration, locale definitions, navigation, and taxonomy registries.
+- **src/components:** reusable Astro presentation components. Components should not become hidden owners of the canonical resource registry.
+- **src/data:** current source of truth for banking categories, resource records, locale metadata, localized category labels, localized resource summaries and practical category guides.
 - **src/layouts:** shared page shells and document-level structure.
-- **src/pages:** route definitions and page composition.
-- **src/styles:** global styles and design-token integration.
-- **src/utils:** pure functions that have a clear cross-component use.
-- **scripts:** repository validation and maintenance tasks that are not part of the browser bundle.
-- **tests:** tests organized by the behavior and boundary being verified.
+- **src/pages:** static route definitions and localized page composition, including the [locale] knowledge, resource and research routes.
+- **src/styles:** global styles and design tokens.
+- **scripts:** repository validation, social-preview generation and maintenance tasks that do not belong in the browser bundle.
 - **docs/adr:** architecture decisions and their supersession history.
+- **.github/workflows:** CI, citation validation, Pages deployment and scheduled resource monitoring.
 
-Do not put content records in component files. Do not put page-specific layout logic in the content schema. Do not create a generic abstraction layer before at least two real use cases demonstrate the need.
+The current implementation does not contain an Astro Content Collections directory, a database, a server-side API, or a separate test framework. Do not document these as shipped components. A future migration to Content Collections or a dedicated test suite requires a concrete benefit, a migration plan and an updated architecture decision.
 
 ## 7. Content architecture and data model
 
@@ -333,7 +283,7 @@ Do not put content records in component files. Do not put page-specific layout l
 
 Every resource must be represented by a validated record. A resource must not be added as an unstructured link buried in a long page.
 
-The initial content system should use Astro Content Collections with a schema that validates required metadata at build time. The schema must be defined centrally and imported by validation scripts where practical, so the build and standalone checks do not drift into separate definitions.
+The current content registry is implemented as typed TypeScript data in src/data/knowledge.ts, with supporting locale and guide data in adjacent files under src/data/. Build-time checks in scripts/check-data.mjs validate category IDs, resource IDs and URLs, category references, localized coverage and guide coverage. Astro and TypeScript diagnostics run separately through npm run check. Astro Content Collections are not currently used. Their adoption is a possible future refactor, not a description of the shipped system.
 
 ### 7.2 Resource identity
 
@@ -357,7 +307,7 @@ The first schema should be intentionally strict about identity and provenance, w
 | Field | Type | Requirement | Meaning |
 |---|---|---|---|
 | id | string | Required | Stable project-wide resource identity |
-| locale | enum | Required | en, fa, ar, or zh-cn |
+| locale | enum | Required | en, fa, ar, zh-cn, es, hi, or fr |
 | translationKey | string | Required | Connects localized representations |
 | title | string | Required | Localized display title where appropriate |
 | description | string | Required | Concise, factual explanation of the resource |
@@ -482,16 +432,19 @@ For changing material such as regulations, supervisory guidance, statistics, and
 
 ### 8.1 Locale registry
 
-The initial supported locales are:
+The current site publishes seven locale routes:
 
-| Locale | Language | Direction | Role |
-|---|---|---|---|
-| en | English | LTR | Reference language |
-| fa | Persian | RTL | Localized edition |
-| ar | Arabic | RTL | Localized edition |
-| zh-cn | Simplified Chinese | LTR | Localized edition |
+| Locale | Language | Direction |
+|---|---|---|
+| en | English | LTR |
+| fa | Persian | RTL |
+| ar | Arabic | RTL |
+| zh-cn | Simplified Chinese | LTR |
+| es | Spanish | LTR |
+| hi | Hindi | LTR |
+| fr | French | LTR |
 
-Locale identifiers must be used consistently in routes, metadata, content records, language attributes, and translation checks.
+Locale identifiers must be used consistently in routes, metadata, language attributes, localized records, alternate-language links and validation checks. Translation completeness is content-specific and must not be inferred from the existence of a locale route.
 
 ### 8.2 Route convention
 
@@ -501,6 +454,9 @@ Localized pages should use an explicit language prefix:
 - /fa/ for Persian
 - /ar/ for Arabic
 - /zh-cn/ for Simplified Chinese
+- /es/ for Spanish
+- /hi/ for Hindi
+- /fr/ for French
 
 The root route should provide a deliberate language-selection or default-language experience. Do not rely solely on browser-language detection or a JavaScript redirect. A reader must be able to reach a language edition predictably.
 
@@ -508,7 +464,7 @@ Route generation must respect Astro's configured base path. A project hosted at 
 
 ### 8.3 Translation model
 
-English is the reference language for editorial consistency. This does not mean every resource must have all four translations before it can be published.
+English is the reference language for editorial consistency. This does not mean every resource must have all seven localized representations before it can be published.
 
 The project MUST:
 
@@ -557,7 +513,7 @@ Hard failure should be reserved for structural errors. A documented policy may a
 
 ### 8.6 Search and locale boundaries
 
-Pagefind indexes must be generated from the built site and must expose the correct locale-specific documents. Search results must identify the language of the result and must not present one locale as another.
+A future search index must be generated from the built site and expose the correct locale-specific documents. Search results must identify the language of the result and must not present one locale as another.
 
 Search can offer a language filter or separate locale-aware interfaces. Cross-language search should not be claimed unless a tested implementation actually supports it.
 
@@ -681,11 +637,11 @@ Use images only when they add editorial or explanatory value. Decorative assets 
 - Record licensing and attribution where required.
 - Do not imply endorsement by an institution because its logo appears in a directory.
 
-## 11. Search architecture
+## 11. Future search architecture (not currently shipped)
 
 ### 11.1 Static search model
 
-Pagefind is the baseline search engine. It indexes the generated HTML after the site build. Search therefore does not require a separate database or continuously running service.
+A dedicated search engine is not currently included in the production dependency manifest. If full-text search becomes a demonstrated reader need, Pagefind is one candidate because it can index generated HTML without a separate database or continuously running service. It must not be described as shipped until it is integrated and tested.
 
 Search is a discovery feature, not a guarantee of exhaustive semantic retrieval. The interface should describe its scope honestly.
 
@@ -699,7 +655,7 @@ The index should include public, published pages and resource records. It should
 - Administrative or private documentation.
 - Pages intentionally excluded from discovery.
 
-Use Pagefind indexing attributes and build configuration deliberately. Do not rely on CSS visibility alone to hide private or irrelevant material from an index.
+If Pagefind is adopted, use its indexing attributes and build configuration deliberately. Do not rely on CSS visibility alone to hide private or irrelevant material from an index.
 
 ### 11.3 Search behavior
 
@@ -726,7 +682,7 @@ If search initialization fails, the page must display a comprehensible error sta
 
 CI should verify that:
 
-- A Pagefind index is produced.
+- A Pagefind index is produced, if Pagefind has been adopted.
 - Published content is searchable.
 - Draft and private content are absent.
 - Localized pages are indexed with the expected language context.
@@ -942,6 +898,8 @@ The exact workflow split may change, but validation and deployment permissions m
 
 ### 16.2 Pull-request checks
 
+The following is the target quality-gate set, not a claim that every item is already configured. The implemented CI baseline is stated at the end of this section.
+
 A pull request should run the relevant checks:
 
 - Lockfile-based dependency installation.
@@ -991,7 +949,7 @@ Do not rely on globally installed packages or undocumented local machine configu
 
 The public site currently targets the repository path under GitHub Pages. Astro's site and base configuration must account for that path.
 
-The build configuration must not assume that the site is hosted at the origin root. Internal links, static assets, sitemap entries, canonical URLs, Pagefind configuration, and browser tests must be validated against the actual deployment base.
+The build configuration must not assume that the site is hosted at the origin root. Internal links, static assets, sitemap entries, canonical URLs, search configuration, and browser tests must be validated against the actual deployment base.
 
 If a custom domain is introduced later, the site origin and base-path configuration must be changed deliberately and tested in a production-like build. Do not scatter the repository name or domain across source files.
 
@@ -1352,7 +1310,7 @@ Implementation should proceed in vertical slices so that each stage results in a
 - Add useful filters supported by reliable metadata.
 - Verify locale-aware indexing and base-path handling.
 
-**Exit criteria:** published records can be found through search and search failure does not block ordinary browsing.
+**Exit criteria:** once this phase is implemented, published records can be found through search and search failure does not block ordinary browsing. This capability is not part of the current production baseline.
 
 ### Phase 6 — Release hardening
 
