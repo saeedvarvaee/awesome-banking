@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { locales } from '../data/locales';
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout lang="en" title="Awesome Banking" description="A multilingual knowledge platform for banking and the financial system.">
+  <main id="main-content" class="locale-entry">
+    <p class="eyebrow">GLOBAL BANKING KNOWLEDGE</p>
+    <h1>Awesome Banking</h1>
+    <p class="entry-copy">A structured, independent knowledge platform for banking, financial systems, regulation, risk, and technology.</p>
+    <h2>Select your language</h2>
+    <nav aria-label="Select language" class="locale-list">
+      {locales.map((locale) => (
+        <a href={base + locale.code + '/'} lang={locale.code} hreflang={locale.code}>
+          <span>{locale.nativeLabel}</span><span aria-hidden="true">↗</span>
+        </a>
+      ))}
+    </nav>
+  </main>
+  <style>
+    .locale-entry { width: min(100% - 3rem, 760px); min-height: 100vh; margin-inline: auto; display: flex; flex-direction: column; justify-content: center; padding-block: 5rem; }
+    .eyebrow { color: #98763A; font-family: var(--font-mono); font-size: .75rem; letter-spacing: .12em; }
+    h1 { margin: .4rem 0 0; color: var(--color-ink); font-size: clamp(3rem, 9vw, 6rem); line-height: 1; letter-spacing: -.06em; }
+    .entry-copy { max-width: 620px; color: #475467; font-size: 1.15rem; line-height: 1.8; }
+    h2 { margin-top: 3rem; font-size: 1rem; }
+    .locale-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+    .locale-list a { display: flex; justify-content: space-between; padding: 1rem 1.1rem; color: var(--color-ink); background: white; border: 1px solid var(--color-border); text-decoration: none; }
+    .locale-list a:hover { border-color: var(--color-gold); }
+    @media (max-width: 520px) { .locale-list { grid-template-columns: 1fr; } }
+  </style>
+</BaseLayout>
