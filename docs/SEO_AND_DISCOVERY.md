@@ -108,6 +108,15 @@ The website currently exposes English, Persian, Arabic, Simplified Chinese, Span
 
 The shared layout references a generated 1200×630 PNG social preview through absolute Open Graph and Twitter/X image URLs. The build renders the artwork from `scripts/render-social-preview.py`, checks its dimensions and file size, and publishes it with the Pages artifact. The deployment workflow also uploads a 90-day artifact named `awesome-banking-social-preview-1200x630` for the repository-level Social Preview setting. Do not use the 64×64 favicon as a substitute for a full social preview image.
 
+For a local production build, install the pinned renderer dependency and generate the asset before building:
+
+```bash
+python -m pip install -r requirements-build.txt
+python scripts/render-social-preview.py
+npm ci
+npm run build
+```
+
 GitHub's repository Social Preview is a separate setting from the website's og:image. It must be uploaded in repository Settings → General → Social preview. The current connector cannot upload a binary social-preview image or set this repository setting.
 
 ## 7. GitHub community growth
