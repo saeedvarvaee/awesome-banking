@@ -18,7 +18,7 @@
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **Open-source** &nbsp;·&nbsp; **Continuously maintained**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Books & Reading Lists](#28-books-and-reading-lists)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/books/)
 
 **Languages:** English · [فارسی](https://translate.google.com/translate?sl=en&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [العربية](https://translate.google.com/translate?sl=en&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [简体中文](https://translate.google.com/translate?sl=en&tl=zh&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Español](https://translate.google.com/translate?sl=en&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [हिन्दी](https://translate.google.com/translate?sl=en&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Français](https://translate.google.com/translate?sl=en&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md)
 
@@ -116,7 +116,7 @@ The project provides English, Persian, Arabic, Simplified Chinese, Spanish, Hind
 | Find institutions and regulators | [Global banking institutions](#33-banking-in-different-regions) |
 | Study banking technology and software | [Banking technology & software](#25-banking-technology-and-software) |
 | Find data and research sources | [Research & data desk](https://saeedvarvaee.github.io/awesome-banking/en/research/) |
-| Discover books and biographies | [Books and reading lists](#28-books-and-reading-lists) |
+| Discover books and biographies | [Books and financial history](https://saeedvarvaee.github.io/awesome-banking/en/books/) |
 | Learn through courses and lectures | [Courses and certifications](#29-online-courses-and-certifications) |
 | Contribute a source or correction | [Contribution guide](CONTRIBUTING.md) |
 
@@ -1322,80 +1322,37 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 ---
 
-## 28. Books and Reading Lists
+## 28. Books, Biographies and Financial History
 
-This section is a curated starting bibliography. Book editions, publication years, and availability may differ by region.
+A dedicated bookshelf covering banking textbooks, financial institutions, banking dynasties, central-bank leaders, political economy, lobbying and regulation, Jewish and Islamic economic history, FinTech, tokenization, risk, markets, and the wider financial system.
 
-### Banking Fundamentals
+**[Explore the full Banking, Finance & Financial History bookshelf](docs/BOOKS_AND_READING_LISTS.md)**
 
-- *The Principles of Banking* — Moorad Choudhry
-- *An Introduction to Banking* — Barbara Casu, Claudia Girardone and Philip Molyneux
-- *Bank Management* — Timothy W. Koch and S. Scott MacDonald
-- *Commercial Bank Financial Management* — Joseph F. Sinkey
-- *The Economics of Money, Banking and Financial Markets* — Frederic S. Mishkin
+### Featured reading
 
-### Financial Institutions and Risk
+| Book | Author | Focus |
+|---|---|---|
+| [The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/) | Ron Chernow | Banking dynasties, Wall Street, finance and political power |
+| [Titan](https://books.google.com/books?id=WFONPwAACAAJ) | Ron Chernow | Rockefeller, corporate power and wealth |
+| [The House of Rothschild](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625) | Niall Ferguson | European banking history |
+| [The Warburgs](https://ronchernow.com/the-warburgs/) | Ron Chernow | Banking family and twentieth-century history |
+| [The Ascent of Money](https://www.penguinrandomhouse.com/books/302900/the-ascent-of-money-by-niall-ferguson/) | Niall Ferguson | Global financial history |
+| [Lords of Finance](https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/) | Liaquat Ahamed | Central bankers and the Great Depression |
+| [The Bankers' New Clothes](https://press.princeton.edu/books/paperback/9780691156842/the-bankers-new-clothes) | Anat Admati and Martin Hellwig | Bank capital and regulation |
+| [The Promise and Peril of Credit](https://press.princeton.edu/books/paperback/9780691217383/the-promise-and-peril-of-credit) | Francesca Trivellato | Credit history and financial stereotypes |
 
-- *Financial Institutions Management: A Risk Management Approach* — Anthony Saunders, Marcia Millon Cornett and Otgo Erhemjamts
-- *Bank Asset and Liability Management* — Moorad Choudhry
-- *The Handbook of ALM in Banking* — Moorad Choudhry
-- *Credit Risk Management* — Joetta Colquitt
-- *Managing Credit Risk* — John B. Caouette, Edward I. Altman and Paul Narayanan
+### Legal open-access reading
 
-### Financial Markets and Corporate Finance
+- [FRASER — Federal Reserve archival library](https://fraser.stlouisfed.org/)
+- [Federal Reserve historical central-banking booklets](https://fraser.stlouisfed.org/title/learning-resource-series-chapters-history-central-banking-5958)
+- [IIBI — digitized Islamic banking and finance books](https://islamic-banking.com/browse-books/)
+- [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/)
+- [BIS publications](https://www.bis.org/list/publ.htm)
+- [IMF publications](https://www.imf.org/en/Publications)
+- [DOAB](https://www.doabooks.org/) and [OAPEN](https://www.oapen.org/)
+- [Project Gutenberg](https://www.gutenberg.org/)
 
-- *Options, Futures, and Other Derivatives* — John C. Hull
-- *Principles of Corporate Finance* — Richard A. Brealey, Stewart C. Myers and Franklin Allen
-- *Investment Valuation* — Aswath Damodaran
-- *Fixed Income Securities* — Bruce Tuckman and Angel Serrat
-- *The Handbook of Fixed Income Securities* — Frank J. Fabozzi
-
-### Monetary Economics and Central Banking
-
-- *Monetary Theory and Policy* — Carl E. Walsh
-- *Money, Banking, and Financial Markets* — Stephen G. Cecchetti and Kermit L. Schoenholtz
-- *The Economics of Money, Banking and Financial Markets* — Frederic S. Mishkin
-- *The Alchemists* — Neil Irwin
-- *The Lords of Finance* — Liaquat Ahamed
-
-### FinTech and Digital Finance
-
-- *The FINTECH Book* — Susanne Chishti and Janos Barberis
-- *The PAYTECH Book* — Susanne Chishti and colleagues
-- *The AI Book* — Susanne Chishti and colleagues
-- *The RegTech Book* — Janos Barberis and colleagues
-- *Bank 4.0* — Brett King
-- *Bank 3.0* — Brett King
-- *Digital Bank* — Chris Skinner
-- *The Future of Finance* — Moorad Choudhry
-
-### Blockchain and Tokenization
-
-- *The Business Blockchain* — William Mougayar
-- *Blockchain Revolution* — Don Tapscott and Alex Tapscott
-- *Mastering Bitcoin* — Andreas M. Antonopoulos
-- *Mastering Ethereum* — Andreas M. Antonopoulos and Gavin Wood
-- *Token Economy* — Shermin Voshmgir
-
-### Islamic Banking
-
-- *Islamic Finance: Principles and Practice* — Hans Visser
-- *An Introduction to Islamic Finance* — Muhammad Taqi Usmani
-- *Islamic Banking and Finance* — various academic editions
-
-### Book Discovery and Publishers
-
-- [Wiley](https://www.wiley.com/)
-- [Pearson](https://www.pearson.com/)
-- [McGraw Hill](https://www.mheducation.com/)
-- [Oxford University Press](https://global.oup.com/)
-- [Cambridge University Press](https://www.cambridge.org/)
-- [Springer](https://www.springer.com/)
-- [Routledge](https://www.routledge.com/)
-- [World Scientific](https://www.worldscientific.com/)
-- [Google Books](https://books.google.com/)
-- [Open Library](https://openlibrary.org/)
-
+**Access labels distinguish lawful full text from library borrowing, publisher previews, bibliographic records, and purchase pages. Commercial books are not mirrored or redistributed without permission.**
 ---
 
 ## 29. Online Courses and Certifications
