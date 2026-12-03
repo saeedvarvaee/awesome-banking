@@ -77,7 +77,7 @@ const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-  const expectedSitemapUrls = 1 + locales.length * (3 + categoryIds.length);
+  const expectedSitemapUrls = 1 + locales.length * (4 + categoryIds.length);
   if (locations.length !== expectedSitemapUrls) failures.push('Sitemap URL count mismatch: expected ' + expectedSitemapUrls + ', found ' + locations.length + '.');
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
   for (const locale of locales) if (!locations.some((url) => url.includes('/' + locale + '/'))) failures.push('Sitemap is missing locale: ' + locale);
