@@ -38,7 +38,13 @@ function attribute(html, name) {
   return match?.[1] ?? null;
 }
 function metaContent(html, key, attributeName) {
-  const expression = new RegExp('<meta\\\\b(?=[^>]*\\\\b' + attributeName + '="' + key.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\function allAttributes(html, name) {') + '")[^>]*\\\\bcontent="([^"]*)"[^>]*>', 'i');
+  for (const tag of html.match(/<meta\\b[^>]*>/gi) ?? []) {
+    const attribute = tag.match(new RegExp('\\\\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
+    if (attribute === key) return tag.match(/\\bcontent="([^"]*)"/i)?.[1] ?? null;
+  }
+  return null;
+}
+function allAttributes(html, name) {') + '")[^>]*\\\\bcontent="([^"]*)"[^>]*>', 'i');
   return html.match(expression)?.[1] ?? null;
 }
 function allAttributes(html, name) {
