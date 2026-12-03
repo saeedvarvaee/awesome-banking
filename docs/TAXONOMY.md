@@ -635,16 +635,19 @@ Do not mechanically expand every EU-level source into every EU member state. Suc
 
 ### 12.1 Source languages and interface locales are different
 
-The project currently supports four interface locales:
+The project currently supports seven interface locales:
 
 - `en` — English.
 - `fa` — Persian.
 - `ar` — Arabic.
 - `zh-cn` — Simplified Chinese.
+- `es` — Spanish.
+- `hi` — Hindi.
+- `fr` — French.
 
 These values belong to the interface and localized editorial record model.
 
-The language field on a resource describes the language or languages in which the original source is available. The source-language registry may therefore contain languages beyond the four interface locales.
+The language field on a resource describes the language or languages in which the original source is available. The source-language registry may therefore contain languages beyond the seven interface locales.
 
 ### 12.2 Standards
 
