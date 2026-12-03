@@ -2,7 +2,7 @@
 
 **Project:** Awesome Banking  
 **Document type:** Controlled vocabulary, classification, and taxonomy governance standard  
-**Status:** Proposed taxonomy baseline  
+**Status:** Implemented taxonomy baseline  
 **Repository:** saeedvarvaee/awesome-banking  
 **Reference language:** English  
 **Supported interface locales:** English, Persian, Arabic, Simplified Chinese, Spanish, Hindi, French  
