@@ -65,7 +65,20 @@ function anchorMap(src,dst){
   return map;
 }
 for(const [locale,file,selector,notice] of locales){
-  const protectedLines=lines.map(protect),pending=[];
+  const protectedLines=[];
+  let fenceChar=null,fenceLength=0;
+  for(const line of lines){
+    const fence=line.match(new RegExp("^\\s{0,3}("+BT+"{3,}|~{3,})"));
+    if(fenceChar){
+      protectedLines.push({text:line,tokens:[],skip:"literal"});
+      if(fence&&fence[1][0]===fenceChar&&fence[1].length>=fenceLength){fenceChar=null;fenceLength=0;}
+      continue;
+    }
+    if(fence){fenceChar=fence[1][0];fenceLength=fence[1].length;protectedLines.push({text:line,tokens:[],skip:"literal"});continue;}
+    protectedLines.push(protect(line));
+  }
+  if(fenceChar)throw new Error("Unclosed fenced code block in README.md.");
+  const pending=[];
   for(let i=0;i<protectedLines.length;i++){const p=protectedLines[i];if(!p.skip&&/[A-Za-z]{2}/.test(p.text.replace(/ZXQPH\d{4}XQZ/g,"")))pending.push({i,text:p.text});}
   const translated=new Map();let batch=[],size=0;
   async function flush(){if(!batch.length)return;const out=await translateBatch(batch.map(x=>x.text),locale);batch.forEach((x,j)=>translated.set(x.i,out[j]));batch=[];size=0;}
