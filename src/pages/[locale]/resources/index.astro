@@ -8,11 +8,12 @@ export function getStaticPaths() { return locales.map((locale) => ({ params: { l
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
 const typeParam = Astro.url.searchParams.get('type') ?? '';
-const typeLabels: Record<string, string> = Object.fromEntries(resourceTypes.map((type) => [type.id, ({
+const translatedTypeLabels: Record<string, Record<string, string>> = {
   es: { institution: 'Instituciones', standard: 'Normas', research: 'Investigación', data: 'Datos', tool: 'Herramientas y software', learning: 'Aprendizaje' },
   hi: { institution: 'संस्थान', standard: 'मानक', research: 'शोध', data: 'डेटा', tool: 'उपकरण और सॉफ्टवेयर', learning: 'शिक्षण' },
   fr: { institution: 'Institutions', standard: 'Normes', research: 'Recherche', data: 'Données', tool: 'Outils et logiciels', learning: 'Formation' },
-}[locale]?.[type.id] ?? type.label)]));
+};
+const typeLabels: Record<string, string> = Object.fromEntries(resourceTypes.map((type) => [type.id, translatedTypeLabels[locale]?.[type.id] ?? type.label]));
 const copy = {
   en: { title: 'Resource Library', intro: 'A structured catalogue of institutional sources, standards, research, datasets, tools and learning resources.', search: 'Search the library', all: 'All types', publisher: 'Publisher', type: 'Type', access: 'Access', open: 'Open source', home: 'Home', about: 'About', language: 'Language' },
   fa: { title: 'کتابخانه منابع', intro: 'فهرستی ساختاریافته از نهادهای رسمی، استانداردها، پژوهش‌ها، داده‌ها، ابزارها و منابع آموزشی.', search: 'جست‌وجو در کتابخانه', all: 'همه انواع', publisher: 'ناشر', type: 'نوع', access: 'دسترسی', open: 'مشاهده منبع', home: 'خانه', about: 'درباره پروژه', language: 'زبان' },
