@@ -18,8 +18,9 @@ The script fails closed if a protected token is changed or the API returns an in
 2. Create an API key restricted to the Cloud Translation API. Apply suitable API and application restrictions in Google Cloud.
 3. In the GitHub repository, open **Settings → Secrets and variables → Actions → New repository secret**.
 4. Name the secret **GOOGLE_TRANSLATE_API_KEY**. Never commit the key or place it in a workflow file.
-5. Run **Actions → Generate localized README files → Run workflow**. The workflow also runs when README.md or the generator changes on main.
-6. The workflow creates or updates a pull request. Review its diff and CI results before merging.
+5. In **Settings → Actions → General → Workflow permissions**, enable **Allow GitHub Actions to create and approve pull requests**. GitHub disables this capability by default for personal repositories, even when the workflow declares pull-request write permission.
+6. Run **Actions → Generate localized README files → Run workflow**. The workflow also runs when README.md or the generator changes on main.
+7. The workflow creates or updates a pull request. Review its diff and CI results before merging.
 
 The generator uses the Google Cloud Translation Basic v2 REST endpoint. Google documents a maximum of 128 text strings per request and a recommended request size of about 5,000 characters; the generator batches below those limits. See the [translation API](https://cloud.google.com/translate/docs/reference/rest/v2/translate) and [quotas and limits](https://cloud.google.com/translate/quotas).
 
