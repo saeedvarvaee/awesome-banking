@@ -25,6 +25,7 @@ const relatedCategoryIds = [...new Set(related.flatMap((resource) => resource.ca
   .sort((a, b) => b.score - a.score)
   .slice(0, 5);
 const relatedCategories = relatedCategoryIds.map(({ id }) => categories.find((item) => item.id === id)).filter((item) => item !== undefined);
+const termNote = { fa: 'نام برخی اصطلاحات فنی و استانداردهای بین‌المللی برای حفظ دقت به صورت اصلی نگه داشته شده‌اند.', ar: 'أُبقيت بعض المصطلحات الفنية والمعايير الدولية بصيغتها الأصلية حفاظاً على الدقة.', 'zh-cn': '为保证准确性，部分技术术语和国际标准名称保留原文。', es: 'Algunos términos técnicos y nombres de normas internacionales se mantienen en su forma original para preservar la precisión.', hi: 'सटीकता बनाए रखने के लिए कुछ तकनीकी शब्द और अंतरराष्ट्रीय मानकों के नाम मूल रूप में रखे गए हैं।', fr: 'Certains termes techniques et noms de normes internationales sont conservés dans leur forme originale pour préserver la précision.' }[locale] ?? '';
 const guideCopy = {
   en: { kicker: 'FIELD GUIDE', heading: 'How this field works in practice', focus: 'Operating focus', metrics: 'Metrics to understand', controls: 'Controls and analytical checks', questions: 'Questions for practitioners', related: 'Related knowledge areas', languageNote: '' },
   fa: { kicker: 'راهنمای تخصصی', heading: 'کاربرد این حوزه در عمل', focus: 'محورهای عملیاتی', metrics: 'شاخص‌های مهم', controls: 'کنترل‌ها و بررسی‌های تحلیلی', questions: 'پرسش‌های کاربردی', related: 'حوزه‌های دانشی مرتبط', languageNote: 'راهنمای تحلیلی تفصیلی این حوزه فعلاً به زبان انگلیسی در دسترس است.' },
@@ -56,7 +57,7 @@ const typeLabels = { institution: 'Institution', standard: 'Standard', research:
       <span class="category-count">{String(related.length).padStart(2, '0')} {locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated resources'}</span>
     </div>
     <section class="category-body">
-      <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{category.topics.map((topic) => <li>{topic}</li>)}</ul></div>
+      <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{category.topics.map((topic) => <li>{topic}</li>)}</ul>{termNote ? <p class="term-note">{termNote}</p> : null}</div>
       <div class="category-resources">
         <p class="section-kicker">02 / LIBRARY</p><h2>{copy.resources}</h2>
         {related.length ? related.map((resource) => (
