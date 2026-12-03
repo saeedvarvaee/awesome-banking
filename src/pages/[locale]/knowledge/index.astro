@@ -20,6 +20,15 @@ const copy = {
   hi: { title: 'बैंकिंग ज्ञान केंद्र', kicker: 'बैंकिंग ज्ञान सूची', intro: 'बैंकिंग, वित्तीय अवसंरचना, विनियमन, जोखिम, शोध और प्रौद्योगिकी के 35 परस्पर जुड़े क्षेत्रों को देखें।', search: 'क्षेत्र और विषय खोजें', all: 'सभी क्षेत्र', resources: 'चयनित संसाधन', categories: 'ज्ञान के क्षेत्र', view: 'क्षेत्र देखें', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', sourceNote: 'यह सूची संपादकीय चयन के आधार पर लगातार विकसित होती है। हर संसाधन अपने मूल प्रकाशक से जुड़ा है।' },
   fr: { title: 'Centre de connaissances bancaires', kicker: 'INDEX DES CONNAISSANCES BANCAIRES', intro: 'Explorez 35 domaines liés aux banques, aux infrastructures financières, à la réglementation, aux risques, à la recherche et aux technologies.', search: 'Rechercher des domaines et des sujets', all: 'Tous les domaines', resources: 'Ressources sélectionnées', categories: 'Domaines de connaissance', view: 'Explorer le domaine', home: 'Accueil', about: 'À propos', language: 'Langue', sourceNote: 'Le catalogue est sélectionné et enrichi en continu. Chaque ressource renvoie à son éditeur d’origine.' },
 }[locale] ?? { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving.' };
+const booksCopy = {
+  en: { kicker: '03 / BOOKS & FINANCIAL HISTORY', title: 'The banking bookshelf', text: 'A specialist reading collection covering banking practice, financial history, central-bank leaders, financial dynasties, political economy, Islamic finance, risk, regulation and financial technology.', link: 'Explore books and biographies' },
+  fa: { kicker: '۰۳ / کتاب‌ها و تاریخ مالی', title: 'کتابخانه تخصصی بانکداری', text: 'مجموعه‌ای تخصصی از کتاب‌های بانکداری، تاریخ مالی، مدیران بانک مرکزی، خاندان‌های بانکی، اقتصاد سیاسی، مالی اسلامی، ریسک، مقررات و فناوری مالی.', link: 'مشاهده کتاب‌ها و زندگی‌نامه‌ها' },
+  ar: { kicker: '٠٣ / الكتب والتاريخ المالي', title: 'مكتبة المصارف المتخصصة', text: 'مجموعة متخصصة في العمل المصرفي والتاريخ المالي وقيادات البنوك المركزية والعائلات المصرفية والاقتصاد السياسي والتمويل الإسلامي والمخاطر والتكنولوجيا المالية.', link: 'استكشف الكتب والسير' },
+  'zh-cn': { kicker: '03 / 图书与金融史', title: '银行专业书库', text: '涵盖银行业务、金融史、央行领导、金融家族、政治经济学、伊斯兰金融、风险、监管与金融科技的专业阅读资源。', link: '浏览书籍与人物传记' },
+  es: { kicker: '03 / LIBROS E HISTORIA FINANCIERA', title: 'Biblioteca bancaria especializada', text: 'Una colección sobre banca, historia financiera, dirigentes de bancos centrales, dinastías financieras, economía política, finanzas islámicas, riesgos, regulación y tecnología financiera.', link: 'Explorar libros y biografías' },
+  hi: { kicker: '03 / पुस्तकें और वित्तीय इतिहास', title: 'विशेष बैंकिंग पुस्तकालय', text: 'बैंकिंग, वित्तीय इतिहास, केंद्रीय बैंक नेतृत्व, वित्तीय परिवारों, राजनीतिक अर्थव्यवस्था, इस्लामी वित्त, जोखिम, विनियमन और फिनटेक पर चयनित पुस्तकें।', link: 'पुस्तकें और जीवनियाँ देखें' },
+  fr: { kicker: '03 / LIVRES ET HISTOIRE FINANCIÈRE', title: 'Bibliothèque bancaire spécialisée', text: 'Une collection consacrée à la banque, à l’histoire financière, aux dirigeants des banques centrales, aux dynasties financières, à l’économie politique, à la finance islamique, aux risques, à la réglementation et à la fintech.', link: 'Explorer les livres et biographies' }
+}[locale] ?? { kicker: '03 / BOOKS & FINANCIAL HISTORY', title: 'The banking bookshelf', text: 'A specialist reading collection across banking and finance.', link: 'Explore books and biographies' };
 const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
@@ -55,6 +64,19 @@ const base = import.meta.env.BASE_URL;
       </div>
       <p class="knowledge-empty" id="search-empty" hidden>{locale === 'es' ? 'No hay áreas coincidentes. Pruebe otro término.' : locale === 'hi' ? 'कोई मेल खाता क्षेत्र नहीं मिला। कोई व्यापक शब्द आज़माएँ।' : locale === 'fr' ? 'Aucun domaine correspondant. Essayez un terme plus général.' : 'No matching fields. Try a broader term.'}</p>
     </section>
+    <section class="knowledge-bookshelf">
+      <div class="knowledge-bookshelf-copy">
+        <p class="section-kicker">{booksCopy.kicker}</p>
+        <h2>{booksCopy.title}</h2>
+        <p>{booksCopy.text}</p>
+        <a href={base + locale + '/knowledge/books/'}>{booksCopy.link}<span aria-hidden="true"> ↗</span></a>
+      </div>
+      <div class="knowledge-bookshelf-art" aria-hidden="true">
+        <img src="https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg" alt="" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780802144652-M.jpg" alt="" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" alt="" loading="lazy" />
+      </div>
+    </section>
     <section class="resource-overview">
       <div><p class="section-kicker">02 / RESOURCE LIBRARY</p><h2>{copy.resources}</h2><p>{copy.sourceNote}</p></div>
       <div class="resource-type-grid">
@@ -79,4 +101,14 @@ const base = import.meta.env.BASE_URL;
       if (empty) empty.hidden = visible > 0;
     });
   </script>
+  <style>
+    .knowledge-bookshelf{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:2.5rem;margin:0;padding:4rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:linear-gradient(120deg,#0b1422,#1c3049);color:#f7f8fb}
+    .knowledge-bookshelf .section-kicker{color:#d6b36a;font:600 .72rem var(--font-mono);letter-spacing:.12em}
+    .knowledge-bookshelf h2{max-width:620px;margin:.7rem 0 1rem;font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.045em}
+    .knowledge-bookshelf-copy>p:not(.section-kicker){max-width:690px;color:#c0cad8;line-height:1.85}
+    .knowledge-bookshelf-copy>a{display:inline-flex;gap:.6rem;margin-top:1rem;padding:.9rem 1.15rem;background:#d6b36a;color:#101827;text-decoration:none;font-weight:650}
+    .knowledge-bookshelf-art{display:flex;align-items:center;justify-content:center;gap:.8rem;min-height:220px;padding:1.2rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
+    .knowledge-bookshelf-art img{width:27%;max-height:190px;object-fit:contain;box-shadow:0 12px 26px rgba(0,0,0,.3)}
+    @media(max-width:760px){.knowledge-bookshelf{grid-template-columns:1fr;gap:1.5rem}.knowledge-bookshelf-art{min-height:180px}.knowledge-bookshelf-art img{max-height:150px}}
+  </style>
 </BaseLayout>
