@@ -71,7 +71,7 @@ Interpretation:
 - HTTP 401/403/405/408/429 and network timeouts: inconclusive; many publishers block automated requests.
 - A successful HEAD/GET check does not validate the resource's content, authority, freshness or licensing.
 
-The workflow writes timestamped summaries to the GitHub Actions run summary and retains 90-day JSON reports for both resource-link health and repository activity. When confirmed 404/410 links exist, it opens or updates a tracking issue containing the affected records. Each resource record supports an optional `lastEditorialReview` date. The site displays `Not recorded` until a maintainer has checked the publisher page and confirmed that the resource still matches its description. Automated link checks never populate this human-review field.
+The workflow writes timestamped summaries to the GitHub Actions run summary and retains 30-day JSON reports for both resource-link health and repository activity. When confirmed 404/410 links exist, it opens or updates a tracking issue containing the affected records. Each resource record supports an optional `lastEditorialReview` date. The site displays `Not recorded` until a maintainer has checked the publisher page and confirmed that the resource still matches its description. Automated link checks never populate this human-review field.
 
 ## Editorial cadence
 
