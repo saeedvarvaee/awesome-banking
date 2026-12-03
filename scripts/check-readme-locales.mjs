@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { createHash } from "node:crypto";
 
+const BT=String.fromCharCode(96);
 const locales=[["fa","README.fa.md"],["ar","README.ar.md"],["zh-CN","README.zh-CN.md"],["es","README.es.md"],["hi","README.hi.md"],["fr","README.fr.md"]];
 const source=readFileSync("README.md","utf8");
 const sourceHash=createHash("sha256").update(source).digest("hex");
