@@ -1,4 +1,4 @@
-name: Monitor curated resource links
+name: Monitor repository and resource health
 
 on:
   schedule:
@@ -49,7 +49,7 @@ jobs:
           retention-days: 90
 
       - name: Open or update an issue for confirmed broken links
-        if: steps.links.outcome == 'failure'
+        if: always() && steps.links.outcome == 'failure'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/create-link-health-issue.mjs
