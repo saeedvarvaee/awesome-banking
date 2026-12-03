@@ -1,4 +1,4 @@
-<!-- Existing project mark reused; no new image asset was generated. -->
+<!-- The existing favicon remains the project mark; the social preview is rendered from the maintained source script. -->
 <div align="center">
   <img src="public/favicon.svg" width="72" height="72" alt="Awesome Banking mark" />
   <h1>Awesome Banking</h1>
@@ -22,11 +22,15 @@ The project connects authoritative institutional sources, datasets, standards, r
 Banking · Finance · Economics · Regulation · Risk · Technology · Research · Innovation
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&style=for-the-badge&label=website)](https://saeedvarvaee.github.io/awesome-banking/en/)
+[![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![Resource Link Monitor](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/network/members)
 [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?style=for-the-badge)](LICENSE)
 [![Last Commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 [![Issues](https://img.shields.io/github/issues/saeedvarvaee/awesome-banking?style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/issues)
+
+<p align="center"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — a global map of banking knowledge" width="100%" /></p>
 
 [Explore the Knowledge Hub](#-knowledge-hub)
 · [Institutions](#-global-banking-institutions)
