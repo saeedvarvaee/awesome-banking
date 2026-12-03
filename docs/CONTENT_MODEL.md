@@ -2,7 +2,7 @@
 
 **Project:** Awesome Banking  
 **Document type:** Content architecture, metadata specification, and editorial data standard  
-**Status:** Proposed content-model baseline  
+**Status:** Implemented baseline with documented future extensions  
 **Reference language:** English  
 **Supported locales:** English (en), Persian (fa), Arabic (ar), Simplified Chinese (zh-cn), Spanish (es), Hindi (hi), French (fr)  
 **Current implementation:** Astro static pages with a TypeScript category and resource registry in `src/data/knowledge.ts`; Markdown documentation is maintained in `docs/`  
