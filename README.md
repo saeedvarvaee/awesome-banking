@@ -30,7 +30,7 @@ Banking · Finance · Economics · Regulation · Risk · Technology · Research 
 · [Learning](#-education--learning)
 · [Contribute](#-contributing)
 
-**English** · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md)
+**English** · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 

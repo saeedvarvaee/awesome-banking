@@ -10,7 +10,9 @@ const basePath = '/awesome-banking';
 const failures = [];
 let checkedLinks = 0;
 
-const locales = ['en', 'fa', 'ar', 'zh-cn'];
+const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const requiredReadmes = ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.md', 'README.es.md', 'README.hi.md', 'README.fr.md'];
+for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, readme)))) failures.push('Missing language README: ' + readme);
 const requiredPages = [
   'index.html',
   ...locales.map((locale) => locale + '/index.html'),

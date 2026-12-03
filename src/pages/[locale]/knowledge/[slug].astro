@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { categories, resources } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
+import { localizedCategoryTitle } from '../../../data/category-locales';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => categories.map((category) => ({
@@ -11,7 +12,7 @@ export function getStaticPaths() {
   })));
 }
 const { category } = Astro.props;
-const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn';
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
 const related = resources.filter((resource) => resource.categories.includes(category.id));
@@ -20,18 +21,21 @@ const copy = {
   fa: { back: 'همه حوزه‌های دانش', topics: 'موضوعات کلیدی', resources: 'منابع منتخب', empty: 'هنوز منبع بازبینی‌شده‌ای به این حوزه اختصاص نیافته است. این صفحه برای تکمیل تحریریه‌ای آینده آماده است.', type: 'نوع منبع', publisher: 'ناشر', access: 'دسترسی', open: 'مشاهده منبع اصلی', note: 'توضیحات منابع خلاصه تحریریه‌ای هستند. برای اطلاعات معتبر و به‌روز به ناشر مراجعه کنید.' },
   ar: { back: 'جميع مجالات المعرفة', topics: 'الموضوعات الرئيسية', resources: 'مصادر مختارة', empty: 'لم يتم تخصيص مصدر تمت مراجعته لهذا المجال بعد. الصفحة جاهزة للإضافات التحريرية المستقبلية.', type: 'نوع المصدر', publisher: 'الناشر', access: 'إمكانية الوصول', open: 'افتح المصدر الأصلي', note: 'أوصاف المصادر ملخصات تحريرية. يرجى الرجوع إلى الناشر للمعلومات الرسمية والمحدثة.' },
   'zh-cn': { back: '全部知识领域', topics: '核心主题', resources: '精选资源', empty: '该领域尚未分配经过审核的资源，后续将通过编辑流程补充。', type: '资源类型', publisher: '发布机构', access: '访问方式', open: '查看原始来源', note: '资源说明为编辑摘要。权威及最新信息请以发布机构为准。' },
+  es: { back: 'Todas las áreas de conocimiento', topics: 'Temas principales', resources: 'Recursos seleccionados', empty: 'Todavía no hay recursos revisados asignados a esta área. Se añadirán mediante futuras revisiones editoriales.', type: 'Tipo de recurso', publisher: 'Editor', access: 'Acceso', open: 'Abrir la fuente original', note: 'Las descripciones son resúmenes editoriales. Consulte al editor para obtener información oficial y actualizada.' },
+  hi: { back: 'सभी ज्ञान क्षेत्र', topics: 'मुख्य विषय', resources: 'चयनित संसाधन', empty: 'इस क्षेत्र के लिए अभी कोई समीक्षित संसाधन निर्धारित नहीं है। भविष्य में संपादकीय समीक्षा के बाद जोड़े जाएँगे।', type: 'संसाधन का प्रकार', publisher: 'प्रकाशक', access: 'पहुँच', open: 'मूल स्रोत खोलें', note: 'संसाधन विवरण संपादकीय सारांश हैं। आधिकारिक और नवीनतम जानकारी के लिए प्रकाशक देखें।' },
+  fr: { back: 'Tous les domaines de connaissance', topics: 'Sujets clés', resources: 'Ressources sélectionnées', empty: 'Aucune ressource vérifiée n’est encore associée à ce domaine. Des ajouts seront effectués lors de prochaines révisions éditoriales.', type: 'Type de ressource', publisher: 'Éditeur', access: 'Accès', open: 'Consulter la source originale', note: 'Les descriptions sont des résumés éditoriaux. Consultez l’éditeur pour obtenir des informations officielles et à jour.' },
 }[locale] ?? { back: 'All knowledge areas', topics: 'Key topics', resources: 'Selected resources', empty: 'No reviewed resource has been assigned to this field yet.', type: 'Resource type', publisher: 'Publisher', access: 'Access', open: 'Open original source', note: 'Consult the publisher for authoritative information.' };
 const typeLabels = { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' };
 ---
-<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={category.title + ' | Awesome Banking'} description={category.description}>
-  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'عن المشروع' : locale === 'zh-cn' ? '关于项目' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : 'Language'} />
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={localizedCategoryTitle(category, locale) + ' | Awesome Banking'} description={category.description}>
+  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'मुखपृष्ठ' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'عن المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
   <main id="main-content" class="category-page">
     <div class="category-hero">
       <a class="back-link" href={base + locale + '/knowledge/'}>← {copy.back}</a>
       <p class="eyebrow">KNOWLEDGE AREA / {category.id.toUpperCase()}</p>
-      <h1>{category.title}</h1>
+      <h1>{localizedCategoryTitle(category, locale)}</h1>
       <p>{category.description}</p>
-      <span class="category-count">{String(related.length).padStart(2, '0')} curated resources</span>
+      <span class="category-count">{String(related.length).padStart(2, '0')} {locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated resources'}</span>
     </div>
     <section class="category-body">
       <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{category.topics.map((topic) => <li>{topic}</li>)}</ul></div>
