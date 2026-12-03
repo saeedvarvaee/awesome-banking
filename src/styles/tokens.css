@@ -1,0 +1,30 @@
+@theme {
+  --color-ink: #0B1220;
+  --color-slate: #111C2E;
+  --color-panel: #182538;
+  --color-paper: #FFFFFF;
+  --color-warm: #F5F7FA;
+  --color-gold: #D6B36A;
+  --color-muted: #667085;
+  --color-border: #D9DEE7;
+  --color-link: #356AE6;
+  --font-sans: Inter, "Segoe UI", "Noto Sans", "Vazirmatn", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --color-ink: #0B1220;
+  --color-slate: #111C2E;
+  --color-panel: #182538;
+  --color-paper: #FFFFFF;
+  --color-warm: #F5F7FA;
+  --color-gold: #D6B36A;
+  --color-muted: #667085;
+  --color-border: #D9DEE7;
+  --color-link: #356AE6;
+  --content-width: 1160px;
+  --reading-width: 760px;
+  --page-gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --space-section: clamp(4rem, 9vw, 7.5rem);
+}
