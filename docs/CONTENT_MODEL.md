@@ -1167,11 +1167,11 @@ This is an illustrative structure. Confirm the organization's official descripti
 
 The example is a template, not an approved article. The author field should identify a real responsible author or an approved editorial identity.
 
-## 18. Astro collection and schema implementation
+## 18. Future Astro collection and schema design
 
 ### 18.1 Schema ownership
 
-The authoritative runtime schema should live in src/content/config.ts or the current Astro collection configuration location supported by the installed Astro version.
+If Astro Content Collections are adopted in a future migration, their authoritative runtime schema should live in src/content/config.ts or the configuration location supported by the installed Astro version. This is not the current runtime schema.
 
 Do not maintain separate, manually duplicated definitions for content collection validation, contributor documentation, search facets, taxonomy labels, or cross-record scripts.
 
@@ -1543,15 +1543,20 @@ Do not remove a field or taxonomy value in the same change that introduces a rep
 
 If a field is deprecated, document its replacement and remove it only after all active records have migrated.
 
-## 27. Recommended implementation files
+## 27. Proposed future implementation files
 
-| Path | Responsibility |
+This table is a proposed target for a future migration. It is not a map of files currently present in the repository. The current source files are documented in Section 5.
+
+| Path | Proposed responsibility |
 |---|---|
 | src/content/config.ts | Astro collection definitions and record schemas |
 | src/content/resources/en/ | English resource records |
 | src/content/resources/fa/ | Persian resource records |
 | src/content/resources/ar/ | Arabic resource records |
 | src/content/resources/zh-cn/ | Simplified Chinese resource records |
+| src/content/resources/es/ | Spanish resource records |
+| src/content/resources/hi/ | Hindi resource records |
+| src/content/resources/fr/ | French resource records |
 | src/content/institutions/ | Institution records |
 | src/content/guides/ | Project-authored guides |
 | src/data/locales.ts | Locale registry and direction metadata |
