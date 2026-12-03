@@ -55,7 +55,7 @@ jobs:
           name: awesome-banking-maintenance-health
           path: reports/*.json
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 30
 
       - name: Open or update an issue for confirmed broken links
         if: always() && steps.links.outcome == 'failure'
