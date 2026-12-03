@@ -1273,6 +1273,53 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 ## 28. Books and Reading Lists
 
+Explore a curated reading collection spanning banking practice, financial history, banking dynasties, Wall Street, central banking, financial crises and first-person accounts by senior financial decision-makers.
+
+<div align="center">
+  <a href="https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/"><strong>OPEN THE BANKING BOOK LIBRARY →</strong></a>
+  <br />
+  <sub>Book covers · editorial summaries · author and publisher details · reading levels · verified open-access links where available</sub>
+</div>
+
+### Featured: Banking Dynasties, Wall Street and Financial Power
+
+<table>
+  <tr>
+    <td width="110"><a href="https://ronchernow.com/titan/"><img src="https://covers.openlibrary.org/b/isbn/9781400077304-M.jpg" width="92" alt="Titan book cover" /></a></td>
+    <td><strong><a href="https://ronchernow.com/titan/">Titan: The Life of John D. Rockefeller, Sr.</a></strong><br />Ron Chernow · Rockefeller, Standard Oil, corporate power and monopoly strategy.</td>
+    <td width="110"><a href="https://www.niallferguson.com/the-house-of-rothschild-vol-1"><img src="https://covers.openlibrary.org/b/isbn/9780140240849-M.jpg" width="92" alt="The House of Rothschild volume one cover" /></a></td>
+    <td><strong><a href="https://www.niallferguson.com/the-house-of-rothschild-vol-1">The House of Rothschild, Volume I</a></strong><br />Niall Ferguson · The family’s rise and the foundations of international private banking.</td>
+  </tr>
+  <tr>
+    <td><a href="https://groveatlantic.com/book/the-house-of-morgan/"><img src="https://covers.openlibrary.org/b/isbn/9780802144652-M.jpg" width="92" alt="The House of Morgan book cover" /></a></td>
+    <td><strong><a href="https://groveatlantic.com/book/the-house-of-morgan/">The House of Morgan</a></strong><br />Ron Chernow · Merchant banking, Wall Street and the making of modern finance.</td>
+    <td><a href="https://ronchernow.com/the-warburgs/"><img src="https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg" width="92" alt="The Warburgs book cover" /></a></td>
+    <td><strong><a href="https://ronchernow.com/the-warburgs/">The Warburgs</a></strong><br />Ron Chernow · A banking dynasty across Germany, Europe and the United States.</td>
+  </tr>
+  <tr>
+    <td><a href="https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/"><img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" width="92" alt="Lords of Finance book cover" /></a></td>
+    <td><strong><a href="https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/">Lords of Finance</a></strong><br />Liaquat Ahamed · Central-bank leaders, the gold standard and the Great Depression.</td>
+    <td><a href="https://www.penguinrandomhouse.com/"><img src="https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg" width="92" alt="The Ascent of Money book cover" /></a></td>
+    <td><strong><a href="https://books.google.com/books?q=The+Ascent+of+Money+Niall+Ferguson">The Ascent of Money</a></strong><br />Niall Ferguson · A broad narrative history of credit, banking, markets and financial crises.</td>
+  </tr>
+</table>
+
+### Featured: Executive Memoirs and Crisis Decisions
+
+- [Random Reminiscences of Men and Events — John D. Rockefeller](https://commons.wikimedia.org/wiki/Special:Redirect/file/Random_reminiscences_of_men_and_events_%28IA_randomreminiscen00rock%29.pdf) — public-domain PDF of Rockefeller’s own recollections.
+- [The Courage to Act — Ben S. Bernanke](https://wwnorton.com/books/9780393353990) — the Federal Reserve chair’s account of the 2008 crisis and emergency policy.
+- [Stress Test — Timothy F. Geithner](https://books.google.com/books?q=Stress+Test+Timothy+Geithner) — crisis management from the perspective of a former US Treasury secretary.
+- [On the Brink — Henry M. Paulson Jr.](https://books.google.com/books?q=On+the+Brink+Henry+Paulson) — decision-making during the global financial crisis.
+- [The Custodian of Trust — Rajnish Kumar](https://www.penguin.co.in/book/the-custodian-of-trust/) — leadership and reform at State Bank of India.
+- [Liar’s Poker — Michael Lewis](https://wwnorton.com/books/9780393338690) — an insider narrative of Salomon Brothers and Wall Street incentives.
+
+### More Books by Subject
+
+The full library includes books on banking fundamentals, bank management, financial institutions and risk, ALM, financial markets, monetary economics, central banking, Islamic finance, FinTech, payments, AI, blockchain and tokenization. The website edition provides the expanded catalogue, cover images, reading levels and access notes.
+
+**Access and copyright:** Direct PDF links are provided only for public-domain or legitimate open-access editions. Copyrighted books link to their publishers or bibliographic records. A book cover identifies an edition and may differ from the edition available in a reader’s country.
+
+
 This section is a curated starting bibliography. Book editions, publication years, and availability may differ by region.
 
 ### Banking Fundamentals
