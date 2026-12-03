@@ -35,7 +35,7 @@ jobs:
       - name: Open or update an issue for confirmed broken links
         if: steps.links.outcome == 'failure'
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/create-link-health-issue.mjs
 
       - name: Fail when confirmed broken links exist
