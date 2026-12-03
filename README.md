@@ -120,46 +120,21 @@ The project provides English, Persian, Arabic, Simplified Chinese, Spanish, Hind
 
 ---
 
-## About
+## Project documentation
 
-Awesome Banking is an open-source, multilingual knowledge hub dedicated to the global banking and financial services ecosystem.
+The repository includes implementation standards, editorial policy and research references:
 
-It brings together carefully selected resources from central banks, commercial banks, regulators, international financial institutions, universities, research organizations, technology providers, open-source communities, and financial innovators.
-
-The project covers the entire banking landscape, from monetary economics and traditional banking operations to artificial intelligence, digital assets, tokenization, and next-generation financial infrastructure.
-
-### Who is this for?
-
-- Banking and finance students.
-- Bank executives, managers, and professionals.
-- Financial analysts and economists.
-- Risk management and compliance specialists.
-- FinTech founders and entrepreneurs.
-- Banking technology professionals and software developers.
-- Researchers, academics, and policymakers.
-- Anyone interested in understanding the financial system.
-
-### Our mission
-
-To make high-quality banking knowledge discoverable, structured, accessible, and useful across disciplines and countries.
-
-We aim to connect banking theory, financial institutions, regulation, technology, research, and practical implementation in one continuously improving resource.
-
-### Research, data and technical reference guides
-
-- [International benchmark and project positioning](docs/INTERNATIONAL_BENCHMARK.md)
-- [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
-- [Open-source banking and financial infrastructure map](docs/OPEN_SOURCE_BANKING_STACK.md)
+- [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
 - [Content model](docs/CONTENT_MODEL.md)
 - [Taxonomy and classification standard](docs/TAXONOMY.md)
-- [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
-- [Search visibility and project discovery](docs/SEO_AND_DISCOVERY.md)
-- [International reference benchmark](docs/REFERENCE_BENCHMARK.md)
-- [Banking localization glossary](docs/LOCALIZATION_GLOSSARY.md)
 - [Editorial content operations](docs/CONTENT_OPERATIONS.md)
-
-
----
+- [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
+- [Open-source banking and financial infrastructure](docs/OPEN_SOURCE_BANKING_STACK.md)
+- [Accessibility requirements](docs/ACCESSIBILITY.md)
+- [Deployment and release operations](docs/DEPLOYMENT.md)
+- [Localization glossary](docs/LOCALIZATION_GLOSSARY.md)
+- [SEO and discovery](docs/SEO_AND_DISCOVERY.md)
+- [Architecture decision records](docs/adr/)
 
 # CONTENTS
 
