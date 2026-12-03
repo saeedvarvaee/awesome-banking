@@ -23,21 +23,22 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - name: Install dependencies
-        run: npm install --no-audit --no-fund
+          cache: npm
+
+      - name: Install exact dependencies
+        run: npm ci --no-audit --no-fund
+
       - name: Run Astro type checks
         run: npm run check
+
       - name: Build static site
         run: npm run build
-      - name: Verify localized output
-        run: |
-          test -f dist/index.html
-          test -f dist/en/index.html
-          test -f dist/fa/index.html
-          test -f dist/ar/index.html
-          test -f dist/zh-cn/index.html
+
+      - name: Validate routes, metadata, and internal links
+        run: npm run test:site
