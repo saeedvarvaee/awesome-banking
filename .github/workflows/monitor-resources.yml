@@ -32,6 +32,15 @@ jobs:
         continue-on-error: true
         run: node scripts/check-resource-links.mjs
 
+      - name: Upload timestamped resource health report
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: resource-link-health
+          path: reports/resource-link-health.json
+          if-no-files-found: error
+          retention-days: 90
+
       - name: Open or update an issue for confirmed broken links
         if: steps.links.outcome == 'failure'
         env:
