@@ -120,7 +120,6 @@ The primary actors and external systems are:
 - **GitHub:** source control, pull requests, issue tracking, and repository automation.
 - **Build system:** validates content and produces the static site.
 - **GitHub Pages:** serves the published static output.
-- **Pagefind:** creates a static search index from generated pages.
 - **External publishers:** central banks, regulators, international organizations, universities, standards bodies, research publishers, financial institutions, and other resource owners.
 
 The project does not control external publishers or guarantee the availability, accuracy, licensing, or permanence of their material. It records useful provenance and makes reasonable checks, while keeping responsibility boundaries explicit.
@@ -129,12 +128,12 @@ The project does not control external publishers or guarantee the availability, 
 
 The system consists of the following layers:
 
-1. **Editorial source layer:** Markdown or MDX resource documents, structured metadata, taxonomies, and project documentation stored in Git.
+1. **Editorial source layer:** typed TypeScript category and resource registries, localized metadata, practical category guides, and project documentation stored in Git.
 2. **Content validation layer:** schemas, cross-record checks, locale integrity checks, internal-link checks, and editorial rules.
 3. **Presentation layer:** Astro layouts, pages, components, styles, and localized route handling.
-4. **Build layer:** Astro static generation, asset processing, and Pagefind indexing.
+4. **Build layer:** Astro static generation, asset processing, and generated-output validation.
 5. **Delivery layer:** GitHub Actions build and verification jobs, followed by GitHub Pages deployment.
-6. **Reader layer:** browser-delivered static documents, navigation, filters, and search.
+6. **Reader layer:** browser-delivered static documents, navigation, category guides, resource listings and research references.
 
 ### 4.3 Data flow
 
@@ -172,9 +171,8 @@ The initial deployment topology is intentionally simple:
         |
         +--> Content validation
         +--> Type and build checks
-        +--> Tests and accessibility checks
-        +--> Static output
-        +--> Pagefind index
+        +--> Citation metadata validation
+        +--> Static output validation
         |
         v
     GitHub Pages
@@ -456,6 +454,9 @@ Localized pages should use an explicit language prefix:
 - /fa/ for Persian
 - /ar/ for Arabic
 - /zh-cn/ for Simplified Chinese
+- /es/ for Spanish
+- /hi/ for Hindi
+- /fr/ for French
 
 The root route should provide a deliberate language-selection or default-language experience. Do not rely solely on browser-language detection or a JavaScript redirect. A reader must be able to reach a language edition predictably.
 
@@ -463,7 +464,7 @@ Route generation must respect Astro's configured base path. A project hosted at 
 
 ### 8.3 Translation model
 
-English is the reference language for editorial consistency. This does not mean every resource must have all four translations before it can be published.
+English is the reference language for editorial consistency. This does not mean every resource must have all seven localized representations before it can be published.
 
 The project MUST:
 
@@ -512,7 +513,7 @@ Hard failure should be reserved for structural errors. A documented policy may a
 
 ### 8.6 Search and locale boundaries
 
-Pagefind indexes must be generated from the built site and must expose the correct locale-specific documents. Search results must identify the language of the result and must not present one locale as another.
+A future search index must be generated from the built site and expose the correct locale-specific documents. Search results must identify the language of the result and must not present one locale as another.
 
 Search can offer a language filter or separate locale-aware interfaces. Cross-language search should not be claimed unless a tested implementation actually supports it.
 
@@ -636,11 +637,11 @@ Use images only when they add editorial or explanatory value. Decorative assets 
 - Record licensing and attribution where required.
 - Do not imply endorsement by an institution because its logo appears in a directory.
 
-## 11. Search architecture
+## 11. Future search architecture (not currently shipped)
 
 ### 11.1 Static search model
 
-Pagefind is the baseline search engine. It indexes the generated HTML after the site build. Search therefore does not require a separate database or continuously running service.
+A dedicated search engine is not currently included in the production dependency manifest. If full-text search becomes a demonstrated reader need, Pagefind is one candidate because it can index generated HTML without a separate database or continuously running service. It must not be described as shipped until it is integrated and tested.
 
 Search is a discovery feature, not a guarantee of exhaustive semantic retrieval. The interface should describe its scope honestly.
 
@@ -654,7 +655,7 @@ The index should include public, published pages and resource records. It should
 - Administrative or private documentation.
 - Pages intentionally excluded from discovery.
 
-Use Pagefind indexing attributes and build configuration deliberately. Do not rely on CSS visibility alone to hide private or irrelevant material from an index.
+If Pagefind is adopted, use its indexing attributes and build configuration deliberately. Do not rely on CSS visibility alone to hide private or irrelevant material from an index.
 
 ### 11.3 Search behavior
 
@@ -681,7 +682,7 @@ If search initialization fails, the page must display a comprehensible error sta
 
 CI should verify that:
 
-- A Pagefind index is produced.
+- A Pagefind index is produced, if Pagefind has been adopted.
 - Published content is searchable.
 - Draft and private content are absent.
 - Localized pages are indexed with the expected language context.
@@ -897,6 +898,8 @@ The exact workflow split may change, but validation and deployment permissions m
 
 ### 16.2 Pull-request checks
 
+The following is the target quality-gate set, not a claim that every item is already configured. The implemented CI baseline is stated at the end of this section.
+
 A pull request should run the relevant checks:
 
 - Lockfile-based dependency installation.
@@ -946,7 +949,7 @@ Do not rely on globally installed packages or undocumented local machine configu
 
 The public site currently targets the repository path under GitHub Pages. Astro's site and base configuration must account for that path.
 
-The build configuration must not assume that the site is hosted at the origin root. Internal links, static assets, sitemap entries, canonical URLs, Pagefind configuration, and browser tests must be validated against the actual deployment base.
+The build configuration must not assume that the site is hosted at the origin root. Internal links, static assets, sitemap entries, canonical URLs, search configuration, and browser tests must be validated against the actual deployment base.
 
 If a custom domain is introduced later, the site origin and base-path configuration must be changed deliberately and tested in a production-like build. Do not scatter the repository name or domain across source files.
 
@@ -1307,7 +1310,7 @@ Implementation should proceed in vertical slices so that each stage results in a
 - Add useful filters supported by reliable metadata.
 - Verify locale-aware indexing and base-path handling.
 
-**Exit criteria:** published records can be found through search and search failure does not block ordinary browsing.
+**Exit criteria:** once this phase is implemented, published records can be found through search and search failure does not block ordinary browsing. This capability is not part of the current production baseline.
 
 ### Phase 6 — Release hardening
 
