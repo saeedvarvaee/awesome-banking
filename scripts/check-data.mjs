@@ -27,10 +27,12 @@ for (const match of localizedArrays) {
 }
 const guideIds = [...guideSource.matchAll(/^  '([^']+)': \{/gm)].map((match) => match[1]);
 if (guideIds.length !== categoryIds.length || categoryIds.some((id) => !guideIds.includes(id))) failures.push('Practical field-guide coverage must match all 35 categories.');
-const localizedResourceBlocks = [...resourceLocaleSource.matchAll(/^  '([^']+)': \{([\s\S]*?)\n  \},/gm)];
+const localizedResourceBlocks = [...resourceLocaleSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{([\s\S]*?)\n  \},/gm)];
 if (localizedResourceBlocks.length < 20) failures.push('Expected localized summaries for at least 20 priority resources.');
 for (const match of localizedResourceBlocks) for (const locale of ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
-  if (!new RegExp('^    ' + locale.replace('-', '\\-') + ':', 'm').test(match[2])) failures.push('Missing ' + locale + ' resource summary for ' + match[1] + '.');
+  const id = match[1] ?? match[2];
+  const block = match[3];
+  if (!new RegExp('^    (?:\\'' + locale + '\\'|' + locale.replace('-', '\\-') + '):', 'm').test(block)) failures.push('Missing ' + locale + ' resource summary for ' + id + '.');
 }
 if (resources.length < 60) failures.push('Expected at least 60 structured resources; found ' + resources.length + '.');
 const unique = (values, label) => {
