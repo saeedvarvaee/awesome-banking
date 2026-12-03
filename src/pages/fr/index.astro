@@ -1,0 +1,28 @@
+---
+import LocaleHome from '../../components/LocaleHome.astro';
+---
+<LocaleHome lang="fr" dir="ltr" locale="fr"
+  title="Centre mondial de connaissance et de technologie bancaires"
+  description="Une référence indépendante et sélectionnée sur les banques, les systèmes financiers, la réglementation, les risques et les technologies financières."
+  eyebrow="CONNAISSANCES BANCAIRES MONDIALES"
+  intro="Explorez les institutions, les marchés, les règles et les technologies qui façonnent la finance. Une référence structurée qui relie les différentes composantes de l'écosystème bancaire."
+  homeLabel="Accueil" aboutLabel="À propos" languageLabel="Langue" skipLabel="Aller au contenu"
+  aboutTitle="Une approche plus claire des connaissances financières"
+  aboutText="Awesome Banking est un projet de connaissance indépendant et multilingue. Il rassemble des institutions de référence, des travaux de recherche, des normes, des données et des ressources pédagogiques pratiques sur les banques et le système financier. Chaque ressource est présentée avec son contexte afin d'en évaluer l'origine, la portée et l'utilité."
+  statusLabel="Projet de connaissance ouverte · Sélection continue"
+  projectKicker="01 / PROJET" scopeKicker="05 / PÉRIMÈTRE" scopeTitle="Une vision interconnectée du système financier"
+  scopeItems={[
+    { index: '01', title: 'Banques et institutions', description: 'Banques centrales et commerciales, supervision, institutions financières et infrastructures.' },
+    { index: '02', title: 'Marchés et activités financières', description: 'Marchés monétaires et de capitaux, trésorerie, financement du commerce et services d’investissement.' },
+    { index: '03', title: 'Risque, réglementation et confiance', description: 'Normes prudentielles, gouvernance, conformité, criminalité financière et résilience opérationnelle.' },
+    { index: '04', title: 'Technologie et transformation', description: 'Paiements, banque numérique, intelligence artificielle, données, blockchain et actifs tokenisés.' },
+  ]}
+  exploreLabel="Explorer le centre de connaissance" libraryLabel="Ouvrir la bibliothèque de ressources"
+  featuredLabel="Panorama de la banque moderne" allFieldsLabel="Explorer les 35 domaines"
+  resourceLabel="Ressources sélectionnées" pathwaysLabel="Commencer par un parcours d’apprentissage"
+  pathways={[
+    { title: 'Fondamentaux bancaires', description: 'Comprendre le fonctionnement des banques, leurs revenus, leurs bilans et leur rôle économique.', categoryIds: ['banking-fundamentals','commercial-retail-banking','banking-accounting','central-banking'] },
+    { title: 'Risque, réglementation et stabilité', description: 'Relier les exigences de capital, la liquidité, la qualité du crédit, la supervision et la résilience.', categoryIds: ['risk-management','regulation-supervision','treasury-alm','cyber-resilience'] },
+    { title: 'L’avenir de la banque', description: 'Explorer les effets des données, de l’IA, des canaux numériques, des paiements et de la tokenisation.', categoryIds: ['digital-banking','payments-infrastructure','ai-banking','blockchain-tokenization'] },
+  ]}
+/>
