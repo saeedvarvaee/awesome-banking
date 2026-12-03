@@ -14,7 +14,8 @@
     "check": "astro check",
     "test:site": "node scripts/check-site.mjs",
     "test:data": "node scripts/check-data.mjs",
-    "check:resource-links": "node scripts/check-resource-links.mjs"
+    "check:resource-links": "node scripts/check-resource-links.mjs",
+    "test:readme-i18n": "node scripts/check-readme-locales.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
