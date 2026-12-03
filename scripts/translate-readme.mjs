@@ -23,7 +23,7 @@ function esc(s){ return s.replace(/[.*+?^$()|[\]\\]/g,"\\$&"); }
 function protect(line){
   const tokens=[];
   const keep=(v)=>{const marker="ZXQPH"+String(tokens.length).padStart(4,"0")+"XQZ";tokens.push([marker,v]);return marker;};
-  if(line.includes("README.fa.md")&&line.includes("README.ar.md")&&line.includes("README.zh-CN.md")) return {text:line,tokens,skip:true};
+  if(line.includes("README.fa.md")&&line.includes("README.ar.md")&&line.includes("README.zh-CN.md")) return {text:line,tokens,skip:"selector"};
   const code=new RegExp(BT+"{1,3}[^"+BT+"]*"+BT+"{1,3}","g");
   const patterns=[
     /!\[[^\]]*\]\([^)]*\)/g,code,/\]\([^)]*\)/g,/<https?:\/\/[^>]+>/g,
@@ -71,7 +71,7 @@ for(const [locale,file,selector,notice] of locales){
   async function flush(){if(!batch.length)return;const out=await translateBatch(batch.map(x=>x.text),locale);batch.forEach((x,j)=>translated.set(x.i,out[j]));batch=[];size=0;}
   for(const item of pending){if(batch.length>=100||size+item.text.length>4500)await flush();batch.push(item);size+=item.text.length;}
   await flush();
-  let out=lines.map((line,i)=>{const p=protectedLines[i];if(p.skip)return selector;return restore(translated.has(i)?translated.get(i):p.text,p.tokens);});
+  let out=lines.map((line,i)=>{const p=protectedLines[i];if(p.skip==="selector")return selector;if(p.skip==="literal")return line;return restore(translated.has(i)?translated.get(i):p.text,p.tokens);});
   const map=anchorMap(lines,out);
   out=out.map(line=>line.replace(/\]\(#([^)]+)\)/g,(whole,id)=>map.has(id)?"](#"+map.get(id)+")":whole));
   out=out.map(line=>line.replaceAll("https://saeedvarvaee.github.io/awesome-banking/en/","https://saeedvarvaee.github.io/awesome-banking/"+locale.toLowerCase()+"/"));
