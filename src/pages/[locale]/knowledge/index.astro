@@ -9,7 +9,7 @@ export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
 }
 
-const locale = Astro.params.locale ?? 'en';
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
 const copy = {
   en: { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving. Each resource links to its original publisher.' },
