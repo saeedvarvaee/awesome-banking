@@ -25,7 +25,7 @@ for (const match of localizedArrays) {
   const count = [...match[2].matchAll(/'[^'\n]*'/g)].length;
   if (count !== categoryIds.length) failures.push('Localized ' + match[1] + ' array has ' + count + ' entries; expected ' + categoryIds.length + '.');
 }
-const guideIds = [...guideSource.matchAll(/^  '([^']+)': \{/gm)].map((match) => match[1]);
+const guideIds = [...guideSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{/gm)].map((match) => match[1] ?? match[2]);
 if (guideIds.length !== categoryIds.length || categoryIds.some((id) => !guideIds.includes(id))) failures.push('Practical field-guide coverage must match all 35 categories.');
 const localizedResourceBlocks = [...resourceLocaleSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{([\s\S]*?)\n  \},/gm)];
 if (localizedResourceBlocks.length < 20) failures.push('Expected localized summaries for at least 20 priority resources.');
