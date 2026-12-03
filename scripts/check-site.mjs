@@ -18,6 +18,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/index.html'),
   ...locales.map((locale) => locale + '/knowledge/index.html'),
   ...locales.map((locale) => locale + '/resources/index.html'),
+  ...locales.map((locale) => locale + '/research/index.html'),
 ];
 const categoryIds = [
   'banking-fundamentals','central-banking','commercial-retail-banking','corporate-investment-banking','islamic-banking',
