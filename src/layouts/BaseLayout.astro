@@ -12,6 +12,29 @@ interface Props {
 
 const { lang, dir = 'ltr', title, description, skipLabel = 'Skip to content' } = Astro.props;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site).toString();
+const websiteId = (siteUrl.endsWith('/') ? siteUrl.slice(0, -1) : siteUrl) + '#website';
+const structuredData = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': websiteId,
+      name: 'Awesome Banking',
+      url: siteUrl,
+      description: 'A multilingual, curated knowledge hub for global banking, financial systems, regulation, risk, financial technology, research, data and open-source banking software.',
+      inLanguage: lang,
+    },
+    {
+      '@type': 'WebPage',
+      name: title,
+      description,
+      url: canonicalUrl.toString(),
+      inLanguage: lang,
+      isPartOf: { '@id': websiteId },
+    },
+  ],
+});
 const currentLocale = lang.toLowerCase() === 'zh-cn' ? 'zh-cn' : lang.toLowerCase();
 const localePrefix = import.meta.env.BASE_URL + currentLocale + '/';
 const routeSuffix = Astro.url.pathname.startsWith(localePrefix) ? Astro.url.pathname.slice(localePrefix.length) : '';
@@ -26,16 +49,24 @@ const alternateLocales = locales.map((locale) => ({
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="theme-color" content="#0B1220" />
     <meta name="generator" content={Astro.generator} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Awesome Banking" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={lang} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
     {alternateLocales.map((locale) => <link rel="alternate" hreflang={locale.lang} href={locale.href} />)}
     <link rel="alternate" hreflang="x-default" href={alternateLocales[0].href} />
     <link rel="icon" type="image/svg+xml" href={import.meta.env.BASE_URL + 'favicon.svg'} />
     <title>{title}</title>
+    <script type="application/ld+json" set:html={structuredData} />
   </head>
   <body>
     <a class="skip-link" href="#main-content">{skipLabel}</a>
