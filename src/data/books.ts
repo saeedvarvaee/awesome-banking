@@ -63,8 +63,8 @@ export const bankingBooks: BankingBook[] = [
     sourceUrl: 'https://groveatlantic.com/book/the-house-of-morgan/', sourceLabel: 'Publisher’s official book page'
   },
   {
-    id: 'the-warburgs', title: 'The Warburgs', subtitle: 'The Twentieth-Century Banking Dynasty', author: 'Ron Chernow', year: 1993, publisher: 'Vintage', isbn: '978067974 leg',
-    cover: 'https://covers.openlibrary.org/b/isbn/978067974 leg-M.jpg',
+    id: 'the-warburgs', title: 'The Warburgs', subtitle: 'The Twentieth-Century Banking Dynasty', author: 'Ron Chernow', year: 1993, publisher: 'Vintage', isbn: '9780525431831',
+    cover: 'https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg',
     description: 'A family history spanning German and American finance, merchant banking, central banking, philanthropy and the political shocks of twentieth-century Europe.',
     descriptionFa: 'تاریخ یک خاندان بانکدار آلمانی-آمریکایی و پیوندهای آن با بانکداری تجاری، بانکداری مرکزی، امور خیریه و دگرگونی‌های سیاسی اروپا در قرن بیستم.',
     themes: ['Warburg family', 'Merchant banking', 'Central banking', 'European finance'], readingLevel: 'advanced', format: 'biography',
@@ -87,8 +87,8 @@ export const bankingBooks: BankingBook[] = [
     sourceUrl: 'https://www.penguinrandomhouse.com/', sourceLabel: 'Publisher catalogue'
   },
   {
-    id: 'the-cash-nexus', title: 'The Cash Nexus', subtitle: 'Money and Power in the Modern World, 1700–2000', author: 'Niall Ferguson', year: 2001, publisher: 'Penguin', isbn: '9780465029',
-    cover: 'https://covers.openlibrary.org/b/isbn/9780465029-M.jpg',
+    id: 'the-cash-nexus', title: 'The Cash Nexus', subtitle: 'Money and Power in the Modern World, 1700–2000', author: 'Niall Ferguson', year: 2001, publisher: 'Penguin', isbn: '9780465023264',
+    cover: 'https://covers.openlibrary.org/b/isbn/9780465023264-M.jpg',
     description: 'An argument-driven history of the relationship between state power, taxation, public debt, war and the development of financial institutions.',
     descriptionFa: 'تحلیلی تاریخی از رابطه قدرت دولت، مالیات، بدهی عمومی، جنگ و تحول نهادهای مالی.',
     themes: ['Public finance', 'Sovereign debt', 'Political economy', 'Financial history'], readingLevel: 'advanced', format: 'history',
@@ -143,8 +143,8 @@ export const bankingBooks: BankingBook[] = [
     sourceUrl: 'https://books.google.com/books?q=The+Partnership+Charles+D+Ellis', sourceLabel: 'Bibliographic record and editions'
   },
   {
-    id: 'the-custodian-of-trust', title: 'The Custodian of Trust', subtitle: 'A Banker’s Memoir', author: 'Rajnish Kumar', year: 2021, publisher: 'Penguin Random House India', isbn: '978067009',
-    cover: 'https://covers.openlibrary.org/b/isbn/978067009-M.jpg',
+    id: 'the-custodian-of-trust', title: 'The Custodian of Trust', subtitle: 'A Banker’s Memoir', author: 'Rajnish Kumar', year: 2021, publisher: 'Penguin Random House India', isbn: '9780670095773',
+    cover: 'https://covers.openlibrary.org/b/isbn/9780670095773-M.jpg',
     description: 'Memoir of the former State Bank of India chairman, covering public-sector banking, non-performing assets, governance, resolution work and leadership under pressure.',
     descriptionFa: 'خاطرات رئیس پیشین بانک دولتی هند درباره بانکداری دولتی، مطالبات غیرجاری، حاکمیت، حل‌وفصل بحران و رهبری در شرایط فشار.',
     themes: ['Bank CEO memoir', 'SBI', 'NPL resolution', 'Bank leadership'], readingLevel: 'intermediate', format: 'memoir',
@@ -201,10 +201,11 @@ export const bankingBooks: BankingBook[] = [
   },
   {
     id: 'highways-of-commerce', title: 'Highways of Commerce', subtitle: 'Central Banking and the U.S. Payments System', author: 'Federal Reserve Bank of Kansas City', year: 2020, publisher: 'Federal Reserve Bank of Kansas City', isbn: '',
-    cover: 'https://www.kansascityfed.org/wp-content/uploads/2020/12/highways-of-commerce-cover.jpg',
+    cover: 'https://covers.openlibrary.org/b/title/Highways%20of%20Commerce-M.jpg',
     description: 'An illustrated institutional history of the US payments system and the Federal Reserve’s role as overseer and participant in payment infrastructure.',
     descriptionFa: 'تاریخی مصور از نظام پرداخت آمریکا و نقش فدرال رزرو به‌عنوان ناظر و بازیگر زیرساخت پرداخت.',
     themes: ['Payments', 'Central banking', 'Financial infrastructure', 'Open access'], readingLevel: 'introductory', format: 'history',
-    sourceUrl: 'https://www.kansascityfed.org/about-us/highways-commerce-central-banking-and-us-payments-system/', sourceLabel: 'Federal Reserve Bank of Kansas City · Free publication'
+    sourceUrl: 'https://www.kansascityfed.org/about-us/highways-commerce-central-banking-and-us-payments-system/', sourceLabel: 'Federal Reserve Bank of Kansas City · Free publication',
+    pdfUrl: 'https://www.kansascityfed.org/AboutUs/documents/5647/highwaysofcommerce.pdf', pdfLabel: 'Official free PDF'
   }
 ];
