@@ -30,11 +30,11 @@ async function exists(filePath) {
   try { await access(filePath, constants.F_OK); return true; } catch { return false; }
 }
 function attribute(html, name) {
-  const match = html.match(new RegExp('\\b' + name + '=["\\']([^"\\']*)["\\']', 'i'));
+  const match = html.match(new RegExp("\\b" + name + "=[\"\']([^\"\']*)[\"\']", "i"));
   return match?.[1] ?? null;
 }
 function allAttributes(html, name) {
-  const expression = new RegExp('\\b' + name + '=["\\']([^"\\']*)["\\']', 'gi');
+  const expression = new RegExp("\\b" + name + "=[\"\']([^\"\']*)[\"\']", "gi");
   return [...html.matchAll(expression)].map((match) => match[1]);
 }
 async function resolveLocalTarget(rawValue, sourceFile) {
