@@ -21,13 +21,19 @@ async function get(endpoint) {
   if (!response.ok) throw new Error(endpoint + ' returned HTTP ' + response.status + ': ' + await response.text());
   return response.json();
 }
-const [repoInfo, commits, releases, issues, pulls, runs] = await Promise.all([
+async function optionalGet(endpoint) {
+  try { return await get(endpoint); }
+  catch (error) { return { unavailable: String(error?.message ?? error) }; }
+}
+const [repoInfo, commits, releases, issues, pulls, runs, trafficViews, trafficClones] = await Promise.all([
   get(''),
   get('/commits?per_page=1'),
   get('/releases?per_page=1'),
   get('/issues?state=open&per_page=100'),
   get('/pulls?state=open&per_page=100'),
   get('/actions/runs?per_page=10'),
+  optionalGet('/traffic/views'),
+  optionalGet('/traffic/clones'),
 ]);
 const latestCommit = commits[0] ? {
   sha: commits[0].sha,
@@ -69,6 +75,13 @@ const report = {
   stars: repoInfo.stargazers_count,
   forks: repoInfo.forks_count,
   watchers: repoInfo.subscribers_count,
+  traffic14d: {
+    views: trafficViews.count ?? null,
+    uniqueVisitors: trafficViews.uniques ?? null,
+    clones: trafficClones.count ?? null,
+    uniqueCloners: trafficClones.uniques ?? null,
+    unavailableReason: trafficViews.unavailable ?? trafficClones.unavailable ?? null,
+  },
   openIssues: openIssues.length,
   openPullRequests: pulls.length,
   recentWorkflowRuns: recentRuns,
@@ -87,6 +100,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Latest commit: ' + (latestCommit ? latestCommit.message + ' — ' + latestCommit.committedAt : 'not available'),
     '- Latest release: ' + (latestRelease ? latestRelease.tag + ' — ' + latestRelease.publishedAt : 'no published release'),
     '- Stars / forks / watchers: ' + repoInfo.stargazers_count + ' / ' + repoInfo.forks_count + ' / ' + repoInfo.subscribers_count,
+    '- GitHub traffic, trailing 14 days (views / unique visitors / clones / unique cloners): ' + [trafficViews.count ?? 'unavailable', trafficViews.uniques ?? 'unavailable', trafficClones.count ?? 'unavailable', trafficClones.uniques ?? 'unavailable'].join(' / '),
     '- Open issues / pull requests: ' + openIssues.length + ' / ' + pulls.length,
     '- Recent workflow runs: ' + recentRuns.length,
     '',
