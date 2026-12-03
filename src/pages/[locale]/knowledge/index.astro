@@ -8,13 +8,16 @@ export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
 }
 
-const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn';
+const locale = Astro.params.locale ?? 'en';
 const rtl = locale === 'fa' || locale === 'ar';
 const copy = {
   en: { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving. Each resource links to its original publisher.' },
   fa: { title: 'مرکز دانش بانکداری', kicker: 'نمایه دانش بانکداری', intro: 'در ۳۵ حوزه مرتبط با بانکداری، زیرساخت مالی، مقررات، ریسک، پژوهش و فناوری جست‌وجو کنید.', search: 'جست‌وجوی حوزه‌ها و موضوعات', all: 'همه حوزه‌ها', resources: 'منابع گزینش‌شده', categories: 'حوزه‌های دانش', view: 'مشاهده حوزه', home: 'خانه', about: 'درباره پروژه', language: 'زبان', sourceNote: 'این فهرست به‌صورت تحریریه‌ای گزینش و به‌تدریج تکمیل می‌شود. هر منبع به ناشر اصلی پیوند دارد.' },
   ar: { title: 'مركز المعرفة المصرفية', kicker: 'فهرس المعرفة المصرفية', intro: 'استكشف ٣٥ مجالاً مترابطاً في المصارف والبنية المالية والتنظيم والمخاطر والبحث والتكنولوجيا.', search: 'ابحث في المجالات والموضوعات', all: 'كل المجالات', resources: 'مصادر منتقاة', categories: 'مجالات المعرفة', view: 'استكشف المجال', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', sourceNote: 'هذا الفهرس منسق تحريرياً ويتوسع باستمرار. يرتبط كل مصدر بالناشر الأصلي.' },
   'zh-cn': { title: '银行业知识中心', kicker: '银行业知识索引', intro: '探索涵盖银行、金融基础设施、监管、风险、研究与科技的 35 个关联领域。', search: '搜索领域与主题', all: '全部领域', resources: '精选资源', categories: '知识领域', view: '浏览领域', home: '首页', about: '关于项目', language: '语言', sourceNote: '目录经过编辑筛选并持续完善。每项资源均链接至原始发布机构。' },
+  es: { title: 'Centro de conocimiento bancario', kicker: 'ÍNDICE DE CONOCIMIENTO BANCARIO', intro: 'Explore 35 áreas conectadas de banca, infraestructura financiera, regulación, riesgos, investigación y tecnología.', search: 'Buscar áreas y temas', all: 'Todas las áreas', resources: 'Recursos seleccionados', categories: 'Áreas de conocimiento', view: 'Explorar área', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma', sourceNote: 'El catálogo se selecciona editorialmente y evoluciona. Cada recurso enlaza con su editor original.' },
+  hi: { title: 'बैंकिंग ज्ञान केंद्र', kicker: 'बैंकिंग ज्ञान सूची', intro: 'बैंकिंग, वित्तीय अवसंरचना, विनियमन, जोखिम, शोध और प्रौद्योगिकी के 35 परस्पर जुड़े क्षेत्रों को देखें।', search: 'क्षेत्र और विषय खोजें', all: 'सभी क्षेत्र', resources: 'चयनित संसाधन', categories: 'ज्ञान के क्षेत्र', view: 'क्षेत्र देखें', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', sourceNote: 'यह सूची संपादकीय चयन के आधार पर लगातार विकसित होती है। हर संसाधन अपने मूल प्रकाशक से जुड़ा है।' },
+  fr: { title: 'Centre de connaissances bancaires', kicker: 'INDEX DES CONNAISSANCES BANCAIRES', intro: 'Explorez 35 domaines liés aux banques, aux infrastructures financières, à la réglementation, aux risques, à la recherche et aux technologies.', search: 'Rechercher des domaines et des sujets', all: 'Tous les domaines', resources: 'Ressources sélectionnées', categories: 'Domaines de connaissance', view: 'Explorer le domaine', home: 'Accueil', about: 'À propos', language: 'Langue', sourceNote: 'Le catalogue est sélectionné et enrichi en continu. Chaque ressource renvoie à son éditeur d’origine.' },
 }[locale] ?? { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving.' };
 const base = import.meta.env.BASE_URL;
 ---
@@ -29,7 +32,7 @@ const base = import.meta.env.BASE_URL;
         <div class="knowledge-stats">
           <div><strong>35</strong><span>{copy.categories}</span></div>
           <div><strong>{resources.length}</strong><span>{copy.resources}</span></div>
-          <div><strong>4</strong><span>Languages</span></div>
+          <div><strong>{locales.length}</strong><span>{locale === 'es' ? 'Idiomas' : locale === 'hi' ? 'भाषाएँ' : locale === 'fr' ? 'Langues' : 'Languages'}</span></div>
         </div>
       </div>
     </section>
@@ -49,7 +52,7 @@ const base = import.meta.env.BASE_URL;
           </a>
         ))}
       </div>
-      <p class="knowledge-empty" id="search-empty" hidden>No matching fields. Try a broader term.</p>
+      <p class="knowledge-empty" id="search-empty" hidden>{locale === 'es' ? 'No hay áreas coincidentes. Pruebe otro término.' : locale === 'hi' ? 'कोई मेल खाता क्षेत्र नहीं मिला। कोई व्यापक शब्द आज़माएँ।' : locale === 'fr' ? 'Aucun domaine correspondant. Essayez un terme plus général.' : 'No matching fields. Try a broader term.'}</p>
     </section>
     <section class="resource-overview">
       <div><p class="section-kicker">02 / RESOURCE LIBRARY</p><h2>{copy.resources}</h2><p>{copy.sourceNote}</p></div>
