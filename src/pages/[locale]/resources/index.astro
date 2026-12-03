@@ -4,7 +4,7 @@ import SiteHeader from '../../../components/SiteHeader.astro';
 import { resources, resourceTypes } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
 export function getStaticPaths() { return locales.map((locale) => ({ params: { locale: locale.code } })); }
-const { locale = 'en' } = Astro.params;
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn';
 const rtl = locale === 'fa' || locale === 'ar';
 const typeParam = Astro.url.searchParams.get('type') ?? '';
 const typeLabels = Object.fromEntries(resourceTypes.map((type) => [type.id, type.label]));
