@@ -89,6 +89,20 @@ const featuredCategories = featuredIds.map((id) => categories.find((category) =>
       <div class="section-main"><p class="section-overline">CONNECTED DISCIPLINES</p><h2>{scopeTitle}</h2><div class="scope-grid-v2">{scopeItems.map((item) => <article class="scope-item-v2"><span>{item.index}</span><div><h3>{item.title}</h3><p>{item.description}</p></div></article>)}</div></div>
     </section>
 
+    <section class="bookshelf-cta">
+      <div class="bookshelf-copy">
+        <p class="section-overline">05 / BOOKS & FINANCIAL HISTORY</p>
+        <h2>Books, biographies and the history of finance</h2>
+        <p>Explore banking textbooks, central-bank leaders, financial dynasties, political economy, Islamic finance, Jewish economic history, risk, regulation, FinTech and tokenization.</p>
+        <a class="bookshelf-link" href={base + locale + '/books/'}>Explore the banking bookshelf <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="bookshelf-covers" aria-label="Featured banking and financial history books">
+        <img src="https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg" alt="The Ascent of Money book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780802144652-M.jpg" alt="The House of Morgan book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" alt="The House of Rothschild book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" alt="Lords of Finance book cover" loading="lazy" />
+      </div>
+    </section>
     <section class="library-cta">
       <div><p class="section-overline">04 / SOURCE DIRECTORY</p><h2>{libraryLabel}</h2><p>Explore institutions, standards, research, data, tools and learning material with links to their original publishers.</p></div>
       <a class="button-primary" href={base + locale + '/resources/'}>{libraryLabel}<span aria-hidden="true">↗</span></a>
@@ -164,6 +178,7 @@ const featuredCategories = featuredIds.map((id) => categories.find((category) =>
 .library-cta h2{margin-bottom:.6rem}
 .library-cta p:not(.section-overline){max-width:650px;color:#657184;line-height:1.8}
 .library-cta .button-primary{flex-shrink:0}
+.bookshelf-cta{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:3rem;padding:4.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#e9edf2}.bookshelf-copy h2{max-width:650px;margin:.6rem 0 1rem;font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;letter-spacing:-.045em}.bookshelf-copy>p:not(.section-overline){max-width:650px;color:#657184;line-height:1.8}.bookshelf-link{display:inline-flex;gap:1rem;margin-top:1rem;padding:.85rem 1.1rem;background:#d6b36a;color:#101827;text-decoration:none;font-weight:650}.bookshelf-covers{display:flex;align-items:center;justify-content:center;gap:.7rem;min-height:250px;padding:1.5rem;background:linear-gradient(135deg,#101b2c,#263d59)}.bookshelf-covers img{width:22%;max-height:210px;object-fit:contain;box-shadow:0 12px 26px rgba(0,0,0,.25)}
 @media(max-width:850px){.home-section{grid-template-columns:1fr;gap:1.5rem}.section-aside{align-items:center}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pathways-grid{grid-template-columns:1fr}.pathway-card>p{min-height:0}.hero-side-note{display:none}}
 @media(max-width:600px){.hero-v2{min-height:600px;padding-bottom:5rem}.hero-v2 h1{font-size:clamp(3rem,15vw,5rem)}.hero-bottomline{flex-wrap:wrap;justify-content:flex-start;gap:.7rem 1.2rem}.metric-strip{grid-template-columns:repeat(2,1fr);gap:1rem}.metric-strip>div{padding:.2rem .6rem}.metric-strip>div:nth-child(odd){border-inline-start:0;padding-inline-start:0}.metric-strip strong{font-size:1.55rem}.featured-grid,.scope-grid-v2{grid-template-columns:1fr}.featured-card{min-height:230px}.section-heading-row,.library-cta{align-items:flex-start;flex-direction:column}.library-cta .button-primary{width:100%}}
 @media(prefers-reduced-motion:reduce){.button-primary,.button-secondary,.button-outline,.featured-card{transition:none}}
