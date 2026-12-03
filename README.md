@@ -1,48 +1,122 @@
-<!-- The existing favicon remains the project mark; the social preview is rendered from the maintained source script. -->
 <div align="center">
-  <img src="public/favicon.svg" width="72" height="72" alt="Awesome Banking mark" />
-  <h1>Awesome Banking</h1>
-  <p><strong>Open Knowledge for the Global Financial Ecosystem</strong></p>
-  <p><a href="https://saeedvarvaee.github.io/awesome-banking/en/">Visit the Website</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/knowledge/">Explore the Knowledge Hub</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/resources/">Browse the Resource Library</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/research/">Research &amp; Data</a></p>
-</div>
 
-
-<div align="center">
+<img src="public/favicon.svg" width="68" height="68" alt="Awesome Banking project mark" />
 
 # AWESOME BANKING
 
 ### The Global Banking Knowledge & Technology Hub
 
-**A curated, multilingual, open-source map of the global banking ecosystem.**
+**An open, multilingual knowledge infrastructure for understanding, researching and building the global financial system.**
 
-Explore banking resources, central banks, financial regulation, risk management, treasury and ALM, payments, open banking, FinTech, financial data, AI in banking, blockchain, tokenization, research and open-source banking software.
-
-The project connects authoritative institutional sources, datasets, standards, research publications and practical technology references across 35 banking fields and seven languages.
-
-Banking · Finance · Economics · Regulation · Risk · Technology · Research · Innovation
-
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&style=for-the-badge&label=website)](https://saeedvarvaee.github.io/awesome-banking/en/)
+[![Live Website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/en/)
 [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
-[![Maintenance Monitor](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml)
-[![GitHub Stars](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/network/members)
+[![Maintenance](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml)
 [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?style=for-the-badge)](LICENSE)
 [![Last Commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
-[![Issues](https://img.shields.io/github/issues/saeedvarvaee/awesome-banking?style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/issues)
 
-<p align="center"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — a global map of banking knowledge" width="100%" /></p>
+<img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" />
 
-[Explore the Knowledge Hub](#-knowledge-hub)
-· [Institutions](#-global-banking-institutions)
-· [Technology](#-banking-technology--software)
-· [Research](#-research--publications)
-· [Research & Data Desk](https://saeedvarvaee.github.io/awesome-banking/en/research/)
-· [Learning](#-education--learning)
-· [Contribute](#-contributing)
+**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **Open-source** &nbsp;·&nbsp; **Continuously maintained**
 
-**English** · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Books & Reading Lists](#28-books-and-reading-lists)
+
+[English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
+
+---
+
+## Explore the ecosystem
+
+Awesome Banking is a curated map of the institutions, rules, markets, technologies, data and research that shape banking. It is designed to work as both a practical starting point for learners and a structured reference for practitioners, analysts, researchers and builders.
+
+The collection connects authoritative primary sources with carefully selected educational material, open datasets, technical standards and maintained open-source projects. It spans traditional banking foundations through modern financial infrastructure, AI and digital assets.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**LEARN**
+
+Build a structured understanding of banking, financial markets, regulation, risk, treasury, payments and financial technology.
+
+[Explore the knowledge hub →](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/)
+
+</td>
+<td width="50%" valign="top">
+
+**RESEARCH**
+
+Find institutional publications, working papers, financial datasets, indicators and research infrastructure.
+
+[Open research & data →](https://saeedvarvaee.github.io/awesome-banking/en/research/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**BUILD**
+
+Discover core banking platforms, payment infrastructure, APIs, developer tools, AI projects and open financial software.
+
+[Browse the resource library →](https://saeedvarvaee.github.io/awesome-banking/en/resources/)
+
+</td>
+<td width="50%" valign="top">
+
+**EXPLORE**
+
+Study influential financial institutions, banking history, books, professional learning paths and global banking systems.
+
+[Browse books and reading lists →](#28-books-and-reading-lists)
+
+</td>
+</tr>
+</table>
+
+## A map of 35 banking domains
+
+The taxonomy is organized to make a large field navigable. These clusters are an orientation layer, not a replacement for the detailed category index below.
+
+| Banking foundations & institutions | Markets, products & infrastructure |
+|---|---|
+| Banking fundamentals · Central banking · Commercial banking · Corporate and investment banking · Islamic banking · Banking accounting · Banking regulation | Financial markets · Payments · Digital banking · FinTech · Open banking · Core banking systems · Trade finance |
+
+| Risk, data & emerging technology | Knowledge, careers & communities |
+|---|---|
+| Risk management · Treasury and ALM · AI in banking · Banking data and analytics · Blockchain and tokenization · AML and financial crime · Cybersecurity and resilience · Sustainable finance · Financial inclusion | Research and publications · Banking technology · Financial data · Developer APIs · Books · Courses · Podcasts · Associations · Careers · Regional banking · Glossaries · Open-source communities |
+
+## How the knowledge system fits together
+
+<img src="docs/assets/knowledge-architecture.svg" alt="Awesome Banking architecture: authoritative sources feed a curated registry, which is validated and organized into the website, research desk, resource library and multilingual documentation." width="100%" />
+
+The project follows a source-to-discovery workflow: authoritative institutions and publishers are identified, resources are curated with editorial context, structured records are validated, and the resulting knowledge is published through the website and repository. The diagram describes the current editorial model; it does not imply that every external source is continuously synchronized.
+
+## Built for seven reading languages
+
+The project provides English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French entry points. Translation coverage varies by content type: localized navigation and category metadata are available, while some specialist terminology and long-form field guides remain in English. See the [localization glossary](docs/LOCALIZATION_GLOSSARY.md) for terminology conventions.
+
+## Editorial principles
+
+- **Primary sources first.** Prefer central banks, regulators, international institutions, standards bodies, universities, publishers and project maintainers.
+- **Useful context.** Explain what a resource is for, who it serves and where its limitations matter.
+- **No invented authority.** Distinguish official standards from commentary, vendor material and community resources.
+- **Maintainability.** Validate structured records and monitor external links, while treating automated access blocks as inconclusive rather than proof of a broken source.
+- **Respect for rights.** Link to legitimate publisher, institutional, library and open-access copies. A listing does not grant permission to reproduce copyrighted material.
+- **Transparent scope.** Separate shipped functionality from planned work and disclose translation or verification gaps.
+
+## Start here
+
+| If you want to… | Go to |
+|---|---|
+| Understand the structure of banking | [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) |
+| Find institutions and regulators | [Global banking institutions](#33-banking-in-different-regions) |
+| Study banking technology and software | [Banking technology & software](#25-banking-technology-and-software) |
+| Find data and research sources | [Research & data desk](https://saeedvarvaee.github.io/awesome-banking/en/research/) |
+| Discover books and biographies | [Books and reading lists](#28-books-and-reading-lists) |
+| Learn through courses and lectures | [Courses and certifications](#29-online-courses-and-certifications) |
+| Contribute a source or correction | [Contribution guide](CONTRIBUTING.md) |
 
 ---
 
