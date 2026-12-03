@@ -49,7 +49,7 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   try {
     target = new URL(rawValue, siteOrigin);
   } catch {
-    failures.push(`Invalid URL "${rawValue}" found in ${sourceFile}`);
+    failures.push('Invalid URL "' + rawValue + '" found in ' + sourceFile);
     return;
   }
 
@@ -57,20 +57,21 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   checkedLinks += 1;
 
   if (target.pathname !== basePath && !target.pathname.startsWith(basePath + '/')) {
-    failures.push(`Internal URL is missing the GitHub Pages base path: ${rawValue} in ${sourceFile}`);
+    failures.push('Internal URL is missing the GitHub Pages base path: ' + rawValue + ' in ' + sourceFile);
     return;
   }
 
   let relativePath = decodeURIComponent(target.pathname.slice(basePath.length));
   if (!relativePath || relativePath === '/') relativePath = '/';
-  let targetPath = path.join(distRoot, relativePath.replace(/^\\/+/, ''));
+  let targetPath = path.join(distRoot, relativePath.replace(/^\//, ''));
 
   if (target.pathname.endsWith('/') || !path.extname(targetPath)) {
     targetPath = path.join(targetPath, 'index.html');
   }
 
   if (!(await exists(targetPath))) {
-    failures.push(`Broken internal target "${rawValue}" in ${sourceFile} (expected ${path.relative(projectRoot, targetPath)})`);
+    failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile
+      + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
   }
 }
 
@@ -93,41 +94,44 @@ if (!(await exists(distRoot))) {
 for (const page of requiredPages) {
   const filePath = path.join(distRoot, page.file);
   if (!(await exists(filePath))) {
-    failures.push(`Missing localized page: dist/${page.file}`);
+    failures.push('Missing localized page: dist/' + page.file);
     continue;
   }
 
   const html = await readFile(filePath, 'utf8');
   const relativeFile = path.relative(distRoot, filePath);
-  const htmlTag = html.match(/<html\\b[^>]*>/i)?.[0] ?? '';
+  const htmlTag = html.match(/<html\b[^>]*>/i)?.[0] ?? '';
   const lang = attribute(htmlTag, 'lang');
   const dir = attribute(htmlTag, 'dir');
-  const canonical = html.match(/<link\\b(?=[^>]*\\brel=["']canonical["'])[^>]*>/i)?.[0] ?? '';
+  const canonical = html.match(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/i)?.[0] ?? '';
   const canonicalHref = attribute(canonical, 'href');
   const expectedCanonical = new URL(basePath + page.canonical, siteOrigin).href;
 
-  if (lang !== page.lang) failures.push(`Wrong html lang in ${relativeFile}: expected "${page.lang}", received "${lang}"`);
-  if (dir !== page.dir) failures.push(`Wrong html dir in ${relativeFile}: expected "${page.dir}", received "${dir}"`);
-  if (!/<title>\\s*[^<]+\\s*<\\/title>/i.test(html)) failures.push(`Missing or empty title in ${relativeFile}`);
-  if (!/<meta\\b(?=[^>]*\\bname=["']description["'])(?=[^>]*\\bcontent=["'][^"']+["'])[^>]*>/i.test(html)) {
-    failures.push(`Missing or empty meta description in ${relativeFile}`);
+  if (lang !== page.lang) failures.push('Wrong html lang in ' + relativeFile
+    + ': expected "' + page.lang + '", received "' + lang + '"');
+  if (dir !== page.dir) failures.push('Wrong html dir in ' + relativeFile
+    + ': expected "' + page.dir + '", received "' + dir + '"');
+  if (!/<title>\s*[^<]+\s*<\/title>/i.test(html)) failures.push('Missing or empty title in ' + relativeFile);
+  if (!/<meta\b(?=[^>]*\bname=["']description["'])(?=[^>]*\bcontent=["'][^"']+["'])[^>]*>/i.test(html)) {
+    failures.push('Missing or empty meta description in ' + relativeFile);
   }
   if (canonicalHref !== expectedCanonical) {
-    failures.push(`Wrong canonical URL in ${relativeFile}: expected "${expectedCanonical}", received "${canonicalHref}"`);
+    failures.push('Wrong canonical URL in ' + relativeFile + ': expected "' + expectedCanonical
+      + '", received "' + canonicalHref + '"');
   }
 
+  const alternateTags = [...html.matchAll(/<link\b(?=[^>]*\brel=["']alternate["'])[^>]*>/gi)].map((match) => match[0]);
   for (const [hreflang, locale] of locales) {
-    const expectedHref = new URL(`${basePath}/${locale}/`, siteOrigin).href;
-    const alternateTags = [...html.matchAll(/<link\\b(?=[^>]*\\brel=["']alternate["'])[^>]*>/gi)].map((match) => match[0]);
-    const found = alternateTags.some((tag) => attribute(tag, 'hreflang') === hreflang && attribute(tag, 'href') === expectedHref);
-    if (!found) failures.push(`Missing or incorrect hreflang="${hreflang}" in ${relativeFile}`);
+    const expectedHref = new URL(basePath + '/' + locale + '/', siteOrigin).href;
+    const found = alternateTags.some((tag) => attribute(tag, 'hreflang') === hreflang
+      && attribute(tag, 'href') === expectedHref);
+    if (!found) failures.push('Missing or incorrect hreflang="' + hreflang + '" in ' + relativeFile);
   }
 
-  const xDefault = [...html.matchAll(/<link\\b(?=[^>]*\\brel=["']alternate["'])[^>]*>/gi)]
-    .map((match) => match[0])
-    .some((tag) => attribute(tag, 'hreflang') === 'x-default'
-      && attribute(tag, 'href') === new URL(`${basePath}/en/`, siteOrigin).href);
-  if (!xDefault) failures.push(`Missing or incorrect hreflang="x-default" in ${relativeFile}`);
+  const expectedDefault = new URL(basePath + '/en/', siteOrigin).href;
+  const xDefault = alternateTags.some((tag) => attribute(tag, 'hreflang') === 'x-default'
+    && attribute(tag, 'href') === expectedDefault);
+  if (!xDefault) failures.push('Missing or incorrect hreflang="x-default" in ' + relativeFile);
 
   for (const href of allAttributes(html, 'href')) {
     if (!href || href.startsWith('#') || /^(mailto:|tel:|data:|javascript:)/i.test(href)) continue;
@@ -141,13 +145,14 @@ for (const page of requiredPages) {
 
 const builtHtmlFiles = (await walk(distRoot)).filter((file) => file.endsWith('.html'));
 if (builtHtmlFiles.length < requiredPages.length) {
-  failures.push(`Expected at least ${requiredPages.length} HTML pages, found ${builtHtmlFiles.length}`);
+  failures.push('Expected at least ' + requiredPages.length + ' HTML pages, found ' + builtHtmlFiles.length);
 }
 
 if (failures.length) {
-  console.error(`Site output validation failed with ${failures.length} issue(s):`);
-  for (const failure of failures) console.error(`- ${failure}`);
+  console.error('Site output validation failed with ' + failures.length + ' issue(s):');
+  for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
 
-console.log(`Site output validation passed: ${requiredPages.length} required routes, ${builtHtmlFiles.length} HTML documents, and ${checkedLinks} local URL references checked.`);
+console.log('Site output validation passed: ' + requiredPages.length + ' required routes, '
+  + builtHtmlFiles.length + ' HTML documents, and ' + checkedLinks + ' local URL references checked.');
