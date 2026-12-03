@@ -62,7 +62,7 @@ Current localization coverage:
 
 ## Link monitoring
 
-The scheduled workflow checks the external URLs in the resource registry every Monday, on manual dispatch, and after changes to the monitor or resource registry on the default branch. It also records repository activity signals including the latest commit and release, push recency, stars, forks, open issues, open pull requests and the ten most recent workflow runs.
+The scheduled workflow checks the external URLs in the resource registry every Monday, on manual dispatch, and after changes to the monitor or resource registry on the default branch. It also records repository activity signals including the latest commit and release, push recency, stars, forks, GitHub views and clones over the trailing 14 days when API access permits, open issues, open pull requests and the ten most recent workflow runs.
 
 Interpretation:
 - HTTP 2xx/3xx: reachable at the time of check, not editorially verified.
