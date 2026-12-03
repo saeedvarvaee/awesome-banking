@@ -3,7 +3,9 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { categories, resources } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
-import { localizedCategoryTitle } from '../../../data/category-locales';
+import { localizedCategoryTitle, localizedCategoryDescription } from '../../../data/category-locales';
+import { localizedResourceDescription, hasLocalizedResourceDescription } from '../../../data/resource-locales';
+import { categoryGuides } from '../../../data/category-guides';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => categories.map((category) => ({
@@ -16,37 +18,80 @@ const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | '
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
 const related = resources.filter((resource) => resource.categories.includes(category.id));
+const guide = categoryGuides[category.id];
+const relatedCategoryIds = [...new Set(related.flatMap((resource) => resource.categories))]
+  .filter((id) => id !== category.id)
+  .map((id) => ({ id, score: related.filter((resource) => resource.categories.includes(id)).length }))
+  .sort((a, b) => b.score - a.score)
+  .slice(0, 5);
+const relatedCategories = relatedCategoryIds.map(({ id }) => categories.find((item) => item.id === id)).filter((item) => item !== undefined);
+const termNote = { en: '', fa: 'نام برخی اصطلاحات فنی و استانداردهای بین‌المللی برای حفظ دقت به صورت اصلی نگه داشته شده‌اند.', ar: 'أُبقيت بعض المصطلحات الفنية والمعايير الدولية بصيغتها الأصلية حفاظاً على الدقة.', 'zh-cn': '为保证准确性，部分技术术语和国际标准名称保留原文。', es: 'Algunos términos técnicos y nombres de normas internacionales se mantienen en su forma original para preservar la precisión.', hi: 'सटीकता बनाए रखने के लिए कुछ तकनीकी शब्द और अंतरराष्ट्रीय मानकों के नाम मूल रूप में रखे गए हैं।', fr: 'Certains termes techniques et noms de normes internationales sont conservés dans leur forme originale pour préserver la précision.' }[locale] ?? '';
+const guideCopy = {
+  en: { kicker: 'FIELD GUIDE', heading: 'How this field works in practice', focus: 'Operating focus', metrics: 'Metrics to understand', controls: 'Controls and analytical checks', questions: 'Questions for practitioners', related: 'Related knowledge areas', languageNote: '' },
+  fa: { kicker: 'راهنمای تخصصی', heading: 'کاربرد این حوزه در عمل', focus: 'محورهای عملیاتی', metrics: 'شاخص‌های مهم', controls: 'کنترل‌ها و بررسی‌های تحلیلی', questions: 'پرسش‌های کاربردی', related: 'حوزه‌های دانشی مرتبط', languageNote: 'راهنمای تحلیلی تفصیلی این حوزه فعلاً به زبان انگلیسی در دسترس است.' },
+  ar: { kicker: 'دليل المجال', heading: 'تطبيقات المجال في الممارسة', focus: 'محور العمل', metrics: 'المؤشرات المهمة', controls: 'الضوابط والفحوص التحليلية', questions: 'أسئلة للممارسين', related: 'مجالات معرفية ذات صلة', languageNote: 'الدليل التحليلي التفصيلي لهذا المجال متاح حالياً باللغة الإنجليزية.' },
+  'zh-cn': { kicker: '领域指南', heading: '该领域的实际应用', focus: '运营重点', metrics: '关键指标', controls: '控制与分析检查', questions: '从业者需要思考的问题', related: '相关知识领域', languageNote: '该领域的详细分析指南目前提供英文版本。' },
+  es: { kicker: 'GUÍA DEL ÁREA', heading: 'Cómo funciona esta área en la práctica', focus: 'Enfoque operativo', metrics: 'Indicadores clave', controls: 'Controles y comprobaciones analíticas', questions: 'Preguntas para profesionales', related: 'Áreas de conocimiento relacionadas', languageNote: 'La guía analítica detallada de esta área está disponible actualmente en inglés.' },
+  hi: { kicker: 'क्षेत्र मार्गदर्शिका', heading: 'व्यवहार में इस क्षेत्र का उपयोग', focus: 'परिचालन केंद्र', metrics: 'महत्वपूर्ण मापदंड', controls: 'नियंत्रण और विश्लेषण जाँच', questions: 'विशेषज्ञों के लिए प्रश्न', related: 'संबंधित ज्ञान क्षेत्र', languageNote: 'इस क्षेत्र की विस्तृत विश्लेषणात्मक मार्गदर्शिका फिलहाल अंग्रेज़ी में उपलब्ध है।' },
+  fr: { kicker: 'GUIDE DU DOMAINE', heading: 'Fonctionnement pratique de ce domaine', focus: 'Enjeux opérationnels', metrics: 'Indicateurs clés', controls: 'Contrôles et vérifications analytiques', questions: 'Questions pour les professionnels', related: 'Domaines de connaissance associés', languageNote: 'Le guide analytique détaillé de ce domaine est actuellement disponible en anglais.' },
+}[locale] ?? { kicker: 'FIELD GUIDE', heading: 'How this field works in practice', focus: 'Operating focus', metrics: 'Key metrics', controls: 'Controls', questions: 'Analyst questions', related: 'Related areas', languageNote: 'The detailed field guide is currently available in English.' };
 const copy = {
-  en: { back: 'All knowledge areas', topics: 'Key topics', resources: 'Selected resources', empty: 'No reviewed resource has been assigned to this field yet. The category remains available for future editorial additions.', type: 'Resource type', publisher: 'Publisher', access: 'Access', open: 'Open original source', note: 'Resource descriptions are editorial summaries. Consult the publisher for authoritative and current information.' },
-  fa: { back: 'همه حوزه‌های دانش', topics: 'موضوعات کلیدی', resources: 'منابع منتخب', empty: 'هنوز منبع بازبینی‌شده‌ای به این حوزه اختصاص نیافته است. این صفحه برای تکمیل تحریریه‌ای آینده آماده است.', type: 'نوع منبع', publisher: 'ناشر', access: 'دسترسی', open: 'مشاهده منبع اصلی', note: 'توضیحات منابع خلاصه تحریریه‌ای هستند. برای اطلاعات معتبر و به‌روز به ناشر مراجعه کنید.' },
-  ar: { back: 'جميع مجالات المعرفة', topics: 'الموضوعات الرئيسية', resources: 'مصادر مختارة', empty: 'لم يتم تخصيص مصدر تمت مراجعته لهذا المجال بعد. الصفحة جاهزة للإضافات التحريرية المستقبلية.', type: 'نوع المصدر', publisher: 'الناشر', access: 'إمكانية الوصول', open: 'افتح المصدر الأصلي', note: 'أوصاف المصادر ملخصات تحريرية. يرجى الرجوع إلى الناشر للمعلومات الرسمية والمحدثة.' },
-  'zh-cn': { back: '全部知识领域', topics: '核心主题', resources: '精选资源', empty: '该领域尚未分配经过审核的资源，后续将通过编辑流程补充。', type: '资源类型', publisher: '发布机构', access: '访问方式', open: '查看原始来源', note: '资源说明为编辑摘要。权威及最新信息请以发布机构为准。' },
-  es: { back: 'Todas las áreas de conocimiento', topics: 'Temas principales', resources: 'Recursos seleccionados', empty: 'Todavía no hay recursos revisados asignados a esta área. Se añadirán mediante futuras revisiones editoriales.', type: 'Tipo de recurso', publisher: 'Editor', access: 'Acceso', open: 'Abrir la fuente original', note: 'Las descripciones son resúmenes editoriales. Consulte al editor para obtener información oficial y actualizada.' },
-  hi: { back: 'सभी ज्ञान क्षेत्र', topics: 'मुख्य विषय', resources: 'चयनित संसाधन', empty: 'इस क्षेत्र के लिए अभी कोई समीक्षित संसाधन निर्धारित नहीं है। भविष्य में संपादकीय समीक्षा के बाद जोड़े जाएँगे।', type: 'संसाधन का प्रकार', publisher: 'प्रकाशक', access: 'पहुँच', open: 'मूल स्रोत खोलें', note: 'संसाधन विवरण संपादकीय सारांश हैं। आधिकारिक और नवीनतम जानकारी के लिए प्रकाशक देखें।' },
-  fr: { back: 'Tous les domaines de connaissance', topics: 'Sujets clés', resources: 'Ressources sélectionnées', empty: 'Aucune ressource vérifiée n’est encore associée à ce domaine. Des ajouts seront effectués lors de prochaines révisions éditoriales.', type: 'Type de ressource', publisher: 'Éditeur', access: 'Accès', open: 'Consulter la source originale', note: 'Les descriptions sont des résumés éditoriaux. Consultez l’éditeur pour obtenir des informations officielles et à jour.' },
+  en: { back: 'All knowledge areas', topics: 'Key topics', resources: 'Selected resources', formula: 'Useful formula or measure', example: 'Worked example (illustrative)', dataNote: 'All numeric values above are illustrative, not reported observations. Use the official sources and datasets listed on this page for real-world analysis.', empty: 'No reviewed resource has been assigned to this field yet. The category remains available for future editorial additions.', type: 'Resource type', publisher: 'Publisher', access: 'Access', open: 'Open original source', review: 'Editorial review', notReviewed: 'Not recorded', note: 'Resource descriptions are editorial summaries. Consult the publisher for authoritative and current information.' },
+  fa: { back: 'همه حوزه‌های دانش', topics: 'موضوعات کلیدی', resources: 'منابع منتخب', formula: 'فرمول یا سنجه کاربردی', example: 'مثال محاسباتی (صرفاً آموزشی)', dataNote: 'تمام اعداد این مثال فرضی‌اند و داده گزارش‌شده واقعی نیستند. برای تحلیل واقعی از منابع و مجموعه‌داده‌های رسمی همین صفحه استفاده کنید.', empty: 'هنوز منبع بازبینی‌شده‌ای به این حوزه اختصاص نیافته است. این صفحه برای تکمیل تحریریه‌ای آینده آماده است.', type: 'نوع منبع', publisher: 'ناشر', access: 'دسترسی', open: 'مشاهده منبع اصلی', review: 'بازبینی تحریریه', notReviewed: 'ثبت نشده', note: 'توضیحات منابع خلاصه تحریریه‌ای هستند. برای اطلاعات معتبر و به‌روز به ناشر مراجعه کنید.' },
+  ar: { back: 'جميع مجالات المعرفة', topics: 'الموضوعات الرئيسية', resources: 'مصادر مختارة', formula: 'صيغة أو مقياس مفيد', example: 'مثال تطبيقي توضيحي', dataNote: 'جميع القيم الرقمية توضيحية وليست بيانات منشورة. استخدم المصادر ومجموعات البيانات الرسمية في هذه الصفحة للتحليل الفعلي.', empty: 'لم يتم تخصيص مصدر تمت مراجعته لهذا المجال بعد. الصفحة جاهزة للإضافات التحريرية المستقبلية.', type: 'نوع المصدر', publisher: 'الناشر', access: 'إمكانية الوصول', open: 'افتح المصدر الأصلي', review: 'المراجعة التحريرية', notReviewed: 'غير مسجل', note: 'أوصاف المصادر ملخصات تحريرية. يرجى الرجوع إلى الناشر للمعلومات الرسمية والمحدثة.' },
+  'zh-cn': { back: '全部知识领域', topics: '核心主题', resources: '精选资源', formula: '实用公式或指标', example: '计算示例（仅供说明）', dataNote: '以上数值均为说明性假设，并非实际报告数据。实际分析请使用本页列出的官方来源和数据集。', empty: '该领域尚未分配经过审核的资源，后续将通过编辑流程补充。', type: '资源类型', publisher: '发布机构', access: '访问方式', open: '查看原始来源', review: '编辑审核', notReviewed: '尚未记录', note: '资源说明为编辑摘要。权威及最新信息请以发布机构为准。' },
+  es: { back: 'Todas las áreas de conocimiento', topics: 'Temas principales', resources: 'Recursos seleccionados', formula: 'Fórmula o indicador útil', example: 'Ejemplo práctico (ilustrativo)', dataNote: 'Todos los valores numéricos son ilustrativos, no observaciones publicadas. Para un análisis real, utilice las fuentes y conjuntos de datos oficiales de esta página.', empty: 'Todavía no hay recursos revisados asignados a esta área. Se añadirán mediante futuras revisiones editoriales.', type: 'Tipo de recurso', publisher: 'Editor', access: 'Acceso', open: 'Abrir la fuente original', review: 'Revisión editorial', notReviewed: 'No registrada', note: 'Las descripciones son resúmenes editoriales. Consulte al editor para obtener información oficial y actualizada.' },
+  hi: { back: 'सभी ज्ञान क्षेत्र', topics: 'मुख्य विषय', resources: 'चयनित संसाधन', formula: 'उपयोगी सूत्र या माप', example: 'हल किया गया उदाहरण (केवल समझाने हेतु)', dataNote: 'सभी संख्यात्मक मान केवल उदाहरण हैं, प्रकाशित वास्तविक आँकड़े नहीं। वास्तविक विश्लेषण के लिए इस पृष्ठ पर दिए आधिकारिक स्रोतों और डेटासेट का उपयोग करें।', empty: 'इस क्षेत्र के लिए अभी कोई समीक्षित संसाधन निर्धारित नहीं है। भविष्य में संपादकीय समीक्षा के बाद जोड़े जाएँगे।', type: 'संसाधन का प्रकार', publisher: 'प्रकाशक', access: 'पहुँच', open: 'मूल स्रोत खोलें', review: 'संपादकीय समीक्षा', notReviewed: 'दर्ज नहीं', note: 'संसाधन विवरण संपादकीय सारांश हैं। आधिकारिक और नवीनतम जानकारी के लिए प्रकाशक देखें।' },
+  fr: { back: 'Tous les domaines de connaissance', topics: 'Sujets clés', resources: 'Ressources sélectionnées', formula: 'Formule ou mesure utile', example: 'Exemple chiffré (illustratif)', dataNote: 'Toutes les valeurs numériques sont illustratives et ne sont pas des observations publiées. Pour une analyse réelle, utilisez les sources et jeux de données officiels listés sur cette page.', empty: 'Aucune ressource vérifiée n’est encore associée à ce domaine. Des ajouts seront effectués lors de prochaines révisions éditoriales.', type: 'Type de ressource', publisher: 'Éditeur', access: 'Accès', open: 'Consulter la source originale', review: 'Revue éditoriale', notReviewed: 'Non renseignée', note: 'Les descriptions sont des résumés éditoriaux. Consultez l’éditeur pour obtenir des informations officielles et à jour.' },
 }[locale] ?? { back: 'All knowledge areas', topics: 'Key topics', resources: 'Selected resources', empty: 'No reviewed resource has been assigned to this field yet.', type: 'Resource type', publisher: 'Publisher', access: 'Access', open: 'Open original source', note: 'Consult the publisher for authoritative information.' };
-const typeLabels = { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' };
+const typeLabels = {
+  en: { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' },
+  fa: { institution: 'نهاد', standard: 'استاندارد', research: 'پژوهش', data: 'داده', tool: 'ابزار و نرم‌افزار', learning: 'آموزش' },
+  ar: { institution: 'مؤسسة', standard: 'معيار', research: 'بحث', data: 'بيانات', tool: 'أداة وبرمجيات', learning: 'تعلم' },
+  'zh-cn': { institution: '机构', standard: '标准', research: '研究', data: '数据', tool: '工具与软件', learning: '学习' },
+  es: { institution: 'Institución', standard: 'Norma', research: 'Investigación', data: 'Datos', tool: 'Herramienta / software', learning: 'Aprendizaje' },
+  hi: { institution: 'संस्थान', standard: 'मानक', research: 'शोध', data: 'डेटा', tool: 'उपकरण / सॉफ्टवेयर', learning: 'शिक्षण' },
+  fr: { institution: 'Institution', standard: 'Norme', research: 'Recherche', data: 'Données', tool: 'Outil / logiciel', learning: 'Formation' },
+}[locale] ?? { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' };
+const resourceLanguageLabels = {
+  en: { multilingual: 'Multilingual', english: 'English' },
+  fa: { multilingual: 'چندزبانه', english: 'انگلیسی' },
+  ar: { multilingual: 'متعدد اللغات', english: 'الإنجليزية' },
+  'zh-cn': { multilingual: '多语言', english: '英语' },
+  es: { multilingual: 'Multilingüe', english: 'Inglés' },
+  hi: { multilingual: 'बहुभाषी', english: 'अंग्रेज़ी' },
+  fr: { multilingual: 'Multilingue', english: 'Anglais' },
+}[locale] ?? { multilingual: 'Multilingual', english: 'English' };
+const accessLabels = {
+  en: { open: 'Open access', mixed: 'Check publisher terms' },
+  fa: { open: 'دسترسی آزاد', mixed: 'بررسی شرایط ناشر' },
+  ar: { open: 'وصول مفتوح', mixed: 'راجع شروط الناشر' },
+  'zh-cn': { open: '开放访问', mixed: '请查看发布方条款' },
+  es: { open: 'Acceso abierto', mixed: 'Consulte las condiciones del editor' },
+  hi: { open: 'मुक्त पहुँच', mixed: 'प्रकाशक की शर्तें देखें' },
+  fr: { open: 'Accès ouvert', mixed: 'Vérifier les conditions de l’éditeur' },
+}[locale] ?? { open: 'Open access', mixed: 'Check publisher terms' };
 ---
-<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={localizedCategoryTitle(category, locale) + ' | Awesome Banking'} description={category.description}>
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={localizedCategoryTitle(category, locale) + ' | Awesome Banking'} description={localizedCategoryDescription(category, locale)}>
   <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'मुखपृष्ठ' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'عن المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
   <main id="main-content" class="category-page">
     <div class="category-hero">
       <a class="back-link" href={base + locale + '/knowledge/'}>← {copy.back}</a>
       <p class="eyebrow">KNOWLEDGE AREA / {category.id.toUpperCase()}</p>
       <h1>{localizedCategoryTitle(category, locale)}</h1>
-      <p>{category.description}</p>
+      <p>{localizedCategoryDescription(category, locale)}</p>
       <span class="category-count">{String(related.length).padStart(2, '0')} {locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated resources'}</span>
     </div>
     <section class="category-body">
-      <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{category.topics.map((topic) => <li>{topic}</li>)}</ul></div>
+      <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{category.topics.map((topic) => <li>{topic}</li>)}</ul>{termNote ? <p class="term-note">{termNote}</p> : null}</div>
       <div class="category-resources">
         <p class="section-kicker">02 / LIBRARY</p><h2>{copy.resources}</h2>
         {related.length ? related.map((resource) => (
           <article class="resource-card">
-            <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? 'Multilingual' : 'English'}</span></div>
+            <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
             <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3>
-            <p>{resource.description}</p>
-            <div class="resource-meta"><span>{copy.publisher}: {resource.publisher}</span><span>{copy.access}: {resource.access === 'open' ? 'Open access' : 'Check publisher terms'}</span></div>
+            <p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
+            <div class="resource-meta"><span>{copy.publisher}: {resource.publisher}</span><span>{copy.access}: {resource.access === 'open' ? accessLabels.open : accessLabels.mixed}</span><span>{copy.review}: {resource.lastEditorialReview ?? copy.notReviewed}</span></div>
             <a class="text-link" href={resource.url} target="_blank" rel="noopener noreferrer">{copy.open} ↗</a>
           </article>
         )) : <p class="empty-state">{copy.empty}</p>}
@@ -54,5 +99,53 @@ const typeLabels = { institution: 'Institution', standard: 'Standard', research:
       </div>
     </section>
   </main>
+  {locale === 'en' && guide ? (
+    <section class="field-guide" aria-labelledby="field-guide-title">
+      <div class="field-guide-inner">
+        <p class="section-kicker">03 / {guideCopy.kicker}</p>
+        <h2 id="field-guide-title">{guideCopy.heading}</h2>
+        <article class="guide-focus"><h3>{guideCopy.focus}</h3><p>{guide.operatingFocus}</p></article>
+        <article class="guide-example"><h3>{copy.formula}</h3><p><code>{guide.formula}</code></p><h3>{copy.example}</h3><p>{guide.illustrativeExample}</p><small>{copy.dataNote}</small></article>
+        <div class="guide-grid">
+          <article><h3>{guideCopy.metrics}</h3><ul>{guide.metrics.map((item) => <li>{item}</li>)}</ul></article>
+          <article><h3>{guideCopy.controls}</h3><ul>{guide.controlPoints.map((item) => <li>{item}</li>)}</ul></article>
+          <article><h3>{guideCopy.questions}</h3><ul>{guide.analystQuestions.map((item) => <li>{item}</li>)}</ul></article>
+        </div>
+      </div>
+    </section>
+  ) : locale !== 'en' ? (
+    <section class="localized-guide-note"><p>{guideCopy.languageNote} <a href={base + 'en/knowledge/' + category.id + '/'}>English field guide ↗</a></p></section>
+  ) : null}
+  {relatedCategories.length > 0 && (
+    <section class="related-fields">
+      <div class="related-fields-inner">
+        <p class="section-kicker">04 / DISCOVER</p><h2>{guideCopy.related}</h2>
+        <div class="related-fields-grid">
+          {relatedCategories.map((item) => <a href={base + locale + '/knowledge/' + item.id + '/'}><span>{localizedCategoryTitle(item, locale)}</span><span aria-hidden="true">↗</span></a>)}
+        </div>
+      </div>
+    </section>
+  )}
   <footer class="site-footer"><div class="footer-inner"><span>Awesome Banking</span><span>Independent · Curated · Multilingual</span></div></footer>
 </BaseLayout>
+
+<style>
+.field-guide,.related-fields{background:#f5f6f8;color:#101827;padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2))}
+.field-guide-inner,.related-fields-inner{max-width:var(--content-width);margin-inline:auto}
+.field-guide h2,.related-fields h2{max-width:850px;margin:.6rem 0 2rem;font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.04em}
+.guide-focus,.guide-example,.guide-grid article{padding:1.4rem;border:1px solid #dfe4eb;background:#fff}
+.guide-focus h3,.guide-example h3,.guide-grid h3{margin:0 0 .7rem;font-size:1.05rem}
+.guide-focus p,.guide-example p,.guide-grid li{color:#596579;font-size:.9rem;line-height:1.8}
+.guide-example{margin-top:1rem;padding:1.4rem;border:1px solid #dfe4eb;background:#fff}.guide-example code{display:inline-block;padding:.5rem .7rem;background:#f1f3f6;color:#253247;white-space:normal}.guide-example small{display:block;color:#8a6d3b;line-height:1.7;margin-top:.7rem}
+.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.guide-grid ul{margin:0;padding-inline-start:1.2rem}
+.guide-grid li+li{margin-top:.55rem}
+.localized-guide-note{padding:1.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f5f6f8;color:#596579}
+.localized-guide-note a{color:#8b6a30;font-weight:650}
+.related-fields{padding-top:2rem}
+.related-fields-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.related-fields-grid a{display:flex;justify-content:space-between;gap:1rem;padding:1rem;border:1px solid #dfe4eb;background:#fff;color:#344054;text-decoration:none}
+.related-fields-grid a:hover{border-color:#c9a96b}
+@media(max-width:760px){.guide-grid,.related-fields-grid{grid-template-columns:1fr}}
+</style>
+

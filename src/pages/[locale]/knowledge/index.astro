@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { categories, resources, resourceTypes } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
-import { localizedCategoryTitle } from '../../../data/category-locales';
+import { localizedCategoryTitle, localizedCategoryDescription } from '../../../data/category-locales';
 
 export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
@@ -44,10 +44,10 @@ const base = import.meta.env.BASE_URL;
       </div>
       <div class="knowledge-grid" id="category-grid">
         {categories.map((category, index) => (
-          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(category.title + ' ' + category.description + ' ' + category.topics.join(' ')).toLowerCase()}>
+          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + category.topics.join(' ')).toLowerCase()}>
             <span class="knowledge-card-index">{String(index + 1).padStart(2, '0')}</span>
             <h3>{localizedCategoryTitle(category, locale)}</h3>
-            <p>{category.description}</p>
+            <p>{localizedCategoryDescription(category, locale)}</p>
             <span class="knowledge-card-topics">{category.topics.slice(0, 3).join(' · ')}</span>
             <span class="knowledge-card-link">{copy.view} <span aria-hidden="true">↗</span></span>
           </a>

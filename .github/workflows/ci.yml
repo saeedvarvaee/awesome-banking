@@ -25,6 +25,12 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v7
 
+      - name: Install social preview renderer
+        run: python -m pip install --disable-pip-version-check -r requirements-build.txt
+
+      - name: Render social preview
+        run: python scripts/render-social-preview.py
+
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
@@ -42,6 +48,9 @@ jobs:
 
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
+
+      - name: Validate maintenance scripts
+        run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs
 
       - name: Validate routes, metadata, and internal links
         run: npm run test:site

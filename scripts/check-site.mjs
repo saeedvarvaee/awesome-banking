@@ -82,6 +82,19 @@ if (await exists(sitemapPath)) {
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
   for (const locale of locales) if (!locations.some((url) => url.includes('/' + locale + '/'))) failures.push('Sitemap is missing locale: ' + locale);
 }
+const socialPreviewPath = path.join(distRoot, 'social-preview.png');
+if (!(await exists(socialPreviewPath))) failures.push('Missing generated social preview: dist/social-preview.png');
+else {
+  const png = await readFile(socialPreviewPath);
+  const isPng = png.length >= 24 && png.subarray(0, 8).equals(Buffer.from([137,80,78,71,13,10,26,10]));
+  if (!isPng) failures.push('Social preview is not a valid PNG.');
+  else {
+    const width = png.readUInt32BE(16);
+    const height = png.readUInt32BE(20);
+    if (width !== 1200 || height !== 630) failures.push('Social preview dimensions must be 1200x630; found ' + width + 'x' + height + '.');
+    if (png.length >= 1_000_000) failures.push('Social preview must remain below GitHub\'s 1 MB upload limit.');
+  }
+}
 const htmlFiles = (await walk(distRoot)).filter((file) => file.endsWith('.html'));
 for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');
@@ -94,12 +107,15 @@ for (const filePath of htmlFiles) {
   const ogDescription = metaContent(html, 'og:description', 'property');
   const ogUrl = metaContent(html, 'og:url', 'property');
   const twitterCard = metaContent(html, 'twitter:card', 'name');
+  const ogImage = metaContent(html, 'og:image', 'property');
+  const twitterImage = metaContent(html, 'twitter:image', 'name');
   const alternates = [...html.matchAll(/<link\b[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*>/gi)].map((match) => match[1]);
   const jsonLd = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
   if (!description) failures.push('Missing meta description in ' + relative);
   if (!canonical) failures.push('Missing canonical URL in ' + relative);
   if (!ogTitle || !ogDescription || !ogUrl) failures.push('Incomplete Open Graph metadata in ' + relative);
-  if (!twitterCard) failures.push('Missing Twitter/X card metadata in ' + relative);
+  if (twitterCard !== 'summary_large_image' || !ogImage || !twitterImage || ogImage !== twitterImage) failures.push('Missing or inconsistent large social preview metadata in ' + relative);
+  if (ogImage && !ogImage.endsWith('/awesome-banking/social-preview.png')) failures.push('Unexpected social preview URL in ' + relative);
   if (!alternates.includes('x-default') || locales.some((locale) => !alternates.includes(locale === 'zh-cn' ? 'zh-CN' : locale))) failures.push('Incomplete hreflang alternates in ' + relative);
   if (jsonLd.length !== 1) failures.push('Expected one JSON-LD graph in ' + relative);
   else {

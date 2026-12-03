@@ -199,11 +199,27 @@ body:
       placeholder: MIT, Apache-2.0, CC BY 4.0, proprietary, unknown
 
   - type: input
-    id: last_updated
+    id: source_release_date
     attributes:
-      label: Last Updated or Verified
-      description: Provide the latest publication, release, or verification date when known.
+      label: Source Publication or Release Date
+      description: Provide the publication date, software release date, or dataset vintage when known. Do not use this as an editorial review date.
       placeholder: YYYY-MM-DD or unknown
+
+  - type: input
+    id: last_verified
+    attributes:
+      label: Last Human Verification Date
+      description: Enter the date you opened the official source and confirmed that it is accessible and still matches the proposed description. Leave blank if you have not checked it.
+      placeholder: YYYY-MM-DD
+
+  - type: textarea
+    id: verification_evidence
+    attributes:
+      label: Verification Evidence
+      description: Explain what you checked, including the official page, version, publication, dataset vintage or documentation section.
+      placeholder: |
+        Official page checked, relevant version, scope and any limitations.
+      render: markdown
 
   - type: textarea
     id: maintenance

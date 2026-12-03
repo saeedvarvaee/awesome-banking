@@ -15,6 +15,7 @@ export interface BankingResource {
   categories: string[];
   language: 'en' | 'multilingual';
   access: 'open' | 'mixed';
+  lastEditorialReview?: string;
 }
 
 export const categories: BankingCategory[] = [

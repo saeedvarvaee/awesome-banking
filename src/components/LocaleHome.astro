@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 import { categories, resources } from '../data/knowledge';
 import { locales } from '../data/locales';
-import { localizedCategoryTitle } from '../data/category-locales';
+import { localizedCategoryTitle, localizedCategoryDescription } from '../data/category-locales';
 
 interface ScopeItem { index: string; title: string; description: string; }
 interface LearningPath { title: string; description: string; categoryIds: string[]; }
@@ -66,7 +66,7 @@ const featuredCategories = featuredIds.map((id) => categories.find((category) =>
               <span class="card-index">{String(index + 1).padStart(2, '0')}</span>
               <span class="card-arrow" aria-hidden="true">↗</span>
               <h3>{localizedCategoryTitle(category, locale)}</h3>
-              <p>{category.description}</p>
+              <p>{localizedCategoryDescription(category, locale)}</p>
               <span class="card-topics">{category.topics.slice(0, 3).join(' · ')}</span>
             </a>
           ))}

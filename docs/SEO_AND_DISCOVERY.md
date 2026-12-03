@@ -106,7 +106,16 @@ The website currently exposes English, Persian, Arabic, Simplified Chinese, Span
 
 ## 6. Open Graph and social sharing
 
-The shared layout provides Open Graph and Twitter/X metadata. A high-quality 1200×630 PNG social preview should be added as a separately reviewed design asset and then referenced by an absolute URL. Do not use the 64×64 favicon as a substitute for a full social preview image.
+The shared layout references a generated 1200×630 PNG social preview through absolute Open Graph and Twitter/X image URLs. The build renders the artwork from `scripts/render-social-preview.py`, checks its dimensions and file size, and publishes it with the Pages artifact. The deployment workflow also uploads a 90-day artifact named `awesome-banking-social-preview-1200x630` for the repository-level Social Preview setting. Do not use the 64×64 favicon as a substitute for a full social preview image.
+
+For a local production build, install the pinned renderer dependency and generate the asset before building:
+
+```bash
+python -m pip install -r requirements-build.txt
+python scripts/render-social-preview.py
+npm ci
+npm run build
+```
 
 GitHub's repository Social Preview is a separate setting from the website's og:image. It must be uploaded in repository Settings → General → Social preview. The current connector cannot upload a binary social-preview image or set this repository setting.
 
@@ -147,6 +156,8 @@ Record a baseline and compare rolling 28-day periods. Do not infer causation fro
 ## 9. External references
 
 - [GitHub: Classifying your repository with topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
+- [GitHub: Customizing your repository's social media preview](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview)
+- [Google Search: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - [Google Search: SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 - [Google Search: Build and submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
 - [Google Search: Canonical URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)

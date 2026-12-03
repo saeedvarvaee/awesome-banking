@@ -1,0 +1,68 @@
+name: Monitor repository and resource health
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/monitor-resources.yml'
+      - 'scripts/check-resource-links.mjs'
+      - 'scripts/check-repository-health.mjs'
+      - 'scripts/create-link-health-issue.mjs'
+      - 'src/data/knowledge.ts'
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+  actions: read
+
+concurrency:
+  group: resource-link-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: Check external resource availability
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Check curated resource URLs
+        id: links
+        continue-on-error: true
+        run: node scripts/check-resource-links.mjs
+
+      - name: Check repository activity and maintenance signals
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/check-repository-health.mjs
+
+      - name: Upload maintenance health reports
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: awesome-banking-maintenance-health
+          path: reports/*.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Open or update an issue for confirmed broken links
+        if: always() && steps.links.outcome == 'failure'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/create-link-health-issue.mjs
+
+      - name: Fail when confirmed broken links exist
+        if: steps.links.outcome == 'failure'
+        run: exit 1
