@@ -106,7 +106,7 @@ The website currently exposes English, Persian, Arabic, Simplified Chinese, Span
 
 ## 6. Open Graph and social sharing
 
-The shared layout references a generated 1200×630 PNG social preview through absolute Open Graph and Twitter/X image URLs. The build renders the artwork from `scripts/render-social-preview.py`, checks its dimensions and file size, and publishes it with the Pages artifact. The Pages deployment artifact contains the PNG at `social-preview.png`. Download the `github-pages` artifact from the latest successful deployment run and extract `social-preview.png` for the repository-level Social Preview setting. Do not use the 64×64 favicon as a substitute for a full social preview image.
+The shared layout references a generated 1200×630 PNG social preview through absolute Open Graph and Twitter/X image URLs. The build renders the artwork from `scripts/render-social-preview.py`, checks its dimensions and file size, and publishes it with the Pages artifact. The deployment workflow also uploads a 90-day artifact named `awesome-banking-social-preview-1200x630` for the repository-level Social Preview setting. Do not use the 64×64 favicon as a substitute for a full social preview image.
 
 GitHub's repository Social Preview is a separate setting from the website's og:image. It must be uploaded in repository Settings → General → Social preview. The current connector cannot upload a binary social-preview image or set this repository setting.
 
