@@ -1,0 +1,77 @@
+name: Report a Resource Link or Content Problem
+description: Report a broken official URL, moved publication, outdated source description or resource maintenance concern.
+title: "[Resource review]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a resource already listed in Awesome Banking. Automated HTTP failures are only signals; please include the official source and evidence where possible.
+
+  - type: input
+    id: resource_id
+    attributes:
+      label: Resource ID
+      description: Stable ID from src/data/knowledge.ts, if known.
+      placeholder: e.g. bis-data-portal
+
+  - type: input
+    id: resource_url
+    attributes:
+      label: Listed URL
+      description: The URL currently used in the repository.
+      placeholder: https://example.org/resource
+    validations:
+      required: true
+
+  - type: dropdown
+    id: problem_type
+    attributes:
+      label: Problem Type
+      options:
+        - HTTP 404 or 410
+        - Redirect or canonical URL changed
+        - Access restricted or registration required
+        - Description no longer matches the source
+        - Source is outdated or superseded
+        - Dataset or documentation version changed
+        - Source is no longer maintained
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: observed_date
+    attributes:
+      label: Date Observed
+      description: Date you checked the problem.
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+
+  - type: input
+    id: official_replacement
+    attributes:
+      label: Official Replacement URL
+      description: If the publisher moved the resource, provide the new official URL. Do not submit an unverified mirror.
+      placeholder: https://publisher.example.org/new-location
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and Context
+      description: Describe what failed, what you checked and whether the content itself has changed.
+      placeholder: |
+        Include the publisher page, error message, version or relevant announcement.
+      render: markdown
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Verification
+      options:
+        - label: I checked the publisher's official website or documentation.
+          required: true
+        - label: I have not substituted an unofficial mirror for the original source.
+          required: true
