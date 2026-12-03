@@ -369,7 +369,7 @@ A practical target is one to three short sentences. Longer descriptions require 
 
 ### 7.1 Localization model
 
-The source itself may exist in one or more original languages. The project may publish editorial descriptions in four interface locales. These are separate facts.
+The source itself may exist in one or more original languages. The project may publish editorial descriptions in seven interface locales. These are separate facts.
 
 The languages field describes languages available in the underlying source. The locale field describes the language of the project's record.
 
@@ -1661,7 +1661,7 @@ Until these decisions are resolved, use the simplest implementation that preserv
 **Editorial authority:** Maintainers and designated editors under GOVERNANCE.md  
 **Technical authority:** Maintainers responsible for the content schema and validation pipeline  
 **Reference language:** English  
-**Initial locales:** en, fa, ar, zh-cn  
+**Current interface locales:** en, fa, ar, zh-cn, es, hi, fr  
 **Review triggers:** Schema changes, new content entities, new locales, taxonomy restructuring, changes to publication lifecycle, and recurring data-quality defects.
 
 Changes to the model should be reviewed for reader value, editorial burden, migration impact, translation implications, search and navigation behavior, accessibility, data integrity, security and privacy, and long-term maintenance.
