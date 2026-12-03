@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { categories, resources } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
+import { localizedCategoryTitle } from '../../../data/category-locales';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => categories.map((category) => ({
@@ -26,13 +27,13 @@ const copy = {
 }[locale] ?? { back: 'All knowledge areas', topics: 'Key topics', resources: 'Selected resources', empty: 'No reviewed resource has been assigned to this field yet.', type: 'Resource type', publisher: 'Publisher', access: 'Access', open: 'Open original source', note: 'Consult the publisher for authoritative information.' };
 const typeLabels = { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' };
 ---
-<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={category.title + ' | Awesome Banking'} description={category.description}>
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={localizedCategoryTitle(category, locale) + ' | Awesome Banking'} description={category.description}>
   <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'मुखपृष्ठ' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'عن المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
   <main id="main-content" class="category-page">
     <div class="category-hero">
       <a class="back-link" href={base + locale + '/knowledge/'}>← {copy.back}</a>
       <p class="eyebrow">KNOWLEDGE AREA / {category.id.toUpperCase()}</p>
-      <h1>{category.title}</h1>
+      <h1>{localizedCategoryTitle(category, locale)}</h1>
       <p>{category.description}</p>
       <span class="category-count">{String(related.length).padStart(2, '0')} {locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated resources'}</span>
     </div>
