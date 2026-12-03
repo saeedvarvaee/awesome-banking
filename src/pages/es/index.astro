@@ -1,0 +1,28 @@
+---
+import LocaleHome from '../../components/LocaleHome.astro';
+---
+<LocaleHome lang="es" dir="ltr" locale="es"
+  title="Centro global de conocimiento y tecnología bancaria"
+  description="Una referencia independiente y seleccionada sobre banca, sistemas financieros, regulación, riesgos y tecnología financiera."
+  eyebrow="CONOCIMIENTO BANCARIO GLOBAL"
+  intro="Explore las instituciones, los mercados, las normas y las tecnologías que están transformando las finanzas. Una referencia estructurada que conecta todo el ecosistema bancario."
+  homeLabel="Inicio" aboutLabel="Acerca del proyecto" languageLabel="Idioma" skipLabel="Saltar al contenido"
+  aboutTitle="Una forma más clara de explorar el conocimiento financiero"
+  aboutText="Awesome Banking es un proyecto de conocimiento independiente y multilingüe. Reúne instituciones de referencia, investigaciones, normas, datos y recursos de aprendizaje práctico relacionados con la banca y el sistema financiero. Cada recurso se presenta con contexto para que el lector pueda evaluar su origen, alcance y utilidad."
+  statusLabel="Proyecto de conocimiento abierto · Curación continua"
+  projectKicker="01 / PROYECTO" scopeKicker="05 / ALCANCE" scopeTitle="Una visión conectada del sistema financiero"
+  scopeItems={[
+    { index: '01', title: 'Banca e instituciones', description: 'Bancos centrales y comerciales, supervisión, entidades financieras e infraestructuras.' },
+    { index: '02', title: 'Mercados y actividad financiera', description: 'Mercados monetarios y de capitales, tesorería, financiación del comercio y servicios de inversión.' },
+    { index: '03', title: 'Riesgo, regulación y confianza', description: 'Normas prudenciales, gobierno corporativo, cumplimiento, delitos financieros y resiliencia operativa.' },
+    { index: '04', title: 'Tecnología y transformación', description: 'Pagos, banca digital, inteligencia artificial, datos, blockchain y activos tokenizados.' },
+  ]}
+  exploreLabel="Explorar el centro de conocimiento" libraryLabel="Abrir la biblioteca de recursos"
+  featuredLabel="Un mapa de la banca actual" allFieldsLabel="Explorar los 35 ámbitos"
+  resourceLabel="Recursos seleccionados" pathwaysLabel="Comience con una ruta de aprendizaje"
+  pathways={[
+    { title: 'Fundamentos bancarios', description: 'Comprenda cómo operan los bancos, generan ingresos, gestionan sus balances y atienden a la economía.', categoryIds: ['banking-fundamentals','commercial-retail-banking','banking-accounting','central-banking'] },
+    { title: 'Riesgo, regulación y estabilidad', description: 'Explore las conexiones entre capital, liquidez, calidad crediticia, supervisión y resiliencia institucional.', categoryIds: ['risk-management','regulation-supervision','treasury-alm','cyber-resilience'] },
+    { title: 'El futuro de la banca', description: 'Descubra cómo los datos, la IA, los canales digitales, los pagos y la tokenización están cambiando los servicios financieros.', categoryIds: ['digital-banking','payments-infrastructure','ai-banking','blockchain-tokenization'] },
+  ]}
+/>
