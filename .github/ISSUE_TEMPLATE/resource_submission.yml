@@ -1,0 +1,236 @@
+
+name: Resource Submission
+description: Submit a banking, finance, research, regulatory, or technology resource for editorial review.
+title: "[Resource]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for submitting a resource to Awesome Banking.
+
+        Every submission is reviewed for relevance, credibility, accuracy, accessibility, and long-term value.
+
+        Please provide original sources and complete information. Submission does not guarantee inclusion.
+
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource Name
+      description: Provide the official name of the resource, organization, publication, or project.
+      placeholder: Official resource name
+    validations:
+      required: true
+
+  - type: input
+    id: resource_url
+    attributes:
+      label: Official URL
+      description: Link directly to the original resource, not to a search result or an unrelated homepage.
+      placeholder: https://example.org/resource
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Primary Category
+      description: Select the most relevant category.
+      options:
+        - Banking Fundamentals
+        - Central Banking and Monetary Economics
+        - Commercial and Retail Banking
+        - Corporate and Investment Banking
+        - Islamic Banking and Finance
+        - Banking Accounting and Financial Analysis
+        - Banking Regulation and Supervision
+        - Banking Risk Management
+        - Treasury and Asset Liability Management
+        - Financial Markets and Capital Markets
+        - Payments and Financial Infrastructure
+        - Digital Banking and Neobanks
+        - FinTech
+        - Open Banking and Open Finance
+        - Core Banking Systems
+        - Artificial Intelligence in Banking
+        - Banking Data and Analytics
+        - Blockchain and Tokenization
+        - AML, KYC and Financial Crime
+        - Cybersecurity and Operational Resilience
+        - Trade Finance and International Banking
+        - Sustainable and Green Finance
+        - Financial Inclusion and Development Finance
+        - Research and Publications
+        - Banking Technology and Software
+        - Financial Data and Datasets
+        - Developer Resources and APIs
+        - Books and Reading Lists
+        - Online Courses and Certifications
+        - YouTube Channels and Podcasts
+        - Banking Associations and Professional Networks
+        - Banking Careers and Professional Development
+        - Regional Banking Systems
+        - Glossaries and Reference Libraries
+        - Open-Source Communities
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: resource_type
+    attributes:
+      label: Resource Type
+      options:
+        - Official Institution
+        - Regulatory Authority
+        - Bank or Financial Institution
+        - Research Paper
+        - Academic Journal
+        - Research Report
+        - Book
+        - Course or Certification
+        - Open-Source Software
+        - Commercial Software
+        - API or Developer Tool
+        - Dataset
+        - Technical Standard
+        - Regulatory Framework
+        - Industry Association
+        - Educational Website
+        - Podcast or Video Channel
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher or Organization
+      description: Identify the institution, author, company, university, or organization responsible for the resource.
+      placeholder: Organization or publisher
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description and Value
+      description: Explain what the resource contains, what problem it addresses, and why it is useful to the banking or financial community.
+      placeholder: |
+        Describe its scope, main features, and practical or research value.
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Credibility and Supporting Evidence
+      description: Provide evidence of institutional authority, academic quality, technical documentation, or project credibility.
+      placeholder: |
+        Relevant documentation, official references, authorship, methodology, or institutional background.
+      render: markdown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Intended Audience
+      multiple: true
+      options:
+        - Students
+        - Academics and Researchers
+        - Bankers and Financial Professionals
+        - Executives and Managers
+        - Risk and Compliance Professionals
+        - Developers and Engineers
+        - Regulators and Policymakers
+        - FinTech Founders
+        - General Readers
+    validations:
+      required: true
+
+  - type: input
+    id: geographic_scope
+    attributes:
+      label: Geographic Scope
+      description: Specify the relevant country, region, or global coverage.
+      placeholder: Global, European Union, United States, China, etc.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Resource Language
+      multiple: true
+      options:
+        - English
+        - Persian
+        - Arabic
+        - Simplified Chinese
+        - Traditional Chinese
+        - French
+        - German
+        - Spanish
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: accessibility
+    attributes:
+      label: Accessibility
+      options:
+        - Fully open access
+        - Free registration required
+        - Freemium
+        - Paid access
+        - Public documentation with restricted services
+        - Other or unknown
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: License or Usage Terms
+      description: For software, datasets, and publications, identify the license or applicable usage terms. Write Unknown if not verified.
+      placeholder: MIT, Apache-2.0, CC BY 4.0, proprietary, unknown
+
+  - type: input
+    id: last_updated
+    attributes:
+      label: Last Updated or Verified
+      description: Provide the latest publication, release, or verification date when known.
+      placeholder: YYYY-MM-DD or unknown
+
+  - type: textarea
+    id: maintenance
+    attributes:
+      label: Maintenance and Activity
+      description: Particularly relevant for software, APIs, datasets, and technical documentation.
+      placeholder: |
+        Current release, recent updates, repository activity, documentation status, or maintenance information.
+
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Submission Declaration
+      description: Confirm the following before submitting.
+      options:
+        - label: I have checked that this resource is not already listed in the repository.
+          required: true
+        - label: I have provided a direct and relevant source link.
+          required: true
+        - label: I have not knowingly submitted pirated, unauthorized, or misleading material.
+          required: true
+        - label: I understand that maintainers may request clarification, revise the description, or decline the submission.
+          required: true
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: Include relevant details not covered above.
+      placeholder: Optional additional information.
