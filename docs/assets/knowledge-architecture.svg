@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500" role="img" aria-labelledby="title desc">
+<title id="title">Awesome Banking knowledge architecture</title>
+<desc id="desc">Authoritative sources flow into a curated and validated knowledge layer, then into four discovery outputs: knowledge hub, resource library, research and data, and multilingual documentation.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D18"/><stop offset="1" stop-color="#111E31"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D6A85F"/><stop offset="1" stop-color="#F2D49A"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#D6A85F" stroke-width="1.2"/></marker>
+</defs>
+<rect width="1440" height="500" rx="26" fill="url(#bg)"/>
+<g opacity=".18" stroke="#49617F" stroke-width="1"><path d="M0 100H1440M0 200H1440M0 300H1440M0 400H1440"/><path d="M180 0V500M360 0V500M540 0V500M720 0V500M900 0V500M1080 0V500M1260 0V500"/></g>
+<text x="64" y="58" fill="#F2D49A" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">AWESOME BANKING / KNOWLEDGE ARCHITECTURE</text>
+<text x="64" y="91" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="26" font-weight="700">From authoritative sources to practical discovery</text>
+<g font-family="Arial,sans-serif">
+ <rect x="64" y="155" width="250" height="220" rx="18" fill="#142238" stroke="#42546D"/>
+ <text x="88" y="190" fill="#E8C783" font-size="13" letter-spacing="2">01 / INPUTS</text>
+ <text x="88" y="228" fill="#F4F7FB" font-size="19" font-weight="700">Source landscape</text>
+ <text x="88" y="264" fill="#B8C5D6" font-size="14">Central banks &amp; regulators</text>
+ <text x="88" y="291" fill="#B8C5D6" font-size="14">Universities &amp; publishers</text>
+ <text x="88" y="318" fill="#B8C5D6" font-size="14">Datasets &amp; standards</text>
+ <text x="88" y="345" fill="#B8C5D6" font-size="14">Open-source projects</text>
+ <path d="M324 265H382" stroke="#D6A85F" stroke-width="2" marker-end="url(#arrow)"/>
+ <rect x="394" y="155" width="285" height="220" rx="18" fill="#192B42" stroke="#D6A85F" stroke-width="1.5"/>
+ <text x="420" y="190" fill="#E8C783" font-size="13" letter-spacing="2">02 / EDITORIAL LAYER</text>
+ <text x="420" y="228" fill="#F4F7FB" font-size="19" font-weight="700">Curate &amp; structure</text>
+ <text x="420" y="264" fill="#B8C5D6" font-size="14">Relevance and credibility</text>
+ <text x="420" y="291" fill="#B8C5D6" font-size="14">Descriptions and classification</text>
+ <text x="420" y="318" fill="#B8C5D6" font-size="14">Metadata and provenance</text>
+ <text x="420" y="345" fill="#B8C5D6" font-size="14">Localization and editorial review</text>
+ <path d="M689 265H747" stroke="#D6A85F" stroke-width="2" marker-end="url(#arrow)"/>
+ <rect x="759" y="155" width="245" height="220" rx="18" fill="#142238" stroke="#42546D"/>
+ <text x="785" y="190" fill="#E8C783" font-size="13" letter-spacing="2">03 / QUALITY</text>
+ <text x="785" y="228" fill="#F4F7FB" font-size="19" font-weight="700">Validate &amp; maintain</text>
+ <text x="785" y="264" fill="#B8C5D6" font-size="14">Schema and link checks</text>
+ <text x="785" y="291" fill="#B8C5D6" font-size="14">Build and citation checks</text>
+ <text x="785" y="318" fill="#B8C5D6" font-size="14">Health monitoring</text>
+ <text x="785" y="345" fill="#B8C5D6" font-size="14">Human editorial oversight</text>
+ <path d="M1014 265H1072" stroke="#D6A85F" stroke-width="2" marker-end="url(#arrow)"/>
+ <rect x="1084" y="132" width="292" height="266" rx="18" fill="#142238" stroke="#42546D"/>
+ <text x="1110" y="168" fill="#E8C783" font-size="13" letter-spacing="2">04 / OUTPUTS</text>
+ <g fill="#F4F7FB" font-size="16" font-weight="700">
+  <rect x="1110" y="188" width="240" height="40" rx="9" fill="#20354F"/><text x="1127" y="214">Knowledge hub</text>
+  <rect x="1110" y="238" width="240" height="40" rx="9" fill="#20354F"/><text x="1127" y="264">Resource library</text>
+  <rect x="1110" y="288" width="240" height="40" rx="9" fill="#20354F"/><text x="1127" y="314">Research &amp; data desk</text>
+  <rect x="1110" y="338" width="240" height="40" rx="9" fill="#20354F"/><text x="1127" y="364">Seven-language access</text>
+ </g>
+</g>
+<text x="64" y="450" fill="#91A3B8" font-family="Arial,sans-serif" font-size="13">Editorial workflow diagram · describes the maintained content model, not a claim of real-time synchronization</text>
+</svg>
