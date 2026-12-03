@@ -61,6 +61,16 @@ To make high-quality banking knowledge discoverable, structured, accessible, and
 
 We aim to connect banking theory, financial institutions, regulation, technology, research, and practical implementation in one continuously improving resource.
 
+### Research and technical reference guides
+
+- [International benchmark and project positioning](docs/INTERNATIONAL_BENCHMARK.md)
+- [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
+- [Open-source banking and financial infrastructure map](docs/OPEN_SOURCE_BANKING_STACK.md)
+- [Content model](docs/CONTENT_MODEL.md)
+- [Taxonomy and classification standard](docs/TAXONOMY.md)
+- [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
+
+
 ---
 
 # CONTENTS
@@ -1713,101 +1723,84 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 # ROADMAP
 
-### Phase 1 — Foundation
+### Completed foundation
 
-- [x] Create the public GitHub repository.
-- [x] Establish the project's scope.
-- [ ] Publish the first complete knowledge index.
-- [ ] Review and verify initial resources.
-- [ ] Establish contribution guidelines.
-- [ ] Establish multilingual structure.
+- [x] Establish the 35-category banking and financial-system taxonomy.
+- [x] Publish seven language README editions and website routes.
+- [x] Build the searchable knowledge hub and resource library.
+- [x] Establish GitHub Actions build, citation and deployment workflows.
+- [x] Add content-model, taxonomy, governance and architecture documentation.
+- [x] Add international benchmark, banking data and open-source infrastructure guides.
+- [x] Add automated validation for resource IDs, URLs, descriptions and category references.
 
-### Phase 2 — Knowledge Expansion
+### Current priorities
 
-- [ ] Expand the global central bank directory.
-- [ ] Build a dedicated banking regulation library.
-- [ ] Create a banking research database.
-- [ ] Expand the banking books catalogue.
-- [ ] Create a structured course directory.
-- [ ] Expand the FinTech company directory.
-- [ ] Build a banking technology and software catalogue.
+- [ ] Add automated external-link monitoring with retry and false-positive handling.
+- [ ] Add source review dates, lifecycle states and editorial provenance to resource records.
+- [ ] Expand institution-level directories by jurisdiction and region.
+- [ ] Add structured learning paths for banking students and professional roles.
+- [ ] Add dataset metadata: coverage, frequency, units, series identifiers and API access.
+- [ ] Expand specialist coverage of treasury, ALM, bank resolution, deposit insurance, trade finance and Islamic finance.
+- [ ] Improve localization of category descriptions, topic names and resource metadata across all seven languages.
 
-### Phase 3 — Technical Infrastructure
+### Longer-term product development
 
-- [ ] Automated broken-link checking.
-- [ ] GitHub Actions workflows.
-- [ ] Resource metadata standards.
-- [ ] Topic-specific Markdown indexes.
-- [ ] API and dataset catalogue.
-- [ ] Open-source project evaluation criteria.
-
-### Phase 4 — Global Community
-
-- [ ] Persian edition.
-- [ ] Arabic edition.
-- [ ] Simplified Chinese edition.
-- [ ] International contributors.
-- [ ] Academic and industry collaboration.
-- [ ] Periodic research updates.
-- [ ] Community-driven resource reviews.
+- [ ] Build a dedicated research and publication index with DOI and publisher metadata.
+- [ ] Build a software comparison catalogue with verified licenses, release activity and architecture roles.
+- [ ] Add interactive country and institution comparison views using documented public datasets.
+- [ ] Add API and standards implementation guides with versioned references.
+- [ ] Establish a recurring editorial review cycle and contributor review process.
+- [ ] Publish transparent release notes and dataset update logs.
 
 ---
 
 # PROJECT STRUCTURE
 
-The repository is designed to evolve into a structured knowledge base.
+The repository combines an Astro website, a structured TypeScript knowledge registry, multilingual README editions, editorial documentation and automated quality checks.
 
 ```text
 awesome-banking/
-│
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── workflows/
+│   └── PULL_REQUEST_TEMPLATE.md
+├── docs/
+│   ├── INTERNATIONAL_BENCHMARK.md
+│   ├── DATA_AND_RESEARCH_SOURCES.md
+│   ├── OPEN_SOURCE_BANKING_STACK.md
+│   ├── CONTENT_MODEL.md
+│   ├── TAXONOMY.md
+│   ├── TECHNICAL_ARCHITECTURE.md
+│   ├── GOVERNANCE.md
+│   └── ...
+├── public/
+│   └── favicon.svg
+├── scripts/
+│   ├── check-data.mjs
+│   └── check-site.mjs
+├── src/
+│   ├── components/
+│   ├── data/
+│   │   ├── knowledge.ts
+│   │   ├── category-locales.ts
+│   │   └── locales.ts
+│   ├── layouts/
+│   ├── pages/
+│   └── styles/
 ├── README.md
 ├── README.fa.md
 ├── README.ar.md
 ├── README.zh-CN.md
-│
+├── README.es.md
+├── README.hi.md
+├── README.fr.md
 ├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── CHANGELOG.md
-├── LICENSE
-│
-├── resources/
-│   ├── banking-fundamentals.md
-│   ├── central-banking.md
-│   ├── commercial-banking.md
-│   ├── investment-banking.md
-│   ├── islamic-finance.md
-│   ├── regulation.md
-│   ├── risk-management.md
-│   ├── treasury-alm.md
-│   ├── payments.md
-│   ├── digital-banking.md
-│   ├── fintech.md
-│   ├── open-banking.md
-│   ├── core-banking.md
-│   ├── artificial-intelligence.md
-│   ├── data-analytics.md
-│   ├── blockchain-tokenization.md
-│   ├── aml-kyc.md
-│   ├── cybersecurity.md
-│   ├── trade-finance.md
-│   ├── sustainable-finance.md
-│   ├── research.md
-│   ├── books.md
-│   ├── courses.md
-│   ├── datasets.md
-│   └── open-source.md
-│
-├── docs/
-│   ├── en/
-│   ├── fa/
-│   ├── ar/
-│   └── zh-CN/
-│
-└── .github/
-    ├── ISSUE_TEMPLATE/
-    ├── PULL_REQUEST_TEMPLATE.md
-    └── workflows/
+├── CITATION.cff
+├── package.json
+└── astro.config.mjs
 ```
+
+The resource registry is currently maintained in src/data/knowledge.ts. Documentation describes both implemented behavior and explicitly identified future work; a proposed schema or roadmap item must not be interpreted as an already shipped feature.
 
 ---
 
