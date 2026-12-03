@@ -1,0 +1,173 @@
+import type { BankingResource } from './knowledge';
+
+type ResourceSummary = Record<string, string>;
+const summaries: Record<string, ResourceSummary> = {
+  bis: {
+    fa: 'پژوهش‌ها، آمارها و همکاری‌های بین بانک‌های مرکزی در زمینه سیاست پولی و ثبات مالی.',
+    ar: 'بحوث وإحصاءات وتعاون بين البنوك المركزية في السياسة النقدية والاستقرار المالي.',
+    'zh-cn': '提供中央银行合作、货币政策、金融稳定研究及国际金融统计。',
+    es: 'Investigación, estadísticas y cooperación entre bancos centrales sobre política monetaria y estabilidad financiera.',
+    hi: 'मौद्रिक नीति और वित्तीय स्थिरता पर केंद्रीय बैंकों के शोध, आँकड़े और सहयोग।',
+    fr: 'Recherches, statistiques et coopération entre banques centrales sur la politique monétaire et la stabilité financière.',
+  },
+  'basel-framework': {
+    fa: 'مجموعه یکپارچه استانداردهای احتیاطی جهانی برای بانک‌های فعال در سطح بین‌المللی.',
+    ar: 'مجموعة موحدة من المعايير الاحترازية العالمية للبنوك العاملة دولياً.',
+    'zh-cn': '面向国际活跃银行的全球审慎监管标准汇编。',
+    es: 'Compendio de normas prudenciales mundiales para bancos con actividad internacional.',
+    hi: 'अंतरराष्ट्रीय स्तर पर सक्रिय बैंकों के लिए वैश्विक विवेकपूर्ण मानकों का संकलन।',
+    fr: 'Référentiel consolidé des normes prudentielles mondiales applicables aux banques actives à l’international.',
+  },
+  imf: {
+    fa: 'تحلیل کشورها، پژوهش‌های پولی و مالی، توسعه ظرفیت و داده‌های اقتصاد جهانی.',
+    ar: 'تحليلات الدول والبحوث النقدية والمالية وتنمية القدرات والبيانات الاقتصادية العالمية.',
+    'zh-cn': '提供国别分析、货币与金融研究、能力建设及全球经济数据。',
+    es: 'Análisis de países, investigación monetaria y financiera, desarrollo de capacidades y datos económicos mundiales.',
+    hi: 'देश विश्लेषण, मौद्रिक और वित्तीय शोध, क्षमता विकास तथा वैश्विक आर्थिक आँकड़े।',
+    fr: 'Analyses nationales, recherches monétaires et financières, renforcement des capacités et données économiques mondiales.',
+  },
+  'imf-fsi': {
+    fa: 'درگاه رسمی شاخص‌های سلامت مالی و داده‌های کلان مالی صندوق بین‌المللی پول.',
+    ar: 'بوابة رسمية لمؤشرات السلامة المالية والبيانات المالية الكلية لصندوق النقد الدولي.',
+    'zh-cn': '国际货币基金组织金融稳健性指标及宏观金融数据官方门户。',
+    es: 'Portal oficial del FMI con indicadores de solidez financiera y conjuntos de datos macrofinancieros.',
+    hi: 'IMF के वित्तीय सुदृढ़ता संकेतकों और व्यापक वित्तीय डेटासेट का आधिकारिक पोर्टल।',
+    fr: 'Portail officiel du FMI consacré aux indicateurs de solidité financière et aux données macrofinancières.',
+  },
+  'world-bank': {
+    fa: 'شاخص‌های توسعه، دسترسی مالی و اقتصاد کلان با پوشش کشورهای مختلف.',
+    ar: 'مؤشرات التنمية والوصول المالي والاقتصاد الكلي مع تغطية على مستوى البلدان.',
+    'zh-cn': '提供各国发展、金融普惠及宏观经济指标。',
+    es: 'Indicadores de desarrollo, acceso financiero y macroeconomía con cobertura por país.',
+    hi: 'देश-स्तरीय विकास, वित्तीय पहुँच और व्यापक आर्थिक संकेतक।',
+    fr: 'Indicateurs de développement, d’accès financier et de macroéconomie couvrant de nombreux pays.',
+  },
+  'world-bank-global-findex': {
+    fa: 'داده‌های جهانی درباره مالکیت حساب، پرداخت، پس‌انداز، استقراض و تاب‌آوری مالی.',
+    ar: 'بيانات عالمية عن امتلاك الحسابات والمدفوعات والادخار والاقتراض والقدرة على الصمود المالي.',
+    'zh-cn': '全球账户持有、支付、储蓄、借贷和财务韧性调查数据。',
+    es: 'Evidencia mundial sobre cuentas, pagos, ahorro, crédito y resiliencia financiera.',
+    hi: 'खाता स्वामित्व, भुगतान, बचत, उधार और वित्तीय लचीलेपन पर वैश्विक साक्ष्य।',
+    fr: 'Données mondiales sur la détention de comptes, les paiements, l’épargne, le crédit et la résilience financière.',
+  },
+  'federal-reserve': {
+    fa: 'سیاست پولی، نظارت بانکی، ثبات مالی، سامانه‌های پرداخت و داده‌های رسمی آمریکا.',
+    ar: 'السياسة النقدية والرقابة المصرفية والاستقرار المالي وأنظمة الدفع والبيانات الرسمية الأمريكية.',
+    'zh-cn': '美国货币政策、银行监管、金融稳定、支付系统及官方数据。',
+    es: 'Política monetaria, supervisión bancaria, estabilidad financiera, pagos y datos oficiales de Estados Unidos.',
+    hi: 'अमेरिकी मौद्रिक नीति, बैंक पर्यवेक्षण, वित्तीय स्थिरता, भुगतान प्रणालियाँ और आधिकारिक डेटा।',
+    fr: 'Politique monétaire, supervision bancaire, stabilité financière, paiements et données officielles des États-Unis.',
+  },
+  fred: {
+    fa: 'پایگاه سری‌های زمانی اقتصادی و مالی همراه با ابزارهای نمودار و دریافت داده.',
+    ar: 'قاعدة واسعة للسلاسل الزمنية الاقتصادية والمالية مع أدوات للرسم والتنزيل.',
+    'zh-cn': '提供经济与金融时间序列，并支持图表分析和数据下载。',
+    es: 'Amplia base de series temporales económicas y financieras con herramientas de gráficos y descarga.',
+    hi: 'चार्ट और डाउनलोड टूल के साथ आर्थिक तथा वित्तीय समय-श्रृंखलाओं का व्यापक डेटाबेस।',
+    fr: 'Large base de séries temporelles économiques et financières avec outils de visualisation et de téléchargement.',
+  },
+  ecb: {
+    fa: 'سیاست پولی منطقه یورو، نظارت بانکی، پرداخت‌ها، آمار و ثبات مالی.',
+    ar: 'السياسة النقدية لمنطقة اليورو والرقابة المصرفية والمدفوعات والإحصاءات والاستقرار المالي.',
+    'zh-cn': '涵盖欧元区货币政策、银行监管、支付、统计和金融稳定。',
+    es: 'Política monetaria de la zona euro, supervisión bancaria, pagos, estadísticas y estabilidad financiera.',
+    hi: 'यूरो क्षेत्र की मौद्रिक नीति, बैंक पर्यवेक्षण, भुगतान, आँकड़े और वित्तीय स्थिरता।',
+    fr: 'Politique monétaire de la zone euro, supervision bancaire, paiements, statistiques et stabilité financière.',
+  },
+  eba: {
+    fa: 'مقررات بانکی اتحادیه اروپا، همگرایی نظارتی، تحلیل ریسک و استانداردهای فنی.',
+    ar: 'التنظيم المصرفي للاتحاد الأوروبي والتقارب الرقابي وتحليل المخاطر والمعايير الفنية.',
+    'zh-cn': '欧盟银行监管、监管趋同、风险分析及技术标准。',
+    es: 'Regulación bancaria de la UE, convergencia supervisora, análisis de riesgos y normas técnicas.',
+    hi: 'EU बैंकिंग विनियमन, पर्यवेक्षणीय समन्वय, जोखिम विश्लेषण और तकनीकी मानक।',
+    fr: 'Réglementation bancaire de l’UE, convergence prudentielle, analyse des risques et normes techniques.',
+  },
+  'bank-of-england': {
+    fa: 'سیاست پولی، مقررات احتیاطی، ثبات مالی و نظارت بر سامانه‌های پرداخت بریتانیا.',
+    ar: 'السياسة النقدية والتنظيم الاحترازي والاستقرار المالي والإشراف على أنظمة الدفع في المملكة المتحدة.',
+    'zh-cn': '英国货币政策、审慎监管、金融稳定及支付系统监督。',
+    es: 'Política monetaria, regulación prudencial, estabilidad financiera y supervisión de pagos del Reino Unido.',
+    hi: 'ब्रिटेन की मौद्रिक नीति, विवेकपूर्ण विनियमन, वित्तीय स्थिरता और भुगतान प्रणाली पर्यवेक्षण।',
+    fr: 'Politique monétaire, réglementation prudentielle, stabilité financière et surveillance des paiements au Royaume-Uni.',
+  },
+  fatf: {
+    fa: 'استانداردهای بین‌المللی مقابله با پول‌شویی، تأمین مالی تروریسم و اشاعه سلاح.',
+    ar: 'المعايير الدولية لمكافحة غسل الأموال وتمويل الإرهاب وتمويل انتشار الأسلحة.',
+    'zh-cn': '打击洗钱、恐怖主义融资及大规模杀伤性武器扩散融资的国际标准。',
+    es: 'Estándares internacionales contra el blanqueo de capitales y la financiación del terrorismo y la proliferación.',
+    hi: 'धन शोधन, आतंकवाद वित्तपोषण और प्रसार वित्तपोषण से निपटने के अंतरराष्ट्रीय मानक।',
+    fr: 'Normes internationales de lutte contre le blanchiment, le financement du terrorisme et de la prolifération.',
+  },
+  swift: {
+    fa: 'استانداردهای پیام‌رسانی مالی برای ارتباطات و تبادل داده در تراکنش‌های فرامرزی.',
+    ar: 'معايير الرسائل المالية لدعم الاتصالات وتبادل البيانات في المعاملات العابرة للحدود.',
+    'zh-cn': '支持跨境金融通信与数据交换的金融报文标准。',
+    es: 'Estándares de mensajería financiera para la comunicación y el intercambio de datos transfronterizos.',
+    hi: 'सीमा-पार वित्तीय संचार और डेटा विनिमय के लिए वित्तीय संदेश मानक।',
+    fr: 'Normes de messagerie financière pour les communications et les échanges de données transfrontaliers.',
+  },
+  iso20022: {
+    fa: 'الگوی جهانی پیام‌های صنعت مالی و منابع پیاده‌سازی مرتبط با آن.',
+    ar: 'مخطط عالمي لرسائل القطاع المالي وموارد التنفيذ المرتبطة به.',
+    'zh-cn': '金融行业通用报文方案及相关实施资源。',
+    es: 'Esquema universal de mensajes financieros y recursos relacionados con su implementación.',
+    hi: 'वित्तीय उद्योग के सार्वभौमिक संदेश ढाँचे और उसके कार्यान्वयन संसाधन।',
+    fr: 'Schéma universel de messages du secteur financier et ressources associées à sa mise en œuvre.',
+  },
+  'bis-innovation': {
+    fa: 'پروژه‌های نوآوری بانک‌های مرکزی در پرداخت، ارز دیجیتال، توکن‌سازی و فناوری نظارتی.',
+    ar: 'مشروعات ابتكار البنوك المركزية في المدفوعات والعملات الرقمية والترميز والتكنولوجيا الرقابية.',
+    'zh-cn': '中央银行在支付、数字货币、代币化和监管科技领域的创新项目。',
+    es: 'Proyectos de innovación de bancos centrales en pagos, monedas digitales, tokenización y tecnología supervisora.',
+    hi: 'भुगतान, डिजिटल मुद्रा, टोकनाइजेशन और पर्यवेक्षी प्रौद्योगिकी में केंद्रीय बैंक नवाचार परियोजनाएँ।',
+    fr: 'Projets d’innovation des banques centrales dans les paiements, les monnaies numériques, la tokenisation et la technologie de supervision.',
+  },
+  fsb: {
+    fa: 'پایش بین‌المللی و توصیه‌های سیاستی درباره ثبات مالی جهانی و ریسک‌های سیستمی.',
+    ar: 'متابعة دولية وتوصيات سياساتية بشأن الاستقرار المالي العالمي والمخاطر النظامية.',
+    'zh-cn': '全球金融稳定监测及系统性风险政策建议。',
+    es: 'Seguimiento internacional y recomendaciones sobre estabilidad financiera mundial y riesgos sistémicos.',
+    hi: 'वैश्विक वित्तीय स्थिरता और प्रणालीगत जोखिमों पर अंतरराष्ट्रीय निगरानी तथा नीतिगत सिफारिशें।',
+    fr: 'Suivi international et recommandations concernant la stabilité financière mondiale et les risques systémiques.',
+  },
+  'bis-cyber': {
+    fa: 'اصول تاب‌آوری عملیاتی و انتظارات نظارتی مرتبط با تداوم خدمات بانکی.',
+    ar: 'مبادئ المرونة التشغيلية والتوقعات الرقابية المرتبطة باستمرارية الخدمات المصرفية.',
+    'zh-cn': '银行运营韧性原则及相关监管预期。',
+    es: 'Principios de resiliencia operativa y expectativas supervisoras para los bancos.',
+    hi: 'बैंकों की परिचालन मजबूती के सिद्धांत और संबंधित पर्यवेक्षी अपेक्षाएँ।',
+    fr: 'Principes de résilience opérationnelle et attentes prudentielles applicables aux banques.',
+  },
+  ifrs: {
+    fa: 'فهرست رسمی استانداردهای گزارشگری مالی بین‌المللی و منابع پشتیبان.',
+    ar: 'الفهرس الرسمي للمعايير الدولية لإعداد التقارير المالية والمواد الداعمة.',
+    'zh-cn': '国际财务报告准则官方目录及配套资料。',
+    es: 'Catálogo oficial de normas internacionales de información financiera y materiales complementarios.',
+    hi: 'अंतरराष्ट्रीय वित्तीय रिपोर्टिंग मानकों की आधिकारिक सूची और सहायक सामग्री।',
+    fr: 'Catalogue officiel des normes internationales d’information financière et de leurs ressources complémentaires.',
+  },
+  'bis-cbdc': {
+    fa: 'پژوهش بانک‌های مرکزی درباره ارز دیجیتال خرد و عمده‌فروشی و پروژه‌های مرتبط.',
+    ar: 'بحوث البنوك المركزية حول العملات الرقمية للأفراد والجملة والمشروعات ذات الصلة.',
+    'zh-cn': '中央银行关于零售型和批发型央行数字货币的研究与项目资料。',
+    es: 'Investigación de bancos centrales sobre monedas digitales minoristas y mayoristas y proyectos relacionados.',
+    hi: 'खुदरा और थोक केंद्रीय बैंक डिजिटल मुद्रा पर केंद्रीय बैंक शोध और परियोजना सामग्री।',
+    fr: 'Recherches des banques centrales sur les monnaies numériques de détail et de gros et projets associés.',
+  },
+  finos: {
+    fa: 'همکاری متن‌باز و استانداردهای مشترک برای فناوری خدمات مالی.',
+    ar: 'تعاون مفتوح المصدر ومعايير مشتركة لتكنولوجيا الخدمات المالية.',
+    'zh-cn': '金融服务技术领域的开源协作与标准建设。',
+    es: 'Colaboración de código abierto y estándares para la tecnología de servicios financieros.',
+    hi: 'वित्तीय सेवा प्रौद्योगिकी के लिए ओपन-सोर्स सहयोग और मानक।',
+    fr: 'Collaboration open source et normes communes pour les technologies des services financiers.',
+  },
+};
+
+export function localizedResourceDescription(resource: BankingResource, locale: string): string {
+  return summaries[resource.id]?.[locale] ?? resource.description;
+}
+
+export function hasLocalizedResourceDescription(resource: BankingResource, locale: string): boolean {
+  return locale === 'en' || Boolean(summaries[resource.id]?.[locale]);
+}
