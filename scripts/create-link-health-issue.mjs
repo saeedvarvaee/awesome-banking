@@ -17,6 +17,7 @@ const headers = {
 };
 const title = '[Resource monitoring] Broken curated links detected';
 const lines = broken.map((item) => '- [' + item.title + '](' + item.url + ') — HTTP ' + item.status + ' (' + item.id + ')');
+const runUrl = (process.env.GITHUB_SERVER_URL ?? 'https://github.com') + '/' + repository + '/actions/runs/' + process.env.GITHUB_RUN_ID;
 const body = [
   'The scheduled resource monitor found URLs returning HTTP 404 or 410.',
   '',
@@ -27,7 +28,7 @@ const body = [
   '',
   'Verify the publisher URL and update the resource registry. A failed automated check is a review signal, not permission to replace a source with an unverified mirror.',
   '',
-  'The complete check summary is available in the linked GitHub Actions run.'
+  'Workflow run: ' + runUrl
 ].join('\n');
 
 const response = await fetch(api + '/issues?state=open&per_page=100', { headers, signal: AbortSignal.timeout(20000) });
