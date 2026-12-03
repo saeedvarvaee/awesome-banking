@@ -28,7 +28,6 @@ This glossary standardizes high-frequency banking terms across the seven site la
 | Model risk management | مدیریت ریسک مدل | إدارة مخاطر النماذج | 模型风险管理 | gestión del riesgo de modelo | मॉडल जोखिम प्रबंधन | gestion du risque de modèle |
 | Beneficial ownership | مالکیت ذی‌نفعانه | الملكية المستفيدة | 受益所有权 | titularidad real | लाभकारी स्वामित्व | bénéficiaire effectif |
 | Straight-through processing (STP) | پردازش مستقیم و بدون مداخله | المعالجة المباشرة | 直通式处理 | procesamiento directo | सीधे-से-सीधे प्रसंस्करण | traitement direct |
-| Net stable funding ratio (NSFR) | نسبت خالص تأمین مالی باثبات | نسبة صافي التمويل المستقر | 净稳定资金比率 | coeficiente de financiación estable neta | शुद्ध स्थिर वित्तपोषण अनुपात | ratio de financement stable net |
 | Deposit beta | بتای سپرده | معامل بيتا للودائع | 存款贝塔系数 | beta de depósitos | जमा बीटा | bêta des dépôts |
 | Funds transfer pricing | قیمت‌گذاری انتقال وجوه | تسعير تحويل الأموال | 资金转移定价 | precios de transferencia de fondos | निधि अंतरण मूल्य निर्धारण | tarification des fonds internes |
 | Financial soundness indicators (FSIs) | شاخص‌های سلامت مالی | مؤشرات السلامة المالية | 金融稳健性指标 | indicadores de solidez financiera | वित्तीय सुदृढ़ता संकेतक | indicateurs de solidité financière |
