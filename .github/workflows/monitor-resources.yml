@@ -8,6 +8,8 @@ on:
 permissions:
   contents: read
   issues: write
+  pull-requests: read
+  actions: read
 
 concurrency:
   group: resource-link-monitor
@@ -32,12 +34,17 @@ jobs:
         continue-on-error: true
         run: node scripts/check-resource-links.mjs
 
-      - name: Upload timestamped resource health report
+      - name: Check repository activity and maintenance signals
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/check-repository-health.mjs
+
+      - name: Upload maintenance health reports
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: resource-link-health
-          path: reports/resource-link-health.json
+          name: awesome-banking-maintenance-health
+          path: reports/*.json
           if-no-files-found: error
           retention-days: 90
 
