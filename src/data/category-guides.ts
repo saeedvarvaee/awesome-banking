@@ -217,47 +217,4 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     analystQuestions: ['Is the project actively maintained by more than one person?', 'Can the organisation meet its support obligations?', 'What must be added for auditability, resilience and regulatory compliance?'],
   },
 
-  fintech: {
-    operatingFocus: 'Classify the business model, regulated activity, customer value proposition, revenue source and dependency on banks or payment networks. Assess whether innovation changes distribution, underwriting or infrastructure.',
-    metrics: ['Customer acquisition and retention', 'Gross margin and contribution margin', 'Payment volume or assets under management where relevant', 'Fraud, credit loss and regulatory incident rates'],
-    controlPoints: ['Map licenses and regulatory perimeter by jurisdiction', 'Assess partner-bank, processor and cloud dependencies', 'Review data consent, model governance and consumer outcomes'],
-    analystQuestions: ['Which part of the financial value chain is being unbundled?', 'What prevents a bank or incumbent from replicating the proposition?', 'Does unit economics remain viable after compliance and fraud costs?'],
-  },
-  books: {
-    operatingFocus: 'Select books by learning objective, edition, mathematical prerequisites, jurisdiction and the date of the underlying regulatory or market material.',
-    metrics: ['Edition and publication year', 'Prerequisite level and topic coverage', 'Exercises, cases and supporting datasets', 'Relevance to current standards and regulation'],
-    controlPoints: ['Check edition changes and errata', 'Use current primary sources for rules that may have changed', 'Distinguish foundational theory from current operating practice'],
-    analystQuestions: ['Does the book teach a transferable framework or only describe one market?', 'Are examples and data still representative?', 'What should be read alongside it to verify current rules?'],
-  },
-  courses: {
-    operatingFocus: 'Evaluate course outcomes, instructor credentials, curriculum depth, assessment quality, workload and recognition. Match the course to a specific capability gap rather than collecting certificates.',
-    metrics: ['Syllabus coverage and learning hours', 'Assessment and completion requirements', 'Practical projects and feedback', 'Credential issuer and recognition conditions'],
-    controlPoints: ['Verify the official provider and current course version', 'Check prerequisites, fees and access restrictions', 'Assess whether the credential is independently recognised'],
-    analystQuestions: ['What task can the learner perform after completion?', 'Does assessment test application or only recall?', 'Is the curriculum current for the relevant jurisdiction and tools?'],
-  },
-  media: {
-    operatingFocus: 'Use podcasts and video as discovery and explanation layers, then follow claims back to original papers, datasets, speeches or regulatory documents.',
-    metrics: ['Publication frequency and date', 'Source links and transcript availability', 'Speaker expertise and disclosed interests', 'Correction and editorial policies'],
-    controlPoints: ['Separate opinion, sponsored content and factual reporting', 'Check whether market commentary is time-sensitive', 'Verify statistics and policy claims against primary sources'],
-    analystQuestions: ['What primary source supports the central claim?', 'Is the speaker describing evidence or offering a forecast?', 'Has the information become outdated since publication?'],
-  },
-  associations: {
-    operatingFocus: 'Identify each organisation’s mandate, membership model, geographic reach, technical committees, standard-setting role and public consultation process.',
-    metrics: ['Membership scope and regional coverage', 'Standards and guidance publication cadence', 'Consultation participation and working groups', 'Public research and event access'],
-    controlPoints: ['Distinguish trade advocacy from independent standard setting', 'Review governance, funding and conflict disclosures', 'Check whether publications are binding, voluntary or informational'],
-    analystQuestions: ['Who does the organisation represent?', 'Does it issue standards, guidance, research or advocacy?', 'Which outputs are useful to practitioners and which to policymakers?'],
-  },
-  careers: {
-    operatingFocus: 'Map roles to capabilities: accounting, credit, treasury, risk, compliance, data, product, technology and leadership. Build evidence of work through projects and measurable outcomes.',
-    metrics: ['Role-specific competency coverage', 'Relevant project and portfolio evidence', 'Professional qualification requirements', 'Market and jurisdiction-specific experience'],
-    controlPoints: ['Verify qualification prerequisites and exemptions', 'Distinguish mandatory licenses from optional credentials', 'Avoid presenting course completion as professional experience'],
-    analystQuestions: ['Which job task can be demonstrated today?', 'What is the next capability bottleneck?', 'Which qualifications are recognised by target employers?'],
-  },
-  glossaries: {
-    operatingFocus: 'Treat definitions as versioned reference data. Record the issuing body, source document, jurisdiction, effective date and context in which a term is used.',
-    metrics: ['Definition source and publication date', 'Jurisdiction and scope coverage', 'Cross-reference completeness', 'Conflicting or superseded definitions'],
-    controlPoints: ['Prefer regulator and standards-body definitions', 'Preserve the original term when translation is ambiguous', 'Flag terms whose meaning differs across accounting, legal and market contexts'],
-    analystQuestions: ['Who defines the term and for what purpose?', 'Is the definition binding or explanatory?', 'Has the term changed across editions or jurisdictions?'],
-  },
-
 };
