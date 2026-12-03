@@ -1,0 +1,33 @@
+---
+import { locales } from '../data/locales';
+
+interface Props {
+  locale: string;
+  homeLabel: string;
+  aboutLabel: string;
+  languageLabel: string;
+}
+
+const { locale, homeLabel, aboutLabel, languageLabel } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href={base + locale + '/'} aria-label="Awesome Banking home">
+      <span class="brand-mark" aria-hidden="true">AB</span>
+      <span class="brand-name">Awesome Banking</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href={base + locale + '/'}>{homeLabel}</a>
+      <a href={base + locale + '/#about'}>{aboutLabel}</a>
+    </nav>
+    <details class="language-menu">
+      <summary aria-label={languageLabel}>{languageLabel}</summary>
+      <ul>
+        {locales.map((item) => (
+          <li><a href={base + item.code + '/'} lang={item.code} hreflang={item.code}>{item.nativeLabel}</a></li>
+        ))}
+      </ul>
+    </details>
+  </div>
+</header>
