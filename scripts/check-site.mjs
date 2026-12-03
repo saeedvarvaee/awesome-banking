@@ -8,12 +8,14 @@ const distRoot = path.join(projectRoot, 'dist');
 const siteOrigin = new URL('https://saeedvarvaee.github.io');
 const basePath = '/awesome-banking';
 const failures = [];
-let checkedLinks = 0;\nlet checkedSeoDocuments = 0;
+let checkedLinks = 0;
+let checkedSeoDocuments = 0;
 
 const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
 const requiredReadmes = ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.md', 'README.es.md', 'README.hi.md', 'README.fr.md'];
 for (const requiredFile of ['sitemap.xml', 'robots.txt']) if (!(await exists(path.join(distRoot, requiredFile)))) failures.push('Missing SEO asset: dist/' + requiredFile);
 for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, readme)))) failures.push('Missing language README: ' + readme);
+
 const requiredPages = [
   'index.html',
   ...locales.map((locale) => locale + '/index.html'),
@@ -33,22 +35,15 @@ for (const locale of locales) for (const id of categoryIds) requiredPages.push(l
 async function exists(filePath) {
   try { await access(filePath, constants.F_OK); return true; } catch { return false; }
 }
-function attribute(html, name) {
-  const match = html.match(new RegExp("\\b" + name + "=\"([^\"]*)\"", "i"));
-  return match?.[1] ?? null;
-}
 function metaContent(html, key, attributeName) {
-  for (const tag of html.match(/<meta\\b[^>]*>/gi) ?? []) {
-    const attribute = tag.match(new RegExp('\\\\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
-    if (attribute === key) return tag.match(/\\bcontent="([^"]*)"/i)?.[1] ?? null;
+  for (const tag of html.match(/<meta\b[^>]*>/gi) ?? []) {
+    const attribute = tag.match(new RegExp('\\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
+    if (attribute === key) return tag.match(/\bcontent="([^"]*)"/i)?.[1] ?? null;
   }
   return null;
 }
-function allAttributes(html, name) {') + '")[^>]*\\\\bcontent="([^"]*)"[^>]*>', 'i');
-  return html.match(expression)?.[1] ?? null;
-}
 function allAttributes(html, name) {
-  const expression = new RegExp("\\b" + name + "=\"([^\"]*)\"", "gi");
+  const expression = new RegExp('\\b' + name + '="([^"]*)"', 'gi');
   return [...html.matchAll(expression)].map((match) => match[1]);
 }
 async function resolveLocalTarget(rawValue, sourceFile) {
@@ -59,7 +54,7 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   if (target.pathname !== basePath && !target.pathname.startsWith(basePath + '/')) {
     failures.push('Internal URL is missing the GitHub Pages base path: ' + rawValue + ' in ' + sourceFile); return;
   }
-  let relativePath = decodeURIComponent(target.pathname.slice(basePath.length));
+  const relativePath = decodeURIComponent(target.pathname.slice(basePath.length));
   let targetPath = path.join(distRoot, relativePath.replace(/^\//, ''));
   if (!relativePath || target.pathname.endsWith('/') || !path.extname(targetPath)) targetPath = path.join(targetPath, 'index.html');
   if (!(await exists(targetPath))) failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
@@ -74,13 +69,14 @@ async function walk(directory) {
   }
   return files;
 }
+
 if (!(await exists(distRoot))) { console.error('dist/ does not exist. Run npm run build first.'); process.exit(1); }
 for (const page of requiredPages) if (!(await exists(path.join(distRoot, page)))) failures.push('Missing required route: dist/' + page);
-const htmlFiles = (await walk(distRoot)).filter((file) => file.endsWith('.html'));
+
 const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
-  const locations = [...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map((match) => match[1]);
+  const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
   const expectedSitemapUrls = 1 + locales.length * (3 + categoryIds.length);
   if (locations.length !== expectedSitemapUrls) failures.push('Sitemap URL count mismatch: expected ' + expectedSitemapUrls + ', found ' + locations.length + '.');
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
@@ -91,19 +87,21 @@ if (await exists(robotsPath)) {
   const robots = await readFile(robotsPath, 'utf8');
   if (!robots.includes('Sitemap: https://saeedvarvaee.github.io/awesome-banking/sitemap.xml')) failures.push('robots.txt is missing the canonical sitemap URL.');
 }
+
+const htmlFiles = (await walk(distRoot)).filter((file) => file.endsWith('.html'));
 for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');
   const relative = path.relative(distRoot, filePath);
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
-  const canonical = html.match(/<link\\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
+  const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
   const ogTitle = metaContent(html, 'og:title', 'property');
   const ogDescription = metaContent(html, 'og:description', 'property');
   const ogUrl = metaContent(html, 'og:url', 'property');
   const twitterCard = metaContent(html, 'twitter:card', 'name');
-  const alternates = [...html.matchAll(/<link\\b[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*>/gi)].map((match) => match[1]);
-  const jsonLd = [...html.matchAll(/<script\\b[^>]*type="application\\/ld\\+json"[^>]*>([\\s\\S]*?)<\\/script>/gi)];
+  const alternates = [...html.matchAll(/<link\b[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*>/gi)].map((match) => match[1]);
+  const jsonLd = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
   if (!description) failures.push('Missing meta description in ' + relative);
   if (!canonical) failures.push('Missing canonical URL in ' + relative);
   if (!ogTitle || !ogDescription || !ogUrl) failures.push('Incomplete Open Graph metadata in ' + relative);
