@@ -4,6 +4,7 @@ import SiteHeader from '../../../components/SiteHeader.astro';
 import { resources, resourceTypes } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
 import { localizedCategoryTitle } from '../../../data/category-locales';
+import { localizedResourceDescription, hasLocalizedResourceDescription } from '../../../data/resource-locales';
 export function getStaticPaths() { return locales.map((locale) => ({ params: { locale: locale.code } })); }
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
