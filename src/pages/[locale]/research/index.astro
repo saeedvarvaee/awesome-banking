@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const copy = {
+  en: { title: 'Research & Data Desk', intro: 'A practical starting point for banking research, official datasets, regulatory references and financial infrastructure.', home: 'Home', about: 'About', language: 'Language', docs: 'Project research guides', data: 'Official data portals', standards: 'Standards and supervision', projects: 'Open-source infrastructure', open: 'Open source', note: 'Always read the original metadata, methodology, licensing terms and publication date before using a dataset or software project.' },
+  fa: { title: 'میز پژوهش و داده', intro: 'نقطه شروعی برای پژوهش بانکی، داده‌های رسمی، مراجع مقرراتی و زیرساخت مالی.', home: 'خانه', about: 'درباره پروژه', language: 'زبان', docs: 'راهنماهای پژوهشی پروژه', data: 'درگاه‌های رسمی داده', standards: 'استانداردها و نظارت', projects: 'زیرساخت متن‌باز', open: 'مشاهده منبع', note: 'پیش از استفاده از داده یا نرم‌افزار، فراداده، روش‌شناسی، شرایط مجوز و تاریخ انتشار منبع اصلی را بررسی کنید.' },
+  ar: { title: 'مكتب البحث والبيانات', intro: 'نقطة انطلاق عملية للبحوث المصرفية والبيانات الرسمية والمراجع التنظيمية والبنية التحتية المالية.', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', docs: 'أدلة البحث في المشروع', data: 'بوابات البيانات الرسمية', standards: 'المعايير والرقابة', projects: 'البنية التحتية مفتوحة المصدر', open: 'افتح المصدر', note: 'راجع البيانات الوصفية والمنهجية وشروط الترخيص وتاريخ النشر في المصدر الأصلي قبل استخدام البيانات أو البرامج.' },
+  'zh-cn': { title: '研究与数据中心', intro: '银行研究、官方数据集、监管参考资料和金融基础设施的实用入口。', home: '首页', about: '关于项目', language: '语言', docs: '项目研究指南', data: '官方数据门户', standards: '标准与监管', projects: '开源金融基础设施', open: '打开来源', note: '使用数据集或软件项目前，请先查阅原始元数据、方法说明、许可条款和发布日期。' },
+  es: { title: 'Centro de investigación y datos', intro: 'Un punto de partida práctico para investigar banca, consultar datos oficiales, normas y tecnología financiera.', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma', docs: 'Guías de investigación del proyecto', data: 'Portales oficiales de datos', standards: 'Normas y supervisión', projects: 'Infraestructura de código abierto', open: 'Abrir fuente', note: 'Antes de utilizar datos o software, consulte los metadatos, la metodología, la licencia y la fecha de publicación de la fuente original.' },
+  hi: { title: 'शोध और डेटा केंद्र', intro: 'बैंकिंग शोध, आधिकारिक डेटासेट, नियामकीय संदर्भ और वित्तीय अवसंरचना के लिए व्यावहारिक प्रवेश बिंदु।', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', docs: 'परियोजना शोध मार्गदर्शिकाएँ', data: 'आधिकारिक डेटा पोर्टल', standards: 'मानक और पर्यवेक्षण', projects: 'ओपन-सोर्स अवसंरचना', open: 'मूल स्रोत खोलें', note: 'डेटा या सॉफ्टवेयर का उपयोग करने से पहले मूल मेटाडेटा, पद्धति, लाइसेंस शर्तें और प्रकाशन तिथि जाँचें।' },
+  fr: { title: 'Espace recherche et données', intro: 'Un point de départ pratique pour la recherche bancaire, les jeux de données officiels, les normes et les infrastructures financières.', home: 'Accueil', about: 'À propos', language: 'Langue', docs: 'Guides de recherche du projet', data: 'Portails officiels de données', standards: 'Normes et supervision', projects: 'Infrastructure open source', open: 'Ouvrir la source', note: 'Avant d’utiliser un jeu de données ou un logiciel, consultez les métadonnées, la méthodologie, la licence et la date de publication de la source originale.' },
+}[locale] ?? { title: 'Research & Data Desk', intro: 'Banking research and data references.', home: 'Home', about: 'About', language: 'Language', docs: 'Project guides', data: 'Official data portals', standards: 'Standards', projects: 'Open-source projects', open: 'Open source', note: 'Check the original source before use.' };
+
+const groups = [
+  { title: copy.docs, items: [
+    { name: 'International benchmark', detail: 'How the project compares with specialist directories, institutional data portals and financial infrastructure projects.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/INTERNATIONAL_BENCHMARK.md' },
+    { name: 'Banking data and research guide', detail: 'Official data portals, research series, metadata and cross-country comparability cautions.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATA_AND_RESEARCH_SOURCES.md' },
+    { name: 'Open-source banking stack', detail: 'A role-based map of core banking, ledgers, payment orchestration, interoperability and financial data tools.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/OPEN_SOURCE_BANKING_STACK.md' },
+  ]},
+  { title: copy.data, items: [
+    { name: 'BIS Data Portal', detail: 'International banking statistics, global liquidity, credit and debt securities.', url: 'https://data.bis.org/' },
+    { name: 'IMF Data Explorer', detail: 'Financial Soundness Indicators, Financial Access Survey and macro-financial datasets.', url: 'https://data.imf.org/en/Data-Explorer' },
+    { name: 'World Bank FinData', detail: 'Financial-system depth, access, efficiency and stability across economies.', url: 'https://data.worldbank.org/collections/findata' },
+    { name: 'Global Findex 2025', detail: 'Household-level evidence on account ownership, payments, savings and borrowing.', url: 'https://www.worldbank.org/en/publication/globalfindex/report' },
+    { name: 'ECB Data Portal', detail: 'Euro-area monetary, financial and economic statistics.', url: 'https://data.ecb.europa.eu/' },
+    { name: 'FRED', detail: 'Economic and financial time series with charting and download tools.', url: 'https://fred.stlouisfed.org/' },
+  ]},
+  { title: copy.standards, items: [
+    { name: 'Basel Framework', detail: 'Global prudential standards for internationally active banks.', url: 'https://www.bis.org/basel_framework/' },
+    { name: 'ISO 20022', detail: 'Financial-industry messaging scheme and implementation resources.', url: 'https://www.iso20022.org/' },
+    { name: 'FATF Recommendations', detail: 'International standards for AML, CFT and proliferation-financing controls.', url: 'https://www.fatf-gafi.org/en/topics/fatf-recommendations.html' },
+    { name: 'EBA Single Rulebook', detail: 'EU banking regulatory and technical standards reference.', url: 'https://www.eba.europa.eu/regulation-and-policy/single-rulebook' },
+  ]},
+  { title: copy.projects, items: [
+    { name: 'Apache Fineract', detail: 'Open-source core banking engine and technical documentation.', url: 'https://fineract.apache.org/docs/stable/' },
+    { name: 'Mojaloop', detail: 'Interoperable real-time payment ecosystem software and specifications.', url: 'https://mojaloop.io/' },
+    { name: 'Hyperswitch', detail: 'Payment orchestration software; check component-level license terms.', url: 'https://github.com/juspay/hyperswitch' },
+    { name: 'TigerBeetle', detail: 'A high-performance database designed for financial transaction workloads.', url: 'https://github.com/tigerbeetle/tigerbeetle' },
+    { name: 'OpenBB', detail: 'Open-source platform for financial data and research workflows.', url: 'https://github.com/OpenBB-finance/OpenBB' },
+  ]},
+];
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main id="main-content" class="library-page">
+    <section class="library-hero">
+      <p class="eyebrow">RESEARCH DESK / SOURCE DIRECTORY</p>
+      <h1>{copy.title}</h1>
+      <p>{copy.intro}</p>
+    </section>
+    <section class="library-content">
+      {groups.map((group) => (
+        <div class="resource-group">
+          <h2>{group.title}</h2>
+          <div class="resource-list">
+            {group.items.map((item) => (
+              <article class="resource-card">
+                <h3>{item.name}</h3>
+                <p>{item.detail}</p>
+                <a class="text-link" href={item.url} target="_blank" rel="noopener noreferrer">{copy.open} ↗</a>
+              </article>
+            ))}
+          </div>
+        </div>
+      ))}
+      <p class="knowledge-empty">{copy.note}</p>
+    </section>
+  </main>
+</BaseLayout>

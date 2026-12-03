@@ -40,5 +40,8 @@ jobs:
       - name: Build static site
         run: npm run build
 
+      - name: Validate resource registry and taxonomy references
+        run: npm run test:data
+
       - name: Validate routes, metadata, and internal links
         run: npm run test:site

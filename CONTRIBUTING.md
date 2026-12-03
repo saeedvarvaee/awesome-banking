@@ -87,14 +87,17 @@ Do not submit pirated books or unauthorized copies.
 
 ## 7. Multilingual Contributions
 
-Awesome Banking supports four languages:
+Awesome Banking currently publishes seven interface and README languages:
 
 - English
 - Persian
 - Arabic
 - Simplified Chinese
+- Spanish
+- Hindi
+- French
 
-English is the primary reference language.
+English is the primary reference language. The English edition is the editorial source of truth. A translated interface does not imply that every resource description, technical term, or external publication has been translated.
 
 Translations should preserve the original meaning, terminology, and structure.
 

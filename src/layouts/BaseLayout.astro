@@ -12,9 +12,12 @@ interface Props {
 
 const { lang, dir = 'ltr', title, description, skipLabel = 'Skip to content' } = Astro.props;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const currentLocale = lang.toLowerCase() === 'zh-cn' ? 'zh-cn' : lang.toLowerCase();
+const localePrefix = import.meta.env.BASE_URL + currentLocale + '/';
+const routeSuffix = Astro.url.pathname.startsWith(localePrefix) ? Astro.url.pathname.slice(localePrefix.length) : '';
 const alternateLocales = locales.map((locale) => ({
   lang: locale.code === 'zh-cn' ? 'zh-CN' : locale.code,
-  href: new URL(import.meta.env.BASE_URL + locale.code + '/', Astro.site),
+  href: new URL(import.meta.env.BASE_URL + locale.code + '/' + routeSuffix, Astro.site),
 }));
 ---
 <!doctype html>

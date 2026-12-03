@@ -12,7 +12,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "test:site": "node scripts/check-site.mjs"
+    "test:site": "node scripts/check-site.mjs",
+    "test:data": "node scripts/check-data.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
