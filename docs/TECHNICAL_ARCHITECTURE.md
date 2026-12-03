@@ -186,26 +186,23 @@ GitHub Pages is a static host. The site must not assume server-side rendering, s
 
 ## 5. Technology choices
 
-### 5.1 Approved baseline
+### 5.1 Current technology baseline
 
-| Concern | Baseline | Architectural reason |
+The table records technologies verified in the current repository. It does not list aspirational tools as if they were installed or in production.
+
+| Concern | Current implementation | Evidence / boundary |
 |---|---|---|
-| Web framework | Astro | Content-oriented static generation with limited client JavaScript |
-| Language | TypeScript | Typed interfaces and safer application code |
-| Content format | Markdown, with MDX only when justified | Reviewable, portable, version-controlled content |
-| Content validation | Astro Content Collections and schema validation | Fail early when metadata is malformed |
-| Styling | Tailwind CSS | Consistent utility-based styling and design-token integration |
-| Search | Pagefind | Static search without a search server |
-| Source control | Git and GitHub | Review history, issues, pull requests, and collaboration |
-| CI/CD | GitHub Actions | Repository-native validation and deployment |
-| Hosting | GitHub Pages | Static hosting with low operational overhead |
-| Unit testing | Vitest or an equivalent lightweight runner | Fast tests for pure functions and validation logic |
-| Browser testing | Playwright, when interaction coverage warrants it | Verify real rendered behavior |
-| Accessibility testing | axe-core integration plus manual review | Automated detection complemented by human testing |
-| Formatting | Prettier | Consistent formatting of code and supported content |
-| Linting | ESLint with TypeScript-aware rules | Catch common code defects and unsafe patterns |
+| Static site framework | Astro 7.4.14 | `package.json`; static output in `astro.config.mjs` |
+| Application language | TypeScript | Astro pages, components and data registries |
+| Styling | Tailwind CSS v4 through Vite, plus CSS custom properties | `package.json`, `astro.config.mjs`, `src/styles/` |
+| Canonical content data | Typed TypeScript registries | `src/data/knowledge.ts` and adjacent locale/guide files |
+| Validation | Astro checks, registry checks, generated-site checks and citation validation | `npm run check`, `npm run test:data`, `npm run test:site`, GitHub Actions |
+| Package management | npm with committed lockfile | `package-lock.json`; automation uses `npm ci` |
+| CI/CD | GitHub Actions | `.github/workflows/ci.yml` and `deploy.yml` |
+| Hosting | GitHub Pages | Static artifact deployed from `main` |
+| External-link monitoring | Scheduled Node.js script | `scripts/check-resource-links.mjs`; HTTP reachability only |
 
-The project MUST use supported, mutually compatible releases at implementation time. This document intentionally does not freeze package versions. The package manifest and lockfile define the exact installed versions and must be reviewed as part of dependency updates.
+No dedicated Pagefind, Vitest, Playwright, axe-core, Prettier or ESLint dependency is declared in the current package manifest. These tools are not part of the shipped baseline. Introduce one only when a concrete testing or product need justifies its maintenance cost and the repository is updated to use it.
 
 ### 5.2 Framework selection rules
 
