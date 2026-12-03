@@ -34,7 +34,7 @@ function attribute(html, name) {
   return match?.[1] ?? null;
 }
   const expression = new RegExp("\\b" + name + "=\"([^\"]*)\"", "gi");
-  const expression = new RegExp("\\b" + name + "=[\"\']([^\"\']*)[\"\']", "gi");
+  const expression = new RegExp("\\b" + name + "=\"([^\"]*)\"", "gi");
   return [...html.matchAll(expression)].map((match) => match[1]);
 }
 async function resolveLocalTarget(rawValue, sourceFile) {
