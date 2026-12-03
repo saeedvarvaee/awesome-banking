@@ -26,7 +26,7 @@ function protect(line){
   if(line.includes("README.fa.md")&&line.includes("README.ar.md")&&line.includes("README.zh-CN.md")) return {text:line,tokens,skip:"selector"};
   const code=new RegExp(BT+"{1,3}[^"+BT+"]*"+BT+"{1,3}","g");
   const patterns=[
-    /!\[[^\]]*\]\([^)]*\)/g,code,/\]\([^)]*\)/g,/<https?:\/\/[^>]+>/g,
+    /!\[/g,code,/\]\([^)]*\)/g,/<https?:\/\/[^>]+>/g,/&(?:[A-Za-z]+|#\d+|#x[0-9a-f]+);/gi,
     /https?:\/\/[^\s)<>"']+/g,/<[^>]+>/g,/\[[^\]]+\]:\s*\S+/g,
     /(?:^|[\s(])(?:\.{0,2}\/)?[\w./-]+\.(?:md|mjs|js|ts|json|ya?ml|svg|cff|csv|pdf|txt)(?=$|[\s),])/gi,
     /^\s{0,3}#{1,6}\s+/g,/^\s{0,3}>\s?/g,/^\s*(?:[-+*]|\d+[.)])\s+/g,
@@ -38,7 +38,7 @@ function protect(line){
   return {text,tokens,skip:false};
 }
 function restore(text,tokens){
-  for(const [marker,value] of tokens){if(!text.includes(marker))throw new Error("Translation altered protected Markdown token "+marker);text=text.replaceAll(marker,value);}
+  for(const [marker,value] of tokens){if(text.split(marker).length-1!==1)throw new Error("Translation altered or duplicated protected Markdown token "+marker);text=text.replace(marker,value);}
   if(/ZXQPH\d{4}XQZ/.test(text))throw new Error("Protected Markdown token was corrupted.");
   return text;
 }
