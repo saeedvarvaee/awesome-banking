@@ -49,5 +49,8 @@ jobs:
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
+      - name: Validate maintenance scripts
+        run: node --check scripts/check-resource-links.mjs && node --check scripts/create-link-health-issue.mjs
+
       - name: Validate routes, metadata, and internal links
         run: npm run test:site
