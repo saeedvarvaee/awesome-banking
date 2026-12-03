@@ -10,7 +10,7 @@ const markerPattern=/^<!-- i18n-generated: locale=([^;]+); source-sha256=([a-f0-
 function markdownLines(content){
   const out=[];let fence=null,length=0;
   for(const line of content.replace(/\r\n/g,"\n").split("\n")){
-    const m=line.match(/^\s{0,3}(\`{3,}|~{3,})/);
+    const m=line.match(new RegExp("^\\s{0,3}("+BT+"{3,}|~{3,})"));
     if(fence){if(m&&m[1][0]===fence&&m[1].length>=length){fence=null;length=0;}continue;}
     if(m){fence=m[1][0];length=m[1].length;continue;}
     out.push(line);
@@ -20,7 +20,7 @@ function markdownLines(content){
 }
 function slug(s){return s.toLowerCase().replace(/<[^>]*>/g,"").replaceAll(String.fromCharCode(96),"").replace(/[*_~]/g,"").replace(/[^\p{L}\p{N}\p{M}\s-]/gu,"").trim().replace(/\s+/g,"-").replace(/-+/g,"-");}
 function headings(c){const seen=new Map();return markdownLines(c).flatMap(line=>{const m=line.match(/^(#{1,6})\s+(.+)$/);if(!m)return[];const base=slug(m[2]),n=seen.get(base)||0;seen.set(base,n+1);return[n?base+"-"+n:base];});}
-function fenceCount(c){return(c.match(/^\s{0,3}(?:\`{3,}|~{3,})/gm)||[]).length;}
+function fenceCount(c){return[...c.matchAll(new RegExp("^\\s{0,3}(?:"+BT+"{3,}|~{3,})","gm"))].length;}
 function links(c){return[...c.matchAll(/!?\[[^\]]*\]\([^)]+\)/g)].map(x=>x[0]);}
 const items=locales.map(([code,path])=>{
   if(!existsSync(path))throw new Error("Missing "+path);
