@@ -1,67 +1,168 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
+import { categories, resources } from '../data/knowledge';
 
-interface ScopeItem {
-  index: string;
-  title: string;
-  description: string;
-}
-
+interface ScopeItem { index: string; title: string; description: string; }
+interface LearningPath { title: string; description: string; categoryIds: string[]; }
 interface Props {
-  lang: string;
-  dir: 'ltr' | 'rtl';
-  locale: string;
-  title: string;
-  description: string;
-  eyebrow: string;
-  intro: string;
-  homeLabel: string;
-  aboutLabel: string;
-  languageLabel: string;
-  aboutTitle: string;
-  aboutText: string;
-  statusLabel: string;
-  skipLabel: string;
-  projectKicker: string;
-  scopeKicker: string;
-  scopeTitle: string;
-  scopeItems: ScopeItem[];
+  lang: string; dir: 'ltr' | 'rtl'; locale: string; title: string; description: string;
+  eyebrow: string; intro: string; homeLabel: string; aboutLabel: string; languageLabel: string;
+  aboutTitle: string; aboutText: string; statusLabel: string; skipLabel: string;
+  projectKicker: string; scopeKicker: string; scopeTitle: string; scopeItems: ScopeItem[];
+  exploreLabel: string; libraryLabel: string; featuredLabel: string; allFieldsLabel: string;
+  resourceLabel: string; pathwaysLabel: string; pathways: LearningPath[];
 }
-
 const {
-  lang, dir, locale, title, description, eyebrow, intro,
-  homeLabel, aboutLabel, languageLabel, aboutTitle, aboutText, statusLabel,
-  skipLabel, projectKicker, scopeKicker, scopeTitle, scopeItems,
+  lang, dir, locale, title, description, eyebrow, intro, homeLabel, aboutLabel, languageLabel,
+  aboutTitle, aboutText, statusLabel, skipLabel, projectKicker, scopeKicker, scopeTitle, scopeItems,
+  exploreLabel, libraryLabel, featuredLabel, allFieldsLabel, resourceLabel, pathwaysLabel, pathways,
 } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const featuredIds = ['banking-fundamentals','central-banking','commercial-retail-banking','regulation-supervision','risk-management','treasury-alm','payments-infrastructure','digital-banking','ai-banking','banking-data-analytics','blockchain-tokenization','trade-finance'];
+const featuredCategories = featuredIds.map((id) => categories.find((category) => category.id === id)).filter((category) => category !== undefined);
 ---
-<BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description} skipLabel={skipLabel}>
+<BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description}>
   <SiteHeader locale={locale} homeLabel={homeLabel} aboutLabel={aboutLabel} languageLabel={languageLabel} />
-  <main id="main-content">
-    <section class="hero">
-      <div class="hero-inner">
-        <p class="eyebrow">{eyebrow}</p>
+  <main id="main-content" class="home-v2">
+    <section class="hero-v2">
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div><div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-inner-v2">
+        <p class="eyebrow"><span class="eyebrow-line"></span>{eyebrow}</p>
         <h1>{title}</h1>
         <p class="hero-copy">{intro}</p>
-        <div class="hero-meta"><span class="status-dot" aria-hidden="true"></span><span>{statusLabel}</span></div>
+        <div class="hero-actions">
+          <a class="button-primary" href={base + locale + '/knowledge/'}>{exploreLabel}<span aria-hidden="true">↗</span></a>
+          <a class="button-secondary" href={base + locale + '/resources/'}>{libraryLabel}<span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-proof"><span class="proof-dot"></span>{statusLabel}</div>
       </div>
-      <div class="hero-index" aria-hidden="true"><span>01</span><span class="index-rule"></span><span>04</span></div>
+      <div class="hero-side-note" aria-hidden="true"><span>FINANCIAL SYSTEMS</span><span class="side-line"></span><span>KNOWLEDGE / 001</span></div>
+      <div class="hero-bottomline"><span>INSTITUTIONS</span><span>MARKETS</span><span>RISK</span><span>TECHNOLOGY</span><span>RESEARCH</span></div>
     </section>
-    <section class="content-section" id="about" aria-labelledby="about-heading">
-      <div class="section-kicker">{projectKicker}</div>
-      <div class="section-body"><h2 id="about-heading">{aboutTitle}</h2><p>{aboutText}</p></div>
+
+    <section class="metric-strip" aria-label="Platform scope">
+      <div><strong>35</strong><span>{allFieldsLabel}</span></div>
+      <div><strong>{resources.length}</strong><span>{resourceLabel}</span></div>
+      <div><strong>04</strong><span>LANGUAGES</span></div>
+      <div><strong>01</strong><span>CONNECTED KNOWLEDGE HUB</span></div>
     </section>
-    <section class="content-section scope-section" aria-labelledby="scope-heading">
-      <div class="section-kicker">{scopeKicker}</div>
-      <div class="section-body">
-        <h2 id="scope-heading">{scopeTitle}</h2>
-        <div class="scope-grid">
-          {scopeItems.map((item) => (
-            <article class="scope-item"><span>{item.index}</span><h3>{item.title}</h3><p>{item.description}</p></article>
+
+    <section class="home-section about-v2" id="about">
+      <div class="section-aside"><span>{projectKicker}</span><span class="aside-rule"></span><span>THE PROJECT</span></div>
+      <div class="section-main"><p class="section-overline">A REFERENCE BUILT FOR DISCOVERY</p><h2>{aboutTitle}</h2><p class="section-lead">{aboutText}</p></div>
+    </section>
+
+    <section class="home-section featured-v2" aria-labelledby="featured-heading">
+      <div class="section-aside"><span>02 / EXPLORE</span><span class="aside-rule"></span><span>THE LANDSCAPE</span></div>
+      <div class="section-main">
+        <div class="section-heading-row"><div><p class="section-overline">{featuredLabel}</p><h2 id="featured-heading">{scopeTitle}</h2></div><a class="subtle-link" href={base + locale + '/knowledge/'}>{allFieldsLabel}<span aria-hidden="true">↗</span></a></div>
+        <p class="section-lead compact-lead">{intro}</p>
+        <div class="featured-grid" id="featured-grid">
+          {featuredCategories.map((category, index) => (
+            <a class="featured-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(category.title + ' ' + category.description + ' ' + category.topics.join(' ')).toLowerCase()}>
+              <span class="card-index">{String(index + 1).padStart(2, '0')}</span>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+              <h3>{category.title}</h3>
+              <p>{category.description}</p>
+              <span class="card-topics">{category.topics.slice(0, 3).join(' · ')}</span>
+            </a>
           ))}
         </div>
+        <div class="all-fields-link"><a class="button-outline" href={base + locale + '/knowledge/'}>{allFieldsLabel}<span aria-hidden="true">↗</span></a></div>
       </div>
+    </section>
+
+    <section class="pathways-section" aria-labelledby="pathways-heading">
+      <div class="pathways-head"><p class="section-overline">03 / LEARNING ROUTES</p><h2 id="pathways-heading">{pathwaysLabel}</h2><p>Move from foundational concepts to specialist knowledge through connected subject areas.</p></div>
+      <div class="pathways-grid">
+        {pathways.map((path, index) => (
+          <article class="pathway-card"><span class="pathway-number">0{index + 1}</span><h3>{path.title}</h3><p>{path.description}</p><div class="pathway-tags">{path.categoryIds.map((id) => { const category = categories.find((item) => item.id === id); return category ? <a href={base + locale + '/knowledge/' + id + '/'}>{category.title}</a> : null; })}</div></article>
+        ))}
+      </div>
+    </section>
+
+    <section class="home-section scope-v2">
+      <div class="section-aside"><span>{scopeKicker}</span><span class="aside-rule"></span><span>THE SYSTEM</span></div>
+      <div class="section-main"><p class="section-overline">CONNECTED DISCIPLINES</p><h2>{scopeTitle}</h2><div class="scope-grid-v2">{scopeItems.map((item) => <article class="scope-item-v2"><span>{item.index}</span><div><h3>{item.title}</h3><p>{item.description}</p></div></article>)}</div></div>
+    </section>
+
+    <section class="library-cta">
+      <div><p class="section-overline">04 / SOURCE DIRECTORY</p><h2>{libraryLabel}</h2><p>Explore institutions, standards, research, data, tools and learning material with links to their original publishers.</p></div>
+      <a class="button-primary" href={base + locale + '/resources/'}>{libraryLabel}<span aria-hidden="true">↗</span></a>
     </section>
   </main>
   <footer class="site-footer"><div class="footer-inner"><span>Awesome Banking</span><span>Independent · Curated · Multilingual</span></div></footer>
 </BaseLayout>
+
+<style>
+.home-v2{overflow:hidden;background:#f6f7f9;color:#101827}
+.hero-v2{position:relative;isolation:isolate;min-height:650px;padding:clamp(5rem,10vw,9rem) max(var(--page-gutter),calc((100% - var(--content-width))/2)) 4rem;background:radial-gradient(ellipse at 76% 32%,rgba(214,179,106,.17),transparent 30%),radial-gradient(ellipse at 92% 78%,rgba(53,106,230,.16),transparent 34%),linear-gradient(125deg,#080d17 0%,#101b2c 58%,#14243a 100%);color:#f7f8fb}
+.hero-inner-v2{position:relative;z-index:2;max-width:900px}
+.eyebrow,.section-overline{display:flex;align-items:center;gap:.7rem;color:#c9a96b;font:600 .72rem var(--font-mono);letter-spacing:.14em;text-transform:uppercase}
+.eyebrow-line{width:28px;height:1px;background:#c9a96b}
+.hero-v2 h1{max-width:900px;margin:1.5rem 0 1.2rem;font-size:clamp(3.2rem,8vw,7.3rem);line-height:.98;letter-spacing:-.065em;font-weight:650}
+.hero-copy{max-width:690px;color:#c4ccda;font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.85}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem}
+.button-primary,.button-secondary,.button-outline{display:inline-flex;align-items:center;justify-content:center;gap:1.4rem;min-height:52px;padding:.85rem 1.2rem;text-decoration:none;font-size:.9rem;font-weight:650;transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.button-primary{background:#d6b36a;color:#101827;border:1px solid #d6b36a}
+.button-secondary{border:1px solid rgba(255,255,255,.3);color:#f7f8fb;background:rgba(255,255,255,.04)}
+.button-primary:hover,.button-secondary:hover,.button-outline:hover{transform:translateY(-2px)}
+.hero-proof{display:flex;align-items:center;gap:.6rem;margin-top:2.8rem;color:#9daabd;font-size:.8rem}
+.proof-dot{width:7px;height:7px;border-radius:50%;background:#79b79a;box-shadow:0 0 0 4px rgba(121,183,154,.12)}
+.hero-orbit{position:absolute;z-index:-1;border:1px solid rgba(214,179,106,.12);border-radius:50%;pointer-events:none}
+.orbit-one{width:580px;height:580px;right:5%;top:5%;box-shadow:0 0 0 70px rgba(214,179,106,.025),0 0 0 140px rgba(214,179,106,.018)}
+.orbit-two{width:340px;height:340px;right:13%;top:22%;border-color:rgba(120,157,205,.18)}
+.hero-side-note{position:absolute;right:var(--page-gutter);top:45%;display:flex;align-items:center;gap:.7rem;writing-mode:vertical-rl;color:#8290a4;font: .62rem var(--font-mono);letter-spacing:.18em}
+.side-line{height:65px;width:1px;background:#c9a96b}
+.hero-bottomline{position:absolute;left:max(var(--page-gutter),calc((100% - var(--content-width))/2));right:max(var(--page-gutter),calc((100% - var(--content-width))/2));bottom:1.4rem;display:flex;justify-content:space-between;gap:1rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.16);color:#8794a8;font: .62rem var(--font-mono);letter-spacing:.14em}
+.metric-strip{display:grid;grid-template-columns:repeat(4,1fr);padding:1.8rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#fff;border-bottom:1px solid #e3e7ed}
+.metric-strip>div{display:flex;align-items:center;gap:1rem;padding:.3rem 1.4rem;border-inline-start:1px solid #e3e7ed}
+.metric-strip>div:first-child{border:0;padding-inline-start:0}
+.metric-strip strong{color:#b18b48;font:500 2rem var(--font-mono)}
+.metric-strip span{max-width:130px;color:#657184;font-size:.72rem;line-height:1.5;letter-spacing:.06em}
+.home-section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(2rem,5vw,5rem);padding:var(--space-section) max(var(--page-gutter),calc((100% - var(--content-width))/2))}
+.section-aside{display:flex;align-items:flex-start;gap:.8rem;color:#9b7a3d;font: .68rem var(--font-mono);letter-spacing:.1em}
+.section-aside>span:last-child{color:#8993a2}
+.aside-rule{width:30px;height:1px;margin-top:.5rem;background:#c9a96b}
+.section-main h2,.pathways-head h2,.library-cta h2{max-width:780px;margin:.65rem 0 1.1rem;font-size:clamp(2rem,4vw,3.8rem);line-height:1.1;letter-spacing:-.045em;color:#101827}
+.section-lead{max-width:800px;color:#5e697a;font-size:1.05rem;line-height:1.95}
+.featured-v2{background:#fff}
+.section-heading-row{display:flex;justify-content:space-between;align-items:end;gap:2rem}
+.subtle-link,.text-link{display:inline-flex;gap:.8rem;align-items:center;color:#8b6a30;text-decoration:none;font-size:.85rem;font-weight:650}
+.compact-lead{margin-bottom:2rem}
+.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dfe4eb;border:1px solid #dfe4eb}
+.featured-card{position:relative;display:flex;min-height:275px;flex-direction:column;padding:1.5rem;background:#fff;color:#101827;text-decoration:none;transition:background .2s ease,transform .2s ease}
+.featured-card:hover{background:#f8f6f0;transform:translateY(-2px);z-index:1}
+.card-index{color:#b18b48;font: .72rem var(--font-mono)}
+.card-arrow{position:absolute;top:1.35rem;right:1.5rem;color:#9b7a3d}
+.featured-card h3{margin:2rem 0 .7rem;font-size:1.13rem;line-height:1.35}
+.featured-card p{margin:0;color:#667085;font-size:.87rem;line-height:1.75}
+.card-topics{margin-top:auto;padding-top:1.2rem;color:#9a7a43;font-size:.68rem;line-height:1.6}
+.all-fields-link{display:flex;justify-content:flex-end;margin-top:1.5rem}
+.button-outline{border:1px solid #c9a96b;color:#725728;background:transparent}
+.pathways-section{padding:var(--space-section) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f5f7fa}
+.pathways-head{max-width:760px;margin-bottom:2.5rem}
+.pathways-head h2{color:#fff}
+.pathways-head>p:last-child{color:#aab5c5;line-height:1.8}
+.pathways-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.pathway-card{padding:1.5rem;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.035)}
+.pathway-number{color:#d6b36a;font: .75rem var(--font-mono)}
+.pathway-card h3{margin:1.2rem 0 .6rem;font-size:1.2rem}
+.pathway-card>p{min-height:82px;color:#aab5c5;font-size:.87rem;line-height:1.75}
+.pathway-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.1rem}
+.pathway-tags a{padding:.35rem .5rem;border:1px solid rgba(214,179,106,.3);color:#e2c98f;text-decoration:none;font-size:.68rem}
+.scope-v2{background:#f6f7f9}
+.scope-grid-v2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem;margin-top:2rem}
+.scope-item-v2{display:flex;gap:1.2rem;padding:1.5rem 0;border-top:1px solid #dce1e8}
+.scope-item-v2>span{color:#b18b48;font: .75rem var(--font-mono)}
+.scope-item-v2 h3{margin:0 0 .5rem;font-size:1.05rem}
+.scope-item-v2 p{margin:0;color:#667085;font-size:.86rem;line-height:1.7}
+.library-cta{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:4rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#e9edf2}
+.library-cta h2{margin-bottom:.6rem}
+.library-cta p:not(.section-overline){max-width:650px;color:#657184;line-height:1.8}
+.library-cta .button-primary{flex-shrink:0}
+@media(max-width:850px){.home-section{grid-template-columns:1fr;gap:1.5rem}.section-aside{align-items:center}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pathways-grid{grid-template-columns:1fr}.pathway-card>p{min-height:0}.hero-side-note{display:none}}
+@media(max-width:600px){.hero-v2{min-height:600px;padding-bottom:5rem}.hero-v2 h1{font-size:clamp(3rem,15vw,5rem)}.hero-bottomline{flex-wrap:wrap;justify-content:flex-start;gap:.7rem 1.2rem}.metric-strip{grid-template-columns:repeat(2,1fr);gap:1rem}.metric-strip>div{padding:.2rem .6rem}.metric-strip>div:nth-child(odd){border-inline-start:0;padding-inline-start:0}.metric-strip strong{font-size:1.55rem}.featured-grid,.scope-grid-v2{grid-template-columns:1fr}.featured-card{min-height:230px}.section-heading-row,.library-cta{align-items:flex-start;flex-direction:column}.library-cta .button-primary{width:100%}}
+@media(prefers-reduced-motion:reduce){.button-primary,.button-secondary,.button-outline,.featured-card{transition:none}}
+</style>
