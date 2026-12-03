@@ -23,7 +23,7 @@ Banking · Finance · Economics · Regulation · Risk · Technology · Research 
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&style=for-the-badge&label=website)](https://saeedvarvaee.github.io/awesome-banking/en/)
 [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
-[![Resource Link Monitor](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml)
+[![Maintenance Monitor](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/monitor-resources.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/saeedvarvaee/awesome-banking?style=for-the-badge&logo=github)](https://github.com/saeedvarvaee/awesome-banking/network/members)
 [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?style=for-the-badge)](LICENSE)
