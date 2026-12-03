@@ -1,0 +1,65 @@
+name: Generate localized README files
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - scripts/translate-readme.mjs
+      - docs/README_TRANSLATION_POLICY.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: readme-localization
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    name: Translate and validate all README locales
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Generate six complete localized READMEs
+        env:
+          GOOGLE_TRANSLATE_API_KEY: \${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+        run: node scripts/translate-readme.mjs
+
+      - name: Validate translation structure and source freshness
+        run: node scripts/check-readme-locales.mjs
+
+      - name: Create localization pull request
+        env:
+          GH_TOKEN: \${{ github.token }}
+          BRANCH: automation/readme-localizations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add README.fa.md README.ar.md README.zh-CN.md README.es.md README.hi.md README.fr.md
+          if git diff --cached --quiet; then
+            echo "All localized README files are already current."
+            exit 0
+          fi
+          git commit -m "docs(i18n): synchronize complete README translations"
+          git push --force origin "$BRANCH"
+          PR_NUMBER="$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')"
+          if [ -n "$PR_NUMBER" ]; then
+            gh pr edit "$PR_NUMBER" --title "docs(i18n): synchronize complete README translations" --body "Regenerates all six localized README files from canonical README.md using Google Cloud Translation. Markdown structure, code, URLs, file paths and internal anchors are preserved and validated. Machine-translated content remains marked for human review."
+          else
+            gh pr create --base main --head "$BRANCH" --title "docs(i18n): synchronize complete README translations" --body "Regenerates all six localized README files from canonical README.md using Google Cloud Translation. Markdown structure, code, URLs, file paths and internal anchors are preserved and validated. Machine-translated content remains marked for human review."
+          fi
