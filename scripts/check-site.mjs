@@ -13,7 +13,7 @@ let checkedSeoDocuments = 0;
 
 const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
 const requiredReadmes = ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.md', 'README.es.md', 'README.hi.md', 'README.fr.md'];
-for (const requiredFile of ['sitemap.xml', 'robots.txt']) if (!(await exists(path.join(distRoot, requiredFile)))) failures.push('Missing SEO asset: dist/' + requiredFile);
+if (!(await exists(path.join(distRoot, 'sitemap.xml')))) failures.push('Missing SEO asset: dist/sitemap.xml');
 for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, readme)))) failures.push('Missing language README: ' + readme);
 
 const requiredPages = [
@@ -82,12 +82,6 @@ if (await exists(sitemapPath)) {
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
   for (const locale of locales) if (!locations.some((url) => url.includes('/' + locale + '/'))) failures.push('Sitemap is missing locale: ' + locale);
 }
-const robotsPath = path.join(distRoot, 'robots.txt');
-if (await exists(robotsPath)) {
-  const robots = await readFile(robotsPath, 'utf8');
-  if (!robots.includes('Sitemap: https://saeedvarvaee.github.io/awesome-banking/sitemap.xml')) failures.push('robots.txt is missing the canonical sitemap URL.');
-}
-
 const htmlFiles = (await walk(distRoot)).filter((file) => file.endsWith('.html'));
 for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');

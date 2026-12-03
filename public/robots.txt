@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://saeedvarvaee.github.io/awesome-banking/sitemap.xml
