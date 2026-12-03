@@ -1,5 +1,7 @@
 export interface CategoryGuide {
   operatingFocus: string;
+  formula: string;
+  illustrativeExample: string;
   metrics: string[];
   controlPoints: string[];
   analystQuestions: string[];
