@@ -65,7 +65,6 @@ Repository metadata is configured separately from tracked files. A maintainer wi
 - XML sitemap generated from the actual locale and category registries.
 - Sitemap includes the gateway, seven locale homepages, knowledge indexes, resource libraries, research desks and all localized category pages.
 - Sitemap entries include reciprocal language alternates and an English x-default.
-- robots.txt permits public crawling and points to the sitemap.
 - Canonical URLs, page descriptions, Open Graph metadata and Twitter/X card metadata are emitted by the shared layout.
 - Structured WebSite and WebPage JSON-LD describes the site without inventing ratings, reviews, organization credentials or other unsupported claims.
 - The HTML document language and direction remain locale-aware.
