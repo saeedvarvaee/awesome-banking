@@ -33,7 +33,7 @@ function attribute(html, name) {
   const match = html.match(new RegExp("\\b" + name + "=\"([^\"]*)\"", "i"));
   return match?.[1] ?? null;
 }
-  const expression = new RegExp("\\b" + name + "=\"([^\"]*)\"", "gi");
+function allAttributes(html, name) {
   const expression = new RegExp("\\b" + name + "=\"([^\"]*)\"", "gi");
   return [...html.matchAll(expression)].map((match) => match[1]);
 }
