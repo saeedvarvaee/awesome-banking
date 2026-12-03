@@ -50,7 +50,7 @@ jobs:
         run: npm run test:data
 
       - name: Validate maintenance scripts
-        run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs
+        run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/translate-readme.mjs && node --check scripts/check-readme-locales.mjs
 
       - name: Validate README localization structure and freshness
         run: npm run test:readme-i18n
