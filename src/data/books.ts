@@ -192,7 +192,7 @@ export const bankingBooks: BankingBook[] = [
   },
   {
     id: 'historical-beginnings-fed', title: 'Historical Beginnings…The Federal Reserve', author: 'Roger T. Johnson', year: 2010, publisher: 'Federal Reserve Bank of Boston', isbn: '',
-    cover: 'https://www.bostonfed.org/-/media/Documents/education/pubs/history.pdf',
+    cover: 'https://covers.openlibrary.org/b/title/Historical%20Beginnings%20The%20Federal%20Reserve-M.jpg',
     description: 'A free institutional teaching book on the history of US banking, early central banking experiments, the Federal Reserve Act and the development of the Federal Reserve System.',
     descriptionFa: 'کتاب آموزشی رایگان فدرال رزرو بوستون درباره تاریخ بانکداری آمریکا، تجربه‌های اولیه بانکداری مرکزی، قانون فدرال رزرو و شکل‌گیری این نهاد.',
     themes: ['Federal Reserve', 'US banking history', 'Central banking', 'Open access'], readingLevel: 'introductory', format: 'history',
