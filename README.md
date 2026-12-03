@@ -76,6 +76,9 @@ We aim to connect banking theory, financial institutions, regulation, technology
 - [Taxonomy and classification standard](docs/TAXONOMY.md)
 - [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
 - [Search visibility and project discovery](docs/SEO_AND_DISCOVERY.md)
+- [International reference benchmark](docs/REFERENCE_BENCHMARK.md)
+- [Banking localization glossary](docs/LOCALIZATION_GLOSSARY.md)
+- [Editorial content operations](docs/CONTENT_OPERATIONS.md)
 
 
 ---
