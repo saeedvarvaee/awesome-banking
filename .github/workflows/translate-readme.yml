@@ -36,7 +36,7 @@ jobs:
 
       - name: Generate six complete localized READMEs
         env:
-          GOOGLE_TRANSLATE_API_KEY: \${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+          GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
         run: node scripts/translate-readme.mjs
 
       - name: Validate translation structure and source freshness
@@ -44,7 +44,7 @@ jobs:
 
       - name: Create localization pull request
         env:
-          GH_TOKEN: \${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
           BRANCH: automation/readme-localizations
         run: |
           git config user.name "github-actions[bot]"
