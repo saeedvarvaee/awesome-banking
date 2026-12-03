@@ -157,7 +157,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     analystQuestions: ['Which production banking function does the software implement?', 'Who maintains it and how are breaking changes managed?', 'What evidence supports reliability, security and regulatory fit?'],
   },
   'financial-datasets': {
-    operatingFocus: 'Assess each dataset's definition, unit, frequency, coverage, revision policy, identifiers and access method before combining it with other sources.',
+    operatingFocus: 'Assess each dataset’s definition, unit, frequency, coverage, revision policy, identifiers and access method before combining it with other sources.',
     metrics: ['Coverage by country, institution and period', 'Missingness and revision frequency', 'Update latency and publication lag', 'Cross-source consistency and metadata completeness'],
     controlPoints: ['Preserve source, vintage, units and transformation history', 'Check breaks in methodology and reporting populations', 'Avoid comparing indicators with different denominators or definitions'],
     analystQuestions: ['What exactly is the observation unit?', 'Are values comparable across jurisdictions and time?', 'Can the series be downloaded and reproduced programmatically?'],
@@ -187,7 +187,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     analystQuestions: ['What primary source supports the central claim?', 'Is the speaker describing evidence or offering a forecast?', 'Has the information become outdated since publication?'],
   },
   associations: {
-    operatingFocus: 'Identify each organisation's mandate, membership model, geographic reach, technical committees, standard-setting role and public consultation process.',
+    operatingFocus: 'Identify each organisation’s mandate, membership model, geographic reach, technical committees, standard-setting role and public consultation process.',
     metrics: ['Membership scope and regional coverage', 'Standards and guidance publication cadence', 'Consultation participation and working groups', 'Public research and event access'],
     controlPoints: ['Distinguish trade advocacy from independent standard setting', 'Review governance, funding and conflict disclosures', 'Check whether publications are binding, voluntary or informational'],
     analystQuestions: ['Who does the organisation represent?', 'Does it issue standards, guidance, research or advocacy?', 'Which outputs are useful to practitioners and which to policymakers?'],
