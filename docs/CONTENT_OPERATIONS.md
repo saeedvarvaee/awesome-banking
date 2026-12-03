@@ -40,7 +40,7 @@ A strong category page should answer:
 5. What are common analytical mistakes or implementation risks?
 6. Which adjacent banking fields should the reader explore?
 
-Pages should use specific examples, explain limitations and cite primary sources. Avoid thin pages that repeat a keyword with slightly different wording.
+Pages should include a field-specific operating model, a useful formula or analytical measure, a clearly labeled illustrative calculation, key metrics, controls, practitioner questions and links to primary sources. Numeric examples must be identified as illustrative and must never be presented as reported observations. Avoid thin pages that repeat a keyword with slightly different wording.
 
 ## Localization policy
 
