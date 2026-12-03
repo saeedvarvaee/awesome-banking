@@ -18,7 +18,7 @@
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **Open-source** &nbsp;·&nbsp; **Continuously maintained**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Books & Reading Lists](#28-books-and-reading-lists)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/books/)
 
 **Languages:** English · [فارسی](https://translate.google.com/translate?sl=en&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [العربية](https://translate.google.com/translate?sl=en&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [简体中文](https://translate.google.com/translate?sl=en&tl=zh&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Español](https://translate.google.com/translate?sl=en&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [हिन्दी](https://translate.google.com/translate?sl=en&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Français](https://translate.google.com/translate?sl=en&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md)
 
@@ -116,7 +116,7 @@ The project provides English, Persian, Arabic, Simplified Chinese, Spanish, Hind
 | Find institutions and regulators | [Global banking institutions](#33-banking-in-different-regions) |
 | Study banking technology and software | [Banking technology & software](#25-banking-technology-and-software) |
 | Find data and research sources | [Research & data desk](https://saeedvarvaee.github.io/awesome-banking/en/research/) |
-| Discover books and biographies | [Books and reading lists](#28-books-and-reading-lists) |
+| Discover books and biographies | [Books and financial history](https://saeedvarvaee.github.io/awesome-banking/en/books/) |
 | Learn through courses and lectures | [Courses and certifications](#29-online-courses-and-certifications) |
 | Contribute a source or correction | [Contribution guide](CONTRIBUTING.md) |
 
