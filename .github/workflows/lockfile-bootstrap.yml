@@ -16,7 +16,6 @@ concurrency:
 jobs:
   generate:
     name: Generate lockfile and verify production build
-    if: ${{ hashFiles('package-lock.json') == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
