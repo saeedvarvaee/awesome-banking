@@ -18,9 +18,9 @@ async function check(entry) {
       method: 'HEAD',
       redirect: 'follow',
       signal: AbortSignal.timeout(18000),
-      headers: { 'User-Agent': 'Awesome-Banking-Link-Monitor/1.0 (+https://github.com/saeedvarvaee/awesome-banking)' },
+      headers: { 'User-Agent': 'Awesome-Banking-Link-Monitor/1.0 (+https://github.com/saeedvarvaee/awesome-banking)', Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' },
     });
-    if ([400, 403, 405, 429].includes(response.status)) {
+    if ([400, 403, 404, 405, 410, 429].includes(response.status)) {
       response = await fetch(entry.url, {
         method: 'GET',
         redirect: 'follow',
