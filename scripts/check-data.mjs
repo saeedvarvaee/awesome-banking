@@ -32,7 +32,7 @@ if (localizedResourceBlocks.length < 20) failures.push('Expected localized summa
 for (const match of localizedResourceBlocks) for (const locale of ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
   const id = match[1] ?? match[2];
   const block = match[3];
-  if (!new RegExp('^    (?:\\'' + locale + '\\'|' + locale.replace('-', '\\-') + '):', 'm').test(block)) failures.push('Missing ' + locale + ' resource summary for ' + id + '.');
+  if (!new RegExp("^    (?:'" + locale + "'|" + locale.replace('-', '\\-') + "):", 'm').test(block)) failures.push('Missing ' + locale + ' resource summary for ' + id + '.');
 }
 if (resources.length < 60) failures.push('Expected at least 60 structured resources; found ' + resources.length + '.');
 const unique = (values, label) => {
