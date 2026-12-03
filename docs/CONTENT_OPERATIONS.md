@@ -62,7 +62,7 @@ Current localization coverage:
 
 ## Link monitoring
 
-The scheduled workflow checks the external URLs in the resource registry every Monday and on manual dispatch.
+The scheduled workflow checks the external URLs in the resource registry every Monday and on manual dispatch. It also records repository activity signals including the latest commit and release, push recency, stars, forks, open issues, open pull requests and the ten most recent workflow runs.
 
 Interpretation:
 - HTTP 2xx/3xx: reachable at the time of check, not editorially verified.
@@ -71,7 +71,7 @@ Interpretation:
 - HTTP 401/403/405/408/429 and network timeouts: inconclusive; many publishers block automated requests.
 - A successful HEAD/GET check does not validate the resource's content, authority, freshness or licensing.
 
-The workflow writes a timestamped summary to the GitHub Actions run summary and retains a 90-day JSON artifact. When confirmed 404/410 links exist, it opens or updates a tracking issue containing the affected records. Maintainers should record human review dates only after checking the publisher page and confirming that the resource still matches its description.
+The workflow writes timestamped summaries to the GitHub Actions run summary and retains 90-day JSON reports for both resource-link health and repository activity. When confirmed 404/410 links exist, it opens or updates a tracking issue containing the affected records. Each resource record supports an optional `lastEditorialReview` date. The site displays `Not recorded` until a maintainer has checked the publisher page and confirmed that the resource still matches its description. Automated link checks never populate this human-review field.
 
 ## Editorial cadence
 
