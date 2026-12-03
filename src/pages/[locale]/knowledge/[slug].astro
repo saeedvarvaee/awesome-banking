@@ -1,8 +1,8 @@
 ---
-import BaseLayout from '../../../../layouts/BaseLayout.astro';
-import SiteHeader from '../../../../components/SiteHeader.astro';
-import { categories, resources } from '../../../../data/knowledge';
-import { locales } from '../../../../data/locales';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { categories, resources } from '../../../data/knowledge';
+import { locales } from '../../../data/locales';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => categories.map((category) => ({
