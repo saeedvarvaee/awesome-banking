@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 import { categories, resources } from '../data/knowledge';
+import { locales } from '../data/locales';
 
 interface ScopeItem { index: string; title: string; description: string; }
 interface LearningPath { title: string; description: string; categoryIds: string[]; }
@@ -42,9 +43,9 @@ const featuredCategories = featuredIds.map((id) => categories.find((category) =>
     </section>
 
     <section class="metric-strip" aria-label="Platform scope">
-      <div><strong>35</strong><span>{allFieldsLabel}</span></div>
+      <div><strong>{categories.length}</strong><span>{allFieldsLabel}</span></div>
       <div><strong>{resources.length}</strong><span>{resourceLabel}</span></div>
-      <div><strong>04</strong><span>LANGUAGES</span></div>
+      <div><strong>{String(locales.length).padStart(2, '0')}</strong><span>LANGUAGES</span></div>
       <div><strong>01</strong><span>CONNECTED KNOWLEDGE HUB</span></div>
     </section>
 
