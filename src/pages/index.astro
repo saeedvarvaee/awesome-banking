@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { locales } from '../data/locales';
+import { categories, resources } from '../data/knowledge';
 const base = import.meta.env.BASE_URL;
 ---
-<BaseLayout lang="en" title="Awesome Banking | Global Banking Knowledge Hub" description="Explore a multilingual, curated knowledge hub covering 35 fields across banking, financial systems, regulation, risk and financial technology.">
+<BaseLayout lang="en" title="Awesome Banking | Global Banking Knowledge Hub" description="Explore a multilingual, curated knowledge hub covering multiple fields across banking, financial systems, regulation, risk and financial technology.">
   <main id="main-content" class="gateway">
     <div class="gateway-glow" aria-hidden="true"></div>
     <header class="gateway-top"><a class="gateway-brand" href={base + 'en/'}><span class="brand-mark">AB</span><span>AWESOME BANKING</span></a><span class="gateway-caption">OPEN KNOWLEDGE FOR FINANCE</span></header>
@@ -11,7 +12,7 @@ const base = import.meta.env.BASE_URL;
       <p class="gateway-eyebrow">THE GLOBAL BANKING KNOWLEDGE HUB</p>
       <h1>Understand the system.<br/><span>Explore what moves it.</span></h1>
       <p class="gateway-intro">A curated, multilingual map of banking, financial institutions, markets, regulation, risk and the technologies reshaping finance.</p>
-      <div class="gateway-facts"><span><strong>35</strong> KNOWLEDGE FIELDS</span><span><strong>4</strong> LANGUAGES</span><span><strong>30</strong> STARTING RESOURCES</span></div>
+      <div class="gateway-facts"><span><strong>{categories.length}</strong> KNOWLEDGE FIELDS</span><span><strong>{locales.length}</strong> LANGUAGES</span><span><strong>{resources.length}</strong> CURATED RESOURCES</span></div>
     </section>
     <section class="gateway-languages" aria-labelledby="language-heading">
       <div class="gateway-section-head"><p>CHOOSE YOUR LANGUAGE</p><h2 id="language-heading">Enter the knowledge hub</h2></div>
