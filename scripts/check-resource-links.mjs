@@ -1,4 +1,4 @@
-import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { readFile, mkdir, writeFile, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -60,5 +60,22 @@ const report = {
 const outDir = path.join(root, 'reports');
 await mkdir(outDir, { recursive: true });
 await writeFile(path.join(outDir, 'resource-link-health.json'), JSON.stringify(report, null, 2) + '\n');
-console.log(JSON.stringify({ checkedAt: report.checkedAt, total: report.total, summary: report.summary }, null, 2));
+const summary = { checkedAt: report.checkedAt, total: report.total, summary: report.summary };
+console.log(JSON.stringify(summary, null, 2));
+if (process.env.GITHUB_STEP_SUMMARY) {
+  const lines = [
+    '## Curated resource link health',
+    '',
+    '- Checked at: ' + report.checkedAt,
+    '- Total URLs: ' + report.total,
+    '- Reachable: ' + report.summary.ok,
+    '- Confirmed broken (404/410): ' + report.summary.broken,
+    '- Transient server failures: ' + report.summary.transient,
+    '- Inconclusive: ' + report.summary.inconclusive,
+    '- Other responses requiring review: ' + report.summary.review,
+    '',
+    'HTTP reachability is not an editorial review of source authority, content or freshness.',
+  ];
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\\n') + '\\n');
+}
 if (report.summary.broken > 0) process.exitCode = 1;
