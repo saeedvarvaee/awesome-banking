@@ -1324,20 +1324,20 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 ## 28. Books, Biographies and Financial History
 
-#### Banking, Finance & Financial History — Bookshelf
+## Banking, Finance & Financial History — Bookshelf
 
 A curated reading catalogue for banking students, researchers, bankers, policy professionals, historians, and financial-technology builders. It combines textbooks, academic monographs, biographies, business histories, political economy, and primary-source archives.
 
 > **Copyright and access policy:** This catalogue links to publishers, authors, libraries, institutional archives, and legitimate open-access repositories. A preview, catalogue record, or search result is not a free full-text edition. We do not mirror commercial ebooks or link to unauthorized scans. Access can vary by country, library membership, edition, and publisher terms.
 
-#### Access labels
+### Access labels
 
 - **Open full text:** the linked rights holder or repository provides lawful full-text access.
 - **Library / preview:** consult, borrow, or preview; conditions may apply.
 - **Publisher / author:** bibliographic information, sample, ebook, or print edition.
 - **Research record:** scholarly abstract, DOI, citation, or supporting research.
 
-#### Featured shelf
+### Featured shelf
 
 | Cover | Title | Subject | Official / scholarly access |
 |---|---|---|---|
@@ -1350,7 +1350,7 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 | ![The Bankers' New Clothes](https://covers.openlibrary.org/b/isbn/9780691156842-M.jpg) | **[The Bankers' New Clothes](https://press.princeton.edu/books/paperback/9780691156842/the-bankers-new-clothes)** — Anat Admati and Martin Hellwig | Bank capital, leverage and regulation | Princeton University Press |
 | ![The Courage to Act](https://covers.openlibrary.org/b/isbn/9780393247213-M.jpg) | **[The Courage to Act](https://books.google.com/books?q=The+Courage+to+Act+Ben+Bernanke)** — Ben S. Bernanke | Federal Reserve crisis leadership | Library / publisher discovery |
 
-#### 01. Banking fundamentals and bank management
+### 01. Banking fundamentals and bank management
 
 - [The Principles of Banking](https://www.wiley.com/) — Moorad Choudhry. Banking products, balance sheets, risk, and management.
 - [An Introduction to Banking](https://books.google.com/books?q=An+Introduction+to+Banking+Casu+Girardone+Molyneux) — Barbara Casu, Claudia Girardone, and Philip Molyneux.
@@ -1361,7 +1361,7 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 - [The Oxford Handbook of Banking](https://global.oup.com/) — edited by Allen N. Berger, Philip Molyneux, and John O. S. Wilson.
 - [The Oxford Handbook of Banking and Financial History](https://global.oup.com/) — research-oriented historical scholarship.
 
-#### 02. Banking history and evolution of financial institutions
+### 02. Banking history and evolution of financial institutions
 
 - [The Ascent of Money](https://www.penguinrandomhouse.com/books/302900/the-ascent-of-money-by-niall-ferguson/) — Niall Ferguson. Credit, bonds, insurance, bubbles, and crises.
 - [A History of Banking in the United States](https://books.google.com/books?id=b0lHyBxVR9YC) — John Jay Knox. Digitized 1900 historical source; not a guide to today's banking system.
@@ -1373,7 +1373,7 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 - [The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler) — Philip Ziegler.
 - **Free historical collections:** [FRASER](https://fraser.stlouisfed.org/), [Library of Congress banking history guide](https://guides.loc.gov/banking/general-resources/digitized-resources), [Federal Reserve historical central-banking booklets](https://fraser.stlouisfed.org/title/learning-resource-series-chapters-history-central-banking-5958).
 
-#### 03. Central banking, monetary policy and macro-finance
+### 03. Central banking, monetary policy and macro-finance
 
 - [Monetary Theory and Policy](https://books.google.com/books?q=Monetary+Theory+and+Policy+Carl+Walsh) — Carl E. Walsh.
 - [Lords of Finance: The Bankers Who Broke the World](https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/) — Liaquat Ahamed.
@@ -1383,7 +1383,7 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 - [The Man Who Knew: The Life and Times of Alan Greenspan](https://books.google.com/books?q=The+Man+Who+Knew+Sebastian+Mallaby) — Sebastian Mallaby.
 - [The Price of Time](https://books.google.com/books?q=The+Price+of+Time+Edward+Chancellor) — Edward Chancellor.
 
-#### 04. Bank executives, founders and financial leadership biographies
+### 04. Bank executives, founders and financial leadership biographies
 
 Memoirs are first-person accounts. Compare them with independent biographies, archival records, regulatory investigations, and contemporaneous reporting.
 
@@ -1400,7 +1400,7 @@ Memoirs are first-person accounts. Compare them with independent biographies, ar
 - [The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler) — Philip Ziegler.
 - [The Last of the Imperious Rich](https://books.google.com/books?q=The+Last+of+the+Imperious+Rich) — Andrew Kirk.
 
-#### 05. Banking dynasties, family firms and concentrated financial power
+### 05. Banking dynasties, family firms and concentrated financial power
 
 Study these as specific cases in business organization, capital formation, networks, governance, philanthropy, political economy, and institutional change. A family name is not evidence of coordinated control over the banking system. Claims about influence require documented transactions, archival records, corporate structures, or peer-reviewed research.
 
@@ -1413,7 +1413,7 @@ Study these as specific cases in business organization, capital formation, netwo
 - **Goldman Sachs:** [The Partnership](https://books.google.com/books?q=The+Partnership+Charles+Ellis) — Charles D. Ellis.
 - **Comparative business history:** [Business History](https://www.cambridge.org/core/journals/business-history) and [Oxford Academic](https://academic.oup.com/).
 
-#### 06. Political economy, lobbying, regulation and the power of finance
+### 06. Political economy, lobbying, regulation and the power of finance
 
 This section studies verifiable mechanisms: lobbying disclosures, campaign finance, revolving-door employment, regulatory capture, legislative drafting, crisis bailouts, market concentration, and political influence.
 
@@ -1428,7 +1428,7 @@ This section studies verifiable mechanisms: lobbying disclosures, campaign finan
 - [The Cash Nexus](https://books.google.com/books?q=The+Cash+Nexus+Niall+Ferguson) — Niall Ferguson.
 - **Primary-source tools:** [U.S. Senate Lobbying Disclosure](https://www.senate.gov/legislative/Public_Disclosure/LDA_reports.htm), [U.S. House Lobbying Disclosure](https://lobbyingdisclosure.house.gov/), [OpenSecrets](https://www.opensecrets.org/), [Congressional Record](https://www.congress.gov/congressional-record), [FRASER](https://fraser.stlouisfed.org/).
 
-#### 07. Jewish economic history, moneylending and banking
+### 07. Jewish economic history, moneylending and banking
 
 This is a historical and scholarly subject, not a claim that Jewish people collectively control finance. Jewish communities across different periods and regions pursued diverse occupations. Their access to credit markets was shaped by local law, restrictions on occupations, religious rules on interest, migration, literacy, commercial networks, state policy, and changing economic conditions. The history is not reducible to one family or one occupation.
 
@@ -1442,7 +1442,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [The Politics of Jewish Commerce](https://www.cambridge.org/) — Jonathan Karp.
 - [Purchasing Power: The Economics of Modern Jewish History](https://books.google.com/books?q=Purchasing+Power+The+Economics+of+Modern+Jewish+History) — edited by Rebecca Kobrin and Adam Teller.
 
-#### 08. Islamic banking, Islamic economics and Sharia-compliant finance
+### 08. Islamic banking, Islamic economics and Sharia-compliant finance
 
 - [Islamic Finance: Principles and Practice](https://www.e-elgar.com/shop/usd/islamic-finance-9781781001738.html) — Hans Visser.
 - [An Introduction to Islamic Finance: Theory and Practice](https://onlinelibrary.wiley.com/book/10.1002/9781118390474) — Zamir Iqbal and Abbas Mirakhor.
@@ -1453,7 +1453,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [AAOIFI](https://aaoifi.com/) — accounting, auditing, governance, and Sharia standards.
 - [Institute of Islamic Banking and Insurance — digital books](https://islamic-banking.com/browse-books/) — the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online.
 
-#### 09. Financial institutions, credit risk and balance-sheet management
+### 09. Financial institutions, credit risk and balance-sheet management
 
 - [Financial Institutions Management: A Risk Management Approach](https://books.google.com/books?q=Financial+Institutions+Management+Saunders+Cornett) — Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts.
 - [Bank Asset and Liability Management](https://books.google.com/books?q=Bank+Asset+and+Liability+Management+Moorad+Choudhry) — Moorad Choudhry.
@@ -1465,7 +1465,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [Basel Framework](https://www.bis.org/basel_framework/) — official prudential standards.
 - [IMF Global Financial Stability Report](https://www.imf.org/en/Publications/GFSR) — systemic-risk research.
 
-#### 10. Financial markets, investment banking and corporate finance
+### 10. Financial markets, investment banking and corporate finance
 
 - [Principles of Corporate Finance](https://www.mheducation.com/) — Richard A. Brealey, Stewart C. Myers, and Franklin Allen.
 - [Investment Valuation](https://pages.stern.nyu.edu/~adamodar/) — Aswath Damodaran; author-hosted teaching materials are also available.
@@ -1476,7 +1476,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [Valuation](https://books.google.com/books?q=Valuation+McKinsey+Koller+Goedhart+Wessels) — Tim Koller, Marc Goedhart, and David Wessels.
 - [The Little Book of Valuation](https://books.google.com/books?q=The+Little+Book+of+Valuation+Aswath+Damodaran) — Aswath Damodaran.
 
-#### 11. Financial crises, systemic risk and bank failures
+### 11. Financial crises, systemic risk and bank failures
 
 - [Manias, Panics, and Crashes](https://books.google.com/books?q=Manias+Panics+and+Crashes+Kindleberger) — Charles P. Kindleberger and Robert Aliber.
 - [This Time Is Different](https://press.princeton.edu/) — Carmen M. Reinhart and Kenneth S. Rogoff.
@@ -1486,7 +1486,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [The Financial Crisis Inquiry Report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) — U.S. Financial Crisis Inquiry Commission. **Free official full-text report.**
 - [The End of Banking](https://books.google.com/books?q=The+End+of+Banking+Jonathan+McMillan) — Jonathan McMillan.
 
-#### 12. FinTech, digital banking and financial innovation
+### 12. FinTech, digital banking and financial innovation
 
 - [The FINTECH Book](https://books.google.com/books?q=The+FINTECH+Book+Chishti+Barberis) — Susanne Chishti and Janos Barberis.
 - [The PAYTECH Book](https://books.google.com/books?q=The+PAYTECH+Book+Chishti) — Susanne Chishti and colleagues.
@@ -1497,7 +1497,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [Digital Bank](https://books.google.com/books?q=Digital+Bank+Chris+Skinner) — Chris Skinner.
 - [The Future of Finance](https://books.google.com/books?q=The+Future+of+Finance+Moorad+Choudhry) — Moorad Choudhry.
 
-#### 13. Payments, financial market infrastructure and open banking
+### 13. Payments, financial market infrastructure and open banking
 
 - [The Pay Off](https://books.google.com/books?q=The+Pay+Off+Gottfried+Leibbrandt+Tim+Jones) — Gottfried Leibbrandt and Tim Jones. Payments networks and the global payments industry.
 - [Payments Systems in the U.S.](https://www.federalreserve.gov/paymentsystems.htm) — Federal Reserve educational and technical publications.
@@ -1505,7 +1505,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging and standards.
 - [Open Banking resources](https://www.openbanking.org.uk/) — standards and ecosystem references.
 
-#### 14. Blockchain, digital assets, stablecoins and tokenization
+### 14. Blockchain, digital assets, stablecoins and tokenization
 
 - [The Business Blockchain](https://books.google.com/books?q=The+Business+Blockchain+William+Mougayar) — William Mougayar.
 - [Blockchain Revolution](https://books.google.com/books?q=Blockchain+Revolution+Tapscott) — Don Tapscott and Alex Tapscott.
@@ -1517,7 +1517,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [The Basics of Bitcoins and Blockchains](https://books.google.com/books?q=The+Basics+of+Bitcoins+and+Blockchains+Antony+Lewis) — Antony Lewis.
 - [BIS financial market infrastructure publications](https://www.bis.org/topics/fmi.htm) and [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm).
 
-#### 15. Accounting, audit, governance and compliance
+### 15. Accounting, audit, governance and compliance
 
 - [Financial Statement Analysis](https://books.google.com/books?q=Financial+Statement+Analysis+Subramanyam) — K. R. Subramanyam.
 - [Corporate Governance](https://books.google.com/books?q=Corporate+Governance+Tricker) — Bob Tricker.
@@ -1526,7 +1526,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [Wolfsberg Group](https://www.wolfsberg-principles.com/) — financial crime compliance guidance.
 - [IFAC](https://www.ifac.org/) — audit and accountancy standards and guidance.
 
-#### 16. International banking, trade finance and development finance
+### 16. International banking, trade finance and development finance
 
 - [International Financial Management](https://books.google.com/books?q=International+Financial+Management+Eun+Resnick) — Cheol S. Eun and Bruce G. Resnick.
 - [Multinational Business Finance](https://books.google.com/books?q=Multinational+Business+Finance+Eiteman) — David K. Eiteman, Arthur I. Stonehill, and Michael H. Moffett.
@@ -1534,7 +1534,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [IFC publications](https://www.ifc.org/en/insights-reports) — development finance and private-sector investment.
 - [World Bank Global Financial Development](https://www.worldbank.org/en/publication/gfdr) — financial-sector development research.
 
-#### 17. Insurance, bancassurance and pensions
+### 17. Insurance, bancassurance and pensions
 
 - [Principles of Risk Management and Insurance](https://books.google.com/books?q=Principles+of+Risk+Management+and+Insurance+Rejda) — George E. Rejda and Michael McNamara.
 - [Risk Management and Insurance](https://books.google.com/books?q=Risk+Management+and+Insurance+Harrington+Niehaus) — Scott E. Harrington and Gregory R. Niehaus.
@@ -1542,14 +1542,14 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [International Association of Insurance Supervisors](https://www.iais.org/) — insurance supervision and standards.
 - [OECD Finance and Insurance](https://www.oecd.org/finance/) — comparative policy and market research.
 
-#### 18. Sustainable finance, development and financial inclusion
+### 18. Sustainable finance, development and financial inclusion
 
 - [The Green Swan](https://www.bis.org/publ/othp31.htm) — Patrick Bolton and co-authors. **Free BIS publication.**
 - [World Bank Global Findex](https://www.worldbank.org/en/publication/globalfindex) — free data and reports on financial inclusion.
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) — free institutional research and books.
 - [UNEP Finance Initiative publications](https://www.unepfi.org/publications/) — sustainable finance and responsible banking.
 
-#### 19. Banking technology, core banking and software architecture
+### 19. Banking technology, core banking and software architecture
 
 - [Designing Data-Intensive Applications](https://dataintensive.net/) — Martin Kleppmann.
 - [Building Microservices](https://samnewman.io/books/building_microservices_2nd_edition/) — Sam Newman.
@@ -1558,7 +1558,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [Apache Fineract](https://fineract.apache.org/) — open-source core banking platform documentation.
 - [Mifos](https://mifos.org/) — open-source financial inclusion and banking technology.
 
-#### 20. Research methods, financial data and quantitative analysis
+### 20. Research methods, financial data and quantitative analysis
 
 - [Econometric Analysis](https://books.google.com/books?q=Econometric+Analysis+Greene) — William H. Greene.
 - [Introductory Econometrics](https://books.google.com/books?q=Introductory+Econometrics+Wooldridge) — Jeffrey M. Wooldridge.
@@ -1566,7 +1566,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [Investment Valuation](https://pages.stern.nyu.edu/~adamodar/) — Aswath Damodaran; extensive author-hosted teaching materials.
 - [BIS Statistics](https://www.bis.org/statistics/), [IMF Data](https://www.imf.org/en/Data), [FRED](https://fred.stlouisfed.org/), and [World Bank Data](https://data.worldbank.org/).
 
-#### 21. Book cover and bibliographic discovery
+### 21. Book cover and bibliographic discovery
 
 Cover images are visual identifiers retrieved from Open Library's cover service using ISBNs where available. Availability and edition matching are not guaranteed. Cover display does not grant a license to reproduce the book.
 
@@ -1580,7 +1580,7 @@ Cover images are visual identifiers retrieved from Open Library's cover service 
 - [Project Gutenberg](https://www.gutenberg.org/) — public-domain books.
 - [Internet Archive](https://archive.org/) — digitized collections; borrowing and download rights vary by item and jurisdiction.
 
-#### 22. Legal free reading and download collections
+### 22. Legal free reading and download collections
 
 Check each item's license, copyright notice, and reuse conditions.
 
@@ -1599,11 +1599,11 @@ Check each item's license, copyright notice, and reuse conditions.
 
 **Never label a title "free PDF" unless the rights holder or legitimate repository actually provides the full text under an applicable access or reuse permission.** A file-sharing link is not evidence of legal access.
 
-#### 23. Bibliographic quality standard
+### 23. Bibliographic quality standard
 
 For each future entry, record the exact title, author/editor, publisher, year, edition or ISBN, subject, reader level, neutral description, official publisher or author page, lawful access status, cover source, and last verification date.
 
-#### 24. Contributions
+### 24. Contributions
 
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
 
