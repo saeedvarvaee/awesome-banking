@@ -3,29 +3,56 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { locales } from '../data/locales';
 const base = import.meta.env.BASE_URL;
 ---
-<BaseLayout lang="en" title="Awesome Banking" description="A multilingual knowledge platform for banking and the financial system.">
-  <main id="main-content" class="locale-entry">
-    <p class="eyebrow">GLOBAL BANKING KNOWLEDGE</p>
-    <h1>Awesome Banking</h1>
-    <p class="entry-copy">A structured, independent knowledge platform for banking, financial systems, regulation, risk, and technology.</p>
-    <h2>Select your language</h2>
-    <nav aria-label="Select language" class="locale-list">
-      {locales.map((locale) => (
-        <a href={base + locale.code + '/'} lang={locale.code} hreflang={locale.code}>
-          <span>{locale.nativeLabel}</span><span aria-hidden="true">↗</span>
-        </a>
-      ))}
-    </nav>
+<BaseLayout lang="en" title="Awesome Banking | Global Banking Knowledge Hub" description="Explore a multilingual, curated knowledge hub covering 35 fields across banking, financial systems, regulation, risk and financial technology.">
+  <main id="main-content" class="gateway">
+    <div class="gateway-glow" aria-hidden="true"></div>
+    <header class="gateway-top"><a class="gateway-brand" href={base + 'en/'}><span class="brand-mark">AB</span><span>AWESOME BANKING</span></a><span class="gateway-caption">OPEN KNOWLEDGE FOR FINANCE</span></header>
+    <section class="gateway-hero">
+      <p class="gateway-eyebrow">THE GLOBAL BANKING KNOWLEDGE HUB</p>
+      <h1>Understand the system.<br/><span>Explore what moves it.</span></h1>
+      <p class="gateway-intro">A curated, multilingual map of banking, financial institutions, markets, regulation, risk and the technologies reshaping finance.</p>
+      <div class="gateway-facts"><span><strong>35</strong> KNOWLEDGE FIELDS</span><span><strong>4</strong> LANGUAGES</span><span><strong>30</strong> STARTING RESOURCES</span></div>
+    </section>
+    <section class="gateway-languages" aria-labelledby="language-heading">
+      <div class="gateway-section-head"><p>CHOOSE YOUR LANGUAGE</p><h2 id="language-heading">Enter the knowledge hub</h2></div>
+      <nav class="gateway-grid" aria-label="Select language">
+        {locales.map((locale, index) => (
+          <a class="gateway-language" href={base + locale.code + '/'} lang={locale.code} hreflang={locale.code}>
+            <span class="language-index">0{index + 1}</span><span class="language-name">{locale.nativeLabel}</span><span class="language-english">{locale.label}</span><span class="language-arrow" aria-hidden="true">↗</span>
+          </a>
+        ))}
+      </nav>
+    </section>
+    <footer class="gateway-footer"><span>INDEPENDENT · CURATED · MULTILINGUAL</span><a href="https://github.com/saeedvarvaee/awesome-banking">VIEW PROJECT ON GITHUB ↗</a></footer>
   </main>
-  <style>
-    .locale-entry { width: min(100% - 3rem, 760px); min-height: 100vh; margin-inline: auto; display: flex; flex-direction: column; justify-content: center; padding-block: 5rem; }
-    .eyebrow { color: #98763A; font-family: var(--font-mono); font-size: .75rem; letter-spacing: .12em; }
-    h1 { margin: .4rem 0 0; color: var(--color-ink); font-size: clamp(3rem, 9vw, 6rem); line-height: 1; letter-spacing: -.06em; }
-    .entry-copy { max-width: 620px; color: #475467; font-size: 1.15rem; line-height: 1.8; }
-    h2 { margin-top: 3rem; font-size: 1rem; }
-    .locale-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
-    .locale-list a { display: flex; justify-content: space-between; padding: 1rem 1.1rem; color: var(--color-ink); background: white; border: 1px solid var(--color-border); text-decoration: none; }
-    .locale-list a:hover { border-color: var(--color-gold); }
-    @media (max-width: 520px) { .locale-list { grid-template-columns: 1fr; } }
-  </style>
 </BaseLayout>
+<style>
+.gateway{position:relative;isolation:isolate;display:flex;min-height:100vh;flex-direction:column;overflow:hidden;padding:1.5rem max(var(--page-gutter),calc((100% - 1160px)/2));background:radial-gradient(ellipse at 78% 24%,rgba(214,179,106,.16),transparent 29%),linear-gradient(135deg,#080d17,#111d30 68%,#172941);color:#f6f7fa}
+.gateway-glow{position:absolute;z-index:-1;right:-12rem;top:10rem;width:38rem;height:38rem;border:1px solid rgba(214,179,106,.15);border-radius:50%;box-shadow:0 0 0 5rem rgba(214,179,106,.025),0 0 0 10rem rgba(214,179,106,.018)}
+.gateway-top,.gateway-footer{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.gateway-brand{display:flex;align-items:center;gap:.7rem;color:#f6f7fa;text-decoration:none;font:600 .75rem var(--font-mono);letter-spacing:.13em}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid #d6b36a;color:#d6b36a;font-size:.7rem}
+.gateway-caption,.gateway-footer{color:#8794a8;font:.62rem var(--font-mono);letter-spacing:.13em}
+.gateway-hero{max-width:900px;margin:auto 0;padding:5.5rem 0 4.5rem}
+.gateway-eyebrow{color:#d6b36a;font:.72rem var(--font-mono);letter-spacing:.16em}
+.gateway-hero h1{margin:1.4rem 0;font-size:clamp(3rem,8vw,6.8rem);line-height:1.02;letter-spacing:-.065em}
+.gateway-hero h1 span{color:#d6b36a}
+.gateway-intro{max-width:670px;color:#bdc7d6;font-size:1.1rem;line-height:1.85}
+.gateway-facts{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.5rem;color:#91a0b4;font:.62rem var(--font-mono);letter-spacing:.1em}
+.gateway-facts strong{margin-right:.35rem;color:#f1d89e;font-size:1.15rem;font-weight:500}
+.gateway-languages{padding:2rem 0 3rem;border-top:1px solid rgba(255,255,255,.15)}
+.gateway-section-head p{color:#d6b36a;font:.65rem var(--font-mono);letter-spacing:.14em}
+.gateway-section-head h2{margin:.5rem 0 1.5rem;font-size:1.5rem}
+.gateway-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+.gateway-language{position:relative;display:flex;min-height:140px;flex-direction:column;justify-content:flex-end;gap:.3rem;padding:1.1rem;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.035);color:#f6f7fa;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.gateway-language:hover{transform:translateY(-3px);border-color:#d6b36a;background:rgba(214,179,106,.09)}
+.language-index{position:absolute;top:1rem;left:1rem;color:#d6b36a;font:.68rem var(--font-mono)}
+.language-name{font-size:1.25rem;font-weight:650}
+.language-english{color:#9ba8ba;font-size:.72rem}
+.language-arrow{position:absolute;right:1rem;bottom:1rem;color:#d6b36a}
+.gateway-footer{padding:1.2rem 0;border-top:1px solid rgba(255,255,255,.15)}
+.gateway-footer a{color:#d6b36a;text-decoration:none}
+@media(max-width:700px){.gateway-hero{padding:4rem 0}.gateway-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gateway-footer{align-items:flex-start;flex-direction:column}.gateway-caption{display:none}}
+@media(max-width:420px){.gateway-facts{gap:1rem}.gateway-language{min-height:120px}}
+@media(prefers-reduced-motion:reduce){.gateway-language{transition:none}}
+</style>
