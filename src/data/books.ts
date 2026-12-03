@@ -197,15 +197,15 @@ export const bankingBooks: BankingBook[] = [
     descriptionFa: 'کتاب آموزشی رایگان فدرال رزرو بوستون درباره تاریخ بانکداری آمریکا، تجربه‌های اولیه بانکداری مرکزی، قانون فدرال رزرو و شکل‌گیری این نهاد.',
     themes: ['Federal Reserve', 'US banking history', 'Central banking', 'Open access'], readingLevel: 'introductory', format: 'history',
     sourceUrl: 'https://www.bostonfed.org/publications/economic-education/historical-beginnings.aspx', sourceLabel: 'Federal Reserve Bank of Boston · Free book',
-    pdfUrl: 'https://www.bostonfed.org/-/media/Documents/education/pubs/history.pdf', pdfLabel: 'Official free PDF'
+    pdfLabel: 'Free book · PDF availability on source page'
   },
   {
-    id: 'highways-of-commerce', title: 'Highways of Commerce', subtitle: 'Central Banking and the U.S. Payments System', author: 'Federal Reserve Bank of Kansas City', year: 2020, publisher: 'Federal Reserve Bank of Kansas City', isbn: '',
+    id: 'highways-of-commerce', title: 'Highways of Commerce', subtitle: 'Central Banking and the U.S. Payments System', author: 'Federal Reserve Bank of Kansas City', year: 2014, publisher: 'Federal Reserve Bank of Kansas City', isbn: '',
     cover: 'https://covers.openlibrary.org/b/title/Highways%20of%20Commerce-M.jpg',
     description: 'An illustrated institutional history of the US payments system and the Federal Reserve’s role as overseer and participant in payment infrastructure.',
     descriptionFa: 'تاریخی مصور از نظام پرداخت آمریکا و نقش فدرال رزرو به‌عنوان ناظر و بازیگر زیرساخت پرداخت.',
     themes: ['Payments', 'Central banking', 'Financial infrastructure', 'Open access'], readingLevel: 'introductory', format: 'history',
     sourceUrl: 'https://www.kansascityfed.org/about-us/highways-commerce-central-banking-and-us-payments-system/', sourceLabel: 'Federal Reserve Bank of Kansas City · Free publication',
-    pdfUrl: 'https://www.kansascityfed.org/AboutUs/documents/5647/highwaysofcommerce.pdf', pdfLabel: 'Official free PDF'
+    pdfUrl: 'https://www.kansascityfed.org/documents/5647/highwaysofcommerce.pdf', pdfLabel: 'Official free PDF'
   }
 ];
