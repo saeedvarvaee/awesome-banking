@@ -7,8 +7,16 @@ import LocaleHome from '../../components/LocaleHome.astro';
   description="An independent, curated reference for banking, financial systems, regulation, risk, and financial technology."
   eyebrow="GLOBAL BANKING KNOWLEDGE"
   intro="A structured, carefully curated starting point for understanding banking and the systems transforming finance."
-  homeLabel="Home" aboutLabel="About" languageLabel="Language"
+  homeLabel="Home" aboutLabel="About" languageLabel="Language" skipLabel="Skip to content"
   aboutTitle="A clearer way to navigate financial knowledge"
   aboutText="Awesome Banking is an independent, multilingual knowledge project. It brings together authoritative institutions, research, standards, data, and practical learning resources across the banking and financial system. Each entry is selected for relevance and presented with context so readers can assess its origin, scope, and usefulness."
   statusLabel="The platform is under active development"
+  projectKicker="01 / PROJECT" scopeKicker="02 / SCOPE"
+  scopeTitle="A structured view of the financial system"
+  scopeItems={[
+    { index: '01', title: 'Banking and institutions', description: 'Central banking, commercial banking, supervision, and financial infrastructure.' },
+    { index: '02', title: 'Risk and regulation', description: 'Prudential standards, governance, compliance, resilience, and risk management.' },
+    { index: '03', title: 'Financial technology', description: 'Payments, digital banking, AI, blockchain, and tokenized financial assets.' },
+    { index: '04', title: 'Research and data', description: 'Primary sources, datasets, research institutions, and practical learning material.' },
+  ]}
 />
