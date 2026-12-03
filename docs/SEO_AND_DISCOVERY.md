@@ -69,9 +69,15 @@ Repository metadata is configured separately from tracked files. A maintainer wi
 - Canonical URLs, page descriptions, Open Graph metadata and Twitter/X card metadata are emitted by the shared layout.
 - Structured WebSite and WebPage JSON-LD describes the site without inventing ratings, reviews, organization credentials or other unsupported claims.
 - The HTML document language and direction remain locale-aware.
-- CI checks sitemap route coverage, robots sitemap reference, canonical metadata, descriptions, social metadata and JSON-LD validity.
+- CI checks sitemap route coverage, canonical metadata, descriptions, social metadata and JSON-LD validity.
 
 Google recommends distinct URLs for language versions, explicit alternate-language annotations, canonical URLs and sitemaps with absolute canonical URLs. The sitemap and HTML alternates are kept consistent to reduce ambiguity.
+
+### GitHub Pages project-site constraint
+
+This site is hosted at the project path `https://saeedvarvaee.github.io/awesome-banking/`. Search engines look for the controlling robots.txt at the origin root, `https://saeedvarvaee.github.io/robots.txt`, not at the project subpath `/awesome-banking/robots.txt`. A robots file inside this project would therefore give a false impression that it controls crawler access. It is intentionally not published from this repository.
+
+Submit `https://saeedvarvaee.github.io/awesome-banking/sitemap.xml` directly in Google Search Console and Bing Webmaster Tools. To publish an effective robots.txt, add it to the separate GitHub Pages user-site repository that serves the origin root, or move this project to a custom domain where it can control the root path.
 
 ## 4. Content SEO: the work that compounds
 
