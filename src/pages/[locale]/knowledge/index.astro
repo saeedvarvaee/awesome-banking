@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { categories, resources, resourceTypes } from '../../../data/knowledge';
+import { locales } from '../../../data/locales';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn';
+const rtl = locale === 'fa' || locale === 'ar';
+const copy = {
+  en: { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving. Each resource links to its original publisher.' },
+  fa: { title: 'مرکز دانش بانکداری', kicker: 'نمایه دانش بانکداری', intro: 'در ۳۵ حوزه مرتبط با بانکداری، زیرساخت مالی، مقررات، ریسک، پژوهش و فناوری جست‌وجو کنید.', search: 'جست‌وجوی حوزه‌ها و موضوعات', all: 'همه حوزه‌ها', resources: 'منابع گزینش‌شده', categories: 'حوزه‌های دانش', view: 'مشاهده حوزه', home: 'خانه', about: 'درباره پروژه', language: 'زبان', sourceNote: 'این فهرست به‌صورت تحریریه‌ای گزینش و به‌تدریج تکمیل می‌شود. هر منبع به ناشر اصلی پیوند دارد.' },
+  ar: { title: 'مركز المعرفة المصرفية', kicker: 'فهرس المعرفة المصرفية', intro: 'استكشف ٣٥ مجالاً مترابطاً في المصارف والبنية المالية والتنظيم والمخاطر والبحث والتكنولوجيا.', search: 'ابحث في المجالات والموضوعات', all: 'كل المجالات', resources: 'مصادر منتقاة', categories: 'مجالات المعرفة', view: 'استكشف المجال', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', sourceNote: 'هذا الفهرس منسق تحريرياً ويتوسع باستمرار. يرتبط كل مصدر بالناشر الأصلي.' },
+  'zh-cn': { title: '银行业知识中心', kicker: '银行业知识索引', intro: '探索涵盖银行、金融基础设施、监管、风险、研究与科技的 35 个关联领域。', search: '搜索领域与主题', all: '全部领域', resources: '精选资源', categories: '知识领域', view: '浏览领域', home: '首页', about: '关于项目', language: '语言', sourceNote: '目录经过编辑筛选并持续完善。每项资源均链接至原始发布机构。' },
+}[locale] ?? { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving.' };
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main id="main-content" class="knowledge-page">
+    <section class="knowledge-hero">
+      <div class="knowledge-hero-inner">
+        <p class="eyebrow">{copy.kicker}</p>
+        <h1>{copy.title}</h1>
+        <p>{copy.intro}</p>
+        <div class="knowledge-stats">
+          <div><strong>35</strong><span>{copy.categories}</span></div>
+          <div><strong>{resources.length}</strong><span>{copy.resources}</span></div>
+          <div><strong>4</strong><span>Languages</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="knowledge-content">
+      <div class="knowledge-toolbar">
+        <div><p class="section-kicker">01 / DISCOVER</p><h2>{copy.all}</h2></div>
+        <label class="knowledge-search"><span class="sr-only">{copy.search}</span><input id="category-search" type="search" placeholder={copy.search} autocomplete="off" /><span aria-hidden="true">⌕</span></label>
+      </div>
+      <div class="knowledge-grid" id="category-grid">
+        {categories.map((category, index) => (
+          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(category.title + ' ' + category.description + ' ' + category.topics.join(' ')).toLowerCase()}>
+            <span class="knowledge-card-index">{String(index + 1).padStart(2, '0')}</span>
+            <h3>{category.title}</h3>
+            <p>{category.description}</p>
+            <span class="knowledge-card-topics">{category.topics.slice(0, 3).join(' · ')}</span>
+            <span class="knowledge-card-link">{copy.view} <span aria-hidden="true">↗</span></span>
+          </a>
+        ))}
+      </div>
+      <p class="knowledge-empty" id="search-empty" hidden>No matching fields. Try a broader term.</p>
+    </section>
+    <section class="resource-overview">
+      <div><p class="section-kicker">02 / RESOURCE LIBRARY</p><h2>{copy.resources}</h2><p>{copy.sourceNote}</p></div>
+      <div class="resource-type-grid">
+        {resourceTypes.map((type) => <a href={base + locale + '/resources/?type=' + type.id}><strong>{type.label}</strong><span>{resources.filter((resource) => resource.type === type.id).length} entries <span aria-hidden="true">↗</span></span></a>)}
+      </div>
+      <a class="text-link" href={base + locale + '/resources/'}>Browse the complete resource library <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>Awesome Banking</span><span>Independent · Curated · Multilingual</span></div></footer>
+  <script>
+    const search = document.querySelector<HTMLInputElement>('#category-search');
+    const cards = [...document.querySelectorAll<HTMLElement>('.knowledge-card')];
+    const empty = document.querySelector<HTMLElement>('#search-empty');
+    search?.addEventListener('input', () => {
+      const query = search.value.trim().toLowerCase();
+      let visible = 0;
+      for (const card of cards) {
+        const match = (card.dataset.search ?? '').includes(query);
+        card.hidden = !match;
+        if (match) visible += 1;
+      }
+      if (empty) empty.hidden = visible > 0;
+    });
+  </script>
+</BaseLayout>

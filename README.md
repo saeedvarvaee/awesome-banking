@@ -1,3 +1,11 @@
+<!-- Existing project mark reused; no new image asset was generated. -->
+<div align="center">
+  <img src="public/favicon.svg" width="72" height="72" alt="Awesome Banking mark" />
+  <h1>Awesome Banking</h1>
+  <p><strong>Open Knowledge for the Global Financial Ecosystem</strong></p>
+  <p><a href="https://saeedvarvaee.github.io/awesome-banking/en/knowledge/">Explore the Knowledge Hub</a> · <a href="https://saeedvarvaee.github.io/awesome-banking/en/resources/">Browse the Resource Library</a></p>
+</div>
+
 
 <div align="center">
 
