@@ -46,6 +46,13 @@ Pages should use specific examples, explain limitations and cite primary sources
 
 The seven locale routes are English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French.
 
+Current localization coverage:
+- All 35 category titles and editorial descriptions are localized in the six non-English languages.
+- All 62 resource summaries have localized versions in Persian, Arabic, Simplified Chinese, Spanish, Hindi and French. Institutional names, official standard titles and product names remain in their publisher's form.
+- The 35 practical analyst guides are currently authored in English. Non-English category pages link to the English guide and identify this limitation rather than presenting English guide copy as translated content.
+- The 175 category topic labels remain standardized English technical terms at this stage. The localization glossary establishes consistent equivalents for high-frequency banking terminology, but the topic-label layer still needs to be connected to the UI.
+- Human editorial review dates have not been fabricated. The scheduled monitor records HTTP reachability separately; it does not certify the authority, accuracy or freshness of a resource.
+
 - Translate the actual category description and visible editorial copy, not only navigation.
 - Preserve internationally standardized names and acronyms where translating them would reduce precision.
 - Use the same technical glossary across the site.
