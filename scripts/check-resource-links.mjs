@@ -51,11 +51,12 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: Math.min(concurrency, queue.length) }, worker));
 results.sort((a,b) => a.id.localeCompare(b.id));
+const checkedAt = new Date().toISOString();
 const report = {
-  checkedAt: new Date().toISOString(),
+  checkedAt,
   total: results.length,
   summary: Object.fromEntries(['ok','broken','transient','inconclusive','review'].map((key) => [key, results.filter((item) => item.outcome === key).length])),
-  results,
+  results: results.map((item) => ({ ...item, checkedAt })),
 };
 const outDir = path.join(root, 'reports');
 await mkdir(outDir, { recursive: true });
