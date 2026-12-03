@@ -76,6 +76,6 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '',
     'HTTP reachability is not an editorial review of source authority, content or freshness.',
   ];
-  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\\n') + '\\n');
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }
 if (report.summary.broken > 0) process.exitCode = 1;
