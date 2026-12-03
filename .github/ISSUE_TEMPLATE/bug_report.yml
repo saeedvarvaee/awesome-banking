@@ -1,0 +1,104 @@
+
+name: Bug Report
+description: Report inaccurate information, broken links, outdated resources, or technical issues.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Awesome Banking.
+
+        Please provide enough information to identify and reproduce the issue. Reports should be specific, factual, and related to the project.
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - Broken or inaccessible link
+        - Inaccurate information
+        - Outdated resource
+        - Incorrect category or classification
+        - Duplicate resource
+        - Incorrect attribution or licensing information
+        - Documentation or formatting problem
+        - Translation error
+        - Repository or configuration issue
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: affected_location
+    attributes:
+      label: Affected File or Section
+      description: Identify the file, heading, resource, or repository component.
+      placeholder: README.md / Banking Risk Management
+    validations:
+      required: true
+
+  - type: input
+    id: affected_url
+    attributes:
+      label: Affected Resource URL
+      description: Provide the relevant URL, if applicable.
+      placeholder: https://example.org
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Issue Description
+      description: Describe the problem clearly and explain why it should be corrected.
+      placeholder: Explain what is incorrect, missing, or not working.
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_result
+    attributes:
+      label: Expected Result
+      description: Describe what the correct information or behavior should be.
+      placeholder: What should appear or happen instead?
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting Evidence
+      description: Provide official documentation, original sources, screenshots, or other relevant evidence.
+      placeholder: Include links and verifiable references.
+      render: markdown
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact
+      options:
+        - Critical - Major project functionality or integrity issue
+        - High - Significant factual or technical problem
+        - Medium - Limited issue affecting a resource or section
+        - Low - Minor editorial or formatting issue
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Verification
+      options:
+        - label: I have checked that this issue has not already been reported.
+          required: true
+        - label: The information provided is accurate to the best of my knowledge.
+          required: true
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: Add any other information that may help investigate the issue.
+      placeholder: Optional additional information.
