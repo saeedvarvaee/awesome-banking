@@ -71,7 +71,7 @@ Interpretation:
 - HTTP 401/403/405/408/429 and network timeouts: inconclusive; many publishers block automated requests.
 - A successful HEAD/GET check does not validate the resource's content, authority, freshness or licensing.
 
-The workflow stores a 90-day JSON artifact. Maintainers should record human review dates only after checking the publisher page and confirming that the resource still matches its description.
+The workflow writes a timestamped summary to the GitHub Actions run summary. When confirmed 404/410 links exist, it opens or updates a tracking issue containing the affected records. Maintainers should record human review dates only after checking the publisher page and confirming that the resource still matches its description.
 
 ## Editorial cadence
 
