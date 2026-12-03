@@ -18,6 +18,7 @@ const translatedTypeLabels: Record<string, Record<string, string>> = {
 };
 const typeLabels: Record<string, string> = Object.fromEntries(resourceTypes.map((type) => [type.id, translatedTypeLabels[locale]?.[type.id] ?? type.label]));
 const resourceLanguageLabels = {
+  en: { multilingual: 'Multilingual', english: 'English' },
   fa: { multilingual: 'چندزبانه', english: 'انگلیسی' },
   ar: { multilingual: 'متعدد اللغات', english: 'الإنجليزية' },
   'zh-cn': { multilingual: '多语言', english: '英语' },
@@ -26,6 +27,7 @@ const resourceLanguageLabels = {
   fr: { multilingual: 'Multilingue', english: 'Anglais' },
 }[locale] ?? { multilingual: 'Multilingual', english: 'English' };
 const accessLabels = {
+  en: { open: 'Open access', mixed: 'Check publisher terms' },
   fa: { open: 'دسترسی آزاد', mixed: 'بررسی شرایط ناشر' },
   ar: { open: 'وصول مفتوح', mixed: 'راجع شروط الناشر' },
   'zh-cn': { open: '开放访问', mixed: '请查看发布方条款' },
