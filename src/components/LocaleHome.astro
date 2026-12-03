@@ -2,6 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 
+interface ScopeItem {
+  index: string;
+  title: string;
+  description: string;
+}
+
 interface Props {
   lang: string;
   dir: 'ltr' | 'rtl';
@@ -16,14 +22,20 @@ interface Props {
   aboutTitle: string;
   aboutText: string;
   statusLabel: string;
+  skipLabel: string;
+  projectKicker: string;
+  scopeKicker: string;
+  scopeTitle: string;
+  scopeItems: ScopeItem[];
 }
 
 const {
   lang, dir, locale, title, description, eyebrow, intro,
   homeLabel, aboutLabel, languageLabel, aboutTitle, aboutText, statusLabel,
+  skipLabel, projectKicker, scopeKicker, scopeTitle, scopeItems,
 } = Astro.props;
 ---
-<BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description}>
+<BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description} skipLabel={skipLabel}>
   <SiteHeader locale={locale} homeLabel={homeLabel} aboutLabel={aboutLabel} languageLabel={languageLabel} />
   <main id="main-content">
     <section class="hero">
@@ -36,18 +48,17 @@ const {
       <div class="hero-index" aria-hidden="true"><span>01</span><span class="index-rule"></span><span>04</span></div>
     </section>
     <section class="content-section" id="about" aria-labelledby="about-heading">
-      <div class="section-kicker">01 / PROJECT</div>
+      <div class="section-kicker">{projectKicker}</div>
       <div class="section-body"><h2 id="about-heading">{aboutTitle}</h2><p>{aboutText}</p></div>
     </section>
     <section class="content-section scope-section" aria-labelledby="scope-heading">
-      <div class="section-kicker">02 / SCOPE</div>
+      <div class="section-kicker">{scopeKicker}</div>
       <div class="section-body">
-        <h2 id="scope-heading">A structured view of the financial system</h2>
+        <h2 id="scope-heading">{scopeTitle}</h2>
         <div class="scope-grid">
-          <article class="scope-item"><span>01</span><h3>Banking and institutions</h3><p>Central banking, commercial banking, supervision, and financial infrastructure.</p></article>
-          <article class="scope-item"><span>02</span><h3>Risk and regulation</h3><p>Prudential standards, governance, compliance, resilience, and risk management.</p></article>
-          <article class="scope-item"><span>03</span><h3>Financial technology</h3><p>Payments, digital banking, AI, blockchain, and tokenized financial assets.</p></article>
-          <article class="scope-item"><span>04</span><h3>Research and data</h3><p>Primary sources, datasets, research institutions, and practical learning material.</p></article>
+          {scopeItems.map((item) => (
+            <article class="scope-item"><span>{item.index}</span><h3>{item.title}</h3><p>{item.description}</p></article>
+          ))}
         </div>
       </div>
     </section>
