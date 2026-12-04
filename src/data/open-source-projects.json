@@ -1968,5 +1968,81 @@
     "kind": "repository",
     "summaryFa": "نسخه قدیمی رابط وب Mifos X که در مخزن بالادستی آرشیو و با نسخه جدید جایگزین شده است.",
     "useCaseFa": "فقط برای مطالعه تاریخی یا مهاجرت کد استفاده شود؛ برای پیاده‌سازی جدید نسخه جاری Mifos X Web App بررسی شود."
+  },
+  {
+    "id": "project-106",
+    "number": 106,
+    "name": "yente",
+    "repo": "opensanctions/yente",
+    "url": "https://github.com/opensanctions/yente",
+    "categories": [
+      "aml-kyc",
+      "regulation-supervision",
+      "banking-data-analytics"
+    ],
+    "summary": "An entity-resolution and screening API designed to query OpenSanctions datasets and return ranked candidate matches.",
+    "useCase": "Prototype name screening, transliteration tests, entity resolution and analyst review using synthetic identities; do not treat a score as a confirmed match.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "رابط برنامه‌نویسی تطبیق و شناسایی موجودیت برای جست‌وجو در داده‌های OpenSanctions.",
+    "useCaseFa": "برای نمونه‌سازی غربالگری نام، آزمون آوانویسی و بررسی تطبیق‌های احتمالی با هویت‌های ساختگی."
+  },
+  {
+    "id": "project-107",
+    "number": 107,
+    "name": "FollowTheMoney",
+    "repo": "opensanctions/followthemoney",
+    "url": "https://github.com/opensanctions/followthemoney",
+    "categories": [
+      "aml-kyc",
+      "regulation-supervision",
+      "banking-data-analytics"
+    ],
+    "summary": "A data model and tooling for representing people, companies, assets and relationships in structured investigative datasets.",
+    "useCase": "Model beneficial-ownership chains, connected entities and asset relationships in a synthetic financial-investigation graph.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "مدل داده و ابزارهایی برای ثبت ساخت‌یافته افراد، شرکت‌ها، دارایی‌ها و روابط میان آن‌ها.",
+    "useCaseFa": "برای مدل‌سازی زنجیره مالکیت ذی‌نفع و ارتباط اشخاص حقوقی و دارایی‌ها در پرونده فرضی."
+  },
+  {
+    "id": "project-108",
+    "number": 108,
+    "name": "Aleph",
+    "repo": "opensanctions/aleph",
+    "url": "https://github.com/opensanctions/aleph",
+    "categories": [
+      "aml-kyc",
+      "regulation-supervision",
+      "banking-data-analytics"
+    ],
+    "summary": "An open-source platform for searching, linking and analysing large collections of documents and structured investigative data.",
+    "useCase": "Explore document search, entity linking and evidence discovery for controlled research collections with lawful data access.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم متن‌باز جست‌وجو، پیونددهی و تحلیل مجموعه اسناد و داده‌های تحقیقاتی.",
+    "useCaseFa": "برای بررسی جست‌وجوی اسناد، پیوند موجودیت‌ها و کشف شواهد در داده‌های مجاز و کنترل‌شده."
+  },
+  {
+    "id": "project-109",
+    "number": 109,
+    "name": "AML Platform (community project)",
+    "repo": "intuon-technologies/AML",
+    "url": "https://github.com/intuon-technologies/AML",
+    "categories": [
+      "aml-kyc",
+      "regulation-supervision",
+      "banking-data-analytics"
+    ],
+    "summary": "A community-built AML application combining sanctions screening, local watchlists, transaction monitoring, case management and analyst workflows.",
+    "useCase": "Use as a code-reading and architecture reference only. Review its documented maturity, licensing, security hardening, data rights and known limitations before any deployment.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نمونه جامعه‌محور سامانه AML شامل غربالگری تحریم، فهرست‌های داخلی، پایش تراکنش و مدیریت پرونده.",
+    "useCaseFa": "صرفاً برای مطالعه معماری و کد؛ پیش از هرگونه استقرار، بلوغ، مجوز، امنیت، حقوق داده و محدودیت‌های اعلام‌شده را بررسی کنید."
   }
 ]
