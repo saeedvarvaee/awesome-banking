@@ -1,6 +1,6 @@
 [← Previous: Books, Biographies and Financial History](28-books.md) · [Next: YouTube Channels and Podcasts →](30-media.md)
 
-## 29. Online Courses, Financial Training and Professional Certifications
+## 29. Online Courses and Certifications
 
 A curated directory of structured learning for banking, finance, economics, financial markets, accounting, investment management, risk, compliance, insurance, trade finance, fintech and financial technology. The emphasis is on courses from universities, central banks, multilateral institutions, regulators, professional associations and established specialist providers.
 
