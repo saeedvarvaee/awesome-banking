@@ -69,6 +69,7 @@ The JSON registry is the source of truth for project cards and README project bl
 ```bash
 npm run sync:projects
 npm run check:projects
+npm run verify:projects
 npm run check
 npm run build
 npm run test:site
