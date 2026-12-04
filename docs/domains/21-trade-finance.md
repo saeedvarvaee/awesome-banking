@@ -1,8 +1,8 @@
-[← Previous: Cybersecurity and Operational Resilience](20-cyber-resilience.md) · [Next: Sustainable and Green Finance →](22-sustainable-finance.md)
+[← Previous: Cybersecurity and Operational Resilience](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md) · [Next: Sustainable and Green Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/22-sustainable-finance.md)
 
 ## 21. Trade Finance and International Banking
 
-> **Complete field guide:** [Trade Finance and International Banking](../TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
+> **Complete field guide:** [Trade Finance and International Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
 
 ### Core Topics
 
@@ -130,4 +130,4 @@
 
 ---
 
-[← Previous: Cybersecurity and Operational Resilience](20-cyber-resilience.md) · [Next: Sustainable and Green Finance →](22-sustainable-finance.md)
+[← Previous: Cybersecurity and Operational Resilience](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md) · [Next: Sustainable and Green Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/22-sustainable-finance.md)
