@@ -2067,7 +2067,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
         { name: 'Awesome Sustainable Finance', description: 'Curated directory of sustainable-finance software, datasets and research.', url: 'https://github.com/open-risk/awesome-sustainable-finance' }
       ]}
     ]
-  },,
+  },
   'financial-inclusion': {
     operatingFocus: 'Measure meaningful access and use, not account counts alone. Examine affordability, reliability, consumer outcomes, gender and geographic gaps, and the ability of small firms to obtain suitable finance.',
     metrics: ['Account ownership and active-use rates', 'Access-point coverage and travel distance', 'Cost of transactions relative to income', 'SME credit approval and rejection rates'],
