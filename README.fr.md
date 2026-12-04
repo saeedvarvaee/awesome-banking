@@ -7,8 +7,9 @@
 
 [Site en français](https://saeedvarvaee.github.io/awesome-banking/fr/) · [Centre de connaissances](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/) · [Bibliothèque de ressources](https://saeedvarvaee.github.io/awesome-banking/fr/resources/) · [Dépôt GitHub](https://github.com/saeedvarvaee/awesome-banking)
 
-**Langues :** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · Français
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Aperçu du projet Awesome Banking" width="100%" /></a>
 
+**Languages / اللغات / زبان‌ها:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · Français
 </div>
 
 ---
@@ -30,45 +31,47 @@ Le dépôt rassemble des ressources issues de banques centrales, d’autorités 
 
 ## Cartographie des connaissances : 35 domaines
 
-1. Fondamentaux bancaires
-2. Banque centrale et économie monétaire
-3. Banque commerciale et de détail
-4. Banque d’entreprise et banque d’investissement
-5. Banque et finance islamiques
-6. Comptabilité bancaire et analyse financière
-7. Réglementation et supervision bancaires
-8. Gestion des risques bancaires
-9. Trésorerie, gestion actif-passif et liquidité
-10. Marchés financiers et marchés de capitaux
-11. Paiements et infrastructures financières
-12. Banque numérique et néobanques
-13. Écosystème FinTech
-14. Open banking et finance ouverte
-15. Systèmes bancaires centraux
-16. Intelligence artificielle dans la banque
-17. Données et analytique bancaires
-18. Blockchain, actifs numériques et tokenisation
-19. Lutte contre le blanchiment, KYC et criminalité financière
-20. Cybersécurité et résilience opérationnelle
-21. Financement du commerce et banque internationale
-22. Finance durable et verte
-23. Inclusion financière et financement du développement
-24. Recherche et publications bancaires
-25. Technologies et logiciels bancaires
-26. Données et jeux de données financiers
-27. Ressources développeurs et API
-28. Livres et bibliographies
-29. Cours en ligne et certifications
-30. Chaînes YouTube et podcasts
-31. Associations bancaires et réseaux professionnels
-32. Carrières bancaires et développement professionnel
-33. Banque dans les différentes régions du monde
-34. Glossaires et bibliothèques de référence
-35. Communautés open source
+1. [Fondamentaux bancaires](docs/domains/01-banking-fundamentals.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/banking-fundamentals/)
+2. [Banque centrale et économie monétaire](docs/domains/02-central-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/central-banking/)
+3. [Banque commerciale et de détail](docs/domains/03-commercial-retail-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/commercial-retail-banking/)
+4. [Banque d’entreprise et banque d’investissement](docs/domains/04-corporate-investment-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/corporate-investment-banking/)
+5. [Banque et finance islamiques](docs/domains/05-islamic-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/islamic-banking/)
+6. [Comptabilité bancaire et analyse financière](docs/domains/06-banking-accounting.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/banking-accounting/)
+7. [Réglementation et supervision bancaires](docs/domains/07-regulation-supervision.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/regulation-supervision/)
+8. [Gestion des risques bancaires](docs/domains/08-risk-management.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/risk-management/)
+9. [Trésorerie, gestion actif-passif et liquidité](docs/domains/09-treasury-alm.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/treasury-alm/)
+10. [Marchés financiers et marchés de capitaux](docs/domains/10-financial-markets.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/financial-markets/)
+11. [Paiements et infrastructures financières](docs/domains/11-payments-infrastructure.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/payments-infrastructure/)
+12. [Banque numérique et néobanques](docs/domains/12-digital-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/digital-banking/)
+13. [Écosystème FinTech](docs/domains/13-fintech.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/fintech/)
+14. [Open banking et finance ouverte](docs/domains/14-open-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/open-banking/)
+15. [Systèmes bancaires centraux](docs/domains/15-core-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/core-banking/)
+16. [Intelligence artificielle dans la banque](docs/domains/16-ai-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/ai-banking/)
+17. [Données et analytique bancaires](docs/domains/17-banking-data-analytics.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/banking-data-analytics/)
+18. [Blockchain, actifs numériques et tokenisation](docs/domains/18-blockchain-tokenization.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/blockchain-tokenization/)
+19. [Lutte contre le blanchiment, KYC et criminalité financière](docs/domains/19-aml-kyc.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/aml-kyc/)
+20. [Cybersécurité et résilience opérationnelle](docs/domains/20-cyber-resilience.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/cyber-resilience/)
+21. [Financement du commerce et banque internationale](docs/domains/21-trade-finance.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/trade-finance/)
+22. [Finance durable et verte](docs/domains/22-sustainable-finance.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/sustainable-finance/)
+23. [Inclusion financière et financement du développement](docs/domains/23-financial-inclusion.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/financial-inclusion/)
+24. [Recherche et publications bancaires](docs/domains/24-banking-research.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/banking-research/)
+25. [Technologies et logiciels bancaires](docs/domains/25-banking-software.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/banking-software/)
+26. [Données et jeux de données financiers](docs/domains/26-financial-datasets.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/financial-datasets/)
+27. [Ressources développeurs et API](docs/domains/27-developer-resources.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/developer-resources/)
+28. [Livres et bibliographies](docs/domains/28-books.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/books/)
+29. [Cours en ligne et certifications](docs/domains/29-courses.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/courses/)
+30. [Chaînes YouTube et podcasts](docs/domains/30-media.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/media/)
+31. [Associations bancaires et réseaux professionnels](docs/domains/31-associations.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/associations/)
+32. [Carrières bancaires et développement professionnel](docs/domains/32-careers.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/careers/)
+33. [Banque dans les différentes régions du monde](docs/domains/33-regional-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/regional-banking/)
+34. [Glossaires et bibliothèques de référence](docs/domains/34-glossaries.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/glossaries/)
+35. [Communautés open source](docs/domains/35-open-source.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/open-source/)
 
 Consultez le [centre de connaissances en français](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/) pour accéder aux pages détaillées.
 
 ## Bibliothèque de ressources
+
+Chaque domaine renvoie à un guide complet indépendant dans le dépôt ainsi qu’à sa page web localisée.
 
 Le catalogue rassemble des institutions, des normes, des recherches, des données, des outils logiciels et des ressources pédagogiques. Chaque fiche renvoie autant que possible à l’éditeur d’origine et précise le type de ressource ainsi que ses conditions d’accès.
 
