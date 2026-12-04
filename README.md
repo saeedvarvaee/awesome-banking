@@ -2671,7 +2671,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
 
-**Maintenance status:** Listing only; maintenance status not audited
+**Editorial status:** Archived
 
 </details>
 
