@@ -38,7 +38,15 @@ function parseCatalogue(source) {
   seen.add(key);
   current.books.push({ title: title[1].trim(), href: title[2], cover: image[1], author: author ? author[1].trim() : 'Author details in catalogue', note: cells[2].replace(/<[^>]+>/g, '').trim() });
  }
- return groups.map(group => ({ ...group, books: group.books.filter(book => !books.some(featured => featured.title.toLocaleLowerCase() === book.title.toLocaleLowerCase())) })).filter(group => group.books.length);
+ const featuredAliases = new Set([
+  'titan: the life of john d. rockefeller, sr.',
+  'lords of finance: the bankers who broke the world',
+  "the house of rothschild: money's prophets, 1798–1848"
+ ]);
+ return groups.map(group => ({ ...group, books: group.books.filter(book => {
+  const key = book.title.toLocaleLowerCase();
+  return !books.some(featured => featured.title.toLocaleLowerCase() === key) && !featuredAliases.has(key);
+ }) })).filter(group => group.books.length);
 }
 const catalogueGroups = parseCatalogue(bookshelfSource);
 const catalogueBookCount = books.length + catalogueGroups.reduce((sum, group) => sum + group.books.length, 0);
