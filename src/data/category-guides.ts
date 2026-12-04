@@ -2111,6 +2111,14 @@ export const categoryGuides: Record<string, CategoryGuide> = {
         { name: 'World Bank Climate Change Knowledge Portal', description: 'Country-level climate observations, projections and risk context for portfolio geolocation.', url: 'https://climateknowledgeportal.worldbank.org/' },
         { name: 'Copernicus Climate Data Store', description: 'Climate reanalysis, observations and projections; check dataset licences and resolution.', url: 'https://cds.climate.copernicus.eu/' },
         { name: 'WRI Aqueduct', description: 'Water-risk indicators and geospatial screening for water stress and related risks.', url: 'https://www.wri.org/aqueduct' }
+      ]},
+      { title: 'Regional regulators and emerging-market frameworks', description: 'Country-level rules, supervisory roadmaps and market frameworks. Confirm the original regulator text, legal status and entity scope before relying on a secondary database.', items: [
+        { name: 'Reserve Bank of India Climate Finance Directions 2025', description: 'Commercial-bank climate-finance and climate-risk directions, updated as at 1 October 2026; check institution scope and exclusions.', url: 'https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138' },
+        { name: 'Central Bank of the UAE Sustainable Finance', description: 'Climate-risk supervisory reviews, risk-based supervision and ESG risk framework for foreign reserves.', url: 'https://centralbank.ae/en/our-operations/sustainable-finance/' },
+        { name: 'Central Bank of Azerbaijan Sustainable Finance Documents', description: 'Sustainable Finance Principles, environmental-risk guidelines for banks, green and sustainability-linked loan guidance and national green taxonomy.', url: 'https://cbar.az/page-850/sustainable-finance-documents?language=en' },
+        { name: 'SBFN Sustainable Finance Framework Library', description: 'Search country-issued sustainable-finance frameworks, including Egypt ESRMS, Ghana roadmap and Mongolia blue-bond guidance recorded in 2026.', url: 'https://data.sbfnetwork.org/framework-library' },
+        { name: 'IMF Middle East and Central Asia green finance analysis', description: 'Regional climate-risk, adaptation-finance and green sukuk context for emerging markets; use as research rather than local legal advice.', url: 'https://www.imf.org/en/publications/departmental-papers-policy-papers/issues/2024/02/12/preparing-financial-sectors-for-a-green-future-managing-risks-and-securing-sustainable-540602' },
+        { name: 'Iran sustainability reporting context — BRICS Finance Report', description: 'Dated secondary overview of voluntary sustainability disclosure and draft ISSB-based standards in Iran; verify current legal status with the relevant Iranian authorities.', url: 'https://www.cbr.ru/StaticHtml/File/159718/BRICS_Finance_Report.pdf' }
       ]}    ]
   },
   'financial-inclusion': {
