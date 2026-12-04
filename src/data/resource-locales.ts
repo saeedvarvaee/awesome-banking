@@ -2357,6 +2357,30 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "सीमा शुल्क वर्गीकरण, शुल्क और व्यापार उपायों के लिए EU का TARIC डेटाबेस।",
     fr: "Base TARIC de l’UE pour le classement douanier, les droits et les mesures commerciales.",
   },
+  'adb-global-trade-finance-gap': {
+    fa: "گزارش پیمایشی درباره شکاف تقاضای تأمین مالی تجارت، محدودیت دسترسی بنگاه‌ها و راهکارهای توسعه تأمین مالی زنجیره تأمین.",
+    ar: "مسح حول فجوة الطلب على تمويل التجارة وقيود وصول الشركات وحلول تطوير تمويل سلاسل الإمداد.",
+    'zh-cn': "关于贸易融资需求缺口、企业融资可得性限制及供应链融资方案的调查报告。",
+    es: "Encuesta sobre la brecha de financiación comercial, las restricciones de acceso empresarial y las soluciones de financiación de cadenas de suministro.",
+    hi: "व्यापार वित्त अंतर, कंपनियों की वित्त तक पहुँच की बाधाओं और सप्लाई-चेन फाइनेंस समाधानों पर सर्वेक्षण।",
+    fr: "Enquête sur le déficit de financement du commerce, les contraintes d’accès des entreprises et les solutions de financement des chaînes d’approvisionnement.",
+  },
+  'icc-global-trade-intelligence-report-2026': {
+    fa: "گزارش اطلاعاتی ICC درباره روند تجارت جهانی و عملکرد اعتباری محصولات تأمین مالی تجارت با اتکا به داده‌های بلندمدت.",
+    ar: "تقرير ICC حول اتجاهات التجارة العالمية وأداء مخاطر الائتمان لمنتجات تمويل التجارة استناداً إلى بيانات طويلة الأجل.",
+    'zh-cn': "基于长期数据分析全球贸易趋势及贸易融资产品信用风险表现的ICC报告。",
+    es: "Informe de ICC sobre tendencias del comercio mundial y desempeño del riesgo crediticio de productos de financiación comercial con datos de largo plazo.",
+    hi: "दीर्घकालिक डेटा के आधार पर वैश्विक व्यापार रुझानों और व्यापार वित्त उत्पादों के क्रेडिट जोखिम प्रदर्शन पर ICC रिपोर्ट।",
+    fr: "Rapport ICC sur les tendances du commerce mondial et le risque de crédit des produits de financement du commerce, fondé sur des données de long terme.",
+  },
+  'unctad-global-trade-update-dec-2026': {
+    fa: "به‌روزرسانی دسامبر ۲۰۲۶ آنکتاد درباره پیش‌بینی تجارت جهانی، تفاوت رشد اسمی و حجمی و تغییر الگوی تجارت.",
+    ar: "تحديث الأونكتاد لشهر ديسمبر 2026 بشأن توقعات التجارة العالمية والتمييز بين نمو القيمة والحجم وتحولات أنماط التجارة.",
+    'zh-cn': "UNCTAD 2026年12月全球贸易更新，分析贸易预测、名义价值与实际数量增长及贸易格局变化。",
+    es: "Actualización de UNCTAD de diciembre de 2026 sobre previsiones comerciales, diferencias entre valor y volumen y cambios en los patrones del comercio.",
+    hi: "वैश्विक व्यापार पूर्वानुमान, मूल्य और मात्रा वृद्धि के अंतर तथा व्यापार पैटर्न में बदलाव पर UNCTAD की दिसंबर 2026 अपडेट।",
+    fr: "Mise à jour de l’UNCTAD de décembre 2026 sur les prévisions commerciales, l’écart entre valeur et volume et l’évolution des échanges.",
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
