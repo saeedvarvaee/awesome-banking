@@ -769,14 +769,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       { title: '12 · Board risk dashboard and committee paper', task: 'Create a concise dashboard with appetite, limits, utilisation, trend, breach, owner and management action. Write a two-page committee paper distinguishing observed facts, model estimates, assumptions, uncertainties and decisions requested.', source: 'Basel Core Principles and FSI resources', url: 'https://www.bis.org/fsi/' }
     ]
   },
-  'treasury-alm': {
-    operatingFocus: 'Manage funding structure, cash flows, collateral, liquidity buffers and structural interest-rate risk across currencies and maturities. Link treasury decisions to the bank-wide balance-sheet plan.',
-    metrics: ['LCR and NSFR', 'Liquidity survival horizon and cash-flow gaps', 'Net interest income sensitivity and economic value of equity', 'Deposit concentration and wholesale funding reliance'],
-    controlPoints: ['Run currency-specific and intraday liquidity analysis', 'Test collateral eligibility, encumbrance and operational mobilisation', 'Use behavioural assumptions for non-maturity deposits transparently'],
-    formula: "Liquidity gap by time bucket = contractual and behavioural inflows − outflows.",
-    illustrativeExample: "Illustrative only: a negative 7-day cumulative gap signals that expected outflows exceed inflows in that horizon. Re-run under stressed deposit runoff, collateral haircuts and currency-specific assumptions.",
-    analystQuestions: ['What happens if wholesale markets close for 30 days?', 'Which deposit cohorts reprice or leave first?', 'How do hedges change both earnings sensitivity and economic value?'],
-  },
+  
   'financial-markets': {
     operatingFocus: 'Understand instrument cash flows, market conventions, valuation, liquidity and counterparty exposure. Separate market price movements from carry, roll-down and realised trading effects.',
     metrics: ['Yield curves and credit spreads', 'Bid-ask spreads and market depth', 'Duration, convexity and DV01', 'Trading VaR, stress loss and counterparty exposure'],
