@@ -602,15 +602,20 @@ Commercial databases can help discovery but should not replace official register
 
 Treat each case as a programme with a defined scope, participants and evidence date. A pilot, commercial platform and production deployment are not equivalent.
 
-- **Komgo / Konsole:** multi-bank trade-finance workflow infrastructure for documentary credits, guarantees and standby LCs. Komgo reports bp's multi-year deployment and connection to more than 40 banking partners; treat this as a company-reported case and assess the exact workflow and coverage.
-- **Crédit Agricole CIB / Optimtrade:** a 2026 digital trade-finance portal built on Komgo technology, covering documentary credits, SBLCs, guarantees and collections across the bank's trade-finance franchise.
-- **SEB / Komgo:** 2026 implementation of Konsole to digitise Nordic trade-finance workflows and bank connectivity.
-- **Standard Chartered / Komgo:** 2026 digital bank-guarantee transaction using ICC-SWIFT API standards in a live corporate workflow.
-- **ADB Trade Finance Program:** guarantees and loans supporting trade transactions through partner banks, with country and product eligibility.
-- **EBRD Trade Facilitation Programme:** guarantees and risk sharing for trade transactions in eligible countries.
-- **IFC Global Trade Finance Program:** risk mitigation for trade-related payment obligations of approved issuing banks.
-- **ITFC trade-finance operations:** trade finance and trade development in eligible member countries.
-- **BIS / central-bank innovation projects:** study the role of tokenisation, interoperable settlement and cross-border payment infrastructure without assuming a prototype is a production trade-finance network.
+- **Crédit Agricole CIB / Optimtrade:** the bank launched a global corporate trade-finance portal in May 2026 on Komgo technology. It covers documentary credits, SBLCs, guarantees and collections, with automated instrument issuance and portfolio reporting. [Primary bank announcement](https://www.ca-cib.com/en/news/credit-agricole-cib-launches-optimtrade-its-new-digital-trade-finance-portal-enhance-its).
+- **Crédit Agricole CIB / Optimtrade AI:** in September–October 2026, Crédit Agricole CIB and Komgo announced AI capabilities for extracting information from underlying documents, preparing draft instructions and answering questions about trade portfolios. Treat this as a product capability announcement, not proof that every feature is deployed for every client. [Bank announcement](https://www.ca-cib.com/en/news/credit-agricole-cib-and-komgo-collaborate-bring-ai-powered-capabilities-optimtrade-2).
+- **SEB / Komgo Konsole:** SEB joined Komgo's network in May 2026 to digitise Nordic LC, guarantee and SBLC workflows, with structured document exchange and transaction-status visibility. [Komgo announcement](https://komgo.io/newsroom/seb-joins-komgos-network-to-digitalise-trade-finance-in-the-nordics).
+- **Standard Chartered / Komgo digital guarantee:** in January 2026, Standard Chartered reported a live corporate bank-guarantee transaction using ICC-SWIFT API standards through Konsole, initially executed through its UK business. [Primary bank announcement](https://www.sc.com/en/press-release/standard-chartered-completes-first-icc-swift-api-standards-digital-bank-guarantee-transaction-through-komgo/).
+- **J.P. Morgan Payments / electronic Bill of Exchange:** in May 2026, J.P. Morgan announced expansion of its electronic Bill of Exchange offering to the US, using Enigio trace:original and amendments to the Uniform Commercial Code. This is a negotiable-instrument case, not an electronic bill of lading. [J.P. Morgan announcement](https://cws-main-ndc.jpmorgan.com/payments/newsroom/electronic-bill-of-exchange-united-states).
+- **Société Générale and Lloyds / digital documentary credit:** a fully digital UK–France LC was completed in June 2026 and publicly confirmed by Société Générale in September. The transaction used electronic originals and an eUCP-compatible presentation workflow. [Primary bank announcement](https://wholesale.banking.societegenerale.com/en/news-insights/all-news-insights/news-details/news/societe-generale-confirms-one-of-the-first-fully-digital-letters-of-credit-between-the-united-kingdom-and-france/).
+- **Commerzbank and Lloyds / digital documentary credit:** in September 2026, Commerzbank completed its first fully digital LC with Lloyds and Enigio, with digital documents presented under eUCP. [Enigio transaction announcement](https://enigio.com/news/commerzbank-completes-first-digital-lc-with-enigio/).
+- **BRAC Bank and Lloyds / UK–Bangladesh documentary collection:** in November 2026, BRAC Bank acted as remitting bank and Lloyds as collecting bank in a digital documentary collection using an eBL and digital promissory note. Lloyds reported that the transaction process was reduced from a typical 40-day cycle to one day in this specific case. [Lloyds announcement](https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/digitally-executed-documentary-collection.html).
+- **Komgo / Konsole:** a multi-bank trade-finance platform for documentary credits, guarantees and standby LCs. Verify each bank's actual product coverage and active corridor rather than relying on platform-wide membership claims. [Komgo newsroom](https://www.komgo.io/newsroom).
+- **ADB Trade Finance Program:** guarantees and loans supporting trade transactions through partner banks, with country and product eligibility. [ADB programme](https://www.adb.org/what-we-do/trade-finance-program).
+- **EBRD Trade Facilitation Programme:** guarantees and risk sharing for trade transactions in eligible countries. [EBRD programme](https://www.ebrd.com/what-we-do/trade-facilitation-programme.html).
+- **IFC Global Trade Finance Program:** risk mitigation for trade-related payment obligations of approved issuing banks. [IFC programme](https://www.ifc.org/en/what-we-do/sector-expertise/financial-institutions/trade-finance).
+- **ITFC trade-finance operations:** trade finance and trade development in eligible member countries. [ITFC](https://www.itfc-idb.org/).
+- **BIS and central-bank innovation projects:** study tokenisation, interoperable settlement and cross-border payment infrastructure without assuming a prototype is a production trade-finance network.
 
 For every case, record: launch and evidence date, sponsor, participating banks, product scope, legal structure, data standards, live transaction evidence, transaction volume if disclosed, jurisdictions, independent evaluation, limitations and current operational status.
 
@@ -626,7 +631,7 @@ Repository listings are for education, research and prototyping. Inspect licence
 - [Export LC for ERPNext](https://github.com/invento-software-limited/export-lc) — export LC and back-to-back LC tracking for ERPNext; inspect implementation and release history.
 - [Import LC for ERPNext](https://github.com/invento-software-limited/import-lc) — import LC workflow tracking for ERPNext; validate accounting, bank messaging and compliance boundaries.
 - [OpenBoxes](https://github.com/openboxes/openboxes) — open-source supply-chain and inventory management platform.
-- [Open Logistics Foundation](https://github.com/openlogisticsfoundation) — open-source logistics projects and interoperability work.
+- [Open Logistics Foundation](https://github.com/openlogisticsfoundation) — GitHub organisation directory for open-source logistics projects and interoperability work; inspect individual repositories separately.
 - [Open Contracting Data Standard](https://github.com/open-contracting/standard) — structured public procurement data; useful for procurement transparency, not a bank instrument.
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) — public-interest entity and sanctions datasets; use with source and legal checks.
 - [yente](https://github.com/opensanctions/yente) — entity-resolution and screening API for research and prototyping.
@@ -642,7 +647,7 @@ No repository listed here is certified by ICC, SWIFT, a bank regulator or a cust
 
 - [ITC SME Trade Academy](https://learning.intracen.org/) — free online courses on export development, market access, trade finance, logistics and trade facilitation.
 - **Export Finance and Payments — ITC SME Trade Academy:** look for this course in the official [ITC SME Trade Academy catalogue](https://learning.intracen.org/). Its published course outline covers documentary credits, collections, FX risk, export-credit insurance and demand guarantees; confirm current enrolment, duration and fee on the live course page.
-- [Introduction to the WTO Trade Facilitation Agreement — ITC](https://admin.learning-solutions.cloud/course/info.php?id=310) — free course on TFA obligations and practical trade facilitation.
+- **Introduction to the WTO Trade Facilitation Agreement — ITC SME Trade Academy:** search the official [ITC course catalogue](https://learning.intracen.org/) for the current course page, enrolment and fee details.
 - [WTO e-Learning](https://www.wto.org/english/tratop_e/devel_e/teccop_e/elearning_e.htm) — official learning on WTO agreements and trade policy.
 - [WCO learning and tools](https://www.wcoomd.org/) — customs standards, HS, valuation and capacity-building material.
 - [UNCITRAL online courses](https://uncitral.un.org/en/onlinecourses) — international commercial law, arbitration, electronic commerce and secured transactions.
@@ -663,12 +668,13 @@ No repository listed here is certified by ICC, SWIFT, a bank regulator or a cust
 
 ### Books and reference works
 
-- *International Trade Finance* — David E. B. Smith and other specialist editions; verify the exact edition and author before purchase.
-- *The Handbook of International Trade and Finance* — Anders Grath. A practical overview of export/import operations, payment methods, FX and risk.
-- *International Trade and Finance* — a broad academic field; choose a current edition aligned to the relevant university syllabus.
-- *Trade Finance* — Geoffrey Jones (editorial and historical context; verify the specific title/edition).
-- *The Law and Practice of International Banking* — a legal reference for international banking relationships; verify edition and jurisdictional relevance.
-- *Documentary Credits: The Law and Practice of Documentary Credits* — specialist legal and operational reference; use current editions and ICC materials alongside it.
+- *The Handbook of International Trade and Finance: The Complete Guide for International Sales, Finance, Shipping and Administration* — Anders Grath, 4th edition (2016). Practical coverage of trade risks, payment methods, guarantees, currency management, insurance, shipping and export/import operations.
+- *Export/Import Procedures and Documentation* — Donna L. Bade, 5th edition (2015; later reissue available). Detailed operational reference on import/export compliance, customs, valuation, licensing, transport, insurance and documentation.
+- *Export–Import Theory, Practices, and Procedures* — Belay Seyoum, 3rd edition (2022). Academic and practical coverage of international trade operations, export/import procedures, trade finance and risk.
+- *The Law and Practice of International Banking* — Charles Proctor, 2nd edition (2015). Specialist legal reference for international banking relationships and cross-border banking law.
+- *The Law and Practice of Documentary Letters of Credit* — Peter Ellinger and Dora Neo (2010). Analytical common-law treatment of documentary credits, bank obligations, strict compliance and related legal issues.
+- *Trade Finance: Technology, Innovation and Documentary Credits* — edited by Christopher Hare and Dora Neo (2021). Legal and operational analysis of documentary credits, digital trade, eBL, supply-chain finance and alternative financing.
+- *Bills of Lading and Bankers’ Documentary Credits* — Paul Todd, 4th edition (2007). Specialist study of carriage documents, documentary credits and international sales.
 - *Incoterms® 2020* — ICC official publication and explanatory materials.
 - *UCP 600* and *ISBP 821* — essential primary professional rule/practice texts; obtain legitimate copies.
 - *URDG 758* and *ISDGP* — core demand-guarantee references.
@@ -708,7 +714,7 @@ There is no single global trade-finance law. A cross-border transaction may be s
 - **Hong Kong:** Trade and Industry Department, Customs and Excise Department and HKMA.
 - **Japan:** METI, Japan Customs, Ministry of Finance and Bank of Japan.
 - **South Korea:** Korea Customs Service, MOTIE and Bank of Korea.
-- **United Arab Emirates:** UAE Federal Customs Authority, local customs administrations, Ministry of Economy, Central Bank of the UAE and relevant free-zone authorities.
+- **United Arab Emirates:** Federal Authority for Identity, Citizenship, Customs & Port Security (ICP), local customs administrations, Ministry of Economy, Central Bank of the UAE and relevant free-zone authorities.
 - **Saudi Arabia:** ZATCA, Ministry of Commerce, Saudi Central Bank and relevant export/import authorities.
 - **Türkiye:** Ministry of Trade, Turkish Customs, Central Bank of the Republic of Türkiye and banking regulator.
 - **Switzerland:** SECO sanctions, Federal Office for Customs and Border Security, FINMA and Swiss National Bank.
