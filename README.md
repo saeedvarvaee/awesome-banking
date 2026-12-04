@@ -1543,6 +1543,8 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 
 A bank-wide risk discipline connecting strategy, governance, risk appetite, exposure measurement, controls, capital, liquidity, resilience and recovery. The categories below are interconnected: a cyber incident can become an operational loss, trigger liquidity outflows, impair confidence and create capital pressure.
 
+[Open the complete Banking Risk Management field guide](docs/BANKING_RISK_MANAGEMENT.md) · [View the interactive website guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
+
 ### 01. Enterprise Risk Management and Governance
 - Enterprise Risk Management (ERM), risk taxonomy and enterprise risk inventory
 - Board accountability, board risk committee and senior-management oversight
