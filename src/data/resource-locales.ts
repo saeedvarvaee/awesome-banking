@@ -2057,7 +2057,7 @@ const summaries: Record<string, ResourceSummary> = {
     fr: "Outil open source pour évaluer et surveiller la qualité des données, les performances des modèles et la dérive.",
   },
 
-  'bcbs239-implementation-2026': {
+  'bcbs-239-implementation-2026': {
     fa: "خلاصه به‌روزرسانی کمیته بازل در ژانویه ۲۰۲۶ درباره حاکمیت داده، تبار داده، تجمیع ریسک و چالش‌های اجرای BCBS 239. این متن راهنمای نظارتی جدیدی ایجاد نمی‌کند.",
     ar: "ملخص لجنة بازل الصادر في يناير 2026 حول حوكمة البيانات وتتبع مصدرها وتجميع المخاطر وتحديات تطبيق BCBS 239. لا يشكل هذا النص إرشادات رقابية جديدة.",
     'zh-cn': "巴塞尔委员会 2026 年 1 月发布的材料，概述 BCBS 239 在数据治理、数据血缘、风险汇总和实施方面的挑战。该材料不构成新的监管指引。",
