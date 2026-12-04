@@ -5,7 +5,7 @@
 **Records:** 71 unique resource records across 35 canonical domains  
 **Localized summaries:** 71 records × 6 non-English locales
 
-This report measures direct taxonomy references, not resource quality, depth, independence or completeness. A single record may be tagged to several domains, so the category counts do not sum to the total number of resources.
+This report measures direct taxonomy references, not resource quality, depth, independence or completeness. A single record may be tagged to several domains, so the category counts do not sum to the total number of resources. The counts cover only canonical records in `src/data/knowledge.ts`; category-specific learning sequences, curated reading links and practical exercises in `src/data/category-guides.ts` are a separate editorial layer and are not included in these counts.
 
 | Domain ID | Resource references |
 |---|---:|
