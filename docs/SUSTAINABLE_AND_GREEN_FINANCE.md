@@ -666,3 +666,343 @@ This guide is organised around primary sources wherever possible. High-value ref
 ---
 
 *End of field guide.*
+
+
+## 30. Regulatory and market developments — position at 4 December 2026
+
+This section is a dated orientation layer, not a substitute for checking the consolidated legal text, national transposition, regulator decisions and institution-specific applicability. A proposal, consultation, final guideline, delegated act, voluntary market principle and directly applicable regulation have different legal effects.
+
+### 30.1 European Union
+
+- **EBA Guidelines on the management of ESG risks:** the final Guidelines are applicable from 11 January 2026, with proportionate later application for small and non-complex institutions under the EBA timetable. They require institutions to identify, measure, manage and monitor ESG risks and to consider plans addressing resilience to transition risks over short, medium and long horizons. Banks should map the Guidelines into governance, risk appetite, materiality, data, credit processes, scenario analysis, monitoring and transition planning. Official source: [EBA Guidelines](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/sustainable-finance/guidelines-management-esg-risks).
+- **CSRD and Omnibus I:** Directive (EU) 2026/470 was published on 26 February 2026 and entered into force on 18 March 2026. The amended reporting scope in Article 19a is based on exceeding both EUR 450 million net turnover and an average of 1,000 employees, subject to the Directive's detailed group, issuer, transitional and national implementation provisions. Member States must transpose the CSRD-related amendments by 19 March 2027. Do not apply the new threshold mechanically to every entity or reporting year: assess consolidated group status, financial-year timing, regulated-market status, transitional relief and national law. Primary text: [Directive (EU) 2026/470](https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng).
+- **CSDDD after Omnibus I:** Directive (EU) 2026/470 also amended the Corporate Sustainability Due Diligence Directive. The revised scope and timetable differ from the original 2024 text; the Commission describes a threshold of more than 5,000 employees and EUR 1.5 billion net worldwide turnover for EU companies, with a corresponding EU-turnover test for non-EU companies. National transposition and application dates must be checked. The earlier EU-level requirement for companies to adopt a climate-transition plan under the CSDDD was removed by the Omnibus amendments. This does not remove separate prudential, disclosure, contractual, investor or national-law obligations. Official source: [European Commission CSDDD overview](https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en).
+- **EU Taxonomy reporting simplification:** the Omnibus-related Taxonomy Delegated Act introduced a quantitative materiality threshold for reporting, simplified templates, flexibility for certain OpEx reporting and changes to the calculation of financial undertakings' KPIs, including the Green Asset Ratio. Banks must use the current delegated text and technical instructions for the reporting period rather than copy an older GAR template. Official interpretation: [Commission Notice, 30 April 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52026XC02558).
+- **Pillar 3 ESG disclosures:** on 22 June 2026, the EBA published final draft ITS amending ESG-risk Pillar 3 disclosures under CRR 3 and streamlining templates. Read the final legal instrument, application timetable and any transitional provisions before changing regulatory production reporting. Source: [EBA announcement](https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-pillar-3-disclosure-requirements-esg-risks-equity-and-shadow-banking-exposures-part).
+- **European Green Bond Standard:** Regulation (EU) 2023/2631 provides a voluntary European Green Bond designation, with proceeds allocated in accordance with the EU Taxonomy subject to the Regulation's flexibility and disclosure rules, and requirements for external reviewers. The 2026 delegated acts specify reviewer systems, resources, procedures and recognition. It is not a blanket rule that every green bond must use the EuGB label. Official source: [European Commission EuGBS acts](https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/european-green-bond-standard-regulation_en).
+- **SFDR review:** the Council agreed a negotiating position in June 2026 on simplifying the sustainable-finance product disclosure framework. A Council position is not, by itself, the final amended SFDR text. Product teams should continue to comply with the operative law and monitor the legislative process. Source: [Council position on SFDR review](https://www.consilium.europa.eu/en/press/press-releases/2026/06/24/council-agrees-position-on-simpler-transparency-rules-for-sustainable-financial-products/).
+
+### 30.2 Global disclosure and market standards
+
+- **IFRS S1 and IFRS S2:** use the standards as issued and endorsed/adopted in the relevant jurisdiction. ISSB amendments to IFRS S2 greenhouse-gas disclosures were issued in December 2025 and are effective for annual reporting periods beginning on or after 1 January 2027, with early application permitted. Banks should prepare for the amendments without prematurely treating them as mandatory for earlier periods. Source: [ISSB amendments to IFRS S2](https://www.ifrs.org/projects/completed-projects/2025/amendments-to-disclosure-of-greenhouse-gas-emissions-s2/).
+- **ICMA Principles and Guidance Handbook 2026:** the June 2026 Guidance Handbook updates interpretive guidance for the Green Bond Principles, Social Bond Principles, Sustainability Bond Guidelines, Sustainability-Linked Bond Principles and climate-transition guidance. The Climate Transition Bond Guidelines were published in November 2025. These are voluntary market principles unless incorporated into offering documents, contracts, listing rules or other binding requirements. Source: [ICMA Handbook and Q&A](https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/guidance-handbook-and-q-and-a/).
+- **LMA sustainable lending guidance:** on 3 November 2026, the LMA published Transition Loan Principles and accompanying guidance, updated Sustainability-Linked Loan Principles guidance and consolidated Green and Social Loan Principles guidance. The new Transition Loan Principles provide a dedicated use-of-proceeds framework for eligible transition projects. Check the latest LMA document versions and transaction date. Source: [LMA Sustainable Lending](https://www.lma.eu.com/sustainable-lending).
+- **PCAF:** apply the current asset-class-specific Global GHG Accounting and Reporting Standard. Version control matters because methods, asset-class coverage, data-quality scoring and treatment of financed, facilitated and insurance-associated emissions evolve. Source: [PCAF Standard](https://carbonaccountingfinancials.com/en/standard).
+- **ISSB, ESRS, GRI and TNFD are not interchangeable:** each has a different reporting objective, materiality lens, scope and user base. Build a controlled mapping, not a single flattened ESG data dictionary.
+
+### 30.4 Selected emerging-market and regional approaches
+
+- **India — Reserve Bank of India:** the RBI's Commercial Banks — Climate Finance and Management of Climate Change Risks Directions, 2025 were updated as at 1 October 2026. They address climate-risk integration into existing risk-management frameworks and the flow of credit to qualifying green activities. Check the defined scope: the RBI page identifies commercial banks and excludes small finance banks, payments banks and local area banks from the stated definition. [RBI Master Direction](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13138).
+- **United Arab Emirates — Central Bank of the UAE:** the CBUAE describes supervisory thematic reviews of climate-related financial risk, integration into risk-based supervision and an ESG Risk Framework for foreign reserves adopted in 2024. [CBUAE Sustainable Finance](https://centralbank.ae/en/our-operations/sustainable-finance/).
+- **Azerbaijan — Central Bank:** the Central Bank publishes Sustainable Finance Principles, Guidelines on Environmental Risk Management for Banks, guidelines on green and sustainability-linked loans, a national green taxonomy and a Sustainable Finance Roadmap. Its public materials describe the bank environmental-risk guidelines as a recommendatory framework, so users should distinguish supervisory expectations from binding legal rules. [Central Bank sustainable-finance documents](https://cbar.az/page-850/sustainable-finance-documents?language=en).
+- **Egypt — Central Bank:** the SBFN framework library records a 2026 Central Bank of Egypt circular on implementation of an Environmental and Social Risk Management System. Verify the circular itself and its scope with the issuing authority before treating the database record as the operative legal text. [SBFN Framework Library](https://data.sbfnetwork.org/framework-library).
+- **Ghana — Bank of Ghana:** the SBFN framework library records a 2026 Ghana Sustainable Finance Roadmap. A roadmap is a policy instrument and should not be confused with an immediately enforceable prudential rule. [SBFN Framework Library](https://data.sbfnetwork.org/framework-library).
+- **Mongolia — Financial Regulatory Commission:** the SBFN library records a 2026 Blue Bond Guideline with biodiversity and banking coverage. Check the original regulator publication for legal status, issuer scope and effective date. [SBFN Framework Library](https://data.sbfnetwork.org/framework-library).
+- **Iran — disclosure and market-development context:** a 2026 BRICS finance report describes sustainability disclosures by Iranian financial organisations as largely voluntary, often using GRI and ISSB references, and notes that draft sustainability reporting standards 1 and 2 based on the 2023 international standards were still in an approval process in the report's assessment. This is a dated secondary description, not confirmation of current law. Before relying on it, check the latest publications of the Iranian Accounting Standards Board / Audit Organization, Securities and Exchange Organization, Tehran Stock Exchange and Central Bank of Iran. Do not infer that a draft standard is binding or that all Iranian banks have identical reporting obligations. [BRICS Finance Report](https://www.cbr.ru/StaticHtml/File/159718/BRICS_Finance_Report.pdf).
+- **Middle East and Central Asia:** the IMF's regional analysis explains the physical-risk exposure, adaptation-finance gap and potential role of green sukuk and Shariah-compliant financing. It is useful for market design, not a country-specific legal opinion. [IMF — Preparing Financial Sectors for a Green Future](https://www.imf.org/en/publications/departmental-papers-policy-papers/issues/2024/02/12/preparing-financial-sectors-for-a-green-future-managing-risks-and-securing-sustainable-540602).
+
+### 30.3 Regulatory inventory controls
+
+Maintain a regulatory inventory with, at minimum: jurisdiction, legal instrument, legal status, publication date, effective date, transposition date, in-scope entity test, reporting period, responsible owner, required evidence, source URL, last legal review and next review date. Keep a separate register for voluntary principles and contractual standards. The compliance function should approve applicability conclusions; product marketing must not infer that a voluntary label creates legal compliance.
+
+## 31. Sustainable finance products — structuring and integrity tests
+
+### 31.1 Use-of-proceeds debt
+
+Green, social, sustainability, blue and climate-transition bonds allocate net proceeds to defined eligible categories. A defensible framework should contain:
+
+1. **Use of proceeds:** clear categories, eligibility criteria, exclusions, refinancing rules and treatment of unallocated proceeds.
+2. **Project evaluation and selection:** governance, environmental and social safeguards, taxonomy mapping where claimed, material risk assessment and documented decision rights.
+3. **Management of proceeds:** separate tracking or an equivalent controlled ledger, reconciliation, temporary placement rules and allocation controls.
+4. **Reporting:** annual allocation reporting until full allocation and impact reporting where feasible, with methods, assumptions and limitations.
+5. **External review:** second-party opinion, verification, certification or other review with a defined scope, independence, competence and conflicts process.
+
+Do not confuse a green bond with a green issuer. A bond can finance eligible assets issued by an entity whose wider business remains exposed to material environmental or social risks. Issuer-level transition credibility and instrument-level use-of-proceeds eligibility should be assessed separately.
+
+### 31.2 Sustainability-linked instruments
+
+An SLL or SLB is generally linked to issuer-level performance rather than ring-fenced use of proceeds. The quality of the transaction depends on KPI materiality, ambitious Sustainability Performance Targets, calibration, financial characteristics, reporting, verification and consequences of failure.
+
+- Select KPIs that are core to the borrower's business model and material impacts or financial risks. Avoid easy-to-game peripheral indicators.
+- Establish a baseline with a fixed boundary, methodology, source data, recalculation policy and assurance level.
+- Set SPTs against science-based pathways, sector benchmarks, regulation or credible peer performance. Explain why the target is ambitious beyond business-as-usual.
+- Define observation dates, reporting deadlines, verification, fallback mechanics, restatement, acquisitions, disposals, methodology changes and force-majeure treatment.
+- Price incentives should be proportionate and not create a misleading impression that a small margin adjustment compensates for weak performance.
+- A missed target should trigger the agreed contractual consequence, not be described as a default unless the contract says so.
+
+### 31.3 Transition finance and transition loans
+
+Transition finance is not simply finance to a high-emitting borrower. Assess whether the activity, company and financed expenditure have a credible pathway consistent with relevant sector constraints and a just transition. The review should cover:
+
+- Current emissions profile and production mix, including Scope 1, 2 and material Scope 3 categories.
+- Near-, medium- and long-term targets, with interim milestones and absolute as well as intensity metrics where appropriate.
+- Capital expenditure plan, technology readiness, implementation timetable and funding sources.
+- Production expansion, asset-life extension, lock-in and phase-out assumptions.
+- Policy, grid, infrastructure, permitting, offtake and supply-chain dependencies.
+- Workforce, affordability, regional and community impacts, including worker reskilling and social safeguards.
+- Governance, board accountability, lobbying alignment, executive incentives and transparent progress reporting.
+
+The LMA Transition Loan Principles (2026) and ICMA Climate Transition Bond Guidelines provide voluntary market guidance. They do not replace credit underwriting, environmental and social due diligence, taxonomy analysis or applicable law.
+
+### 31.4 Green and social loan portfolio design
+
+A bank should define eligibility and exclusions before product launch. Product rules should identify eligible assets, borrower-level requirements, prohibited activities, technical screening thresholds, evidence, monitoring frequency, cure periods, covenants and consequences of misclassification. For retail products, avoid assuming that an energy-efficiency label alone proves additionality or actual energy savings.
+
+## 32. Climate and environmental risk — analytical engineering
+
+### 32.1 Risk transmission by banking book
+
+| Risk driver | Borrower or asset channel | Bank transmission | Typical evidence |
+|---|---|---|---|
+| Flood, wildfire, heat, drought and storm | Physical damage, downtime, productivity loss, repair cost | PD, LGD, collateral, insurance, operational and concentration risk | Geocoded sites, hazard layers, vulnerability, insurance and adaptation |
+| Carbon pricing, regulation and litigation | Higher input cost, capex, compliance and legal expense | Cash-flow stress, rating migration, impairment and concentration | Sector pathway, policy scenario, borrower capex and legal exposure |
+| Technology substitution | Demand destruction, lower asset utilisation and stranded equipment | Refinancing, collateral and market-value risk | Technology cost curves, production plans and asset age |
+| Consumer and investor preference | Product substitution, reputational pressure and lower demand | Revenue, liquidity, funding and conduct risk | Customer demand, market data and product flows |
+| Nature degradation | Water scarcity, soil loss, pollination loss, ecosystem-service disruption | Supply-chain, credit, collateral and systemic risk | Location, dependency, impact, water and biodiversity indicators |
+| Policy or market disorder | Sudden repricing, commodity and energy volatility | Market, liquidity, credit and capital volatility | Scenario shocks, spread sensitivity, correlated exposures |
+
+Climate risk is not a standalone Basel risk category in the same way as credit or market risk. It is a driver that can transmit through existing risk types and can create concentration, model, data, legal, conduct, strategic and reputational risks.
+
+### 32.2 Physical-risk modelling chain
+
+A bank-level physical-risk assessment should preserve the following chain:
+
+**Hazard → Exposure → Vulnerability → Damage or disruption → Financial impact → Risk parameter or decision.**
+
+- Hazard: event probability, intensity, duration and spatial footprint under a defined climate pathway.
+- Exposure: geocoded collateral, borrower facilities, suppliers, infrastructure and financed assets.
+- Vulnerability: building characteristics, asset design, adaptation, elevation, cooling, water access and business continuity.
+- Damage and disruption: direct repair cost, downtime, lost revenue, productivity and supply-chain effects.
+- Financial translation: cash flow, debt-service capacity, collateral value, insurance availability, PD, LGD, ECL and capital sensitivity.
+
+A hazard map is not a credit-risk model. Do not treat a hazard score as a direct PD or collateral haircut without validated causal and financial translation.
+
+### 32.3 Transition-risk modelling chain
+
+Map policy, technology, market, legal and reputation drivers into sector-specific variables such as carbon price, energy mix, technology adoption, input costs, demand, capex, asset utilisation and product substitution. Translate these into borrower revenue, operating costs, EBITDA, free cash flow, leverage, debt-service coverage, refinancing needs and collateral value. Apply scenario-consistent assumptions across borrower, sector, macroeconomic and portfolio layers.
+
+### 32.4 Climate stress testing and scenario analysis
+
+A robust exercise documents:
+
+1. Purpose: vulnerability assessment, strategy, ICAAP, risk appetite, supervisory exercise or portfolio steering.
+2. Scope: legal entities, portfolios, sectors, counterparties, geographies, asset classes and material value-chain exposures.
+3. Horizon: short, medium and long term, with explicit balance-sheet and management-action assumptions.
+4. Scenarios: orderly transition, delayed/disorderly transition, current-policy/high-warming and relevant physical-risk pathways. Scenario names and temperature outcomes must match the source vintage.
+5. Translation: macroeconomic variables, energy and carbon prices, sector pathways, hazards and borrower-level financial statements.
+6. Financial outputs: PD, LGD, EAD, expected credit loss, collateral value, market risk, NII, funding, liquidity, operational loss and capital where methodology supports it.
+7. Management actions: limits, repricing, collateral policy, insurance, engagement, adaptation finance, sector strategy and capital planning.
+8. Sensitivity and uncertainty: alternative hazard datasets, data gaps, model choice, time horizon, discounting and borrower response.
+9. Governance: independent challenge, model validation, board oversight, audit trail and clear limitations.
+
+Climate scenario analysis is not a point forecast and should not be presented as a precise prediction of a future loss. Long horizons, uncertain policy and adaptation make scenario outputs highly assumption-dependent.
+
+## 33. Data architecture, lineage and model governance
+
+A sustainable-finance data platform should connect customer, counterparty, facility, security, collateral, project, asset, location, emissions, sector, taxonomy, scenario and reporting records.
+
+### 33.1 Reference architecture
+
+- **Source systems:** core banking, loan origination, collateral, trade finance, treasury, securities, CRM, project-finance files, customer disclosures, public registries and licensed ESG/climate providers.
+- **Identity and entity resolution:** LEI, national company identifiers, parent-subsidiary hierarchy, facility identifiers, asset identifiers and geospatial coordinates.
+- **Environmental data layer:** Scope 1–3 emissions, energy use, production, technology, water, land, biodiversity, physical hazards, adaptation measures and transition capex.
+- **Classification layer:** NACE/ISIC or equivalent sector codes, asset-class mapping, EU Taxonomy activity, eligibility, alignment, exclusions, use-of-proceeds and KPI definitions.
+- **Analytics layer:** PCAF calculations, PACTA/portfolio alignment, hazard-exposure-vulnerability analysis, scenario translation, financed emissions and impact measurement.
+- **Controls and metadata:** source owner, collection date, vintage, units, boundary, estimation method, quality score, licence, model version, transformation lineage and reviewer.
+- **Consumption layer:** credit workflow, portfolio steering, ICAAP, Pillar 3, sustainability reporting, bond allocation, client engagement and management dashboards.
+
+### 33.2 Minimum data-quality controls
+
+Use a quality scorecard that separates completeness, accuracy, timeliness, consistency, granularity, traceability, representativeness and estimation uncertainty. Record whether data is reported, verified, modelled, sector-averaged or proxy-based. A high numerical precision does not mean high data quality. Never combine borrower emissions from incompatible boundaries or years without documented normalisation.
+
+### 33.3 Model risk and validation
+
+Maintain an inventory of climate, hazard, emissions, transition-alignment and nature models. Document intended use, owner, methodology, assumptions, training or calibration data, scenario vintage, limitations, validation, change history and performance monitoring. Independent validation should challenge geospatial resolution, hazard calibration, sector mapping, proxy selection, financial transmission, correlations, aggregation and management-action assumptions. Use sensitivity ranges and qualitative overlays where data is weak.
+
+### 33.4 Data licensing and procurement
+
+Climate, geospatial, emissions and company data can be subject to restrictive licences even where a sample or API is publicly accessible. Check permitted users, derived data rights, redistribution, model training, retention, territory, commercial use, audit rights, source attribution and termination. Do not assume open data is complete, fit for credit decisions or free of attribution obligations.
+
+## 34. Carbon markets, credits and environmental integrity
+
+Banks may act as lenders, arrangers, custodians, market makers, investors, payment agents or risk managers in compliance and voluntary carbon markets. These roles create market, counterparty, legal, operational, conduct, greenwashing and settlement risks.
+
+### 34.1 Credit quality assessment
+
+Evaluate the underlying project and credit methodology, additionality, baseline, quantification, permanence, leakage, reversal buffer, monitoring, reporting, verification, registry issuance, serial-number traceability, corresponding adjustments where relevant, host-country authorisation, double issuance, double use and double claiming. Assess project safeguards, land tenure, Indigenous Peoples and local community rights, biodiversity and benefit sharing.
+
+### 34.2 Article 6 distinction
+
+Article 6.2 concerns cooperative approaches and internationally transferred mitigation outcomes with accounting and authorisation requirements. Article 6.4 establishes a UN-supervised mechanism. Voluntary credits are not automatically Article 6-authorised units. A corresponding adjustment is an accounting treatment by the relevant Party; it is not, by itself, proof that a credit is high quality or that a buyer's claim is valid.
+
+### 34.3 Bank controls
+
+Set approved registry and project criteria, counterparty limits, delivery-versus-payment controls, custody and retirement procedures, registry account permissions, sanctions and AML screening, valuation policy, claims review and independent verification. Distinguish a bank's own operational emissions claims from financed-emissions accounting and client credit claims.
+
+## 35. Publicly documented bank transactions and programmes
+
+Use primary bank, issuer, regulator and multilateral disclosures. Transaction sizes, mobilised finance, allocated proceeds, avoided emissions and portfolio targets have different definitions and should not be compared without normalisation.
+
+- **Standard Chartered — inaugural EUR 1 billion green bond (8 January 2026):** the bank described eligible use of proceeds across renewable energy, green buildings, circular-economy solutions, climate-resilient infrastructure, energy efficiency, sustainable water and natural-resource solutions in Asia, Africa and the Middle East. Study the framework, eligible categories, allocation process, currency and cross-border deployment rather than treating issue size as realised environmental impact. [Issuer announcement](https://www.sc.com/en/press-release/standard-chartered-issues-inaugural-eur-1bn-green-bond/).
+- **Intesa Sanpaolo — EUR 1.25 billion senior non-preferred green bond (June 2026):** the bank disclosed a green issuance under its Green, Social and Sustainability Bond Framework and publishes allocation and impact reporting. Study the relationship between the framework, instrument seniority, eligible categories and post-issuance reporting. [Green, social and sustainability bonds](https://group.intesasanpaolo.com/en/sustainability/support-to-esg-transition/green-social-sustainability-bonds).
+- **BBVA — green bond portfolio reporting:** BBVA reported 20 green bonds outstanding with an equivalent value of EUR 5.666 billion at year-end 2025 and estimated project impacts including avoided emissions and renewable generation. These are issuer-reported estimates; assess methodology, counterfactual, attribution and verification before using them as causal impact. [BBVA sustainability strategy and reporting](https://www.bbva.com/en/sustainability/strategy/).
+- **Garanti BBVA — sustainable subordinated bond (September 2026):** the USD 125 million issuance with IFC and DEG was described as supporting capital structure while directing proceeds toward green investment by micro and small enterprises and access to finance for women entrepreneurs. It illustrates how green and social allocation objectives can coexist with bank capital instruments. [BBVA transaction disclosure](https://www.bbva.com/en/sustainability/strategy/).
+- **BIDV — inaugural domestic green and sustainable bond:** a useful case for local-currency market development, domestic investor mobilisation, bank frameworks and project eligibility. [World Bank sustainable-finance case studies](https://documents.worldbank.org/en/about/unit/treasury/client-services/sustainable-finance-advisory).
+- **Brazil, India, Romania, Colombia, Uruguay and Rwanda:** World Bank case studies cover sovereign green and sustainable bonds, performance-linked loans, local-currency issuance and innovative risk-sharing structures. These are useful for comparing sovereign, corporate, bank and blended-finance structures. [World Bank Sustainable Finance Advisory](https://documents.worldbank.org/en/about/unit/treasury/client-services/sustainable-finance-advisory).
+- **Mongolia — Khan Bank and XacBank:** UNEP FI case material describes sustainable cashmere, renewable energy and local climate-finance approaches. It demonstrates how smaller and regional banks can translate environmental priorities into sector-specific lending rather than replicate large-bank capital-market products. [UNEP FI Asia-Pacific nature-positive case studies](https://www.unepfi.org/industries/banking/transitioning-to-a-nature-positive-economy-asia-pacific-case-studies/).
+- **Bradesco and BBVA Colombia:** the SBFN case-study database documents mainstream sustainable-finance approaches, sustainability-linked loans and thematic bonds in emerging markets. [SBFN case studies](https://data.sbfnetwork.org/case-studies).
+
+## 36. Bank business models and unit economics
+
+Sustainable finance is not a separate source of cheap capital by default. It is a set of origination, risk, funding, advisory, investment and data activities whose economics depend on client demand, credit quality, capital, funding, execution cost and credible environmental outcomes.
+
+### 36.1 Revenue pools
+
+- Lending: interest margin, commitment fees, arrangement fees and ancillary cash-management, FX and hedging income.
+- Capital markets: underwriting, structuring, syndication, placement and advisory fees.
+- Project finance: structuring, agency, hedging, account-bank, guarantee and long-term lending revenue.
+- Asset management and wealth: management, performance, advisory, custody and distribution fees under clear product mandates.
+- Transition advisory: capex planning, financing strategy, emissions data readiness and capital-structure advisory, with conflict controls.
+- Data and analytics: subscription, portfolio screening, reporting, scenario analysis and managed services, subject to data rights and model governance.
+- Risk transfer and blended finance: guarantee, insurance, securitisation, risk-sharing and concessional-facility administration fees.
+
+### 36.2 Risk-adjusted contribution
+
+An internal transaction model can start with:
+
+**Risk-adjusted contribution = net interest and fee income − FTP − expected credit loss − operating and data costs − external review and monitoring costs − allocated capital charge − hedging and liquidity costs.**
+
+For a bond mandate, calculate net fee revenue after underwriting risk, syndication expense, legal cost, external review, documentation, distribution and balance-sheet usage. For a sustainable loan, separately model the green or sustainability-linked structuring and monitoring costs. Do not assume a green label lowers PD, LGD, funding cost or capital requirements without evidence and applicable regulatory recognition.
+
+### 36.3 Green Asset Ratio and other bank KPIs
+
+The Green Asset Ratio is a regulatory disclosure metric under the EU Taxonomy framework, not a complete measure of a bank's environmental performance or transition impact. Interpret it with denominator composition, data availability, reporting scope, off-balance-sheet exposures, SME treatment, transitional rules and the current disclosure templates. Supplement it with sector exposure, portfolio alignment, financed emissions, client transition progress, adaptation finance and nature-related indicators.
+
+### 36.4 Commercial discipline
+
+A product committee should approve target customer, eligible use, exclusions, risk appetite, pricing, required data, legal documentation, monitoring, marketing claims, verification, exception handling and product exit. Relationship managers need a transition-finance playbook and escalation route for clients whose plans are not credible. Sales incentives should reward documented quality and risk-adjusted returns, not volume of labelled transactions alone.
+
+## 37. Free learning, video and research sources
+
+### Courses and structured learning
+
+- [UN CC:Learn — Introduction to Sustainable Finance](https://unccelearn.org/course/view.php?id=59&page=overview): introductory self-paced learning; check current course availability and certificate terms.
+- [UNDP Sustainable Finance Hub — Climate and Energy](https://sdgfinance.undp.org/courses/introduction-sustainable-finance-climate-and-energy): sustainable finance instruments, climate and energy investment.
+- [UN SDG:Learn — SDG Finance Academy](https://www.unsdglearn.org/courses/sdg-finance-academy-e-learning-programme/): sustainable development finance and impact.
+- [Erasmus University — Principles of Sustainable Finance MOOC](https://www.eur.nl/en/programme/mooc-principles-sustainable-finance): foundations of sustainable finance, banking and investment.
+- [UNEP FI learning for finance professionals](https://www.unepfi.org/learning-and-development-for-finance-professionals/): bank-oriented risk and sustainability programmes; some offerings are paid or cohort-based.
+- [World Bank Open Learning Campus](https://olc.worldbank.org/): climate, development, infrastructure and sustainable-finance learning; access and course format vary.
+- [IMF Institute](https://www.imf.org/en/Capacity-Development/Training): macro-financial, climate and financial-stability courses; eligibility and enrolment vary.
+
+### Video, webinars and event libraries
+
+- [NGFS publications and events](https://www.ngfs.net/): climate scenarios, supervisory approaches and central-bank webinars.
+- [UNEP FI webinars and events](https://www.unepfi.org/events/): responsible banking, climate risk, nature and implementation discussions.
+- [ICMA events and sustainable-finance resources](https://www.icmagroup.org/sustainable-finance/): bond principles, transition finance and market practice.
+- [Climate Bonds Initiative webinars](https://www.climatebonds.net/): taxonomy, certification, market development and sector criteria.
+- [IFRS Sustainability webinars and education](https://www.ifrs.org/sustainability/): IFRS S1/S2 implementation and disclosure.
+- [PCAF resources and webinars](https://carbonaccountingfinancials.com/): financed-emissions accounting and asset-class methodology.
+
+### Books and core literature
+
+- **Green and Sustainable Finance**, Simon Thompson — professional reference on sustainable finance, banking and investment.
+- **Principles of Sustainable Finance**, Dirk Schoenmaker and Willem Schramade — conceptual and institutional foundations.
+- **Climate Finance**, edited and authored works by practitioners and researchers — use university library catalogues to identify current editions and distinguish academic texts from practitioner handbooks.
+- **The Economics of Climate Change: The Stern Review**, Nicholas Stern — foundational economic treatment of climate externalities and policy.
+- **This Changes Everything**, Naomi Klein — critical political-economy perspective; read alongside empirical finance and policy literature rather than as a technical banking manual.
+- **The New Climate War**, Michael E. Mann — climate policy, communication and political-economy context.
+- **Doughnut Economics**, Kate Raworth — broader economic framework for social and ecological boundaries.
+- **The Finance of Climate Change**, introductory and specialist academic texts — select editions with transparent methodology and current regulatory references.
+
+### Journals and recurring research
+
+- *Nature Climate Change*, *Nature Energy*, *Climate Policy*, *Journal of Sustainable Finance & Investment*, *Journal of Banking & Finance*, *Journal of Financial Stability*, *Ecological Economics* and *Energy Economics*.
+- BIS Working Papers and FSI papers, IMF Working Papers, World Bank Policy Research Working Papers, ECB Working Papers, NGFS technical documents and EBA reports.
+- Review research design, sample period, causal identification, scenario assumptions, funding source and conflicts before adopting conclusions.
+
+## 38. Professional skills, credentials and career pathways
+
+There is no single universal licence that qualifies a person to practise sustainable finance. Select credentials according to role, employer recognition, jurisdiction and the work actually performed.
+
+- **CFA Institute Sustainable Investing Certificate:** investment-oriented ESG and sustainable-investing knowledge; check the current syllabus and examination terms.
+- **GARP Sustainability and Climate Risk (SCR):** climate and sustainability risk, measurement and risk-management concepts.
+- **CFA charter, FRM and PRM:** broader investment and financial-risk credentials that can complement climate and sustainability specialisation.
+- **CISL, Cambridge and university executive programmes:** specialist sustainable-finance and climate-risk learning; generally paid and programme-specific.
+- **ISO 14001 / ISO 50001 lead auditor or implementation training:** environmental and energy management systems, more relevant to operational and corporate sustainability roles than bank credit-risk certification.
+- **GHG Protocol and PCAF training:** practical emissions accounting and financed-emissions methods; distinguish training completion from independent professional accreditation.
+- **Climate-risk modelling and data skills:** Python or R, SQL, GIS, geospatial analytics, credit-risk modelling, scenario analysis, financial statement analysis, assurance and regulatory interpretation.
+
+Career pathways include sustainable-finance product specialist, ESG/climate risk analyst, environmental and social risk officer, transition-finance banker, green bond structurer, financed-emissions analyst, climate stress-testing modeller, sustainability reporting specialist, nature-risk analyst, impact measurement specialist and sustainable-finance data engineer.
+
+## 39. Smaller-bank implementation blueprint
+
+A small or mid-sized bank does not need to start with a proprietary climate platform or a large ESG team. It needs a controlled materiality assessment, clear ownership, a usable data inventory and risk-based priorities.
+
+### First 90 days
+
+- Assign an executive sponsor and accountable risk owner.
+- Inventory portfolios, legal entities, products, locations, collateral and material sectors.
+- Identify applicable regulation and supervisory expectations.
+- Screen concentration in flood, heat, drought, wildfire, water stress and transition-sensitive sectors.
+- Define a controlled sustainability-finance taxonomy and marketing-claims approval process.
+- Identify critical data gaps and procure only the data needed for priority decisions.
+
+### Months 3–6
+
+- Pilot physical-risk screening for property collateral and SME facilities in one or two material regions.
+- Pilot transition-risk analysis for selected carbon-intensive sectors.
+- Establish financed-emissions baselines for priority asset classes using the relevant PCAF method.
+- Introduce environmental and social due-diligence questions in credit origination.
+- Draft green-loan eligibility, exclusion and evidence rules.
+- Establish a climate-risk dashboard with data-quality and uncertainty indicators.
+
+### Months 6–12
+
+- Integrate material climate and environmental drivers into credit policy, portfolio monitoring, risk appetite and ICAAP where appropriate.
+- Conduct scenario analysis with documented assumptions and management actions.
+- Launch one or two products with credible customer demand, such as SME energy-efficiency loans, renewable-energy project finance or resilient-mortgage lending.
+- Create allocation and impact reporting processes before issuing a labelled bond.
+- Train relationship managers, credit officers, model risk, compliance, finance, internal audit and board committees.
+- Test data lineage, external-review readiness and correction procedures.
+
+### Year 2 and beyond
+
+- Expand sector and geographic coverage based on materiality and data quality.
+- Integrate nature-related dependencies and impacts in priority sectors.
+- Build client transition-plan engagement and adaptation finance.
+- Refine portfolio alignment and financed-emissions targets without confusing them with real-economy decarbonisation.
+- Introduce independent assurance where required or commercially justified.
+- Review product integrity, model performance, regulatory changes and portfolio outcomes annually.
+
+## 40. Research and news monitoring
+
+Use primary sources for legal changes and bank transactions. Use news outlets and vendor reports for discovery, then corroborate material claims.
+
+- [NGFS](https://www.ngfs.net/) — supervisory research, climate scenarios and publications.
+- [EBA Sustainable Finance](https://www.eba.europa.eu/regulation-and-policy/sustainable-finance) — EU banking rules, guidelines and technical standards.
+- [ECB Banking Supervision](https://www.bankingsupervision.europa.eu/) — supervisory climate and environmental risk priorities.
+- [BIS](https://www.bis.org/) — climate risk, financial stability and central-bank research.
+- [UNEP FI](https://www.unepfi.org/) — bank implementation, tools and case studies.
+- [Climate Bonds Initiative](https://www.climatebonds.net/) — green bond market, taxonomy and certification.
+- [Sustainable Banking and Finance Network](https://www.sbfnetwork.org/) — country frameworks and bank case studies.
+- [World Bank Sustainable Finance Advisory](https://documents.worldbank.org/en/about/unit/treasury/client-services/sustainable-finance-advisory) — sovereign and market-development case studies.
+- [Environmental Finance](https://www.environmental-finance.com/) and [Responsible Investor](https://www.responsible-investor.com/) — specialist market journalism; independently verify transaction claims and market data.
+
+## 41. Additional analytical safeguards
+
+1. A taxonomy-eligible activity is not automatically taxonomy-aligned; eligibility and alignment are separate tests.
+2. A green bond framework does not prove that the issuer's entire business is sustainable.
+3. A sustainability-linked loan is not credible merely because it contains an ESG KPI. Materiality, ambition, baseline, verification and consequences matter.
+4. A transition plan is not credible if capex, production plans, lobbying, interim targets and technology assumptions contradict the stated pathway.
+5. Financed emissions, portfolio temperature alignment, avoided emissions, carbon credits and real-economy impact are different metrics.
+6. A high Green Asset Ratio does not by itself prove low climate risk or positive environmental impact.
+7. Climate scenarios are conditional pathways, not forecasts or probabilities unless the scenario provider explicitly defines them that way.
+8. Physical hazard exposure does not equal expected credit loss without exposure, vulnerability and financial transmission analysis.
+9. Carbon-credit retirement does not automatically neutralise financed emissions or substantiate an offset claim.
+10. Data gaps should be disclosed and governed; replacing missing observations with optimistic proxies creates false assurance.
+11. Small borrowers should not be subjected to disproportionate data requests when credible proxies, public data and staged engagement are more appropriate.
+12. Transition finance should avoid both greenwashing and indiscriminate exclusion that prevents viable decarbonisation or adaptation investment.
+
+## 42. Source maintenance and version control
+
+For every framework, standard, regulation, dataset and software project, retain the canonical URL, issuing body, document title, version, publication date, effective date, retrieval date, licence or access terms, scope, status and internal owner. Review fast-changing regulatory and market sources at least quarterly and software repositories before production use. Archive superseded versions for auditability, but label them clearly as historical. The presence of a link in this guide is not an endorsement, assurance opinion or legal applicability determination.
