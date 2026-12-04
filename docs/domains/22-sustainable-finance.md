@@ -1,7 +1,7 @@
-[← Previous: Trade Finance and International Banking](21-trade-finance.md) · [Next: Financial Inclusion and Development Finance →](23-financial-inclusion.md)
+[← Previous: Trade Finance and International Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/21-trade-finance.md) · [Next: Financial Inclusion and Development Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/23-financial-inclusion.md)
 
 ## 22. Sustainable and Green Finance
-> **Complete field guide:** [Sustainable and Green Finance](docs/SUSTAINABLE_AND_GREEN_FINANCE.md) · [English website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/) · [Persian website category](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
+> **Complete field guide:** [Sustainable and Green Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/SUSTAINABLE_AND_GREEN_FINANCE.md) · [English website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/) · [Persian website category](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
 
 
 ### Core Topics
@@ -304,4 +304,4 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 
 ---
 
-[← Previous: Trade Finance and International Banking](21-trade-finance.md) · [Next: Financial Inclusion and Development Finance →](23-financial-inclusion.md)
+[← Previous: Trade Finance and International Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/21-trade-finance.md) · [Next: Financial Inclusion and Development Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/23-financial-inclusion.md)

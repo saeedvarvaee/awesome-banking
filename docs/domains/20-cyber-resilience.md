@@ -1,4 +1,4 @@
-[← Previous: AML, KYC and Financial Crime](19-aml-kyc.md) · [Next: Trade Finance and International Banking →](21-trade-finance.md)
+[← Previous: AML, KYC and Financial Crime](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md) · [Next: Trade Finance and International Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/21-trade-finance.md)
 
 ## 20. Cybersecurity and Operational Resilience
 
@@ -75,7 +75,7 @@ Explore the [English cybersecurity and operational resilience page](https://saee
 
 ### Complete Field Guide
 
-The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
+The [Cybersecurity and Operational Resilience field guide](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
 
 **Scope note:** dual-use testing tools are for explicitly authorised and safely scoped environments only. Sanctions obligations depend on jurisdiction, entity and transaction nexus; use official lists and legal review. Repository listings are not security audits or production endorsements.
 
@@ -368,4 +368,4 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 
 ---
 
-[← Previous: AML, KYC and Financial Crime](19-aml-kyc.md) · [Next: Trade Finance and International Banking →](21-trade-finance.md)
+[← Previous: AML, KYC and Financial Crime](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md) · [Next: Trade Finance and International Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/21-trade-finance.md)

@@ -1,4 +1,4 @@
-[← Main index](../../README.md) · [Next: Central Banking and Monetary Economics →](02-central-banking.md)
+[← Main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md) · [Next: Central Banking and Monetary Economics →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md)
 
 ## 01. Banking Fundamentals
 
@@ -60,4 +60,4 @@ Understand the fundamental principles, structures, functions, and economics of b
 
 ---
 
-[← Main index](../../README.md) · [Next: Central Banking and Monetary Economics →](02-central-banking.md)
+[← Main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md) · [Next: Central Banking and Monetary Economics →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md)

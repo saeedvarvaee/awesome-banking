@@ -1,8 +1,8 @@
-[← Previous: Core Banking Systems](15-core-banking.md) · [Next: Banking Data and Analytics →](17-banking-data-analytics.md)
+[← Previous: Core Banking Systems](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/15-core-banking.md) · [Next: Banking Data and Analytics →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md)
 
 ## 16. Artificial Intelligence in Banking
 
-**Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](docs/ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
+**Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
 
 ### Banking AI: scope and system design
 
@@ -525,4 +525,4 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 
 ---
 
-[← Previous: Core Banking Systems](15-core-banking.md) · [Next: Banking Data and Analytics →](17-banking-data-analytics.md)
+[← Previous: Core Banking Systems](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/15-core-banking.md) · [Next: Banking Data and Analytics →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md)

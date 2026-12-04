@@ -39,6 +39,9 @@ jobs:
       - name: Install exact dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Validate domain documents and Markdown links
+        run: npm run check:domains
+
       - name: Run Astro type checks
         run: npm run check
 

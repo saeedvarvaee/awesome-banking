@@ -1,4 +1,4 @@
-[← Previous: Banking Accounting and Financial Analysis](06-banking-accounting.md) · [Next: Banking Risk Management →](08-risk-management.md)
+[← Previous: Banking Accounting and Financial Analysis](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md) · [Next: Banking Risk Management →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md)
 
 ## 07. Banking Regulation and Supervision
 
@@ -402,4 +402,4 @@ Prefer original institutions, dated content and the version of the rule in force
 
 ---
 
-[← Previous: Banking Accounting and Financial Analysis](06-banking-accounting.md) · [Next: Banking Risk Management →](08-risk-management.md)
+[← Previous: Banking Accounting and Financial Analysis](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md) · [Next: Banking Risk Management →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md)

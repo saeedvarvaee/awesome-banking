@@ -1,16 +1,16 @@
 # Open-Source Banking and Financial Project Catalogue
 
-**Catalogue edition:** 105 curated entries  
+**Catalogue edition:** 140 curated entries  
 **Canonical data source:** `src/data/open-source-projects.json`  
 **README synchronizer:** `scripts/sync-open-source-projects.mjs`
 
 ## Editorial model
 
-This catalogue maps the 100 entries supplied for the project to the repository's existing 35-domain banking taxonomy. It does not create a second numbering system. The domain number and heading in the root README correspond to the same category page on the website.
+This catalogue maps all 140 numbered entries in the canonical project registry to the repository's existing 35-domain banking taxonomy. It does not create a second numbering system. The domain number and heading in the root README correspond to the same category page on the website.
 
 Each entry has one primary domain. Where a project is relevant to additional domains, the website displays it in each relevant category and the README adds a cross-reference to the canonical full entry. This avoids repeating the same long description and image throughout the root README.
 
-The current set contains 100 numbered entries and 93 distinct GitHub repositories. The remaining seven entries comprise three deliberate cross-references, two GitHub topic directories, and two unverified discovery entries (Midaz and GreenLang). A directory or discovery lead is not represented as a deployable software project.
+The current set contains 140 numbered entries and 132 distinct GitHub repositories. The registry also includes deliberate cross-references, GitHub topic directories and discovery records. These are explicitly classified and must not be mistaken for independently maintained deployable software projects. The current lifecycle counts are 124 listed, 5 archived, 1 deprecated, 1 legacy, 3 cross-reference, 2 research, 3 directory and 1 unverified entry.
 
 ## Website presentation
 
@@ -42,7 +42,6 @@ A `listed` status must not be interpreted as a finding that a repository is acti
 ## Corrections and qualifications
 
 - **Midaz:** the supplied `LerianStudio/midaz` repository address did not resolve during the automated GitHub API check. The entry points to the LerianStudio repository directory for discovery and remains explicitly unverified.
-- **GreenLang:** the supplied `greenlang-ai/greenlang` repository address did not resolve as a public repository during this review. The entry points to GitHub repository search and remains explicitly unverified. Neither discovery entry is counted as a validated repository.
 - **PACTA:** the linked PACTA analysis code is available at [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis), but that repository is archived. PACTA's official software page also explains that underlying company and financial datasets are subject to separate data licensing.
 - **Aave V3:** the supplied `aave-v3-core` repository is archived and identifies itself as deprecated. The catalogue points to [aave-v3-origin](https://github.com/aave/aave-v3-origin) as the V3 Origin codebase instead.
 - **T-REX and Moov Wire:** GitHub marks both upstream repositories as archived. Their entries are labelled archived and should be treated as historical references rather than actively maintained dependencies.

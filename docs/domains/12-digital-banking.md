@@ -1,4 +1,4 @@
-[← Previous: Payments and Financial Infrastructure](11-payments-infrastructure.md) · [Next: FinTech Ecosystem →](13-fintech.md)
+[← Previous: Payments and Financial Infrastructure](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/11-payments-infrastructure.md) · [Next: FinTech Ecosystem →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md)
 
 ## 12. Digital Banking and Neobanks
 
@@ -154,4 +154,4 @@ A global professional reference to digital-only banks, challenger banks, fintech
 
 ---
 
-[← Previous: Payments and Financial Infrastructure](11-payments-infrastructure.md) · [Next: FinTech Ecosystem →](13-fintech.md)
+[← Previous: Payments and Financial Infrastructure](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/11-payments-infrastructure.md) · [Next: FinTech Ecosystem →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md)

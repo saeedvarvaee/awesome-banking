@@ -1,4 +1,4 @@
-[← Previous: Banking Technology and Software](25-banking-software.md) · [Next: Developer Resources and APIs →](27-developer-resources.md)
+[← Previous: Banking Technology and Software](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/25-banking-software.md) · [Next: Developer Resources and APIs →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md)
 
 ## 26. Financial Data and Datasets
 
@@ -248,4 +248,4 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 
 ---
 
-[← Previous: Banking Technology and Software](25-banking-software.md) · [Next: Developer Resources and APIs →](27-developer-resources.md)
+[← Previous: Banking Technology and Software](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/25-banking-software.md) · [Next: Developer Resources and APIs →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md)

@@ -1,4 +1,4 @@
-[← Previous: Islamic Banking and Finance](05-islamic-banking.md) · [Next: Banking Regulation and Supervision →](07-regulation-supervision.md)
+[← Previous: Islamic Banking and Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/05-islamic-banking.md) · [Next: Banking Regulation and Supervision →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md)
 
 ## 06. Banking Accounting and Financial Analysis
 
@@ -311,4 +311,4 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 
 ---
 
-[← Previous: Islamic Banking and Finance](05-islamic-banking.md) · [Next: Banking Regulation and Supervision →](07-regulation-supervision.md)
+[← Previous: Islamic Banking and Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/05-islamic-banking.md) · [Next: Banking Regulation and Supervision →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md)

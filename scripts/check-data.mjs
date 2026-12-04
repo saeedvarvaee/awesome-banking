@@ -71,8 +71,8 @@ if (categoryIds.length !== 35) failures.push('Expected 35 banking categories; fo
 
 const localizedIdBlock = categoryLocaleSource.match(/const ids = \[([\s\S]*?)\] as const;/)?.[1] ?? '';
 const localizedIds = [...localizedIdBlock.matchAll(/'([^']+)'/g)].map((match) => match[1]);
-if (localizedIds.length !== categoryIds.length || categoryIds.some((id) => !localizedIds.includes(id))) {
-  failures.push('Localized category registry does not match the canonical category IDs.');
+if (localizedIds.length !== categoryIds.length || localizedIds.some((id, index) => id !== categoryIds[index])) {
+  failures.push('Localized category registry does not match the canonical category IDs and order.');
 }
 
 const localizedArrays = [...categoryLocaleSource.matchAll(/(titles|descriptions): \[([\s\S]*?)\n    \],/g)];

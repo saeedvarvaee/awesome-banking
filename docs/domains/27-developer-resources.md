@@ -1,10 +1,10 @@
-[← Previous: Financial Data and Datasets](26-financial-datasets.md) · [Next: Books, Biographies and Financial History →](28-books.md)
+[← Previous: Financial Data and Datasets](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/26-financial-datasets.md) · [Next: Books, Biographies and Financial History →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/28-books.md)
 
 ## 27. Developer Resources and APIs
 
 A source-backed map of banking APIs, open banking and open finance standards, payment and data providers, SDKs, API design tools, sandboxes, security controls and production engineering practices.
 
-**Full technical handbook:** [Developer Resources and APIs](docs/DEVELOPER_RESOURCES_APIS.md) — API architecture, banking domains, standards, provider portals, test tools, SDKs, data APIs, security, reliability, governance, Iran-specific integration boundaries and practical labs.
+**Full technical handbook:** [Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DEVELOPER_RESOURCES_APIS.md) — API architecture, banking domains, standards, provider portals, test tools, SDKs, data APIs, security, reliability, governance, Iran-specific integration boundaries and practical labs.
 
 ### Banking and Open Finance API Standards
 - [UK Open Banking Standards](https://standards.openbanking.org.uk/) — Read/Write APIs, Open Data, Directory and security profiles.
@@ -79,4 +79,4 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 
 ---
 
-[← Previous: Financial Data and Datasets](26-financial-datasets.md) · [Next: Books, Biographies and Financial History →](28-books.md)
+[← Previous: Financial Data and Datasets](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/26-financial-datasets.md) · [Next: Books, Biographies and Financial History →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/28-books.md)

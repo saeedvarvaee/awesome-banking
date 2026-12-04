@@ -1,4 +1,4 @@
-[← Previous: Banking Data and Analytics](17-banking-data-analytics.md) · [Next: AML, KYC and Financial Crime →](19-aml-kyc.md)
+[← Previous: Banking Data and Analytics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md) · [Next: AML, KYC and Financial Crime →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md)
 
 ## 18. Blockchain, Digital Assets and Tokenization
 
@@ -28,7 +28,7 @@
 
 ### Complete field guide
 
-Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank case studies, regulation, open-source engineering stack, books, free courses, video learning and practical labs.
+Read the [Blockchain, Digital Assets and Tokenization field guide](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank case studies, regulation, open-source engineering stack, books, free courses, video learning and practical labs.
 
 ### International Research
 
@@ -301,4 +301,4 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHA
 
 ---
 
-[← Previous: Banking Data and Analytics](17-banking-data-analytics.md) · [Next: AML, KYC and Financial Crime →](19-aml-kyc.md)
+[← Previous: Banking Data and Analytics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md) · [Next: AML, KYC and Financial Crime →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md)

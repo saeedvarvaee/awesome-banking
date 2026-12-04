@@ -1,4 +1,4 @@
-[← Previous: Treasury, ALM and Liquidity Management](09-treasury-alm.md) · [Next: Payments and Financial Infrastructure →](11-payments-infrastructure.md)
+[← Previous: Treasury, ALM and Liquidity Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/09-treasury-alm.md) · [Next: Payments and Financial Infrastructure →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/11-payments-infrastructure.md)
 
 ## 10. Financial Markets and Capital Markets
 
@@ -368,4 +368,4 @@ Start with market participants and legal claims, then learn instrument cash flow
 
 ---
 
-[← Previous: Treasury, ALM and Liquidity Management](09-treasury-alm.md) · [Next: Payments and Financial Infrastructure →](11-payments-infrastructure.md)
+[← Previous: Treasury, ALM and Liquidity Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/09-treasury-alm.md) · [Next: Payments and Financial Infrastructure →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/11-payments-infrastructure.md)

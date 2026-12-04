@@ -1,4 +1,4 @@
-[← Previous: YouTube Channels and Podcasts](30-media.md) · [Next: Banking Careers and Professional Development →](32-careers.md)
+[← Previous: YouTube Channels and Podcasts](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/30-media.md) · [Next: Banking Careers and Professional Development →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md)
 
 ## 31. Banking Associations and Professional Networks
 
@@ -349,4 +349,4 @@ Before applying, prepare:
 
 ---
 
-[← Previous: YouTube Channels and Podcasts](30-media.md) · [Next: Banking Careers and Professional Development →](32-careers.md)
+[← Previous: YouTube Channels and Podcasts](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/30-media.md) · [Next: Banking Careers and Professional Development →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md)

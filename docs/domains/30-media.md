@@ -1,4 +1,4 @@
-[← Previous: Online Courses and Certifications](29-courses.md) · [Next: Banking Associations and Professional Networks →](31-associations.md)
+[← Previous: Online Courses and Certifications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md) · [Next: Banking Associations and Professional Networks →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md)
 
 ## 30. YouTube Channels and Podcasts
 
@@ -142,4 +142,4 @@ For research and policy work, cite the original paper, official dataset, regulat
 
 ---
 
-[← Previous: Online Courses and Certifications](29-courses.md) · [Next: Banking Associations and Professional Networks →](31-associations.md)
+[← Previous: Online Courses and Certifications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md) · [Next: Banking Associations and Professional Networks →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md)

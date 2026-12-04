@@ -1,4 +1,4 @@
-[← Previous: Glossaries and Reference Libraries](34-glossaries.md) · [Back to main index](../../README.md)
+[← Previous: Glossaries and Reference Libraries](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/34-glossaries.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
 
 ## 35. Open-Source Banking, Financial Software and Developer Communities
 
@@ -535,7 +535,7 @@ Do not show a badge when the repository does not expose that signal. A missing l
 - Automated repository metadata is a signal for editorial review, not a substitute for human assessment.
 - Use synthetic or explicitly authorised data for experiments. Never connect learning prototypes to real customer data or live payment rails without formal approval, security review and regulatory assessment.
 
-[← Previous: Glossaries and Reference Libraries](34-glossaries.md) · [Back to main index](../../README.md)
+[← Previous: Glossaries and Reference Libraries](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/34-glossaries.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 

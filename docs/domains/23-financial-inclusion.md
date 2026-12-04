@@ -1,8 +1,8 @@
-[← Previous: Sustainable and Green Finance](22-sustainable-finance.md) · [Next: Banking Research and Publications →](24-banking-research.md)
+[← Previous: Sustainable and Green Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/22-sustainable-finance.md) · [Next: Banking Research and Publications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/24-banking-research.md)
 
 ## 23. Financial Inclusion and Development Finance
 
-**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](docs/FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
+**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
 
 Financial inclusion is the effective, affordable and responsible use of suitable financial services by households and firms. It is not measured by account openings alone. This domain connects retail and community banking, digital public infrastructure, microfinance, MSME finance, development banks, guarantees, blended finance, social finance, impact measurement and consumer protection.
 
@@ -132,7 +132,7 @@ Use publisher or library records to confirm edition, publication details and leg
 
 ### Related Knowledge Domains
 
-[03. Commercial and Retail Banking](03-commercial-retail-banking.md) · [07. Banking Regulation and Supervision](07-regulation-supervision.md) · [08. Banking Risk Management](08-risk-management.md) · [11. Payments and Financial Infrastructure](11-payments-infrastructure.md) · [12. Digital Banking and Neobanks](12-digital-banking.md) · [13. FinTech Ecosystem](13-fintech.md) · [14. Open Banking and Open Finance](14-open-banking.md) · [16. Artificial Intelligence in Banking](16-ai-banking.md) · [17. Banking Data and Analytics](17-banking-data-analytics.md) · [19. AML, KYC and Financial Crime](19-aml-kyc.md) · [22. Sustainable and Green Finance](22-sustainable-finance.md)
+[03. Commercial and Retail Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md) · [07. Banking Regulation and Supervision](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md) · [08. Banking Risk Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md) · [11. Payments and Financial Infrastructure](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/11-payments-infrastructure.md) · [12. Digital Banking and Neobanks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/12-digital-banking.md) · [13. FinTech Ecosystem](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md) · [14. Open Banking and Open Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/14-open-banking.md) · [16. Artificial Intelligence in Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/16-ai-banking.md) · [17. Banking Data and Analytics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md) · [19. AML, KYC and Financial Crime](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md) · [22. Sustainable and Green Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/22-sustainable-finance.md)
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -150,4 +150,4 @@ Use publisher or library records to confirm edition, publication details and leg
 
 ---
 
-[← Previous: Sustainable and Green Finance](22-sustainable-finance.md) · [Next: Banking Research and Publications →](24-banking-research.md)
+[← Previous: Sustainable and Green Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/22-sustainable-finance.md) · [Next: Banking Research and Publications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/24-banking-research.md)

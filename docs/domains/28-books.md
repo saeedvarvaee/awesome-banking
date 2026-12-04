@@ -1,4 +1,4 @@
-[← Previous: Developer Resources and APIs](27-developer-resources.md) · [Next: Online Courses and Certifications →](29-courses.md)
+[← Previous: Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md) · [Next: Online Courses and Certifications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md)
 
 ## 28. Books, Biographies and Financial History
 
@@ -340,4 +340,4 @@ Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesom
 
 ---
 
-[← Previous: Developer Resources and APIs](27-developer-resources.md) · [Next: Online Courses and Certifications →](29-courses.md)
+[← Previous: Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md) · [Next: Online Courses and Certifications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md)

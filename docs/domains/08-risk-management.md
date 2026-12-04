@@ -1,10 +1,10 @@
-[← Previous: Banking Regulation and Supervision](07-regulation-supervision.md) · [Next: Treasury, ALM and Liquidity Management →](09-treasury-alm.md)
+[← Previous: Banking Regulation and Supervision](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md) · [Next: Treasury, ALM and Liquidity Management →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/09-treasury-alm.md)
 
 ## 08. Banking Risk Management
 
 A bank-wide risk discipline connecting strategy, governance, risk appetite, exposure measurement, controls, capital, liquidity, resilience and recovery. The categories below are interconnected: a cyber incident can become an operational loss, trigger liquidity outflows, impair confidence and create capital pressure.
 
-[Open the complete Banking Risk Management field guide](docs/BANKING_RISK_MANAGEMENT.md) · [View the interactive website guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
+[Open the complete Banking Risk Management field guide](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_RISK_MANAGEMENT.md) · [View the interactive website guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
 
 ### 01. Enterprise Risk Management and Governance
 - Enterprise Risk Management (ERM), risk taxonomy and enterprise risk inventory
@@ -348,4 +348,4 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 
 ---
 
-[← Previous: Banking Regulation and Supervision](07-regulation-supervision.md) · [Next: Treasury, ALM and Liquidity Management →](09-treasury-alm.md)
+[← Previous: Banking Regulation and Supervision](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md) · [Next: Treasury, ALM and Liquidity Management →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/09-treasury-alm.md)

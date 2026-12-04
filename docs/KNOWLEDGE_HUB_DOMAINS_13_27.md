@@ -26,7 +26,7 @@ Complete reference content for domains 13 through 27, including the Developer Re
 
 FinTech is the technology-enabled redesign of financial products, infrastructure, distribution and control functions. This domain covers customer-facing services and the institutional plumbing behind them. It is deliberately broader than digital banking, payments or crypto.
 
-**Professional field guide:** [FinTech Ecosystem — Global Industry, Business Models and Technology Reference](docs/FINTECH_ECOSYSTEM.md)
+**Professional field guide:** [FinTech Ecosystem — Global Industry, Business Models and Technology Reference](FINTECH_ECOSYSTEM.md)
 
 ### Industry map
 
@@ -248,7 +248,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 Core banking systems are the transaction-processing and record-keeping foundation of a bank. This domain covers the business functions, accounting controls, architecture, integration patterns, operational model and transformation programmes behind the systems that maintain customer accounts and financial records.
 
-**Full handbook:** [Core Banking Systems — Architecture, Accounting Integrity, Operations and Modernization](docs/CORE_BANKING_SYSTEMS.md)
+**Full handbook:** [Core Banking Systems — Architecture, Accounting Integrity, Operations and Modernization](CORE_BANKING_SYSTEMS.md)
 
 **Interactive knowledge page:** [Core Banking Systems on the seven-language website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/). The handbook is the detailed technical reference; the website page connects the domain to curated resources, software projects and the guided learning sequence.
 
@@ -455,7 +455,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 ## 16. Artificial Intelligence in Banking
 
-**Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](docs/ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
+**Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
 
 ### Banking AI: scope and system design
 
@@ -980,7 +980,7 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 
 Banking data is a control-critical asset. This domain covers the lifecycle from source systems and databases to governed data products, risk reporting, analytics, AI and customer decisions. It distinguishes authoritative financial records from analytical copies and treats lineage, reconciliation, privacy, security and recovery as core design requirements.
 
-**Full technical handbook:** [Banking Data and Analytics — Databases, Oracle, Data Engineering, Governance, Analytics and Security](docs/BANKING_DATA_AND_ANALYTICS.md)
+**Full technical handbook:** [Banking Data and Analytics — Databases, Oracle, Data Engineering, Governance, Analytics and Security](BANKING_DATA_AND_ANALYTICS.md)
 
 **Interactive knowledge page:** [Banking Data and Analytics on the seven-language website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
 
@@ -1153,7 +1153,7 @@ SQL and relational modelling → banking data domains and accounting events → 
 
 ### Complete field guide
 
-Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank case studies, regulation, open-source engineering stack, books, free courses, video learning and practical labs.
+Read the [Blockchain, Digital Assets and Tokenization field guide](BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank case studies, regulation, open-source engineering stack, books, free courses, video learning and practical labs.
 
 ### International Research
 
@@ -1664,7 +1664,7 @@ Explore the [English cybersecurity and operational resilience page](https://saee
 
 ### Complete Field Guide
 
-The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
+The [Cybersecurity and Operational Resilience field guide](CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
 
 **Scope note:** dual-use testing tools are for explicitly authorised and safely scoped environments only. Sanctions obligations depend on jurisdiction, entity and transaction nexus; use official lists and legal review. Repository listings are not security audits or production endorsements.
 
@@ -1957,7 +1957,7 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 
 ## 21. Trade Finance and International Banking
 
-> **Complete field guide:** [Trade Finance and International Banking](docs/TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
+> **Complete field guide:** [Trade Finance and International Banking](TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
 
 ### Core Topics
 
@@ -2084,7 +2084,7 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 ---
 
 ## 22. Sustainable and Green Finance
-> **Complete field guide:** [Sustainable and Green Finance](docs/SUSTAINABLE_AND_GREEN_FINANCE.md) · [English website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/) · [Persian website category](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
+> **Complete field guide:** [Sustainable and Green Finance](SUSTAINABLE_AND_GREEN_FINANCE.md) · [English website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/) · [Persian website category](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
 
 
 ### Core Topics
@@ -2387,7 +2387,7 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 
 ## 23. Financial Inclusion and Development Finance
 
-**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](docs/FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
+**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
 
 Financial inclusion is the effective, affordable and responsible use of suitable financial services by households and firms. It is not measured by account openings alone. This domain connects retail and community banking, digital public infrastructure, microfinance, MSME finance, development banks, guarantees, blended finance, social finance, impact measurement and consumer protection.
 
@@ -2537,7 +2537,7 @@ Use publisher or library records to confirm edition, publication details and leg
 
 A global research directory for banking, monetary economics, financial institutions, financial stability, regulation, payments, FinTech and development finance. It connects academic discovery, peer-reviewed journals, working papers, central-bank research, policy institutions, books, libraries, research tools and expert profiles.
 
-**Full research handbook:** [Banking Research and Publications](docs/BANKING_RESEARCH_PUBLICATIONS.md)
+**Full research handbook:** [Banking Research and Publications](BANKING_RESEARCH_PUBLICATIONS.md)
 
 ### International Research Institutions
 
@@ -2684,7 +2684,7 @@ Profiles and portraits should be verified through the linked university or insti
 
 ### Full Research Handbook
 
-The complete handbook includes research methods, empirical design, Iran-specific sources, book catalogues, researcher identifiers, academic events, citation standards, reproducibility checklists and applied banking research projects: [docs/BANKING_RESEARCH_PUBLICATIONS.md](docs/BANKING_RESEARCH_PUBLICATIONS.md).
+The complete handbook includes research methods, empirical design, Iran-specific sources, book catalogues, researcher identifiers, academic events, citation standards, reproducibility checklists and applied banking research projects: [docs/BANKING_RESEARCH_PUBLICATIONS.md](BANKING_RESEARCH_PUBLICATIONS.md).
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -2717,7 +2717,7 @@ The complete handbook includes research methods, empirical design, Iran-specific
 
 A technology map of the systems, infrastructure, platforms, standards, vendors and engineering disciplines used to design, operate, secure and modernise banks. This domain covers the full stack from transaction ledgers and core banking to customer channels, payment networks, cloud platforms, data engineering, cyber defence and production operations.
 
-**Full technical handbook:** [Banking Technology and Software](docs/BANKING_TECHNOLOGY_SOFTWARE.md) — architecture, vendors, platforms, standards, open-source infrastructure, procurement, implementation, engineering patterns and practical labs.
+**Full technical handbook:** [Banking Technology and Software](BANKING_TECHNOLOGY_SOFTWARE.md) — architecture, vendors, platforms, standards, open-source infrastructure, procurement, implementation, engineering patterns and practical labs.
 
 > **Selection principle:** classify each product by the workload it performs, the system of record it owns, its integration boundary, deployment model and evidence of production suitability. A vendor catalogue, open-source repository or cloud reference architecture is not proof of regulatory approval or operational fitness.
 
@@ -3390,7 +3390,7 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 
 A source-backed map of banking APIs, open banking and open finance standards, payment and data providers, SDKs, API design tools, sandboxes, security controls and production engineering practices.
 
-**Full technical handbook:** [Developer Resources and APIs](docs/DEVELOPER_RESOURCES_APIS.md) — API architecture, banking domains, standards, provider portals, test tools, SDKs, data APIs, security, reliability, governance, Iran-specific integration boundaries and practical labs.
+**Full technical handbook:** [Developer Resources and APIs](DEVELOPER_RESOURCES_APIS.md) — API architecture, banking domains, standards, provider portals, test tools, SDKs, data APIs, security, reliability, governance, Iran-specific integration boundaries and practical labs.
 
 ### Banking and Open Finance API Standards
 - [UK Open Banking Standards](https://standards.openbanking.org.uk/) — Read/Write APIs, Open Data, Directory and security profiles.

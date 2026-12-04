@@ -1,4 +1,4 @@
-[← Previous: Financial Markets and Capital Markets](10-financial-markets.md) · [Next: Digital Banking and Neobanks →](12-digital-banking.md)
+[← Previous: Financial Markets and Capital Markets](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/10-financial-markets.md) · [Next: Digital Banking and Neobanks →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/12-digital-banking.md)
 
 ## 11. Payments and Financial Infrastructure
 
@@ -534,4 +534,4 @@ This guide is an educational and analytical reference, not a substitute for lega
 
 ---
 
-[← Previous: Financial Markets and Capital Markets](10-financial-markets.md) · [Next: Digital Banking and Neobanks →](12-digital-banking.md)
+[← Previous: Financial Markets and Capital Markets](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/10-financial-markets.md) · [Next: Digital Banking and Neobanks →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/12-digital-banking.md)
