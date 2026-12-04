@@ -1,10 +1,10 @@
-[← Previous: Banking Risk Management](08-risk-management.md) · [Next: Financial Markets and Capital Markets →](10-financial-markets.md)
+[← Previous: Banking Risk Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md) · [Next: Financial Markets and Capital Markets →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/10-financial-markets.md)
 
 ## 09. Treasury, ALM and Liquidity Management
 
 A practical reference to the bank treasury function, balance-sheet strategy, asset-liability management, funding, liquidity, market operations, collateral, interest-rate risk and the infrastructure used to manage a bank's financial position. Treasury is treated as a first-line business and execution function, while independent risk oversight, finance control and asset-liability governance retain distinct responsibilities.
 
-[Open the interactive Treasury, ALM and Liquidity field guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Read the standalone handbook](../TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
+[Open the interactive Treasury, ALM and Liquidity field guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Read the standalone handbook](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
 
 ### 01. Treasury operating model and governance
 
@@ -323,4 +323,4 @@ Use current legal texts and supervisory standards first, then central-bank and m
 
 ---
 
-[← Previous: Banking Risk Management](08-risk-management.md) · [Next: Financial Markets and Capital Markets →](10-financial-markets.md)
+[← Previous: Banking Risk Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md) · [Next: Financial Markets and Capital Markets →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/10-financial-markets.md)
