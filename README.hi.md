@@ -7,8 +7,9 @@
 
 [हिन्दी वेबसाइट](https://saeedvarvaee.github.io/awesome-banking/hi/) · [ज्ञान केंद्र](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/) · [संसाधन पुस्तकालय](https://saeedvarvaee.github.io/awesome-banking/hi/resources/) · [GitHub रिपॉज़िटरी](https://github.com/saeedvarvaee/awesome-banking)
 
-**भाषाएँ:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · हिन्दी · [Français](README.fr.md)
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking परियोजना पूर्वावलोकन" width="100%" /></a>
 
+**Languages / اللغات / زبان‌ها:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · हिन्दी · [Français](README.fr.md)
 </div>
 
 ---
@@ -30,45 +31,47 @@ Awesome Banking एक स्वतंत्र ओपन-नॉलेज पर
 
 ## ज्ञान मानचित्र: 35 विशेषज्ञ क्षेत्र
 
-1. बैंकिंग की बुनियादी बातें
-2. केंद्रीय बैंकिंग और मौद्रिक अर्थशास्त्र
-3. वाणिज्यिक और खुदरा बैंकिंग
-4. कॉर्पोरेट और निवेश बैंकिंग
-5. इस्लामी बैंकिंग और वित्त
-6. बैंकिंग लेखांकन और वित्तीय विश्लेषण
-7. बैंकिंग विनियमन और पर्यवेक्षण
-8. बैंकिंग जोखिम प्रबंधन
-9. ट्रेजरी, परिसंपत्ति-दायित्व और तरलता प्रबंधन
-10. वित्तीय और पूँजी बाजार
-11. भुगतान और वित्तीय अवसंरचना
-12. डिजिटल बैंकिंग और नियोबैंक
-13. फिनटेक पारिस्थितिकी तंत्र
-14. ओपन बैंकिंग और ओपन फाइनेंस
-15. कोर बैंकिंग प्रणालियाँ
-16. बैंकिंग में कृत्रिम बुद्धिमत्ता
-17. बैंकिंग डेटा और विश्लेषण
-18. ब्लॉकचेन, डिजिटल परिसंपत्तियाँ और टोकनाइजेशन
-19. धन शोधन रोकथाम, KYC और वित्तीय अपराध
-20. साइबर सुरक्षा और परिचालन लचीलापन
-21. व्यापार वित्त और अंतरराष्ट्रीय बैंकिंग
-22. सतत और हरित वित्त
-23. वित्तीय समावेशन और विकास वित्त
-24. बैंकिंग शोध और प्रकाशन
-25. बैंकिंग प्रौद्योगिकी और सॉफ्टवेयर
-26. वित्तीय डेटा और डेटासेट
-27. डेवलपर संसाधन और API
-28. पुस्तकें और अध्ययन सूचियाँ
-29. ऑनलाइन पाठ्यक्रम और प्रमाणपत्र
-30. YouTube चैनल और पॉडकास्ट
-31. बैंकिंग संघ और पेशेवर नेटवर्क
-32. बैंकिंग करियर और पेशेवर विकास
-33. विभिन्न क्षेत्रों में बैंकिंग
-34. शब्दावलियाँ और संदर्भ पुस्तकालय
-35. ओपन-सोर्स समुदाय
+1. [बैंकिंग की बुनियादी बातें](docs/domains/01-banking-fundamentals.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/banking-fundamentals/)
+2. [केंद्रीय बैंकिंग और मौद्रिक अर्थशास्त्र](docs/domains/02-central-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/central-banking/)
+3. [वाणिज्यिक और खुदरा बैंकिंग](docs/domains/03-commercial-retail-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/commercial-retail-banking/)
+4. [कॉर्पोरेट और निवेश बैंकिंग](docs/domains/04-corporate-investment-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/corporate-investment-banking/)
+5. [इस्लामी बैंकिंग और वित्त](docs/domains/05-islamic-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/islamic-banking/)
+6. [बैंकिंग लेखांकन और वित्तीय विश्लेषण](docs/domains/06-banking-accounting.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/banking-accounting/)
+7. [बैंकिंग विनियमन और पर्यवेक्षण](docs/domains/07-regulation-supervision.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/regulation-supervision/)
+8. [बैंकिंग जोखिम प्रबंधन](docs/domains/08-risk-management.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/risk-management/)
+9. [ट्रेजरी, परिसंपत्ति-दायित्व और तरलता प्रबंधन](docs/domains/09-treasury-alm.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/treasury-alm/)
+10. [वित्तीय और पूँजी बाजार](docs/domains/10-financial-markets.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/financial-markets/)
+11. [भुगतान और वित्तीय अवसंरचना](docs/domains/11-payments-infrastructure.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/payments-infrastructure/)
+12. [डिजिटल बैंकिंग और नियोबैंक](docs/domains/12-digital-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/digital-banking/)
+13. [फिनटेक पारिस्थितिकी तंत्र](docs/domains/13-fintech.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/fintech/)
+14. [ओपन बैंकिंग और ओपन फाइनेंस](docs/domains/14-open-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/open-banking/)
+15. [कोर बैंकिंग प्रणालियाँ](docs/domains/15-core-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/core-banking/)
+16. [बैंकिंग में कृत्रिम बुद्धिमत्ता](docs/domains/16-ai-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/ai-banking/)
+17. [बैंकिंग डेटा और विश्लेषण](docs/domains/17-banking-data-analytics.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/banking-data-analytics/)
+18. [ब्लॉकचेन, डिजिटल परिसंपत्तियाँ और टोकनाइजेशन](docs/domains/18-blockchain-tokenization.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/blockchain-tokenization/)
+19. [धन शोधन रोकथाम, KYC और वित्तीय अपराध](docs/domains/19-aml-kyc.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/aml-kyc/)
+20. [साइबर सुरक्षा और परिचालन लचीलापन](docs/domains/20-cyber-resilience.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/cyber-resilience/)
+21. [व्यापार वित्त और अंतरराष्ट्रीय बैंकिंग](docs/domains/21-trade-finance.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/trade-finance/)
+22. [सतत और हरित वित्त](docs/domains/22-sustainable-finance.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/sustainable-finance/)
+23. [वित्तीय समावेशन और विकास वित्त](docs/domains/23-financial-inclusion.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/financial-inclusion/)
+24. [बैंकिंग शोध और प्रकाशन](docs/domains/24-banking-research.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/banking-research/)
+25. [बैंकिंग प्रौद्योगिकी और सॉफ्टवेयर](docs/domains/25-banking-software.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/banking-software/)
+26. [वित्तीय डेटा और डेटासेट](docs/domains/26-financial-datasets.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/financial-datasets/)
+27. [डेवलपर संसाधन और API](docs/domains/27-developer-resources.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/developer-resources/)
+28. [पुस्तकें और अध्ययन सूचियाँ](docs/domains/28-books.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/books/)
+29. [ऑनलाइन पाठ्यक्रम और प्रमाणपत्र](docs/domains/29-courses.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/courses/)
+30. [YouTube चैनल और पॉडकास्ट](docs/domains/30-media.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/media/)
+31. [बैंकिंग संघ और पेशेवर नेटवर्क](docs/domains/31-associations.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/associations/)
+32. [बैंकिंग करियर और पेशेवर विकास](docs/domains/32-careers.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/careers/)
+33. [विभिन्न क्षेत्रों में बैंकिंग](docs/domains/33-regional-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/regional-banking/)
+34. [शब्दावलियाँ और संदर्भ पुस्तकालय](docs/domains/34-glossaries.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/glossaries/)
+35. [ओपन-सोर्स समुदाय](docs/domains/35-open-source.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/open-source/)
 
 विस्तृत विषय पृष्ठों के लिए [हिन्दी ज्ञान केंद्र](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/) देखें।
 
 ## संसाधन पुस्तकालय
+
+प्रत्येक क्षेत्र रिपॉज़िटरी में स्वतंत्र विस्तृत मार्गदर्शिका और स्थानीयकृत वेबसाइट पृष्ठ से जुड़ा है।
 
 इसमें आधिकारिक संस्थान, मानक, शोध, डेटा, सॉफ्टवेयर उपकरण और शिक्षण सामग्री शामिल हैं। प्रत्येक प्रविष्टि को जहाँ संभव हो मूल प्रकाशक से जोड़ा गया है और संसाधन का प्रकार तथा पहुँच की शर्तें बताई गई हैं।
 
