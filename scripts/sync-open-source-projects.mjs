@@ -36,9 +36,9 @@ const categories = [
   ["30","media","YouTube Channels and Podcasts","30-media.md"],
   ["31","associations","Banking Associations and Professional Networks","31-associations.md"],
   ["32","careers","Banking Careers and Professional Development","32-careers.md"],
-  ["33","regional-banking","Banking in Different Regions","33-regional-banking.md"],
+  ["33","regional-banking","Global Banking Systems, Regulation and Country Directory","33-regional-banking.md"],
   ["34","glossaries","Glossaries and Reference Libraries","34-glossaries.md"],
-  ["35","open-source","Open-Source Communities","35-open-source.md"]
+  ["35","open-source","Open-Source Banking, Financial Software and Developer Communities","35-open-source.md"]
 ];
 const startMarker = '<!-- OPEN_SOURCE_PROJECTS:START -->';
 const endMarker = '<!-- OPEN_SOURCE_PROJECTS:END -->';
@@ -85,7 +85,7 @@ for (const category of categories) {
   let source;
   try { source = await readFile(filePath, 'utf8'); }
   catch { failures.push('Missing domain guide: docs/domains/' + category[3]); continue; }
-  const heading = '## ' + category[0] + '. ' + category[2];
+  const heading = (category[0] === '33' ? '# ' : '## ') + category[0] + '. ' + category[2];
   if (!source.includes(heading)) { failures.push('Missing domain heading in ' + category[3] + ': ' + heading); continue; }
   const block = renderSection(category);
   const markerPattern = new RegExp(startMarker + '[\\s\\S]*?' + endMarker);
