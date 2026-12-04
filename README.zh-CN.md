@@ -7,8 +7,9 @@
 
 [中文网站](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/) · [资源库](https://saeedvarvaee.github.io/awesome-banking/zh-cn/resources/) · [GitHub 仓库](https://github.com/saeedvarvaee/awesome-banking)
 
-**语言：** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · 简体中文 · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking 项目预览" width="100%" /></a>
 
+**Languages / اللغات / زبان‌ها:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · 简体中文 · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 </div>
 
 ---
@@ -30,45 +31,47 @@ Awesome Banking 是一个独立的开放知识项目，旨在系统整理银行�
 
 ## 知识地图：35 个专业领域
 
-1. 银行业基础
-2. 中央银行与货币经济学
-3. 商业银行与零售银行
-4. 企业银行与投资银行
-5. 伊斯兰银行与金融
-6. 银行会计与财务分析
-7. 银行监管与监督
-8. 银行风险管理
-9. 司库、资产负债管理与流动性
-10. 金融市场与资本市场
-11. 支付与金融基础设施
-12. 数字银行与新型银行
-13. 金融科技生态
-14. 开放银行与开放金融
-15. 核心银行系统
-16. 银行业人工智能
-17. 银行数据与分析
-18. 区块链、数字资产与代币化
-19. 反洗钱、了解你的客户与金融犯罪
-20. 网络安全与运营韧性
-21. 贸易融资与国际银行业务
-22. 可持续金融与绿色金融
-23. 金融普惠与发展融资
-24. 银行业研究与出版物
-25. 银行技术与软件
-26. 金融数据与数据集
-27. 开发者资源与 API
-28. 图书与阅读清单
-29. 在线课程与专业认证
-30. YouTube 频道与播客
-31. 银行业协会与专业网络
-32. 银行业职业发展
-33. 全球不同地区的银行业
-34. 术语表与参考资料库
-35. 开源社区
+1. [银行业基础](docs/domains/01-banking-fundamentals.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/banking-fundamentals/)
+2. [中央银行与货币经济学](docs/domains/02-central-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/central-banking/)
+3. [商业银行与零售银行](docs/domains/03-commercial-retail-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/commercial-retail-banking/)
+4. [企业银行与投资银行](docs/domains/04-corporate-investment-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/corporate-investment-banking/)
+5. [伊斯兰银行与金融](docs/domains/05-islamic-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/islamic-banking/)
+6. [银行会计与财务分析](docs/domains/06-banking-accounting.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/banking-accounting/)
+7. [银行监管与监督](docs/domains/07-regulation-supervision.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/regulation-supervision/)
+8. [银行风险管理](docs/domains/08-risk-management.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/risk-management/)
+9. [司库、资产负债管理与流动性](docs/domains/09-treasury-alm.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/treasury-alm/)
+10. [金融市场与资本市场](docs/domains/10-financial-markets.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/financial-markets/)
+11. [支付与金融基础设施](docs/domains/11-payments-infrastructure.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/payments-infrastructure/)
+12. [数字银行与新型银行](docs/domains/12-digital-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/digital-banking/)
+13. [金融科技生态](docs/domains/13-fintech.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/fintech/)
+14. [开放银行与开放金融](docs/domains/14-open-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/open-banking/)
+15. [核心银行系统](docs/domains/15-core-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/core-banking/)
+16. [银行业人工智能](docs/domains/16-ai-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/ai-banking/)
+17. [银行数据与分析](docs/domains/17-banking-data-analytics.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/banking-data-analytics/)
+18. [区块链、数字资产与代币化](docs/domains/18-blockchain-tokenization.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/blockchain-tokenization/)
+19. [反洗钱、了解你的客户与金融犯罪](docs/domains/19-aml-kyc.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/aml-kyc/)
+20. [网络安全与运营韧性](docs/domains/20-cyber-resilience.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/cyber-resilience/)
+21. [贸易融资与国际银行业务](docs/domains/21-trade-finance.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/trade-finance/)
+22. [可持续金融与绿色金融](docs/domains/22-sustainable-finance.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/sustainable-finance/)
+23. [金融普惠与发展融资](docs/domains/23-financial-inclusion.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/financial-inclusion/)
+24. [银行业研究与出版物](docs/domains/24-banking-research.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/banking-research/)
+25. [银行技术与软件](docs/domains/25-banking-software.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/banking-software/)
+26. [金融数据与数据集](docs/domains/26-financial-datasets.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/financial-datasets/)
+27. [开发者资源与 API](docs/domains/27-developer-resources.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/developer-resources/)
+28. [图书与阅读清单](docs/domains/28-books.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/books/)
+29. [在线课程与专业认证](docs/domains/29-courses.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/courses/)
+30. [YouTube 频道与播客](docs/domains/30-media.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/media/)
+31. [银行业协会与专业网络](docs/domains/31-associations.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/associations/)
+32. [银行业职业发展](docs/domains/32-careers.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/careers/)
+33. [全球不同地区的银行业](docs/domains/33-regional-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/regional-banking/)
+34. [术语表与参考资料库](docs/domains/34-glossaries.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/glossaries/)
+35. [开源社区](docs/domains/35-open-source.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/open-source/)
 
 访问[中文知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/)查看各领域的独立页面。
 
 ## 资源库
+
+每个领域均链接到仓库中的独立完整指南，同时提供对应语言的网站页面。
 
 资源库整理官方机构、标准、研究、数据集、软件工具和学习资料。每条记录尽可能链接至原始发布机构，并标注资源类型及访问条件。
 
