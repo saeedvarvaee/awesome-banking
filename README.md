@@ -16,7 +16,7 @@
 
 <img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" />
 
-**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **94 unique repositories**
+**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **93 unique repositories**
 
 [Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/)
 
@@ -1683,17 +1683,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <a id="project-044"></a>
 <details>
-<summary><strong>#044 · Midaz</strong> — A multi-currency and multi-asset ledger infrastructure built around double-entry accounting concepts.</summary>
+<summary><strong>#044 · Midaz</strong> — The supplied LerianStudio/midaz repository returned HTTP 404 during the automated GitHub API check; this link opens the organisation's repository directory for discovery.</summary>
 
-<p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
+**Repository:** [orgs/LerianStudio/repositories?q=midaz&type=all](https://github.com/orgs/LerianStudio/repositories?q=midaz&type=all)
 
-<p><img src="https://img.shields.io/github/stars/LerianStudio/midaz?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LerianStudio/midaz?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LerianStudio/midaz?style=flat-square" alt="Repository license" /></p>
+**Practical banking use:** Use this entry only to locate the current official ledger repository. Confirm the repository's availability and Elastic License 2.0 terms before evaluation or adoption.
 
-**Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
-
-**Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
-
-**Maintenance status:** Listing only; maintenance status not audited
+**Editorial status:** Repository URL not verified; discovery link only
 
 </details>
 
