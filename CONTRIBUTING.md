@@ -46,6 +46,14 @@ Use the following format when adding a resource:
 
 Each entry should explain what the resource offers and why it is useful.
 
+For structured resource records in `src/data/knowledge.ts`, add provenance only when the first-party basis can be identified. Use the controlled `provenance` object:
+
+- `sourceKind`: classify the origin (for example, official institution, regulator, standards body, official data portal, professional association, open-source project, publisher or research institution).
+- `basis`: identify the first-party evidence type (official site, official documentation, official standards page, official data portal or official repository).
+- `evidenceUrl`: provide an HTTPS URL on the publisher's or maintainer's own domain.
+
+The provenance field records why the listing is attributed to that source. It is not an endorsement, license confirmation, quality rating or maintenance guarantee. Do not guess missing values. If the evidence is not clear, leave provenance absent and explain the uncertainty in the pull request.
+
 ## 4. Recommended Sources
 
 Whenever possible, prioritize:
