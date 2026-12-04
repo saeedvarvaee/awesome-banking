@@ -830,6 +830,15 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 - [CFA Institute](https://www.cfainstitute.org/) — corporate issuers, equity, fixed income, derivatives, financial analysis and ethics.
 - [Chambers and Partners — Banking & Finance 2026](https://practiceguides.chambers.com/practice-guides/banking-finance-2026/) — comparative legal context across jurisdictions.
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Related open-source project cross-references
+
+- [#004 · Dexter](#project-004)
+- [#070 · FinanceToolkit](#project-070)
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 **Editorial boundary:** CIB products, documentation and regulatory obligations are jurisdiction-dependent. These resources are starting points, not legal or credit advice. Market conventions are not universal rules, and numerical examples should be labelled illustrative unless tied to disclosed transaction data.
 ---
 
