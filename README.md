@@ -266,6 +266,37 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 **Find more central banks:** [BIS Member Central Banks](https://www.bis.org/about/organisation/members)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#047 · MIT OpenCBDC</strong> — An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.</summary>
+
+<p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
+
+**Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
+
+**Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
+
+**Editorial status:** research
+
+</details>
+
+<details>
+<summary><strong>#048 · Hyperledger Besu</strong> — An Ethereum client suitable for public networks and permissioned enterprise blockchain deployments.</summary>
+
+<p><a href="https://github.com/hyperledger/besu"><img src="https://opengraph.githubassets.com/1/hyperledger/besu" alt="GitHub repository preview for Hyperledger Besu" width="640" /></a></p>
+
+**Repository:** [hyperledger/besu](https://github.com/hyperledger/besu)
+
+**Practical banking use:** Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 03. Commercial and Retail Banking
@@ -300,6 +331,35 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [UK Finance](https://www.ukfinance.org.uk/)
 - [European Banking Federation](https://www.ebf.eu/)
 - [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#075 · Actual Budget</strong> — An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.</summary>
+
+<p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
+
+**Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
+
+**Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+
+</details>
+
+<details>
+<summary><strong>#076 · Firefly III</strong> — A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.</summary>
+
+<p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
+
+**Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
+
+**Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -336,6 +396,35 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [Loan Market Association](https://www.lma.eu.com/)
 - [International Capital Market Association](https://www.icmagroup.org/)
 - [Association for Financial Professionals](https://www.afponline.org/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#004 · Dexter</strong> — An autonomous agent for deep financial research and multi-step company analysis.</summary>
+
+<p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
+
+**Repository:** [virattt/dexter](https://github.com/virattt/dexter)
+
+**Practical banking use:** Use it to assemble a first-pass company research brief before a corporate credit or investment review.
+
+</details>
+
+<details>
+<summary><strong>#070 · FinanceToolkit</strong> — A Python toolkit for financial statement analysis, valuation ratios and company-level metrics.</summary>
+
+<p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
+
+**Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
+
+**Practical banking use:** Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -405,6 +494,79 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [CFA Institute](https://www.cfainstitute.org/)
 - [IAS Plus](https://www.iasplus.com/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#042 · ERPNext</strong> — An open ERP platform with accounting, receivables, payables, assets and business-finance workflows.</summary>
+
+<p><a href="https://github.com/frappe/erpnext"><img src="https://opengraph.githubassets.com/1/frappe/erpnext" alt="GitHub repository preview for ERPNext" width="640" /></a></p>
+
+**Repository:** [frappe/erpnext](https://github.com/frappe/erpnext)
+
+**Practical banking use:** Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.
+
+</details>
+
+<details>
+<summary><strong>#043 · Odoo</strong> — An integrated ERP suite with accounting, invoicing, payments and business operations modules.</summary>
+
+<p><a href="https://github.com/odoo/odoo"><img src="https://opengraph.githubassets.com/1/odoo/odoo" alt="GitHub repository preview for Odoo" width="640" /></a></p>
+
+**Repository:** [odoo/odoo](https://github.com/odoo/odoo)
+
+**Practical banking use:** Use it to understand the financial operations and transaction records of a corporate banking client.
+
+</details>
+
+<details>
+<summary><strong>#070 · FinanceToolkit</strong> — A Python toolkit for financial statement analysis, valuation ratios and company-level metrics.</summary>
+
+<p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
+
+**Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
+
+**Practical banking use:** Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.
+
+</details>
+
+<details>
+<summary><strong>#073 · Beancount</strong> — A text-based double-entry bookkeeping system with explicit transaction records.</summary>
+
+<p><a href="https://github.com/beancount/beancount"><img src="https://opengraph.githubassets.com/1/beancount/beancount" alt="GitHub repository preview for Beancount" width="640" /></a></p>
+
+**Repository:** [beancount/beancount](https://github.com/beancount/beancount)
+
+**Practical banking use:** Use it to practise debit-credit logic, journal entries and ledger reconciliation with transparent, auditable records.
+
+</details>
+
+<details>
+<summary><strong>#074 · Fava</strong> — A web interface for exploring and reporting Beancount accounting data.</summary>
+
+<p><a href="https://github.com/beancount/fava"><img src="https://opengraph.githubassets.com/1/beancount/fava" alt="GitHub repository preview for Fava" width="640" /></a></p>
+
+**Repository:** [beancount/fava](https://github.com/beancount/fava)
+
+**Practical banking use:** Use it to inspect ledger balances, cash flows and spending reports through a browser-based interface.
+
+</details>
+
+<details>
+<summary><strong>#077 · Lago</strong> — Open-source billing and metering infrastructure for subscription and usage-based products.</summary>
+
+<p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
+
+**Repository:** [getlago/lago](https://github.com/getlago/lago)
+
+**Practical banking use:** Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 07. Banking Regulation and Supervision
@@ -468,6 +630,48 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [EBA Single Rulebook](https://www.eba.europa.eu/regulation-and-policy/single-rulebook)
 - [FATF Recommendations](https://www.fatf-gafi.org/en/topics/fatf-recommendations.html)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#016 · OpenSanctions</strong> — Open data and tooling for identifying sanctioned, politically exposed and otherwise high-risk people and entities.</summary>
+
+<p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
+
+**Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
+
+**Practical banking use:** Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.
+
+</details>
+
+<details>
+<summary><strong>#055 · ERC-3643</strong> — A token standard for permissioned assets with identity, eligibility and transfer-compliance controls.</summary>
+
+<p><a href="https://github.com/ERC-3643/ERC-3643"><img src="https://opengraph.githubassets.com/1/ERC-3643/ERC-3643" alt="GitHub repository preview for ERC-3643" width="640" /></a></p>
+
+**Repository:** [ERC-3643/ERC-3643](https://github.com/ERC-3643/ERC-3643)
+
+**Practical banking use:** Use it to model a security token that can move only between verified and eligible investors under defined transfer rules.
+
+</details>
+
+<details>
+<summary><strong>#057 · T-REX by Tokeny</strong> — A legacy implementation of tokenised securities with identity and transfer-restriction features.</summary>
+
+<p><a href="https://github.com/TokenySolutions/T-REX"><img src="https://opengraph.githubassets.com/1/TokenySolutions/T-REX" alt="GitHub repository preview for T-REX by Tokeny" width="640" /></a></p>
+
+**Repository:** [TokenySolutions/T-REX](https://github.com/TokenySolutions/T-REX)
+
+**Practical banking use:** Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.
+
+**Editorial status:** legacy
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 08. Banking Risk Management
@@ -524,6 +728,237 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [PRMIA](https://prmia.org/)
 - [CFA Institute](https://www.cfainstitute.org/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#001 · TradingAgents</strong> — A multi-agent framework that separates financial research into analyst roles such as fundamentals, sentiment, technical analysis and risk.</summary>
+
+<p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
+
+**Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
+
+**Practical banking use:** Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.
+
+</details>
+
+<details>
+<summary><strong>#002 · AI Hedge Fund</strong> — An educational multi-agent investment research and portfolio simulation project.</summary>
+
+<p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
+
+**Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
+
+**Practical banking use:** Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.
+
+</details>
+
+<details>
+<summary><strong>#009 · FinRL</strong> — A research framework for financial reinforcement learning and portfolio or trading experiments.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
+
+**Practical banking use:** Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.
+
+</details>
+
+<details>
+<summary><strong>#010 · FinRL-Trading / FinRL-X</strong> — A modular AI-native quantitative-trading stack connecting data, strategy composition, backtesting and broker execution.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
+
+**Practical banking use:** Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.
+
+</details>
+
+<details>
+<summary><strong>#018 · PyOD</strong> — A Python toolkit for detecting outliers and anomalous observations across many algorithms.</summary>
+
+<p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
+
+**Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
+
+**Practical banking use:** Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.
+
+</details>
+
+<details>
+<summary><strong>#019 · XGBoost</strong> — A high-performance gradient-boosting library for classification and prediction.</summary>
+
+<p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
+
+**Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
+
+**Practical banking use:** Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.
+
+</details>
+
+<details>
+<summary><strong>#020 · LightGBM</strong> — A gradient-boosting framework designed for efficient learning on large structured datasets.</summary>
+
+<p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
+
+**Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
+
+**Practical banking use:** Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.
+
+</details>
+
+<details>
+<summary><strong>#021 · SHAP</strong> — A model-explanation toolkit that attributes predictions to input features.</summary>
+
+<p><a href="https://github.com/shap/shap"><img src="https://opengraph.githubassets.com/1/shap/shap" alt="GitHub repository preview for SHAP" width="640" /></a></p>
+
+**Repository:** [shap/shap](https://github.com/shap/shap)
+
+**Practical banking use:** Use it to explain which variables drive a credit-risk model score and support model-risk review. Explanations do not establish causal relationships.
+
+</details>
+
+<details>
+<summary><strong>#022 · River</strong> — A library for online machine learning on continuously arriving data streams.</summary>
+
+<p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
+
+**Repository:** [online-ml/river](https://github.com/online-ml/river)
+
+**Practical banking use:** Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.
+
+</details>
+
+<details>
+<summary><strong>#023 · Cleanlab</strong> — Tools for identifying label errors and quality problems in machine-learning datasets.</summary>
+
+<p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
+
+**Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
+
+**Practical banking use:** Use it to audit historical loan-performance labels before training a default prediction model.
+
+</details>
+
+<details>
+<summary><strong>#024 · MLflow</strong> — An open platform for tracking experiments, packaging models and managing machine-learning lifecycles.</summary>
+
+<p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
+
+**Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
+**Practical banking use:** Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.
+
+</details>
+
+<details>
+<summary><strong>#059 · Aave V3 / V3 Origin</strong> — Aave's current V3 Origin codebase for decentralised liquidity markets; the older aave-v3-core repository is archived.</summary>
+
+<p><a href="https://github.com/aave/aave-v3-origin"><img src="https://opengraph.githubassets.com/1/aave/aave-v3-origin" alt="GitHub repository preview for Aave V3 / V3 Origin" width="640" /></a></p>
+
+**Repository:** [aave/aave-v3-origin](https://github.com/aave/aave-v3-origin)
+
+**Practical banking use:** Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.
+
+</details>
+
+<details>
+<summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
+
+<p><a href="https://github.com/compound-finance/compound-protocol"><img src="https://opengraph.githubassets.com/1/compound-finance/compound-protocol" alt="GitHub repository preview for Compound Protocol" width="640" /></a></p>
+
+**Repository:** [compound-finance/compound-protocol](https://github.com/compound-finance/compound-protocol)
+
+**Practical banking use:** Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#065 · PyPortfolioOpt</strong> — A Python library for portfolio optimisation, including mean-variance and Black-Litterman approaches.</summary>
+
+<p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
+
+**Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
+
+**Practical banking use:** Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.
+
+</details>
+
+<details>
+<summary><strong>#066 · Riskfolio-Lib</strong> — A portfolio-optimisation library with risk measures such as CVaR and risk-parity methods.</summary>
+
+<p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
+
+**Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
+
+**Practical banking use:** Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.
+
+</details>
+
+<details>
+<summary><strong>#067 · skfolio</strong> — A scikit-learn-compatible library for portfolio optimisation and quantitative investment workflows.</summary>
+
+<p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
+
+**Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
+
+**Practical banking use:** Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.
+
+</details>
+
+<details>
+<summary><strong>#068 · QuantStats</strong> — A toolkit for analysing portfolio and strategy performance using return and risk statistics.</summary>
+
+<p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
+
+**Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
+
+**Practical banking use:** Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.
+
+</details>
+
+<details>
+<summary><strong>#083 · CLIMADA</strong> — An open-source framework for modelling climate-related hazards, exposure and impact.</summary>
+
+<p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
+
+**Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
+
+**Practical banking use:** Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.
+
+</details>
+
+<details>
+<summary><strong>#084 · CLIMADA Petals</strong> — An extension package adding specialised hazard and impact modules to CLIMADA.</summary>
+
+<p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
+
+**Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
+
+**Practical banking use:** Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.
+
+</details>
+
+<details>
+<summary><strong>#085 · PACTA Analysis</strong> — The R-based PACTA analysis code for assessing equity and corporate-bond portfolios against climate transition pathways; this repository is archived.</summary>
+
+<p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
+
+**Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
+
+**Practical banking use:** Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.
+
+**Editorial status:** archived
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 09. Treasury, ALM and Liquidity Management
@@ -555,6 +990,79 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [ACT - Association of Corporate Treasurers](https://www.treasurers.org/)
 - [BIS](https://www.bis.org/)
 - [International Capital Market Association](https://www.icmagroup.org/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#065 · PyPortfolioOpt</strong> — A Python library for portfolio optimisation, including mean-variance and Black-Litterman approaches.</summary>
+
+<p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
+
+**Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
+
+**Practical banking use:** Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.
+
+</details>
+
+<details>
+<summary><strong>#066 · Riskfolio-Lib</strong> — A portfolio-optimisation library with risk measures such as CVaR and risk-parity methods.</summary>
+
+<p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
+
+**Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
+
+**Practical banking use:** Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.
+
+</details>
+
+<details>
+<summary><strong>#067 · skfolio</strong> — A scikit-learn-compatible library for portfolio optimisation and quantitative investment workflows.</summary>
+
+<p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
+
+**Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
+
+**Practical banking use:** Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.
+
+</details>
+
+<details>
+<summary><strong>#068 · QuantStats</strong> — A toolkit for analysing portfolio and strategy performance using return and risk statistics.</summary>
+
+<p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
+
+**Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
+
+**Practical banking use:** Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.
+
+</details>
+
+<details>
+<summary><strong>#069 · QuantLib</strong> — A quantitative-finance library for pricing, yield curves, fixed income, derivatives and risk calculations.</summary>
+
+<p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
+
+**Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
+
+**Practical banking use:** Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.
+
+</details>
+
+<details>
+<summary><strong>#072 · vectorbt</strong> — A vectorised quantitative-analysis and backtesting framework for testing many strategy configurations.</summary>
+
+<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
+
+**Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
+
+**Practical banking use:** Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -591,6 +1099,395 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [Securities Industry and Financial Markets Association](https://www.sifma.org/)
 - [FINRA](https://www.finra.org/)
 - [London Stock Exchange Group](https://www.lseg.com/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#001 · TradingAgents</strong> — A multi-agent framework that separates financial research into analyst roles such as fundamentals, sentiment, technical analysis and risk.</summary>
+
+<p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
+
+**Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
+
+**Practical banking use:** Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.
+
+</details>
+
+<details>
+<summary><strong>#002 · AI Hedge Fund</strong> — An educational multi-agent investment research and portfolio simulation project.</summary>
+
+<p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
+
+**Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
+
+**Practical banking use:** Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.
+
+</details>
+
+<details>
+<summary><strong>#003 · Vibe-Trading</strong> — A natural-language-oriented trading agent that helps translate investment ideas into strategy workflows.</summary>
+
+<p><a href="https://github.com/HKUDS/Vibe-Trading"><img src="https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading" alt="GitHub repository preview for Vibe-Trading" width="640" /></a></p>
+
+**Repository:** [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
+**Practical banking use:** Use it to prototype an analyst interface that turns a research question into a testable trading hypothesis.
+
+</details>
+
+<details>
+<summary><strong>#005 · FinRobot</strong> — An AI-agent platform for financial analysis, equity research, valuation and investment workflows.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
+
+**Practical banking use:** Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.
+
+</details>
+
+<details>
+<summary><strong>#006 · Fincept Terminal</strong> — A desktop-oriented financial terminal combining market data, macroeconomic research and analytical tools.</summary>
+
+<p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
+
+**Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
+
+**Practical banking use:** Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.
+
+</details>
+
+<details>
+<summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
+
+<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+
+**Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+
+**Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+</details>
+
+<details>
+<summary><strong>#009 · FinRL</strong> — A research framework for financial reinforcement learning and portfolio or trading experiments.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
+
+**Practical banking use:** Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.
+
+</details>
+
+<details>
+<summary><strong>#010 · FinRL-Trading / FinRL-X</strong> — A modular AI-native quantitative-trading stack connecting data, strategy composition, backtesting and broker execution.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
+
+**Practical banking use:** Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.
+
+</details>
+
+<details>
+<summary><strong>#011 · FinRL-Meta</strong> — Dynamic datasets and market environments for training and evaluating financial reinforcement-learning agents.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
+
+**Practical banking use:** Use it to test how market regimes and environment design affect the robustness of trading agents.
+
+</details>
+
+<details>
+<summary><strong>#014 · ElegantRL</strong> — A lightweight deep reinforcement-learning library with algorithms that can be applied to financial decision problems.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/ElegantRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/ElegantRL" alt="GitHub repository preview for ElegantRL" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL)
+
+**Practical banking use:** Use it to understand and benchmark RL algorithms before applying them to portfolio allocation or execution research.
+
+</details>
+
+<details>
+<summary><strong>#015 · Agentic Trading Lab</strong> — A research environment for designing and evaluating LLM-based trading agents.</summary>
+
+<p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
+
+**Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
+
+**Practical banking use:** Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.
+
+</details>
+
+<details>
+<summary><strong>#052 · Bitcoin Core</strong> — The reference implementation of the Bitcoin peer-to-peer protocol and node software.</summary>
+
+<p><a href="https://github.com/bitcoin/bitcoin"><img src="https://opengraph.githubassets.com/1/bitcoin/bitcoin" alt="GitHub repository preview for Bitcoin Core" width="640" /></a></p>
+
+**Repository:** [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+
+**Practical banking use:** Use it to compare a decentralised cryptoasset network with bank deposits and central-bank money.
+
+</details>
+
+<details>
+<summary><strong>#054 · Chainlink</strong> — Decentralised oracle infrastructure connecting smart contracts with external data and services.</summary>
+
+<p><a href="https://github.com/smartcontractkit/chainlink"><img src="https://opengraph.githubassets.com/1/smartcontractkit/chainlink" alt="GitHub repository preview for Chainlink" width="640" /></a></p>
+
+**Repository:** [smartcontractkit/chainlink](https://github.com/smartcontractkit/chainlink)
+
+**Practical banking use:** Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.
+
+</details>
+
+<details>
+<summary><strong>#059 · Aave V3 / V3 Origin</strong> — Aave's current V3 Origin codebase for decentralised liquidity markets; the older aave-v3-core repository is archived.</summary>
+
+<p><a href="https://github.com/aave/aave-v3-origin"><img src="https://opengraph.githubassets.com/1/aave/aave-v3-origin" alt="GitHub repository preview for Aave V3 / V3 Origin" width="640" /></a></p>
+
+**Repository:** [aave/aave-v3-origin](https://github.com/aave/aave-v3-origin)
+
+**Practical banking use:** Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.
+
+</details>
+
+<details>
+<summary><strong>#060 · Uniswap V4 Core</strong> — The core smart contracts for Uniswap V4 automated market-making infrastructure.</summary>
+
+<p><a href="https://github.com/Uniswap/v4-core"><img src="https://opengraph.githubassets.com/1/Uniswap/v4-core" alt="GitHub repository preview for Uniswap V4 Core" width="640" /></a></p>
+
+**Repository:** [Uniswap/v4-core](https://github.com/Uniswap/v4-core)
+
+**Practical banking use:** Use it to study liquidity pools, pricing, market-making mechanics and the design of programmable trading venues.
+
+</details>
+
+<details>
+<summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
+
+<p><a href="https://github.com/compound-finance/compound-protocol"><img src="https://opengraph.githubassets.com/1/compound-finance/compound-protocol" alt="GitHub repository preview for Compound Protocol" width="640" /></a></p>
+
+**Repository:** [compound-finance/compound-protocol](https://github.com/compound-finance/compound-protocol)
+
+**Practical banking use:** Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#062 · Hummingbot</strong> — An open-source framework for automated market making and algorithmic trading across supported venues.</summary>
+
+<p><a href="https://github.com/hummingbot/hummingbot"><img src="https://opengraph.githubassets.com/1/hummingbot/hummingbot" alt="GitHub repository preview for Hummingbot" width="640" /></a></p>
+
+**Repository:** [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot)
+
+**Practical banking use:** Use it to understand bid-ask spreads, inventory risk and liquidity provision in digital-asset markets.
+
+</details>
+
+<details>
+<summary><strong>#063 · CCXT</strong> — A unified API library for connecting to cryptocurrency exchanges and retrieving market data or placing orders.</summary>
+
+<p><a href="https://github.com/ccxt/ccxt"><img src="https://opengraph.githubassets.com/1/ccxt/ccxt" alt="GitHub repository preview for CCXT" width="640" /></a></p>
+
+**Repository:** [ccxt/ccxt](https://github.com/ccxt/ccxt)
+
+**Practical banking use:** Use it to build a market-data adapter for research across exchanges. Exchange access, jurisdiction and API permissions must be checked separately.
+
+</details>
+
+<details>
+<summary><strong>#064 · Freqtrade</strong> — An open-source crypto-trading bot with backtesting, strategy evaluation and dry-run capabilities.</summary>
+
+<p><a href="https://github.com/freqtrade/freqtrade"><img src="https://opengraph.githubassets.com/1/freqtrade/freqtrade" alt="GitHub repository preview for Freqtrade" width="640" /></a></p>
+
+**Repository:** [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
+
+**Practical banking use:** Use it to study systematic strategy testing and risk controls in a simulated environment, not as evidence of future returns.
+
+</details>
+
+<details>
+<summary><strong>#065 · PyPortfolioOpt</strong> — A Python library for portfolio optimisation, including mean-variance and Black-Litterman approaches.</summary>
+
+<p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
+
+**Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
+
+**Practical banking use:** Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.
+
+</details>
+
+<details>
+<summary><strong>#066 · Riskfolio-Lib</strong> — A portfolio-optimisation library with risk measures such as CVaR and risk-parity methods.</summary>
+
+<p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
+
+**Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
+
+**Practical banking use:** Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.
+
+</details>
+
+<details>
+<summary><strong>#067 · skfolio</strong> — A scikit-learn-compatible library for portfolio optimisation and quantitative investment workflows.</summary>
+
+<p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
+
+**Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
+
+**Practical banking use:** Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.
+
+</details>
+
+<details>
+<summary><strong>#068 · QuantStats</strong> — A toolkit for analysing portfolio and strategy performance using return and risk statistics.</summary>
+
+<p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
+
+**Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
+
+**Practical banking use:** Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.
+
+</details>
+
+<details>
+<summary><strong>#069 · QuantLib</strong> — A quantitative-finance library for pricing, yield curves, fixed income, derivatives and risk calculations.</summary>
+
+<p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
+
+**Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
+
+**Practical banking use:** Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.
+
+</details>
+
+<details>
+<summary><strong>#070 · FinanceToolkit</strong> — A Python toolkit for financial statement analysis, valuation ratios and company-level metrics.</summary>
+
+<p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
+
+**Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
+
+**Practical banking use:** Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.
+
+</details>
+
+<details>
+<summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
+
+<p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
+
+**Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
+
+**Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+</details>
+
+<details>
+<summary><strong>#072 · vectorbt</strong> — A vectorised quantitative-analysis and backtesting framework for testing many strategy configurations.</summary>
+
+<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
+
+**Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
+
+**Practical banking use:** Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.
+
+</details>
+
+<details>
+<summary><strong>#078 · QuantConnect LEAN</strong> — An open algorithmic-trading engine supporting research, backtesting and live trading workflows.</summary>
+
+<p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
+
+**Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+
+**Practical banking use:** Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.
+
+</details>
+
+<details>
+<summary><strong>#079 · Backtrader</strong> — A Python framework for strategy development and historical backtesting.</summary>
+
+<p><a href="https://github.com/mementum/backtrader"><img src="https://opengraph.githubassets.com/1/mementum/backtrader" alt="GitHub repository preview for Backtrader" width="640" /></a></p>
+
+**Repository:** [mementum/backtrader](https://github.com/mementum/backtrader)
+
+**Practical banking use:** Use it to test investment rules and compare performance metrics before considering any real-money deployment.
+
+</details>
+
+<details>
+<summary><strong>#080 · NautilusTrader</strong> — A high-performance trading engine designed for multi-asset research and deployment workflows.</summary>
+
+<p><a href="https://github.com/nautechsystems/nautilus_trader"><img src="https://opengraph.githubassets.com/1/nautechsystems/nautilus_trader" alt="GitHub repository preview for NautilusTrader" width="640" /></a></p>
+
+**Repository:** [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
+
+**Practical banking use:** Use it to study order management, execution simulation and consistent strategy logic across backtesting and live environments.
+
+</details>
+
+<details>
+<summary><strong>#081 · Jesse</strong> — A framework for developing, backtesting and optimising algorithmic trading strategies, particularly in crypto markets.</summary>
+
+<p><a href="https://github.com/jesse-ai/jesse"><img src="https://opengraph.githubassets.com/1/jesse-ai/jesse" alt="GitHub repository preview for Jesse" width="640" /></a></p>
+
+**Repository:** [jesse-ai/jesse](https://github.com/jesse-ai/jesse)
+
+**Practical banking use:** Use it to inspect strategy design, indicators and risk controls in a repeatable research environment.
+
+</details>
+
+<details>
+<summary><strong>#082 · VectorBT (quant research cross-reference)</strong> — A cross-reference to vectorbt for the quantitative-finance research workflow; the canonical project entry is listed in the treasury and portfolio section.</summary>
+
+<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for VectorBT (quant research cross-reference)" width="640" /></a></p>
+
+**Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
+
+**Practical banking use:** Use this reference when studying quantitative research methods alongside market microstructure and strategy evaluation.
+
+**Editorial status:** cross-reference
+
+</details>
+
+<details>
+<summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
+
+<p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+
+**Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
+
+**Practical banking use:** Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
+
+<p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
+
+**Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
+
+**Practical banking use:** Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.
+
+**Editorial status:** review
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -636,6 +1533,186 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [Formance](https://www.formance.com/)
 - [Blnk](https://github.com/blnkfinance/blnk)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#026 · Hyperswitch</strong> — Open payment orchestration software for routing transactions across payment processors and managing payment operations.</summary>
+
+<p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
+
+**Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
+
+**Practical banking use:** Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.
+
+</details>
+
+<details>
+<summary><strong>#027 · Moov ACH</strong> — A Go library and service for creating, reading and validating ACH files used in US bank transfers.</summary>
+
+<p><a href="https://github.com/moov-io/ach"><img src="https://opengraph.githubassets.com/1/moov-io/ach" alt="GitHub repository preview for Moov ACH" width="640" /></a></p>
+
+**Repository:** [moov-io/ach](https://github.com/moov-io/ach)
+
+**Practical banking use:** Use it to study batch payments, payroll files, direct debit and payment-file validation. ACH is a US rail, not an Iranian payment format.
+
+</details>
+
+<details>
+<summary><strong>#028 · Moov ISO 8583</strong> — A library for encoding and decoding ISO 8583 financial transaction messages.</summary>
+
+<p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
+
+**Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
+
+**Practical banking use:** Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.
+
+</details>
+
+<details>
+<summary><strong>#029 · Moov Fedwire ISO 20022</strong> — Tools and message structures for ISO 20022 payments in the US Fedwire context.</summary>
+
+<p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
+
+**Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
+
+**Practical banking use:** Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.
+
+</details>
+
+<details>
+<summary><strong>#030 · Moov ACH Gateway</strong> — A fault-tolerant gateway for automating ACH operations across distributed services.</summary>
+
+<p><a href="https://github.com/moov-io/achgateway"><img src="https://opengraph.githubassets.com/1/moov-io/achgateway" alt="GitHub repository preview for Moov ACH Gateway" width="640" /></a></p>
+
+**Repository:** [moov-io/achgateway](https://github.com/moov-io/achgateway)
+
+**Practical banking use:** Use it to study the operational workflow for submitting, receiving and monitoring batch payment files.
+
+</details>
+
+<details>
+<summary><strong>#031 · Moov Watchman</strong> — A watchlist and sanctions-screening service for AML, CTF, KYC and OFAC-related checks.</summary>
+
+<p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
+
+**Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
+
+**Practical banking use:** Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.
+
+</details>
+
+<details>
+<summary><strong>#032 · Moov Image Cash Letter</strong> — A toolkit for processing US Check 21 Image Cash Letter files and related check-clearing workflows.</summary>
+
+<p><a href="https://github.com/moov-io/imagecashletter"><img src="https://opengraph.githubassets.com/1/moov-io/imagecashletter" alt="GitHub repository preview for Moov Image Cash Letter" width="640" /></a></p>
+
+**Repository:** [moov-io/imagecashletter](https://github.com/moov-io/imagecashletter)
+
+**Practical banking use:** Use it to understand electronic check presentment and the data exchanged during cheque clearing.
+
+</details>
+
+<details>
+<summary><strong>#033 · Stripe CLI</strong> — A command-line tool for developing and testing Stripe integrations, webhooks and payment events.</summary>
+
+<p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
+
+**Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
+
+**Practical banking use:** Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.
+
+</details>
+
+<details>
+<summary><strong>#038 · Mojaloop</strong> — Open-source infrastructure and specifications for interoperable real-time payment ecosystems.</summary>
+
+<p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
+
+**Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
+
+**Practical banking use:** Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.
+
+</details>
+
+<details>
+<summary><strong>#047 · MIT OpenCBDC</strong> — An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.</summary>
+
+<p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
+
+**Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
+
+**Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
+
+**Editorial status:** research
+
+</details>
+
+<details>
+<summary><strong>#049 · Hyperledger Fabric</strong> — A permissioned distributed-ledger framework designed for enterprise networks with known participants.</summary>
+
+<p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric" width="640" /></a></p>
+
+**Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
+
+**Practical banking use:** Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.
+
+</details>
+
+<details>
+<summary><strong>#087 · Hyperledger Fabric (payments cross-reference)</strong> — A cross-reference to Hyperledger Fabric for permissioned payment and settlement-network research; the canonical entry is in the digital-assets section.</summary>
+
+<p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric (payments cross-reference)" width="640" /></a></p>
+
+**Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
+
+**Practical banking use:** Use this reference when studying shared settlement records and multi-bank workflow interoperability.
+
+**Editorial status:** cross-reference
+
+</details>
+
+<details>
+<summary><strong>#088 · Apache Kafka</strong> — A distributed event-streaming platform for high-throughput data pipelines and event-driven systems.</summary>
+
+<p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
+
+**Repository:** [apache/kafka](https://github.com/apache/kafka)
+
+**Practical banking use:** Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.
+
+</details>
+
+<details>
+<summary><strong>#091 · Moov Wire</strong> — A library for legacy US Fedwire message formats and wire-transfer workflows.</summary>
+
+<p><a href="https://github.com/moov-io/wire"><img src="https://opengraph.githubassets.com/1/moov-io/wire" alt="GitHub repository preview for Moov Wire" width="640" /></a></p>
+
+**Repository:** [moov-io/wire](https://github.com/moov-io/wire)
+
+**Practical banking use:** Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.
+
+**Editorial status:** legacy
+
+</details>
+
+<details>
+<summary><strong>#092 · Moov Wire20022</strong> — A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.</summary>
+
+<p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
+
+**Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
+
+**Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
+
+**Editorial status:** deprecated
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 12. Digital Banking and Neobanks
@@ -670,6 +1747,57 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 - [American Banker](https://www.americanbanker.com/)
 - [The Banker](https://www.thebanker.com/)
 - [Finextra](https://www.finextra.com/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#034 · Open Bank Project API</strong> — An open REST API platform for bank accounts, transactions, payments, counterparties and permissioned financial services.</summary>
+
+<p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
+
+**Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
+
+**Practical banking use:** Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.
+
+</details>
+
+<details>
+<summary><strong>#038 · Mojaloop</strong> — Open-source infrastructure and specifications for interoperable real-time payment ecosystems.</summary>
+
+<p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
+
+**Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
+
+**Practical banking use:** Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.
+
+</details>
+
+<details>
+<summary><strong>#075 · Actual Budget</strong> — An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.</summary>
+
+<p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
+
+**Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
+
+**Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+
+</details>
+
+<details>
+<summary><strong>#076 · Firefly III</strong> — A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.</summary>
+
+<p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
+
+**Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
+
+**Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -749,6 +1877,70 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Sifted](https://sifted.eu/)
 - [TechCrunch FinTech](https://techcrunch.com/category/fintech/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#026 · Hyperswitch</strong> — Open payment orchestration software for routing transactions across payment processors and managing payment operations.</summary>
+
+<p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
+
+**Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
+
+**Practical banking use:** Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.
+
+</details>
+
+<details>
+<summary><strong>#033 · Stripe CLI</strong> — A command-line tool for developing and testing Stripe integrations, webhooks and payment events.</summary>
+
+<p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
+
+**Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
+
+**Practical banking use:** Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.
+
+</details>
+
+<details>
+<summary><strong>#037 · Ballerine</strong> — An open-source workflow platform for onboarding, identity verification and business-risk operations.</summary>
+
+<p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
+
+**Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
+
+**Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
+
+</details>
+
+<details>
+<summary><strong>#077 · Lago</strong> — Open-source billing and metering infrastructure for subscription and usage-based products.</summary>
+
+<p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
+
+**Repository:** [getlago/lago](https://github.com/getlago/lago)
+
+**Practical banking use:** Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.
+
+</details>
+
+<details>
+<summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
+
+<p><a href="https://github.com/topic:fintech"><img src="https://opengraph.githubassets.com/1/topic:fintech" alt="GitHub repository preview for FinTech GitHub Topic" width="640" /></a></p>
+
+**Repository:** [topic:fintech](https://github.com/topic:fintech)
+
+**Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
+
+**Editorial status:** directory
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 14. Open Banking and Open Finance
@@ -780,6 +1972,72 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [OpenAPI Initiative](https://www.openapis.org/)
 - [FAPI Working Group](https://openid.net/wg/fapi/)
 - [Consumer Financial Protection Bureau - Personal Financial Data Rights](https://www.consumerfinance.gov/personal-financial-data-rights/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#034 · Open Bank Project API</strong> — An open REST API platform for bank accounts, transactions, payments, counterparties and permissioned financial services.</summary>
+
+<p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
+
+**Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
+
+**Practical banking use:** Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.
+
+</details>
+
+<details>
+<summary><strong>#035 · Adorsys Open Banking Gateway</strong> — An API gateway implementation supporting open-banking connectivity and PSD2-oriented integration patterns.</summary>
+
+<p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
+
+**Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
+
+**Practical banking use:** Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.
+
+</details>
+
+<details>
+<summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
+
+<p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
+
+**Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
+
+**Practical banking use:** Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#037 · Ballerine</strong> — An open-source workflow platform for onboarding, identity verification and business-risk operations.</summary>
+
+<p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
+
+**Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
+
+**Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
+
+</details>
+
+<details>
+<summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
+
+<p><a href="https://github.com/topic:open-banking"><img src="https://opengraph.githubassets.com/1/topic:open-banking" alt="GitHub repository preview for Open Banking GitHub Topic" width="640" /></a></p>
+
+**Repository:** [topic:open-banking](https://github.com/topic:open-banking)
+
+**Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
+
+**Editorial status:** directory
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -823,6 +2081,105 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Infosys Finacle](https://www.edgeverve.com/finacle/)
 - [10x Banking](https://www.10xbanking.com/)
 - [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
+
+<p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
+
+**Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
+
+**Practical banking use:** Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#039 · Apache Fineract</strong> — An Apache-licensed core-banking platform for customer, account, deposit, loan and servicing workflows.</summary>
+
+<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
+
+**Repository:** [apache/fineract](https://github.com/apache/fineract)
+
+**Practical banking use:** Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.
+
+</details>
+
+<details>
+<summary><strong>#040 · Mifos X</strong> — A digital financial-services stack and implementation ecosystem built around Fineract.</summary>
+
+<p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
+
+**Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
+
+**Practical banking use:** Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.
+
+</details>
+
+<details>
+<summary><strong>#041 · Apache Fineract Backoffice UI</strong> — An Angular back-office interface for the Apache Fineract core-banking platform.</summary>
+
+<p><a href="https://github.com/apache/fineract-backoffice-ui"><img src="https://opengraph.githubassets.com/1/apache/fineract-backoffice-ui" alt="GitHub repository preview for Apache Fineract Backoffice UI" width="640" /></a></p>
+
+**Repository:** [apache/fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui)
+
+**Practical banking use:** Use it to inspect how operational staff can manage customers and core workflows through a user interface.
+
+</details>
+
+<details>
+<summary><strong>#044 · Midaz</strong> — A multi-currency and multi-asset ledger infrastructure built around double-entry accounting concepts.</summary>
+
+<p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
+
+**Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
+
+**Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
+
+</details>
+
+<details>
+<summary><strong>#045 · TigerBeetle</strong> — A high-performance database designed specifically for financial transaction recording and correctness.</summary>
+
+<p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
+
+**Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
+
+**Practical banking use:** Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.
+
+</details>
+
+<details>
+<summary><strong>#046 · FinAegis Core Banking Prototype</strong> — A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.</summary>
+
+<p><a href="https://github.com/FinAegis/core-banking-prototype-laravel"><img src="https://opengraph.githubassets.com/1/FinAegis/core-banking-prototype-laravel" alt="GitHub repository preview for FinAegis Core Banking Prototype" width="640" /></a></p>
+
+**Repository:** [FinAegis/core-banking-prototype-laravel](https://github.com/FinAegis/core-banking-prototype-laravel)
+
+**Practical banking use:** Use it as a readable reference for domain modelling in a multi-product digital-bank prototype; assess maintenance before adopting it.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#090 · Apache Camel</strong> — An integration framework with components and routing patterns for connecting software systems.</summary>
+
+<p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
+
+**Repository:** [apache/camel](https://github.com/apache/camel)
+
+**Practical banking use:** Use it to model data and process integration between core banking, payments, CRM and reporting services.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -876,6 +2233,329 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [BIS](https://www.bis.org/)
 - [Financial Stability Board](https://www.fsb.org/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#001 · TradingAgents</strong> — A multi-agent framework that separates financial research into analyst roles such as fundamentals, sentiment, technical analysis and risk.</summary>
+
+<p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
+
+**Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
+
+**Practical banking use:** Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.
+
+</details>
+
+<details>
+<summary><strong>#002 · AI Hedge Fund</strong> — An educational multi-agent investment research and portfolio simulation project.</summary>
+
+<p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
+
+**Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
+
+**Practical banking use:** Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.
+
+</details>
+
+<details>
+<summary><strong>#003 · Vibe-Trading</strong> — A natural-language-oriented trading agent that helps translate investment ideas into strategy workflows.</summary>
+
+<p><a href="https://github.com/HKUDS/Vibe-Trading"><img src="https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading" alt="GitHub repository preview for Vibe-Trading" width="640" /></a></p>
+
+**Repository:** [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
+**Practical banking use:** Use it to prototype an analyst interface that turns a research question into a testable trading hypothesis.
+
+</details>
+
+<details>
+<summary><strong>#004 · Dexter</strong> — An autonomous agent for deep financial research and multi-step company analysis.</summary>
+
+<p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
+
+**Repository:** [virattt/dexter](https://github.com/virattt/dexter)
+
+**Practical banking use:** Use it to assemble a first-pass company research brief before a corporate credit or investment review.
+
+</details>
+
+<details>
+<summary><strong>#005 · FinRobot</strong> — An AI-agent platform for financial analysis, equity research, valuation and investment workflows.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
+
+**Practical banking use:** Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.
+
+</details>
+
+<details>
+<summary><strong>#006 · Fincept Terminal</strong> — A desktop-oriented financial terminal combining market data, macroeconomic research and analytical tools.</summary>
+
+<p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
+
+**Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
+
+**Practical banking use:** Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.
+
+</details>
+
+<details>
+<summary><strong>#008 · FinGPT</strong> — Open financial language-model research covering financial sentiment, news and domain adaptation.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
+
+**Practical banking use:** Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.
+
+</details>
+
+<details>
+<summary><strong>#009 · FinRL</strong> — A research framework for financial reinforcement learning and portfolio or trading experiments.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
+
+**Practical banking use:** Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.
+
+</details>
+
+<details>
+<summary><strong>#010 · FinRL-Trading / FinRL-X</strong> — A modular AI-native quantitative-trading stack connecting data, strategy composition, backtesting and broker execution.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
+
+**Practical banking use:** Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.
+
+</details>
+
+<details>
+<summary><strong>#011 · FinRL-Meta</strong> — Dynamic datasets and market environments for training and evaluating financial reinforcement-learning agents.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
+
+**Practical banking use:** Use it to test how market regimes and environment design affect the robustness of trading agents.
+
+</details>
+
+<details>
+<summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
+
+**Practical banking use:** Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#013 · FinBERT</strong> — A BERT-based language model adapted to financial text and sentiment classification.</summary>
+
+<p><a href="https://github.com/ProsusAI/finBERT"><img src="https://opengraph.githubassets.com/1/ProsusAI/finBERT" alt="GitHub repository preview for FinBERT" width="640" /></a></p>
+
+**Repository:** [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT)
+
+**Practical banking use:** Use it to classify earnings-call statements and financial headlines as positive, negative or neutral, then validate against human labels.
+
+</details>
+
+<details>
+<summary><strong>#014 · ElegantRL</strong> — A lightweight deep reinforcement-learning library with algorithms that can be applied to financial decision problems.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/ElegantRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/ElegantRL" alt="GitHub repository preview for ElegantRL" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL)
+
+**Practical banking use:** Use it to understand and benchmark RL algorithms before applying them to portfolio allocation or execution research.
+
+</details>
+
+<details>
+<summary><strong>#015 · Agentic Trading Lab</strong> — A research environment for designing and evaluating LLM-based trading agents.</summary>
+
+<p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
+
+**Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
+
+**Practical banking use:** Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.
+
+</details>
+
+<details>
+<summary><strong>#016 · OpenSanctions</strong> — Open data and tooling for identifying sanctioned, politically exposed and otherwise high-risk people and entities.</summary>
+
+<p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
+
+**Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
+
+**Practical banking use:** Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.
+
+</details>
+
+<details>
+<summary><strong>#017 · Microsoft Presidio</strong> — A framework for detecting and anonymising personal and sensitive information in text and data.</summary>
+
+<p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
+
+**Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
+
+**Practical banking use:** Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.
+
+</details>
+
+<details>
+<summary><strong>#018 · PyOD</strong> — A Python toolkit for detecting outliers and anomalous observations across many algorithms.</summary>
+
+<p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
+
+**Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
+
+**Practical banking use:** Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.
+
+</details>
+
+<details>
+<summary><strong>#019 · XGBoost</strong> — A high-performance gradient-boosting library for classification and prediction.</summary>
+
+<p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
+
+**Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
+
+**Practical banking use:** Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.
+
+</details>
+
+<details>
+<summary><strong>#020 · LightGBM</strong> — A gradient-boosting framework designed for efficient learning on large structured datasets.</summary>
+
+<p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
+
+**Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
+
+**Practical banking use:** Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.
+
+</details>
+
+<details>
+<summary><strong>#021 · SHAP</strong> — A model-explanation toolkit that attributes predictions to input features.</summary>
+
+<p><a href="https://github.com/shap/shap"><img src="https://opengraph.githubassets.com/1/shap/shap" alt="GitHub repository preview for SHAP" width="640" /></a></p>
+
+**Repository:** [shap/shap](https://github.com/shap/shap)
+
+**Practical banking use:** Use it to explain which variables drive a credit-risk model score and support model-risk review. Explanations do not establish causal relationships.
+
+</details>
+
+<details>
+<summary><strong>#022 · River</strong> — A library for online machine learning on continuously arriving data streams.</summary>
+
+<p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
+
+**Repository:** [online-ml/river](https://github.com/online-ml/river)
+
+**Practical banking use:** Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.
+
+</details>
+
+<details>
+<summary><strong>#023 · Cleanlab</strong> — Tools for identifying label errors and quality problems in machine-learning datasets.</summary>
+
+<p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
+
+**Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
+
+**Practical banking use:** Use it to audit historical loan-performance labels before training a default prediction model.
+
+</details>
+
+<details>
+<summary><strong>#024 · MLflow</strong> — An open platform for tracking experiments, packaging models and managing machine-learning lifecycles.</summary>
+
+<p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
+
+**Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
+**Practical banking use:** Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.
+
+</details>
+
+<details>
+<summary><strong>#025 · Langfuse</strong> — Observability and evaluation infrastructure for LLM applications and AI agents.</summary>
+
+<p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
+
+**Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
+
+**Practical banking use:** Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.
+
+</details>
+
+<details>
+<summary><strong>#094 · Awesome AI4Finance</strong> — A curated index of AI-for-finance repositories, research and learning resources.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
+
+**Practical banking use:** Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.
+
+</details>
+
+<details>
+<summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
+
+<p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
+
+**Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
+
+**Practical banking use:** Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
+
+<p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
+
+**Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
+
+**Practical banking use:** Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
+
+<p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
+
+**Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
+
+**Practical banking use:** Use it as a literature and tooling discovery index for finance-specific language-model research.
+
+**Editorial status:** review
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 17. Banking Data and Analytics
@@ -928,6 +2608,191 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Apache Kafka](https://kafka.apache.org/)
 - [dbt](https://www.getdbt.com/)
 - [Airflow](https://airflow.apache.org/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
+
+<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+
+**Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+
+**Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+</details>
+
+<details>
+<summary><strong>#008 · FinGPT</strong> — Open financial language-model research covering financial sentiment, news and domain adaptation.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
+
+**Practical banking use:** Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.
+
+</details>
+
+<details>
+<summary><strong>#011 · FinRL-Meta</strong> — Dynamic datasets and market environments for training and evaluating financial reinforcement-learning agents.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
+
+**Practical banking use:** Use it to test how market regimes and environment design affect the robustness of trading agents.
+
+</details>
+
+<details>
+<summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
+
+**Practical banking use:** Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#013 · FinBERT</strong> — A BERT-based language model adapted to financial text and sentiment classification.</summary>
+
+<p><a href="https://github.com/ProsusAI/finBERT"><img src="https://opengraph.githubassets.com/1/ProsusAI/finBERT" alt="GitHub repository preview for FinBERT" width="640" /></a></p>
+
+**Repository:** [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT)
+
+**Practical banking use:** Use it to classify earnings-call statements and financial headlines as positive, negative or neutral, then validate against human labels.
+
+</details>
+
+<details>
+<summary><strong>#017 · Microsoft Presidio</strong> — A framework for detecting and anonymising personal and sensitive information in text and data.</summary>
+
+<p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
+
+**Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
+
+**Practical banking use:** Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.
+
+</details>
+
+<details>
+<summary><strong>#018 · PyOD</strong> — A Python toolkit for detecting outliers and anomalous observations across many algorithms.</summary>
+
+<p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
+
+**Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
+
+**Practical banking use:** Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.
+
+</details>
+
+<details>
+<summary><strong>#019 · XGBoost</strong> — A high-performance gradient-boosting library for classification and prediction.</summary>
+
+<p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
+
+**Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
+
+**Practical banking use:** Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.
+
+</details>
+
+<details>
+<summary><strong>#020 · LightGBM</strong> — A gradient-boosting framework designed for efficient learning on large structured datasets.</summary>
+
+<p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
+
+**Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
+
+**Practical banking use:** Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.
+
+</details>
+
+<details>
+<summary><strong>#022 · River</strong> — A library for online machine learning on continuously arriving data streams.</summary>
+
+<p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
+
+**Repository:** [online-ml/river](https://github.com/online-ml/river)
+
+**Practical banking use:** Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.
+
+</details>
+
+<details>
+<summary><strong>#023 · Cleanlab</strong> — Tools for identifying label errors and quality problems in machine-learning datasets.</summary>
+
+<p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
+
+**Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
+
+**Practical banking use:** Use it to audit historical loan-performance labels before training a default prediction model.
+
+</details>
+
+<details>
+<summary><strong>#072 · vectorbt</strong> — A vectorised quantitative-analysis and backtesting framework for testing many strategy configurations.</summary>
+
+<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
+
+**Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
+
+**Practical banking use:** Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.
+
+</details>
+
+<details>
+<summary><strong>#079 · Backtrader</strong> — A Python framework for strategy development and historical backtesting.</summary>
+
+<p><a href="https://github.com/mementum/backtrader"><img src="https://opengraph.githubassets.com/1/mementum/backtrader" alt="GitHub repository preview for Backtrader" width="640" /></a></p>
+
+**Repository:** [mementum/backtrader](https://github.com/mementum/backtrader)
+
+**Practical banking use:** Use it to test investment rules and compare performance metrics before considering any real-money deployment.
+
+</details>
+
+<details>
+<summary><strong>#084 · CLIMADA Petals</strong> — An extension package adding specialised hazard and impact modules to CLIMADA.</summary>
+
+<p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
+
+**Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
+
+**Practical banking use:** Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.
+
+</details>
+
+<details>
+<summary><strong>#086 · GreenLang (repository link unverified)</strong> — The supplied GreenLang GitHub repository address could not be verified as an accessible public repository during review.</summary>
+
+**Repository:** [search?q=GreenLang&type=repositories](https://github.com/search?q=GreenLang&type=repositories)
+
+**Practical banking use:** Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.
+
+**Editorial status:** unverified
+
+</details>
+
+<details>
+<summary><strong>#088 · Apache Kafka</strong> — A distributed event-streaming platform for high-throughput data pipelines and event-driven systems.</summary>
+
+<p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
+
+**Repository:** [apache/kafka](https://github.com/apache/kafka)
+
+**Practical banking use:** Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -989,6 +2854,184 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Ethers.js](https://docs.ethers.org/)
 - [Web3.py](https://web3py.readthedocs.io/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#047 · MIT OpenCBDC</strong> — An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.</summary>
+
+<p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
+
+**Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
+
+**Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
+
+**Editorial status:** research
+
+</details>
+
+<details>
+<summary><strong>#048 · Hyperledger Besu</strong> — An Ethereum client suitable for public networks and permissioned enterprise blockchain deployments.</summary>
+
+<p><a href="https://github.com/hyperledger/besu"><img src="https://opengraph.githubassets.com/1/hyperledger/besu" alt="GitHub repository preview for Hyperledger Besu" width="640" /></a></p>
+
+**Repository:** [hyperledger/besu](https://github.com/hyperledger/besu)
+
+**Practical banking use:** Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.
+
+</details>
+
+<details>
+<summary><strong>#049 · Hyperledger Fabric</strong> — A permissioned distributed-ledger framework designed for enterprise networks with known participants.</summary>
+
+<p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric" width="640" /></a></p>
+
+**Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
+
+**Practical banking use:** Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.
+
+</details>
+
+<details>
+<summary><strong>#050 · Go Ethereum (Geth)</strong> — The Go implementation of the Ethereum protocol and execution client.</summary>
+
+<p><a href="https://github.com/ethereum/go-ethereum"><img src="https://opengraph.githubassets.com/1/ethereum/go-ethereum" alt="GitHub repository preview for Go Ethereum (Geth)" width="640" /></a></p>
+
+**Repository:** [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+
+**Practical banking use:** Use it to understand node operation, transaction validation and smart-contract execution in an Ethereum-compatible test network.
+
+</details>
+
+<details>
+<summary><strong>#051 · Solidity</strong> — The primary high-level programming language for Ethereum smart contracts.</summary>
+
+<p><a href="https://github.com/ethereum/solidity"><img src="https://opengraph.githubassets.com/1/ethereum/solidity" alt="GitHub repository preview for Solidity" width="640" /></a></p>
+
+**Repository:** [ethereum/solidity](https://github.com/ethereum/solidity)
+
+**Practical banking use:** Use it to inspect how token transfers, access controls and settlement conditions are expressed in programmable financial instruments.
+
+</details>
+
+<details>
+<summary><strong>#052 · Bitcoin Core</strong> — The reference implementation of the Bitcoin peer-to-peer protocol and node software.</summary>
+
+<p><a href="https://github.com/bitcoin/bitcoin"><img src="https://opengraph.githubassets.com/1/bitcoin/bitcoin" alt="GitHub repository preview for Bitcoin Core" width="640" /></a></p>
+
+**Repository:** [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+
+**Practical banking use:** Use it to compare a decentralised cryptoasset network with bank deposits and central-bank money.
+
+</details>
+
+<details>
+<summary><strong>#053 · Hyperledger Cacti</strong> — An interoperability framework for connecting heterogeneous distributed-ledger networks.</summary>
+
+<p><a href="https://github.com/hyperledger-cacti/cacti"><img src="https://opengraph.githubassets.com/1/hyperledger-cacti/cacti" alt="GitHub repository preview for Hyperledger Cacti" width="640" /></a></p>
+
+**Repository:** [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti)
+
+**Practical banking use:** Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.
+
+</details>
+
+<details>
+<summary><strong>#054 · Chainlink</strong> — Decentralised oracle infrastructure connecting smart contracts with external data and services.</summary>
+
+<p><a href="https://github.com/smartcontractkit/chainlink"><img src="https://opengraph.githubassets.com/1/smartcontractkit/chainlink" alt="GitHub repository preview for Chainlink" width="640" /></a></p>
+
+**Repository:** [smartcontractkit/chainlink](https://github.com/smartcontractkit/chainlink)
+
+**Practical banking use:** Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.
+
+</details>
+
+<details>
+<summary><strong>#055 · ERC-3643</strong> — A token standard for permissioned assets with identity, eligibility and transfer-compliance controls.</summary>
+
+<p><a href="https://github.com/ERC-3643/ERC-3643"><img src="https://opengraph.githubassets.com/1/ERC-3643/ERC-3643" alt="GitHub repository preview for ERC-3643" width="640" /></a></p>
+
+**Repository:** [ERC-3643/ERC-3643](https://github.com/ERC-3643/ERC-3643)
+
+**Practical banking use:** Use it to model a security token that can move only between verified and eligible investors under defined transfer rules.
+
+</details>
+
+<details>
+<summary><strong>#056 · ONCHAINID</strong> — A digital-identity framework used in the ERC-3643 ecosystem.</summary>
+
+<p><a href="https://github.com/ERC-3643/ONCHAINID"><img src="https://opengraph.githubassets.com/1/ERC-3643/ONCHAINID" alt="GitHub repository preview for ONCHAINID" width="640" /></a></p>
+
+**Repository:** [ERC-3643/ONCHAINID](https://github.com/ERC-3643/ONCHAINID)
+
+**Practical banking use:** Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.
+
+</details>
+
+<details>
+<summary><strong>#057 · T-REX by Tokeny</strong> — A legacy implementation of tokenised securities with identity and transfer-restriction features.</summary>
+
+<p><a href="https://github.com/TokenySolutions/T-REX"><img src="https://opengraph.githubassets.com/1/TokenySolutions/T-REX" alt="GitHub repository preview for T-REX by Tokeny" width="640" /></a></p>
+
+**Repository:** [TokenySolutions/T-REX](https://github.com/TokenySolutions/T-REX)
+
+**Practical banking use:** Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.
+
+**Editorial status:** legacy
+
+</details>
+
+<details>
+<summary><strong>#058 · OpenZeppelin Contracts</strong> — A widely used library of reusable smart-contract components, access controls and token standards.</summary>
+
+<p><a href="https://github.com/OpenZeppelin/openzeppelin-contracts"><img src="https://opengraph.githubassets.com/1/OpenZeppelin/openzeppelin-contracts" alt="GitHub repository preview for OpenZeppelin Contracts" width="640" /></a></p>
+
+**Repository:** [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
+
+**Practical banking use:** Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.
+
+</details>
+
+<details>
+<summary><strong>#059 · Aave V3 / V3 Origin</strong> — Aave's current V3 Origin codebase for decentralised liquidity markets; the older aave-v3-core repository is archived.</summary>
+
+<p><a href="https://github.com/aave/aave-v3-origin"><img src="https://opengraph.githubassets.com/1/aave/aave-v3-origin" alt="GitHub repository preview for Aave V3 / V3 Origin" width="640" /></a></p>
+
+**Repository:** [aave/aave-v3-origin](https://github.com/aave/aave-v3-origin)
+
+**Practical banking use:** Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.
+
+</details>
+
+<details>
+<summary><strong>#060 · Uniswap V4 Core</strong> — The core smart contracts for Uniswap V4 automated market-making infrastructure.</summary>
+
+<p><a href="https://github.com/Uniswap/v4-core"><img src="https://opengraph.githubassets.com/1/Uniswap/v4-core" alt="GitHub repository preview for Uniswap V4 Core" width="640" /></a></p>
+
+**Repository:** [Uniswap/v4-core](https://github.com/Uniswap/v4-core)
+
+**Practical banking use:** Use it to study liquidity pools, pricing, market-making mechanics and the design of programmable trading venues.
+
+</details>
+
+<details>
+<summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
+
+<p><a href="https://github.com/compound-finance/compound-protocol"><img src="https://opengraph.githubassets.com/1/compound-finance/compound-protocol" alt="GitHub repository preview for Compound Protocol" width="640" /></a></p>
+
+**Repository:** [compound-finance/compound-protocol](https://github.com/compound-finance/compound-protocol)
+
+**Practical banking use:** Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.
+
+**Editorial status:** review
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 19. AML, KYC and Financial Crime
@@ -1030,6 +3073,57 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [LEI Search](https://search.gleif.org/)
 - [Open Ownership](https://www.openownership.org/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#016 · OpenSanctions</strong> — Open data and tooling for identifying sanctioned, politically exposed and otherwise high-risk people and entities.</summary>
+
+<p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
+
+**Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
+
+**Practical banking use:** Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.
+
+</details>
+
+<details>
+<summary><strong>#031 · Moov Watchman</strong> — A watchlist and sanctions-screening service for AML, CTF, KYC and OFAC-related checks.</summary>
+
+<p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
+
+**Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
+
+**Practical banking use:** Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.
+
+</details>
+
+<details>
+<summary><strong>#037 · Ballerine</strong> — An open-source workflow platform for onboarding, identity verification and business-risk operations.</summary>
+
+<p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
+
+**Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
+
+**Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
+
+</details>
+
+<details>
+<summary><strong>#056 · ONCHAINID</strong> — A digital-identity framework used in the ERC-3643 ecosystem.</summary>
+
+<p><a href="https://github.com/ERC-3643/ONCHAINID"><img src="https://opengraph.githubassets.com/1/ERC-3643/ONCHAINID" alt="GitHub repository preview for ONCHAINID" width="640" /></a></p>
+
+**Repository:** [ERC-3643/ONCHAINID](https://github.com/ERC-3643/ONCHAINID)
+
+**Practical banking use:** Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 20. Cybersecurity and Operational Resilience
@@ -1065,6 +3159,68 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [MITRE ATT&CK](https://attack.mitre.org/)
 - [ENISA](https://www.enisa.europa.eu/)
 - [DORA](https://www.digital-operational-resilience-act.com/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#017 · Microsoft Presidio</strong> — A framework for detecting and anonymising personal and sensitive information in text and data.</summary>
+
+<p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
+
+**Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
+
+**Practical banking use:** Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.
+
+</details>
+
+<details>
+<summary><strong>#025 · Langfuse</strong> — Observability and evaluation infrastructure for LLM applications and AI agents.</summary>
+
+<p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
+
+**Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
+
+**Practical banking use:** Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.
+
+</details>
+
+<details>
+<summary><strong>#035 · Adorsys Open Banking Gateway</strong> — An API gateway implementation supporting open-banking connectivity and PSD2-oriented integration patterns.</summary>
+
+<p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
+
+**Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
+
+**Practical banking use:** Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.
+
+</details>
+
+<details>
+<summary><strong>#058 · OpenZeppelin Contracts</strong> — A widely used library of reusable smart-contract components, access controls and token standards.</summary>
+
+<p><a href="https://github.com/OpenZeppelin/openzeppelin-contracts"><img src="https://opengraph.githubassets.com/1/OpenZeppelin/openzeppelin-contracts" alt="GitHub repository preview for OpenZeppelin Contracts" width="640" /></a></p>
+
+**Repository:** [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
+
+**Practical banking use:** Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.
+
+</details>
+
+<details>
+<summary><strong>#089 · Keycloak</strong> — An open identity and access-management platform supporting authentication and authorisation workflows.</summary>
+
+<p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
+
+**Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
+
+**Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -1130,6 +3286,59 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Principles for Responsible Banking](https://www.unepfi.org/banking/bankingprinciples/)
 - [Global Reporting Initiative](https://www.globalreporting.org/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#083 · CLIMADA</strong> — An open-source framework for modelling climate-related hazards, exposure and impact.</summary>
+
+<p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
+
+**Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
+
+**Practical banking use:** Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.
+
+</details>
+
+<details>
+<summary><strong>#084 · CLIMADA Petals</strong> — An extension package adding specialised hazard and impact modules to CLIMADA.</summary>
+
+<p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
+
+**Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
+
+**Practical banking use:** Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.
+
+</details>
+
+<details>
+<summary><strong>#085 · PACTA Analysis</strong> — The R-based PACTA analysis code for assessing equity and corporate-bond portfolios against climate transition pathways; this repository is archived.</summary>
+
+<p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
+
+**Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
+
+**Practical banking use:** Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.
+
+**Editorial status:** archived
+
+</details>
+
+<details>
+<summary><strong>#086 · GreenLang (repository link unverified)</strong> — The supplied GreenLang GitHub repository address could not be verified as an accessible public repository during review.</summary>
+
+**Repository:** [search?q=GreenLang&type=repositories](https://github.com/search?q=GreenLang&type=repositories)
+
+**Practical banking use:** Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.
+
+**Editorial status:** unverified
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 23. Financial Inclusion and Development Finance
@@ -1160,6 +3369,46 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [UN Capital Development Fund](https://www.uncdf.org/)
 - [Mifos Initiative](https://mifos.org/)
 - [Consultative Group to Assist the Poor](https://www.cgap.org/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#038 · Mojaloop</strong> — Open-source infrastructure and specifications for interoperable real-time payment ecosystems.</summary>
+
+<p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
+
+**Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
+
+**Practical banking use:** Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.
+
+</details>
+
+<details>
+<summary><strong>#039 · Apache Fineract</strong> — An Apache-licensed core-banking platform for customer, account, deposit, loan and servicing workflows.</summary>
+
+<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
+
+**Repository:** [apache/fineract](https://github.com/apache/fineract)
+
+**Practical banking use:** Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.
+
+</details>
+
+<details>
+<summary><strong>#040 · Mifos X</strong> — A digital financial-services stack and implementation ecosystem built around Fineract.</summary>
+
+<p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
+
+**Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
+
+**Practical banking use:** Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -1203,6 +3452,155 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Journal of Financial Services Research](https://link.springer.com/journal/10693)
 - [International Journal of Central Banking](https://www.ijcb.org/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#004 · Dexter</strong> — An autonomous agent for deep financial research and multi-step company analysis.</summary>
+
+<p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
+
+**Repository:** [virattt/dexter](https://github.com/virattt/dexter)
+
+**Practical banking use:** Use it to assemble a first-pass company research brief before a corporate credit or investment review.
+
+</details>
+
+<details>
+<summary><strong>#005 · FinRobot</strong> — An AI-agent platform for financial analysis, equity research, valuation and investment workflows.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
+
+**Practical banking use:** Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.
+
+</details>
+
+<details>
+<summary><strong>#008 · FinGPT</strong> — Open financial language-model research covering financial sentiment, news and domain adaptation.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
+
+**Practical banking use:** Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.
+
+</details>
+
+<details>
+<summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
+
+**Practical banking use:** Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#015 · Agentic Trading Lab</strong> — A research environment for designing and evaluating LLM-based trading agents.</summary>
+
+<p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
+
+**Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
+
+**Practical banking use:** Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.
+
+</details>
+
+<details>
+<summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
+
+<p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
+
+**Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
+
+**Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+</details>
+
+<details>
+<summary><strong>#082 · VectorBT (quant research cross-reference)</strong> — A cross-reference to vectorbt for the quantitative-finance research workflow; the canonical project entry is listed in the treasury and portfolio section.</summary>
+
+<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for VectorBT (quant research cross-reference)" width="640" /></a></p>
+
+**Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
+
+**Practical banking use:** Use this reference when studying quantitative research methods alongside market microstructure and strategy evaluation.
+
+**Editorial status:** cross-reference
+
+</details>
+
+<details>
+<summary><strong>#083 · CLIMADA</strong> — An open-source framework for modelling climate-related hazards, exposure and impact.</summary>
+
+<p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
+
+**Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
+
+**Practical banking use:** Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.
+
+</details>
+
+<details>
+<summary><strong>#085 · PACTA Analysis</strong> — The R-based PACTA analysis code for assessing equity and corporate-bond portfolios against climate transition pathways; this repository is archived.</summary>
+
+<p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
+
+**Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
+
+**Practical banking use:** Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.
+
+**Editorial status:** archived
+
+</details>
+
+<details>
+<summary><strong>#094 · Awesome AI4Finance</strong> — A curated index of AI-for-finance repositories, research and learning resources.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
+
+**Practical banking use:** Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.
+
+</details>
+
+<details>
+<summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
+
+<p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+
+**Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
+
+**Practical banking use:** Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
+
+<p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
+
+**Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
+
+**Practical banking use:** Use it as a literature and tooling discovery index for finance-specific language-model research.
+
+**Editorial status:** review
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 25. Banking Technology and Software
@@ -1243,6 +3641,467 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [IBM Financial Services](https://www.ibm.com/industries/banking-financial-markets)
 - [Red Hat](https://www.redhat.com/)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#024 · MLflow</strong> — An open platform for tracking experiments, packaging models and managing machine-learning lifecycles.</summary>
+
+<p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
+
+**Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
+
+**Practical banking use:** Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.
+
+</details>
+
+<details>
+<summary><strong>#025 · Langfuse</strong> — Observability and evaluation infrastructure for LLM applications and AI agents.</summary>
+
+<p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
+
+**Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
+
+**Practical banking use:** Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.
+
+</details>
+
+<details>
+<summary><strong>#026 · Hyperswitch</strong> — Open payment orchestration software for routing transactions across payment processors and managing payment operations.</summary>
+
+<p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
+
+**Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
+
+**Practical banking use:** Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.
+
+</details>
+
+<details>
+<summary><strong>#027 · Moov ACH</strong> — A Go library and service for creating, reading and validating ACH files used in US bank transfers.</summary>
+
+<p><a href="https://github.com/moov-io/ach"><img src="https://opengraph.githubassets.com/1/moov-io/ach" alt="GitHub repository preview for Moov ACH" width="640" /></a></p>
+
+**Repository:** [moov-io/ach](https://github.com/moov-io/ach)
+
+**Practical banking use:** Use it to study batch payments, payroll files, direct debit and payment-file validation. ACH is a US rail, not an Iranian payment format.
+
+</details>
+
+<details>
+<summary><strong>#028 · Moov ISO 8583</strong> — A library for encoding and decoding ISO 8583 financial transaction messages.</summary>
+
+<p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
+
+**Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
+
+**Practical banking use:** Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.
+
+</details>
+
+<details>
+<summary><strong>#029 · Moov Fedwire ISO 20022</strong> — Tools and message structures for ISO 20022 payments in the US Fedwire context.</summary>
+
+<p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
+
+**Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
+
+**Practical banking use:** Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.
+
+</details>
+
+<details>
+<summary><strong>#030 · Moov ACH Gateway</strong> — A fault-tolerant gateway for automating ACH operations across distributed services.</summary>
+
+<p><a href="https://github.com/moov-io/achgateway"><img src="https://opengraph.githubassets.com/1/moov-io/achgateway" alt="GitHub repository preview for Moov ACH Gateway" width="640" /></a></p>
+
+**Repository:** [moov-io/achgateway](https://github.com/moov-io/achgateway)
+
+**Practical banking use:** Use it to study the operational workflow for submitting, receiving and monitoring batch payment files.
+
+</details>
+
+<details>
+<summary><strong>#031 · Moov Watchman</strong> — A watchlist and sanctions-screening service for AML, CTF, KYC and OFAC-related checks.</summary>
+
+<p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
+
+**Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
+
+**Practical banking use:** Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.
+
+</details>
+
+<details>
+<summary><strong>#032 · Moov Image Cash Letter</strong> — A toolkit for processing US Check 21 Image Cash Letter files and related check-clearing workflows.</summary>
+
+<p><a href="https://github.com/moov-io/imagecashletter"><img src="https://opengraph.githubassets.com/1/moov-io/imagecashletter" alt="GitHub repository preview for Moov Image Cash Letter" width="640" /></a></p>
+
+**Repository:** [moov-io/imagecashletter](https://github.com/moov-io/imagecashletter)
+
+**Practical banking use:** Use it to understand electronic check presentment and the data exchanged during cheque clearing.
+
+</details>
+
+<details>
+<summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
+
+<p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
+
+**Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
+
+**Practical banking use:** Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#039 · Apache Fineract</strong> — An Apache-licensed core-banking platform for customer, account, deposit, loan and servicing workflows.</summary>
+
+<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
+
+**Repository:** [apache/fineract](https://github.com/apache/fineract)
+
+**Practical banking use:** Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.
+
+</details>
+
+<details>
+<summary><strong>#040 · Mifos X</strong> — A digital financial-services stack and implementation ecosystem built around Fineract.</summary>
+
+<p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
+
+**Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
+
+**Practical banking use:** Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.
+
+</details>
+
+<details>
+<summary><strong>#041 · Apache Fineract Backoffice UI</strong> — An Angular back-office interface for the Apache Fineract core-banking platform.</summary>
+
+<p><a href="https://github.com/apache/fineract-backoffice-ui"><img src="https://opengraph.githubassets.com/1/apache/fineract-backoffice-ui" alt="GitHub repository preview for Apache Fineract Backoffice UI" width="640" /></a></p>
+
+**Repository:** [apache/fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui)
+
+**Practical banking use:** Use it to inspect how operational staff can manage customers and core workflows through a user interface.
+
+</details>
+
+<details>
+<summary><strong>#042 · ERPNext</strong> — An open ERP platform with accounting, receivables, payables, assets and business-finance workflows.</summary>
+
+<p><a href="https://github.com/frappe/erpnext"><img src="https://opengraph.githubassets.com/1/frappe/erpnext" alt="GitHub repository preview for ERPNext" width="640" /></a></p>
+
+**Repository:** [frappe/erpnext](https://github.com/frappe/erpnext)
+
+**Practical banking use:** Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.
+
+</details>
+
+<details>
+<summary><strong>#043 · Odoo</strong> — An integrated ERP suite with accounting, invoicing, payments and business operations modules.</summary>
+
+<p><a href="https://github.com/odoo/odoo"><img src="https://opengraph.githubassets.com/1/odoo/odoo" alt="GitHub repository preview for Odoo" width="640" /></a></p>
+
+**Repository:** [odoo/odoo](https://github.com/odoo/odoo)
+
+**Practical banking use:** Use it to understand the financial operations and transaction records of a corporate banking client.
+
+</details>
+
+<details>
+<summary><strong>#044 · Midaz</strong> — A multi-currency and multi-asset ledger infrastructure built around double-entry accounting concepts.</summary>
+
+<p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
+
+**Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
+
+**Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
+
+</details>
+
+<details>
+<summary><strong>#045 · TigerBeetle</strong> — A high-performance database designed specifically for financial transaction recording and correctness.</summary>
+
+<p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
+
+**Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
+
+**Practical banking use:** Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.
+
+</details>
+
+<details>
+<summary><strong>#046 · FinAegis Core Banking Prototype</strong> — A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.</summary>
+
+<p><a href="https://github.com/FinAegis/core-banking-prototype-laravel"><img src="https://opengraph.githubassets.com/1/FinAegis/core-banking-prototype-laravel" alt="GitHub repository preview for FinAegis Core Banking Prototype" width="640" /></a></p>
+
+**Repository:** [FinAegis/core-banking-prototype-laravel](https://github.com/FinAegis/core-banking-prototype-laravel)
+
+**Practical banking use:** Use it as a readable reference for domain modelling in a multi-product digital-bank prototype; assess maintenance before adopting it.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#048 · Hyperledger Besu</strong> — An Ethereum client suitable for public networks and permissioned enterprise blockchain deployments.</summary>
+
+<p><a href="https://github.com/hyperledger/besu"><img src="https://opengraph.githubassets.com/1/hyperledger/besu" alt="GitHub repository preview for Hyperledger Besu" width="640" /></a></p>
+
+**Repository:** [hyperledger/besu](https://github.com/hyperledger/besu)
+
+**Practical banking use:** Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.
+
+</details>
+
+<details>
+<summary><strong>#049 · Hyperledger Fabric</strong> — A permissioned distributed-ledger framework designed for enterprise networks with known participants.</summary>
+
+<p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric" width="640" /></a></p>
+
+**Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
+
+**Practical banking use:** Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.
+
+</details>
+
+<details>
+<summary><strong>#053 · Hyperledger Cacti</strong> — An interoperability framework for connecting heterogeneous distributed-ledger networks.</summary>
+
+<p><a href="https://github.com/hyperledger-cacti/cacti"><img src="https://opengraph.githubassets.com/1/hyperledger-cacti/cacti" alt="GitHub repository preview for Hyperledger Cacti" width="640" /></a></p>
+
+**Repository:** [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti)
+
+**Practical banking use:** Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.
+
+</details>
+
+<details>
+<summary><strong>#062 · Hummingbot</strong> — An open-source framework for automated market making and algorithmic trading across supported venues.</summary>
+
+<p><a href="https://github.com/hummingbot/hummingbot"><img src="https://opengraph.githubassets.com/1/hummingbot/hummingbot" alt="GitHub repository preview for Hummingbot" width="640" /></a></p>
+
+**Repository:** [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot)
+
+**Practical banking use:** Use it to understand bid-ask spreads, inventory risk and liquidity provision in digital-asset markets.
+
+</details>
+
+<details>
+<summary><strong>#064 · Freqtrade</strong> — An open-source crypto-trading bot with backtesting, strategy evaluation and dry-run capabilities.</summary>
+
+<p><a href="https://github.com/freqtrade/freqtrade"><img src="https://opengraph.githubassets.com/1/freqtrade/freqtrade" alt="GitHub repository preview for Freqtrade" width="640" /></a></p>
+
+**Repository:** [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
+
+**Practical banking use:** Use it to study systematic strategy testing and risk controls in a simulated environment, not as evidence of future returns.
+
+</details>
+
+<details>
+<summary><strong>#069 · QuantLib</strong> — A quantitative-finance library for pricing, yield curves, fixed income, derivatives and risk calculations.</summary>
+
+<p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
+
+**Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
+
+**Practical banking use:** Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.
+
+</details>
+
+<details>
+<summary><strong>#073 · Beancount</strong> — A text-based double-entry bookkeeping system with explicit transaction records.</summary>
+
+<p><a href="https://github.com/beancount/beancount"><img src="https://opengraph.githubassets.com/1/beancount/beancount" alt="GitHub repository preview for Beancount" width="640" /></a></p>
+
+**Repository:** [beancount/beancount](https://github.com/beancount/beancount)
+
+**Practical banking use:** Use it to practise debit-credit logic, journal entries and ledger reconciliation with transparent, auditable records.
+
+</details>
+
+<details>
+<summary><strong>#074 · Fava</strong> — A web interface for exploring and reporting Beancount accounting data.</summary>
+
+<p><a href="https://github.com/beancount/fava"><img src="https://opengraph.githubassets.com/1/beancount/fava" alt="GitHub repository preview for Fava" width="640" /></a></p>
+
+**Repository:** [beancount/fava](https://github.com/beancount/fava)
+
+**Practical banking use:** Use it to inspect ledger balances, cash flows and spending reports through a browser-based interface.
+
+</details>
+
+<details>
+<summary><strong>#075 · Actual Budget</strong> — An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.</summary>
+
+<p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
+
+**Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
+
+**Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+
+</details>
+
+<details>
+<summary><strong>#076 · Firefly III</strong> — A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.</summary>
+
+<p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
+
+**Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
+
+**Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
+
+</details>
+
+<details>
+<summary><strong>#077 · Lago</strong> — Open-source billing and metering infrastructure for subscription and usage-based products.</summary>
+
+<p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
+
+**Repository:** [getlago/lago](https://github.com/getlago/lago)
+
+**Practical banking use:** Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.
+
+</details>
+
+<details>
+<summary><strong>#078 · QuantConnect LEAN</strong> — An open algorithmic-trading engine supporting research, backtesting and live trading workflows.</summary>
+
+<p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
+
+**Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+
+**Practical banking use:** Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.
+
+</details>
+
+<details>
+<summary><strong>#080 · NautilusTrader</strong> — A high-performance trading engine designed for multi-asset research and deployment workflows.</summary>
+
+<p><a href="https://github.com/nautechsystems/nautilus_trader"><img src="https://opengraph.githubassets.com/1/nautechsystems/nautilus_trader" alt="GitHub repository preview for NautilusTrader" width="640" /></a></p>
+
+**Repository:** [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
+
+**Practical banking use:** Use it to study order management, execution simulation and consistent strategy logic across backtesting and live environments.
+
+</details>
+
+<details>
+<summary><strong>#081 · Jesse</strong> — A framework for developing, backtesting and optimising algorithmic trading strategies, particularly in crypto markets.</summary>
+
+<p><a href="https://github.com/jesse-ai/jesse"><img src="https://opengraph.githubassets.com/1/jesse-ai/jesse" alt="GitHub repository preview for Jesse" width="640" /></a></p>
+
+**Repository:** [jesse-ai/jesse](https://github.com/jesse-ai/jesse)
+
+**Practical banking use:** Use it to inspect strategy design, indicators and risk controls in a repeatable research environment.
+
+</details>
+
+<details>
+<summary><strong>#087 · Hyperledger Fabric (payments cross-reference)</strong> — A cross-reference to Hyperledger Fabric for permissioned payment and settlement-network research; the canonical entry is in the digital-assets section.</summary>
+
+<p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric (payments cross-reference)" width="640" /></a></p>
+
+**Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
+
+**Practical banking use:** Use this reference when studying shared settlement records and multi-bank workflow interoperability.
+
+**Editorial status:** cross-reference
+
+</details>
+
+<details>
+<summary><strong>#088 · Apache Kafka</strong> — A distributed event-streaming platform for high-throughput data pipelines and event-driven systems.</summary>
+
+<p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
+
+**Repository:** [apache/kafka](https://github.com/apache/kafka)
+
+**Practical banking use:** Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.
+
+</details>
+
+<details>
+<summary><strong>#089 · Keycloak</strong> — An open identity and access-management platform supporting authentication and authorisation workflows.</summary>
+
+<p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
+
+**Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
+
+**Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+</details>
+
+<details>
+<summary><strong>#090 · Apache Camel</strong> — An integration framework with components and routing patterns for connecting software systems.</summary>
+
+<p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
+
+**Repository:** [apache/camel](https://github.com/apache/camel)
+
+**Practical banking use:** Use it to model data and process integration between core banking, payments, CRM and reporting services.
+
+</details>
+
+<details>
+<summary><strong>#091 · Moov Wire</strong> — A library for legacy US Fedwire message formats and wire-transfer workflows.</summary>
+
+<p><a href="https://github.com/moov-io/wire"><img src="https://opengraph.githubassets.com/1/moov-io/wire" alt="GitHub repository preview for Moov Wire" width="640" /></a></p>
+
+**Repository:** [moov-io/wire](https://github.com/moov-io/wire)
+
+**Practical banking use:** Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.
+
+**Editorial status:** legacy
+
+</details>
+
+<details>
+<summary><strong>#092 · Moov Wire20022</strong> — A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.</summary>
+
+<p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
+
+**Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
+
+**Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
+
+**Editorial status:** deprecated
+
+</details>
+
+<details>
+<summary><strong>#093 · Apache Fineract (software-stack cross-reference)</strong> — A cross-reference to Apache Fineract for software architecture and implementation discovery; the canonical core-banking entry is in section 15.</summary>
+
+<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract (software-stack cross-reference)" width="640" /></a></p>
+
+**Repository:** [apache/fineract](https://github.com/apache/fineract)
+
+**Practical banking use:** Use this reference when mapping core-banking APIs and integration patterns in the wider banking software stack.
+
+**Editorial status:** cross-reference
+
+</details>
+
+<details>
+<summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
+
+<p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
+
+**Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
+
+**Practical banking use:** Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.
+
+**Editorial status:** review
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
+
 ---
 
 ## 26. Financial Data and Datasets
@@ -1279,6 +4138,46 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [WITS](https://wits.worldbank.org/)
 - [OEC](https://oec.world/)
 - [World Trade Organization Statistics](https://stats.wto.org/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#006 · Fincept Terminal</strong> — A desktop-oriented financial terminal combining market data, macroeconomic research and analytical tools.</summary>
+
+<p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
+
+**Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
+
+**Practical banking use:** Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.
+
+</details>
+
+<details>
+<summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
+
+<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+
+**Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+
+**Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+</details>
+
+<details>
+<summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
+
+<p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
+
+**Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
+
+**Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -1319,6 +4218,263 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [Go](https://go.dev/)
 - [Rust](https://www.rust-lang.org/)
 - [SQL](https://www.postgresql.org/docs/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
+
+<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+
+**Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+
+**Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+</details>
+
+<details>
+<summary><strong>#028 · Moov ISO 8583</strong> — A library for encoding and decoding ISO 8583 financial transaction messages.</summary>
+
+<p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
+
+**Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
+
+**Practical banking use:** Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.
+
+</details>
+
+<details>
+<summary><strong>#029 · Moov Fedwire ISO 20022</strong> — Tools and message structures for ISO 20022 payments in the US Fedwire context.</summary>
+
+<p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
+
+**Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
+
+**Practical banking use:** Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.
+
+</details>
+
+<details>
+<summary><strong>#033 · Stripe CLI</strong> — A command-line tool for developing and testing Stripe integrations, webhooks and payment events.</summary>
+
+<p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
+
+**Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
+
+**Practical banking use:** Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.
+
+</details>
+
+<details>
+<summary><strong>#034 · Open Bank Project API</strong> — An open REST API platform for bank accounts, transactions, payments, counterparties and permissioned financial services.</summary>
+
+<p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
+
+**Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
+
+**Practical banking use:** Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.
+
+</details>
+
+<details>
+<summary><strong>#035 · Adorsys Open Banking Gateway</strong> — An API gateway implementation supporting open-banking connectivity and PSD2-oriented integration patterns.</summary>
+
+<p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
+
+**Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
+
+**Practical banking use:** Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.
+
+</details>
+
+<details>
+<summary><strong>#044 · Midaz</strong> — A multi-currency and multi-asset ledger infrastructure built around double-entry accounting concepts.</summary>
+
+<p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
+
+**Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
+
+**Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
+
+</details>
+
+<details>
+<summary><strong>#045 · TigerBeetle</strong> — A high-performance database designed specifically for financial transaction recording and correctness.</summary>
+
+<p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
+
+**Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
+
+**Practical banking use:** Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.
+
+</details>
+
+<details>
+<summary><strong>#050 · Go Ethereum (Geth)</strong> — The Go implementation of the Ethereum protocol and execution client.</summary>
+
+<p><a href="https://github.com/ethereum/go-ethereum"><img src="https://opengraph.githubassets.com/1/ethereum/go-ethereum" alt="GitHub repository preview for Go Ethereum (Geth)" width="640" /></a></p>
+
+**Repository:** [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+
+**Practical banking use:** Use it to understand node operation, transaction validation and smart-contract execution in an Ethereum-compatible test network.
+
+</details>
+
+<details>
+<summary><strong>#051 · Solidity</strong> — The primary high-level programming language for Ethereum smart contracts.</summary>
+
+<p><a href="https://github.com/ethereum/solidity"><img src="https://opengraph.githubassets.com/1/ethereum/solidity" alt="GitHub repository preview for Solidity" width="640" /></a></p>
+
+**Repository:** [ethereum/solidity](https://github.com/ethereum/solidity)
+
+**Practical banking use:** Use it to inspect how token transfers, access controls and settlement conditions are expressed in programmable financial instruments.
+
+</details>
+
+<details>
+<summary><strong>#053 · Hyperledger Cacti</strong> — An interoperability framework for connecting heterogeneous distributed-ledger networks.</summary>
+
+<p><a href="https://github.com/hyperledger-cacti/cacti"><img src="https://opengraph.githubassets.com/1/hyperledger-cacti/cacti" alt="GitHub repository preview for Hyperledger Cacti" width="640" /></a></p>
+
+**Repository:** [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti)
+
+**Practical banking use:** Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.
+
+</details>
+
+<details>
+<summary><strong>#054 · Chainlink</strong> — Decentralised oracle infrastructure connecting smart contracts with external data and services.</summary>
+
+<p><a href="https://github.com/smartcontractkit/chainlink"><img src="https://opengraph.githubassets.com/1/smartcontractkit/chainlink" alt="GitHub repository preview for Chainlink" width="640" /></a></p>
+
+**Repository:** [smartcontractkit/chainlink](https://github.com/smartcontractkit/chainlink)
+
+**Practical banking use:** Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.
+
+</details>
+
+<details>
+<summary><strong>#056 · ONCHAINID</strong> — A digital-identity framework used in the ERC-3643 ecosystem.</summary>
+
+<p><a href="https://github.com/ERC-3643/ONCHAINID"><img src="https://opengraph.githubassets.com/1/ERC-3643/ONCHAINID" alt="GitHub repository preview for ONCHAINID" width="640" /></a></p>
+
+**Repository:** [ERC-3643/ONCHAINID](https://github.com/ERC-3643/ONCHAINID)
+
+**Practical banking use:** Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.
+
+</details>
+
+<details>
+<summary><strong>#058 · OpenZeppelin Contracts</strong> — A widely used library of reusable smart-contract components, access controls and token standards.</summary>
+
+<p><a href="https://github.com/OpenZeppelin/openzeppelin-contracts"><img src="https://opengraph.githubassets.com/1/OpenZeppelin/openzeppelin-contracts" alt="GitHub repository preview for OpenZeppelin Contracts" width="640" /></a></p>
+
+**Repository:** [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
+
+**Practical banking use:** Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.
+
+</details>
+
+<details>
+<summary><strong>#063 · CCXT</strong> — A unified API library for connecting to cryptocurrency exchanges and retrieving market data or placing orders.</summary>
+
+<p><a href="https://github.com/ccxt/ccxt"><img src="https://opengraph.githubassets.com/1/ccxt/ccxt" alt="GitHub repository preview for CCXT" width="640" /></a></p>
+
+**Repository:** [ccxt/ccxt](https://github.com/ccxt/ccxt)
+
+**Practical banking use:** Use it to build a market-data adapter for research across exchanges. Exchange access, jurisdiction and API permissions must be checked separately.
+
+</details>
+
+<details>
+<summary><strong>#078 · QuantConnect LEAN</strong> — An open algorithmic-trading engine supporting research, backtesting and live trading workflows.</summary>
+
+<p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
+
+**Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
+
+**Practical banking use:** Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.
+
+</details>
+
+<details>
+<summary><strong>#089 · Keycloak</strong> — An open identity and access-management platform supporting authentication and authorisation workflows.</summary>
+
+<p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
+
+**Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
+
+**Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+</details>
+
+<details>
+<summary><strong>#090 · Apache Camel</strong> — An integration framework with components and routing patterns for connecting software systems.</summary>
+
+<p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
+
+**Repository:** [apache/camel](https://github.com/apache/camel)
+
+**Practical banking use:** Use it to model data and process integration between core banking, payments, CRM and reporting services.
+
+</details>
+
+<details>
+<summary><strong>#092 · Moov Wire20022</strong> — A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.</summary>
+
+<p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
+
+**Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
+
+**Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
+
+**Editorial status:** deprecated
+
+</details>
+
+<details>
+<summary><strong>#093 · Apache Fineract (software-stack cross-reference)</strong> — A cross-reference to Apache Fineract for software architecture and implementation discovery; the canonical core-banking entry is in section 15.</summary>
+
+<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract (software-stack cross-reference)" width="640" /></a></p>
+
+**Repository:** [apache/fineract](https://github.com/apache/fineract)
+
+**Practical banking use:** Use this reference when mapping core-banking APIs and integration patterns in the wider banking software stack.
+
+**Editorial status:** cross-reference
+
+</details>
+
+<details>
+<summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
+
+<p><a href="https://github.com/topic:open-banking"><img src="https://opengraph.githubassets.com/1/topic:open-banking" alt="GitHub repository preview for Open Banking GitHub Topic" width="640" /></a></p>
+
+**Repository:** [topic:open-banking](https://github.com/topic:open-banking)
+
+**Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
+
+**Editorial status:** directory
+
+</details>
+
+<details>
+<summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
+
+<p><a href="https://github.com/topic:fintech"><img src="https://opengraph.githubassets.com/1/topic:fintech" alt="GitHub repository preview for FinTech GitHub Topic" width="640" /></a></p>
+
+**Repository:** [topic:fintech](https://github.com/topic:fintech)
+
+**Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
+
+**Editorial status:** directory
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
@@ -1956,6 +5112,102 @@ A global banking directory should represent different financial systems, legal e
 - [Reddit - Financial Technology](https://www.reddit.com/r/fintech/)
 - [Reddit - Banking](https://www.reddit.com/r/Banking/)
 - [Reddit - Finance](https://www.reddit.com/r/finance/)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<details>
+<summary><strong>#094 · Awesome AI4Finance</strong> — A curated index of AI-for-finance repositories, research and learning resources.</summary>
+
+<p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
+
+**Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
+
+**Practical banking use:** Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.
+
+</details>
+
+<details>
+<summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
+
+<p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+
+**Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
+
+**Practical banking use:** Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
+
+<p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
+
+**Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
+
+**Practical banking use:** Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
+
+<p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
+
+**Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
+
+**Practical banking use:** Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
+
+<p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
+
+**Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
+
+**Practical banking use:** Use it as a literature and tooling discovery index for finance-specific language-model research.
+
+**Editorial status:** review
+
+</details>
+
+<details>
+<summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
+
+<p><a href="https://github.com/topic:open-banking"><img src="https://opengraph.githubassets.com/1/topic:open-banking" alt="GitHub repository preview for Open Banking GitHub Topic" width="640" /></a></p>
+
+**Repository:** [topic:open-banking](https://github.com/topic:open-banking)
+
+**Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
+
+**Editorial status:** directory
+
+</details>
+
+<details>
+<summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
+
+<p><a href="https://github.com/topic:fintech"><img src="https://opengraph.githubassets.com/1/topic:fintech" alt="GitHub repository preview for FinTech GitHub Topic" width="640" /></a></p>
+
+**Repository:** [topic:fintech](https://github.com/topic:fintech)
+
+**Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
+
+**Editorial status:** directory
+
+</details>
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ---
 
