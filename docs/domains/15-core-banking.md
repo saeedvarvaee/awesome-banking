@@ -4,7 +4,7 @@
 
 Core banking systems are the transaction-processing and record-keeping foundation of a bank. This domain covers the business functions, accounting controls, architecture, integration patterns, operational model and transformation programmes behind the systems that maintain customer accounts and financial records.
 
-**Full handbook:** [Core Banking Systems — Architecture, Accounting Integrity, Operations and Modernization](docs/CORE_BANKING_SYSTEMS.md)
+**Full handbook:** [Core Banking Systems — Architecture, Accounting Integrity, Operations and Modernization](../CORE_BANKING_SYSTEMS.md)
 
 **Interactive knowledge page:** [Core Banking Systems on the seven-language website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/). The handbook is the detailed technical reference; the website page connects the domain to curated resources, software projects and the guided learning sequence.
 
