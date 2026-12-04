@@ -275,11 +275,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mit-dci/opencbdc-tx?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mit-dci/opencbdc-tx?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mit-dci/opencbdc-tx?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
 
 **Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
 
-**Editorial status:** research
+**Editorial status:** Research project; not a production banking system
 
 </details>
 
@@ -288,9 +290,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/hyperledger/besu"><img src="https://opengraph.githubassets.com/1/hyperledger/besu" alt="GitHub repository preview for Hyperledger Besu" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/besu?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/besu?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/besu?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/besu](https://github.com/hyperledger/besu)
 
 **Practical banking use:** Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -341,9 +347,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/actualbudget/actual?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/actualbudget/actual?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/actualbudget/actual?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
 
 **Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -352,9 +362,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/firefly-iii/firefly-iii?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
 
 **Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -406,9 +420,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/virattt/dexter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/dexter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/dexter?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [virattt/dexter](https://github.com/virattt/dexter)
 
 **Practical banking use:** Use it to assemble a first-pass company research brief before a corporate credit or investment review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -417,9 +435,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/JerBouma/FinanceToolkit?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/JerBouma/FinanceToolkit?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/JerBouma/FinanceToolkit?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
 
 **Practical banking use:** Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -503,9 +525,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/frappe/erpnext"><img src="https://opengraph.githubassets.com/1/frappe/erpnext" alt="GitHub repository preview for ERPNext" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/frappe/erpnext?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/frappe/erpnext?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/frappe/erpnext?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [frappe/erpnext](https://github.com/frappe/erpnext)
 
 **Practical banking use:** Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -514,9 +540,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/odoo/odoo"><img src="https://opengraph.githubassets.com/1/odoo/odoo" alt="GitHub repository preview for Odoo" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/odoo/odoo?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/odoo/odoo?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [odoo/odoo](https://github.com/odoo/odoo)
 
 **Practical banking use:** Use it to understand the financial operations and transaction records of a corporate banking client.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -525,9 +555,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/JerBouma/FinanceToolkit?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/JerBouma/FinanceToolkit?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/JerBouma/FinanceToolkit?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
 
 **Practical banking use:** Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -536,9 +570,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/beancount/beancount"><img src="https://opengraph.githubassets.com/1/beancount/beancount" alt="GitHub repository preview for Beancount" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/beancount/beancount?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/beancount/beancount?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/beancount/beancount?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [beancount/beancount](https://github.com/beancount/beancount)
 
 **Practical banking use:** Use it to practise debit-credit logic, journal entries and ledger reconciliation with transparent, auditable records.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -547,9 +585,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/beancount/fava"><img src="https://opengraph.githubassets.com/1/beancount/fava" alt="GitHub repository preview for Fava" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/beancount/fava?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/beancount/fava?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/beancount/fava?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [beancount/fava](https://github.com/beancount/fava)
 
 **Practical banking use:** Use it to inspect ledger balances, cash flows and spending reports through a browser-based interface.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -558,9 +600,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/getlago/lago?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/getlago/lago?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/getlago/lago?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [getlago/lago](https://github.com/getlago/lago)
 
 **Practical banking use:** Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -639,9 +685,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/opensanctions/opensanctions?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/opensanctions?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/opensanctions?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
 
 **Practical banking use:** Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -650,9 +700,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/ERC-3643/ERC-3643"><img src="https://opengraph.githubassets.com/1/ERC-3643/ERC-3643" alt="GitHub repository preview for ERC-3643" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ERC-3643/ERC-3643?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ERC-3643/ERC-3643?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ERC-3643/ERC-3643?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ERC-3643/ERC-3643](https://github.com/ERC-3643/ERC-3643)
 
 **Practical banking use:** Use it to model a security token that can move only between verified and eligible investors under defined transfer rules.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -661,11 +715,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/TokenySolutions/T-REX"><img src="https://opengraph.githubassets.com/1/TokenySolutions/T-REX" alt="GitHub repository preview for T-REX by Tokeny" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/TokenySolutions/T-REX?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/TokenySolutions/T-REX?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/TokenySolutions/T-REX?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [TokenySolutions/T-REX](https://github.com/TokenySolutions/T-REX)
 
 **Practical banking use:** Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.
 
-**Editorial status:** legacy
+**Editorial status:** Legacy reference; verify before adoption
 
 </details>
 
@@ -737,9 +793,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/TauricResearch/TradingAgents?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 **Practical banking use:** Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -748,9 +808,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/virattt/ai-hedge-fund?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/ai-hedge-fund?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/ai-hedge-fund?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
 
 **Practical banking use:** Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -759,9 +823,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
 
 **Practical banking use:** Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -770,9 +838,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Trading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
 
 **Practical banking use:** Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -781,9 +853,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/yzhao062/pyod?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/yzhao062/pyod?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/yzhao062/pyod?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
 
 **Practical banking use:** Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -792,9 +868,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dmlc/xgboost?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dmlc/xgboost?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
 **Practical banking use:** Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -803,9 +883,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/microsoft/LightGBM?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/LightGBM?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/LightGBM?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
 
 **Practical banking use:** Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -814,9 +898,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/shap/shap"><img src="https://opengraph.githubassets.com/1/shap/shap" alt="GitHub repository preview for SHAP" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/shap/shap?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/shap/shap?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/shap/shap?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [shap/shap](https://github.com/shap/shap)
 
 **Practical banking use:** Use it to explain which variables drive a credit-risk model score and support model-risk review. Explanations do not establish causal relationships.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -825,9 +913,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/online-ml/river?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/online-ml/river?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/online-ml/river?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [online-ml/river](https://github.com/online-ml/river)
 
 **Practical banking use:** Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -836,9 +928,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/cleanlab/cleanlab?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/cleanlab/cleanlab?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/cleanlab/cleanlab?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
 
 **Practical banking use:** Use it to audit historical loan-performance labels before training a default prediction model.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -847,9 +943,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mlflow/mlflow?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mlflow/mlflow?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mlflow/mlflow?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
 **Practical banking use:** Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -858,9 +958,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/aave/aave-v3-origin"><img src="https://opengraph.githubassets.com/1/aave/aave-v3-origin" alt="GitHub repository preview for Aave V3 / V3 Origin" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/aave/aave-v3-origin?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aave/aave-v3-origin?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aave/aave-v3-origin?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [aave/aave-v3-origin](https://github.com/aave/aave-v3-origin)
 
 **Practical banking use:** Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -868,6 +972,8 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 <summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
 
 <p><a href="https://github.com/compound-finance/compound-protocol"><img src="https://opengraph.githubassets.com/1/compound-finance/compound-protocol" alt="GitHub repository preview for Compound Protocol" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/compound-finance/compound-protocol?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/compound-finance/compound-protocol?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/compound-finance/compound-protocol?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [compound-finance/compound-protocol](https://github.com/compound-finance/compound-protocol)
 
@@ -882,9 +988,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/PyPortfolio/PyPortfolioOpt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/PyPortfolio/PyPortfolioOpt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/PyPortfolio/PyPortfolioOpt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
 
 **Practical banking use:** Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -893,9 +1003,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/dcajasn/Riskfolio-Lib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dcajasn/Riskfolio-Lib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dcajasn/Riskfolio-Lib?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
 
 **Practical banking use:** Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -904,9 +1018,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/skfolio/skfolio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/skfolio/skfolio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/skfolio/skfolio?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
 
 **Practical banking use:** Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -915,9 +1033,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ranaroussi/quantstats?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/quantstats?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/quantstats?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
 
 **Practical banking use:** Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -926,9 +1048,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_python?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_python?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_python?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
 
 **Practical banking use:** Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -937,9 +1063,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_petals?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_petals?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_petals?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
 
 **Practical banking use:** Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -948,11 +1078,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/RMI-PACTA/PACTA_analysis?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/RMI-PACTA/PACTA_analysis?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/RMI-PACTA/PACTA_analysis?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
 
 **Practical banking use:** Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.
 
-**Editorial status:** archived
+**Editorial status:** Archived
 
 </details>
 
@@ -1000,9 +1132,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/PyPortfolio/PyPortfolioOpt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/PyPortfolio/PyPortfolioOpt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/PyPortfolio/PyPortfolioOpt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
 
 **Practical banking use:** Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1011,9 +1147,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/dcajasn/Riskfolio-Lib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dcajasn/Riskfolio-Lib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dcajasn/Riskfolio-Lib?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
 
 **Practical banking use:** Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1022,9 +1162,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/skfolio/skfolio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/skfolio/skfolio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/skfolio/skfolio?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
 
 **Practical banking use:** Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1033,9 +1177,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ranaroussi/quantstats?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/quantstats?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/quantstats?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
 
 **Practical banking use:** Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1044,9 +1192,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/lballabio/QuantLib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/lballabio/QuantLib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/lballabio/QuantLib?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
 
 **Practical banking use:** Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1055,9 +1207,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 
 **Practical banking use:** Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1109,9 +1265,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/TauricResearch/TradingAgents?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 **Practical banking use:** Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1120,9 +1280,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/virattt/ai-hedge-fund?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/ai-hedge-fund?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/ai-hedge-fund?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
 
 **Practical banking use:** Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1131,9 +1295,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/HKUDS/Vibe-Trading"><img src="https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading" alt="GitHub repository preview for Vibe-Trading" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/HKUDS/Vibe-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/HKUDS/Vibe-Trading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 **Practical banking use:** Use it to prototype an analyst interface that turns a research question into a testable trading hypothesis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1142,9 +1310,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRobot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRobot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRobot?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
 
 **Practical banking use:** Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1153,9 +1325,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Fincept-Corporation/FinceptTerminal?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Fincept-Corporation/FinceptTerminal?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
 
 **Practical banking use:** Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1164,9 +1340,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
 
 **Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1175,9 +1355,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
 
 **Practical banking use:** Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1186,9 +1370,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Trading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
 
 **Practical banking use:** Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1197,9 +1385,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Meta?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
 
 **Practical banking use:** Use it to test how market regimes and environment design affect the robustness of trading agents.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1208,9 +1400,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/AI4Finance-Foundation/ElegantRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/ElegantRL" alt="GitHub repository preview for ElegantRL" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/ElegantRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/ElegantRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/ElegantRL?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL)
 
 **Practical banking use:** Use it to understand and benchmark RL algorithms before applying them to portfolio allocation or execution research.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1219,9 +1415,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Open-Finance-Lab/AgenticTrading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Open-Finance-Lab/AgenticTrading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Open-Finance-Lab/AgenticTrading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
 
 **Practical banking use:** Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1230,9 +1430,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/bitcoin/bitcoin"><img src="https://opengraph.githubassets.com/1/bitcoin/bitcoin" alt="GitHub repository preview for Bitcoin Core" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/bitcoin/bitcoin?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/bitcoin/bitcoin?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/bitcoin/bitcoin?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
 **Practical banking use:** Use it to compare a decentralised cryptoasset network with bank deposits and central-bank money.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1241,9 +1445,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/smartcontractkit/chainlink"><img src="https://opengraph.githubassets.com/1/smartcontractkit/chainlink" alt="GitHub repository preview for Chainlink" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/smartcontractkit/chainlink?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/smartcontractkit/chainlink?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/smartcontractkit/chainlink?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [smartcontractkit/chainlink](https://github.com/smartcontractkit/chainlink)
 
 **Practical banking use:** Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1252,9 +1460,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/aave/aave-v3-origin"><img src="https://opengraph.githubassets.com/1/aave/aave-v3-origin" alt="GitHub repository preview for Aave V3 / V3 Origin" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/aave/aave-v3-origin?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aave/aave-v3-origin?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aave/aave-v3-origin?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [aave/aave-v3-origin](https://github.com/aave/aave-v3-origin)
 
 **Practical banking use:** Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1263,9 +1475,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/Uniswap/v4-core"><img src="https://opengraph.githubassets.com/1/Uniswap/v4-core" alt="GitHub repository preview for Uniswap V4 Core" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Uniswap/v4-core?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Uniswap/v4-core?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Uniswap/v4-core?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Uniswap/v4-core](https://github.com/Uniswap/v4-core)
 
 **Practical banking use:** Use it to study liquidity pools, pricing, market-making mechanics and the design of programmable trading venues.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1273,6 +1489,8 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 <summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
 
 <p><a href="https://github.com/compound-finance/compound-protocol"><img src="https://opengraph.githubassets.com/1/compound-finance/compound-protocol" alt="GitHub repository preview for Compound Protocol" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/compound-finance/compound-protocol?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/compound-finance/compound-protocol?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/compound-finance/compound-protocol?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [compound-finance/compound-protocol](https://github.com/compound-finance/compound-protocol)
 
@@ -1287,9 +1505,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/hummingbot/hummingbot"><img src="https://opengraph.githubassets.com/1/hummingbot/hummingbot" alt="GitHub repository preview for Hummingbot" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hummingbot/hummingbot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hummingbot/hummingbot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hummingbot/hummingbot?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot)
 
 **Practical banking use:** Use it to understand bid-ask spreads, inventory risk and liquidity provision in digital-asset markets.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1298,9 +1520,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/ccxt/ccxt"><img src="https://opengraph.githubassets.com/1/ccxt/ccxt" alt="GitHub repository preview for CCXT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ccxt/ccxt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ccxt/ccxt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ccxt/ccxt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ccxt/ccxt](https://github.com/ccxt/ccxt)
 
 **Practical banking use:** Use it to build a market-data adapter for research across exchanges. Exchange access, jurisdiction and API permissions must be checked separately.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1309,9 +1535,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/freqtrade/freqtrade"><img src="https://opengraph.githubassets.com/1/freqtrade/freqtrade" alt="GitHub repository preview for Freqtrade" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/freqtrade/freqtrade?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/freqtrade/freqtrade?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/freqtrade/freqtrade?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
 
 **Practical banking use:** Use it to study systematic strategy testing and risk controls in a simulated environment, not as evidence of future returns.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1320,9 +1550,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/PyPortfolio/PyPortfolioOpt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/PyPortfolio/PyPortfolioOpt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/PyPortfolio/PyPortfolioOpt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
 
 **Practical banking use:** Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1331,9 +1565,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/dcajasn/Riskfolio-Lib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dcajasn/Riskfolio-Lib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dcajasn/Riskfolio-Lib?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
 
 **Practical banking use:** Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1342,9 +1580,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/skfolio/skfolio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/skfolio/skfolio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/skfolio/skfolio?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
 
 **Practical banking use:** Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1353,9 +1595,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ranaroussi/quantstats?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/quantstats?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/quantstats?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
 
 **Practical banking use:** Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1364,9 +1610,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/lballabio/QuantLib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/lballabio/QuantLib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/lballabio/QuantLib?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
 
 **Practical banking use:** Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1375,9 +1625,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/JerBouma/FinanceToolkit?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/JerBouma/FinanceToolkit?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/JerBouma/FinanceToolkit?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
 
 **Practical banking use:** Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1386,9 +1640,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
 
 **Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1397,9 +1655,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 
 **Practical banking use:** Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1408,9 +1670,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/QuantConnect/Lean?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/QuantConnect/Lean?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/QuantConnect/Lean?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
 **Practical banking use:** Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1419,9 +1685,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/mementum/backtrader"><img src="https://opengraph.githubassets.com/1/mementum/backtrader" alt="GitHub repository preview for Backtrader" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mementum/backtrader?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mementum/backtrader?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mementum/backtrader?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mementum/backtrader](https://github.com/mementum/backtrader)
 
 **Practical banking use:** Use it to test investment rules and compare performance metrics before considering any real-money deployment.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1430,9 +1700,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/nautechsystems/nautilus_trader"><img src="https://opengraph.githubassets.com/1/nautechsystems/nautilus_trader" alt="GitHub repository preview for NautilusTrader" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/nautechsystems/nautilus_trader?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/nautechsystems/nautilus_trader?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
 
 **Practical banking use:** Use it to study order management, execution simulation and consistent strategy logic across backtesting and live environments.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1441,9 +1715,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/jesse-ai/jesse"><img src="https://opengraph.githubassets.com/1/jesse-ai/jesse" alt="GitHub repository preview for Jesse" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/jesse-ai/jesse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/jesse-ai/jesse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/jesse-ai/jesse?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [jesse-ai/jesse](https://github.com/jesse-ai/jesse)
 
 **Practical banking use:** Use it to inspect strategy design, indicators and risk controls in a repeatable research environment.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1452,11 +1730,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for VectorBT (quant research cross-reference)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 
 **Practical banking use:** Use this reference when studying quantitative research methods alongside market microstructure and strategy evaluation.
 
-**Editorial status:** cross-reference
+**Editorial status:** Cross-reference to a canonical entry
 
 </details>
 
@@ -1464,6 +1744,8 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 <summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
 
 <p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/WallStreetPete/awesome-open-source-trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/WallStreetPete/awesome-open-source-trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/WallStreetPete/awesome-open-source-trading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
 
@@ -1477,6 +1759,8 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 <summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
 
 <p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/LLMQuant/awesome-trading-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LLMQuant/awesome-trading-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LLMQuant/awesome-trading-agents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
 
@@ -1542,9 +1826,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/juspay/hyperswitch?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/juspay/hyperswitch?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Practical banking use:** Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1553,9 +1841,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/ach"><img src="https://opengraph.githubassets.com/1/moov-io/ach" alt="GitHub repository preview for Moov ACH" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/ach?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/ach?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/ach?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/ach](https://github.com/moov-io/ach)
 
 **Practical banking use:** Use it to study batch payments, payroll files, direct debit and payment-file validation. ACH is a US rail, not an Iranian payment format.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1564,9 +1856,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/iso8583?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/iso8583?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/iso8583?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
 
 **Practical banking use:** Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1575,9 +1871,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/fedwire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/fedwire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/fedwire20022?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
 
 **Practical banking use:** Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1586,9 +1886,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/achgateway"><img src="https://opengraph.githubassets.com/1/moov-io/achgateway" alt="GitHub repository preview for Moov ACH Gateway" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/achgateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/achgateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/achgateway?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/achgateway](https://github.com/moov-io/achgateway)
 
 **Practical banking use:** Use it to study the operational workflow for submitting, receiving and monitoring batch payment files.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1597,9 +1901,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/watchman?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/watchman?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/watchman?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
 
 **Practical banking use:** Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1608,9 +1916,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/imagecashletter"><img src="https://opengraph.githubassets.com/1/moov-io/imagecashletter" alt="GitHub repository preview for Moov Image Cash Letter" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/imagecashletter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/imagecashletter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/imagecashletter?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/imagecashletter](https://github.com/moov-io/imagecashletter)
 
 **Practical banking use:** Use it to understand electronic check presentment and the data exchanged during cheque clearing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1619,9 +1931,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/stripe/stripe-cli?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/stripe/stripe-cli?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/stripe/stripe-cli?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
 
 **Practical banking use:** Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1630,9 +1946,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mojaloop/mojaloop?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mojaloop/mojaloop?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
 
 **Practical banking use:** Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1641,11 +1961,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mit-dci/opencbdc-tx?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mit-dci/opencbdc-tx?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mit-dci/opencbdc-tx?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
 
 **Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
 
-**Editorial status:** research
+**Editorial status:** Research project; not a production banking system
 
 </details>
 
@@ -1654,9 +1976,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
 
 **Practical banking use:** Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1665,11 +1991,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric (payments cross-reference)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
 
 **Practical banking use:** Use this reference when studying shared settlement records and multi-bank workflow interoperability.
 
-**Editorial status:** cross-reference
+**Editorial status:** Cross-reference to a canonical entry
 
 </details>
 
@@ -1678,9 +2006,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/kafka?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/kafka?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/kafka?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/kafka](https://github.com/apache/kafka)
 
 **Practical banking use:** Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1689,11 +2021,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/wire"><img src="https://opengraph.githubassets.com/1/moov-io/wire" alt="GitHub repository preview for Moov Wire" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/wire?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/wire](https://github.com/moov-io/wire)
 
 **Practical banking use:** Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.
 
-**Editorial status:** legacy
+**Editorial status:** Legacy reference; verify before adoption
 
 </details>
 
@@ -1702,11 +2036,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/wire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire20022?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
 
 **Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
 
-**Editorial status:** deprecated
+**Editorial status:** Deprecated by upstream maintainer
 
 </details>
 
@@ -1757,9 +2093,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
 
 **Practical banking use:** Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1768,9 +2108,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mojaloop/mojaloop?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mojaloop/mojaloop?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
 
 **Practical banking use:** Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1779,9 +2123,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/actualbudget/actual?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/actualbudget/actual?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/actualbudget/actual?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
 
 **Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1790,9 +2138,13 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 <p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/firefly-iii/firefly-iii?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
 
 **Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1886,9 +2238,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/juspay/hyperswitch?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/juspay/hyperswitch?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Practical banking use:** Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1897,9 +2253,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/stripe/stripe-cli?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/stripe/stripe-cli?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/stripe/stripe-cli?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
 
 **Practical banking use:** Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1908,9 +2268,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ballerine-io/ballerine?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ballerine-io/ballerine?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ballerine-io/ballerine?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
 
 **Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1919,18 +2283,20 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/getlago/lago?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/getlago/lago?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/getlago/lago?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [getlago/lago](https://github.com/getlago/lago)
 
 **Practical banking use:** Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
 <details>
 <summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
 
-<p><a href="https://github.com/topic:fintech"><img src="https://opengraph.githubassets.com/1/topic:fintech" alt="GitHub repository preview for FinTech GitHub Topic" width="640" /></a></p>
-
-**Repository:** [topic:fintech](https://github.com/topic:fintech)
+**Repository:** [topics/fintech](https://github.com/topics/fintech)
 
 **Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
 
@@ -1982,9 +2348,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
 
 **Practical banking use:** Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1993,9 +2363,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/adorsys/open-banking-gateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/open-banking-gateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/open-banking-gateway?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
 
 **Practical banking use:** Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2003,6 +2377,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
 
 <p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/adorsys/ledgers?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/ledgers?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/ledgers?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
 
@@ -2017,18 +2393,20 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ballerine-io/ballerine?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ballerine-io/ballerine?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ballerine-io/ballerine?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
 
 **Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
 <details>
 <summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
 
-<p><a href="https://github.com/topic:open-banking"><img src="https://opengraph.githubassets.com/1/topic:open-banking" alt="GitHub repository preview for Open Banking GitHub Topic" width="640" /></a></p>
-
-**Repository:** [topic:open-banking](https://github.com/topic:open-banking)
+**Repository:** [topics/open-banking](https://github.com/topics/open-banking)
 
 **Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
 
@@ -2091,6 +2469,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/adorsys/ledgers?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/ledgers?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/ledgers?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
 
 **Practical banking use:** Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.
@@ -2104,9 +2484,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
 **Practical banking use:** Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2115,9 +2499,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/openMF/mifos-x?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/mifos-x?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/mifos-x?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
 
 **Practical banking use:** Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2126,9 +2514,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract-backoffice-ui"><img src="https://opengraph.githubassets.com/1/apache/fineract-backoffice-ui" alt="GitHub repository preview for Apache Fineract Backoffice UI" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract-backoffice-ui?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract-backoffice-ui?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract-backoffice-ui?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui)
 
 **Practical banking use:** Use it to inspect how operational staff can manage customers and core workflows through a user interface.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2137,9 +2529,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/LerianStudio/midaz?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LerianStudio/midaz?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LerianStudio/midaz?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
 
 **Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2148,9 +2544,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/tigerbeetle/tigerbeetle?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/tigerbeetle/tigerbeetle?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
 
 **Practical banking use:** Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2158,6 +2558,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#046 · FinAegis Core Banking Prototype</strong> — A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.</summary>
 
 <p><a href="https://github.com/FinAegis/core-banking-prototype-laravel"><img src="https://opengraph.githubassets.com/1/FinAegis/core-banking-prototype-laravel" alt="GitHub repository preview for FinAegis Core Banking Prototype" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/FinAegis/core-banking-prototype-laravel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/FinAegis/core-banking-prototype-laravel?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [FinAegis/core-banking-prototype-laravel](https://github.com/FinAegis/core-banking-prototype-laravel)
 
@@ -2172,9 +2574,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/camel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/camel?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/camel](https://github.com/apache/camel)
 
 **Practical banking use:** Use it to model data and process integration between core banking, payments, CRM and reporting services.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2242,9 +2648,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/TauricResearch/TradingAgents?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 **Practical banking use:** Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2253,9 +2663,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/virattt/ai-hedge-fund?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/ai-hedge-fund?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/ai-hedge-fund?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
 
 **Practical banking use:** Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2264,9 +2678,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/HKUDS/Vibe-Trading"><img src="https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading" alt="GitHub repository preview for Vibe-Trading" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/HKUDS/Vibe-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/HKUDS/Vibe-Trading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 **Practical banking use:** Use it to prototype an analyst interface that turns a research question into a testable trading hypothesis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2275,9 +2693,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/virattt/dexter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/dexter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/dexter?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [virattt/dexter](https://github.com/virattt/dexter)
 
 **Practical banking use:** Use it to assemble a first-pass company research brief before a corporate credit or investment review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2286,9 +2708,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRobot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRobot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRobot?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
 
 **Practical banking use:** Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2297,9 +2723,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Fincept-Corporation/FinceptTerminal?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Fincept-Corporation/FinceptTerminal?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
 
 **Practical banking use:** Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2308,9 +2738,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinGPT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinGPT?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
 
 **Practical banking use:** Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2319,9 +2753,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
 
 **Practical banking use:** Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2330,9 +2768,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Trading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
 
 **Practical banking use:** Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2341,9 +2783,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Meta?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
 
 **Practical banking use:** Use it to test how market regimes and environment design affect the robustness of trading agents.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2351,6 +2797,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinNLP?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinNLP?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinNLP?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
 
@@ -2365,9 +2813,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ProsusAI/finBERT"><img src="https://opengraph.githubassets.com/1/ProsusAI/finBERT" alt="GitHub repository preview for FinBERT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ProsusAI/finBERT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ProsusAI/finBERT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ProsusAI/finBERT?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT)
 
 **Practical banking use:** Use it to classify earnings-call statements and financial headlines as positive, negative or neutral, then validate against human labels.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2376,9 +2828,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/ElegantRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/ElegantRL" alt="GitHub repository preview for ElegantRL" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/ElegantRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/ElegantRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/ElegantRL?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL)
 
 **Practical banking use:** Use it to understand and benchmark RL algorithms before applying them to portfolio allocation or execution research.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2387,9 +2843,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Open-Finance-Lab/AgenticTrading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Open-Finance-Lab/AgenticTrading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Open-Finance-Lab/AgenticTrading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
 
 **Practical banking use:** Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2398,9 +2858,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/opensanctions/opensanctions?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/opensanctions?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/opensanctions?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
 
 **Practical banking use:** Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2409,9 +2873,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/microsoft/presidio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/presidio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/presidio?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
 
 **Practical banking use:** Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2420,9 +2888,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/yzhao062/pyod?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/yzhao062/pyod?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/yzhao062/pyod?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
 
 **Practical banking use:** Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2431,9 +2903,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dmlc/xgboost?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dmlc/xgboost?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
 **Practical banking use:** Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2442,9 +2918,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/microsoft/LightGBM?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/LightGBM?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/LightGBM?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
 
 **Practical banking use:** Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2453,9 +2933,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/shap/shap"><img src="https://opengraph.githubassets.com/1/shap/shap" alt="GitHub repository preview for SHAP" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/shap/shap?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/shap/shap?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/shap/shap?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [shap/shap](https://github.com/shap/shap)
 
 **Practical banking use:** Use it to explain which variables drive a credit-risk model score and support model-risk review. Explanations do not establish causal relationships.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2464,9 +2948,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/online-ml/river?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/online-ml/river?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/online-ml/river?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [online-ml/river](https://github.com/online-ml/river)
 
 **Practical banking use:** Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2475,9 +2963,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/cleanlab/cleanlab?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/cleanlab/cleanlab?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/cleanlab/cleanlab?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
 
 **Practical banking use:** Use it to audit historical loan-performance labels before training a default prediction model.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2486,9 +2978,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mlflow/mlflow?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mlflow/mlflow?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mlflow/mlflow?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
 **Practical banking use:** Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2497,9 +2993,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/langfuse/langfuse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/langfuse/langfuse?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 **Practical banking use:** Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2508,9 +3008,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
 
 **Practical banking use:** Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2518,6 +3022,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
 
 <p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/LLMQuant/awesome-trading-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LLMQuant/awesome-trading-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LLMQuant/awesome-trading-agents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
 
@@ -2532,6 +3038,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/aowang-ai/awesome-finance-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aowang-ai/awesome-finance-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aowang-ai/awesome-finance-agents?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
 
 **Practical banking use:** Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.
@@ -2544,6 +3052,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
 
 <p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/simonpierreboucher02/awesome-llm-finance?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
 
@@ -2618,9 +3128,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
 
 **Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2629,9 +3143,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinGPT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinGPT?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
 
 **Practical banking use:** Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2640,9 +3158,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Meta?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
 
 **Practical banking use:** Use it to test how market regimes and environment design affect the robustness of trading agents.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2650,6 +3172,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinNLP?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinNLP?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinNLP?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
 
@@ -2664,9 +3188,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ProsusAI/finBERT"><img src="https://opengraph.githubassets.com/1/ProsusAI/finBERT" alt="GitHub repository preview for FinBERT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ProsusAI/finBERT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ProsusAI/finBERT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ProsusAI/finBERT?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT)
 
 **Practical banking use:** Use it to classify earnings-call statements and financial headlines as positive, negative or neutral, then validate against human labels.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2675,9 +3203,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/microsoft/presidio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/presidio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/presidio?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
 
 **Practical banking use:** Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2686,9 +3218,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/yzhao062/pyod?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/yzhao062/pyod?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/yzhao062/pyod?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
 
 **Practical banking use:** Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2697,9 +3233,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dmlc/xgboost?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dmlc/xgboost?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
 **Practical banking use:** Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2708,9 +3248,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/microsoft/LightGBM?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/LightGBM?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/LightGBM?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
 
 **Practical banking use:** Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2719,9 +3263,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/online-ml/river?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/online-ml/river?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/online-ml/river?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [online-ml/river](https://github.com/online-ml/river)
 
 **Practical banking use:** Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2730,9 +3278,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/cleanlab/cleanlab?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/cleanlab/cleanlab?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/cleanlab/cleanlab?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
 
 **Practical banking use:** Use it to audit historical loan-performance labels before training a default prediction model.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2741,9 +3293,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 
 **Practical banking use:** Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2752,9 +3308,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/mementum/backtrader"><img src="https://opengraph.githubassets.com/1/mementum/backtrader" alt="GitHub repository preview for Backtrader" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mementum/backtrader?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mementum/backtrader?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mementum/backtrader?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mementum/backtrader](https://github.com/mementum/backtrader)
 
 **Practical banking use:** Use it to test investment rules and compare performance metrics before considering any real-money deployment.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2763,9 +3323,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_petals?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_petals?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_petals?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
 
 **Practical banking use:** Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2776,7 +3340,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.
 
-**Editorial status:** unverified
+**Editorial status:** Repository URL not verified; discovery link only
 
 </details>
 
@@ -2785,9 +3349,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/kafka?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/kafka?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/kafka?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/kafka](https://github.com/apache/kafka)
 
 **Practical banking use:** Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2863,11 +3431,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mit-dci/opencbdc-tx?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mit-dci/opencbdc-tx?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mit-dci/opencbdc-tx?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
 
 **Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
 
-**Editorial status:** research
+**Editorial status:** Research project; not a production banking system
 
 </details>
 
@@ -2876,9 +3446,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger/besu"><img src="https://opengraph.githubassets.com/1/hyperledger/besu" alt="GitHub repository preview for Hyperledger Besu" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/besu?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/besu?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/besu?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/besu](https://github.com/hyperledger/besu)
 
 **Practical banking use:** Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2887,9 +3461,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
 
 **Practical banking use:** Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2898,9 +3476,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ethereum/go-ethereum"><img src="https://opengraph.githubassets.com/1/ethereum/go-ethereum" alt="GitHub repository preview for Go Ethereum (Geth)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ethereum/go-ethereum?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ethereum/go-ethereum?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ethereum/go-ethereum?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 
 **Practical banking use:** Use it to understand node operation, transaction validation and smart-contract execution in an Ethereum-compatible test network.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2909,9 +3491,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ethereum/solidity"><img src="https://opengraph.githubassets.com/1/ethereum/solidity" alt="GitHub repository preview for Solidity" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ethereum/solidity?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ethereum/solidity?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ethereum/solidity?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ethereum/solidity](https://github.com/ethereum/solidity)
 
 **Practical banking use:** Use it to inspect how token transfers, access controls and settlement conditions are expressed in programmable financial instruments.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2920,9 +3506,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/bitcoin/bitcoin"><img src="https://opengraph.githubassets.com/1/bitcoin/bitcoin" alt="GitHub repository preview for Bitcoin Core" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/bitcoin/bitcoin?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/bitcoin/bitcoin?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/bitcoin/bitcoin?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
 
 **Practical banking use:** Use it to compare a decentralised cryptoasset network with bank deposits and central-bank money.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2931,9 +3521,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger-cacti/cacti"><img src="https://opengraph.githubassets.com/1/hyperledger-cacti/cacti" alt="GitHub repository preview for Hyperledger Cacti" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger-cacti/cacti?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger-cacti/cacti?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger-cacti/cacti?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti)
 
 **Practical banking use:** Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2942,9 +3536,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/smartcontractkit/chainlink"><img src="https://opengraph.githubassets.com/1/smartcontractkit/chainlink" alt="GitHub repository preview for Chainlink" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/smartcontractkit/chainlink?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/smartcontractkit/chainlink?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/smartcontractkit/chainlink?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [smartcontractkit/chainlink](https://github.com/smartcontractkit/chainlink)
 
 **Practical banking use:** Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2953,9 +3551,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ERC-3643/ERC-3643"><img src="https://opengraph.githubassets.com/1/ERC-3643/ERC-3643" alt="GitHub repository preview for ERC-3643" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ERC-3643/ERC-3643?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ERC-3643/ERC-3643?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ERC-3643/ERC-3643?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ERC-3643/ERC-3643](https://github.com/ERC-3643/ERC-3643)
 
 **Practical banking use:** Use it to model a security token that can move only between verified and eligible investors under defined transfer rules.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2964,9 +3566,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ERC-3643/ONCHAINID"><img src="https://opengraph.githubassets.com/1/ERC-3643/ONCHAINID" alt="GitHub repository preview for ONCHAINID" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ERC-3643/ONCHAINID?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ERC-3643/ONCHAINID?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ERC-3643/ONCHAINID?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ERC-3643/ONCHAINID](https://github.com/ERC-3643/ONCHAINID)
 
 **Practical banking use:** Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2975,11 +3581,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/TokenySolutions/T-REX"><img src="https://opengraph.githubassets.com/1/TokenySolutions/T-REX" alt="GitHub repository preview for T-REX by Tokeny" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/TokenySolutions/T-REX?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/TokenySolutions/T-REX?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/TokenySolutions/T-REX?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [TokenySolutions/T-REX](https://github.com/TokenySolutions/T-REX)
 
 **Practical banking use:** Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.
 
-**Editorial status:** legacy
+**Editorial status:** Legacy reference; verify before adoption
 
 </details>
 
@@ -2988,9 +3596,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenZeppelin/openzeppelin-contracts"><img src="https://opengraph.githubassets.com/1/OpenZeppelin/openzeppelin-contracts" alt="GitHub repository preview for OpenZeppelin Contracts" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenZeppelin/openzeppelin-contracts?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
 
 **Practical banking use:** Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2999,9 +3611,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/aave/aave-v3-origin"><img src="https://opengraph.githubassets.com/1/aave/aave-v3-origin" alt="GitHub repository preview for Aave V3 / V3 Origin" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/aave/aave-v3-origin?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aave/aave-v3-origin?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aave/aave-v3-origin?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [aave/aave-v3-origin](https://github.com/aave/aave-v3-origin)
 
 **Practical banking use:** Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3010,9 +3626,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/Uniswap/v4-core"><img src="https://opengraph.githubassets.com/1/Uniswap/v4-core" alt="GitHub repository preview for Uniswap V4 Core" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Uniswap/v4-core?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Uniswap/v4-core?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Uniswap/v4-core?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Uniswap/v4-core](https://github.com/Uniswap/v4-core)
 
 **Practical banking use:** Use it to study liquidity pools, pricing, market-making mechanics and the design of programmable trading venues.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3020,6 +3640,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
 
 <p><a href="https://github.com/compound-finance/compound-protocol"><img src="https://opengraph.githubassets.com/1/compound-finance/compound-protocol" alt="GitHub repository preview for Compound Protocol" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/compound-finance/compound-protocol?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/compound-finance/compound-protocol?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/compound-finance/compound-protocol?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [compound-finance/compound-protocol](https://github.com/compound-finance/compound-protocol)
 
@@ -3082,9 +3704,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/opensanctions/opensanctions?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/opensanctions?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/opensanctions?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
 
 **Practical banking use:** Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3093,9 +3719,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/watchman?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/watchman?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/watchman?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
 
 **Practical banking use:** Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3104,9 +3734,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ballerine-io/ballerine?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ballerine-io/ballerine?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ballerine-io/ballerine?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
 
 **Practical banking use:** Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3115,9 +3749,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ERC-3643/ONCHAINID"><img src="https://opengraph.githubassets.com/1/ERC-3643/ONCHAINID" alt="GitHub repository preview for ONCHAINID" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ERC-3643/ONCHAINID?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ERC-3643/ONCHAINID?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ERC-3643/ONCHAINID?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ERC-3643/ONCHAINID](https://github.com/ERC-3643/ONCHAINID)
 
 **Practical banking use:** Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3169,9 +3807,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/microsoft/presidio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/presidio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/presidio?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
 
 **Practical banking use:** Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3180,9 +3822,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/langfuse/langfuse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/langfuse/langfuse?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 **Practical banking use:** Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3191,9 +3837,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/adorsys/open-banking-gateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/open-banking-gateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/open-banking-gateway?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
 
 **Practical banking use:** Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3202,9 +3852,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenZeppelin/openzeppelin-contracts"><img src="https://opengraph.githubassets.com/1/OpenZeppelin/openzeppelin-contracts" alt="GitHub repository preview for OpenZeppelin Contracts" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenZeppelin/openzeppelin-contracts?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
 
 **Practical banking use:** Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3213,9 +3867,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/keycloak/keycloak?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/keycloak/keycloak?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 **Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3295,9 +3953,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_python?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_python?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_python?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
 
 **Practical banking use:** Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3306,9 +3968,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_petals?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_petals?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_petals?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
 
 **Practical banking use:** Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3317,11 +3983,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/RMI-PACTA/PACTA_analysis?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/RMI-PACTA/PACTA_analysis?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/RMI-PACTA/PACTA_analysis?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
 
 **Practical banking use:** Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.
 
-**Editorial status:** archived
+**Editorial status:** Archived
 
 </details>
 
@@ -3332,7 +4000,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.
 
-**Editorial status:** unverified
+**Editorial status:** Repository URL not verified; discovery link only
 
 </details>
 
@@ -3379,9 +4047,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mojaloop/mojaloop?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mojaloop/mojaloop?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
 
 **Practical banking use:** Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3390,9 +4062,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
 **Practical banking use:** Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3401,9 +4077,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/openMF/mifos-x?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/mifos-x?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/mifos-x?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
 
 **Practical banking use:** Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3461,9 +4141,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/virattt/dexter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/dexter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/dexter?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [virattt/dexter](https://github.com/virattt/dexter)
 
 **Practical banking use:** Use it to assemble a first-pass company research brief before a corporate credit or investment review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3472,9 +4156,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRobot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRobot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRobot?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
 
 **Practical banking use:** Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3483,9 +4171,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinGPT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinGPT?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
 
 **Practical banking use:** Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3493,6 +4185,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
 
 <p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinNLP?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinNLP?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinNLP?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
 
@@ -3507,9 +4201,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Open-Finance-Lab/AgenticTrading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Open-Finance-Lab/AgenticTrading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Open-Finance-Lab/AgenticTrading?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
 
 **Practical banking use:** Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3518,9 +4216,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
 
 **Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3529,11 +4231,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for VectorBT (quant research cross-reference)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 
 **Practical banking use:** Use this reference when studying quantitative research methods alongside market microstructure and strategy evaluation.
 
-**Editorial status:** cross-reference
+**Editorial status:** Cross-reference to a canonical entry
 
 </details>
 
@@ -3542,9 +4246,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_python?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_python?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_python?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
 
 **Practical banking use:** Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3553,11 +4261,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/RMI-PACTA/PACTA_analysis?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/RMI-PACTA/PACTA_analysis?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/RMI-PACTA/PACTA_analysis?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
 
 **Practical banking use:** Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.
 
-**Editorial status:** archived
+**Editorial status:** Archived
 
 </details>
 
@@ -3566,9 +4276,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
 
 **Practical banking use:** Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3576,6 +4290,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
 
 <p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/WallStreetPete/awesome-open-source-trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/WallStreetPete/awesome-open-source-trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/WallStreetPete/awesome-open-source-trading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
 
@@ -3589,6 +4305,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
 
 <p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/simonpierreboucher02/awesome-llm-finance?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
 
@@ -3650,9 +4368,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/mlflow/mlflow?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mlflow/mlflow?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mlflow/mlflow?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
 **Practical banking use:** Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3661,9 +4383,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/langfuse/langfuse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/langfuse/langfuse?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
 **Practical banking use:** Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3672,9 +4398,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/juspay/hyperswitch?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/juspay/hyperswitch?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Practical banking use:** Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3683,9 +4413,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/ach"><img src="https://opengraph.githubassets.com/1/moov-io/ach" alt="GitHub repository preview for Moov ACH" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/ach?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/ach?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/ach?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/ach](https://github.com/moov-io/ach)
 
 **Practical banking use:** Use it to study batch payments, payroll files, direct debit and payment-file validation. ACH is a US rail, not an Iranian payment format.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3694,9 +4428,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/iso8583?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/iso8583?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/iso8583?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
 
 **Practical banking use:** Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3705,9 +4443,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/fedwire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/fedwire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/fedwire20022?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
 
 **Practical banking use:** Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3716,9 +4458,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/achgateway"><img src="https://opengraph.githubassets.com/1/moov-io/achgateway" alt="GitHub repository preview for Moov ACH Gateway" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/achgateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/achgateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/achgateway?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/achgateway](https://github.com/moov-io/achgateway)
 
 **Practical banking use:** Use it to study the operational workflow for submitting, receiving and monitoring batch payment files.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3727,9 +4473,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/watchman?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/watchman?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/watchman?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
 
 **Practical banking use:** Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3738,9 +4488,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/imagecashletter"><img src="https://opengraph.githubassets.com/1/moov-io/imagecashletter" alt="GitHub repository preview for Moov Image Cash Letter" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/imagecashletter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/imagecashletter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/imagecashletter?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/imagecashletter](https://github.com/moov-io/imagecashletter)
 
 **Practical banking use:** Use it to understand electronic check presentment and the data exchanged during cheque clearing.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3748,6 +4502,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
 
 <p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/adorsys/ledgers?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/ledgers?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/ledgers?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
 
@@ -3762,9 +4518,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
 **Practical banking use:** Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3773,9 +4533,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/openMF/mifos-x?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/mifos-x?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/mifos-x?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
 
 **Practical banking use:** Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3784,9 +4548,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract-backoffice-ui"><img src="https://opengraph.githubassets.com/1/apache/fineract-backoffice-ui" alt="GitHub repository preview for Apache Fineract Backoffice UI" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract-backoffice-ui?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract-backoffice-ui?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract-backoffice-ui?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui)
 
 **Practical banking use:** Use it to inspect how operational staff can manage customers and core workflows through a user interface.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3795,9 +4563,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/frappe/erpnext"><img src="https://opengraph.githubassets.com/1/frappe/erpnext" alt="GitHub repository preview for ERPNext" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/frappe/erpnext?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/frappe/erpnext?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/frappe/erpnext?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [frappe/erpnext](https://github.com/frappe/erpnext)
 
 **Practical banking use:** Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3806,9 +4578,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/odoo/odoo"><img src="https://opengraph.githubassets.com/1/odoo/odoo" alt="GitHub repository preview for Odoo" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/odoo/odoo?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/odoo/odoo?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [odoo/odoo](https://github.com/odoo/odoo)
 
 **Practical banking use:** Use it to understand the financial operations and transaction records of a corporate banking client.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3817,9 +4593,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/LerianStudio/midaz?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LerianStudio/midaz?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LerianStudio/midaz?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
 
 **Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3828,9 +4608,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/tigerbeetle/tigerbeetle?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/tigerbeetle/tigerbeetle?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
 
 **Practical banking use:** Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3838,6 +4622,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#046 · FinAegis Core Banking Prototype</strong> — A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.</summary>
 
 <p><a href="https://github.com/FinAegis/core-banking-prototype-laravel"><img src="https://opengraph.githubassets.com/1/FinAegis/core-banking-prototype-laravel" alt="GitHub repository preview for FinAegis Core Banking Prototype" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/FinAegis/core-banking-prototype-laravel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/FinAegis/core-banking-prototype-laravel?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [FinAegis/core-banking-prototype-laravel](https://github.com/FinAegis/core-banking-prototype-laravel)
 
@@ -3852,9 +4638,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger/besu"><img src="https://opengraph.githubassets.com/1/hyperledger/besu" alt="GitHub repository preview for Hyperledger Besu" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/besu?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/besu?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/besu?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/besu](https://github.com/hyperledger/besu)
 
 **Practical banking use:** Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3863,9 +4653,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
 
 **Practical banking use:** Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3874,9 +4668,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger-cacti/cacti"><img src="https://opengraph.githubassets.com/1/hyperledger-cacti/cacti" alt="GitHub repository preview for Hyperledger Cacti" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger-cacti/cacti?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger-cacti/cacti?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger-cacti/cacti?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti)
 
 **Practical banking use:** Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3885,9 +4683,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hummingbot/hummingbot"><img src="https://opengraph.githubassets.com/1/hummingbot/hummingbot" alt="GitHub repository preview for Hummingbot" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hummingbot/hummingbot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hummingbot/hummingbot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hummingbot/hummingbot?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot)
 
 **Practical banking use:** Use it to understand bid-ask spreads, inventory risk and liquidity provision in digital-asset markets.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3896,9 +4698,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/freqtrade/freqtrade"><img src="https://opengraph.githubassets.com/1/freqtrade/freqtrade" alt="GitHub repository preview for Freqtrade" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/freqtrade/freqtrade?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/freqtrade/freqtrade?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/freqtrade/freqtrade?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
 
 **Practical banking use:** Use it to study systematic strategy testing and risk controls in a simulated environment, not as evidence of future returns.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3907,9 +4713,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/lballabio/QuantLib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/lballabio/QuantLib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/lballabio/QuantLib?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
 
 **Practical banking use:** Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3918,9 +4728,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/beancount/beancount"><img src="https://opengraph.githubassets.com/1/beancount/beancount" alt="GitHub repository preview for Beancount" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/beancount/beancount?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/beancount/beancount?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/beancount/beancount?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [beancount/beancount](https://github.com/beancount/beancount)
 
 **Practical banking use:** Use it to practise debit-credit logic, journal entries and ledger reconciliation with transparent, auditable records.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3929,9 +4743,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/beancount/fava"><img src="https://opengraph.githubassets.com/1/beancount/fava" alt="GitHub repository preview for Fava" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/beancount/fava?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/beancount/fava?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/beancount/fava?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [beancount/fava](https://github.com/beancount/fava)
 
 **Practical banking use:** Use it to inspect ledger balances, cash flows and spending reports through a browser-based interface.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3940,9 +4758,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/actualbudget/actual?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/actualbudget/actual?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/actualbudget/actual?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
 
 **Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3951,9 +4773,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/firefly-iii/firefly-iii?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
 
 **Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3962,9 +4788,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/getlago/lago?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/getlago/lago?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/getlago/lago?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [getlago/lago](https://github.com/getlago/lago)
 
 **Practical banking use:** Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3973,9 +4803,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/QuantConnect/Lean?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/QuantConnect/Lean?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/QuantConnect/Lean?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
 **Practical banking use:** Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3984,9 +4818,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/nautechsystems/nautilus_trader"><img src="https://opengraph.githubassets.com/1/nautechsystems/nautilus_trader" alt="GitHub repository preview for NautilusTrader" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/nautechsystems/nautilus_trader?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/nautechsystems/nautilus_trader?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
 
 **Practical banking use:** Use it to study order management, execution simulation and consistent strategy logic across backtesting and live environments.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -3995,9 +4833,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/jesse-ai/jesse"><img src="https://opengraph.githubassets.com/1/jesse-ai/jesse" alt="GitHub repository preview for Jesse" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/jesse-ai/jesse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/jesse-ai/jesse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/jesse-ai/jesse?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [jesse-ai/jesse](https://github.com/jesse-ai/jesse)
 
 **Practical banking use:** Use it to inspect strategy design, indicators and risk controls in a repeatable research environment.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4006,11 +4848,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric (payments cross-reference)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
 
 **Practical banking use:** Use this reference when studying shared settlement records and multi-bank workflow interoperability.
 
-**Editorial status:** cross-reference
+**Editorial status:** Cross-reference to a canonical entry
 
 </details>
 
@@ -4019,9 +4863,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/kafka?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/kafka?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/kafka?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/kafka](https://github.com/apache/kafka)
 
 **Practical banking use:** Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4030,9 +4878,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/keycloak/keycloak?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/keycloak/keycloak?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 **Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4041,9 +4893,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/camel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/camel?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/camel](https://github.com/apache/camel)
 
 **Practical banking use:** Use it to model data and process integration between core banking, payments, CRM and reporting services.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4052,11 +4908,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/wire"><img src="https://opengraph.githubassets.com/1/moov-io/wire" alt="GitHub repository preview for Moov Wire" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/wire?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/wire](https://github.com/moov-io/wire)
 
 **Practical banking use:** Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.
 
-**Editorial status:** legacy
+**Editorial status:** Legacy reference; verify before adoption
 
 </details>
 
@@ -4065,11 +4923,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/wire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire20022?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
 
 **Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
 
-**Editorial status:** deprecated
+**Editorial status:** Deprecated by upstream maintainer
 
 </details>
 
@@ -4078,11 +4938,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract (software-stack cross-reference)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
 **Practical banking use:** Use this reference when mapping core-banking APIs and integration patterns in the wider banking software stack.
 
-**Editorial status:** cross-reference
+**Editorial status:** Cross-reference to a canonical entry
 
 </details>
 
@@ -4090,6 +4952,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
 
 <p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/aowang-ai/awesome-finance-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aowang-ai/awesome-finance-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aowang-ai/awesome-finance-agents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
 
@@ -4148,9 +5012,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Fincept-Corporation/FinceptTerminal?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Fincept-Corporation/FinceptTerminal?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
 
 **Practical banking use:** Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4159,9 +5027,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
 
 **Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4170,9 +5042,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
 
 **Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4228,9 +5104,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
 
 **Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4239,9 +5119,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/iso8583?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/iso8583?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/iso8583?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
 
 **Practical banking use:** Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4250,9 +5134,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/fedwire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/fedwire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/fedwire20022?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
 
 **Practical banking use:** Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4261,9 +5149,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/stripe/stripe-cli?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/stripe/stripe-cli?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/stripe/stripe-cli?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
 
 **Practical banking use:** Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4272,9 +5164,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
 
 **Practical banking use:** Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4283,9 +5179,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/adorsys/open-banking-gateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/open-banking-gateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/open-banking-gateway?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
 
 **Practical banking use:** Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4294,9 +5194,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/LerianStudio/midaz"><img src="https://opengraph.githubassets.com/1/LerianStudio/midaz" alt="GitHub repository preview for Midaz" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/LerianStudio/midaz?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LerianStudio/midaz?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LerianStudio/midaz?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [LerianStudio/midaz](https://github.com/LerianStudio/midaz)
 
 **Practical banking use:** Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4305,9 +5209,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/tigerbeetle/tigerbeetle?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/tigerbeetle/tigerbeetle?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
 
 **Practical banking use:** Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4316,9 +5224,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ethereum/go-ethereum"><img src="https://opengraph.githubassets.com/1/ethereum/go-ethereum" alt="GitHub repository preview for Go Ethereum (Geth)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ethereum/go-ethereum?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ethereum/go-ethereum?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ethereum/go-ethereum?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 
 **Practical banking use:** Use it to understand node operation, transaction validation and smart-contract execution in an Ethereum-compatible test network.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4327,9 +5239,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ethereum/solidity"><img src="https://opengraph.githubassets.com/1/ethereum/solidity" alt="GitHub repository preview for Solidity" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ethereum/solidity?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ethereum/solidity?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ethereum/solidity?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ethereum/solidity](https://github.com/ethereum/solidity)
 
 **Practical banking use:** Use it to inspect how token transfers, access controls and settlement conditions are expressed in programmable financial instruments.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4338,9 +5254,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/hyperledger-cacti/cacti"><img src="https://opengraph.githubassets.com/1/hyperledger-cacti/cacti" alt="GitHub repository preview for Hyperledger Cacti" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/hyperledger-cacti/cacti?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger-cacti/cacti?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger-cacti/cacti?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [hyperledger-cacti/cacti](https://github.com/hyperledger-cacti/cacti)
 
 **Practical banking use:** Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4349,9 +5269,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/smartcontractkit/chainlink"><img src="https://opengraph.githubassets.com/1/smartcontractkit/chainlink" alt="GitHub repository preview for Chainlink" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/smartcontractkit/chainlink?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/smartcontractkit/chainlink?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/smartcontractkit/chainlink?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [smartcontractkit/chainlink](https://github.com/smartcontractkit/chainlink)
 
 **Practical banking use:** Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4360,9 +5284,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ERC-3643/ONCHAINID"><img src="https://opengraph.githubassets.com/1/ERC-3643/ONCHAINID" alt="GitHub repository preview for ONCHAINID" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ERC-3643/ONCHAINID?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ERC-3643/ONCHAINID?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ERC-3643/ONCHAINID?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ERC-3643/ONCHAINID](https://github.com/ERC-3643/ONCHAINID)
 
 **Practical banking use:** Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4371,9 +5299,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/OpenZeppelin/openzeppelin-contracts"><img src="https://opengraph.githubassets.com/1/OpenZeppelin/openzeppelin-contracts" alt="GitHub repository preview for OpenZeppelin Contracts" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenZeppelin/openzeppelin-contracts?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenZeppelin/openzeppelin-contracts?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [OpenZeppelin/openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts)
 
 **Practical banking use:** Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4382,9 +5314,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/ccxt/ccxt"><img src="https://opengraph.githubassets.com/1/ccxt/ccxt" alt="GitHub repository preview for CCXT" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/ccxt/ccxt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ccxt/ccxt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ccxt/ccxt?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [ccxt/ccxt](https://github.com/ccxt/ccxt)
 
 **Practical banking use:** Use it to build a market-data adapter for research across exchanges. Exchange access, jurisdiction and API permissions must be checked separately.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4393,9 +5329,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/QuantConnect/Lean?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/QuantConnect/Lean?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/QuantConnect/Lean?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
 **Practical banking use:** Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4404,9 +5344,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/keycloak/keycloak?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/keycloak/keycloak?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 **Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4415,9 +5359,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/camel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/camel?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/camel](https://github.com/apache/camel)
 
 **Practical banking use:** Use it to model data and process integration between core banking, payments, CRM and reporting services.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -4426,11 +5374,13 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/moov-io/wire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire20022?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
 
 **Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
 
-**Editorial status:** deprecated
+**Editorial status:** Deprecated by upstream maintainer
 
 </details>
 
@@ -4439,20 +5389,20 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 <p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract (software-stack cross-reference)" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
 **Practical banking use:** Use this reference when mapping core-banking APIs and integration patterns in the wider banking software stack.
 
-**Editorial status:** cross-reference
+**Editorial status:** Cross-reference to a canonical entry
 
 </details>
 
 <details>
 <summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
 
-<p><a href="https://github.com/topic:open-banking"><img src="https://opengraph.githubassets.com/1/topic:open-banking" alt="GitHub repository preview for Open Banking GitHub Topic" width="640" /></a></p>
-
-**Repository:** [topic:open-banking](https://github.com/topic:open-banking)
+**Repository:** [topics/open-banking](https://github.com/topics/open-banking)
 
 **Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
 
@@ -4463,9 +5413,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 <details>
 <summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
 
-<p><a href="https://github.com/topic:fintech"><img src="https://opengraph.githubassets.com/1/topic:fintech" alt="GitHub repository preview for FinTech GitHub Topic" width="640" /></a></p>
-
-**Repository:** [topic:fintech](https://github.com/topic:fintech)
+**Repository:** [topics/fintech](https://github.com/topics/fintech)
 
 **Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
 
@@ -5122,9 +6070,13 @@ A global banking directory should represent different financial systems, legal e
 
 <p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
 
 **Practical banking use:** Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.
+
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -5132,6 +6084,8 @@ A global banking directory should represent different financial systems, legal e
 <summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
 
 <p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/WallStreetPete/awesome-open-source-trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/WallStreetPete/awesome-open-source-trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/WallStreetPete/awesome-open-source-trading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
 
@@ -5146,6 +6100,8 @@ A global banking directory should represent different financial systems, legal e
 
 <p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/LLMQuant/awesome-trading-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LLMQuant/awesome-trading-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LLMQuant/awesome-trading-agents?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
 
 **Practical banking use:** Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.
@@ -5158,6 +6114,8 @@ A global banking directory should represent different financial systems, legal e
 <summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
 
 <p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/aowang-ai/awesome-finance-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aowang-ai/awesome-finance-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aowang-ai/awesome-finance-agents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
 
@@ -5172,6 +6130,8 @@ A global banking directory should represent different financial systems, legal e
 
 <p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
 
+<p><img src="https://img.shields.io/github/stars/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/simonpierreboucher02/awesome-llm-finance?style=flat-square" alt="Repository license" /></p>
+
 **Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
 
 **Practical banking use:** Use it as a literature and tooling discovery index for finance-specific language-model research.
@@ -5183,9 +6143,7 @@ A global banking directory should represent different financial systems, legal e
 <details>
 <summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
 
-<p><a href="https://github.com/topic:open-banking"><img src="https://opengraph.githubassets.com/1/topic:open-banking" alt="GitHub repository preview for Open Banking GitHub Topic" width="640" /></a></p>
-
-**Repository:** [topic:open-banking](https://github.com/topic:open-banking)
+**Repository:** [topics/open-banking](https://github.com/topics/open-banking)
 
 **Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
 
@@ -5196,9 +6154,7 @@ A global banking directory should represent different financial systems, legal e
 <details>
 <summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
 
-<p><a href="https://github.com/topic:fintech"><img src="https://opengraph.githubassets.com/1/topic:fintech" alt="GitHub repository preview for FinTech GitHub Topic" width="640" /></a></p>
-
-**Repository:** [topic:fintech](https://github.com/topic:fintech)
+**Repository:** [topics/fintech](https://github.com/topics/fintech)
 
 **Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
 
