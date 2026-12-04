@@ -175,11 +175,11 @@ const updated=rendered.join('\n').replace(
  '![The House of Morgan](https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217)'
 );
 await fs.writeFile(DOC,updated+'\n');
-const siteDocument=updated.replace(/## Featured shelf[\\s\\S]*?(?=## 01\\.)/,'');
-await fs.writeFile(SITE_DOC,siteDocument+'\\n');
-const coverRows=updated.split(/\\r?\\n/).filter(line=>line.startsWith('| <img src='));
-const coverTitles=new Set(coverRows.map(line=>{const m=line.match(/\\*\\*\\[(.*?)\\]\\(/);return m?m[1]:null;}).filter(Boolean));
-const unresolvedCount=(updated.match(/\\*\\*Cover not verified\\*\\*/g)||[]).length;
+const siteDocument=updated.replace(/## Featured shelf[\s\S]*?(?=## 01\.)/,'');
+await fs.writeFile(SITE_DOC,siteDocument+'\n');
+const coverRows=updated.split(/\r?\n/).filter(line=>line.startsWith('| <img src='));
+const coverTitles=new Set(coverRows.map(line=>{const m=line.match(/\*\*\[(.*?)\]\(/);return m?m[1]:null;}).filter(Boolean));
+const unresolvedCount=(updated.match(/\*\*Cover not verified\*\*/g)||[]).length;
 const audit=[
  '# Book cover verification audit','',
  'At the time of generation, '+coverTitles.size+' unique book titles have cover-image URLs across '+coverRows.length+' illustrated catalogue entries. '+unresolvedCount+' catalogue rows remain without a matched cover URL.',
@@ -192,7 +192,7 @@ const audit=[
  '| Unique titles with cover URLs | '+coverTitles.size+' |',
  '| Illustrated catalogue appearances | '+coverRows.length+' |',
  '| Unresolved cover rows | '+unresolvedCount+' |'
-].join('\\n')+'\\n';
+].join('\n')+'\n';
 await fs.writeFile('docs/BOOK_COVER_AUDIT.md',audit);
 const readme=await fs.readFile(README,'utf8');
 const start=readme.indexOf('## 28. Books, Biographies and Financial History'),end=readme.indexOf('\n## 29.',start);
