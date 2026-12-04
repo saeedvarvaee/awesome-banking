@@ -31,9 +31,9 @@ const renderSection = (category) => {
   const primary = projects.filter((project) => project.categories[0] === category[1]);
   const related = projects.filter((project) => project.categories.slice(1).includes(category[1]));
   if (!primary.length && !related.length) return '';
-  const primaryBlock = primary.length ? '### Open-source projects and practical tools\\n\\n' + primary.map(renderProject).join('\\n\\n') : '';
-  const relatedBlock = related.length ? (primaryBlock ? '\\n\\n' : '') + '### Related project cross-references\\n\\n' + related.map((project) => '- [#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '](#' + project.id + ')').join('\\n') : '';
-  return startMarker + '\\n\\n' + primaryBlock + relatedBlock + '\\n\\n' + endMarker + '\\n\\n';
+  const primaryBlock = primary.length ? '### Open-source projects and practical tools\n\n' + primary.map(renderProject).join('\n\n') : '';
+  const relatedBlock = related.length ? (primaryBlock ? '\n\n' : '') + '### Related project cross-references\n\n' + related.map((project) => '- [#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '](#' + project.id + ')').join('\n') : '';
+  return startMarker + '\n\n' + primaryBlock + relatedBlock + '\n\n' + endMarker + '\n\n';
 };
 const readmePath = new URL('../README.md', import.meta.url);
 let readme = await readFile(readmePath, 'utf8');
