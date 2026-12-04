@@ -6211,9 +6211,16 @@ The complete handbook includes research methods, empirical design, Iran-specific
 - [#015 · Agentic Trading Lab](#project-015)
 - [#071 · yfinance](#project-071)
 - [#082 · VectorBT (quant research cross-reference)](#project-082)
+- [#083 · CLIMADA](#project-083)
+- [#085 · PACTA Analysis](#project-085)
 - [#094 · Awesome AI4Finance](#project-094)
 - [#095 · Awesome Open Source Trading](#project-095)
 - [#098 · Awesome LLM Finance](#project-098)
+- [#133 · SBTi Finance Tool](#project-133)
+- [#135 · PyPSA](#project-135)
+- [#136 · pyam IAMC](#project-136)
+- [#138 · Open Climate Investing](#project-138)
+- [#139 · Awesome Sustainable Finance](#project-139)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
