@@ -8,13 +8,17 @@ const failures = [];
 if (projects.length !== 100) failures.push('Expected exactly 100 curated entries; found ' + projects.length + '.');
 const ids = projects.map((project) => project.id);
 if (new Set(ids).size !== ids.length) failures.push('Project IDs must be unique.');
+const numbers = projects.map((project) => project.number).sort((a, b) => a - b);
+if (numbers.some((number, index) => number !== index + 1)) failures.push('Project numbers must cover 1 through 100 exactly once.');
 const categoryIds = new Set(categories.map((category) => category[1]));
 for (const project of projects) {
-  if (!project.name || !project.summary || !project.useCase || !project.url) failures.push('Incomplete project record: ' + project.id);
+  if (!project.name || !project.summary || !project.useCase || !project.summaryFa || !project.useCaseFa || !project.url) failures.push('Incomplete bilingual project record: ' + project.id);
   if (!Array.isArray(project.categories) || !project.categories.length) failures.push('Missing category mapping: ' + project.id);
   for (const id of project.categories ?? []) if (!categoryIds.has(id)) failures.push('Unknown category ' + id + ' in ' + project.id);
   if (!/^https:\/\//.test(project.url)) failures.push('Non-HTTPS project URL: ' + project.id);
   if (project.repo && project.url !== 'https://github.com/' + project.repo) failures.push('Repository URL mismatch: ' + project.id);
+  if (project.preview && !project.repo) failures.push('Preview requires a verified repository slug: ' + project.id);
+  if (!['listed', 'archived', 'deprecated', 'legacy', 'unverified', 'cross-reference', 'research', 'directory'].includes(project.status)) failures.push('Unknown lifecycle status: ' + project.id);
 }
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 
