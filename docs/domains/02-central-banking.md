@@ -1,4 +1,4 @@
-[← Previous: Banking Fundamentals](01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](03-commercial-retail-banking.md)
+[← Previous: Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md)
 
 ## 02. Central Banking and Monetary Economics
 
@@ -163,4 +163,4 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 
 ---
 
-[← Previous: Banking Fundamentals](01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](03-commercial-retail-banking.md)
+[← Previous: Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md)
