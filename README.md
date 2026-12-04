@@ -4578,54 +4578,119 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 
 ## 17. Banking Data and Analytics
 
-### Core Topics
+Banking data is a control-critical asset. This domain covers the lifecycle from source systems and databases to governed data products, risk reporting, analytics, AI and customer decisions. It distinguishes authoritative financial records from analytical copies and treats lineage, reconciliation, privacy, security and recovery as core design requirements.
 
-- Banking Data Analytics
-- Financial Data Engineering
-- Business Intelligence
-- Data Warehousing
-- Data Governance
-- Data Quality
-- Data Lineage
-- Data Privacy
-- Customer Analytics
-- Credit Analytics
-- Risk Analytics
-- Predictive Modeling
-- Financial Forecasting
-- Banking Dashboards
-- Regulatory Reporting
-- Real-Time Analytics
+**Full technical handbook:** [Banking Data and Analytics — Databases, Oracle, Data Engineering, Governance, Analytics and Security](docs/BANKING_DATA_AND_ANALYTICS.md)
 
-### Data and Analytics Tools
+**Interactive knowledge page:** [Banking Data and Analytics on the seven-language website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
 
-**Programming**
-- [Python](https://www.python.org/)
-- [R](https://www.r-project.org/)
-- [SQL](https://www.postgresql.org/docs/)
-- [Julia](https://julialang.org/)
+### 17.1 Banking Data Domains
+- Party, customer, beneficial owner and counterparty data
+- Accounts, deposits, products, facilities, loans and collateral
+- Transactions, payment instructions, postings, reversals and settlement
+- Finance, sub-ledgers, general ledger, accruals and provisions
+- Credit, market, liquidity, operational and model-risk data
+- Treasury, positions, market data, curves and funding
+- AML, sanctions, fraud alerts, investigations and case data
+- Channels, customer interactions, complaints and service operations
+- Reference data, legal entity identifiers, calendars, currencies and rates
 
-**Data Analysis**
-- [Pandas](https://pandas.pydata.org/)
-- [NumPy](https://numpy.org/)
-- [Polars](https://pola.rs/)
-- [DuckDB](https://duckdb.org/)
-- [Apache Spark](https://spark.apache.org/)
+### 17.2 Database Types and Platforms
 
-**Visualization**
-- [Power BI](https://www.microsoft.com/power-platform/products/power-bi)
-- [Tableau](https://www.tableau.com/)
-- [Metabase](https://www.metabase.com/)
-- [Apache Superset](https://superset.apache.org/)
-- [Plotly](https://plotly.com/)
-- [Grafana](https://grafana.com/)
+**Relational and transactional:** [Oracle AI Database 26ai](https://docs.oracle.com/en/database/oracle/oracle-database/26/) · [PostgreSQL](https://www.postgresql.org/docs/) · [Microsoft SQL Server](https://learn.microsoft.com/en-us/sql/sql-server/) · [IBM Db2](https://www.ibm.com/products/db2) · [MySQL](https://dev.mysql.com/doc/) · [MariaDB](https://mariadb.com/kb/en/documentation/)
 
-**Data Infrastructure**
-- [PostgreSQL](https://www.postgresql.org/)
-- [ClickHouse](https://clickhouse.com/)
-- [Apache Kafka](https://kafka.apache.org/)
-- [dbt](https://www.getdbt.com/)
-- [Airflow](https://airflow.apache.org/)
+**NoSQL and specialised:** [MongoDB](https://www.mongodb.com/docs/) · [Apache Cassandra](https://cassandra.apache.org/doc/latest/) · [Redis](https://redis.io/docs/latest/) · [Neo4j](https://neo4j.com/docs/) · [OpenSearch](https://opensearch.org/docs/latest/) · [Milvus](https://milvus.io/docs) · [Qdrant](https://qdrant.tech/documentation/)
+
+**Analytical and cloud platforms:** [Snowflake](https://docs.snowflake.com/) · [Google BigQuery](https://cloud.google.com/bigquery/docs) · [Amazon Redshift](https://docs.aws.amazon.com/redshift/) · [Databricks](https://docs.databricks.com/) · [Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/) · [ClickHouse](https://clickhouse.com/docs) · [DuckDB](https://duckdb.org/docs/) · [Trino](https://trino.io/docs/current/)
+
+**Lakehouse and storage:** [Apache Iceberg](https://iceberg.apache.org/docs/latest/) · [Delta Lake](https://docs.delta.io/) · [Apache Hudi](https://hudi.apache.org/docs/overview/) · [Apache Parquet](https://parquet.apache.org/docs/) · [Apache ORC](https://orc.apache.org/docs/)
+
+### 17.3 Oracle and Enterprise Data Stack
+- [Oracle AI Database](https://www.oracle.com/database/) and [Oracle Exadata](https://www.oracle.com/engineered-systems/exadata/)
+- [Oracle Autonomous AI Database](https://www.oracle.com/autonomous-database/) and Autonomous AI Lakehouse
+- [Oracle GoldenGate](https://docs.oracle.com/en/database/goldengate/) for replication and change data capture
+- [Oracle Data Integrator](https://www.oracle.com/middleware/technologies/data-integrator.html) for data integration
+- [Oracle Analytics](https://www.oracle.com/business-analytics/)
+- [Oracle Data Safe](https://www.oracle.com/security/database-security/data-safe/)
+- [Oracle Database Vault](https://www.oracle.com/security/database-security/database-vault/)
+- [Oracle Key Vault](https://www.oracle.com/security/database-security/key-vault/)
+- [Oracle Audit Vault and Database Firewall](https://www.oracle.com/security/database-security/audit-vault-database-firewall/)
+- [Oracle Database Security Guide](https://docs.oracle.com/en/database/oracle/oracle-database/26/dbseg/introduction-to-oracle-database-security.html)
+
+Feature availability, deployment options, licensing and security controls are version- and edition-specific. Vendor documentation is not independent proof of compliance or suitability.
+
+### 17.4 Data Engineering and Integration
+- **Ingestion and CDC:** [Oracle GoldenGate](https://docs.oracle.com/en/database/goldengate/), [Debezium](https://debezium.io/documentation/), [Kafka Connect](https://kafka.apache.org/documentation/)
+- **Streaming:** [Apache Kafka](https://kafka.apache.org/documentation/), [Apache Flink](https://flink.apache.org/), [Apache Pulsar](https://pulsar.apache.org/docs/)
+- **Distributed processing:** [Apache Spark](https://spark.apache.org/docs/latest/), [Ray](https://docs.ray.io/)
+- **Orchestration:** [Apache Airflow](https://airflow.apache.org/docs/), [Dagster](https://docs.dagster.io/), [Prefect](https://docs.prefect.io/)
+- **Transformation:** [dbt](https://docs.getdbt.com/), [SQLMesh](https://sqlmesh.readthedocs.io/)
+- **Quality and testing:** [Great Expectations](https://docs.greatexpectations.io/), [Soda](https://docs.soda.io/), [Pandera](https://pandera.readthedocs.io/)
+- **Catalogue and lineage:** [DataHub](https://datahubproject.io/docs/), [OpenMetadata](https://docs.open-metadata.org/), [OpenLineage](https://openlineage.io/docs/)
+- **Observability:** [OpenTelemetry](https://opentelemetry.io/docs/), [Prometheus](https://prometheus.io/docs/), [Grafana](https://grafana.com/docs/)
+
+### 17.5 Analytics, BI and Data Science
+**Programming and analysis:** [Python](https://www.python.org/) · [R](https://www.r-project.org/) · [SQL](https://www.postgresql.org/docs/) · [Julia](https://julialang.org/) · [Pandas](https://pandas.pydata.org/) · [NumPy](https://numpy.org/) · [Polars](https://pola.rs/) · [scikit-learn](https://scikit-learn.org/)
+
+**Business intelligence:** [Power BI](https://learn.microsoft.com/en-us/power-bi/) · [Tableau](https://www.tableau.com/) · [Looker](https://cloud.google.com/looker) · [Apache Superset](https://superset.apache.org/) · [Metabase](https://www.metabase.com/) · [Plotly](https://plotly.com/) · [Grafana](https://grafana.com/)
+
+**Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
+
+### 17.6 Governance, Quality and Regulatory Data
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/bcbs/publ/d239.htm)
+- [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
+- [Basel Framework](https://www.bis.org/basel_framework/)
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
+- [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+- [ISO/IEC 27001](https://www.iso.org/standard/27001) · [DAMA International](https://www.dama.org/) · [EDM Council](https://edmcouncil.org/)
+
+### 17.7 Database Security, Privacy and Defensive Testing
+**Security engineering:** [Oracle AI Database 26ai Security](https://docs.oracle.com/en/database/oracle/oracle-database/26/security.html) · [PostgreSQL client authentication](https://www.postgresql.org/docs/17/client-authentication.html) · [OWASP Database Security](https://cheatsheetseries.owasp.org/cheatsheets/Database_Security_Cheat_Sheet.html) · [OWASP SQL Injection Prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) · [OWASP API Security Top 10](https://owasp.org/API-Security/) · [MITRE ATT&CK](https://attack.mitre.org/) · [NIST SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final)
+
+Key controls include least privilege, MFA, privileged access management, network segmentation, secure configuration, parameterised queries, encryption in transit and at rest, HSM/KMS key custody, audit integrity, data masking, secrets management, patch management, immutable backups, recovery testing and third-party risk.
+
+Threat scenarios to understand defensively include stolen credentials, excessive privileges, exposed databases and object stores, SQL/NoSQL injection, vulnerable drivers and extensions, compromised ETL identities, malicious insiders, backup leakage, ransomware, event tampering, cloud IAM compromise, API abuse, data poisoning and AI retrieval leakage.
+
+Security testing must be authorised and scoped. Use synthetic data, isolated labs and vendor-supported assessment tooling. Do not test against live bank systems or access customer data without explicit written permission.
+
+### 17.8 Banking Analytics Use Cases
+- Credit risk: PD, LGD, EAD, vintage analysis, early warning and collections.
+- Fraud: anomaly detection, behavioural analytics, graph analysis and case prioritisation.
+- AML: transaction monitoring, entity resolution, typology coverage and investigation analytics.
+- Customer: churn, lifetime value, segmentation, product holding and channel migration.
+- Treasury: liquidity forecasting, deposit behaviour, funding concentration and IRRBB.
+- Finance: profitability, cost allocation, reconciliation, close and regulatory returns.
+- Payments: straight-through processing, failure rates, settlement and exception analytics.
+- Operations: service levels, queue ageing, complaints, batch performance and incident trends.
+- AI: model monitoring, explainability, drift, fairness, feature governance and human fallback.
+
+### 17.9 Books and Academic References
+- Martin Kleppmann — *Designing Data-Intensive Applications*
+- Joe Reis and Matt Housley — *Fundamentals of Data Engineering*
+- Alex Petrov — *Database Internals*
+- Ralph Kimball and Margy Ross — *The Data Warehouse Toolkit*
+- Bill Inmon — *Building the Data Warehouse*
+- Thomas H. Davenport and Jeanne G. Harris — *Competing on Analytics*
+- Foster Provost and Tom Fawcett — *Data Science for Business*
+- Foued Saâdaoui, Yichuan Zhao and Hana Rabbouch (eds.) — *Data Analytics for Management, Banking and Finance*
+
+### 17.10 Courses, Tutorials and Media
+[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://www.getdbt.com/podcast)
+
+### 17.11 Practical Banking Data Projects
+1. Build a synthetic bank data warehouse with customer, account, transaction, facility and balance facts.
+2. Develop a reconciliation pipeline for payment instructions and ledger postings.
+3. Produce an end-to-end BCBS 239 lineage map for a credit-risk exposure report.
+4. Create an Oracle database security control matrix using official documentation.
+5. Secure a local PostgreSQL lab with least-privilege roles, TLS, row-level security and backup recovery.
+6. Build a Kafka/Flink event pipeline with schema validation, idempotent consumers and replay.
+7. Create a data-quality suite for accuracy, completeness, validity, uniqueness and freshness.
+8. Build synthetic credit vintage and fraud analytics with leakage controls and documented model limitations.
+9. Compare Iceberg, Delta Lake and Hudi for a chosen bank workload and exact engine versions.
+10. Threat-model a fictional bank data estate and document detection, containment and clean recovery.
+
+### 17.12 Learning Sequence
+SQL and relational modelling → banking data domains and accounting events → Oracle/PostgreSQL and database administration → Python and statistics → warehousing and dimensional modelling → ETL/ELT, CDC and streaming → governance, BCBS 239 and lineage → database security and privacy → banking analytics and machine learning → resilience, architecture and platform economics.
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -4655,10 +4720,6 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 
 ## 18. Blockchain, Digital Assets and Tokenization
 
-### Complete field guide
-
-Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank and central-bank case studies, regulation, open-source engineering stack, books, free courses, video channels and practical labs.
-
 ### Core Topics
 
 - Blockchain in Banking
@@ -4682,56 +4743,6 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHA
 - Unified Ledger
 - Wholesale CBDC
 - Cross-Border Settlement
-
-
-### Digital-asset taxonomy and financial claims
-
-- Native cryptoassets, protocol tokens and utility / governance tokens
-- Stablecoins: fiat-backed, commodity-backed, crypto-collateralised and algorithmic designs
-- Tokenized bank deposits, tokenized central-bank reserves and CBDCs
-- Tokenized bonds, funds, equities, private credit, real estate, commodities and receivables
-- Legal ownership, issuer liability, redemption rights, custody and insolvency treatment
-
-### Protocols, cryptography and engineering
-
-- Hash functions, digital signatures, Merkle trees and public-key infrastructure
-- UTXO and account-based ledger models
-- Public, private, permissioned, consortium and hybrid DLT
-- Proof of Work, Proof of Stake, BFT, Proof of Authority, finality and fork choice
-- Bitcoin Core, Ethereum, EVM, execution clients, validators and nodes
-- Solidity, ERC standards, smart-contract testing, fuzzing and security audits
-- Wallets, hardware custody, multisignature, MPC, identity and recovery
-- Oracles, bridges, interoperability, indexing and blockchain analytics
-
-### Institutional banking and tokenization
-
-- Tokenized deposits, wholesale CBDC and unified-ledger architectures
-- Atomic delivery-versus-payment and payment-versus-payment
-- Programmable payments, cross-border settlement and liquidity management
-- Tokenized securities, fund units, repo, collateral and corporate actions
-- RWA legal structuring, SPVs, custodians, transfer agents and authoritative registers
-- Issuance, distribution, transfer restrictions, servicing, redemption and default
-- Privacy-preserving compliance, AML/CFT, sanctions and Travel Rule
-
-### Regulation, market structure and economics
-
-- EU MiCA, DLT Pilot Regime, DORA and Transfer of Funds Regulation
-- US GENIUS Act and applicable securities, commodities, banking and state rules
-- FATF virtual-asset standards and VASP/CASP licensing
-- FSB, IOSCO, CPMI and Basel Committee policy work
-- Exchanges, OTC, market makers, order books, AMMs, derivatives and DeFi
-- Mining, staking, validator economics, slashing, liquidity and market integrity
-- Revenue models, unit economics, custody, compliance and operational risk
-
-### Global institutional projects
-
-- [BIS Project Agorá](https://www.bis.org/project/agora)
-- [BIS Unified Ledger research](https://www.bis.org/publ/arpdf/ar2023e.htm)
-- [MAS Project Guardian](https://www.mas.gov.sg/schemes-and-initiatives/project-guardian)
-- [J.P. Morgan Kinexys](https://www.jpmorgan.com/kinexys/about)
-- [ESMA DLT Pilot Regime](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime)
-- [FATF Virtual Assets and VASPs](https://www.fatf-gafi.org/en/topics/virtual-assets.html)
-- [FSB Crypto-assets and Global Stablecoins](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/)
 
 ### Complete field guide
 
