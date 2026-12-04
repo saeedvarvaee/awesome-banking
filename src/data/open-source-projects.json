@@ -2044,5 +2044,266 @@
     "kind": "repository",
     "summaryFa": "نمونه جامعه‌محور سامانه AML شامل غربالگری تحریم، فهرست‌های داخلی، پایش تراکنش و مدیریت پرونده.",
     "useCaseFa": "صرفاً برای مطالعه معماری و کد؛ پیش از هرگونه استقرار، بلوغ، مجوز، امنیت، حقوق داده و محدودیت‌های اعلام‌شده را بررسی کنید."
+  },
+  {
+    "id": "project-110",
+    "number": 110,
+    "name": "Wazuh",
+    "repo": "wazuh/wazuh",
+    "url": "https://github.com/wazuh/wazuh",
+    "categories": [
+      "cybersecurity-resilience",
+      "risk-management"
+    ],
+    "summary": "Open-source security monitoring platform for endpoint telemetry, log analysis, configuration assessment and security operations.",
+    "useCase": "Use it to build a controlled SOC learning environment and evaluate endpoint coverage, detections and response workflows.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Wazuh برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-111",
+    "number": 111,
+    "name": "Security Onion",
+    "repo": "Security-Onion-Solutions/securityonion",
+    "url": "https://github.com/Security-Onion-Solutions/securityonion",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Integrated platform for network security monitoring, threat hunting and log analysis.",
+    "useCase": "Use it to study network telemetry and defensive investigation workflows in a lab.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Security Onion برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-112",
+    "number": 112,
+    "name": "Zeek",
+    "repo": "zeek/zeek",
+    "url": "https://github.com/zeek/zeek",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Network security monitoring framework that produces rich protocol-aware telemetry.",
+    "useCase": "Use it to analyse network metadata and build detections for authorised network environments.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Zeek برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-113",
+    "number": 113,
+    "name": "Suricata",
+    "repo": "OISF/suricata",
+    "url": "https://github.com/OISF/suricata",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Open-source network IDS, IPS and network security monitoring engine.",
+    "useCase": "Use it to learn signature-based network detection and inspect alerts in a controlled lab.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Suricata برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-114",
+    "number": 114,
+    "name": "Velociraptor",
+    "repo": "Velocidex/velociraptor",
+    "url": "https://github.com/Velocidex/velociraptor",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Endpoint visibility, digital forensics and incident-response collection platform.",
+    "useCase": "Use it to practise forensic collection and endpoint investigation with synthetic lab endpoints.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Velociraptor برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-115",
+    "number": 115,
+    "name": "MISP",
+    "repo": "MISP/MISP",
+    "url": "https://github.com/MISP/MISP",
+    "categories": [
+      "cybersecurity-resilience",
+      "aml-kyc"
+    ],
+    "summary": "Threat-intelligence sharing platform for structured indicators and collaborative analysis.",
+    "useCase": "Use it to model threat-intelligence ingestion, enrichment and sharing workflows.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز MISP برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-116",
+    "number": 116,
+    "name": "OpenCTI",
+    "repo": "OpenCTI-Platform/opencti",
+    "url": "https://github.com/OpenCTI-Platform/opencti",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Cyber threat-intelligence knowledge platform for connecting actors, campaigns, observables and reports.",
+    "useCase": "Use it to organise threat intelligence and relate adversary activity to banking assets.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز OpenCTI برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-117",
+    "number": 117,
+    "name": "Shuffle",
+    "repo": "Shuffle/Shuffle",
+    "url": "https://github.com/Shuffle/Shuffle",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Security workflow automation and SOAR platform.",
+    "useCase": "Use it to prototype alert enrichment and analyst approval workflows without autonomous production actions.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Shuffle برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-118",
+    "number": 118,
+    "name": "MITRE CALDERA",
+    "repo": "mitre/caldera",
+    "url": "https://github.com/mitre/caldera",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Adversary-emulation platform for controlled security validation.",
+    "useCase": "Use it to validate defensive detections in an isolated lab with explicit rules of engagement.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز MITRE CALDERA برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-119",
+    "number": 119,
+    "name": "Atomic Red Team",
+    "repo": "redcanaryco/atomic-red-team",
+    "url": "https://github.com/redcanaryco/atomic-red-team",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Library of small, ATT&CK-mapped tests for security-control validation.",
+    "useCase": "Use it to test whether approved defensive telemetry and detections observe known techniques.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Atomic Red Team برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-120",
+    "number": 120,
+    "name": "OWASP ZAP",
+    "repo": "zaproxy/zaproxy",
+    "url": "https://github.com/zaproxy/zaproxy",
+    "categories": [
+      "cybersecurity-resilience",
+      "developer-resources"
+    ],
+    "summary": "Open-source web application security testing proxy and scanner.",
+    "useCase": "Use it to assess deliberately vulnerable applications and authorised test environments.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز OWASP ZAP برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-121",
+    "number": 121,
+    "name": "Trivy",
+    "repo": "aquasecurity/trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "categories": [
+      "cybersecurity-resilience",
+      "developer-resources"
+    ],
+    "summary": "Scanner for vulnerabilities, misconfigurations, secrets and software components.",
+    "useCase": "Use it to add image, repository and infrastructure scanning to a secure software pipeline.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Trivy برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-122",
+    "number": 122,
+    "name": "Gitleaks",
+    "repo": "gitleaks/gitleaks",
+    "url": "https://github.com/gitleaks/gitleaks",
+    "categories": [
+      "cybersecurity-resilience",
+      "developer-resources"
+    ],
+    "summary": "Secret-scanning tool for detecting exposed credentials in repositories and files.",
+    "useCase": "Use it to prevent accidental credential commits and test repository hygiene.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Gitleaks برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-123",
+    "number": 123,
+    "name": "Falco",
+    "repo": "falcosecurity/falco",
+    "url": "https://github.com/falcosecurity/falco",
+    "categories": [
+      "cybersecurity-resilience"
+    ],
+    "summary": "Runtime threat-detection engine for hosts, containers and Kubernetes.",
+    "useCase": "Use it to study runtime detections and suspicious workload behaviour.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز Falco برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-124",
+    "number": 124,
+    "name": "OpenSSF Scorecard",
+    "repo": "ossf/scorecard",
+    "url": "https://github.com/ossf/scorecard",
+    "categories": [
+      "cybersecurity-resilience",
+      "developer-resources"
+    ],
+    "summary": "Automated security-health checks for open-source software repositories.",
+    "useCase": "Use it to assess software supply-chain signals before selecting dependencies.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه متن‌باز OpenSSF Scorecard برای امنیت سایبری و عملیات دفاعی.",
+    "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
   }
 ]
