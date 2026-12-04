@@ -6136,6 +6136,20 @@ Use publisher or library records to confirm edition, publication details and leg
 
 [03. Commercial and Retail Banking](#03-commercial-and-retail-banking) · [07. Banking Regulation and Supervision](#07-banking-regulation-and-supervision) · [08. Banking Risk Management](#08-banking-risk-management) · [11. Payments and Financial Infrastructure](#11-payments-and-financial-infrastructure) · [12. Digital Banking and Neobanks](#12-digital-banking-and-neobanks) · [13. FinTech Ecosystem](#13-fintech-ecosystem) · [14. Open Banking and Open Finance](#14-open-banking-and-open-finance) · [16. Artificial Intelligence in Banking](#16-artificial-intelligence-in-banking) · [17. Banking Data and Analytics](#17-banking-data-and-analytics) · [19. AML, KYC and Financial Crime](#19-aml-kyc-and-financial-crime) · [22. Sustainable and Green Finance](#22-sustainable-and-green-finance)
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Related project cross-references
+
+- [#038 · Mojaloop](#project-038)
+- [#039 · Apache Fineract](#project-039)
+- [#040 · Mifos X](#project-040)
+- [#101 · Apache Fineract](#project-101)
+- [#102 · Mifos X Web App](#project-102)
+- [#103 · Mifos Mobile Banking App](#project-103)
+- [#105 · Mifos Community App (Deprecated)](#project-105)
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 
 ## 24. Banking Research and Publications
 
