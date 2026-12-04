@@ -1,43 +1,107 @@
 import { readFile } from 'node:fs/promises';
+import ts from 'typescript';
 
-const source = await readFile(new URL('../src/data/knowledge.ts', import.meta.url), 'utf8');
-const categoryLocaleSource = await readFile(new URL('../src/data/category-locales.ts', import.meta.url), 'utf8');
-const guideSource = await readFile(new URL('../src/data/category-guides.ts', import.meta.url), 'utf8');
-const resourceLocaleSource = await readFile(new URL('../src/data/resource-locales.ts', import.meta.url), 'utf8');
-const categoryBlock = source.split('export const categories: BankingCategory[] = [')[1]?.split('];')[0] ?? '';
-const resourceBlock = source.split('export const resources: BankingResource[] = [')[1]?.split('];')[0] ?? '';
+const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
+const categoryLocalePath = new URL('../src/data/category-locales.ts', import.meta.url);
+const guidePath = new URL('../src/data/category-guides.ts', import.meta.url);
+const resourceLocalePath = new URL('../src/data/resource-locales.ts', import.meta.url);
+const source = await readFile(sourcePath, 'utf8');
+const categoryLocaleSource = await readFile(categoryLocalePath, 'utf8');
+const guideSource = await readFile(guidePath, 'utf8');
+const resourceLocaleSource = await readFile(resourceLocalePath, 'utf8');
 const failures = [];
-const categoryIds = [...categoryBlock.matchAll(/\{ id: '([^']+)', title:/g)].map((match) => match[1]);
-const editorialReviewDates = [...source.matchAll(/lastEditorialReview: '([^']+)'/g)].map((match) => match[1]);
-for (const date of editorialReviewDates) if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || Number.isNaN(Date.parse(date))) failures.push('Invalid editorial review date: ' + date + '. Use YYYY-MM-DD.');
 
-const resourcePattern = /\{ id: '([^']+)', title: '([^']+)', publisher: '([^']+)', url: '([^']+)', type: '(institution|standard|research|data|tool|learning)', description: '([^']+)', categories: \[([^\]]*)\], language: '(en|multilingual)', access: '(open|mixed)' \}/g;
-const resources = [...resourceBlock.matchAll(resourcePattern)].map((match) => ({
-  id: match[1], title: match[2], publisher: match[3], url: match[4],
-  type: match[5], description: match[6],
-  categories: [...match[7].matchAll(/'([^']+)'/g)].map((item) => item[1]),
-}));
-if (!categoryBlock || !resourceBlock) failures.push('Could not locate category or resource registry.');
+function propertyName(name) {
+  return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null;
+}
+
+function readStaticValue(node) {
+  if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
+  if (ts.isNumericLiteral(node)) return Number(node.text);
+  if (node.kind === ts.SyntaxKind.TrueKeyword) return true;
+  if (node.kind === ts.SyntaxKind.FalseKeyword) return false;
+  if (node.kind === ts.SyntaxKind.NullKeyword) return null;
+  if (ts.isArrayLiteralExpression(node)) return node.elements.map(readStaticValue);
+  if (ts.isObjectLiteralExpression(node)) {
+    const result = {};
+    for (const property of node.properties) {
+      if (!ts.isPropertyAssignment(property)) continue;
+      const key = propertyName(property.name);
+      if (key !== null) result[key] = readStaticValue(property.initializer);
+    }
+    return result;
+  }
+  return undefined;
+}
+
+function readExportedArray(variableName) {
+  const ast = ts.createSourceFile(sourcePath.pathname, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+  if (ast.parseDiagnostics.length) {
+    failures.push('TypeScript parser reported syntax errors in knowledge.ts.');
+    return [];
+  }
+  let value;
+  function visit(node) {
+    if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === variableName && node.initializer && ts.isArrayLiteralExpression(node.initializer)) {
+      value = readStaticValue(node.initializer);
+    }
+    ts.forEachChild(node, visit);
+  }
+  visit(ast);
+  if (!Array.isArray(value)) failures.push('Could not read the canonical ' + variableName + ' array from knowledge.ts.');
+  return Array.isArray(value) ? value : [];
+}
+
+const categories = readExportedArray('categories');
+const resources = readExportedArray('resources');
+const categoryIds = categories.map((category) => category.id);
+const editorialReviewDates = resources.flatMap((resource) => [resource.lastEditorialReview, resource.lastVerified].filter(Boolean));
+
+function isValidIsoDate(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const [year, month, day] = value.split('-').map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
+}
+
+for (const date of editorialReviewDates) {
+  if (!isValidIsoDate(date)) failures.push('Invalid editorial or verification date: ' + date + '. Use a real YYYY-MM-DD date.');
+}
 if (categoryIds.length !== 35) failures.push('Expected 35 banking categories; found ' + categoryIds.length + '.');
+
 const localizedIdBlock = categoryLocaleSource.match(/const ids = \[([\s\S]*?)\] as const;/)?.[1] ?? '';
 const localizedIds = [...localizedIdBlock.matchAll(/'([^']+)'/g)].map((match) => match[1]);
-if (localizedIds.length !== categoryIds.length || categoryIds.some((id) => !localizedIds.includes(id))) failures.push('Localized category registry does not match the 35 canonical category IDs.');
+if (localizedIds.length !== categoryIds.length || categoryIds.some((id) => !localizedIds.includes(id))) {
+  failures.push('Localized category registry does not match the canonical category IDs.');
+}
+
 const localizedArrays = [...categoryLocaleSource.matchAll(/(titles|descriptions): \[([\s\S]*?)\n    \],/g)];
 if (localizedArrays.length !== 12) failures.push('Expected title and description arrays for six non-English locales; found ' + localizedArrays.length + '.');
 for (const match of localizedArrays) {
   const count = [...match[2].matchAll(/'[^'\n]*'/g)].length;
   if (count !== categoryIds.length) failures.push('Localized ' + match[1] + ' array has ' + count + ' entries; expected ' + categoryIds.length + '.');
 }
+
 const guideIds = [...guideSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{/gm)].map((match) => match[1] ?? match[2]);
-if (guideIds.length !== categoryIds.length || categoryIds.some((id) => !guideIds.includes(id))) failures.push('Practical field-guide coverage must match all 35 categories.');
+if (guideIds.length !== categoryIds.length || categoryIds.some((id) => !guideIds.includes(id))) {
+  failures.push('Practical field-guide coverage must match all canonical categories.');
+}
+
 const localizedResourceBlocks = [...resourceLocaleSource.matchAll(/^  (?:'([^']+)'|([a-z0-9-]+)): \{([\s\S]*?)\n  \},/gm)];
-if (localizedResourceBlocks.length !== resources.length) failures.push('Expected localized summaries for all ' + resources.length + ' resources; found ' + localizedResourceBlocks.length + '.');
+if (localizedResourceBlocks.length !== resources.length) {
+  failures.push('Expected localized summaries for all ' + resources.length + ' resources; found ' + localizedResourceBlocks.length + '.');
+}
 const localizedResourceIds = localizedResourceBlocks.map((match) => match[1] ?? match[2]);
-for (const match of localizedResourceBlocks) for (const locale of ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
+for (const match of localizedResourceBlocks) {
   const id = match[1] ?? match[2];
   const block = match[3];
-  if (!new RegExp("^    (?:'" + locale + "'|" + locale.replace('-', '\\-') + "):", 'm').test(block)) failures.push('Missing ' + locale + ' resource summary for ' + id + '.');
+  for (const locale of ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
+    if (!new RegExp("^    (?:'" + locale + "'|" + locale.replace('-', '\\-') + "):", 'm').test(block)) {
+      failures.push('Missing ' + locale + ' resource summary for ' + id + '.');
+    }
+  }
 }
+
 if (resources.length < 60) failures.push('Expected at least 60 structured resources; found ' + resources.length + '.');
 const unique = (values, label) => {
   const duplicates = values.filter((value, index) => values.indexOf(value) !== index);
@@ -47,18 +111,27 @@ unique(categoryIds, 'category id');
 unique(resources.map((resource) => resource.id), 'resource id');
 unique(resources.map((resource) => resource.url), 'resource URL');
 unique(localizedResourceIds, 'localized resource id');
-for (const resource of resources) if (!localizedResourceIds.includes(resource.id)) failures.push('Missing localized resource summary: ' + resource.id);
+
 const categorySet = new Set(categoryIds);
 for (const resource of resources) {
-  if (!resource.title.trim() || !resource.publisher.trim()) failures.push('Missing title or publisher: ' + resource.id);
-  if (resource.description.trim().length < 45) failures.push('Description is too short: ' + resource.id);
-  if (!/^https:\/\//.test(resource.url)) failures.push('Resource URL must use HTTPS: ' + resource.id);
-  if (!resource.categories.length) failures.push('Resource has no category: ' + resource.id);
-  for (const category of resource.categories) if (!categorySet.has(category)) failures.push('Unknown category "' + category + '" in ' + resource.id);
+  if (!localizedResourceIds.includes(resource.id)) failures.push('Missing localized resource summary: ' + resource.id);
+  if (!resource.id || !resource.title?.trim() || !resource.publisher?.trim()) failures.push('Missing ID, title or publisher: ' + (resource.id ?? '(unknown)'));
+  if ((resource.description ?? '').trim().length < 45) failures.push('Description is too short: ' + resource.id);
+  if (!/^https:\/\//.test(resource.url ?? '')) failures.push('Resource URL must use HTTPS: ' + resource.id);
+  if (!Array.isArray(resource.categories) || !resource.categories.length) failures.push('Resource has no category: ' + resource.id);
+  for (const category of resource.categories ?? []) if (!categorySet.has(category)) failures.push('Unknown category "' + category + '" in ' + resource.id);
+  if (resource.lastEditorialReview && !isValidIsoDate(resource.lastEditorialReview)) failures.push('Invalid lastEditorialReview for ' + resource.id);
+  if (resource.lastVerified && !isValidIsoDate(resource.lastVerified)) failures.push('Invalid lastVerified for ' + resource.id);
+  if (resource.canonicalUrl && !/^https:\/\//.test(resource.canonicalUrl)) failures.push('canonicalUrl must use HTTPS: ' + resource.id);
+  if (resource.difficulty && !['introductory', 'intermediate', 'advanced', 'reference'].includes(resource.difficulty)) failures.push('Invalid difficulty for ' + resource.id);
+  if (resource.maintenanceStatus && !['active', 'stable', 'limited', 'archived', 'unknown'].includes(resource.maintenanceStatus)) failures.push('Invalid maintenanceStatus for ' + resource.id);
+  if (resource.license !== undefined && !resource.license.trim()) failures.push('Blank license metadata for ' + resource.id);
+  for (const field of ['jurisdiction', 'audience']) if (resource[field] !== undefined && (!Array.isArray(resource[field]) || resource[field].some((value) => typeof value !== 'string' || !value.trim()))) failures.push('Invalid ' + field + ' metadata for ' + resource.id);
 }
+
 if (failures.length) {
   console.error('Resource registry validation failed:');
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Resource registry validation passed: ' + categoryIds.length + ' categories and ' + resources.length + ' resources; IDs, URLs, descriptions and category references checked.');
+console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources and six localized summaries per resource; metadata types, dates, URLs and taxonomy references checked.');

@@ -7,9 +7,7 @@
 
 [الموقع العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [مركز المعرفة](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/) · [مكتبة المصادر](https://saeedvarvaee.github.io/awesome-banking/ar/resources/) · [مستودع GitHub](https://github.com/saeedvarvaee/awesome-banking)
 
-**اللغات:** [English](README.md) · [فارسی](https://translate.google.com/translate?sl=en&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · العربية · [简体中文](https://translate.google.com/translate?sl=en&tl=zh&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Español](https://translate.google.com/translate?sl=en&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [हिन्दी](https://translate.google.com/translate?sl=en&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Français](https://translate.google.com/translate?sl=en&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md)
-
-*تفتح خيارات اللغة ترجمة آلية لهذه الصفحة نفسها عبر Google Translate. يعتمد توفر الخدمة وطريقة العرض على Google، وقد لا تُترجم الشيفرات والجداول وبعض العناصر المرئية بدقة.*
+**اللغات:** [English](README.md) · [فارسی](README.fa.md) · العربية · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 

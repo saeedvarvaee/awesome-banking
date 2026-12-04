@@ -13,6 +13,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "test:site": "node scripts/check-site.mjs",
+    "check:readmes": "node scripts/check-readme-parity.mjs",
     "test:data": "node scripts/check-data.mjs",
     "check:resource-links": "node scripts/check-resource-links.mjs",
     "sync:projects": "node scripts/sync-open-source-projects.mjs",

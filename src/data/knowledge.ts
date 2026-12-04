@@ -16,6 +16,20 @@ export interface BankingResource {
   language: 'en' | 'multilingual';
   access: 'open' | 'mixed';
   lastEditorialReview?: string;
+  /** ISO 8601 date when the original publisher or canonical destination was last checked. */
+  lastVerified?: string;
+  /** ISO 3166-1 alpha-2/alpha-3 code or a documented regional scope; omit when not applicable. */
+  jurisdiction?: string[];
+  /** Intended user groups, such as students, practitioners, researchers or developers. */
+  audience?: string[];
+  /** Editorially assigned learning depth; not a claim made by the publisher. */
+  difficulty?: 'introductory' | 'intermediate' | 'advanced' | 'reference';
+  /** SPDX identifier or a clearly documented access/licensing note; omit when unknown. */
+  license?: string;
+  /** Canonical URL when it differs from the primary destination URL. */
+  canonicalUrl?: string;
+  /** Editorial lifecycle state, distinct from whether the external URL responds. */
+  maintenanceStatus?: 'active' | 'stable' | 'limited' | 'archived' | 'unknown';
 }
 
 export const categories: BankingCategory[] = [
@@ -121,6 +135,15 @@ export const resources: BankingResource[] = [
   { id: 'tigerbeetle', title: 'TigerBeetle', publisher: 'TigerBeetle, Inc.', url: 'https://github.com/tigerbeetle/tigerbeetle', type: 'tool', description: 'A high-performance financial transactions database designed for correctness, deterministic behavior and high-throughput ledger workloads.', categories: ['banking-software', 'core-banking', 'developer-resources', 'open-source'], language: 'en', access: 'open' },
   { id: 'openbb', title: 'OpenBB Platform', publisher: 'OpenBB', url: 'https://github.com/OpenBB-finance/OpenBB', type: 'tool', description: 'An open-source financial data and research platform for accessing, standardizing and analyzing market, macroeconomic and alternative datasets.', categories: ['financial-datasets', 'banking-data-analytics', 'financial-markets', 'developer-resources'], language: 'en', access: 'open' },
   { id: 'open-finance-awesome', title: 'Awesome Open Finance', publisher: 'Quantmind community', url: 'https://github.com/quantmind/awesome-open-finance', type: 'learning', description: 'A focused curated directory of open banking and open finance concepts, standards, bank APIs and third-party financial-data providers.', categories: ['open-banking', 'developer-resources', 'fintech'], language: 'en', access: 'open' },
+  { id: 'bis-liquidity-guidelines', title: 'Liquidity Risk Management and Supervision', publisher: 'Basel Committee on Banking Supervision', url: 'https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10', type: 'standard', description: 'Basel Committee principles and supervisory guidance on bank liquidity governance, cash-flow measurement, stress testing, funding plans and liquidity buffers.', categories: ['treasury-alm', 'risk-management', 'regulation-supervision', 'banking-research'], language: 'en', access: 'open' },
+  { id: 'rbi-alm-directions-2025', title: 'Commercial Banks – Asset Liability Management Directions, 2025', publisher: 'Reserve Bank of India', url: 'https://www.rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=13147', type: 'standard', description: 'RBI master directions covering board responsibilities, liquidity risk governance, measurement, monitoring and asset-liability management for commercial banks in India.', categories: ['treasury-alm', 'regulation-supervision', 'regional-banking'], language: 'en', access: 'open' },
+  { id: 'bis-podcasts', title: 'BIS Podcasts', publisher: 'Bank for International Settlements', url: 'https://www.bis.org/media/podcasts', type: 'learning', description: 'Official conversations and briefings by BIS economists and experts on monetary policy, financial stability, banking, payments and digital finance.', categories: ['media', 'central-banking', 'banking-research', 'blockchain-tokenization'], language: 'en', access: 'open' },
+  { id: 'imf-podcasts', title: 'IMF Podcasts', publisher: 'International Monetary Fund', url: 'https://www.imf.org/en/news/podcasts', type: 'learning', description: 'Official discussions with IMF economists and development experts on global economic trends, financial systems, policy, technology and inclusion.', categories: ['media', 'central-banking', 'banking-research', 'financial-inclusion'], language: 'en', access: 'open' },
+  { id: 'iif', title: 'Institute of International Finance', publisher: 'Institute of International Finance', url: 'https://www.iif.com/', type: 'institution', description: 'Global financial-industry association providing member research, policy engagement, industry working groups and events across banking and financial markets.', categories: ['associations', 'banking-research', 'risk-management', 'regulation-supervision', 'financial-markets'], language: 'en', access: 'mixed' },
+  { id: 'ibfed', title: 'International Banking Federation', publisher: 'International Banking Federation', url: 'https://www.ibfed.org.uk/about/', type: 'institution', description: 'International forum representing national banking associations and coordinating perspectives on regulatory and other issues affecting the global banking industry.', categories: ['associations', 'regional-banking', 'banking-research', 'regulation-supervision'], language: 'en', access: 'open' },
+  { id: 'european-banking-federation', title: 'European Banking Federation', publisher: 'European Banking Federation', url: 'https://ebf.eu/', type: 'institution', description: 'European banking-sector federation representing national banking associations and publishing policy, regulatory, economic and industry material.', categories: ['associations', 'regional-banking', 'regulation-supervision', 'sustainable-finance', 'digital-banking'], language: 'en', access: 'open' },
+  { id: 'occ-comptrollers-handbook', title: 'Comptroller’s Handbook', publisher: 'Office of the Comptroller of the Currency', url: 'https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html', type: 'learning', description: 'Supervisory examination handbooks covering bank governance, safety and soundness, lending, asset quality, liquidity, operations and specialist banking activities.', categories: ['banking-fundamentals', 'commercial-retail-banking', 'corporate-investment-banking', 'regulation-supervision', 'risk-management'], language: 'en', access: 'open' },
+  { id: 'bcbs-239-implementation-2026', title: 'BCBS 239 Implementation: Current Themes and Challenges', publisher: 'Basel Committee on Banking Supervision', url: 'https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles', type: 'research', description: 'A 2026 supervisory update on banks’ risk-data aggregation, data lineage, governance, reporting, cross-border implementation and emerging-technology challenges under BCBS 239.', categories: ['banking-data-analytics', 'regulation-supervision', 'risk-management', 'banking-research'], language: 'en', access: 'open' },
 ];
 
 export const resourceTypes = [

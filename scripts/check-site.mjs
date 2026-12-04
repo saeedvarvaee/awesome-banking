@@ -2,6 +2,7 @@ import { access, readFile, readdir } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import ts from 'typescript';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distRoot = path.join(projectRoot, 'dist');
@@ -23,13 +24,30 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/resources/index.html'),
   ...locales.map((locale) => locale + '/research/index.html'),
 ];
-const categoryIds = [
-  'banking-fundamentals','central-banking','commercial-retail-banking','corporate-investment-banking','islamic-banking',
-  'banking-accounting','regulation-supervision','risk-management','treasury-alm','financial-markets','payments-infrastructure',
-  'digital-banking','fintech','open-banking','core-banking','ai-banking','banking-data-analytics','blockchain-tokenization',
-  'aml-kyc','cyber-resilience','trade-finance','sustainable-finance','financial-inclusion','banking-research','banking-software',
-  'financial-datasets','developer-resources','books','courses','media','associations','careers','regional-banking','glossaries','open-source',
-];
+const knowledgePath = path.join(projectRoot, 'src/data/knowledge.ts');
+const knowledgeText = await readFile(knowledgePath, 'utf8');
+const knowledgeAst = ts.createSourceFile(knowledgePath, knowledgeText, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+let categoryArray;
+function findCategoryArray(node) {
+  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === 'categories' && node.initializer && ts.isArrayLiteralExpression(node.initializer)) {
+    categoryArray = node.initializer;
+  }
+  ts.forEachChild(node, findCategoryArray);
+}
+findCategoryArray(knowledgeAst);
+if (!categoryArray) {
+  console.error('Could not read the canonical categories array from src/data/knowledge.ts.');
+  process.exit(1);
+}
+const categoryIds = categoryArray.elements.map((element) => {
+  if (!ts.isObjectLiteralExpression(element)) return null;
+  const id = element.properties.find((property) => ts.isPropertyAssignment(property) && property.name && (ts.isIdentifier(property.name) || ts.isStringLiteral(property.name)) && property.name.text === 'id');
+  return id && ts.isPropertyAssignment(id) && ts.isStringLiteral(id.initializer) ? id.initializer.text : null;
+});
+if (categoryIds.some((id) => !id) || new Set(categoryIds).size !== categoryIds.length) {
+  console.error('Canonical taxonomy contains a missing or duplicate category ID.');
+  process.exit(1);
+}
 for (const locale of locales) for (const id of categoryIds) requiredPages.push(locale + '/knowledge/' + id + '/index.html');
 
 async function exists(filePath) {
