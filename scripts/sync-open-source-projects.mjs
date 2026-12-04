@@ -38,7 +38,7 @@ const categories = [
   ["32","careers","Banking Careers and Professional Development","32-careers.md"],
   ["33","regional-banking","Global Banking Systems, Regulation and Country Directory","33-regional-banking.md"],
   ["34","glossaries","Glossaries and Reference Libraries","34-glossaries.md"],
-  ["35","open-source","Open-Source Communities","35-open-source.md"]
+  ["35","open-source","Open-Source Banking, Financial Software and Developer Communities","35-open-source.md"]
 ];
 const startMarker = '<!-- OPEN_SOURCE_PROJECTS:START -->';
 const endMarker = '<!-- OPEN_SOURCE_PROJECTS:END -->';
