@@ -58,10 +58,12 @@ for (const category of categories) {
   const heading = '## ' + category[0] + '. ' + category[2];
   const start = guide.indexOf(heading);
   if (start < 0) { failures.push('Missing guide category heading: ' + heading); continue; }
-  const next = categories.find((candidate) =>
-    (Number(candidate[0]) <= 27) === (guideKey === 'core') &&
-    guide.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start
-  );
+  const next = categories.find((candidate) => {
+    const candidateNumber = Number(candidate[0]);
+    const candidateGuideKey = candidateNumber <= 12 ? 'early' : candidateNumber <= 27 ? 'core' : 'additional';
+    return candidateGuideKey === guideKey &&
+      guide.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start;
+  });
   const end = next ? guide.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : guide.length;
   if (end < 0) { failures.push('Could not find end boundary for ' + heading); continue; }
   let section = guide.slice(start, end);
