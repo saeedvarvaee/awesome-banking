@@ -10,7 +10,10 @@ import openSourceProjects from '../../../data/open-source-projects.json';
 import { monetaryInstitutions, supervisoryAuthorities } from '../../../data/monetary-institutions';
 
 export function getStaticPaths() {
-  return locales.flatMap((locale) => categories.map((category) => ({
+  // The books domain has a dedicated route at /[locale]/knowledge/books.
+  // Exclude it here to avoid generating a duplicate route for every locale.
+  const slugGuides = categories.filter((category) => category.id !== 'books');
+  return locales.flatMap((locale) => slugGuides.map((category) => ({
     params: { locale: locale.code, slug: category.id },
     props: { category },
   })));
