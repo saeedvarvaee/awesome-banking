@@ -25,13 +25,13 @@ async function optionalGet(endpoint) {
   try { return await get(endpoint); }
   catch (error) { return { unavailable: String(error?.message ?? error) }; }
 }
-const [repoInfo, commits, releases, issues, pulls, runs, trafficViews, trafficClones] = await Promise.all([
-  get(''),
+const repoInfo = await get('');
+const [commits, releases, issues, pulls, runs, trafficViews, trafficClones] = await Promise.all([
   get('/commits?per_page=1'),
   get('/releases?per_page=1'),
   get('/issues?state=open&per_page=100'),
   get('/pulls?state=open&per_page=100'),
-  get('/actions/runs?per_page=10'),
+  get('/actions/runs?branch=' + encodeURIComponent(repoInfo.default_branch) + '&per_page=10'),
   optionalGet('/traffic/views'),
   optionalGet('/traffic/clones'),
 ]);
@@ -52,6 +52,7 @@ const latestRelease = releases[0] ? {
 const recentRuns = runs.workflow_runs.map((run) => ({
   name: run.name,
   event: run.event,
+  branch: run.head_branch,
   status: run.status,
   conclusion: run.conclusion,
   createdAt: run.created_at,
@@ -62,7 +63,7 @@ const checkedAt = new Date().toISOString();
 const daysSincePush = repoInfo.pushed_at ? Math.floor((Date.now() - Date.parse(repoInfo.pushed_at)) / 86400000) : null;
 const attentionFlags = [];
 if (daysSincePush !== null && daysSincePush > 90) attentionFlags.push('No repository push activity in the last 90 days.');
-if (recentRuns.some((run) => run.conclusion === 'failure')) attentionFlags.push('At least one of the ten most recent workflow runs failed.');
+if (recentRuns.some((run) => run.status === 'completed' && run.conclusion === 'failure')) attentionFlags.push('At least one of the ten most recent default-branch workflow runs failed.');
 const report = {
   checkedAt,
   repository,
