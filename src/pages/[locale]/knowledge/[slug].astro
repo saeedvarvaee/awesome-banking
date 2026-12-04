@@ -147,6 +147,38 @@ const accessLabels = {
           <article><h3>{guideCopy.controls}</h3><ul>{guide.controlPoints.map((item) => <li>{item}</li>)}</ul></article>
           <article><h3>{guideCopy.questions}</h3><ul>{guide.analystQuestions.map((item) => <li>{item}</li>)}</ul></article>
         </div>
+        {guide.learningSequence?.length ? (
+          <section class="learning-sequence" aria-labelledby="learning-sequence-title">
+            <p class="section-kicker">04 / STUDY PLAN</p>
+            <h3 id="learning-sequence-title">A structured learning sequence</h3>
+            <div class="learning-sequence-grid">{guide.learningSequence.map((step) => <article><h4>{step.stage}</h4><p>{step.objective}</p></article>)}</div>
+          </section>
+        ) : null}
+        {guide.learningResources?.length ? (
+          <section class="learning-library" aria-labelledby="learning-library-title">
+            <p class="section-kicker">05 / CURATED LEARNING LIBRARY</p>
+            <h3 id="learning-library-title">Books, courses, lectures and primary references</h3>
+            <p class="learning-library-intro">Resources are selected for a defined learning purpose. Access labels describe the publisher’s route, not a guarantee of free full text.</p>
+            <div class="learning-library-grid">{guide.learningResources.map((item) => (
+              <article class="learning-resource-card">
+                <div class="learning-resource-meta"><span>{item.format}</span><span>{item.access}</span></div>
+                <h4><a href={item.url} target="_blank" rel="noopener noreferrer">{item.title}</a></h4>
+                <p class="learning-resource-publisher">{item.publisher}</p>
+                <p>{item.description}</p>
+                <a class="learning-resource-link" href={item.url} target="_blank" rel="noopener noreferrer">Open source ↗</a>
+              </article>
+            ))}</div>
+          </section>
+        ) : null}
+        {guide.practicalExercises?.length ? (
+          <section class="practical-exercises" aria-labelledby="practical-exercises-title">
+            <p class="section-kicker">06 / APPLY THE KNOWLEDGE</p>
+            <h3 id="practical-exercises-title">Practical exercises</h3>
+            <div class="practical-exercises-grid">{guide.practicalExercises.map((item) => (
+              <article><h4>{item.title}</h4><p>{item.task}</p><small>{item.source}</small><a href={item.url} target="_blank" rel="noopener noreferrer">Open supporting source ↗</a></article>
+            ))}</div>
+          </section>
+        ) : null}
       </div>
     </section>
   ) : locale !== 'en' ? (
@@ -176,13 +208,26 @@ const accessLabels = {
 .guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
 .guide-grid ul{margin:0;padding-inline-start:1.2rem}
 .guide-grid li+li{margin-top:.55rem}
+.learning-sequence,.learning-library,.practical-exercises{margin-top:2rem}
+.learning-sequence>h3,.learning-library>h3,.practical-exercises>h3{margin:.5rem 0 1rem;font-size:1.55rem}
+.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.learning-sequence-grid article,.learning-resource-card,.practical-exercises-grid article{padding:1.15rem;border:1px solid #dfe4eb;background:#fff}
+.learning-sequence-grid h4,.learning-resource-card h4,.practical-exercises-grid h4{margin:0 0 .55rem;font-size:1rem}
+.learning-sequence-grid p,.learning-resource-card p,.practical-exercises-grid p{margin:.35rem 0;color:#596579;font-size:.88rem;line-height:1.75}
+.learning-library-intro{max-width:780px;color:#596579;line-height:1.75}
+.learning-resource-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem;margin-bottom:.75rem;color:#8b6a30;font-size:.68rem;font-weight:650}
+.learning-resource-card h4 a{color:#172438;text-decoration:none}
+.learning-resource-card h4 a:hover{text-decoration:underline}
+.learning-resource-publisher{font-size:.76rem!important;font-weight:650}
+.learning-resource-link,.practical-exercises-grid a{display:inline-block;margin-top:.7rem;color:#8b6a30;font-size:.78rem;font-weight:650;text-decoration:none}
+.practical-exercises-grid small{display:block;color:#8b6a30;line-height:1.65}
 .localized-guide-note{padding:1.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f5f6f8;color:#596579}
 .localized-guide-note a{color:#8b6a30;font-weight:650}
 .related-fields{padding-top:2rem}
 .related-fields-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
 .related-fields-grid a{display:flex;justify-content:space-between;gap:1rem;padding:1rem;border:1px solid #dfe4eb;background:#fff;color:#344054;text-decoration:none}
 .related-fields-grid a:hover{border-color:#c9a96b}
-@media(max-width:760px){.guide-grid,.related-fields-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.guide-grid,.related-fields-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid{grid-template-columns:1fr}}
 
 .project-library{padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f7f8fb}
 .project-library-inner{max-width:var(--content-width);margin-inline:auto}
