@@ -16,7 +16,7 @@
 
 <img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" />
 
-**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **105 project entries** &nbsp;·&nbsp; **96 unique repositories**
+**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **124 project entries** &nbsp;·&nbsp; **115 unique repositories**
 
 [Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [FinTech Ecosystem](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [AML, KYC & Financial Crime](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
@@ -1907,6 +1907,10 @@ Prefer original institutions, dated content and the version of the rule in force
 - [#016 · OpenSanctions](#project-016)
 - [#055 · ERC-3643](#project-055)
 - [#057 · T-REX by Tokeny](#project-057)
+- [#106 · yente](#project-106)
+- [#107 · FollowTheMoney](#project-107)
+- [#108 · Aleph](#project-108)
+- [#109 · AML Platform (community project)](#project-109)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -2247,6 +2251,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [#083 · CLIMADA](#project-083)
 - [#084 · CLIMADA Petals](#project-084)
 - [#085 · PACTA Analysis](#project-085)
+- [#110 · Wazuh](#project-110)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -4713,6 +4718,10 @@ SQL and relational modelling → banking data domains and accounting events → 
 - [#084 · CLIMADA Petals](#project-084)
 - [#086 · GreenLang (repository link unverified)](#project-086)
 - [#088 · Apache Kafka](#project-088)
+- [#106 · yente](#project-106)
+- [#107 · FollowTheMoney](#project-107)
+- [#108 · Aleph](#project-108)
+- [#109 · AML Platform (community project)](#project-109)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -5109,9 +5118,74 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHA
 
 </details>
 
+<a id="project-106"></a>
+<details>
+<summary><strong>#106 · yente</strong> — An entity-resolution and screening API designed to query OpenSanctions datasets and return ranked candidate matches.</summary>
+
+<p><a href="https://github.com/opensanctions/yente"><img src="https://opengraph.githubassets.com/1/opensanctions/yente" alt="GitHub repository preview for yente" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/opensanctions/yente?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/yente?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/yente?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [opensanctions/yente](https://github.com/opensanctions/yente)
+
+**Practical banking use:** Prototype name screening, transliteration tests, entity resolution and analyst review using synthetic identities; do not treat a score as a confirmed match.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-107"></a>
+<details>
+<summary><strong>#107 · FollowTheMoney</strong> — A data model and tooling for representing people, companies, assets and relationships in structured investigative datasets.</summary>
+
+<p><a href="https://github.com/opensanctions/followthemoney"><img src="https://opengraph.githubassets.com/1/opensanctions/followthemoney" alt="GitHub repository preview for FollowTheMoney" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/opensanctions/followthemoney?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/followthemoney?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/followthemoney?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [opensanctions/followthemoney](https://github.com/opensanctions/followthemoney)
+
+**Practical banking use:** Model beneficial-ownership chains, connected entities and asset relationships in a synthetic financial-investigation graph.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-108"></a>
+<details>
+<summary><strong>#108 · Aleph</strong> — An open-source platform for searching, linking and analysing large collections of documents and structured investigative data.</summary>
+
+<p><a href="https://github.com/opensanctions/aleph"><img src="https://opengraph.githubassets.com/1/opensanctions/aleph" alt="GitHub repository preview for Aleph" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/opensanctions/aleph?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/aleph?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/aleph?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [opensanctions/aleph](https://github.com/opensanctions/aleph)
+
+**Practical banking use:** Explore document search, entity linking and evidence discovery for controlled research collections with lawful data access.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-109"></a>
+<details>
+<summary><strong>#109 · AML Platform (community project)</strong> — A community-built AML application combining sanctions screening, local watchlists, transaction monitoring, case management and analyst workflows.</summary>
+
+<p><a href="https://github.com/intuon-technologies/AML"><img src="https://opengraph.githubassets.com/1/intuon-technologies/AML" alt="GitHub repository preview for AML Platform (community project)" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/intuon-technologies/AML?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/intuon-technologies/AML?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/intuon-technologies/AML?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [intuon-technologies/AML](https://github.com/intuon-technologies/AML)
+
+**Practical banking use:** Use as a code-reading and architecture reference only. Review its documented maturity, licensing, security hardening, data rights and known limitations before any deployment.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
 ### Related project cross-references
 
 - [#056 · ONCHAINID](#project-056)
+- [#115 · MISP](#project-115)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -5228,6 +5302,246 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 **Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
 **Practical banking use:** Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-110"></a>
+<details>
+<summary><strong>#110 · Wazuh</strong> — Open-source security monitoring platform for endpoint telemetry, log analysis, configuration assessment and security operations.</summary>
+
+<p><a href="https://github.com/wazuh/wazuh"><img src="https://opengraph.githubassets.com/1/wazuh/wazuh" alt="GitHub repository preview for Wazuh" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/wazuh/wazuh?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/wazuh/wazuh?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/wazuh/wazuh?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [wazuh/wazuh](https://github.com/wazuh/wazuh)
+
+**Practical banking use:** Use it to build a controlled SOC learning environment and evaluate endpoint coverage, detections and response workflows.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-111"></a>
+<details>
+<summary><strong>#111 · Security Onion</strong> — Integrated platform for network security monitoring, threat hunting and log analysis.</summary>
+
+<p><a href="https://github.com/Security-Onion-Solutions/securityonion"><img src="https://opengraph.githubassets.com/1/Security-Onion-Solutions/securityonion" alt="GitHub repository preview for Security Onion" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Security-Onion-Solutions/securityonion?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Security-Onion-Solutions/securityonion?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [Security-Onion-Solutions/securityonion](https://github.com/Security-Onion-Solutions/securityonion)
+
+**Practical banking use:** Use it to study network telemetry and defensive investigation workflows in a lab.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-112"></a>
+<details>
+<summary><strong>#112 · Zeek</strong> — Network security monitoring framework that produces rich protocol-aware telemetry.</summary>
+
+<p><a href="https://github.com/zeek/zeek"><img src="https://opengraph.githubassets.com/1/zeek/zeek" alt="GitHub repository preview for Zeek" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/zeek/zeek?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/zeek/zeek?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/zeek/zeek?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [zeek/zeek](https://github.com/zeek/zeek)
+
+**Practical banking use:** Use it to analyse network metadata and build detections for authorised network environments.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-113"></a>
+<details>
+<summary><strong>#113 · Suricata</strong> — Open-source network IDS, IPS and network security monitoring engine.</summary>
+
+<p><a href="https://github.com/OISF/suricata"><img src="https://opengraph.githubassets.com/1/OISF/suricata" alt="GitHub repository preview for Suricata" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/OISF/suricata?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OISF/suricata?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OISF/suricata?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [OISF/suricata](https://github.com/OISF/suricata)
+
+**Practical banking use:** Use it to learn signature-based network detection and inspect alerts in a controlled lab.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-114"></a>
+<details>
+<summary><strong>#114 · Velociraptor</strong> — Endpoint visibility, digital forensics and incident-response collection platform.</summary>
+
+<p><a href="https://github.com/Velocidex/velociraptor"><img src="https://opengraph.githubassets.com/1/Velocidex/velociraptor" alt="GitHub repository preview for Velociraptor" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/Velocidex/velociraptor?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Velocidex/velociraptor?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Velocidex/velociraptor?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor)
+
+**Practical banking use:** Use it to practise forensic collection and endpoint investigation with synthetic lab endpoints.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-115"></a>
+<details>
+<summary><strong>#115 · MISP</strong> — Threat-intelligence sharing platform for structured indicators and collaborative analysis.</summary>
+
+<p><a href="https://github.com/MISP/MISP"><img src="https://opengraph.githubassets.com/1/MISP/MISP" alt="GitHub repository preview for MISP" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/MISP/MISP?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/MISP/MISP?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/MISP/MISP?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [MISP/MISP](https://github.com/MISP/MISP)
+
+**Practical banking use:** Use it to model threat-intelligence ingestion, enrichment and sharing workflows.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-116"></a>
+<details>
+<summary><strong>#116 · OpenCTI</strong> — Cyber threat-intelligence knowledge platform for connecting actors, campaigns, observables and reports.</summary>
+
+<p><a href="https://github.com/OpenCTI-Platform/opencti"><img src="https://opengraph.githubassets.com/1/OpenCTI-Platform/opencti" alt="GitHub repository preview for OpenCTI" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenCTI-Platform/opencti?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenCTI-Platform/opencti?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti)
+
+**Practical banking use:** Use it to organise threat intelligence and relate adversary activity to banking assets.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-117"></a>
+<details>
+<summary><strong>#117 · Shuffle</strong> — Security workflow automation and SOAR platform.</summary>
+
+<p><a href="https://github.com/Shuffle/Shuffle"><img src="https://opengraph.githubassets.com/1/Shuffle/Shuffle" alt="GitHub repository preview for Shuffle" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/Shuffle/Shuffle?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Shuffle/Shuffle?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Shuffle/Shuffle?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [Shuffle/Shuffle](https://github.com/Shuffle/Shuffle)
+
+**Practical banking use:** Use it to prototype alert enrichment and analyst approval workflows without autonomous production actions.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-118"></a>
+<details>
+<summary><strong>#118 · MITRE CALDERA</strong> — Adversary-emulation platform for controlled security validation.</summary>
+
+<p><a href="https://github.com/mitre/caldera"><img src="https://opengraph.githubassets.com/1/mitre/caldera" alt="GitHub repository preview for MITRE CALDERA" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/mitre/caldera?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mitre/caldera?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mitre/caldera?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [mitre/caldera](https://github.com/mitre/caldera)
+
+**Practical banking use:** Use it to validate defensive detections in an isolated lab with explicit rules of engagement.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-119"></a>
+<details>
+<summary><strong>#119 · Atomic Red Team</strong> — Library of small, ATT&amp;CK-mapped tests for security-control validation.</summary>
+
+<p><a href="https://github.com/redcanaryco/atomic-red-team"><img src="https://opengraph.githubassets.com/1/redcanaryco/atomic-red-team" alt="GitHub repository preview for Atomic Red Team" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/redcanaryco/atomic-red-team?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/redcanaryco/atomic-red-team?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/redcanaryco/atomic-red-team?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team)
+
+**Practical banking use:** Use it to test whether approved defensive telemetry and detections observe known techniques.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-120"></a>
+<details>
+<summary><strong>#120 · OWASP ZAP</strong> — Open-source web application security testing proxy and scanner.</summary>
+
+<p><a href="https://github.com/zaproxy/zaproxy"><img src="https://opengraph.githubassets.com/1/zaproxy/zaproxy" alt="GitHub repository preview for OWASP ZAP" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/zaproxy/zaproxy?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/zaproxy/zaproxy?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/zaproxy/zaproxy?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy)
+
+**Practical banking use:** Use it to assess deliberately vulnerable applications and authorised test environments.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-121"></a>
+<details>
+<summary><strong>#121 · Trivy</strong> — Scanner for vulnerabilities, misconfigurations, secrets and software components.</summary>
+
+<p><a href="https://github.com/aquasecurity/trivy"><img src="https://opengraph.githubassets.com/1/aquasecurity/trivy" alt="GitHub repository preview for Trivy" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/aquasecurity/trivy?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aquasecurity/trivy?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aquasecurity/trivy?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+
+**Practical banking use:** Use it to add image, repository and infrastructure scanning to a secure software pipeline.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-122"></a>
+<details>
+<summary><strong>#122 · Gitleaks</strong> — Secret-scanning tool for detecting exposed credentials in repositories and files.</summary>
+
+<p><a href="https://github.com/gitleaks/gitleaks"><img src="https://opengraph.githubassets.com/1/gitleaks/gitleaks" alt="GitHub repository preview for Gitleaks" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/gitleaks/gitleaks?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/gitleaks/gitleaks?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/gitleaks/gitleaks?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks)
+
+**Practical banking use:** Use it to prevent accidental credential commits and test repository hygiene.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-123"></a>
+<details>
+<summary><strong>#123 · Falco</strong> — Runtime threat-detection engine for hosts, containers and Kubernetes.</summary>
+
+<p><a href="https://github.com/falcosecurity/falco"><img src="https://opengraph.githubassets.com/1/falcosecurity/falco" alt="GitHub repository preview for Falco" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/falcosecurity/falco?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/falcosecurity/falco?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/falcosecurity/falco?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [falcosecurity/falco](https://github.com/falcosecurity/falco)
+
+**Practical banking use:** Use it to study runtime detections and suspicious workload behaviour.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-124"></a>
+<details>
+<summary><strong>#124 · OpenSSF Scorecard</strong> — Automated security-health checks for open-source software repositories.</summary>
+
+<p><a href="https://github.com/ossf/scorecard"><img src="https://opengraph.githubassets.com/1/ossf/scorecard" alt="GitHub repository preview for OpenSSF Scorecard" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/ossf/scorecard?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ossf/scorecard?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ossf/scorecard?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [ossf/scorecard](https://github.com/ossf/scorecard)
+
+**Practical banking use:** Use it to assess software supply-chain signals before selecting dependencies.
 
 **Maintenance status:** Listing only; maintenance status not audited
 
@@ -5764,6 +6078,10 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 - [#100 · FinTech GitHub Topic](#project-100)
 - [#101 · Apache Fineract](#project-101)
 - [#104 · Open Bank Project API](#project-104)
+- [#120 · OWASP ZAP](#project-120)
+- [#121 · Trivy](#project-121)
+- [#122 · Gitleaks](#project-122)
+- [#124 · OpenSSF Scorecard](#project-124)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
