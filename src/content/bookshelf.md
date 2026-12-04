@@ -15,8 +15,8 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| <img src="https://covers.openlibrary.org/b/isbn/9781119755647-M.jpg" alt="Cover of The Principles of Banking" width="84" /> | **[The Principles of Banking](https://www.wiley.com/)**<br/>Moorad Choudhry | Banking products, balance sheets, risk, and management. |
-| <img src="https://covers.openlibrary.org/b/isbn/9781292240336-M.jpg" alt="Cover of An Introduction to Banking" width="84" /> | **[An Introduction to Banking](https://books.google.com/books?q=An+Introduction+to+Banking+Casu+Girardone+Molyneux)**<br/>Barbara Casu, Claudia Girardone, and Philip Molyneux | Survey of banking institutions, products, regulation, and risk management. |
+| <img src="https://books.google.com/books/content?id=77GAEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of The Principles of Banking" width="84" /> | **[The Principles of Banking](https://www.wiley.com/)**<br/>Moorad Choudhry | Banking products, balance sheets, risk, and management. |
+| <img src="https://books.google.com/books/content?id=P2oXzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of An Introduction to Banking" width="84" /> | **[An Introduction to Banking](https://books.google.com/books?q=An+Introduction+to+Banking+Casu+Girardone+Molyneux)**<br/>Barbara Casu, Claudia Girardone, and Philip Molyneux | Survey of banking institutions, products, regulation, and risk management. |
 | <img src="https://covers.openlibrary.org/b/id/1178478-M.jpg" alt="Cover of Bank Management" width="84" /> | **[Bank Management](https://books.google.com/books?q=Bank+Management+Koch+MacDonald)**<br/>Timothy W. Koch and S. Scott MacDonald | Management of commercial-bank operations, assets, liabilities, capital, and performance. |
 | <img src="https://covers.openlibrary.org/b/id/4277015-M.jpg" alt="Cover of Commercial Bank Financial Management" width="84" /> | **[Commercial Bank Financial Management](https://books.google.com/books?q=Commercial+Bank+Financial+Management+Joseph+Sinkey)**<br/>Joseph F. Sinkey Jr. | Financial management of commercial banks, including liquidity, capital, and balance-sheet decisions. |
 | <img src="https://covers.openlibrary.org/b/id/12685805-M.jpg" alt="Cover of The Economics of Money, Banking and Financial Markets" width="84" /> | **[The Economics of Money, Banking and Financial Markets](https://www.pearson.com/)**<br/>Frederic S. Mishkin | Money supply, central banking, interest rates, and financial-market structure. |
@@ -104,8 +104,6 @@ This section studies verifiable mechanisms: lobbying disclosures, campaign finan
 
 ### Research records and primary-source tools
 
-### Research records and primary-source tools
-
 - [Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation](https://doi.org/10.1086/680933) — Deniz Igan and Prachi Mishra. Empirical study of lobbying, political connections, and financial deregulation.
 - **Primary-source tools:** [U.S. Senate Lobbying Disclosure](https://www.senate.gov/legislative/Public_Disclosure/LDA_reports.htm), [U.S. House Lobbying Disclosure](https://lobbyingdisclosure.house.gov/), [OpenSecrets](https://www.opensecrets.org/), [Congressional Record](https://www.congress.gov/congressional-record), [FRASER](https://fraser.stlouisfed.org/).
 ## 07. Jewish economic history, moneylending and banking
@@ -121,8 +119,6 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/id/4663652-M.jpg" alt="Cover of Jewish Bankers and the Holy See" width="84" /> | **[Jewish Bankers and the Holy See](https://www.routledge.com/Jewish-Bankers-and-the-Holy-See-RLE-Banking--Finance-From-the-Thirteenth/Poliakov/p/book/9780415751803)**<br/>Léon Poliakov | Historical study of Jewish banking and financial relations with the Holy See. |
 | <img src="https://covers.openlibrary.org/b/id/2470511-M.jpg" alt="Cover of The Politics of Jewish Commerce" width="84" /> | **[The Politics of Jewish Commerce](https://www.cambridge.org/)**<br/>Jonathan Karp | Historical analysis of Jewish commerce, political institutions, and economic life. |
 | <img src="https://pennsylvania-press-us.imgix.net/covers/9780812247305.jpg?auto=format&w=300" alt="Cover of Purchasing Power: The Economics of Modern Jewish History" width="84" /> | **[Purchasing Power: The Economics of Modern Jewish History](https://books.google.com/books?q=Purchasing+Power+The+Economics+of+Modern+Jewish+History)**<br/>Edited by Rebecca Kobrin and Adam Teller | Essays on the economic history of modern Jewish communities. |
-
-### Scholarly reference resources
 
 ### Scholarly reference resources
 
@@ -258,8 +254,6 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
 | <img src="https://www.ecgi.global/sites/default/files/styles/portrait/public/2023-11/the-green-swan.png?itok=MtbAWVnt" alt="Cover of The Green Swan" width="84" /> | **[The Green Swan: Central Banking and Financial Stability in the Age of Climate Change](https://www.bis.org/publ/othp31.htm)**<br/>Patrick Bolton, Morgan Després, Luiz Awazu Pereira da Silva, Frédéric Samama, and Romain Svartzman | BIS book, published in 2020. Official full-text PDF is available from the BIS. |
-
-### Institutional data and research resources
 
 ### Institutional data and research resources
 
