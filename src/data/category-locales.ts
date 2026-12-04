@@ -25,7 +25,7 @@ const content: Record<string, LocaleContent> = {
     descriptions: [
       'کارکردهای اصلی بانک، واسطه‌گری مالی، ساختار ترازنامه، مدل‌های درآمدی و جایگاه بانک در نظام مالی را بررسی می‌کند.',
       'سیاست پولی، عملیات بانک مرکزی، خلق پول، سازوکار انتقال نرخ بهره و طراحی نهادی نظام پولی را پوشش می‌دهد.',
-      "انواع بانک‌های تجاری و خرد، مدل کسب‌وکار، محصولات سپرده و تسهیلات، بانکداری اشخاص و بنگاه‌ها، اقتصاد مشتری و شعب، پلتفرم‌های فین‌تکی و طراحی طرح کسب‌وکار بانک را بررسی می‌کند.",
+      'انواع بانک‌های تجاری و خرد، مدل کسب‌وکار، محصولات سپرده و تسهیلات، بانکداری اشخاص و بنگاه‌ها، اقتصاد مشتری و شعب، پلتفرم‌های فین‌تکی و طراحی طرح کسب‌وکار بانک را بررسی می‌کند.',
       'تأمین مالی شرکت‌ها، بازار سرمایه بدهی و سهام، پذیره‌نویسی، ادغام و تملک و خدمات مالی به مشتریان نهادی را پوشش می‌دهد.',
       'قراردادهای مالی منطبق با شریعت، حاکمیت شرعی، مدیریت نقدینگی و ساختار بازارهای مالی اسلامی را توضیح می‌دهد.',
       'صورت‌های مالی بانک، استانداردهای گزارشگری، زیان اعتباری مورد انتظار، حاشیه سود و سنجش عملکرد را بررسی می‌کند.',
@@ -73,7 +73,7 @@ const content: Record<string, LocaleContent> = {
     descriptions: [
       'يتناول الوظائف الأساسية للبنوك والوساطة المالية والميزانيات العمومية ونماذج الأعمال ودور البنوك في النظام المالي.',
       'يغطي السياسة النقدية وعمليات البنك المركزي وخلق النقود وانتقال أسعار الفائدة والتصميم المؤسسي للنظام النقدي.',
-      "يتناول أنواع البنوك التجارية وبنوك التجزئة ونماذج الأعمال ومنتجات الودائع والتمويل وخدمات الأفراد والمنشآت واقتصاد العملاء والفروع ومنصات التكنولوجيا المالية وخطط الأعمال المصرفية.",
+      'يتناول أنواع البنوك التجارية وبنوك التجزئة ونماذج الأعمال ومنتجات الودائع والتمويل وخدمات الأفراد والمنشآت واقتصاد العملاء والفروع ومنصات التكنولوجيا المالية وخطط الأعمال المصرفية.',
       'يغطي تمويل الشركات وأسواق الدين والأسهم والاكتتاب والاستشارات وعمليات الاندماج والاستحواذ والخدمات المؤسسية.',
       'يشرح العقود المتوافقة مع الشريعة والحوكمة الشرعية وإدارة السيولة وهياكل الأسواق المالية الإسلامية.',
       'يتناول القوائم المالية للبنوك ومعايير المحاسبة والخسائر الائتمانية المتوقعة وهامش الفائدة وقياس الأداء.',
@@ -121,7 +121,7 @@ const content: Record<string, LocaleContent> = {
     descriptions: [
       '介绍银行的核心职能、金融中介、资产负债表、商业模式以及银行在金融体系中的作用。',
       '涵盖货币政策、中央银行操作、货币创造、利率传导机制和货币制度设计。',
-      "涵盖商业银行与零售银行类型、商业模式、存款和贷款产品、个人与企业银行业务、客户与网点经济、金融科技平台及银行商业计划。",
+      '涵盖商业银行与零售银行类型、商业模式、存款和贷款产品、个人与企业银行业务、客户与网点经济、金融科技平台及银行商业计划。',
       '涵盖企业融资、债券与股票资本市场、承销、并购顾问及机构金融服务。',
       '解释符合伊斯兰教法的金融合同、教法治理、流动性管理和伊斯兰金融市场结构。',
       '涵盖银行财务报表、会计准则、预期信用损失、净息差和绩效衡量。',
@@ -169,7 +169,7 @@ const content: Record<string, LocaleContent> = {
     descriptions: [
       'Explica las funciones bancarias, la intermediación financiera, los balances, los modelos de negocio y el papel de los bancos en el sistema financiero.',
       'Cubre la política monetaria, las operaciones de los bancos centrales, la creación de dinero y la transmisión de los tipos de interés.',
-      "Estudia los tipos de bancos comerciales y minoristas, modelos de negocio, depósitos y préstamos, banca personal y empresarial, economía de clientes y sucursales, plataformas fintech y planes de negocio bancarios.",
+      'Estudia los tipos de bancos comerciales y minoristas, modelos de negocio, depósitos y préstamos, banca personal y empresarial, economía de clientes y sucursales, plataformas fintech y planes de negocio bancarios.',
       'Abarca financiación corporativa, mercados de deuda y capital, suscripción, fusiones y adquisiciones y servicios institucionales.',
       'Explica contratos conformes con la sharía, gobernanza, gestión de liquidez y estructuras de los mercados financieros islámicos.',
       'Analiza estados financieros bancarios, normas contables, pérdidas crediticias esperadas, margen de interés y medición del rendimiento.',
@@ -217,7 +217,7 @@ const content: Record<string, LocaleContent> = {
     descriptions: [
       'Présente les fonctions bancaires, l’intermédiation financière, les bilans, les modèles économiques et le rôle des banques dans le système financier.',
       'Couvre la politique monétaire, les opérations des banques centrales, la création monétaire et la transmission des taux d’intérêt.',
-      "Étudie les types de banques commerciales et de détail, les modèles économiques, les dépôts et crédits, la banque des particuliers et des entreprises, l’économie des clients et agences, les plateformes fintech et les plans d’affaires bancaires.",
+      'Étudie les types de banques commerciales et de détail, les modèles économiques, les dépôts et crédits, la banque des particuliers et des entreprises, l’économie des clients et agences, les plateformes fintech et les plans d’affaires bancaires.',
       'Couvre le financement des entreprises, les marchés obligataires et actions, la souscription, les fusions-acquisitions et les services institutionnels.',
       'Explique les contrats conformes à la charia, la gouvernance, la gestion de liquidité et les structures des marchés financiers islamiques.',
       'Analyse les états financiers bancaires, les normes comptables, les pertes de crédit attendues, la marge nette d’intérêt et la performance.',
@@ -265,7 +265,7 @@ const content: Record<string, LocaleContent> = {
     descriptions: [
       'बैंकों के मुख्य कार्यों, वित्तीय मध्यस्थता, बैलेंस शीट, व्यवसाय मॉडल और वित्तीय प्रणाली में बैंकों की भूमिका को समझाता है।',
       'मौद्रिक नीति, केंद्रीय बैंक संचालन, मुद्रा सृजन, ब्याज दर संचरण और मौद्रिक व्यवस्था की संस्थागत संरचना को कवर करता है।',
-      "वाणिज्यिक और खुदरा बैंकों के प्रकार, व्यवसाय मॉडल, जमा और ऋण उत्पाद, व्यक्तिगत और व्यावसायिक बैंकिंग, ग्राहक और शाखा अर्थशास्त्र, फिनटेक प्लेटफ़ॉर्म तथा बैंक व्यवसाय योजनाओं का अध्ययन।",
+      'वाणिज्यिक और खुदरा बैंकों के प्रकार, व्यवसाय मॉडल, जमा और ऋण उत्पाद, व्यक्तिगत और व्यावसायिक बैंकिंग, ग्राहक और शाखा अर्थशास्त्र, फिनटेक प्लेटफ़ॉर्म तथा बैंक व्यवसाय योजनाओं का अध्ययन।',
       'कॉर्पोरेट वित्तपोषण, ऋण और इक्विटी पूँजी बाजार, अंडरराइटिंग, विलय-अधिग्रहण और संस्थागत सेवाओं को कवर करता है।',
       'शरिया-अनुरूप अनुबंधों, शरिया शासन, तरलता प्रबंधन और इस्लामी वित्तीय बाजार संरचनाओं को समझाता है।',
       'बैंक वित्तीय विवरण, लेखांकन मानक, अपेक्षित ऋण हानि, शुद्ध ब्याज मार्जिन और प्रदर्शन मापन का विश्लेषण करता है।',
