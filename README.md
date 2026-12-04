@@ -1111,12 +1111,12 @@ Definitions differ across regulators and accounting systems. Preserve numerator,
 ### 5.17. Books, research papers and learning materials
 
 **Core textbooks and reference works**
-- *Islamic Finance: Principles and Practice* — Hans Visser. A broad introduction to the institutional and contractual architecture.
-- *An Introduction to Islamic Finance* — Mufti Muhammad Taqi Usmani. A juristic introduction to major modes of Islamic finance; read alongside contemporary standards and critical research.
-- *Islamic Banking and Finance: New Perspectives on Profit-Sharing and Risk* — a useful subject area for deeper work on risk allocation and institutional design; verify bibliographic details before adding a specific edition to a formal syllabus.
-- *Understanding Islamic Finance* — Muhammad Ayub. A practical overview of products, contracts and financial-market applications.
-- *Islamic Finance: Law, Economics, and Practice* — Mahmoud A. El-Gamal. A critical economic and legal analysis of modern Islamic finance and its relationship with conventional finance.
-- *Islamic Banking and Finance: What It Is and What It Could Be* — essays and research by scholars in the field; use publisher and library catalogues to verify editions and authorship before citation.
+- *Islamic Finance: Principles and Practice* (3rd edition) — Hans Visser, Edward Elgar. A critical overview of ideas, institutions, products, markets and tensions between principles and market practice. [Publisher](https://www.e-elgar.com/shop/gbp/islamic-finance-9781786433497.html).
+- *Understanding Islamic Finance* — Muhammad Ayub, Wiley. Covers fiqh of transactions, contracts, deposits, financing, risk management, accounting, sukuk and takaful. [Wiley](https://www.wiley.com/en-gb/understanding-islamic-finance-p-9780470030691).
+- *Islamic Finance: Law, Economics, and Practice* — Mahmoud A. El-Gamal, Cambridge University Press. A critical treatment of legal form, economic substance, Shariah boards and regulatory arbitrage. [Publisher front matter](https://assets.cambridge.org/97805218/64145/frontmatter/9780521864145_frontmatter.pdf).
+- *Introduction to Islamic Banking & Finance: Principles and Practice* — Kabir Hassan, Rasem Kayed and Umar Aimhanosi Oseni, Pearson. Covers contract law, products, accounting, governance, sukuk, takaful, microfinance and risk. [Pearson](https://www.pearson.com/en-gb/subject-catalog/p/introduction-to-islamic-banking--finance-principles-and-practice/P200000004416/9780273737315).
+- *Islamic Banking and Finance: Definitive Texts and Cases* — O. Masood, Palgrave Macmillan. Comparative research and practitioner cases across jurisdictions. [Springer Nature](https://link.springer.com/book/9780230338395).
+- *Islamic Banking and Finance: Theory and Practice* — State Bank of Pakistan. Institutional reference on theory, practical application, alternatives to interest and unresolved issues. [SBP publication information](https://www.sbp.org.pk/publications/islamic/book1/about.pdf).
 - AAOIFI Shariah Standards and Financial Accounting Standards are essential professional references, not substitutes for textbooks or national law.
 
 **Institutional research and papers**
