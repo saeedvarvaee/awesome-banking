@@ -831,7 +831,6 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 - [Chambers and Partners — Banking & Finance 2026](https://practiceguides.chambers.com/practice-guides/banking-finance-2026/) — comparative legal context across jurisdictions.
 
 **Editorial boundary:** CIB products, documentation and regulatory obligations are jurisdiction-dependent. These resources are starting points, not legal or credit advice. Market conventions are not universal rules, and numerical examples should be labelled illustrative unless tied to disclosed transaction data.
----
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -841,6 +840,9 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 - [#070 · FinanceToolkit](#project-070)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
+
+
+---
 
 ## 05. Islamic Banking and Finance
 
