@@ -277,6 +277,33 @@ Membership notes below summarise publicly stated routes. Where an organisation d
 - [Alternative Investment Management Association (AIMA)](https://www.aima.org/) — Alternative investment managers and service providers; corporate membership.
 - [Global Association of Central Counterparties (CCP Global)](https://ccp-global.org/) — Central counterparties and clearing infrastructure; institutional membership.
 
+
+
+### 11. Additional cross-border networks and specialist institutions
+
+- [Association of African Central Banks (AACB)](https://www.aacb.org/) — A regional association of African central banks. Participation is institutional through member central banks, not an individual career membership.
+- [Network for Greening the Financial System (NGFS)](https://www.ngfs.net/en/about-us/membership) — A global network of central banks and prudential supervisors working on climate and nature-related financial risks. Members are central banks and supervisory authorities; observers are admitted under the network's charter. The published membership page reported 154 members across more than 97 countries as of 4 November 2026.
+- [SADC Banking Association](https://sadcbanking.org/) — Regional cooperation among banking associations and financial-sector bodies in the Southern African Development Community. Participation is institutional through national banking associations.
+- [Bankers Association for Finance and Trade (BAFT)](https://baft.org/) — Global association for transaction banking, trade finance, correspondent banking, supply-chain finance and payments. Membership is primarily for financial institutions and eligible service providers; member tools, directory access and working groups are tied to the membership account.
+- [Global Banking Education Standards Board (GBESB)](https://www.globalbankingstandards.org/membership) — Network of banking institutes, training centres, professional bodies and education institutions. Membership is institutional; the published directory includes banking institutes and professional education organisations across Africa, Europe and Asia.
+- [International Institute of Banking (IIB)](https://www.iib.org/) — Network of international banks, banking associations and associate professional members. Review the current member directory for organisation-level participation and associate categories.
+- [International Operational Risk Working Group (IORWG)](https://www.iorwg.org/iorwg/en/sections/members/) — Cross-border community of central banks and supervisory authorities focused on operational risk and resilience. Membership is institutional and authority-based.
+- [Association of Supervisors of Banks of the Americas (ASBA)](https://www.asbasupervision.org/) — Regional cooperation among banking supervisors in the Americas. Participation is for supervisory authorities and central-bank institutions.
+- [Centre for Latin American Monetary Studies (CEMLA)](https://www.cemla.org/) — Central-bank and monetary-policy research and training network for Latin America and the Caribbean. Institutional membership is the principal route.
+- [African Securities Exchanges Association (ASEA)](https://african-exchanges.org/) — Network for African securities exchanges and capital-market infrastructure. Membership is institutional.
+- [Arab Federation of Capital Markets (AFCM)](https://afcm.org/) — Cooperation among Arab stock exchanges, clearing houses, depositories and market institutions. Membership is institutional.
+- [Asia Securities Industry & Financial Markets Association (ASIFMA)](https://www.asifma.org/) — Regional association for banks, brokers, asset managers and capital-market participants in Asia. Membership is corporate/institutional.
+- [ACI Financial Markets Association](https://www.acifma.com/) — Professional association for treasury, foreign exchange, money markets and financial-market dealing. Individual and corporate participation routes are available; check national chapter and current grade requirements.
+- [International Union for Housing Finance (IUHF)](https://www.housingfinance.org/) — Global network for housing-finance institutions, mortgage lenders and housing-finance agencies. Membership is primarily institutional.
+
+#### Iran and Iranian participation in international banking networks
+
+- [Asian Bankers Association — member directory](https://www.aba.org.tw/members/) — The official member directory lists several Iranian financial institutions, including Ayandeh Bank, EN Bank, Bank Pasargad, Shahr Bank, Karafarin Bank, Saman Bank, Refah Kargaran Bank, Tourism Bank, Sina Bank, Bank Hekmat Iranian and Tamadon Investment Bank. This is **institutional bank membership**, not a direct individual membership route. The directory is a snapshot and should be rechecked before treating any named bank's status as current.
+- [Iranian banking industry association listing](https://traidb.net/Associations) — A third-party directory refers to an Iranian banking-industry association established in 2015. The directory page has a potentially confusing English/Persian naming mismatch with an unrelated bunkering label, so it is not treated here as a verified official membership destination. Confirm its legal name, registration, official website and current activity through the Iran Chamber of Commerce or relevant registry before applying.
+- [Iranian Association of Certified Public Accountants (IACPA)](https://www.iacpa.ir/) — Relevant to banking audit, financial reporting and assurance. Membership is governed by Iranian professional and legal qualification rules; it is not an open international student network.
+- [Iran Chamber of Commerce, Industries, Mines and Agriculture](https://iccima.ir/) — A route to identify registered Iranian economic associations and sectoral bodies. Chamber membership and professional association membership are distinct and may have different eligibility rules.
+
+
 ### 10. Membership, certification and participation: important distinctions
 
 1. **Trade association membership** represents an institution or industry. It rarely gives an individual the right to describe themselves as certified or chartered.
