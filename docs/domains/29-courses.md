@@ -2,64 +2,387 @@
 
 ## 29. Online Courses and Certifications
 
-Course availability, pricing, eligibility, certificates, and free audit options can change. Check the provider's current terms before enrolling.
+A curated directory of structured learning for banking, finance, economics, financial markets, accounting, investment management, risk, compliance, insurance, trade finance, fintech and financial technology. The emphasis is on courses from universities, central banks, multilateral institutions, regulators, professional associations and established specialist providers.
 
-### Central Banking and Financial Regulation
+**How to read access and credential labels**
 
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
-- [BIS FSI Connect](https://www.bis.org/fsi/fsiconnect.htm)
-- [IMF Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC)
-- [IMF Courses on edX](https://www.edx.org/school/imfx)
-- [World Bank Open Learning Campus](https://olc.worldbank.org/)
-- [Federal Reserve Education](https://www.federalreserveeducation.org/)
+- **Free course + free certificate:** the learning content and the stated completion credential are available without a course fee, subject to the provider's enrolment and assessment requirements.
+- **Free course + free statement or badge:** the provider issues a statement of participation or digital badge. This is useful evidence of learning, but it is not necessarily an accredited professional qualification or academic credit.
+- **Free audit / paid certificate:** course content may be studied without payment, while a verified or shareable platform certificate generally requires payment or financial aid.
+- **Paid professional qualification:** examination, membership, tuition or certification fees apply. These are included because they are relevant industry credentials, not because they are free.
+- **Free access with eligibility or institutional restrictions:** access may depend on country, employer, university, government affiliation, a library terminal or a limited enrolment window.
 
-### Banking and Finance
+Credential terms can change. Confirm the current course page, assessment requirements, regional availability and certificate fee before enrolling. A completion certificate is not equivalent to a regulated licence, university credit, professional designation or accreditation unless the issuer explicitly says so.
 
-- [Coursera - Banking and Financial Institutions](https://www.coursera.org/learn/banking-and-financial-institutions)
-- [Coursera - Financial Regulation in Emerging Markets](https://www.coursera.org/learn/financial-regulation)
-- [edX](https://www.edx.org/)
+### Start here: high-value free courses with a free certificate
+
+These are the strongest starting points in this directory when the priority is relevant financial learning without paying for the course or its stated completion certificate.
+
+| Course | Provider | Focus | Access and credential |
+|---|---|---|---|
+| [Financial Development and Financial Inclusion](https://www.unsdglearn.org/courses/financial-development-and-financial-inclusion/) | European Investment Bank / IMF via UN SDG:Learn | Financial-sector development, banks, capital markets, SME finance, inclusion, fintech and policy | Free; certificate listed by UN SDG:Learn |
+| [Financial Market Analysis (FMAx)](https://www.unsdglearn.org/courses/financial-market-analysis-fmax/) | IMF via UN SDG:Learn | Financial instruments, fixed-income and equity pricing, yield curves, portfolios and risk management | Free; certificate listed by UN SDG:Learn |
+| [SDG Finance Academy e-Learning Programme](https://www.unsdglearn.org/courses/sdg-finance-academy-e-learning-programme/) | UNDP Sustainable Finance Hub | Public and private finance, SDG financing, impact measurement, insurance and risk finance | Free; certificate listed by UN SDG:Learn |
+| [Introduction to Sustainable Finance for Climate and Energy](https://sdgfinance.undp.org/courses/introduction-sustainable-finance-climate-and-energy) | UNDP | Green and blue bonds, debt-for-nature swaps, carbon markets, climate investment and de-risking | Free; certificate available |
+| [Unlocking Investment and Finance in EMDEs](https://www.unsdglearn.org/courses/unlocking-investment-and-finance-in-emerging-markets-and-developing-economies-emdes/) | World Bank Group Open Learning Campus via UN SDG:Learn | Emerging-market investment, development finance and mobilising private capital | Free; certificate listed by UN SDG:Learn |
+| [Export Finance and Payments](https://admin.learning-solutions.cloud/course/info.php?id=193) | International Trade Centre SME Trade Academy | Export finance, documentary credits, collections, FX risk, export credit insurance and demand guarantees | Free; Advanced Certificate of Completion after meeting course requirements |
+| [Basel LEARN](https://learn.baselgovernance.org/course/index.php?categoryid=15) | Basel Institute on Governance | Financial investigations, suspicious transaction reports, source-and-application-of-funds analysis, asset tracing and AML | Free self-paced courses; Certificate of Completion after successful completion |
+| [LearnAML free courses](https://learnaml.org/start-free/) | LearnAML | AML/CFT, CDD/EDD, cryptoasset crime, sanctions, investigations, trade-based money laundering and digital fraud | Free learner account; course completion certificates after required assessments |
+| [ESG Risk Management: A Guide to Sustainable Investment](https://iucnacademy.org/courses/esg-risk-management-a-guide-to-sustainable-investment/) | IUCN Academy / Subnational Climate Fund | ESG analysis, sustainable investment, materiality, risk assessment and reporting | Free; course certificate; access request may be required |
+| [Introduction to Sustainable Finance](https://www.unsdglearn.org/courses/introduction-to-sustainable-finance/) | UN CC:Learn / PAGE partners | Green bonds, green loans, sustainable investment and green economy | Free; certificate listed by UN SDG:Learn |
+
+The UN SDG:Learn course pages explicitly identify price and certificate availability. ITC's course page specifies free enrolment and an electronic Advanced Certificate of Completion. Basel LEARN and LearnAML describe free self-paced learning with completion certificates. These are unusually useful options for learners seeking verifiable evidence of finance-related study. Some IMF and World Bank programmes are designed primarily for government officials, central-bank staff, regulators or development organisations. Public registration, eligibility and enrolment windows vary by course, so students and private-sector learners should check the actual registration page before planning around a course.
+
+### 1. Banking, central banking and financial supervision
+
+**Central banking and monetary policy**
+
+- [IMF Online Learning](https://www.imf.org/en/Capacity-Development/online-learning) — IMF training in macroeconomic policy, monetary policy, central banking, public debt, public financial management, macroeconomic statistics and financial stability. The IMF states that its online learning programme provides free access; credential arrangements vary by course.
+- [IMF Institute for Capacity Development — Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC) — policy-oriented learning for central-bank, ministry of finance and public-sector professionals.
+- [IMF courses on edX](https://www.edx.org/school/imf) — macroeconomics, financial programming, debt, financial markets and policy courses. Audit availability and paid verified certificates vary.
+- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory policy, prudential standards, financial stability and implementation of international regulatory frameworks. Some learning products are restricted to supervisory authorities.
+- [BIS FSI Connect](https://www.bis.org/fsi/fsiconnect.htm) — e-learning for financial-sector supervisors and central-bank staff; access is subject to institutional eligibility and subscription arrangements.
+- [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, the Federal Reserve System, banking, payments, financial institutions and economics. Primarily educational resources rather than a universal certificate programme.
+- [Federal Reserve Bank of St. Louis — Econ Lowdown](https://www.econlowdown.org/) — economics, personal finance, banking and monetary-policy learning resources; certificate and educator features depend on the specific resource.
+- [Bank of England — KnowledgeBank](https://www.bankofengland.co.uk/knowledgebank) — accessible explanations of money, inflation, monetary policy, financial stability and the Bank's role.
+- [European Central Bank — Explainers](https://www.ecb.europa.eu/ecb/educational/explainers/html/index.en.html) — monetary policy, banking supervision, euro-area institutions, payments and financial stability learning material.
+- [European Banking Authority — Training and education](https://www.eba.europa.eu/) — regulatory publications, supervisory material and technical learning references; check the EBA site for current training offers.
+- [World Bank Open Learning Campus](https://olc.worldbank.org/) — development economics, financial-sector development, public finance, debt, financial inclusion and public policy courses. Course fees and credentials vary by programme.
+- [Asian Development Bank Institute — e-Learning](https://www.adbi.org/) — development policy, financial inclusion, infrastructure finance and economic development learning resources. Check each course for current enrolment and certificate terms.
+
+**Banking operations, supervision and regulation**
+
+- [Basel Committee on Banking Supervision — publications and standards](https://www.bis.org/bcbs/) — use alongside FSI training for Basel capital, liquidity, leverage, supervisory review and operational resilience.
+- [European Banking Supervision — learning and supervisory resources](https://www.bankingsupervision.europa.eu/) — supervisory priorities, SREP, governance, capital, liquidity, stress testing and bank risk.
+- [Federal Deposit Insurance Corporation — Financial Education](https://www.fdic.gov/consumer-resource-center) — deposit insurance, banking, consumer protection and financial education.
+- [Office of the Comptroller of the Currency — Bank Supervision](https://www.occ.gov/) — supervisory handbooks, examination procedures and bank risk-management material.
+- [World Bank — Financial Sector](https://www.worldbank.org/en/topic/financialsector) — financial-sector development, regulation, inclusion, crisis management and financial infrastructure.
+- [Toronto Centre](https://www.torontocentre.org/) — financial supervision, crisis preparedness, risk-based supervision and regulatory capacity building. Many programmes are designed for regulators and may have eligibility requirements.
+- [Financial Stability Institute — publications and tutorials](https://www.bis.org/fsi/) — a strong companion to formal study of supervisory policy and prudential regulation.
+
+### 2. Financial markets, investments and portfolio management
+
+**Free or open university learning**
+
+- [Financial Markets — Yale University](https://online.yale.edu/courses/financial-markets) — Robert Shiller's course on securities markets, banking, insurance, risk management and behavioural finance. Learning materials may be freely accessible; a Coursera certificate is normally subject to Coursera payment or financial-aid terms.
+- [Financial Markets — Coursera](https://www.coursera.org/learn/financial-markets-global) — market structure, securities, financial institutions and investment concepts. Audit and certificate availability vary by enrolment route.
+- [MIT OpenCourseWare — Finance](https://ocw.mit.edu/search/?q=finance) — open university materials on finance, corporate finance, investment and financial economics. Open course materials do not automatically include a certificate.
+- [Open Yale Courses](https://oyc.yale.edu/) — open lecture material in economics, financial markets and related disciplines; generally no formal credential.
+- [Princeton — Bitcoin and Cryptocurrency Technologies](https://www.coursera.org/learn/cryptocurrency) — cryptography, cryptocurrency protocols and blockchain systems. Audit options may be available; a platform certificate may be paid.
+- [Khan Academy — Finance and Capital Markets](https://www.khanacademy.org/economics-finance-domain) — accessible foundations in banking, securities, valuation, interest, markets and personal finance; no professional certificate.
+- [OpenLearn — Money and Business](https://www.open.edu/openlearn/money-business) — free university-level learning material, with a Statement of Participation on eligible completed courses.
+
+**Market and terminal credentials**
+
+- [Bloomberg Market Concepts (BMC)](https://professional.bloomberg.com/products/bloomberg-terminal/education/certificate-courses/) — economic indicators, currencies, fixed income, equities, commodities, options, portfolio management and Bloomberg Terminal functions. Certificate is issued after required modules; access and pricing depend on the current Bloomberg route, institution or terminal arrangement. Do not assume it is universally free.
+- [Bloomberg Finance Fundamentals (BFF)](https://professional.bloomberg.com/products/bloomberg-terminal/education/certificate-courses/) — investing, risk and return, portfolio management and financial decision-making. Check current access and certificate terms.
+- [Bloomberg ESG](https://professional.bloomberg.com/products/bloomberg-terminal/education/certificate-courses/) — ESG analysis, sustainable investment and reporting. Access may depend on Bloomberg education or terminal eligibility.
+- [Bloomberg Spreadsheet Analysis (BSA)](https://professional.bloomberg.com/products/bloomberg-terminal/education/certificate-courses/) — Bloomberg Query Language (BQL), financial data analysis and Excel workflows. Check current availability and access terms.
+- [CFA Institute Investment Foundations Certificate](https://www.cfainstitute.org/programs/investment-foundations-certificate) — investment-industry structure, instruments, markets, ethics, client needs, risk and performance. A credible foundational certificate, but it is not a free certificate by default. Review current student pricing and offers.
+- [CFA Program](https://www.cfainstitute.org/programs/cfa) — investment analysis, financial reporting, equity, fixed income, derivatives, portfolio management, ethics and wealth planning. Paid professional examination programme.
+- [CFA Institute Learning Ecosystem](https://www.cfainstitute.org/) — curriculum resources and continuing education for investment professionals; access varies by programme and membership.
+- [CFA Institute Research and Policy Center](https://rpc.cfainstitute.org/) — research-led learning on investment management, capital markets and professional standards.
+- [CISI Qualifications](https://www.cisi.org/cisiweb2/cisi-website/qualifications) — capital markets, wealth management, investment operations, compliance and financial planning. Paid examinations and study materials.
+- [CMT Association](https://cmtassociation.org/) — technical analysis and market-structure education through the Chartered Market Technician programme. Paid.
+- [CAIA Association](https://caia.org/) — alternative investments, private markets, hedge funds, real assets and portfolio construction. Paid.
+- [CFA Society / local CFA societies](https://www.cfainstitute.org/societies) — local events, professional development and occasional free webinars; availability varies by society.
+
+### 3. Accounting, financial reporting and corporate finance
+
+**Accounting foundations and financial statements**
+
+- [ACCA — Free courses and learning resources](https://www.accaglobal.com/) — accounting, bookkeeping, management accounting, financial reporting, audit and business finance. Some introductory learning is free; formal ACCA qualifications and examinations are paid.
+- [Introduction to Bookkeeping — ACCA](https://www.accaglobal.com/gb/en/student/your-study-options/acca-x.html) — bookkeeping foundations, double entry and accounting records. Check the current ACCA-X course and assessment terms.
+- [ACCA-X](https://www.accaglobal.com/gb/en/student/your-study-options/acca-x.html) — online introductory accounting and business courses; course access and assessment fees vary.
+- [IFRS Foundation — educational material](https://www.ifrs.org/) — IFRS standards, financial reporting concepts and supporting educational resources. Standards and structured certification programmes may require payment.
+- [IFRS Foundation — supporting materials](https://www.ifrs.org/supporting-implementation/) — implementation material and educational support for financial reporting.
+- [OpenLearn — Managing my money](https://www.open.edu/openlearn/money-business/managing-my-money) — budgeting, debt, investment, property, pensions and insurance. Free course with a Statement of Participation on completion.
+- [OpenLearn — You and your money](https://www.open.edu/openlearn/money-business/personal-finance/you-and-your-money/content-section-0) — financial services, household debt, interest and borrowing. Free course with a Statement of Participation.
+- [OpenLearn — MSE's Academy of Money](https://www.open.edu/openlearn/money-business/mses-academy-money) — budgeting, spending, tax, borrowing and personal financial decisions. Free course with a Statement of Participation and a digital badge.
+- [OpenStax — Principles of Finance](https://openstax.org/subjects/business) — open textbooks and learning material for finance and business fundamentals.
+
+**Corporate finance, valuation and financial modelling**
+
+- [Corporate Finance Institute (CFI)](https://corporatefinanceinstitute.com/) — financial modelling, valuation, accounting, Excel, capital markets, credit analysis, FP&A and investment banking. A selection of introductory resources is free; most formal certificates require paid access.
+- [CFI Free Courses](https://corporatefinanceinstitute.com/resources/) — selected free finance lessons and resources; distinguish free learning content from paid certification tracks.
+- [Financial Modeling and Valuation Analyst (FMVA)](https://corporatefinanceinstitute.com/certifications/fmva/) — financial modelling, valuation, Excel, forecasting and transaction analysis. Paid certification.
+- [Wall Street Prep](https://www.wallstreetprep.com/) — investment banking, accounting, financial modelling, valuation, M&A and private equity training. Paid courses.
+- [Breaking Into Wall Street](https://breakingintowallstreet.com/) — financial modelling, investment banking, valuation and transaction analysis. Paid.
+- [Training The Street](https://trainingthestreet.com/) — investment banking, corporate finance, accounting, valuation and modelling. Paid and institution-dependent.
+- [Aswath Damodaran — Online Classes](https://pages.stern.nyu.edu/~adamodar/) — NYU Stern courses, valuation lectures, spreadsheets, datasets and corporate finance materials. Open learning resources; no general professional certificate.
+- [NYU Stern — Corporate Finance](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/cflect.htm) — lecture material and problem sets for corporate finance.
+- [Financial Edge](https://www.fe.training/) — investment banking, accounting, financial modelling, valuation and capital markets training. Paid.
+- [Mergers & Inquisitions](https://mergersandinquisitions.com/) — investment banking, private equity, valuation and interview preparation; a mix of free articles and paid training.
+- [Forage — Finance job simulations](https://www.theforage.com/) — practical virtual experience programmes from banks and financial institutions, including investment banking, asset management and corporate finance. Many simulations are free and provide a completion certificate; they are simulations, not employment or professional licences.
+
+### 4. Risk management, credit, treasury and financial stability
+
+- [GARP — Financial Risk Manager (FRM)](https://www.garp.org/frm) — market, credit, operational, liquidity and investment risk. Paid professional certification.
+- [GARP Risk Education](https://www.garp.org/) — risk management, climate risk, operational resilience and financial-risk learning resources.
+- [GARP Sustainability and Climate Risk (SCR)](https://www.garp.org/scr) — climate-risk measurement, scenario analysis, transition risk and sustainable finance. Paid certificate programme; check current fees and syllabus.
+- [PRMIA — Professional Risk Manager](https://prmia.org/) — enterprise risk, market and credit risk, governance and professional risk standards. Paid.
+- [Moody's Analytics Learning](https://www.moodys.com/) — credit risk, financial modelling, risk analytics, banking and structured finance training. Commercial access.
+- [Fitch Learning](https://www.fitchlearning.com/) — credit analysis, financial modelling, risk, fixed income and professional finance education. Paid.
+- [RMA — Risk Management Association](https://www.rmahq.org/) — commercial lending, credit risk, loan review, operational risk and bank risk-management training. Membership and course fees may apply.
+- [Association for Financial Professionals (AFP)](https://www.afponline.org/) — treasury, cash management, liquidity, payments, working capital and corporate finance. CTP and FPAC are paid professional credentials.
+- [Association of Corporate Treasurers (ACT)](https://www.treasurers.org/) — treasury management, cash, liquidity, risk and corporate finance qualifications. Paid qualifications and courses.
+- [ACI Financial Markets](https://www.acifma.com/) — dealing, treasury, foreign exchange, money markets and financial-market conduct qualifications. Paid examinations and learning resources.
+- [QuantLib](https://www.quantlib.org/) — open-source quantitative finance library; pair its documentation and examples with formal study of derivatives, fixed income and risk modelling.
+- [OpenGamma](https://opengamma.com/) — quantitative analytics and risk technology learning references.
+- [BIS — Basel Framework](https://www.bis.org/basel_framework/) — primary reference for capital, liquidity, leverage, market risk and supervisory standards. It is a standard-setting framework, not a certificate course.
+
+### 5. Financial crime, AML, KYC, sanctions and fraud
+
+**Free certificate pathways**
+
+- [LearnAML — Free courses](https://learnaml.org/start-free/) — free learner account and self-paced courses covering AML foundations, customer due diligence, enhanced due diligence, cryptoassets, sanctions, investigations, suspicious-transaction reporting, trade-based money laundering and digital fraud. Course certificates are issued after the stated requirements and assessments are met. The LearnAML certificate is a provider-issued completion credential, not an ACAMS or regulator licence.
+- [AML Foundations & Core Concepts](https://learnaml.org/foundational/) — a structured beginner course on AML/CFT, the risk-based approach, controls, governance, ethics and evidence. Free with a completion certificate after the assessment.
+- [Basel LEARN](https://learn.baselgovernance.org/course/index.php?categoryid=15) — free interactive courses with completion certificates. Topics include financial analysis using Excel, suspicious transaction report analysis, source and application of funds, visualising money flows, OSINT, data cleaning, asset tracing and terrorist financing.
+- [FATF — Guidance and training resources](https://www.fatf-gafi.org/) — standards, typologies, risk-based supervision and AML/CFT guidance. Primarily reference and policy material; not a general free certificate programme.
+- [UNODC — Education for Justice](https://www.unodc.org/e4j/) — financial crime, corruption, money laundering and related learning resources. Course and credential availability varies.
+- [Egmont Group](https://egmontgroup.org/) — financial intelligence unit cooperation, typologies and strategic analysis resources; access may be restricted.
+- [ACAMS](https://www.acams.org/) — anti-money laundering, financial crime, sanctions and investigations training. CAMS and specialist certifications are paid.
+- [ICA — International Compliance Association](https://www.int-comp.org/) — AML, financial crime prevention, compliance, governance and risk qualifications. Paid qualifications and courses.
+- [ACFCS](https://www.acfcs.org/) — financial crime prevention, fraud, corruption, cyber-enabled crime and investigations. Paid certification and training.
+- [Wolfsberg Group](https://www.wolfsberg-principles.com/) — financial-crime compliance principles and guidance for financial institutions; use as practitioner reading alongside formal AML courses.
+- [FinCEN](https://www.fincen.gov/) — U.S. financial intelligence, AML advisories, BSA resources and financial-crime typologies. Regulatory learning resources, not a universal certificate track.
+- [FFIEC BSA/AML Examination Manual](https://bsaaml.ffiec.gov/manual) — detailed reference for AML programme governance, customer due diligence, suspicious activity, correspondent banking and examination procedures.
+
+### 6. FinTech, payments, blockchain and digital assets
+
+- [FinTech and the Transformation in Financial Services — Copenhagen Business School](https://www.coursera.org/learn/fintech) — digital transformation, platform economics and changes in financial services. Audit and certificate terms vary.
+- [FinTech Foundations and Overview — HKUST](https://www.coursera.org/learn/fintech-foundations-overview) — fintech concepts, technologies, business models and financial-sector applications. Certificate terms depend on Coursera enrolment.
+- [Decentralized Finance (DeFi) — Duke University](https://www.coursera.org/) — DeFi primitives, protocols, risks and market structure. Search the current Coursera catalogue; free audit and certificate options vary.
+- [Bitcoin and Cryptocurrency Technologies — Princeton](https://www.coursera.org/learn/cryptocurrency) — blockchain, cryptographic primitives, consensus, Bitcoin and cryptocurrency design. Certificate terms vary.
+- [Ethereum Developer Resources](https://ethereum.org/en/developers/learning-tools/) — smart contracts, Ethereum, token standards and decentralised applications. Open technical learning resources; not a finance credential.
+- [Linux Foundation Training](https://training.linuxfoundation.org/) — open-source infrastructure, blockchain and cloud technologies. Some free courses are available; certificates and exams may be paid.
+- [Hyperledger Learning Resources](https://www.hyperledger.org/learn) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
+- [Corda Training](https://www.r3.com/) — distributed ledger technology and institutional financial-market use cases; course access varies.
+- [Open Banking Excellence](https://www.openbankingexpo.com/) — open banking, open finance and embedded finance events and learning resources.
+- [Open Banking Limited](https://www.openbanking.org.uk/) — UK open banking ecosystem, standards and implementation resources.
+- [The Payments Association](https://thepaymentsassociation.org/) — payments industry learning, events and professional resources; membership and event pricing vary.
+- [SWIFT Learning](https://www.swift.com/) — financial messaging, ISO 20022, cross-border payments, securities and trade services training. Access and fees depend on programme and institution.
+- [Visa University](https://www.visa.com/) — payments, digital commerce, risk and financial-services learning resources; availability depends on programme and region.
+- [Mastercard Academy](https://www.mastercard.com/) — payments, cyber and fraud-related learning initiatives; check current regional availability.
+- [CFTE — Centre for Finance, Technology and Entrepreneurship](https://www.cfte.education/) — fintech, digital assets, AI in finance and financial innovation programmes. Some content may be free; certificates and structured programmes may be paid.
+
+### 7. Trade finance, international banking and export finance
+
+- [ITC SME Trade Academy](https://learning.intracen.org/) — international trade, export readiness, trade finance, market access and SME development. Several courses are free; check each course's fee and certificate.
+- [Export Finance and Payments — ITC](https://admin.learning-solutions.cloud/course/info.php?id=193) — 12-hour course covering pre- and post-shipment finance, documentary credits, collections, FX risk, export credit insurance and demand guarantees. The official page lists free enrolment and an electronic Advanced Certificate of Completion after meeting course requirements.
+- [ICC Academy](https://academy.iccwbo.org/certifications-courses/) — trade finance, documentary credits, guarantees, export/import, Incoterms, digital trade and trade compliance. Most professional courses and certificates are paid.
+- [Certified Trade Finance Professional (CTFP)](https://academy.iccwbo.org/trade-finance/certified-trade-finance-professional/) — structured trade-finance programme covering products, risk, compliance and operations. Paid.
+- [Certified Documentary Credits Expert (CDCE)](https://academy.iccwbo.org/) — documentary credit expertise and practical letter-of-credit operations. Paid.
+- [Certificate in Digital Trade Strategy (CDTS)](https://academy.iccwbo.org/) — digital trade, trade documentation and digitalisation. Paid.
+- [ICC Incoterms® training](https://academy.iccwbo.org/) — application of Incoterms rules in international sales and logistics. Paid certificate.
+- [International Trade Centre — Trade Finance](https://www.intracen.org/) — trade finance, SME export capability and international market development learning.
+- [WTO e-Learning](https://www.wto.org/english/tratop_e/devel_e/eld_e/eld_e.htm) — trade policy, WTO agreements and international trade training. Some courses are restricted to government officials or eligible participants.
+- [FIMBank Trade Finance](https://www.fimbank.com/) — institutional trade-finance material and market references; not a general public certificate provider.
+- [BAFT](https://baft.org/) — global transaction banking, trade finance, payments and correspondent banking professional education. Membership and programme fees may apply.
+
+### 8. Insurance, actuarial science and pension finance
+
+- [The Institutes](https://web.theinstitutes.org/) — insurance, risk management, underwriting, claims, enterprise risk and insurance operations. Professional designations and exams are generally paid.
+- [CII — Chartered Insurance Institute](https://www.cii.co.uk/) — insurance, underwriting, claims, broking, financial planning and risk qualifications. Paid.
+- [SOA — Society of Actuaries](https://www.soa.org/) — actuarial mathematics, life insurance, pensions, health and enterprise risk. Exams and professional pathways are paid.
+- [Casualty Actuarial Society](https://www.casact.org/) — property and casualty insurance, pricing, reserving, capital modelling and risk. Paid professional exams.
+- [International Actuarial Association](https://www.actuaries.org/) — international actuarial standards, education and professional resources.
+- [Geneva Association](https://www.genevaassociation.org/) — insurance economics, protection gaps, climate risk and systemic risk research.
+- [UNDP SDG Finance Academy](https://www.unsdglearn.org/courses/sdg-finance-academy-e-learning-programme/) — includes insurance and risk-finance learning modules within a free sustainable-finance programme with certificate.
+- [OpenLearn — Managing my money](https://www.open.edu/openlearn/money-business/managing-my-money) — introductory insurance, pensions, investments, debt and household financial planning; free Statement of Participation.
+
+### 9. Sustainable finance, ESG and climate-risk learning
+
+- [UNDP — Introduction to Sustainable Finance for Climate and Energy](https://sdgfinance.undp.org/courses/introduction-sustainable-finance-climate-and-energy) — green and blue bonds, debt-for-nature swaps, carbon markets, climate finance and de-risking. Free course with certificate.
+- [UNDP — SDG Finance Academy](https://www.unsdglearn.org/courses/sdg-finance-academy-e-learning-programme/) — public finance, private capital, impact management, insurance and risk finance. Free course with certificate.
+- [UN CC:Learn](https://unccelearn.org/) — climate finance, carbon markets, climate policy and green economy courses. Many courses offer free certificates after assessments; verify each course.
+- [Introduction to Sustainable Finance](https://www.unsdglearn.org/courses/introduction-to-sustainable-finance/) — green bonds, green loans, investment and green economy. Free course with certificate listed by UN SDG:Learn.
+- [IUCN Academy — ESG Risk Management](https://iucnacademy.org/courses/esg-risk-management-a-guide-to-sustainable-investment/) — ESG pillars, materiality, sustainable investment and reporting. Free course certificate; access request required.
+- [Candriam Academy](https://academy.candriam.com/) — sustainable and responsible investment, ESG analysis, climate and biodiversity. Free-access learning platform; confirm current certificate and accreditation terms.
+- [PRI Academy](https://priacademy.org/) — responsible investment, ESG integration, stewardship and sustainability. Some learning is paid; professional certificates are not generally free.
+- [CFA Institute — Climate and Investing](https://www.cfainstitute.org/) — climate risk, ESG integration and investment practice resources; course access varies.
+- [GARP SCR](https://www.garp.org/scr) — climate-risk measurement and management; paid certificate.
+- [Climate Bonds Initiative](https://www.climatebonds.net/) — green bonds, sustainable debt and climate-aligned finance learning and market resources.
+
+### 10. Islamic finance and Shariah-compliant banking
+
+- [Islamic Development Bank Institute](https://isdbinstitute.org/) — Islamic economics, development finance, Islamic banking and financial inclusion research and learning.
+- [AAOIFI](https://aaoifi.com/) — Shariah, accounting, auditing, governance and ethics standards for Islamic financial institutions. Professional qualifications and training are generally paid.
+- [Islamic Financial Services Board (IFSB)](https://www.ifsb.org/) — prudential standards, supervision, financial stability and risk management in Islamic finance.
+- [INCEIF University](https://inceif.edu.my/) — Islamic finance, banking, capital markets, takaful and Shariah governance programmes. Fees and credential routes vary.
+- [CIBAFI](https://www.cibafi.org/) — Islamic banking and financial institution professional development and training.
+- [IIFM](https://www.iifm.net/) — Islamic financial-market documentation, liquidity management and capital-market standards.
+- [Islamic Fina — Free Online Courses](https://islamicfina.com/free-online-courses/) — free video learning on Islamic commercial jurisprudence and AAOIFI Shariah standards; check whether a completion credential is offered before treating it as a certificate course.
+- [Oxfordium — Ethical and Islamic Finance Foundations](https://www.oxfordium.org/academy/courses/islamic-ethical-finance) — free online course with a provider-issued verified certificate, according to its course page. Review the issuer and credential scope before treating it as a formal academic or professional qualification.
+
+### 11. Economics, public finance and development finance
+
+- [IMF Online Learning](https://www.imf.org/en/Capacity-Development/online-learning) — macroeconomic policy, public debt, fiscal policy, financial programming, monetary policy and statistics. Free access is stated by the IMF; course credentials vary.
+- [Macroeconomic Diagnostics (MDSx)](https://www.unsdglearn.org/courses/macroeconomic-diagnostics/) — IMF course on assessing macroeconomic conditions with applied analytical tools. UN SDG:Learn lists free access and a certificate.
+- [Financial Market Analysis (FMAx)](https://www.unsdglearn.org/courses/financial-market-analysis-fmax/) — IMF course on pricing financial instruments, yield curves, portfolio allocation and risk management. Free with certificate as listed by UN SDG:Learn.
+- [Financial Development and Financial Inclusion](https://www.unsdglearn.org/courses/financial-development-and-financial-inclusion/) — EIB/IMF course on financial-sector development, inclusion, SME finance, banks, capital markets and fintech. Free with certificate as listed by UN SDG:Learn.
+- [World Bank Open Learning Campus](https://olc.worldbank.org/) — public finance, debt management, development finance, financial inclusion and economic policy courses.
+- [Unlocking Investment and Finance in EMDEs](https://www.unsdglearn.org/courses/unlocking-investment-and-finance-in-emerging-markets-and-developing-economies-emdes/) — World Bank Group course on mobilising investment in emerging and developing economies. Free with certificate as listed by UN SDG:Learn.
+- [IMF — Public Financial Management Blog and Resources](https://blog-pfm.imf.org/) — fiscal institutions, budget execution, public investment and government financial management.
+- [World Bank — Debt Management Facility](https://www.worldbank.org/en/programs/debt-management-facility) — sovereign debt management capacity-building and related learning resources; many programmes target eligible public officials.
+- [OECD iLibrary — Finance and Investment](https://www.oecd-ilibrary.org/finance-and-investment) — financial markets, pensions, investment, taxation and policy research; primarily reference material.
+- [CORE Econ](https://www.core-econ.org/) — open economics textbooks and teaching materials for economic reasoning and financial-system context.
+
+### 12. Financial data, quantitative methods and programming for finance
+
+- [Kaggle Learn](https://www.kaggle.com/learn) — Python, pandas, data visualisation, machine learning and SQL. Free micro-courses; completion certificates are platform learning records, not finance qualifications.
+- [Microsoft Learn](https://learn.microsoft.com/training/) — Excel-adjacent data skills, Power BI, Azure data services, analytics and AI. Learning paths are free; role-based certifications may require paid exams.
+- [IBM SkillsBuild](https://skillsbuild.org/) — data analytics, AI, cybersecurity and digital skills. Free learning and selected credentials; check eligibility and badge requirements.
+- [Google Cloud Skills Boost](https://www.cloudskillsboost.google/) — data engineering, analytics, machine learning and cloud infrastructure. Some learning is free; labs, badges and subscriptions may have restrictions.
+- [AWS Skill Builder](https://skillbuilder.aws/) — cloud, data analytics, machine learning and security. Free learning paths coexist with paid subscriptions and certification exams.
+- [DataCamp](https://www.datacamp.com/) — Python, R, SQL, statistics and data science. Some introductory content is free; certificates and full tracks generally require paid access.
+- [DeepLearning.AI](https://www.deeplearning.ai/courses/) — machine learning, generative AI and applied data skills relevant to financial analytics and model risk. Access and certificates vary by platform.
+- [freeCodeCamp](https://www.freecodecamp.org/learn/) — free programming curricula and certificates in data analysis, Python and software development; not finance-specific.
+- [QuantEcon](https://quantecon.org/) — computational economics, Python, Julia, numerical methods and quantitative modelling. Open learning resources.
+- [FRED Learning Center](https://fred.stlouisfed.org/docs/api/fred/) — economic time-series, data retrieval and API-based research.
+- [World Bank DataBank](https://databank.worldbank.org/) — data tools for development, finance and macroeconomic analysis; pair with World Bank learning programmes.
+- [IMF Data](https://www.imf.org/en/Data) — macroeconomic and financial datasets for applied learning and research.
+
+### 13. Professional qualifications and specialist programmes
+
+These programmes are included for career relevance. They are not free-certificate recommendations.
+
+| Field | Qualification / provider | Main subject |
+|---|---|---|
+| Investment management | [CFA Program](https://www.cfainstitute.org/programs/cfa) | Investment analysis, valuation, portfolio management and ethics |
+| Financial risk | [FRM — GARP](https://www.garp.org/frm) | Market, credit, operational and liquidity risk |
+| Professional risk | [PRM — PRMIA](https://prmia.org/) | Enterprise and financial risk management |
+| Alternative investments | [CAIA](https://caia.org/) | Private markets, hedge funds, real assets and alternatives |
+| Technical analysis | [CMT](https://cmtassociation.org/) | Market behaviour and technical analysis |
+| Treasury | [CTP — AFP](https://www.afponline.org/) | Corporate treasury, liquidity and cash management |
+| Corporate finance and FP&A | [FPAC — AFP](https://www.afponline.org/) | Financial planning, analysis and business partnering |
+| Accounting | [ACCA](https://www.accaglobal.com/) | Accounting, audit, reporting, tax and finance |
+| Management accounting | [CIMA / AICPA-CIMA](https://www.aicpa-cima.com/) | Management accounting and business performance |
+| Audit and assurance | [ACCA](https://www.accaglobal.com/) / [IIA](https://www.theiia.org/) | External and internal audit |
+| Internal audit | [CIA — The IIA](https://www.theiia.org/) | Internal audit and governance |
+| Compliance | [ICA](https://www.int-comp.org/) | Compliance, AML and financial crime |
+| AML | [CAMS — ACAMS](https://www.acams.org/en/certifications/cams-certification) | Anti-money laundering |
+| Financial crime | [CFCS — ACFCS](https://www.acfcs.org/) | Financial crime prevention and investigation |
+| Trade finance | [CTFP — ICC Academy](https://academy.iccwbo.org/) | Trade products, documentation and risk |
+| Documentary credits | [CDCE — ICC Academy](https://academy.iccwbo.org/) | Letters of credit and documentary trade |
+| Insurance | [CII](https://www.cii.co.uk/) | Insurance and financial planning |
+| Actuarial | [SOA](https://www.soa.org/) / [CAS](https://www.casact.org/) | Actuarial modelling and insurance risk |
+| Sustainable investment | [CFA Institute](https://www.cfainstitute.org/) / [PRI Academy](https://priacademy.org/) | ESG and responsible investment |
+| Climate risk | [SCR — GARP](https://www.garp.org/scr) | Climate risk and financial institutions |
+| Islamic finance | [AAOIFI](https://aaoifi.com/) / [INCEIF](https://inceif.edu.my/) | Shariah, Islamic banking and finance |
+| Financial markets | [ACI Financial Markets](https://www.acifma.com/) | FX, money markets and dealing |
+| Securities and wealth | [CISI](https://www.cisi.org/) | Capital markets, wealth and investment operations |
+
+### 14. Finance job simulations and practical projects
+
+Virtual simulations are useful for testing whether you can apply concepts to a realistic workflow. They are not equivalent to a job, internship, regulated qualification or professional licence.
+
+- [Forage](https://www.theforage.com/) — free, self-paced job simulations with completion certificates from participating employers. Explore investment banking, commercial banking, asset management, corporate finance, financial analysis and risk.
+- [Bank of America — Forage simulations](https://www.theforage.com/) — investment banking and private-bank case exercises, including company analysis, valuation and client-oriented work when available.
+- [Citi — Forage](https://www.theforage.com/) — banking, markets and financial-services simulations when available.
+- [JPMorgan Chase — Forage](https://www.theforage.com/) — investment banking, markets, asset management and related simulations when available.
+- [Goldman Sachs — Forage](https://www.theforage.com/) — finance and engineering-related virtual experience programmes when available.
+- [PwC — Forage](https://www.theforage.com/) — audit, assurance, tax, consulting and financial analysis simulations.
+- [KPMG — Forage](https://www.theforage.com/) — audit, risk, advisory and data-oriented simulations.
+- [Deloitte — Forage](https://www.theforage.com/) — consulting, analytics, risk and financial-services simulations.
+
+### 15. Course platforms and discovery directories
+
+These platforms aggregate courses from universities and institutions. They are useful for discovery, but the platform itself does not guarantee that a course is free or that a certificate is included.
+
+- [Coursera — Finance](https://www.coursera.org/browse/business/finance)
+- [edX — Business and Finance](https://www.edx.org/learn/finance)
 - [FutureLearn](https://www.futurelearn.com/)
-- [MIT OpenCourseWare](https://ocw.mit.edu/)
-- [OpenLearn](https://www.open.edu/openlearn/)
+- [OpenLearn — Free Courses](https://www.open.edu/openlearn/free-courses)
+- [Class Central — Finance](https://www.classcentral.com/subject/finance)
+- [UN SDG:Learn](https://www.unsdglearn.org/)
+- [World Bank Open Learning Campus](https://olc.worldbank.org/)
+- [IMF Online Learning](https://www.imf.org/en/Capacity-Development/online-learning)
+- [ITC SME Trade Academy](https://learning.intracen.org/)
+- [UN CC:Learn](https://unccelearn.org/)
+- [Basel LEARN](https://learn.baselgovernance.org/)
+- [LearnAML](https://learnaml.org/)
 
-### Professional Certifications
+### 16. Suggested learning routes
 
-**Investment and Financial Analysis**
-- [CFA Program](https://www.cfainstitute.org/programs/cfa)
-- [Financial Modeling and Valuation Analyst](https://corporatefinanceinstitute.com/certifications/fmva/)
-- [CFA Investment Foundations](https://www.cfainstitute.org/programs/investment-foundations)
+**Banking management student — foundational route**
 
-**Risk Management**
-- [FRM - GARP](https://www.garp.org/frm)
-- [PRM - PRMIA](https://prmia.org/)
-- [GARP Risk Education](https://www.garp.org/)
+1. IMF Online Learning: monetary and macroeconomic foundations.
+2. Financial Development and Financial Inclusion: banking systems, financial inclusion and fintech.
+3. OpenLearn: You and your money or Managing my money for household finance and financial-services context.
+4. Basel LEARN: financial analysis using Excel and introductory financial-crime modules.
+5. Forage: complete one banking or investment-banking simulation and retain the work product.
 
-**Compliance and AML**
-- [ACAMS](https://www.acams.org/)
-- [ICA](https://www.int-comp.org/)
-- [CAMS Certification](https://www.acams.org/en/certifications/cams-certification)
+**Investment and capital-markets route**
 
-**Treasury**
-- [Association for Financial Professionals](https://www.afponline.org/)
-- [Association of Corporate Treasurers](https://www.treasurers.org/)
+1. Yale Financial Markets or Khan Academy Finance and Capital Markets.
+2. IMF Financial Market Analysis (FMAx).
+3. Bloomberg Market Concepts if accessible through a university or Bloomberg terminal.
+4. Damodaran's valuation and corporate-finance materials.
+5. CFA Investment Foundations as a structured paid credential, if the investment-industry pathway is a serious career target.
 
-**Project and Technology Management**
-- [PMI](https://www.pmi.org/)
-- [ISACA](https://www.isaca.org/)
-- [ISC2](https://www.isc2.org/)
+**Bank risk and compliance route**
 
-### Technology and Data Learning
+1. IMF Online Learning and BIS FSI publications.
+2. Basel LEARN: financial analysis, suspicious transaction reports and source-and-application-of-funds.
+3. LearnAML: AML foundations, CDD/EDD and specialist courses.
+4. GARP risk education and Basel Framework reading.
+5. FRM or CAMS only after confirming the role, cost, prerequisites and expected career value.
 
-- [Microsoft Learn](https://learn.microsoft.com/)
-- [Google Cloud Skills Boost](https://www.cloudskillsboost.google/)
-- [AWS Skill Builder](https://skillbuilder.aws/)
-- [IBM SkillsBuild](https://skillsbuild.org/)
-- [Kaggle Learn](https://www.kaggle.com/learn)
-- [freeCodeCamp](https://www.freecodecamp.org/)
-- [DataCamp](https://www.datacamp.com/)
-- [DeepLearning.AI](https://www.deeplearning.ai/)
+**Trade finance and international banking route**
 
----
+1. ITC Export Finance and Payments — free course with an electronic Advanced Certificate.
+2. ICC Academy's free introductory lesson for CTFP.
+3. Study documentary credits, collections, guarantees, Incoterms and export credit insurance.
+4. Use ICC rules and SWIFT learning resources as technical references.
+5. Consider CTFP or CDCE only when the qualification is relevant to a target role and the fee is justified.
+
+**FinTech and digital finance route**
+
+1. FinTech Foundations and Overview or the Copenhagen Business School course.
+2. Princeton's Bitcoin and Cryptocurrency Technologies for protocol foundations.
+3. Ethereum developer learning resources for smart contracts and token standards.
+4. Kaggle Learn or QuantEcon for Python and data analysis.
+5. Build a small applied project, such as a payment-flow analysis, credit-risk dashboard or tokenised-asset cash-flow model.
+
+**Sustainable finance route**
+
+1. UNDP SDG Finance Academy.
+2. UNDP Introduction to Sustainable Finance for Climate and Energy.
+3. UN SDG:Learn Introduction to Sustainable Finance.
+4. IUCN ESG Risk Management.
+5. GARP SCR or a specialist sustainable-investment qualification if the role requires a formal credential.
+
+### 17. How to select a course and assess its certificate
+
+Before investing time or money, check the following:
+
+- **Issuer:** Is the course delivered by a university, central bank, regulator, multilateral institution, professional association or a commercial training provider?
+- **Credential type:** Is it an attendance certificate, completion certificate, assessed certificate, digital badge, academic credit or regulated professional qualification?
+- **Assessment:** Does the learner need to pass quizzes, a final exam, a project or a proctored assessment?
+- **Price:** Is the course free, is the certificate free, or is only the audit route free?
+- **Eligibility:** Does enrolment require a university email, institutional affiliation, country eligibility or employer sponsorship?
+- **Verification:** Does the credential have a public verification page, unique ID, QR code or issuer-backed digital badge?
+- **Syllabus:** Does it cover the actual role or skill sought, rather than only broad introductory material?
+- **Practical work:** Does it include case studies, spreadsheets, data, simulations, financial statements or realistic transaction documents?
+- **Currency:** Is the content aligned with current standards, regulation, accounting rules and market practice?
+- **Career relevance:** Can the learning be demonstrated through a project, analysis, presentation or work sample?
+
+### 18. Notes on free certificates and professional recognition
+
+A free completion certificate can document initiative and structured learning. Its value depends on the issuer, assessment, syllabus, verification and relevance to the role. A free certificate from a credible multilateral institution or specialist training body can be a strong addition to a learning portfolio, but it does not automatically carry the labour-market recognition of CFA, FRM, ACCA, CAMS, CTP, CII or another formal professional designation.
+
+For a CV or LinkedIn profile, describe the credential exactly as issued. Do not write "certified financial analyst", "certified risk manager" or similar professional titles after completing a short online course unless the issuer has actually awarded that designation.
+
+### Editorial and maintenance policy
+
+- Prefer direct links to the institution or official course page over affiliate pages and scraped course lists.
+- Record whether the course is free, whether the certificate is free, and whether access is restricted. Do not infer one from the other.
+- Prefer programmes with a syllabus, learning outcomes, assessments and a verifiable credential.
+- Separate university courses, provider-issued certificates, professional qualifications and informal learning.
+- Recheck enrolment, pricing, certificate conditions and regional restrictions before recommending a course.
+- Remove or mark courses that are discontinued, inaccessible or materially changed.
+- Course images on the website identify the provider or learning platform. They are illustrative brand marks, not a claim that the image is the official course cover.
 
 ---
 
