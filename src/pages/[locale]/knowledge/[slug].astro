@@ -150,6 +150,63 @@ const accessLabels = {
           <article><h3>{guideCopy.controls}</h3><ul>{guide.controlPoints.map((item) => <li>{item}</li>)}</ul></article>
           <article><h3>{guideCopy.questions}</h3><ul>{guide.analystQuestions.map((item) => <li>{item}</li>)}</ul></article>
         </div>
+        {guide.ribaFramework?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">01 / JURISPRUDENCE AND LEGAL THEORY</p>
+            <h3>Riba, interest and the legal architecture of Islamic finance</h3>
+            <p class="domain-intro">This section is an educational map of major jurisprudential and regulatory questions, not a fatwa or a substitute for advice under the law of a particular jurisdiction. Distinguish classical doctrine, contemporary standards, national law and actual bank practice.</p>
+            <div class="domain-card-grid">{guide.ribaFramework.map((item) => <article><h4>{item.concept}</h4><p><strong>Conceptual distinction</strong> · {item.distinction}</p><small><strong>Analytical question</strong> · {item.analyticalIssue}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.shariahContracts?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">02 / CONTRACT ENGINEERING</p>
+            <h3>Contracts, transaction flows and allocation of risk</h3>
+            <p class="domain-intro">Read each contract as a sequence of legally meaningful actions. The bank’s entitlement to revenue depends on the underlying sale, lease, investment, agency or service and the risks actually assumed.</p>
+            <div class="domain-card-grid">{guide.shariahContracts.map((item) => <article><h4>{item.contract}</h4><p><strong>Structure</strong> · {item.structure}</p><p><strong>Revenue and risk</strong> · {item.revenueAndRisk}</p><small><strong>Operational control test</strong> · {item.controlTest}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.revenueStreams?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">03 / BANK BUSINESS MODEL</p>
+            <h3>How an Islamic bank earns revenue</h3>
+            <p class="domain-intro">A sustainable model combines financing and investment income with fee-based services, treasury activity and capital-market capabilities. The economic source of income, contract validity, capital usage and risk-adjusted return matter more than the label used in the chart of accounts.</p>
+            <div class="domain-card-grid">{guide.revenueStreams.map((item) => <article><h4>{item.stream}</h4><p><strong>Revenue mechanism</strong> · {item.mechanism}</p><p><strong>Economic drivers</strong> · {item.drivers}</p><small><strong>Key risks</strong> · {item.risks}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.countryFrameworks?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">04 / COMPARATIVE LAW AND REGULATION</p>
+            <h3>How Islamic banking is regulated across jurisdictions</h3>
+            <p class="domain-intro">There is no single global Islamic banking statute or universally binding Shariah interpretation. Some jurisdictions operate dual systems, some require system-wide interest-free banking, and others regulate Islamic products within general banking law. The entries below are a comparative starting point, not a complete legal opinion or a substitute for current consolidated legislation.</p>
+            <div class="domain-card-grid">{guide.countryFrameworks.map((item) => <article><h4>{item.jurisdiction} · {item.model}</h4><p><strong>Regulator</strong> · {item.regulator}</p><p><strong>Legal basis</strong> · {item.legalBasis}</p><p><strong>Shariah governance</strong> · {item.governance}</p><small><strong>What to examine</strong> · {item.practicalNote}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.iranFramework?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">05 / IRAN · INTEREST-FREE BANKING</p>
+            <h3>Iran’s Law for Usury-Free Banking Operations and its implementation</h3>
+            <p class="domain-intro">The Iranian framework should be studied at three separate levels: the 1362/1983 statute and its implementing regulations, subsequent Central Bank legislation and circulars, and the actual contracts and balance-sheet practices of banks. A statutory objective is not proof that every individual transaction achieves the intended substance.</p>
+            <div class="domain-card-grid">{guide.iranFramework.map((item) => <article><h4>{item.area}</h4><p><strong>Legal design</strong> · {item.legalDesign}</p><small><strong>Operational due diligence</strong> · {item.operatingQuestion}</small></article>)}</div>
+            <div class="directory-source-links"><a href="https://law-ir.ir/law/cat/230/" target="_blank" rel="noopener noreferrer">Law for Usury-Free Banking Operations ↗</a><a href="https://www.irancodify.com/b/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D8%A7%D9%86%DA%A9_%D9%85%D8%B1%DA%A9%D8%B2%DB%8C_%D9%85%D8%B5%D9%88%D8%A8_1402-03-30" target="_blank" rel="noopener noreferrer">Central Bank Law 1402 ↗</a></div>
+          </section>
+        ) : null}
+        {guide.latePaymentFramework?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">06 / DEFAULT, LATE PAYMENT AND WAJH-E ELTEZAM</p>
+            <h3>Late-payment compensation: legal enforceability and Shariah debate</h3>
+            <p class="domain-intro">Do not collapse overdue debt, deterrent penalties, actual recovery costs, charitable allocation, rescheduling and early-settlement rebates into one category. The governing rule depends on the contract, regulator, standard and date. The Iranian 1398 circular is a jurisdiction-specific regulatory text whose original version and later amendments must be checked before reliance.</p>
+            <div class="domain-card-grid">{guide.latePaymentFramework.map((item) => <article><h4>{item.issue}</h4><p><strong>Legal and jurisprudential distinction</strong> · {item.distinction}</p><small><strong>Analytical treatment</strong> · {item.analyticalTreatment}</small></article>)}</div>
+            <div class="directory-source-links"><a href="https://hoghogh.ai/circulars/c-b8d1fc69" target="_blank" rel="noopener noreferrer">Reproduced text of the 1398 Central Bank circular ↗</a><a href="https://estandards.aaoifi.com/aaoifi-standards" target="_blank" rel="noopener noreferrer">AAOIFI standards, including procrastinating debtor ↗</a></div>
+          </section>
+        ) : null}
+        {guide.riskFramework?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">07 / RISK AND CONTROL FRAMEWORK</p>
+            <h3>Risk management in Islamic financial institutions</h3>
+            <div class="domain-card-grid">{guide.riskFramework.map((item) => <article><h4>{item.risk}</h4><p><strong>Risk transmission</strong> · {item.transmission}</p><small><strong>Management response</strong> · {item.management}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.bankArchetypes?.length ? (
           <section class="domain-library">
             <p class="section-kicker">04 / INSTITUTION LANDSCAPE</p>
