@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="public/favicon.svg" width="68" height="68" alt="Awesome Banking project mark" />
-
 # AWESOME BANKING
 
 ### The Global Banking Knowledge & Technology Hub
@@ -14,13 +12,13 @@
 [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?style=for-the-badge)](LICENSE)
 [![Last Commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
-<img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" /></a>
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **140 project entries** &nbsp;·&nbsp; **132 unique repositories**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [FinTech Ecosystem](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [AML, KYC & Financial Crime](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/) · [Trade Finance & International Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/) · [Financial Inclusion & Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
-
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
 </div>
 
@@ -28,384 +26,74 @@
 
 ## Explore the ecosystem
 
-Awesome Banking is a curated map of the institutions, rules, markets, technologies, data and research that shape banking. It is designed to work as both a practical starting point for learners and a structured reference for practitioners, analysts, researchers and builders.
-
-The collection connects authoritative primary sources with carefully selected educational material, open datasets, technical standards and maintained open-source projects. It spans traditional banking foundations through modern financial infrastructure, AI and digital assets.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**LEARN**
-
-Build a structured understanding of banking, financial markets, regulation, risk, treasury, payments and financial technology.
-
-[Explore the knowledge hub →](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/)
-
-</td>
-<td width="50%" valign="top">
-
-**RESEARCH**
-
-Find institutional publications, working papers, financial datasets, indicators and research infrastructure.
-
-[Open research & data →](https://saeedvarvaee.github.io/awesome-banking/en/research/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**BUILD**
-
-Discover core banking platforms, payment infrastructure, APIs, developer tools, AI projects and open financial software.
-
-[Browse the resource library →](https://saeedvarvaee.github.io/awesome-banking/en/resources/)
-
-</td>
-<td width="50%" valign="top">
-
-**EXPLORE**
-
-Study influential financial institutions, banking history, books, professional learning paths and global banking systems.
-
-[Browse books and reading lists →](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#28-books-biographies-and-financial-history)
-
-</td>
-</tr>
-</table>
-
-## A map of 35 banking domains
-
-The taxonomy is organized to make a large field navigable. These clusters are an orientation layer, not a replacement for the detailed category index below.
-
-| Banking foundations & institutions | Markets, products & infrastructure |
-|---|---|
-| Banking fundamentals · Central banking · Commercial banking · Corporate and investment banking · Islamic banking · Banking accounting · Banking regulation | Financial markets · Payments · Digital banking · FinTech · Open banking · Core banking systems · Trade finance |
-
-| Risk, data & emerging technology | Knowledge, careers & communities |
-|---|---|
-| Risk management · Treasury and ALM · AI in banking · Banking data and analytics · Blockchain and tokenization · AML and financial crime · Cybersecurity and resilience · Sustainable finance · Financial inclusion | Research and publications · Banking technology · Financial data · Developer APIs · Books · Courses · Podcasts · Associations · Careers · Regional banking · Glossaries · Open-source communities |
-
-## How the knowledge system fits together
-
-<img src="docs/assets/knowledge-architecture.svg" alt="Awesome Banking architecture: authoritative sources feed a curated registry, which is validated and organized into the website, research desk, resource library and multilingual documentation." width="100%" />
-
-The project follows a source-to-discovery workflow: authoritative institutions and publishers are identified, resources are curated with editorial context, structured records are validated, and the resulting knowledge is published through the website and repository. The diagram describes the current editorial model; it does not imply that every external source is continuously synchronized.
-
-## Built for seven reading languages
-
-The project provides English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French entry points. Translation coverage varies by content type: localized navigation and category metadata are available, while some specialist terminology and long-form field guides remain in English. See the [localization glossary](docs/LOCALIZATION_GLOSSARY.md) for terminology conventions.
-
-## Editorial principles
-
-- **Primary sources first.** Prefer central banks, regulators, international institutions, standards bodies, universities, publishers and project maintainers.
-- **Useful context.** Explain what a resource is for, who it serves and where its limitations matter.
-- **No invented authority.** Distinguish official standards from commentary, vendor material and community resources.
-- **Maintainability.** Validate structured records and monitor external links, while treating automated access blocks as inconclusive rather than proof of a broken source.
-- **Respect for rights.** Link to legitimate publisher, institutional, library and open-access copies. A listing does not grant permission to reproduce copyrighted material.
-- **Transparent scope.** Separate shipped functionality from planned work and disclose translation or verification gaps.
-
-## Start here
-
-| If you want to… | Go to |
-|---|---|
-| Understand the structure of banking | [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) |
-| Find institutions and regulators | [Global banking institutions](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#33-banking-in-different-regions) |
-| Study banking technology and software | [Banking technology & software](#25-banking-technology-and-software) |
-| Explore the curated open-source project catalogue | [Browse projects by banking domain](#16-artificial-intelligence-in-banking) · [Payments](#11-payments-and-financial-infrastructure) · [Core banking](#15-core-banking-systems) · [Digital assets](#18-blockchain-digital-assets-and-tokenization) |
-| Find data and research sources | [Research & data desk](https://saeedvarvaee.github.io/awesome-banking/en/research/) |
-| Discover books and biographies | [Books and financial history](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#28-books-biographies-and-financial-history) |
-| Learn through courses and lectures | [Courses and certifications](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#29-online-courses-and-certifications) |
-| Contribute a source or correction | [Contribution guide](CONTRIBUTING.md) |
-
----
-
-## Project documentation
-
-The repository includes implementation standards, editorial policy and research references:
-
-- [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
-- [Content model](docs/CONTENT_MODEL.md)
-- [Taxonomy and classification standard](docs/TAXONOMY.md)
-- [Editorial content operations](docs/CONTENT_OPERATIONS.md)
-- [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
-- [Open-source banking and financial infrastructure](docs/OPEN_SOURCE_BANKING_STACK.md)
-- [Complete Knowledge Hub domains 01–27](docs/KNOWLEDGE_HUB_DOMAINS_01_27.md)
-- [Additional Knowledge Hub domains 28–35](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md)
-- [Treasury, ALM and liquidity management handbook](docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
-- [Financial markets and capital markets handbook](docs/FINANCIAL_MARKETS_CAPITAL_MARKETS.md)
-- [AML, KYC and financial crime handbook](docs/AML_KYC_FINANCIAL_CRIME.md)
-- [100-entry open-source project catalogue and editorial status](docs/OPEN_SOURCE_PROJECT_CATALOG.md)
-- [Accessibility requirements](docs/ACCESSIBILITY.md)
-- [Deployment and release operations](docs/DEPLOYMENT.md)
-- [Localization glossary](docs/LOCALIZATION_GLOSSARY.md)
-- [SEO and discovery](docs/SEO_AND_DISCOVERY.md)
-- [Architecture decision records](docs/adr/)
-
-# CONTENTS
-
-- [01. Banking Fundamentals](#01-banking-fundamentals)
-- [02. Central Banking and Monetary Economics](#02-central-banking-and-monetary-economics)
-- [03. Commercial and Retail Banking](#03-commercial-and-retail-banking)
-- [04. Corporate and Investment Banking](#04-corporate-and-investment-banking)
-- [05. Islamic Banking and Finance](#05-islamic-banking-and-finance)
-- [06. Banking Accounting and Financial Analysis](#06-banking-accounting-and-financial-analysis)
-- [07. Banking Regulation and Supervision](#07-banking-regulation-and-supervision)
-- [08. Banking Risk Management](#08-banking-risk-management)
-- [09. Treasury, ALM and Liquidity Management](#09-treasury-alm-and-liquidity-management)
-- [10. Financial Markets and Capital Markets](#10-financial-markets-and-capital-markets)
-- [11. Payments and Financial Infrastructure](#11-payments-and-financial-infrastructure)
-- [12. Digital Banking and Neobanks](#12-digital-banking-and-neobanks)
-- [13. FinTech Ecosystem](#13-fintech-ecosystem)
-- [14. Open Banking and Open Finance](#14-open-banking-and-open-finance)
-- [15. Core Banking Systems](#15-core-banking-systems)
-- [16. Artificial Intelligence in Banking](#16-artificial-intelligence-in-banking)
-- [17. Banking Data and Analytics](#17-banking-data-and-analytics)
-- [18. Blockchain, Digital Assets and Tokenization](#18-blockchain-digital-assets-and-tokenization)
-- [19. AML, KYC and Financial Crime](#19-aml-kyc-and-financial-crime)
-- [20. Cybersecurity and Operational Resilience](#20-cybersecurity-and-operational-resilience)
-- [21. Trade Finance and International Banking](#21-trade-finance-and-international-banking)
-- [22. Sustainable and Green Finance](#22-sustainable-and-green-finance)
-- [23. Financial Inclusion and Development Finance](#23-financial-inclusion-and-development-finance)
-- [24. Banking Research and Publications](#24-banking-research-and-publications)
-- [25. Banking Technology and Software](#25-banking-technology-and-software)
-- [26. Financial Data and Datasets](#26-financial-data-and-datasets)
-- [27. Developer Resources and APIs](#27-developer-resources-and-apis)
-- [Additional knowledge domains 28–35](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md)
-- [Curation Methodology](#curation-methodology)
-- [Contributing](#contributing)
-- [Roadmap](#roadmap)
-
----
-
-# KNOWLEDGE HUB
-
-# KNOWLEDGE HUB
-
-The complete knowledge system spans 35 banking domains. This landing page keeps the first 27 domains visible and easy to navigate on GitHub. Detailed content is preserved in the linked domain guides, while the live website provides the full 35-domain experience.
-
-## Banking knowledge domains 01–27
-
-## 01. Banking Fundamentals
-
-Understand the fundamental principles, structures, functions, and economics of banking.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#01-banking-fundamentals)
-
----
-
-## 02. Central Banking and Monetary Economics
-
-Study central-bank mandates, monetary-policy regimes, implementation frameworks, monetary statistics and the interaction between money, credit, inflation and financial stability.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#02-central-banking-and-monetary-economics)
-
----
-
-## 03. Commercial and Retail Banking
-
-Commercial banking, retail banking and universal banking
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#03-commercial-and-retail-banking)
-
----
-
-## 04. Corporate and Investment Banking
-
-Corporate and Investment Banking (CIB) serves large corporates, financial institutions, public-sector entities, sponsors, institutional investors and infrastructure projects. It combines relationship-led financing and transaction services with capital raising, strategic advisory and securities services. Organisational boundaries vary by bank. Classify activities by their economic function, risk and client outcome rather than the department name.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#04-corporate-and-investment-banking)
-
----
-
-## 05. Islamic Banking and Finance
-
-A practical and critical reference to Islamic banking as a complete financial system: its jurisprudential foundations, legal architecture, bank business models, funding and revenue, contracts, product engineering, accounting, prudential supervision, Shariah governance, liquidity, risk, capital markets and country-specific implementation. This section distinguishes the normative objectives of Islamic finance from the way institutions actually structure, price, book and supervise transactions.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#05-islamic-banking-and-finance)
-
----
-
-## 06. Banking Accounting and Financial Analysis
-
-A bank-specific learning and research domain covering transaction-level bookkeeping, financial instruments, IFRS reporting, expected credit losses, financial statement analysis, asset quality, earnings quality, capital, liquidity, audit, valuation and data-driven benchmarking.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#06-banking-accounting-and-financial-analysis)
-
----
-
-## 07. Banking Regulation and Supervision
-
-Banking regulation defines the legal and prudential conditions under which banks may operate. Banking supervision tests whether those conditions are met in practice, whether risks are being identified and controlled, and whether corrective action is taken before weaknesses threaten depositors, critical services or financial stability.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#07-banking-regulation-and-supervision)
-
----
-
-## 08. Banking Risk Management
-
-A bank-wide risk discipline connecting strategy, governance, risk appetite, exposure measurement, controls, capital, liquidity, resilience and recovery. The categories below are interconnected: a cyber incident can become an operational loss, trigger liquidity outflows, impair confidence and create capital pressure.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#08-banking-risk-management)
-
----
-
-## 09. Treasury, ALM and Liquidity Management
-
-A practical reference to the bank treasury function, balance-sheet strategy, asset-liability management, funding, liquidity, market operations, collateral, interest-rate risk and the infrastructure used to manage a bank's financial position. Treasury is treated as a first-line business and execution function, while independent risk oversight, finance control and asset-liability governance retain distinct responsibilities.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#09-treasury-alm-and-liquidity-management)
-
----
-
-## 10. Financial Markets and Capital Markets
-
-A practical field guide to the architecture of financial markets: how governments, banks and companies raise capital; how investors price and trade financial claims; how dealers, exchanges and market makers provide liquidity; and how clearing, settlement, custody, regulation and data systems connect the full market lifecycle.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#10-financial-markets-and-capital-markets)
-
----
-
-## 11. Payments and Financial Infrastructure
-
-Payments are not a single technology or a synonym for digital wallets. They are legally and operationally coordinated arrangements that discharge obligations by combining customer interfaces, payment instruments, regulated providers, schemes, messaging networks, clearing mechanisms, settlement assets, liquidity facilities, reconciliation and dispute rules. A payment message can travel without funds moving at that moment; an authorisation can approve a transaction without final interbank settlement; and a customer-facing confirmation may precede the legally final settlement event.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#11-payments-and-financial-infrastructure)
-
----
-
-## 12. Digital Banking and Neobanks
-
-A global professional reference to digital-only banks, challenger banks, fintech-bank partnerships, embedded finance, mobile money and the technology and economics of app-led financial services. Distinguish the customer-facing brand from the licensed entity, deposit-taker, payment issuer, ledger operator and technology provider.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#12-digital-banking-and-neobanks)
-
----
-
-## 13. FinTech Ecosystem
-
-FinTech is the technology-enabled redesign of financial products, infrastructure, distribution and control functions. This domain covers customer-facing services and the institutional plumbing behind them. It is deliberately broader than digital banking, payments or crypto.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#13-fintech-ecosystem)
-
----
-
-## 14. Open Banking and Open Finance
-
-Open Banking
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#14-open-banking-and-open-finance)
-
----
-
-## 15. Core Banking Systems
-
-Core banking systems are the transaction-processing and record-keeping foundation of a bank. This domain covers the business functions, accounting controls, architecture, integration patterns, operational model and transformation programmes behind the systems that maintain customer accounts and financial records.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#15-core-banking-systems)
-
----
-
-## 16. Artificial Intelligence in Banking
-
-**Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](docs/ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#16-artificial-intelligence-in-banking)
-
----
-
-## 17. Banking Data and Analytics
-
-Banking data is a control-critical asset. This domain covers the lifecycle from source systems and databases to governed data products, risk reporting, analytics, AI and customer decisions. It distinguishes authoritative financial records from analytical copies and treats lineage, reconciliation, privacy, security and recovery as core design requirements.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#17-banking-data-and-analytics)
-
----
-
-## 18. Blockchain, Digital Assets and Tokenization
-
-Blockchain in Banking
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#18-blockchain-digital-assets-and-tokenization)
-
----
-
-## 19. AML, KYC and Financial Crime
-
-Anti-Money Laundering
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#19-aml-kyc-and-financial-crime)
-
----
-
-## 20. Cybersecurity and Operational Resilience
-
-A banking-first reference to cyber defence, information security, fraud and payment security, ICT risk, incident response, critical-service mapping, business continuity, disaster recovery, cyber recovery, third-party concentration and financial-sector regulation.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#20-cybersecurity-and-operational-resilience)
-
----
-
-## 21. Trade Finance and International Banking
-
-> **Complete field guide:** [Trade Finance and International Banking](docs/TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#21-trade-finance-and-international-banking)
-
----
-
-## 22. Sustainable and Green Finance
-
-> **Complete field guide:** [Sustainable and Green Finance](docs/SUSTAINABLE_AND_GREEN_FINANCE.md) · [English website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/) · [Persian website category](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#22-sustainable-and-green-finance)
-
----
-
-## 23. Financial Inclusion and Development Finance
-
-**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](docs/FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#23-financial-inclusion-and-development-finance)
-
----
-
-## 24. Banking Research and Publications
-
-A global research directory for banking, monetary economics, financial institutions, financial stability, regulation, payments, FinTech and development finance. It connects academic discovery, peer-reviewed journals, working papers, central-bank research, policy institutions, books, libraries, research tools and expert profiles.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#24-banking-research-and-publications)
-
----
-
-## 25. Banking Technology and Software
-
-A technology map of the systems, infrastructure, platforms, standards, vendors and engineering disciplines used to design, operate, secure and modernise banks. This domain covers the full stack from transaction ledgers and core banking to customer channels, payment networks, cloud platforms, data engineering, cyber defence and production operations.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#25-banking-technology-and-software)
-
----
-
-## 26. Financial Data and Datasets
-
-A global directory of financial, banking, economic, market, company, research and alternative datasets, together with APIs, discovery platforms and analytical tools. Data sources are classified by origin and access model. Official statistics, regulatory filings, exchange feeds, licensed terminals and community datasets are not interchangeable.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#26-financial-data-and-datasets)
-
----
-
-## 27. Developer Resources and APIs
-
-A source-backed map of banking APIs, open banking and open finance standards, payment and data providers, SDKs, API design tools, sandboxes, security controls and production engineering practices.
-
-[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#27-developer-resources-and-apis)
-
-## Additional domains 28–35
-
-Books and financial history, courses and certifications, podcasts, professional associations, careers, regional banking, glossaries and open-source communities remain part of the knowledge system. [Open the complete domains 28–35 guide](ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md).
-
-[Open the full 35-domain Knowledge Hub on the website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/).
+Awesome Banking is a curated map of the institutions, rules, markets, technologies, data and research that shape banking. It connects authoritative primary sources with selected educational material, open datasets, technical standards and maintained open-source projects.
+
+The repository is organized into 35 independent knowledge guides. The full text of every domain is preserved in its own Markdown file under `docs/domains/`. This keeps the homepage navigable and avoids turning one oversized README into a fragile single point of failure. Each guide can be expanded without forcing the homepage beyond GitHub's rendering limits.
+
+## The 35 knowledge domains
+
+01. [Banking Fundamentals](docs/domains/01-banking-fundamentals.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-fundamentals/)
+02. [Central Banking and Monetary Economics](docs/domains/02-central-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/central-banking/)
+03. [Commercial and Retail Banking](docs/domains/03-commercial-retail-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/commercial-retail-banking/)
+04. [Corporate and Investment Banking](docs/domains/04-corporate-investment-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/corporate-investment-banking/)
+05. [Islamic Banking and Finance](docs/domains/05-islamic-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/islamic-banking/)
+06. [Banking Accounting and Financial Analysis](docs/domains/06-banking-accounting.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-accounting/)
+07. [Banking Regulation and Supervision](docs/domains/07-regulation-supervision.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/regulation-supervision/)
+08. [Banking Risk Management](docs/domains/08-risk-management.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
+09. [Treasury, ALM and Liquidity Management](docs/domains/09-treasury-alm.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/)
+10. [Financial Markets and Capital Markets](docs/domains/10-financial-markets.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/)
+11. [Payments and Financial Infrastructure](docs/domains/11-payments-infrastructure.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/payments-infrastructure/)
+12. [Digital Banking and Neobanks](docs/domains/12-digital-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/digital-banking/)
+13. [FinTech Ecosystem](docs/domains/13-fintech.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/)
+14. [Open Banking and Open Finance](docs/domains/14-open-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-banking/)
+15. [Core Banking Systems](docs/domains/15-core-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/)
+16. [Artificial Intelligence in Banking](docs/domains/16-ai-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/)
+17. [Banking Data and Analytics](docs/domains/17-banking-data-analytics.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
+18. [Blockchain, Digital Assets and Tokenization](docs/domains/18-blockchain-tokenization.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/blockchain-tokenization/)
+19. [AML, KYC and Financial Crime](docs/domains/19-aml-kyc.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/)
+20. [Cybersecurity and Operational Resilience](docs/domains/20-cyber-resilience.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/cyber-resilience/)
+21. [Trade Finance and International Banking](docs/domains/21-trade-finance.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
+22. [Sustainable and Green Finance](docs/domains/22-sustainable-finance.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/)
+23. [Financial Inclusion and Development Finance](docs/domains/23-financial-inclusion.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/)
+24. [Banking Research and Publications](docs/domains/24-banking-research.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-research/)
+25. [Banking Technology and Software](docs/domains/25-banking-software.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-software/)
+26. [Financial Data and Datasets](docs/domains/26-financial-datasets.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-datasets/)
+27. [Developer Resources and APIs](docs/domains/27-developer-resources.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/developer-resources/)
+28. [Books, Biographies and Financial History](docs/domains/28-books.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/)
+29. [Online Courses and Certifications](docs/domains/29-courses.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/courses/)
+30. [YouTube Channels and Podcasts](docs/domains/30-media.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/media/)
+31. [Banking Associations and Professional Networks](docs/domains/31-associations.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/associations/)
+32. [Banking Careers and Professional Development](docs/domains/32-careers.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/careers/)
+33. [Banking in Different Regions](docs/domains/33-regional-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/regional-banking/)
+34. [Glossaries and Reference Libraries](docs/domains/34-glossaries.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/glossaries/)
+35. [Open-Source Communities](docs/domains/35-open-source.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-source/)
+
+## How to use this repository
+
+- **Start with the knowledge hub:** use the 35 guides as a structured map of banking, financial markets, regulation, risk, technology, data and professional practice.
+- **Open the localized website:** each language edition has its own navigation and localized category pages.
+- **Use primary sources:** follow links to central banks, regulators, international organizations, standards bodies, universities, publishers and original project repositories.
+- **Research and build:** use the resource catalogue, datasets, technical standards, developer portals, open-source projects and practical guides as starting points.
+- **Contribute carefully:** report broken links, suggest high-quality sources, and improve the guides or translations through a pull request.
+
+## Main project resources
+
+- [English website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Persian website](https://saeedvarvaee.github.io/awesome-banking/fa/) · [Arabic website](https://saeedvarvaee.github.io/awesome-banking/ar/)
+- [简体中文网站](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [Sitio en español](https://saeedvarvaee.github.io/awesome-banking/es/) · [हिन्दी वेबसाइट](https://saeedvarvaee.github.io/awesome-banking/hi/) · [Site français](https://saeedvarvaee.github.io/awesome-banking/fr/)
+- [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Resource library](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research and data](https://saeedvarvaee.github.io/awesome-banking/en/research/)
+- [Open-source project catalogue](https://github.com/saeedvarvaee/awesome-banking/tree/main/src/data) · [Contributing guide](CONTRIBUTING.md) · [Report an issue](https://github.com/saeedvarvaee/awesome-banking/issues)
+
+## Language editions
+
+Every edition has a maintained README with translated project information, a translated 35-domain index, direct links to the standalone guides, and a direct language switcher. The website also provides localized navigation and category pages.
+
+- [English](README.md)
+- [فارسی](README.fa.md)
+- [العربية](README.ar.md)
+- [简体中文](README.zh-CN.md)
+- [Español](README.es.md)
+- [हिन्दी](README.hi.md)
+- [Français](README.fr.md)
 
 ---
 
@@ -456,56 +144,6 @@ Do not submit pirated books, copyrighted course downloads, unauthorized datasets
 Listing a company, product, service, or institution does not imply endorsement, partnership, certification, or investment recommendation.
 
 ---
-
-
-## 28. Books, Biographies and Financial History
-
-A curated bookshelf spanning banking textbooks, financial history, biographies, business histories, political economy and primary-source archives. The dedicated catalogue includes book-cover images, authors, subject notes and legitimate publisher, library or research links.
-
-- [Complete illustrated bookshelf](docs/BOOKS_AND_READING_LISTS.md)
-- [Domain 28 guide](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#28-books-biographies-and-financial-history)
-
-## 29. Online Courses and Certifications
-
-A structured directory of online learning, professional qualifications, university programmes, central-bank courses and specialist training. Availability, pricing, eligibility and certificate conditions must be checked with each provider.
-
-[Open domain 29](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#29-online-courses-and-certifications)
-
-## 30. YouTube Channels and Podcasts
-
-A curated discovery map of banking, economics, financial markets, monetary policy, fintech, financial history and technology channels, podcasts and expert-led educational media.
-
-[Open domain 30](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#30-youtube-channels-and-podcasts)
-
-## 31. Banking Associations and Professional Networks
-
-Professional associations, banking institutes, standards communities, research networks and industry groups that support professional development, knowledge exchange and sector collaboration.
-
-[Open domain 31](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#31-banking-associations-and-professional-networks)
-
-## 32. Banking Careers and Professional Development
-
-Career pathways, role families, competency frameworks, qualifications and practical development routes across retail, corporate, investment, risk, compliance, treasury, operations, data and banking technology.
-
-[Open domain 32](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#32-banking-careers-and-professional-development)
-
-## 33. Banking in Different Regions
-
-A comparative directory of banking systems, central banks, supervisory authorities, financial markets, payment infrastructures and regulatory environments across countries and regions.
-
-[Open domain 33](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#33-banking-in-different-regions)
-
-## 34. Glossaries and Reference Libraries
-
-A reference collection of banking, monetary, financial-market, regulatory, accounting, risk, payment and technology terminology, with priority given to authoritative definitions and standards.
-
-[Open domain 34](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#34-glossaries-and-reference-libraries)
-
-## 35. Open-Source Communities
-
-Open-source banking and financial infrastructure communities, maintained software projects, developer ecosystems and collaboration spaces covering core banking, payments, ledgers, data, identity and financial technology.
-
-[Open domain 35](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#35-open-source-communities)
 
 # CONTRIBUTING
 
