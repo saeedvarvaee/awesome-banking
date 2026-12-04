@@ -5154,15 +5154,15 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHA
 <details>
 <summary><strong>#108 · Aleph</strong> — An open-source platform for searching, linking and analysing large collections of documents and structured investigative data.</summary>
 
-<p><a href="https://github.com/opensanctions/aleph"><img src="https://opengraph.githubassets.com/1/opensanctions/aleph" alt="GitHub repository preview for Aleph" width="640" /></a></p>
+<p><a href="https://github.com/alephdata/aleph"><img src="https://opengraph.githubassets.com/1/alephdata/aleph" alt="GitHub repository preview for Aleph" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/opensanctions/aleph?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/aleph?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/aleph?style=flat-square" alt="Repository license" /></p>
+<p><img src="https://img.shields.io/github/stars/alephdata/aleph?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/alephdata/aleph?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/alephdata/aleph?style=flat-square" alt="Repository license" /></p>
 
-**Repository:** [opensanctions/aleph](https://github.com/opensanctions/aleph)
+**Repository:** [alephdata/aleph](https://github.com/alephdata/aleph)
 
 **Practical banking use:** Explore document search, entity linking and evidence discovery for controlled research collections with lawful data access.
 
-**Maintenance status:** Listing only; maintenance status not audited
+**Editorial status:** Legacy reference; verify before adoption
 
 </details>
 
