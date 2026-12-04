@@ -483,6 +483,17 @@ Useful public references:
 - [BIS CPMI-IOSCO cyber resilience](https://www.bis.org/cpmi/publ/d146.htm)
 - [Sheltered Harbor](https://shelteredharbor.org/)
 
+### Publicly documented bank programmes and case studies
+
+These examples are useful for studying governance, architecture and operating-model choices. Public disclosures are self-reported and do not constitute independent assurance or evidence that every control is effective.
+
+- **DBS Group — Tech Future Town / R.I.S.E. (2025–2026):** DBS describes a three-year technology blueprint anchored on Resilience, Innovation, Security and Efficiency, with Predict–Prevent–Detect–Recover as a resilience model. Its public materials discuss mainframe transformation, technology-risk governance, observability, incident management, recovery drills, third-party controls, cyber hygiene and security certifications. Study the [2025 CIO statement](https://www.dbs.com/annualreports/2025/cio-statement.html), [CRO statement](https://www.dbs.com/annualreports/2025/cro-statement.html) and [technology resilience report](https://www.dbs.com/annualreports/2025/i/pdf/DBS_SR2025.pdf).
+- **OCBC — whole-of-organisation cybersecurity programme:** OCBC publicly describes a Review–Transform–React model covering framework reviews, security monitoring, vulnerability assessment, penetration testing, cyber tabletop exercises, adversarial simulations, cyber-range activity and disaster-recovery tests. See [OCBC's cybersecurity programme](https://www.ocbc.com/group/sustainability/responsible-business/our-cybersecurity-programme).
+- **JPMorgan Chase — Information Security Program:** Its annual-report disclosures describe global cyber operations, monitoring, incident response, technology governance and controls, third-party risk, employee awareness and simulation exercises. Use the [annual-report archive](https://www.jpmorganchase.com/ir/annual-report) and read the relevant cybersecurity-risk and information-security-program sections for the reporting year.
+- **Italy — CERTFin and financial-sector coordination:** The IMF's 2026 Italy financial-sector cyber-risk technical note describes cooperation between ACN and CERTBI, the CERTFin coordination environment, sectoral CSIRTs, information sharing, system-wide exercises and supervisory coordination. See the [IMF technical note](https://www.elibrary.imf.org/view/journals/002/2026/240/article-A001-en.xml).
+- **United States — community and regional institutions:** Smaller banks should evaluate proportionate shared capabilities such as sector threat-sharing, managed detection and response, secure cloud services, incident-response retainers, tested backup services and joint exercises. The [CSBS threat-intelligence fact sheet](https://www.csbs.org/sites/default/files/other-files/Threat%20Intelligence%20Fact%20Sheet%2010-2025.pdf) notes FS-ISAC's Critical Notification Only Participant programme for qualifying US institutions with less than USD 1 billion in assets. Confirm current eligibility and terms directly with FS-ISAC.
+- **OCC — systemic oversight and threat sharing:** The OCC's [Cybersecurity and Financial System Resilience Report 2025/2026](https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/index-cybersecurity-and-financial-system-resilience.html) is a supervisory perspective on emerging threats, information sharing and systemic operational risk. Verify the current report edition and publication date before citing statistics.
+
 ## 20. Sanctions, financial crime and cyber-enabled sanctions risk
 
 Sanctions are legal restrictions imposed by competent authorities, not a cybersecurity control framework. Cyber incidents can intersect with sanctions through ransomware payments, designated actors, compromised counterparties, prohibited services, blocked property and evasion networks.
@@ -668,6 +679,18 @@ Availability and free tiers change. Check enrolment conditions, region, certific
 - [MITRE ATT&CK](https://attack.mitre.org/) — tactics, techniques and procedures.
 - [The Record](https://therecord.media/), [KrebsOnSecurity](https://krebsonsecurity.com/), [BleepingComputer](https://www.bleepingcomputer.com/) and [Dark Reading](https://www.darkreading.com/) — specialist reporting; verify claims against primary sources.
 - [Banca d'Italia cyber security](https://www.bancaditalia.it/focus/cybersicurezza/index.html) — Italian financial-sector cyber risk and supervisory context.
+
+### Current threat reporting and financial-sector news desks
+
+Use primary sources first and treat vendor reports as telemetry from a particular customer base, not as a complete census of global incidents.
+
+- [ENISA Finance Threat Landscape](https://www.enisa.europa.eu/topics/cybersecurity-of-critical-sectors/finance) — EU finance-sector threat analysis and reports.
+- [OCC Cybersecurity and Financial System Resilience](https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/index-cybersecurity-and-financial-system-resilience.html) — US banking-sector supervisory analysis.
+- [FS-ISAC newsroom](https://www.fsisac.com/newsroom) and [threat intelligence](https://www.fsisac.com/what-we-do/intelligence) — financial-sector intelligence, sector trends and resilience updates.
+- [CISA advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) and [KEV catalogue](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — official alerts and known exploited vulnerabilities.
+- [Banca d'Italia cybersecurity](https://www.bancaditalia.it/focus/cybersicurezza/index.html) — Italian banking and financial-sector cyber risk.
+- [The Record](https://therecord.media/), [KrebsOnSecurity](https://krebsonsecurity.com/), [BleepingComputer](https://www.bleepingcomputer.com/), [Dark Reading](https://www.darkreading.com/) and [SecurityWeek](https://www.securityweek.com/) — specialist reporting; corroborate incidents with regulators, affected institutions or incident-response reports.
+- [IBM X-Force](https://www.ibm.com/reports/threat-intelligence), [Mandiant](https://www.mandiant.com/resources/reports), [Verizon DBIR](https://www.verizon.com/business/resources/reports/dbir/) and [CrowdStrike Global Threat Report](https://www.crowdstrike.com/global-threat-report/) — commercial threat research; read methodology, sample coverage and conflicts of interest.
 
 ## 28. Risk register blueprint
 
