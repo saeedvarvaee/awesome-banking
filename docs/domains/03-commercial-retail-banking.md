@@ -1,4 +1,4 @@
-[← Previous: Central Banking and Monetary Economics](02-central-banking.md) · [Next: Corporate and Investment Banking →](04-corporate-investment-banking.md)
+[← Previous: Central Banking and Monetary Economics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md) · [Next: Corporate and Investment Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md)
 
 ## 03. Commercial and Retail Banking
 
@@ -335,4 +335,4 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 ---
 
-[← Previous: Central Banking and Monetary Economics](02-central-banking.md) · [Next: Corporate and Investment Banking →](04-corporate-investment-banking.md)
+[← Previous: Central Banking and Monetary Economics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md) · [Next: Corporate and Investment Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md)
