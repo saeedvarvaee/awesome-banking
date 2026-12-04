@@ -25,15 +25,15 @@ async function exists(target) {
 }
 
 function collectLocalTargets(source) {
-  const prose = source
-    .replace(/```[\\s\\S]*?```/g, '')
-    .replace(/~~~[\\s\\S]*?~~~/g, '')
-    .replace(/`[^`]*`/g, '');
+  const tick = String.fromCharCode(96);
+  const fence = tick.repeat(3);
+  const prose = source.split(fence).filter((_part, index) => index % 2 === 0).join('')
+    .replace(new RegExp(tick + '[^' + tick + ']*' + tick, 'g'), '');
   const targets = [];
-  for (const match of prose.matchAll(/\\]\\((<[^>]+>|[^)\\s]+)(?:\\s+["'][^)]*["'])?\\)/g)) {
+  for (const match of prose.matchAll(/\]\((<[^>]+>|[^)\s]+)(?:\s+["'][^)]*["'])?\)/g)) {
     targets.push(match[1].replace(/^<|>$/g, ''));
   }
-  for (const match of prose.matchAll(/\\b(?:href|src)=["']([^"']+)["']/gi)) targets.push(match[1]);
+  for (const match of prose.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) targets.push(match[1]);
   return targets;
 }
 
@@ -41,7 +41,7 @@ async function validateLinks(filePath, source) {
   const relative = path.relative(root, filePath);
   for (const rawTarget of collectLocalTargets(source)) {
     const target = rawTarget.trim();
-    if (!target || target.startsWith('#') || /^(?:[a-z][a-z0-9+.-]*:|\\/\\/)/i.test(target)) continue;
+    if (!target || target.startsWith('#') || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(target)) continue;
     const pathname = target.split('#', 1)[0].split('?', 1)[0];
     if (!pathname) continue;
     let decoded;
@@ -56,17 +56,17 @@ async function validateLinks(filePath, source) {
 }
 
 const domainDirectory = path.join(root, 'docs', 'domains');
-const domainFiles = (await readdir(domainDirectory)).filter((name) => /^\\d{2}-.+\\.md$/.test(name)).sort();
+const domainFiles = (await readdir(domainDirectory)).filter((name) => /^\d{2}-.+\.md$/.test(name)).sort();
 if (domainFiles.length !== 35) failures.push('Expected exactly 35 numbered domain documents; found ' + domainFiles.length + '.');
 
 const knowledgePath = path.join(root, 'src', 'data', 'knowledge.ts');
 const knowledgeSource = await readFile(knowledgePath, 'utf8');
-const categoryBlock = knowledgeSource.match(/export const categories: BankingCategory\\[\\] = \\[([\\s\\S]*?)\\n\\];/)?.[1] ?? '';
-const categoryIds = [...categoryBlock.matchAll(/\\{\\s*id:\\s*'([^']+)'/g)].map((match) => match[1]);
+const categoryBlock = knowledgeSource.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
+const categoryIds = [...categoryBlock.matchAll(/\{\s*id:\s*'([^']+)'/g)].map((match) => match[1]);
 if (categoryIds.length !== 35) failures.push('Expected 35 canonical category records; found ' + categoryIds.length + '.');
 
 const categoryLocaleSource = await readFile(path.join(root, 'src', 'data', 'category-locales.ts'), 'utf8');
-const localizedIdBlock = categoryLocaleSource.match(/const ids = \\[([\\s\\S]*?)\\] as const;/)?.[1] ?? '';
+const localizedIdBlock = categoryLocaleSource.match(/const ids = \[([\s\S]*?)\] as const;/)?.[1] ?? '';
 const localizedIds = [...localizedIdBlock.matchAll(/'([^']+)'/g)].map((match) => match[1]);
 if (localizedIds.length !== categoryIds.length || localizedIds.some((id, index) => id !== categoryIds[index])) {
   failures.push('Localized category IDs must match the canonical category order exactly.');
@@ -86,9 +86,8 @@ for (let index = 0; index < 35; index += 1) {
     continue;
   }
   const source = await readFile(filePath, 'utf8');
-  if (!new RegExp('^#{1,2}\\\\s+' + number + '\\\\.\\\\s+', 'm').test(source)) {
-    failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
-  }
+  const hasNumberedHeading = source.split('\n').some((line) => /^#{1,2}\s+/.test(line) && line.trim().startsWith(number + '. '));
+  if (!hasNumberedHeading) failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
 }
 
 const readmes = [
@@ -97,8 +96,8 @@ const readmes = [
 ];
 for (const [locale, filename] of readmes) {
   const source = await readFile(path.join(root, filename), 'utf8');
-  const rows = source.split('\\n').map((line) => {
-    const match = line.match(/^\\s*0?(\\d{1,2})\\.\\s+\\[[^\\]]+\\]\\(docs\\/domains\\/([^)]+)\\).*?(?:\\[([^\\]]+)\\]\\((https:\\/\\/saeedvarvaee\\.github\\.io\\/awesome-banking\\/([^/]+)\\/knowledge\\/([^/]+)\\/)\\))?/);
+  const rows = source.split('\n').map((line) => {
+    const match = line.match(/^\s*0?(\d{1,2})\.\s+\[[^\]]+\]\(docs\/domains\/([^)]+)\).*?(?:\[([^\]]+)\]\((https:\/\/saeedvarvaee\.github\.io\/awesome-banking\/([^/]+)\/knowledge\/([^/]+)\/)\))?/);
     return match ? { number: Number(match[1]), file: match[2], webLocale: match[5], slug: match[6] } : null;
   }).filter(Boolean);
   if (rows.length !== 35) failures.push(filename + ': expected 35 numbered domain index rows; found ' + rows.length + '.');
