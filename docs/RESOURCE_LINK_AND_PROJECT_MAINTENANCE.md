@@ -16,9 +16,9 @@ The scheduled monitor checks the canonical URLs in `src/data/knowledge.ts`. It f
 
 A 403 is not evidence that a source is deleted. Institutional sites may block automated clients while remaining available to ordinary visitors.
 
-### Latest checked snapshot
+### Historical checked snapshot
 
-The latest post-merge check on 4 December 2026 at 09:14 UTC checked 71 curated URLs:
+The recorded post-merge check on 4 December 2026 at 09:14 UTC checked 71 curated URLs. This is a historical snapshot, not a live status report:
 
 - 64 responded with HTTP 2xx or 3xx.
 - 0 were confirmed broken (404 or 410).
@@ -39,7 +39,7 @@ These sources remain listed. Their 403 responses require human/browser verificat
 
 ## Open-source repository maintenance
 
-The monitor checks each distinct upstream GitHub repository referenced by the 105 catalogue entries. The generated `project-repository-health.json` report records:
+The monitor checks each distinct upstream GitHub repository referenced by the current 140-entry catalogue. The registry currently contains 132 unique GitHub repositories; the historical snapshot below predates the latest catalogue expansion. The generated `project-repository-health.json` report records:
 
 - Repository existence and canonical name.
 - Archived state.
@@ -56,7 +56,7 @@ The report uses conservative signals:
 
 An archived upstream repository must have the catalogue lifecycle status `archived`. CI fails if the two disagree. A repository with recent commits is not automatically considered secure, production-ready or maintained by a responsive team. Workflow-failure attention signals are scoped to completed runs on the default branch; failed pull-request experiments are not treated as production repository failures.
 
-The 4 December 2026 post-merge check verified all 93 unique upstream repositories. Four were archived and correctly labelled. Six had no push activity for more than 12 months and were flagged for editorial review: `AI4Finance-Foundation/FinNLP`, `adorsys/ledgers`, `compound-finance/compound-protocol`, `mementum/backtrader`, `mit-dci/opencbdc-tx` and `mojaloop/mojaloop`. None was automatically labelled abandoned.
+The historical 4 December 2026 post-merge check verified 93 unique upstream repositories from the then-current catalogue. It does not describe the current 132-repository registry. Four were archived and correctly labelled. Six had no push activity for more than 12 months and were flagged for editorial review: `AI4Finance-Foundation/FinNLP`, `adorsys/ledgers`, `compound-finance/compound-protocol`, `mementum/backtrader`, `mit-dci/opencbdc-tx` and `mojaloop/mojaloop`. None was automatically labelled abandoned.
 
 ## Schedule and report retention
 
