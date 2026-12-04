@@ -2044,5 +2044,119 @@
     "kind": "repository",
     "summaryFa": "نمونه جامعه‌محور سامانه AML شامل غربالگری تحریم، فهرست‌های داخلی، پایش تراکنش و مدیریت پرونده.",
     "useCaseFa": "صرفاً برای مطالعه معماری و کد؛ پیش از هرگونه استقرار، بلوغ، مجوز، امنیت، حقوق داده و محدودیت‌های اعلام‌شده را بررسی کنید."
+  },
+  {
+    "id": "project-110",
+    "number": 110,
+    "name": "Trade Finance and Logistics Demo",
+    "repo": "HyperledgerHandsOn/trade-finance-logistics",
+    "url": "https://github.com/HyperledgerHandsOn/trade-finance-logistics",
+    "categories": [
+      "trade-finance",
+      "corporate-investment-banking",
+      "banking-software"
+    ],
+    "summary": "An educational Hyperledger-based demonstration of letter-of-credit and proof-of-shipment workflows.",
+    "useCase": "Study the transaction model, chaincode, document flow and participant roles. Treat as a historical learning prototype and verify compatibility with current framework releases.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نمونه آموزشی مبتنی بر هایپرلجر برای نمایش فرایند اعتبار اسنادی و اثبات حمل.",
+    "useCaseFa": "برای مطالعه مدل تراکنش، زنجیره‌کد، گردش اسناد و نقش مشارکت‌کنندگان. نمونه تولیدی یا تأییدشده بانکی نیست."
+  },
+  {
+    "id": "project-111",
+    "number": 111,
+    "name": "Optima Payment ERPNext App",
+    "repo": "itsystematic/optima_payment",
+    "url": "https://github.com/itsystematic/optima_payment",
+    "categories": [
+      "trade-finance",
+      "corporate-investment-banking",
+      "banking-software"
+    ],
+    "summary": "Community ERPNext extension listing bank-guarantee and letter-of-credit workflows alongside payment operations.",
+    "useCase": "Review the code and release history for a Saudi business context; validate legal wording, accounting, security and bank connectivity before any use.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "افزونه جامعه‌محور ERPNext برای گردش کار ضمانت‌نامه بانکی و اعتبار اسنادی.",
+    "useCaseFa": "کد و سابقه انتشار را بررسی کنید؛ انطباق حقوقی، حسابداری، امنیت و اتصال بانکی نیازمند ارزیابی مستقل است."
+  },
+  {
+    "id": "project-112",
+    "number": 112,
+    "name": "Export LC for ERPNext",
+    "repo": "invento-software-limited/export-lc",
+    "url": "https://github.com/invento-software-limited/export-lc",
+    "categories": [
+      "trade-finance",
+      "corporate-investment-banking",
+      "banking-software"
+    ],
+    "summary": "ERPNext application for export-LC and back-to-back-LC tracking in an exporter workflow.",
+    "useCase": "Study export document tracking and supplier-credit workflow; do not assume bank message or legal-rule compliance without verification.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "افزونه ERPNext برای پیگیری اعتبار اسنادی صادراتی و اعتبار پشت‌به‌پشت.",
+    "useCaseFa": "برای مطالعه پیگیری اسناد صادراتی؛ انطباق پیام بانکی و قواعد حقوقی را جداگانه بررسی کنید."
+  },
+  {
+    "id": "project-113",
+    "number": 113,
+    "name": "Import LC for ERPNext",
+    "repo": "invento-software-limited/import-lc",
+    "url": "https://github.com/invento-software-limited/import-lc",
+    "categories": [
+      "trade-finance",
+      "corporate-investment-banking",
+      "banking-software"
+    ],
+    "summary": "ERPNext application for import-LC tracking from purchase order and pro forma through invoice and utilisation.",
+    "useCase": "Use for workflow exploration and synthetic testing; verify accounting treatment, security and jurisdiction-specific bank requirements.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "افزونه ERPNext برای پیگیری اعتبار اسنادی وارداتی از سفارش خرید تا فاکتور و مصرف اعتبار.",
+    "useCaseFa": "برای بررسی گردش کار و آزمون داده ساختگی؛ حسابداری، امنیت و الزامات بانکی محلی نیازمند بررسی است."
+  },
+  {
+    "id": "project-114",
+    "number": 114,
+    "name": "OpenBoxes",
+    "repo": "openboxes/openboxes",
+    "url": "https://github.com/openboxes/openboxes",
+    "categories": [
+      "trade-finance",
+      "corporate-investment-banking",
+      "banking-software"
+    ],
+    "summary": "Open-source inventory and supply-chain management platform designed for procurement, stock and distribution workflows.",
+    "useCase": "Explore inventory traceability, procurement and warehouse operations that can feed collateral and supply-chain finance controls.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم متن‌باز مدیریت موجودی و زنجیره تأمین برای خرید، انبار و توزیع.",
+    "useCaseFa": "برای بررسی ردیابی موجودی، خرید و عملیات انبار در کنترل‌های وثیقه و تأمین مالی زنجیره تأمین."
+  },
+  {
+    "id": "project-115",
+    "number": 115,
+    "name": "Open Logistics Foundation",
+    "repo": "openlogisticsfoundation",
+    "url": "https://github.com/openlogisticsfoundation",
+    "categories": [
+      "trade-finance",
+      "corporate-investment-banking",
+      "banking-software"
+    ],
+    "summary": "Open-source logistics projects and interoperability work for transport and supply-chain data.",
+    "useCase": "Discover reusable logistics components and data standards; inspect each repository's separate status and licence.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "بنیاد پروژه‌های متن‌باز لجستیک و تعامل‌پذیری داده‌های حمل‌ونقل و زنجیره تأمین.",
+    "useCaseFa": "وضعیت نگهداری و مجوز هر مخزن را جداگانه بررسی کنید."
   }
 ]
