@@ -2293,14 +2293,7 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "पात्र अर्थव्यवस्थाओं में व्यापार के लिए EBRD की गारंटी और जोखिम-साझाकरण योजना।",
     fr: "Programme de garanties et de partage des risques de la BERD pour le commerce dans les économies admissibles.",
   },
-  'swift-standards': {
-    fa: "استانداردهای MT و ISO 20022، راهنمای کاربرد بازار و فرایند نگهداری استانداردهای سوئیفت.",
-    ar: "معايير MT وISO 20022 وإرشادات الاستخدام في السوق وصيانة معايير سويفت.",
-    'zh-cn': "SWIFT的MT与ISO 20022标准、市场实践指南及标准维护信息。",
-    es: "Normas MT e ISO 20022, guías de uso de mercado y mantenimiento de estándares de SWIFT.",
-    hi: "SWIFT के MT और ISO 20022 मानक, बाजार-प्रयोग दिशानिर्देश और मानक रखरखाव।",
-    fr: "Normes MT et ISO 20022, guides d’usage du marché et maintenance des standards SWIFT.",
-  },
+
   'wco-customs-valuation': {
     fa: "راهنمای فنی سازمان جهانی گمرک درباره ارزش گمرکی، ارزش معاملاتی و روش‌های جایگزین.",
     ar: "إرشادات فنية من منظمة الجمارك العالمية بشأن القيمة الجمركية والقيمة التعاقدية والطرق البديلة.",
