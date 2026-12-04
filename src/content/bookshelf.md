@@ -11,19 +11,6 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 - **Publisher / author:** bibliographic information, sample, ebook, or print edition.
 - **Research record:** scholarly abstract, DOI, citation, or supporting research.
 
-## Featured shelf
-
-| Cover | Title | Subject | Official / scholarly access |
-|---|---|---|---|
-| ![The Ascent of Money](https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg) | **[The Ascent of Money](https://www.penguinrandomhouse.com/books/302900/the-ascent-of-money-by-niall-ferguson/)** — Niall Ferguson | Global financial history | Publisher, sample and editions |
-| ![The House of Morgan](https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217) | **[The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/)** — Ron Chernow | Morgan dynasty, Wall Street and modern finance | Publisher |
-| ![Titan](https://covers.openlibrary.org/b/isbn/9780679438083-M.jpg) | **[Titan](https://books.google.com/books?id=WFONPwAACAAJ)** — Ron Chernow | John D. Rockefeller, corporate power and wealth | Google Books |
-| ![The House of Rothschild](https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg) | **[The House of Rothschild](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625)** — Niall Ferguson | European banking dynasty and international finance | Publisher |
-| ![The Warburgs](https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg) | **[The Warburgs](https://ronchernow.com/the-warburgs/)** — Ron Chernow | German-Jewish banking family and twentieth-century history | Author |
-| ![Lords of Finance](https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg) | **[Lords of Finance](https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/)** — Liaquat Ahamed | Central-bank leaders and the Great Depression | Publisher |
-| ![The Bankers' New Clothes](https://covers.openlibrary.org/b/isbn/9780691156842-M.jpg) | **[The Bankers' New Clothes](https://press.princeton.edu/books/paperback/9780691156842/the-bankers-new-clothes)** — Anat Admati and Martin Hellwig | Bank capital, leverage and regulation | Princeton University Press |
-| ![The Courage to Act](https://covers.openlibrary.org/b/isbn/9780393247213-M.jpg) | **[The Courage to Act](https://books.google.com/books?q=The+Courage+to+Act+Ben+Bernanke)** — Ben S. Bernanke | Federal Reserve crisis leadership | Library / publisher discovery |
-
 ## 01. Banking fundamentals and bank management
 
 | Cover | Book and author | Bibliographic note |
