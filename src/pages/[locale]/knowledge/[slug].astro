@@ -219,7 +219,7 @@ const accessLabels = {
         ))}</div> : <p class="empty-state">No project has been mapped to this category yet.</p>}
       </div>
     </section>
-  {category.id === 'glossaries' ? (
+  {category.id === 'glossaries' && locale === 'fa' ? (
     <section class="source-domain-content" aria-labelledby="source-domain-content-title">
       <div class="source-domain-content-inner">
         <p class="section-kicker">{locale === 'fa' ? 'مرجع کامل اصطلاحات و منابع' : 'COMPLETE DOMAIN REFERENCE'}</p>
