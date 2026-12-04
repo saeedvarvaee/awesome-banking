@@ -191,7 +191,7 @@ The complete knowledge system spans 35 banking domains. This landing page keeps 
 
 Understand the fundamental principles, structures, functions, and economics of banking.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#01-banking-fundamentals)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#01-banking-fundamentals)
 
 ---
 
@@ -199,7 +199,7 @@ Understand the fundamental principles, structures, functions, and economics of b
 
 Study central-bank mandates, monetary-policy regimes, implementation frameworks, monetary statistics and the interaction between money, credit, inflation and financial stability.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#02-central-banking-and-monetary-economics)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#02-central-banking-and-monetary-economics)
 
 ---
 
@@ -207,7 +207,7 @@ Study central-bank mandates, monetary-policy regimes, implementation frameworks,
 
 Commercial banking, retail banking and universal banking
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#03-commercial-and-retail-banking)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#03-commercial-and-retail-banking)
 
 ---
 
@@ -215,7 +215,7 @@ Commercial banking, retail banking and universal banking
 
 Corporate and Investment Banking (CIB) serves large corporates, financial institutions, public-sector entities, sponsors, institutional investors and infrastructure projects. It combines relationship-led financing and transaction services with capital raising, strategic advisory and securities services. Organisational boundaries vary by bank. Classify activities by their economic function, risk and client outcome rather than the department name.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#04-corporate-and-investment-banking)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#04-corporate-and-investment-banking)
 
 ---
 
@@ -223,7 +223,7 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 
 A practical and critical reference to Islamic banking as a complete financial system: its jurisprudential foundations, legal architecture, bank business models, funding and revenue, contracts, product engineering, accounting, prudential supervision, Shariah governance, liquidity, risk, capital markets and country-specific implementation. This section distinguishes the normative objectives of Islamic finance from the way institutions actually structure, price, book and supervise transactions.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#05-islamic-banking-and-finance)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#05-islamic-banking-and-finance)
 
 ---
 
@@ -231,7 +231,7 @@ A practical and critical reference to Islamic banking as a complete financial sy
 
 A bank-specific learning and research domain covering transaction-level bookkeeping, financial instruments, IFRS reporting, expected credit losses, financial statement analysis, asset quality, earnings quality, capital, liquidity, audit, valuation and data-driven benchmarking.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#06-banking-accounting-and-financial-analysis)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#06-banking-accounting-and-financial-analysis)
 
 ---
 
@@ -239,7 +239,7 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 
 Banking regulation defines the legal and prudential conditions under which banks may operate. Banking supervision tests whether those conditions are met in practice, whether risks are being identified and controlled, and whether corrective action is taken before weaknesses threaten depositors, critical services or financial stability.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#07-banking-regulation-and-supervision)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#07-banking-regulation-and-supervision)
 
 ---
 
@@ -247,7 +247,7 @@ Banking regulation defines the legal and prudential conditions under which banks
 
 A bank-wide risk discipline connecting strategy, governance, risk appetite, exposure measurement, controls, capital, liquidity, resilience and recovery. The categories below are interconnected: a cyber incident can become an operational loss, trigger liquidity outflows, impair confidence and create capital pressure.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#08-banking-risk-management)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#08-banking-risk-management)
 
 ---
 
@@ -255,7 +255,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 
 A practical reference to the bank treasury function, balance-sheet strategy, asset-liability management, funding, liquidity, market operations, collateral, interest-rate risk and the infrastructure used to manage a bank's financial position. Treasury is treated as a first-line business and execution function, while independent risk oversight, finance control and asset-liability governance retain distinct responsibilities.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#09-treasury-alm-and-liquidity-management)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#09-treasury-alm-and-liquidity-management)
 
 ---
 
@@ -263,7 +263,7 @@ A practical reference to the bank treasury function, balance-sheet strategy, ass
 
 A practical field guide to the architecture of financial markets: how governments, banks and companies raise capital; how investors price and trade financial claims; how dealers, exchanges and market makers provide liquidity; and how clearing, settlement, custody, regulation and data systems connect the full market lifecycle.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#10-financial-markets-and-capital-markets)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#10-financial-markets-and-capital-markets)
 
 ---
 
@@ -271,7 +271,7 @@ A practical field guide to the architecture of financial markets: how government
 
 Payments are not a single technology or a synonym for digital wallets. They are legally and operationally coordinated arrangements that discharge obligations by combining customer interfaces, payment instruments, regulated providers, schemes, messaging networks, clearing mechanisms, settlement assets, liquidity facilities, reconciliation and dispute rules. A payment message can travel without funds moving at that moment; an authorisation can approve a transaction without final interbank settlement; and a customer-facing confirmation may precede the legally final settlement event.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#11-payments-and-financial-infrastructure)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#11-payments-and-financial-infrastructure)
 
 ---
 
@@ -279,7 +279,7 @@ Payments are not a single technology or a synonym for digital wallets. They are 
 
 A global professional reference to digital-only banks, challenger banks, fintech-bank partnerships, embedded finance, mobile money and the technology and economics of app-led financial services. Distinguish the customer-facing brand from the licensed entity, deposit-taker, payment issuer, ledger operator and technology provider.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#12-digital-banking-and-neobanks)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#12-digital-banking-and-neobanks)
 
 ---
 
@@ -287,7 +287,7 @@ A global professional reference to digital-only banks, challenger banks, fintech
 
 FinTech is the technology-enabled redesign of financial products, infrastructure, distribution and control functions. This domain covers customer-facing services and the institutional plumbing behind them. It is deliberately broader than digital banking, payments or crypto.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#13-fintech-ecosystem)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#13-fintech-ecosystem)
 
 ---
 
@@ -295,7 +295,7 @@ FinTech is the technology-enabled redesign of financial products, infrastructure
 
 Open Banking
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#14-open-banking-and-open-finance)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#14-open-banking-and-open-finance)
 
 ---
 
@@ -303,7 +303,7 @@ Open Banking
 
 Core banking systems are the transaction-processing and record-keeping foundation of a bank. This domain covers the business functions, accounting controls, architecture, integration patterns, operational model and transformation programmes behind the systems that maintain customer accounts and financial records.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#15-core-banking-systems)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#15-core-banking-systems)
 
 ---
 
@@ -311,7 +311,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 **Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](docs/ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#16-artificial-intelligence-in-banking)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#16-artificial-intelligence-in-banking)
 
 ---
 
@@ -319,7 +319,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 Banking data is a control-critical asset. This domain covers the lifecycle from source systems and databases to governed data products, risk reporting, analytics, AI and customer decisions. It distinguishes authoritative financial records from analytical copies and treats lineage, reconciliation, privacy, security and recovery as core design requirements.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#17-banking-data-and-analytics)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#17-banking-data-and-analytics)
 
 ---
 
@@ -327,7 +327,7 @@ Banking data is a control-critical asset. This domain covers the lifecycle from 
 
 Blockchain in Banking
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#18-blockchain-digital-assets-and-tokenization)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#18-blockchain-digital-assets-and-tokenization)
 
 ---
 
@@ -335,7 +335,7 @@ Blockchain in Banking
 
 Anti-Money Laundering
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#19-aml-kyc-and-financial-crime)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#19-aml-kyc-and-financial-crime)
 
 ---
 
@@ -343,7 +343,7 @@ Anti-Money Laundering
 
 A banking-first reference to cyber defence, information security, fraud and payment security, ICT risk, incident response, critical-service mapping, business continuity, disaster recovery, cyber recovery, third-party concentration and financial-sector regulation.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#20-cybersecurity-and-operational-resilience)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#20-cybersecurity-and-operational-resilience)
 
 ---
 
@@ -351,7 +351,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 
 > **Complete field guide:** [Trade Finance and International Banking](docs/TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#21-trade-finance-and-international-banking)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#21-trade-finance-and-international-banking)
 
 ---
 
@@ -359,7 +359,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 
 > **Complete field guide:** [Sustainable and Green Finance](docs/SUSTAINABLE_AND_GREEN_FINANCE.md) · [English website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/) · [Persian website category](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#22-sustainable-and-green-finance)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#22-sustainable-and-green-finance)
 
 ---
 
@@ -367,7 +367,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 
 **Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](docs/FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#23-financial-inclusion-and-development-finance)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#23-financial-inclusion-and-development-finance)
 
 ---
 
@@ -375,7 +375,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 
 A global research directory for banking, monetary economics, financial institutions, financial stability, regulation, payments, FinTech and development finance. It connects academic discovery, peer-reviewed journals, working papers, central-bank research, policy institutions, books, libraries, research tools and expert profiles.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#24-banking-research-and-publications)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#24-banking-research-and-publications)
 
 ---
 
@@ -383,7 +383,7 @@ A global research directory for banking, monetary economics, financial instituti
 
 A technology map of the systems, infrastructure, platforms, standards, vendors and engineering disciplines used to design, operate, secure and modernise banks. This domain covers the full stack from transaction ledgers and core banking to customer channels, payment networks, cloud platforms, data engineering, cyber defence and production operations.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#25-banking-technology-and-software)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#25-banking-technology-and-software)
 
 ---
 
@@ -391,7 +391,7 @@ A technology map of the systems, infrastructure, platforms, standards, vendors a
 
 A global directory of financial, banking, economic, market, company, research and alternative datasets, together with APIs, discovery platforms and analytical tools. Data sources are classified by origin and access model. Official statistics, regulatory filings, exchange feeds, licensed terminals and community datasets are not interchangeable.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#26-financial-data-and-datasets)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#26-financial-data-and-datasets)
 
 ---
 
@@ -399,7 +399,7 @@ A global directory of financial, banking, economic, market, company, research an
 
 A source-backed map of banking APIs, open banking and open finance standards, payment and data providers, SDKs, API design tools, sandboxes, security controls and production engineering practices.
 
-[Open the complete domain guide](KNOWLEDGE_HUB_DOMAINS_01_27.md#27-developer-resources-and-apis)
+[Open the complete domain guide](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#27-developer-resources-and-apis)
 
 ## Additional domains 28–35
 
