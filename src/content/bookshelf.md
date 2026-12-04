@@ -48,7 +48,7 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 | <img src="https://covers.openlibrary.org/b/id/14626096-M.jpg" alt="Cover of The Origins of Value" width="84" /> | **[The Origins of Value](https://books.google.com/books?q=The+Origins+of+Value+Goetzmann+Rouwenhorst)**<br/>edited by William N. edited by William N. Goetzmann and K. Geert Rouwenhorst | edited by William N. edited by William N. Goetzmann and K. Geert Rouwenhorst. |
 | <img src="https://covers.openlibrary.org/b/id/298517-M.jpg" alt="Cover of The Cash Nexus" width="84" /> | **[The Cash Nexus](https://books.google.com/books?q=The+Cash+Nexus+Niall+Ferguson)**<br/>Niall Ferguson | Niall Ferguson. Money, state power, and war. |
 | <img src="https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217" alt="Cover of The House of Morgan" width="84" /> | **[The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/)**<br/>Ron Chernow | Ron Chernow. |
-| **Cover not verified** | **[The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler)**<br/>Philip Ziegler | Philip Ziegler. Philip Ziegler. Philip Ziegler. |
+| **Cover not verified** | **[The Sixth Great Power: Barings, 1762–1929](https://books.google.com/books?q=9780394573250)**<br/>Philip Ziegler | Philip Ziegler. Philip Ziegler. Philip Ziegler. |
 - **Free historical collections:** [FRASER](https://fraser.stlouisfed.org/), [Library of Congress banking history guide](https://guides.loc.gov/banking/general-resources/digitized-resources), [Federal Reserve historical central-banking booklets](https://fraser.stlouisfed.org/title/learning-resource-series-chapters-history-central-banking-5958).
 
 ## 03. Central banking, monetary policy and macro-finance
@@ -79,22 +79,27 @@ Memoirs are first-person accounts. Compare them with independent biographies, ar
 | <img src="https://covers.openlibrary.org/b/id/6302388-M.jpg" alt="Cover of On the Brink" width="84" /> | **[On the Brink](https://books.google.com/books?q=On+the+Brink+Henry+Paulson)**<br/>Henry M | Henry M. Paulson Jr. Crisis leadership from a former investment-bank chief executive and Treasury Secretary. |
 | <img src="https://covers.openlibrary.org/b/id/7285073-M.jpg" alt="Cover of Stress Test" width="84" /> | **[Stress Test](https://books.google.com/books?q=Stress+Test+Timothy+Geithner)**<br/>Timothy F | Timothy F. Geithner. |
 | <img src="https://d3525k1ryd2155.cloudfront.net/f/899/201/9781594201899.PE.0.l.jpg" alt="Cover of The Partnership: The Making of Goldman Sachs" width="84" /> | **[The Partnership: The Making of Goldman Sachs](https://books.google.com/books?q=The+Partnership+Charles+Ellis)**<br/>Charles D. Charles D. Ellis | Charles D. Charles D. Ellis. Charles D. Charles D. Ellis. |
-| **Cover not verified** | **[The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler)**<br/>Philip Ziegler | Philip Ziegler. Philip Ziegler. Philip Ziegler. |
-| **Cover not verified** | **[The Last of the Imperious Rich](https://books.google.com/books?q=The+Last+of+the+Imperious+Rich)**<br/>Andrew Kirk | Andrew Kirk. Andrew Kirk. Andrew Kirk. |
+| **Cover not verified** | **[The Sixth Great Power: Barings, 1762–1929](https://books.google.com/books?q=9780394573250)**<br/>Philip Ziegler | Philip Ziegler. Philip Ziegler. Philip Ziegler. |
+| **Cover not verified** | **[The Last of the Imperious Rich: Lehman Brothers, 1844–2008](https://www.penguinrandomhouse.com/books/305849/the-last-of-the-imperious-rich-by-peter-chapman/)**<br/>Peter Chapman | Peter Chapman. Peter Chapman. Peter Chapman. |
 
 ## 05. Banking dynasties, family firms and concentrated financial power
 
 Study these as specific cases in business organization, capital formation, networks, governance, philanthropy, political economy, and institutional change. A family name is not evidence of coordinated control over the banking system. Claims about influence require documented transactions, archival records, corporate structures, or peer-reviewed research.
 
-- **Morgan:** [The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/) — Ron Chernow.
-- **Rothschild:** [The House of Rothschild](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625) — Niall Ferguson, two-volume history.
-- **Rockefeller:** [Titan](https://books.google.com/books?id=WFONPwAACAAJ) — Ron Chernow; [The Rockefeller Century](https://books.google.com/books?q=The+Rockefeller+Century) — family and institutional history.
-- **Warburg:** [The Warburgs](https://ronchernow.com/the-warburgs/) — Ron Chernow.
-- **Baring:** [The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler) — Philip Ziegler.
-- **Lehman:** [A Colossal Failure of Common Sense](https://books.google.com/books?q=A+Colossal+Failure+of+Common+Sense) — Lawrence G. McDonald and Patrick Robinson.
-- **Goldman Sachs:** [The Partnership](https://books.google.com/books?q=The+Partnership+Charles+Ellis) — Charles D. Ellis.
-- **Comparative business history:** [Business History](https://www.cambridge.org/core/journals/business-history) and [Oxford Academic](https://academic.oup.com/).
+| Cover | Book and author | Bibliographic note |
+|---|---|---|
+| <img src="https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217" alt="Cover of The House of Morgan" width="84" /> | **[The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/)**<br/>Ron Chernow | J. P. Morgan and the banking institution built around him. |
+| <img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/431/180/products/tbs-2026-04-17t061601-927-1776381461830.png?v=1776381466280" alt="Cover of The House of Rothschild: Money's Prophets" width="84" /> | **[The House of Rothschild: Money's Prophets, 1798–1848](https://books.google.com/books?q=The+House+of+Rothschild+Money%27s+Prophets+1798+1848)**<br/>Niall Ferguson | First volume of the two-volume history of the Rothschild banking dynasty. |
+| <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" alt="Cover of The House of Rothschild: The World's Banker" width="84" /> | **[The House of Rothschild: The World's Banker, 1849–1999](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625)**<br/>Niall Ferguson | Second volume of the two-volume history. |
+| <img src="https://covers.openlibrary.org/b/isbn/9780679438083-M.jpg" alt="Cover of Titan" width="84" /> | **[Titan: The Life of John D. Rockefeller, Sr.](https://books.google.com/books?id=WFONPwAACAAJ)**<br/>Ron Chernow | Biography of John D. Rockefeller and the rise of Standard Oil. |
+| <img src="https://books.google.com/books/content?id=bqwNAQAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of The Rockefeller Century" width="84" /> | **[The Rockefeller Century](https://books.google.com/books?id=bqwNAQAAMAAJ)**<br/>John Ensor Harr and Peter J. Johnson | Three-generation history of the Rockefeller family and its institutions. |
+| <img src="https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg" alt="Cover of The Warburgs" width="84" /> | **[The Warburgs](https://ronchernow.com/the-warburgs/)**<br/>Ron Chernow | German-Jewish banking family and twentieth-century history. |
+| <img src="https://covers.openlibrary.org/b/olid/OL7255183M-M.jpg" alt="Cover of The Sixth Great Power" width="84" /> | **[The Sixth Great Power: Barings, 1762–1929](https://books.google.com/books?q=9780394573250)**<br/>Philip Ziegler | History of the Barings merchant-banking family. |
+| <img src="https://covers.openlibrary.org/b/id/8322185-M.jpg" alt="Cover of A Colossal Failure of Common Sense" width="84" /> | **[A Colossal Failure of Common Sense](https://books.google.com/books?q=A+Colossal+Failure+of+Common+Sense)**<br/>Lawrence G. McDonald and Patrick Robinson | Lehman Brothers, the financial crisis, and the firm's collapse. |
+| <img src="https://books.google.com/books/content?id=Qpo8mQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of The Last of the Imperious Rich" width="84" /> | **[The Last of the Imperious Rich: Lehman Brothers, 1844–2008](https://www.penguinrandomhouse.com/books/305849/the-last-of-the-imperious-rich-by-peter-chapman/)**<br/>Peter Chapman | History of Lehman Brothers from its founding to its 2008 bankruptcy. |
+| <img src="https://d3525k1ryd2155.cloudfront.net/f/899/201/9781594201899.PE.0.l.jpg" alt="Cover of The Partnership" width="84" /> | **[The Partnership: The Making of Goldman Sachs](https://books.google.com/books?q=The+Partnership+Charles+Ellis)**<br/>Charles D. Ellis | Institutional history of Goldman Sachs. |
 
+Comparative business history: [Business History](https://www.cambridge.org/core/journals/business-history) and [Oxford Academic](https://academic.oup.com/).
 ## 06. Political economy, lobbying, regulation and the power of finance
 
 This section studies verifiable mechanisms: lobbying disclosures, campaign finance, revolving-door employment, regulatory capture, legislative drafting, crisis bailouts, market concentration, and political influence.
@@ -248,7 +253,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/id/2382614-M.jpg" alt="Cover of Principles of Risk Management and Insurance" width="84" /> | **[Principles of Risk Management and Insurance](https://books.google.com/books?q=Principles+of+Risk+Management+and+Insurance+Rejda)**<br/>George E | George E. Rejda and Michael McNamara. |
 | <img src="https://covers.openlibrary.org/b/id/1082997-M.jpg" alt="Cover of Risk Management and Insurance" width="84" /> | **[Risk Management and Insurance](https://books.google.com/books?q=Risk+Management+and+Insurance+Harrington+Niehaus)**<br/>Scott E | Scott E. Harrington and Gregory R. Niehaus. |
-| **Cover not verified** | **[Life Insurance Mathematics](https://books.google.com/books?q=Life+Insurance+Mathematics+Dickson+Hardy+Waters)**<br/>David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters | David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters. David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters. |
+| **Cover not verified** | **[Actuarial Mathematics for Life Contingent Risks](https://www.cambridge.org/highereducation/books/actuarial-mathematics-for-life-contingent-risks/281DA4E8D523A6B23280ADC3D165AFDA)**<br/>David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters | David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters. David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters. |
 - [International Association of Insurance Supervisors](https://www.iais.org/) — insurance supervision and standards.
 - [OECD Finance and Insurance](https://www.oecd.org/finance/) — comparative policy and market research.
 
