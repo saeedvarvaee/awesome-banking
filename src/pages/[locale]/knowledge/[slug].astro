@@ -571,6 +571,22 @@ const accessLabels = {
             <section class="supervisory-directory"><h4>Separate supervisory and deposit-insurance authorities</h4><p>These bodies should not be mislabelled as central banks. Some central banks also supervise banks, while other jurisdictions assign supervision or deposit insurance to separate agencies.</p><div class="directory-grid">{supervisoryAuthorities.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction}</small><p>{item.role}</p></article>)}</div></section>
           </section>
         ) : null}
+        {guide.blockchainSections?.length ? (
+          <section class="domain-library blockchain-library">
+            <p class="section-kicker">07 / BLOCKCHAIN AND DIGITAL-ASSET LANDSCAPE</p>
+            <h3>Protocols, engineering tools, institutions and regulatory sources</h3>
+            <p class="domain-intro">This curated map separates technical infrastructure, institutional initiatives and legal frameworks. Inclusion is not an endorsement or a security audit; check current status, licence, release and jurisdictional scope.</p>
+            {guide.blockchainSections.map((section) => (
+              <div class="blockchain-resource-group">
+                <h4>{section.title}</h4><p>{section.description}</p>
+                <div class="domain-card-grid">{section.items.map((item) => (
+                  <article><h5><a href={item.url} target="_blank" rel="noopener noreferrer">{item.name} ↗</a></h5><p>{item.description}</p></article>
+                ))}</div>
+              </div>
+            ))}
+            <p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md">Open the complete field guide ↗</a></p>
+          </section>
+        ) : null}
         {guide.practicalExercises?.length ? (
           <section class="practical-exercises" aria-labelledby="practical-exercises-title">
             <p class="section-kicker">06 / APPLY THE KNOWLEDGE</p>
@@ -649,7 +665,7 @@ const accessLabels = {
 .directory-grid small{display:block;margin-top:.35rem;color:#8b6a30;font-size:.68rem;text-transform:capitalize}
 .directory-grid p{margin:.45rem 0 0;color:#596579;font-size:.75rem;line-height:1.6}
 .supervisory-directory{margin-top:2rem;padding-top:1.5rem;border-top:1px solid #dfe4eb}
-.localized-guide-note{padding:1.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f5f6f8;color:#596579}
+.blockchain-library{margin-top:2rem;padding-top:1.5rem;border-top:1px solid #dfe4eb}.blockchain-resource-group{margin-top:1.5rem}.blockchain-resource-group>p{color:#596579;font-size:.86rem;line-height:1.75}.blockchain-resource-group h4{margin:.5rem 0;font-size:1.1rem}.blockchain-resource-group h5{margin:0 0 .45rem;font-size:.95rem}.blockchain-resource-group h5 a{color:#172438;text-decoration:none}.blockchain-resource-group h5 a:hover{text-decoration:underline}.localized-guide-note{padding:1.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f5f6f8;color:#596579}
 .localized-guide-note a{color:#8b6a30;font-weight:650}
 .related-fields{padding-top:2rem}
 .related-fields-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
