@@ -39,7 +39,7 @@ These sources remain listed. Their 403 responses require human/browser verificat
 
 ## Open-source repository maintenance
 
-The monitor checks each distinct upstream GitHub repository referenced by the 100 catalogue entries. The generated `project-repository-health.json` report records:
+The monitor checks each distinct upstream GitHub repository referenced by the 105 catalogue entries. The generated `project-repository-health.json` report records:
 
 - Repository existence and canonical name.
 - Archived state.
