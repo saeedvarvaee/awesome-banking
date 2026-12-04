@@ -1662,15 +1662,8 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     illustrativeExample: "Illustrative only: 24 substantiated cases from 600 investigated alerts gives 4%. A low or high rate is not a quality verdict without typology coverage, false-negative testing and risk context.",
     analystQuestions: ['Does the control identify the typology it is designed for?', 'Are thresholds calibrated to customer and product risk?', 'Can investigators reconstruct why a decision was made?'],
   },
+
   'cyber-resilience': {
-    operatingFocus: 'Identify important business services, map people, processes, technology and third parties, set impact tolerances and test the ability to remain within them during disruption.',
-    metrics: ['Service availability and recovery time', 'Recovery point and data-loss exposure', 'Critical vulnerability remediation time', 'Third-party concentration and incident frequency'],
-    controlPoints: ['Test backup restoration and immutable recovery copies', 'Exercise incident command, communications and regulator notification', 'Assess subcontractors and fourth-party dependencies'],
-    formula: "Recovery time objective (RTO) measures the target time to restore a service; recovery point objective (RPO) measures tolerable data loss in time.",
-    illustrativeExample: "Illustrative only: an RTO of 2 hours and RPO of 15 minutes mean the service should be restored within two hours with no more than 15 minutes of data loss. Validate both through recovery exercises.",
-    analystQuestions: ['Which customer service would fail first under a severe disruption?', 'Can the bank recover cleanly from compromised credentials or systems?', 'Have impact tolerances been tested with realistic scenarios?'],
-  },
-  'cybersecurity-resilience': {
     operatingFocus: 'Start with critical customer and market services, map every dependency, set disruption tolerances, and connect cyber controls to the ability to prevent, detect, respond, recover and learn. A bank is not resilient merely because it owns security tools or maintains a backup data centre.',
     formula: 'Residual cyber risk = inherent likelihood × inherent impact adjusted for control effectiveness, exposure, dependency and recovery capability. Service availability = (agreed service time − unplanned unavailable time) / agreed service time.',
     illustrativeExample: 'Illustrative only: for an instant-payments service, map mobile/API channels, identity, fraud decisioning, payment switch, ledger, network, cloud/telecom suppliers and settlement rail. Define an impact tolerance, test degraded service, restore data, reconcile transactions and verify settlement integrity before declaring recovery.',
