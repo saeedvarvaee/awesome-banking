@@ -6758,83 +6758,207 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 
 ## 26. Financial Data and Datasets
 
-### Global Financial Data
+A global directory of financial, banking, economic, market, company, research and alternative datasets, together with APIs, discovery platforms and analytical tools. Data sources are classified by origin and access model. Official statistics, regulatory filings, exchange feeds, licensed terminals and community datasets are not interchangeable.
 
-- [BIS Statistics](https://www.bis.org/statistics/)
-- [IMF Data](https://www.imf.org/en/Data)
-- [World Bank Data](https://data.worldbank.org/)
-- [OECD Data Explorer](https://data-explorer.oecd.org/)
-- [FRED](https://fred.stlouisfed.org/)
-- [Eurostat](https://ec.europa.eu/eurostat)
-- [ECB Data Portal](https://data.ecb.europa.eu/)
-- [Federal Reserve Economic Data](https://fred.stlouisfed.org/)
-- [Federal Reserve Financial Accounts](https://www.federalreserve.gov/releases/z1/)
-- [World Bank Global Financial Development Database](https://www.worldbank.org/en/publication/gfdr/data/global-financial-development-database)
-- [Global Findex Database](https://www.worldbank.org/en/publication/globalfindex)
+### 26.1 Official macroeconomic and financial statistics
 
-### Financial and Economic Data Tools
+- [IMF Data](https://data.imf.org/) — IFS, BOP/IIP, government finance, monetary statistics, COFER, WEO and other international datasets.
+- [IMF Data API](https://data.imf.org/en/Resource-Pages/IMF-API) — SDMX 2.1 and 3.0 access, including Python, R, MATLAB and Stata.
+- [IMF DataMapper](https://www.imf.org/external/datamapper/datasets) — explore and compare indicators from IMF flagship datasets.
+- [IMF Financial Access Survey](https://data.imf.org/en/datasets/IMF.STA%3AFAS) — financial-service access and usage indicators, including provider, customer and gender dimensions.
+- [IMF Financial Soundness Indicators](https://data.imf.org/) — bank capital, asset quality, profitability and liquidity indicators.
+- [BIS Statistics](https://www.bis.org/statistics/) and [BIS Data Portal](https://data.bis.org/) — global liquidity, credit, debt securities, derivatives, banking, exchange rates and property prices.
+- [World Bank Open Data](https://data.worldbank.org/) and [Data Catalog](https://datacatalog.worldbank.org/) — macro, development, debt, poverty and financial indicators.
+- [World Bank Global Financial Development Database](https://www.worldbank.org/en/publication/gfdr/data/global-financial-development-database) — financial depth, access, efficiency and stability.
+- [World Bank Global Findex](https://www.worldbank.org/en/publication/globalfindex) — household access, payments, savings, borrowing and financial resilience.
+- [World Bank Enterprise Surveys](https://www.enterprisesurveys.org/) — firm-level finance access, constraints, performance and business environment.
+- [World Bank Remittance Prices Worldwide](https://remittanceprices.worldbank.org/) — remittance costs by corridor and provider.
+- [OECD Data Explorer](https://data-explorer.oecd.org/) and [OECD SDMX](https://sdmx.oecd.org/) — national accounts, finance, pensions, taxation and structural indicators.
+- [UNData](https://data.un.org/) — economic, social and financial statistics from UN agencies.
+- [UNCTAD Data Hub](https://unctadstat.unctad.org/) — trade, investment, debt, commodities and maritime transport.
+- [FRED](https://fred.stlouisfed.org/) and [FRED API](https://fred.stlouisfed.org/docs/api/fred/) — US and international macro-financial time series.
+- [Federal Reserve Financial Accounts (Z.1)](https://www.federalreserve.gov/releases/z1/) — sectoral balance sheets, financial flows and debt.
+- [ECB Data Portal](https://data.ecb.europa.eu/) — euro-area monetary, banking, payments, securities, rates and balance-of-payments data.
+- [Eurostat](https://ec.europa.eu/eurostat) and [data.europa.eu](https://data.europa.eu/) — EU economic, government-finance and public-sector datasets.
+- [Bank of England Database](https://www.bankofengland.co.uk/boeapps/database/) — UK rates, lending, deposits and monetary statistics.
+- [ONS](https://www.ons.gov.uk/) — UK national accounts, prices, household and business statistics.
+- [Bank of Canada Valet API](https://www.bankofcanada.ca/valet/docs) — central-bank rates and macro-financial series.
+- [Statistics Canada](https://www.statcan.gc.ca/) — Canadian national accounts, credit, household and financial statistics.
+- [Reserve Bank of Australia Statistics](https://www.rba.gov.au/statistics/) — Australian banking, credit, payments and rates.
+- [Reserve Bank of India DBIE](https://dbie.rbi.org.in/) — Indian banking, monetary, market and external-sector statistics.
+- [PBOC](http://www.pbc.gov.cn/en/3688006/index.html) and [China NBS](https://www.stats.gov.cn/english/) — Chinese monetary, banking and economic data.
+- [Central Bank of Brazil](https://www.bcb.gov.br/en/statistics) — monetary, credit and financial-system series.
+- [Central Bank of Türkiye EVDS](https://evds2.tcmb.gov.tr/) — Turkish macroeconomic and financial time series.
+- [Central Bank of Iran](https://www.cbi.ir/) and [Statistical Center of Iran](https://www.amar.org.ir/) — Iranian monetary, banking, national-account and household statistics.
 
-- [Trading Economics](https://tradingeconomics.com/)
-- [Investing.com](https://www.investing.com/)
-- [Yahoo Finance](https://finance.yahoo.com/)
-- [Nasdaq Data Link](https://data.nasdaq.com/)
-- [Alpha Vantage](https://www.alphavantage.co/)
-- [Financial Modeling Prep](https://site.financialmodelingprep.com/)
-- [Polygon.io](https://polygon.io/)
-- [OpenBB](https://openbb.co/)
+### 26.2 Banking, financial inclusion, credit and supervisory data
 
-### International Trade Data
+- [IMF FAS](https://data.imf.org/en/datasets/IMF.STA%3AFAS) — supply-side financial access and usage.
+- [IMF FSI](https://data.imf.org/) — financial soundness and bank-system stability.
+- [Global Findex](https://www.worldbank.org/en/publication/globalfindex) — demand-side household financial inclusion.
+- [World Bank Enterprise Surveys](https://www.enterprisesurveys.org/) — firm finance constraints and access.
+- [GPFI Data](https://www.gpfi.org/data) — G20 financial inclusion indicators and country comparisons.
+- [FDIC Statistics on Depository Institutions](https://banks.data.fdic.gov/) — US bank balance sheets, income, performance and structure.
+- [FDIC BankFind](https://banks.data.fdic.gov/bankfind-suite/) — US bank profiles, branches and ownership.
+- [FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile) — US banking industry performance.
+- [FFIEC Call Reports](https://cdr.ffiec.gov/) — US bank regulatory reports and institution-level data.
+- [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
+- [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
+- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data) — EU bank risk, transparency and supervisory datasets.
+- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-analysis-and-data/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
+- [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
+- [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
 
-- [UN Comtrade](https://comtradeplus.un.org/)
-- [International Trade Centre](https://intracen.org/)
-- [WITS](https://wits.worldbank.org/)
-- [OEC](https://oec.world/)
-- [World Trade Organization Statistics](https://stats.wto.org/)
+### 26.3 Securities, exchanges, prices and reference data
 
-<!-- OPEN_SOURCE_PROJECTS:START -->
+- [Nasdaq Data Link](https://data.nasdaq.com/) — financial, economic and alternative datasets with API delivery.
+- [Nasdaq Market Data](https://www.nasdaq.com/solutions/data) — exchange prices, quotes, trades and historical products.
+- [NYSE Market Data](https://www.nyse.com/market-data) — US exchange data products.
+- [Cboe DataShop](https://datashop.cboe.com/) — options, volatility, equities and historical market data.
+- [FINRA Data](https://www.finra.org/finra-data) — TRACE fixed-income, OTC transparency and market activity.
+- [SEC EDGAR](https://www.sec.gov/edgar/search/) — primary company filings and issuer disclosures.
+- [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) — submissions and XBRL company facts in JSON, plus bulk archives.
+- [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) — structured XBRL-derived primary financial statement data, updated quarterly; reconcile with filings.
+- [US Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — public debt, Treasury securities, receipts, spending and cash.
+- [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — futures and options positioning.
+- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives/index-quarterly-report-on-bank-trading-and-derivatives.html) — US bank derivatives and trading activity.
+- [OpenFIGI](https://www.openfigi.com/) — instrument identifier mapping.
+- [GLEIF LEI API](https://www.gleif.org/en/lei-data/gleif-api) — global legal-entity identifiers and reference data.
+- [ESMA Data](https://www.esma.europa.eu/data) — EU securities, funds, derivatives and supervisory datasets.
+- [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
-### Open-source projects and practical tools
+### 26.4 Company financials, filings, ownership and private markets
 
-<a id="project-007"></a>
-<details>
-<summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
+- [Companies House](https://www.gov.uk/government/organisations/companies-house) and [API](https://developer.company-information.service.gov.uk/) — UK company registry, officers and filings.
+- [EDINET](https://disclosure2.edinet-fsa.go.jp/) — Japan issuer and securities disclosures.
+- [DART](https://englishdart.fss.or.kr/) — South Korean corporate filings and financial statements.
+- [SEDAR+](https://www.sedarplus.ca/) — Canadian public-company and fund disclosures.
+- [ASX Announcements](https://www.asx.com.au/markets/trade-our-cash-market/announcements) — Australian listed-company disclosures.
+- [OpenCorporates](https://opencorporates.com/) — cross-jurisdiction company registry discovery; verify attribution and reuse terms.
+- [Orbis](https://www.moodys.com/web/en/us/capabilities/company-reference-data/orbis.html) — commercial global company financials, private-company coverage and ownership links.
+- [Bloomberg Terminal](https://www.bloomberg.com/professional/solution/bloomberg-terminal/) — institutional market, security, company, estimates and news data.
+- [LSEG Workspace](https://www.lseg.com/en/data-analytics/products/workspace) — company financials, filings, estimates, deals, ownership and Datastream.
+- [S&P Capital IQ Pro](https://www.spglobal.com/marketintelligence/en/solutions/sp-capital-iq-platform) — public/private company financials, transactions and ownership.
+- [FactSet](https://www.factset.com/) — company, market, estimate, ownership and transaction data.
+- [Morningstar](https://www.morningstar.com/business) — fund, equity, portfolio and performance data.
+- [PitchBook](https://pitchbook.com/) — venture capital, private equity, M&A, investors and deal data.
+- [Preqin](https://www.preqin.com/) — private capital, funds, fundraising and alternative assets.
+- [WRDS](https://wrds.wharton.upenn.edu/) — academic access to licensed datasets including CRSP, Compustat, TAQ, TRACE and OptionMetrics, depending on subscription.
+- [CRSP](https://www.crsp.org/) — historical US security prices, returns, corporate actions and indexes.
+- [Compustat](https://www.spglobal.com/marketintelligence/en/solutions/compustat) — standardised historical company financial statements and fundamentals.
+- [Audit Analytics](https://www.auditanalytics.com/) — audit, accounting, restatement and governance datasets.
+- [BoardEx](https://www.boardex.com/) — board and executive data.
+- [Mergent](https://www.marketplace.spglobal.com/) — company and fixed-income reference data.
 
-<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+### 26.5 Financial APIs and data services
 
-<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+- [Alpha Vantage](https://www.alphavantage.co/documentation/) — equities, FX, crypto, commodities and technical indicators.
+- [Financial Modeling Prep](https://site.financialmodelingprep.com/developer/docs) — company profiles, statements, ratios, estimates and market prices.
+- [Massive](https://massive.com/) — stocks, options, indices, FX and crypto APIs.
+- [Twelve Data](https://twelvedata.com/docs) — equities, ETFs, FX, crypto and time-series APIs.
+- [Finnhub](https://finnhub.io/docs/api) — market data, fundamentals, filings, earnings and news.
+- [Tiingo](https://www.tiingo.com/) — equities, ETFs, crypto, fundamentals and news.
+- [EODHD](https://eodhd.com/financial-apis/) — historical prices, fundamentals, exchange symbols and macro data.
+- [Intrinio](https://intrinio.com/) — market, fundamentals, options and alternative datasets.
+- [Marketstack](https://marketstack.com/) — end-of-day and intraday stock data.
+- [Trading Economics API](https://docs.tradingeconomics.com/) — indicators, forecasts, calendars, bonds, stocks and commodities.
+- [FRED API](https://fred.stlouisfed.org/docs/api/fred/), [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392), [Eurostat API](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction), [ECB API](https://data.ecb.europa.eu/help/api/overview) and [IMF SDMX API](https://data.imf.org/en/Resource-Pages/IMF-API) — official statistical APIs.
+- [OpenBB](https://openbb.co/) — open-source investment research and data access environment; provider availability and licenses differ.
+- [yfinance](https://github.com/ranaroussi/yfinance) — community Python interface to Yahoo Finance, not an official Yahoo API.
+- [pandas-datareader](https://pandas-datareader.readthedocs.io/) — Python access to supported macro and financial sources.
+- [Nasdaq Data Link Python Client](https://github.com/Nasdaq/data-link-python) — official Python client.
 
-**Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+### 26.6 Dataset discovery, open repositories and ML data
 
-**Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+- [Kaggle Datasets](https://www.kaggle.com/datasets) — community datasets, notebooks and competitions. Check uploader, provenance, license, collection date and leakage.
+- [Hugging Face Datasets](https://huggingface.co/datasets) — versioned ML datasets and dataset cards, including financial NLP and tabular corpora.
+- [Google Dataset Search](https://datasetsearch.research.google.com/) — dataset discovery across the web.
+- [Data.gov](https://data.gov/) and [data.europa.eu](https://data.europa.eu/) — US and European public-sector catalogs.
+- [AWS Registry of Open Data](https://registry.opendata.aws/) and [Google Cloud Public Datasets](https://cloud.google.com/bigquery/public-data) — cloud-hosted public datasets.
+- [Zenodo](https://zenodo.org/), [Harvard Dataverse](https://dataverse.harvard.edu/), [ICPSR](https://www.icpsr.umich.edu/), [OSF](https://osf.io/), [Figshare](https://figshare.com/) and [Dryad](https://datadryad.org/) — research data repositories with varying preservation and citation features.
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/), [OpenML](https://www.openml.org/) and [Papers with Code Datasets](https://paperswithcode.com/datasets) — benchmark and ML research datasets.
+- [BigQuery Public Datasets](https://cloud.google.com/bigquery/public-data) — SQL access to public datasets.
+- [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) — curated discovery index.
+- [Awesome Financial Data APIs](https://github.com/jeff3388/awesome-financial-data-apis) — community directory; verify current API status and terms independently.
 
-**Maintenance status:** Listing only; maintenance status not audited
+### 26.7 Academic finance and economic research data
 
-</details>
+- [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) — factor returns and portfolio datasets for asset pricing.
+- [AQR Data Sets](https://www.aqr.com/Insights/Datasets) — datasets accompanying quantitative research.
+- [NBER Data](https://www.nber.org/research/data) — economic and financial research datasets.
+- [AEA Data and Code Repository](https://www.openicpsr.org/aea) — replication data and code for AEA publications.
+- [Jordà-Schularick-Taylor Macrohistory Database](https://www.macrohistory.net/database/) — long-run macro-financial history, credit and crises.
+- [Global Financial Data](https://www.globalfinancialdata.com/) — commercial long-run historical financial series.
+- [World Inequality Database](https://wid.world/) — income and wealth distribution.
+- [Our World in Data](https://ourworldindata.org/) — documented development, economic and social datasets.
+- [GDELT](https://www.gdeltproject.org/) — global news and event data for research.
 
-<a id="project-071"></a>
-<details>
-<summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
+### 26.8 Alternative data and real-economy signals
 
-<p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
+- [Similarweb](https://www.similarweb.com/) — web traffic and digital engagement estimates.
+- [YipitData](https://www.yipitdata.com/) and [M Science](https://www.mscience.com/) — commercial alternative data and investment research.
+- [Thinknum](https://www.thinknum.com/) — web-derived company, job-posting and operational indicators.
+- [Bright Data Datasets](https://brightdata.com/products/datasets) and [Apify Store](https://apify.com/store) — web datasets and collection infrastructure; respect source terms and law.
+- [AltData.wiki](https://altdata.wiki/) and [AltData Atlas](https://www.altdataatlas.com/) — alternative-data provider directories.
+- [UN Comtrade](https://comtradeplus.un.org/) — international trade flows.
+- [MarineTraffic](https://www.marinetraffic.com/), [Kpler](https://www.kpler.com/), [Vortexa](https://www.vortexa.com/) and [Spire Maritime](https://spire.com/maritime/) — shipping, vessel and commodity-flow intelligence.
+- [NASA Earthdata](https://www.earthdata.nasa.gov/) and [Copernicus Data Space](https://dataspace.copernicus.eu/) — satellite and geospatial data.
+- [Google Trends](https://trends.google.com/) — relative search interest, not direct sales or demand.
 
-<p><img src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
+### 26.9 Digital assets and on-chain data
 
-**Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
+- [CoinGecko API](https://docs.coingecko.com/) and [CoinMarketCap API](https://coinmarketcap.com/api/) — crypto prices, market capitalisation, volume and metadata.
+- [DefiLlama](https://defillama.com/docs/api) — DeFi TVL, protocol, chain, stablecoin and yield metrics.
+- [Dune](https://dune.com/), [Flipside](https://flipsidecrypto.xyz/) and [The Graph](https://thegraph.com/) — SQL and indexed blockchain analytics.
+- [Glassnode](https://glassnode.com/), [Kaiko](https://www.kaiko.com/) and [Coin Metrics](https://coinmetrics.io/) — institutional on-chain, network and crypto market data.
+- [CryptoCompare](https://www.cryptocompare.com/) — digital-asset market data.
+- [Etherscan API](https://docs.etherscan.io/) and [Blockchain.com API](https://www.blockchain.com/explorer/api) — blockchain explorer and network data.
 
-**Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+### 26.10 Data standards, engineering and quality tools
 
-**Maintenance status:** Listing only; maintenance status not audited
+- [SDMX](https://sdmx.org/) — statistical data and metadata exchange standard.
+- [XBRL](https://www.xbrl.org/) and [IFRS Accounting Taxonomy](https://www.ifrs.org/issued-standards/ifrs-taxonomy/) — structured digital financial reporting.
+- [FIBO](https://spec.edmcouncil.org/fibo/) — Financial Industry Business Ontology.
+- [OpenRefine](https://openrefine.org/) — data cleaning and reconciliation.
+- [DuckDB](https://duckdb.org/), [Polars](https://pola.rs/) and [pandas](https://pandas.pydata.org/) — analytical data processing.
+- [Apache Spark](https://spark.apache.org/) — distributed data processing.
+- [dbt](https://www.getdbt.com/) — data transformation, testing and documentation.
+- [Great Expectations](https://greatexpectations.io/) and [Pandera](https://pandera.readthedocs.io/) — data validation.
+- [Frictionless Data](https://frictionlessdata.io/) — dataset specifications and validation.
+- [CKAN](https://ckan.org/) — open-source data portal software.
+- [Apache Arrow](https://arrow.apache.org/) and [Apache Parquet](https://parquet.apache.org/) — columnar data formats.
+- [Jupyter](https://jupyter.org/) and [R](https://www.r-project.org/) — reproducible statistical analysis.
+- [CRAN Finance Task View](https://cran.r-project.org/web/views/Finance.html) — R finance packages.
 
-</details>
+### 26.11 Data governance, quality and licensing
 
-### Related project cross-references
+A downloadable dataset is not automatically authoritative, complete, current or reusable. Record the publisher, upstream source, observation grain, population, unit, currency, frequency, period, publication date, ingestion timestamp, vintage, revision policy, country and institutional coverage, missingness, identifiers, methodology changes, license and permitted use.
 
-- [#006 · Fincept Terminal](#project-006)
+For bank and market data, preserve raw immutable snapshots, source URLs, checksums, query parameters and transformation code. Distinguish publication date from observation date. Check whether a value was actually available at the historical decision date. Explicitly test survivorship bias, look-ahead bias, delisted entities, corporate actions, restatements, target leakage and non-random missingness.
 
-<!-- OPEN_SOURCE_PROJECTS:END -->
+Licensing must be evaluated at dataset level. Open access, free API access, commercial use, caching, display rights and redistribution are separate permissions. Customer-level and transaction-level information also requires privacy, security, retention and lawful-basis controls.
 
+### 26.12 Practical research workflows
 
----
+- **Bank peer benchmarking:** FDIC Call Reports and SDI for US banks, EBA transparency data for EU banks, and audited reports or supervisory disclosures elsewhere. Harmonise ROA, ROE, NIM, cost-to-income, NPL and capital ratios.
+- **Financial inclusion:** IMF FAS for supply-side access, Global Findex for household demand, Enterprise Surveys for firms and GPFI for country comparison.
+- **Company analysis:** begin with issuer filings and XBRL, then use Compustat, Capital IQ, Orbis or FactSet for standardisation and global coverage.
+- **Quantitative finance:** combine exchange-native prices or CRSP with Compustat and Fama/French factors. Handle corporate actions, delistings and point-in-time data.
+- **Financial machine learning:** use Kaggle and Hugging Face for discovery and prototyping, then validate provenance, licensing, temporal splits, leakage and out-of-sample performance.
+- **Iran banking research:** prioritise CBI, Statistical Center of Iran, Codal, TSE disclosures, bank reports and regulator publications. Document inflation adjustment, currency changes, reporting gaps and methodology breaks.
+
+### 26.13 Books and technical references
+
+- *The Econometrics of Financial Markets* — John Y. Campbell, Andrew W. Lo and A. Craig MacKinlay.
+- *Analysis of Financial Time Series* — Ruey S. Tsay.
+- *Advances in Financial Machine Learning* — Marcos López de Prado.
+- *Machine Learning for Asset Managers* — Marcos López de Prado.
+- *Financial Statement Analysis and Security Valuation* — Stephen H. Penman.
+- *Financial Statement Analysis* — K. R. Subramanyam.
+- *Data Management for Researchers* — Kristin Briney.
+
+**Editorial rule:** every resource should be labelled by source type, access model and intended use. A community dataset, a licensed terminal, a regulator's filing and a central-bank statistical series must never be presented as if they carry the same authority.
 
 ## 27. Developer Resources and APIs
 
