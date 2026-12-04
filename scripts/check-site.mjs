@@ -50,6 +50,18 @@ if (categoryIds.some((id) => !id) || new Set(categoryIds).size !== categoryIds.l
 }
 for (const locale of locales) for (const id of categoryIds) requiredPages.push(locale + '/knowledge/' + id + '/index.html');
 
+let checkedDomainSourcePages = 0;
+for (const locale of locales) {
+  for (const [index, id] of categoryIds.entries()) {
+    const number = String(index + 1).padStart(2, '0');
+    const pagePath = path.join(distRoot, locale, 'knowledge', id, 'index.html');
+    if (!(await exists(pagePath))) continue;
+    const html = await readFile(pagePath, 'utf8');
+    if (!html.includes('data-domain-source="' + number + '"')) failures.push('Domain ' + number + ' source document is not represented on ' + locale + '/knowledge/' + id + '/.');
+    checkedDomainSourcePages += 1;
+  }
+}
+
 async function exists(filePath) {
   try { await access(filePath, constants.F_OK); return true; } catch { return false; }
 }
@@ -117,6 +129,15 @@ const htmlFiles = (await walk(distRoot)).filter((file) => file.endsWith('.html')
 for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');
   const relative = path.relative(distRoot, filePath);
+  const routeLocale = locales.includes(relative.split(path.sep)[0]) ? relative.split(path.sep)[0] : 'en';
+  const expectedHtmlLang = routeLocale === 'zh-cn' ? 'zh-CN' : routeLocale;
+  const htmlLang = html.match(/<html\\b[^>]*\\blang="([^"]+)"/i)?.[1];
+  const htmlDir = html.match(/<html\\b[^>]*\\bdir="([^"]+)"/i)?.[1];
+  const expectedDir = routeLocale === 'fa' || routeLocale === 'ar' ? 'rtl' : 'ltr';
+  if (htmlLang !== expectedHtmlLang) failures.push('Incorrect HTML language tag in ' + relative + ': expected ' + expectedHtmlLang + ', found ' + (htmlLang ?? '(missing)') + '.');
+  if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
+  const h1Count = (html.match(/<h1\\b/gi) ?? []).length;
+  if (h1Count !== 1) failures.push('Expected exactly one h1 in ' + relative + '; found ' + h1Count + '.');
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
@@ -157,4 +178,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
+console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
