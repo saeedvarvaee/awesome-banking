@@ -22,11 +22,11 @@ const MANUAL_ISBN={
  'The Principles of Banking':'9781119755647','An Introduction to Banking':'9781292240336',
  'Monetary Theory and Policy':'9780262035811','The Alchemists: Three Central Bankers and a World on Fire':'9780143124993',
  'The Money Kings':'9780451493545','Financial Institutions Management: A Risk Management Approach':'9781260571479',
- 'Bank Asset and Liability Management':'9780470821350','Other People\\'s Money: The Real Business of Finance':'9781610396035',
+ 'Bank Asset and Liability Management':'9780470821350','Other People\'s Money: The Real Business of Finance':'9781610396035',
  'The FINTECH Book':'9781119218876','The PAYTECH Book':'9781119551911','The AI Book':'9781119551904',
  'The RegTech Book':'9781119362142','Investment Valuation':'9781118011522','Investment Banking':'9781118656210',
  'Titan: The Life of John D. Rockefeller, Sr.':'9780679438083',
- 'The House of Rothschild: The World\\'s Banker, 1849–1999':'9780140286625'
+ 'The House of Rothschild: The World\'s Banker, 1849–1999':'9780140286625'
 };
 const norm=s=>(s||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
 const tokens=s=>norm(s).split(' ').filter(x=>x.length>2&&!['and','the','for','with','edited','editors','author','authors','colleagues'].includes(x));
