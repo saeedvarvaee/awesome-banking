@@ -40,17 +40,20 @@ const renderSection = (category) => {
   return startMarker + '\n\n' + primaryBlock + relatedBlock + '\n\n' + endMarker + '\n\n';
 };
 const guidePaths = {
-  core: new URL('../docs/KNOWLEDGE_HUB_DOMAINS_01_27.md', import.meta.url),
+  early: new URL('../docs/KNOWLEDGE_HUB_DOMAINS_01_12.md', import.meta.url),
+  core: new URL('../docs/KNOWLEDGE_HUB_DOMAINS_13_27.md', import.meta.url),
   additional: new URL('../docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md', import.meta.url),
 };
 const guides = {
+  early: await readFile(guidePaths.early, 'utf8'),
   core: await readFile(guidePaths.core, 'utf8'),
   additional: await readFile(guidePaths.additional, 'utf8'),
 };
 const originalGuides = { ...guides };
 
 for (const category of categories) {
-  const guideKey = Number(category[0]) <= 27 ? 'core' : 'additional';
+  const number = Number(category[0]);
+  const guideKey = number <= 12 ? 'early' : number <= 27 ? 'core' : 'additional';
   const guide = guides[guideKey];
   const heading = '## ' + category[0] + '. ' + category[2];
   const start = guide.indexOf(heading);
