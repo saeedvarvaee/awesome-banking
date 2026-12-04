@@ -4,7 +4,7 @@
 
 FinTech is the technology-enabled redesign of financial products, infrastructure, distribution and control functions. This domain covers customer-facing services and the institutional plumbing behind them. It is deliberately broader than digital banking, payments or crypto.
 
-**Professional field guide:** [FinTech Ecosystem — Global Industry, Business Models and Technology Reference](docs/FINTECH_ECOSYSTEM.md)
+**Professional field guide:** [FinTech Ecosystem — Global Industry, Business Models and Technology Reference](../FINTECH_ECOSYSTEM.md)
 
 ### Industry map
 
