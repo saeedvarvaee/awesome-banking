@@ -656,6 +656,14 @@ No repository listed here is certified by ICC, SWIFT, a bank regulator or a cust
 - [ICC trade finance articles and rules](https://library.iccwbo.org/tfb/tfb-iccrules.htm) — official rule directory and professional guidance; rule texts and commentary may be paid or access-controlled.
 - [Wolfsberg Group resources](https://wolfsberg-group.org/resources) — correspondent banking, payment transparency and financial-crime guidance.
 
+### Video libraries and webinars
+
+- [Trade Finance Global on YouTube](https://www.youtube.com/@Tradefinanceglobal) — free explainers on letters of credit, invoice finance, factoring, Incoterms, trade digitisation, interviews and industry events. Start with the introductory "What is Trade Finance?" and "Letters of Credit" explainers, then move to the ITFA trade-finance primer and bank interviews.
+- [ICC Academy on YouTube](https://www.youtube.com/@ICCAcademyOnline) — expert interviews and recorded sessions on documentary credits, trade-finance digitalisation, Incoterms and professional education.
+- [Trade Finance Global webinar archive](https://www.tradefinanceglobal.com/webinars/) — recorded practitioner panels on trade finance, supply-chain finance, treasury, export credit and digital trade. Some recordings require registration.
+- [SWIFT webinars](https://www.swift.com/insights/webinars) — on-demand sessions on standards, payment infrastructure, cross-border messaging and financial-crime controls. Some content is member-only.
+- [ICC Academy trade-finance knowledge hub](https://academy.iccwbo.org/knowledge-hub/trade-finance/) — free articles and course discovery alongside paid professional certifications.
+
 ### Professional programmes (paid or mixed access)
 
 - [ICC Academy Global Trade Certificate (GTC)](https://iccwbo.org/online-training-and-certification/trade-finance-online-training-and-certificate/) — foundations in trade finance, documentary credits, collections, guarantees and supply-chain finance.
