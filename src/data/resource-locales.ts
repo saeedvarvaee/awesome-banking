@@ -563,14 +563,6 @@ const summaries: Record<string, ResourceSummary> = {
     hi: 'बैंक शासन, सुरक्षा, ऋण, परिसंपत्ति गुणवत्ता, तरलता और विशेष बैंकिंग गतिविधियों पर OCC की पर्यवेक्षी पुस्तिकाएँ।',
     fr: 'Manuels de contrôle prudentiel sur la gouvernance bancaire, la solidité, les prêts, la qualité des actifs et la liquidité.',
   },
-  'aaoifi-estandards': {
-    fa: 'استانداردهای شرعی، حسابداری، حسابرسی، حاکمیت و اخلاق مؤسسات مالی اسلامی به زبان عربی و انگلیسی.',
-    ar: 'معايير شرعية ومحاسبية ومراجعة وحوكمة وأخلاقيات للمؤسسات المالية الإسلامية باللغتين العربية والإنجليزية.',
-    'zh-cn': '面向伊斯兰金融机构的教法、财务会计、审计、治理和职业道德标准，提供阿拉伯语和英语版本。',
-    es: 'Normas de Sharia, contabilidad, auditoría, gobierno y ética para instituciones financieras islámicas en árabe e inglés.',
-    hi: 'इस्लामी वित्तीय संस्थानों के लिए शरीयत, वित्तीय लेखांकन, लेखा-परीक्षा, शासन और नैतिकता मानक।',
-    fr: 'Normes de charia, de comptabilité, d’audit, de gouvernance et d’éthique pour les institutions financières islamiques.',
-  },
   'bcbs-239-implementation-2026': {
     fa: 'به‌روزرسانی نظارتی ۲۰۲۶ درباره تجمیع داده‌های ریسک، تبار داده، حاکمیت و گزارش‌دهی بانکی در چارچوب BCBS 239.',
     ar: 'تحديث رقابي لعام 2026 حول تجميع بيانات المخاطر وتتبع البيانات والحوكمة والتقارير المصرفية وفق مبادئ BCBS 239.',
@@ -578,14 +570,6 @@ const summaries: Record<string, ResourceSummary> = {
     es: 'Actualización supervisora de 2026 sobre agregación de datos de riesgo, linaje, gobernanza e informes bancarios según BCBS 239.',
     hi: 'BCBS 239 के अंतर्गत बैंक जोखिम डेटा एकत्रीकरण, डेटा वंशावली, शासन और रिपोर्टिंग पर 2026 का पर्यवेक्षी अद्यतन।',
     fr: 'Mise à jour prudentielle 2026 sur l’agrégation des données de risque, la traçabilité, la gouvernance et le reporting selon BCBS 239.',
-  },
-  'nist-ai-rmf': {
-    fa: 'چارچوب داوطلبانه و راهنمای عملی برای شناسایی، ارزیابی و مدیریت ریسک سامانه‌های هوش مصنوعی در چرخه عمر آن‌ها.',
-    ar: 'إطار طوعي ودليل عملي لتحديد وتقييم وإدارة مخاطر أنظمة الذكاء الاصطناعي عبر مراحل تصميمها وتطويرها واستخدامها.',
-    'zh-cn': '用于识别、评估和管理人工智能系统设计、开发、部署与使用风险的自愿性跨行业框架。',
-    es: 'Marco voluntario y guía práctica para identificar, evaluar y gestionar los riesgos de los sistemas de IA durante su ciclo de vida.',
-    hi: 'AI प्रणालियों के डिजाइन, विकास, तैनाती और उपयोग से जुड़े जोखिमों की पहचान, आकलन और प्रबंधन का स्वैच्छिक ढाँचा।',
-    fr: 'Cadre volontaire et guide pratique pour identifier, évaluer et gérer les risques des systèmes d’IA tout au long de leur cycle de vie.',
   },
 
 };
