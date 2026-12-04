@@ -16,7 +16,7 @@
 
 <img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" />
 
-**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **93 unique repositories**
+**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **105 project entries** &nbsp;·&nbsp; **96 unique repositories**
 
 [Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [FinTech Ecosystem](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
@@ -3662,7 +3662,6 @@ A technology provider is not automatically a regulated financial institution. Ve
 - Conduct an Iran market-entry and regulatory-perimeter study using current primary sources.
 
 **Analytical rule:** distinguish funding from revenue, private valuation from public market capitalisation, transaction volume from net revenue, and a technology brand from its regulated legal entity. Date all market figures and use audited filings or primary disclosures for company metrics.
-
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
