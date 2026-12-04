@@ -273,7 +273,7 @@ awesome-banking/
 └── astro.config.mjs
 ```
 
-The institutional and learning-resource registry is maintained in src/data/knowledge.ts. The 100-entry software catalogue is maintained separately in src/data/open-source-projects.json and synchronized into the numbered README domains. Documentation distinguishes shipped behavior from future work; a proposed schema or roadmap item must not be interpreted as an already shipped feature.
+The institutional and learning-resource registry is maintained in src/data/knowledge.ts. The 140-entry software catalogue, covering 132 unique GitHub repositories, is maintained separately in src/data/open-source-projects.json and synchronized into the numbered README domains. Documentation distinguishes shipped behavior from future work; a proposed schema or roadmap item must not be interpreted as an already shipped feature.
 
 ---
 
