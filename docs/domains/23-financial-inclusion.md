@@ -2,7 +2,7 @@
 
 ## 23. Financial Inclusion and Development Finance
 
-**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](docs/FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
+**Field guide:** [Financial Inclusion and Development Finance](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/) · [Full implementation and reference handbook](../FINANCIAL_INCLUSION_DEVELOPMENT_FINANCE.md)
 
 Financial inclusion is the effective, affordable and responsible use of suitable financial services by households and firms. It is not measured by account openings alone. This domain connects retail and community banking, digital public infrastructure, microfinance, MSME finance, development banks, guarantees, blended finance, social finance, impact measurement and consumer protection.
 
