@@ -3663,7 +3663,6 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 **Analytical rule:** distinguish funding from revenue, private valuation from public market capitalisation, transaction volume from net revenue, and a technology brand from its regulated legal entity. Date all market figures and use audited filings or primary disclosures for company metrics.
 
-
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
