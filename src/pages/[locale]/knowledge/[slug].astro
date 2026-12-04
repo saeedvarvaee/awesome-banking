@@ -110,7 +110,7 @@ const renderCareersMarkdown = (markdown: string) => {
   return output.join('\n');
 };
 const careersGuideHtml = renderCareersMarkdown(careersMarkdown);
-const careerTrackCount = (careersMarkdown.match(/^###\\s+1\\.\\d+/gm) ?? []).length;
+const careerTrackCount = (careersMarkdown.match(/^###\s+1\.\d+/gm) ?? []).length;
 
 const glossaryData = (() => {
   const lines = glossaryMarkdown.replace(/\r/g, '').split('\n');
