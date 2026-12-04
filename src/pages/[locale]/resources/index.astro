@@ -72,7 +72,7 @@ const copy = {
       </div>
       <div class="resource-list" id="resource-list">
         {resources.map((resource) => (
-          <article class="resource-card library-card" data-type={resource.type} data-publisher={resource.publisher} data-access={resource.access} data-language={resource.language} data-search={resource.title + ' ' + resource.publisher + ' ' + localizedResourceDescription(resource, locale) + ' ' + resource.description + ' ' + resource.categories.join(' ')}>
+          <article class="resource-card library-card" data-type={resource.type} data-publisher={resource.publisher} data-access={resource.access} data-language={resource.language} data-search={resource.title + ' ' + resource.publisher + ' ' + localizedResourceDescription(resource, locale) + ' ' + resource.description + ' ' + resource.categories.map((id) => localizedCategoryTitle({ id, title: id, description: '', topics: [] }, locale)).join(' ') + ' ' + resource.categories.join(' ')}>
             <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
             <h2>{resource.title}</h2><p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
             <div class="resource-meta"><span>{copy.publisher}: {resource.publisher}</span><span>{copy.access}: {resource.access === 'open' ? accessLabels.open : accessLabels.mixed}</span><span>{reviewLabels.label}: {resource.lastEditorialReview ?? reviewLabels.pending}</span></div>
