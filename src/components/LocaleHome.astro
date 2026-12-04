@@ -21,7 +21,7 @@ const {
   exploreLabel, libraryLabel, featuredLabel, allFieldsLabel, resourceLabel, pathwaysLabel, pathways,
 } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const featuredIds = ['banking-fundamentals','central-banking','commercial-retail-banking','regulation-supervision','risk-management','treasury-alm','payments-infrastructure','digital-banking','ai-banking','banking-data-analytics','blockchain-tokenization','trade-finance'];
+const featuredIds = ['banking-fundamentals','central-banking','commercial-retail-banking','regulation-supervision','risk-management','treasury-alm','payments-infrastructure','digital-banking','fintech','ai-banking','banking-data-analytics','blockchain-tokenization','trade-finance'];
 const featuredCategories = featuredIds.map((id) => categories.find((category) => category.id === id)).filter((category) => category !== undefined);
 const roadmapCopy = {
   en: { kicker: '06 / DEVELOPMENT', title: 'A transparent plan for what comes next', body: 'See what is already delivered, what is being built now and which capabilities are planned for later. The roadmap separates working features from proposals.', link: 'Explore the development roadmap' },
