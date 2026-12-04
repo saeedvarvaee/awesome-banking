@@ -7,6 +7,7 @@ import { localizedCategoryTitle, localizedCategoryDescription } from '../../../d
 import { localizedResourceDescription, hasLocalizedResourceDescription } from '../../../data/resource-locales';
 import { categoryGuides } from '../../../data/category-guides';
 import openSourceProjects from '../../../data/open-source-projects.json';
+import { monetaryInstitutions, supervisoryAuthorities } from '../../../data/monetary-institutions';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => categories.map((category) => ({
@@ -35,6 +36,8 @@ const localizedProjectUseCase = (project: (typeof openSourceProjects)[number]) =
 const projectStatusLabels: Record<string, string> = { listed: projectCopy.listed, archived: projectCopy.archived, deprecated: projectCopy.deprecated, legacy: projectCopy.legacy, unverified: projectCopy.unverified, 'cross-reference': projectCopy.cross, research: projectCopy.research, directory: projectCopy.directory };
 const projectStatusLabel = (status: string) => projectStatusLabels[status] ?? 'Reviewed listing';
 const guide = categoryGuides[category.id];
+const showMonetaryDirectory = category.id === 'central-banking';
+const monetaryRegions = ['Africa', 'Asia-Pacific', 'Europe', 'Middle East', 'Americas', 'Caribbean', 'Regional'] as const;
 const relatedCategoryIds = [...new Set(related.flatMap((resource) => resource.categories))]
   .filter((id) => id !== category.id)
   .map((id) => ({ id, score: related.filter((resource) => resource.categories.includes(id)).length }))
@@ -170,6 +173,22 @@ const accessLabels = {
             ))}</div>
           </section>
         ) : null}
+
+        {showMonetaryDirectory ? (
+          <section class="monetary-directory" aria-labelledby="monetary-directory-title">
+            <p class="section-kicker">07 / GLOBAL INSTITUTION DIRECTORY</p>
+            <h3 id="monetary-directory-title">Central banks and monetary authorities</h3>
+            <p class="directory-intro">A curated directory of official institutional websites. It includes national central banks, regional central banks and selected monetary authorities. It is not an exhaustive legal register. The BIS membership list covers 63 members; additional jurisdictions and regional institutions are included here. Always confirm the current mandate and jurisdiction on the institution’s own website.</p>
+            <div class="directory-source-links"><a href="https://www.bis.org/about/organisation/members" target="_blank" rel="noopener noreferrer">BIS member list ↗</a><a href="https://www.boj.or.jp/en/about/link/cb.htm" target="_blank" rel="noopener noreferrer">Bank of Japan directory ↗</a></div>
+            <div class="directory-groups">
+              {monetaryRegions.map((region) => {
+                const entries = monetaryInstitutions.filter((item) => item.region === region);
+                return entries.length ? <section class="directory-region"><h4>{region} <span>{entries.length}</span></h4><div class="directory-grid">{entries.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction} · {item.type.replaceAll('-', ' ')}</small>{item.note ? <p>{item.note}</p> : null}</article>)}</div></section> : null;
+              })}
+            </div>
+            <section class="supervisory-directory"><h4>Separate supervisory and deposit-insurance authorities</h4><p>These bodies should not be mislabelled as central banks. Some central banks also supervise banks, while other jurisdictions assign supervision or deposit insurance to separate agencies.</p><div class="directory-grid">{supervisoryAuthorities.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction}</small><p>{item.role}</p></article>)}</div></section>
+          </section>
+        ) : null}
         {guide.practicalExercises?.length ? (
           <section class="practical-exercises" aria-labelledby="practical-exercises-title">
             <p class="section-kicker">06 / APPLY THE KNOWLEDGE</p>
@@ -221,13 +240,29 @@ const accessLabels = {
 .learning-resource-publisher{font-size:.76rem!important;font-weight:650}
 .learning-resource-link,.practical-exercises-grid a{display:inline-block;margin-top:.7rem;color:#8b6a30;font-size:.78rem;font-weight:650;text-decoration:none}
 .practical-exercises-grid small{display:block;color:#8b6a30;line-height:1.65}
+.monetary-directory{margin-top:2.5rem;padding-top:2rem;border-top:1px solid #dfe4eb}
+.monetary-directory>h3{margin:.5rem 0 1rem;font-size:1.55rem}
+.directory-intro,.supervisory-directory>p{max-width:900px;color:#596579;font-size:.88rem;line-height:1.8}
+.directory-source-links{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0 1.5rem}
+.directory-source-links a{color:#8b6a30;font-size:.8rem;font-weight:650;text-decoration:none}
+.directory-region{margin-top:1.5rem}
+.directory-region h4,.supervisory-directory h4{display:flex;align-items:center;gap:.65rem;margin:0 0 .7rem;font-size:1.05rem}
+.directory-region h4 span{display:inline-grid;place-items:center;min-width:1.6rem;height:1.6rem;padding:0 .35rem;border-radius:99px;background:#e9edf2;color:#596579;font-size:.68rem}
+.directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.directory-grid article{min-width:0;padding:.85rem;border:1px solid #dfe4eb;background:#fff}
+.directory-grid article>a{color:#172438;font-size:.82rem;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.directory-grid article>a:hover{text-decoration:underline}
+.directory-grid small{display:block;margin-top:.35rem;color:#8b6a30;font-size:.68rem;text-transform:capitalize}
+.directory-grid p{margin:.45rem 0 0;color:#596579;font-size:.75rem;line-height:1.6}
+.supervisory-directory{margin-top:2rem;padding-top:1.5rem;border-top:1px solid #dfe4eb}
 .localized-guide-note{padding:1.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f5f6f8;color:#596579}
 .localized-guide-note a{color:#8b6a30;font-weight:650}
 .related-fields{padding-top:2rem}
 .related-fields-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
 .related-fields-grid a{display:flex;justify-content:space-between;gap:1rem;padding:1rem;border:1px solid #dfe4eb;background:#fff;color:#344054;text-decoration:none}
 .related-fields-grid a:hover{border-color:#c9a96b}
-@media(max-width:760px){.guide-grid,.related-fields-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid{grid-template-columns:1fr}}
+@media(max-width:980px){.directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.guide-grid,.related-fields-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid,.directory-grid{grid-template-columns:1fr}}
 
 .project-library{padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f7f8fb}
 .project-library-inner{max-width:var(--content-width);margin-inline:auto}
