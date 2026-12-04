@@ -2122,12 +2122,84 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       ]}    ]
   },
   'financial-inclusion': {
-    operatingFocus: 'Measure meaningful access and use, not account counts alone. Examine affordability, reliability, consumer outcomes, gender and geographic gaps, and the ability of small firms to obtain suitable finance.',
-    metrics: ['Account ownership and active-use rates', 'Access-point coverage and travel distance', 'Cost of transactions relative to income', 'SME credit approval and rejection rates'],
-    controlPoints: ['Monitor over-indebtedness, opaque fees and unsuitable products', 'Design for accessibility, language and low-connectivity contexts', 'Disaggregate outcomes to identify excluded groups'],
-    formula: "Active-use rate = accounts meeting a defined activity threshold ÷ total eligible accounts.",
-    illustrativeExample: "Illustrative only: 60,000 active accounts among 100,000 eligible accounts gives a 60% active-use rate. Define activity, observation period and exclusions; account ownership alone is not meaningful inclusion.",
-    analystQuestions: ['Does access translate into regular and beneficial use?', 'Which barriers are caused by price, identity, geography or trust?', 'Are digital channels excluding people without devices or connectivity?'],
+    operatingFocus: 'Design for meaningful access, sustained use, fair customer outcomes and resilience. Diagnose both supply-side barriers (cost, distance, eligibility, infrastructure and provider incentives) and demand-side barriers (trust, documentation, capability, gender norms and irregular cash flows). Treat inclusion as a system outcome, not a distribution target.',
+    metrics: [
+      'Account ownership and account activity, with explicit activity threshold and observation window',
+      'Share of adults and firms with access to a regulated transaction account',
+      'Access-point density, agent liquidity, travel time and rural coverage',
+      'Cost of opening, maintaining and using accounts as a share of income',
+      'Digital payment adoption, frequency, acceptance and interoperability',
+      'Savings behaviour, emergency liquidity and ability to meet unexpected expenses',
+      'Formal borrowing, loan approval, rejection, pricing and effective annual cost',
+      'MSME credit gap, applications, approval rates and unmet demand by firm size and gender',
+      'Portfolio at risk, vintage default, write-offs, recoveries and borrower debt burden',
+      'Insurance coverage, claims ratio, claims settlement time and basis risk',
+      'Gender, age, disability, income and geographic gaps in access and outcomes',
+      'Customer complaints, fraud losses, unauthorised transactions and redress time',
+      'Financial health, resilience, income stability and business survival',
+      'Development impact, additionality, jobs supported and private capital mobilised'
+    ],
+    controlPoints: [
+      'Define the population, denominator, unit of observation and reporting period for every inclusion metric.',
+      'Separate registered accounts, unique customers, active users and beneficial use; prevent double counting across providers.',
+      'Assess total cost, fees, FX spreads, penalties and cash-out charges, not only headline interest rates.',
+      'Apply affordability and ability-to-repay tests; monitor multiple borrowing, refinancing loops and coercive collections.',
+      'Provide accessible disclosures, informed consent, complaint channels and effective redress in appropriate languages and formats.',
+      'Use tiered customer due diligence only within the applicable legal and supervisory framework; preserve AML/CFT effectiveness.',
+      'Test alternative-data and AI credit models for proxy discrimination, drift, explainability, privacy and contestability.',
+      'Protect customer funds and data; define safeguarding, deposit protection, agent liability and outsourcing responsibilities.',
+      'Stress test agent cash liquidity, telecom outages, cyber incidents, payment failures and concentration in third parties.',
+      'Disaggregate outcomes while protecting privacy and avoiding unsafe identification of vulnerable groups.',
+      'For guarantees and blended finance, document additionality, subsidy rationale, contingent fiscal exposure and exit conditions.',
+      'Evaluate impact against a baseline and credible counterfactual where causal claims are made.'
+    ],
+    formula: 'Active-use rate = unique eligible customers completing at least one defined qualifying transaction during the observation window ÷ unique eligible customers with an account × 100.',
+    illustrativeExample: 'Illustrative only: 60,000 unique customers among 100,000 eligible account holders complete a qualifying transaction during the last 90 days. The 90-day active-use rate is 60%. Report dormancy, multiple-account ownership, transaction quality and customer outcomes separately.',
+    analystQuestions: [
+      'Which specific market failure or exclusion barrier is the intervention designed to address?',
+      'Does the product create reliable and beneficial use, or only registrations and one-off transactions?',
+      'Who bears the full cost and risk across the bank, agent, fintech, customer and public sector?',
+      'Can a low-income customer understand the price, reverse an error and obtain meaningful redress?',
+      'Does the credit model assess cash flow and affordability, or simply automate exclusion through proxy variables?',
+      'Is public or concessional capital genuinely additional, and would the transaction occur on comparable terms without it?',
+      'Which outcome would demonstrate improved financial health rather than higher product volume?',
+      'What happens to customers during provider failure, agent insolvency, network outage or a climate shock?'
+    ],
+    learningSequence: [
+      { stage: '1. Define inclusion', objective: 'Distinguish access, active usage, quality, welfare outcomes and resilience; establish the population and measurement denominator.' },
+      { stage: '2. Diagnose the market', objective: 'Combine Global Findex demand-side evidence, IMF FAS supply-side data, regulator statistics and household or enterprise surveys.' },
+      { stage: '3. Map products and delivery', objective: 'Trace accounts, payments, savings, credit, insurance, agents, digital identity, data permissions and customer-support journeys.' },
+      { stage: '4. Understand institutional economics', objective: 'Compare banks, cooperatives, MFIs, mobile-money providers, fintechs, public programmes and development finance institutions.' },
+      { stage: '5. Structure capital and risk', objective: 'Analyse loan economics, guarantees, concessionality, blended-finance waterfalls, additionality and contingent liabilities.' },
+      { stage: '6. Evaluate outcomes', objective: 'Build a theory of change, select disaggregated indicators, assess customer protection and use credible impact-evaluation methods.' },
+      { stage: '7. Apply jurisdictional rules', objective: 'Map licensing, prudential requirements, consumer-credit law, AML/CFT, data protection, payment rules and insolvency treatment.' }
+    ],
+    learningResources: [
+      { title: 'Global Findex Database', publisher: 'World Bank', format: 'Dataset and flagship report', url: 'https://www.worldbank.org/en/publication/globalfindex', description: 'Demand-side evidence on account ownership, payments, savings, borrowing and financial resilience.', access: 'Free' },
+      { title: 'Financial Access Survey', publisher: 'International Monetary Fund', format: 'Annual supply-side dataset', url: 'https://data.imf.org/en/datasets/IMF.STA:FAS', description: 'Cross-country indicators on access points, accounts, deposits and lending.', access: 'Free' },
+      { title: 'CGAP', publisher: 'Consultative Group to Assist the Poor', format: 'Research and practitioner guidance', url: 'https://www.cgap.org/', description: 'Inclusive finance, microfinance, digital finance and customer outcomes.', access: 'Free' },
+      { title: 'Maya Declaration', publisher: 'Alliance for Financial Inclusion', format: 'Policy commitment framework', url: 'https://www.afi-global.org/maya-declaration/', description: 'National financial-inclusion targets and progress commitments by member institutions.', access: 'Free' },
+      { title: 'SME Finance Forum', publisher: 'IFC', format: 'Research and professional network', url: 'https://www.smefinanceforum.org/', description: 'MSME finance market intelligence, programmes and practitioner network.', access: 'Free' },
+      { title: 'Convergence', publisher: 'Convergence', format: 'Blended-finance data and case studies', url: 'https://www.convergence.finance/', description: 'Transaction evidence, concessional capital and private-capital mobilisation.', access: 'Mixed' },
+      { title: 'IRIS+', publisher: 'Global Impact Investing Network', format: 'Impact metric catalogue', url: 'https://iris.thegiin.org/', description: 'Standardised metrics for impact measurement and management.', access: 'Free' },
+      { title: 'Cerise+SPTF Universal Standards', publisher: 'Cerise+SPTF', format: 'Standards and assessment tools', url: 'https://cerise-sptf.org/standards/', description: 'Social and environmental performance management and client protection.', access: 'Free' }
+    ],
+    practicalExercises: [
+      { title: 'Build a country inclusion diagnostic', task: 'Compare Global Findex, IMF FAS, regulator data and enterprise surveys. Record survey year, denominator, frequency, coverage and data revisions.', source: 'World Bank Global Findex and IMF Financial Access Survey', url: 'https://www.worldbank.org/en/publication/globalfindex' },
+      { title: 'Model a responsible microloan', task: 'Calculate effective annual cost, funding cost, expected credit loss, operating cost, capital use and affordability under base and downside cash-flow scenarios.', source: 'CGAP inclusive-finance research', url: 'https://www.cgap.org/' },
+      { title: 'Evaluate an agent-banking network', task: 'Map geographic coverage, transaction volume, agent liquidity, cash rebalancing, commission economics, fraud controls and service downtime.', source: 'AFI and GSMA mobile-money research', url: 'https://www.gsma.com/mobilemoney/' },
+      { title: 'Assess a credit-guarantee programme', task: 'Measure additional lending, guarantee coverage, claims, recoveries, default correlation, fiscal exposure, deadweight and distribution of benefits.', source: 'World Bank and SME Finance Forum', url: 'https://www.smefinanceforum.org/' },
+      { title: 'Structure a blended-finance transaction', task: 'Draw the capital stack and loss waterfall; quantify concessionality, mobilisation ratio, additionality, development outcomes and exit conditions.', source: 'OECD blended-finance principles and Convergence', url: 'https://www.convergence.finance/' },
+      { title: 'Design an impact evaluation', task: 'Create a theory of change, baseline, outcome indicators, disaggregation plan and evaluation design. Do not claim causality from before-and-after data alone.', source: 'World Bank impact evaluation resources', url: 'https://www.worldbank.org/en/research/dime' },
+      { title: 'Review digital-credit conduct', task: 'Test price disclosure, affordability, consent, data minimisation, automated decision appeals, collections, fraud handling and complaints.', source: 'OECD financial consumer protection principles', url: 'https://www.oecd.org/finance/financial-consumer-protection.htm' }
+    ],
+    businessModels: [
+      { title: 'Inclusive retail banking', description: 'Low-cost accounts and savings distributed through branches, agents, postal networks and digital channels.', economics: 'Revenue from net interest margin, payment and service fees, interchange where permitted and cross-sell; cost drivers include onboarding, cash handling, fraud, agent commissions and servicing.' },
+      { title: 'Microfinance institution', description: 'Savings, credit, insurance and non-financial services for low-income households and microenterprises, subject to local licensing.', economics: 'Unit economics depend on average balance, yield, funding cost, cost-to-serve, portfolio quality, write-offs, collections and capital.' },
+      { title: 'Mobile money provider', description: 'Wallet and cash-in/cash-out services using agent networks and interoperable payment rails.', economics: 'Revenue may include transaction fees, merchant services, bulk payments and adjacent services; agent liquidity, telecom distribution, fraud and trust are material costs.' },
+      { title: 'MSME finance platform', description: 'Credit and working-capital products using bank partnerships, receivables, transaction data or supply-chain relationships.', economics: 'Assess origination, underwriting, funding, servicing, expected losses, fraud, partner fees and concentration by anchor buyer or sector.' },
+      { title: 'Development finance institution', description: 'Longer-tenor finance, guarantees, equity, technical assistance and mobilisation of private capital for development objectives.', economics: 'Evaluate cost of capital, concessionality, portfolio risk, subsidy, additionality, mobilisation, development outcomes and fiscal or shareholder exposure.' }
+    ]
   },
   'banking-research': {
     operatingFocus: 'Build a reproducible research trail: define the question, identify primary data, review methods, document assumptions and distinguish empirical results from policy interpretation.',
