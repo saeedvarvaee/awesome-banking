@@ -1,206 +1,166 @@
 import fs from 'node:fs/promises';
 
-const DOC = 'docs/BOOKS_AND_READING_LISTS.md';
-const SITE_DOC = 'src/content/bookshelf.md';
-const README = 'README.md';
-const NON_BOOKS = new Set([
-  'Basel Framework','IMF Global Financial Stability Report','Payments Systems in the U.S.',
-  'BIS Committee on Payments and Market Infrastructures','SWIFT Standards','Open Banking resources',
-  'IFRS 9 — Financial Instruments','FATF Recommendations','Wolfsberg Group','IFAC',
-  'ICC trade finance resources','IFC publications','World Bank Global Financial Development',
-  'International Association of Insurance Supervisors','OECD Finance and Insurance',
-  'World Bank Global Findex','World Bank Open Knowledge Repository','UNEP Finance Initiative publications',
-  'Apache Fineract','Mifos','Open Library','Google Books','WorldCat','Library of Congress Catalog',
-  'Crossref','DOAB','OAPEN Library','Project Gutenberg','Internet Archive',
-  'Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation',
-  'Banking — YIVO Encyclopedia','Jews and Money: The Medieval Origins of a Modern Stereotype',
-  'Islamic Banking and Finance','Islamic Financial Services Board','AAOIFI',
-  'Institute of Islamic Banking and Insurance — digital books'
+const DOC='docs/BOOKS_AND_READING_LISTS.md';
+const SITE_DOC='src/content/bookshelf.md';
+const README='README.md';
+const NON_BOOKS=new Set([
+ 'Basel Framework','IMF Global Financial Stability Report','Payments Systems in the U.S.',
+ 'BIS Committee on Payments and Market Infrastructures','SWIFT Standards','Open Banking resources',
+ 'IFRS 9 — Financial Instruments','FATF Recommendations','Wolfsberg Group','IFAC',
+ 'ICC trade finance resources','IFC publications','World Bank Global Financial Development',
+ 'International Association of Insurance Supervisors','OECD Finance and Insurance',
+ 'World Bank Global Findex','World Bank Open Knowledge Repository','UNEP Finance Initiative publications',
+ 'Apache Fineract','Mifos','Open Library','Google Books','WorldCat','Library of Congress Catalog',
+ 'Crossref','DOAB','OAPEN Library','Project Gutenberg','Internet Archive',
+ 'Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation',
+ 'Banking — YIVO Encyclopedia','Jews and Money: The Medieval Origins of a Modern Stereotype',
+ 'Islamic Banking and Finance','Islamic Financial Services Board','AAOIFI',
+ 'Institute of Islamic Banking and Insurance — digital books'
 ]);
-const MANUAL = {
-  'The House of Morgan': 'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217',
-  'The Principles of Banking': 'https://covers.openlibrary.org/b/isbn/9781119755647-M.jpg',
-  'An Introduction to Banking': 'https://covers.openlibrary.org/b/isbn/9781292240336-M.jpg',
-  'Monetary Theory and Policy': 'https://covers.openlibrary.org/b/isbn/9780262035811-M.jpg',
-  'The Alchemists: Three Central Bankers and a World on Fire': 'https://covers.openlibrary.org/b/isbn/9780143124993-M.jpg'
+const MANUAL={'The House of Morgan':'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217'};
+const MANUAL_ISBN={
+ 'The Principles of Banking':'9781119755647','An Introduction to Banking':'9781292240336',
+ 'Monetary Theory and Policy':'9780262035811','The Alchemists: Three Central Bankers and a World on Fire':'9780143124993',
+ 'The Money Kings':'9780451493545','Financial Institutions Management: A Risk Management Approach':'9781260571479',
+ 'Bank Asset and Liability Management':'9780470821350','Other People\\'s Money: The Real Business of Finance':'9781610396035',
+ 'The FINTECH Book':'9781119218876','The PAYTECH Book':'9781119551911','The AI Book':'9781119551904',
+ 'The RegTech Book':'9781119362142','Investment Valuation':'9781118011522','Investment Banking':'9781118656210',
+ 'Titan: The Life of John D. Rockefeller, Sr.':'9780679438083',
+ 'The House of Rothschild: The World\\'s Banker, 1849–1999':'9780140286625'
 };
-const MANUAL_ISBN = {
-  'The Money Kings':'9780451493545',
-  'Financial Institutions Management: A Risk Management Approach':'9781260571479',
-  'Bank Asset and Liability Management':'9780470821350',
-  'Other People\'s Money: The Real Business of Finance':'9781610396035',
-  'The FINTECH Book':'9781119218876',
-  'The PAYTECH Book':'9781119551911',
-  'The AI Book':'9781119551904',
-  'The RegTech Book':'9781119362142',
-  'Investment Valuation':'9781118011522',
-  'Investment Banking':'9781118656210'
-};
-const FEATURED = {
-  'The Ascent of Money': 'https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg',
-  'The House of Morgan': MANUAL['The House of Morgan'],
-  'Titan': 'https://covers.openlibrary.org/b/isbn/9780679438083-M.jpg',
-  'The House of Rothschild': 'https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg',
-  'The Warburgs': 'https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg',
-  'Lords of Finance': 'https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg',
-  "The Bankers' New Clothes": 'https://covers.openlibrary.org/b/isbn/9780691156842-M.jpg',
-  'The Courage to Act': 'https://covers.openlibrary.org/b/isbn/9780393247213-M.jpg'
-};
-const norm = s => (s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
-const tokens = s => norm(s).split(' ').filter(x => x.length > 2 && !['and','the','for','with','edited','editors','author','authors','colleagues'].includes(x));
-const escapeCell = s => (s || '').replace(/\|/g,'&#124;').replace(/\r?\n/g,' ').trim();
-
-function parseImageBullet(line, section) {
-  const m = line.match(/^- !\[Cover image for (.*?)\]\((.*?)\) \[(.*?)\]\((.*?)\) — (.*)$/);
-  if (!m) return null;
-  return { section, title:m[3].trim(), href:m[4], authorAndNote:m[5].trim(), raw:line };
+const norm=s=>(s||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+const tokens=s=>norm(s).split(' ').filter(x=>x.length>2&&!['and','the','for','with','edited','editors','author','authors','colleagues'].includes(x));
+const escapeCell=s=>(s||'').replace(/\|/g,'&#124;').replace(/\r?\n/g,' ').trim();
+function sectionNumber(section){return Number((section.match(/^##\s+(\d+)/)||[])[1]||0);}
+function isBook(entry){return !NON_BOOKS.has(entry.title)&&sectionNumber(entry.section)>=1&&sectionNumber(entry.section)<=20;}
+function authorFrom(text){return (text||'').split(/(?<=\.)\s+(?=[A-Z])/)[0].replace(/\.$/,'').trim();}
+function parseImageBullet(line,section){
+ const m=line.match(/^- !\[Cover image for (.*?)\]\((.*?)\) \[(.*?)\]\((.*?)\) — (.*)$/);
+ return m?{section,title:m[3].trim(),href:m[4],authorAndNote:m[5].trim()}:null;
 }
-function isBook(entry) {
-  if (NON_BOOKS.has(entry.title)) return false;
-  const n = Number((entry.section.match(/^##\s+(\d+)/) || [])[1] || 0);
-  return n >= 1 && n <= 20;
+function parseUnverifiedRow(line,section){
+ const m=line.match(/^\|\s*\*\*Cover not verified\*\*\s*\|\s*\*\*\[(.*?)\]\((.*?)\)\*\*<br\/>(.*?)\s*\|\s*(.*?)\s*\|$/);
+ return m?{section,title:m[1].trim(),href:m[2],authorAndNote:(m[3].trim()+'. '+m[4].trim()).trim()}:null;
 }
-function authorFrom(text) {
-  return text.split(/(?<=\.)\s+(?=[A-Z])/)[0].replace(/\.$/,'').trim();
+function scoreTitle(target,candidate){
+ const a=norm(target),b=norm(candidate);
+ if(!a||!b)return 0;
+ if(a===b)return 1;
+ if(b.startsWith(a)||a.startsWith(b))return .94;
+ const at=new Set(tokens(a)),bt=new Set(tokens(b));
+ return [...at].filter(x=>bt.has(x)).length/Math.max(1,at.size);
 }
-function scoreTitle(target, candidate) {
-  const a=norm(target), b=norm(candidate);
-  if (!a || !b) return 0;
-  if (a===b) return 1;
-  if (b.startsWith(a) || a.startsWith(b)) return 0.94;
-  const at=new Set(tokens(a)), bt=new Set(tokens(b));
-  const overlap=[...at].filter(x=>bt.has(x)).length;
-  return overlap / Math.max(1,at.size);
+function scoreAuthor(target,authors=[]){
+ const wanted=tokens(target).filter(x=>!['jr','sr','ii','iii'].includes(x));
+ if(!wanted.length||/colleagues|co authors|co-authors|family and institutional history/i.test(target))return .65;
+ const got=tokens(authors.join(' '));
+ return wanted.filter(x=>got.includes(x)).length/Math.max(1,Math.min(wanted.length,3));
 }
-function scoreAuthor(target, authors=[]) {
-  const wanted=tokens(target).filter(x=>!['jr','sr','ii','iii'].includes(x));
-  if (!wanted.length || /colleagues|co authors|co-authors|family and institutional history/i.test(target)) return 0.65;
-  const got=tokens(authors.join(' '));
-  const matches=wanted.filter(x=>got.includes(x)).length;
-  return matches / Math.max(1, Math.min(wanted.length,3));
+async function googleCover(title,author,isbn){
+ const queries=[];
+ if(isbn)queries.push('isbn:'+isbn);
+ if(author)queries.push('intitle:"'+title+'" inauthor:"'+author+'"');
+ queries.push('intitle:"'+title+'"');
+ for(const q of queries){
+  const url='https://www.googleapis.com/books/v1/volumes?q='+encodeURIComponent(q)+'&maxResults=10&printType=books';
+  try{
+   const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
+   if(!res.ok)continue;
+   const data=await res.json();
+   const candidates=(data.items||[]).map(item=>{
+    const v=item.volumeInfo||{};
+    return {title:v.title||'',authors:v.authors||[],ids:(v.industryIdentifiers||[]).map(x=>x.identifier),image:v.imageLinks?.thumbnail||v.imageLinks?.smallThumbnail||''};
+   }).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.authors),isbnMatch:!!isbn&&x.ids.includes(isbn)}))
+    .filter(x=>x.image&&(x.isbnMatch||(x.ts>=.84&&x.as>=.2)))
+    .sort((a,b)=>(Number(b.isbnMatch)-Number(a.isbnMatch))||((b.ts*.72+b.as*.28)-(a.ts*.72+a.as*.28)));
+   if(candidates.length)return candidates[0].image.replace(/^http:/,'https:').replace('&edge=curl','');
+  }catch{}
+ }
+ return null;
 }
-async function googleCover(title, author, isbn) {
-  const queries = [];
-  if (isbn) queries.push('isbn:' + isbn);
-  if (author) queries.push('intitle:"' + title + '" inauthor:"' + author + '"');
-  queries.push('intitle:"' + title + '"');
-  for (const q of queries) {
-    const url = 'https://www.googleapis.com/books/v1/volumes?q=' + encodeURIComponent(q) + '&maxResults=10&printType=books';
-    try {
-      const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
-      if(!res.ok) continue;
-      const data=await res.json();
-      const candidates=(data.items||[]).map(item=>{
-        const v=item.volumeInfo||{};
-        const ids=(v.industryIdentifiers||[]).map(x=>x.identifier);
-        return {title:v.title||'',authors:v.authors||[],ids,image:v.imageLinks?.thumbnail||v.imageLinks?.smallThumbnail||''};
-      }).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.authors),isbnMatch:isbn && x.ids.includes(isbn)}))
-        .filter(x=>x.image && (x.isbnMatch || (x.ts>=0.84 && x.as>=0.2)))
-        .sort((a,b)=>(Number(b.isbnMatch)-Number(a.isbnMatch)) || ((b.ts*0.72+b.as*0.28)-(a.ts*0.72+a.as*0.28)));
-      if(candidates.length) return candidates[0].image.replace(/^http:/,'https:').replace('&edge=curl','');
-    } catch { /* Continue with the next bibliographic query. */ }
-  }
-  return null;
+async function openLibraryCover(title,author,isbn){
+ const queries=[];
+ if(isbn)queries.push('isbn='+encodeURIComponent(isbn));
+ queries.push('title='+encodeURIComponent(title)+'&author='+encodeURIComponent(author));
+ queries.push('title='+encodeURIComponent(title));
+ for(const q of queries){
+  const url='https://openlibrary.org/search.json?'+q+'&limit=10&fields=title,author_name,cover_i,isbn';
+  try{
+   const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
+   if(!res.ok)continue;
+   const data=await res.json();
+   const candidates=(data.docs||[]).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.author_name||[]),isbnMatch:!!isbn&&(x.isbn||[]).includes(isbn)}))
+    .filter(x=>x.cover_i&&(x.isbnMatch||(x.ts>=.84&&x.as>=.2)))
+    .sort((a,b)=>(Number(b.isbnMatch)-Number(a.isbnMatch))||((b.ts*.72+b.as*.28)-(a.ts*.72+a.as*.28)));
+   if(candidates.length)return 'https://covers.openlibrary.org/b/id/'+candidates[0].cover_i+'-M.jpg';
+  }catch{}
+ }
+ return null;
 }
-async function openLibraryCover(title, author, isbn) {
-  const queries = [];
-  if (isbn) queries.push('isbn=' + encodeURIComponent(isbn));
-  queries.push('title='+encodeURIComponent(title)+'&author='+encodeURIComponent(author));
-  queries.push('title='+encodeURIComponent(title));
-  for (const q of queries) {
-    const url='https://openlibrary.org/search.json?'+q+'&limit=10&fields=title,author_name,cover_i,isbn';
-    try {
-      const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
-      if(!res.ok) continue;
-      const data=await res.json();
-      const candidates=(data.docs||[]).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.author_name||[]),isbnMatch:isbn && (x.isbn||[]).includes(isbn)}))
-        .filter(x=>x.cover_i && (x.isbnMatch || (x.ts>=0.84 && x.as>=0.2)))
-        .sort((a,b)=>(Number(b.isbnMatch)-Number(a.isbnMatch)) || ((b.ts*0.72+b.as*0.28)-(a.ts*0.72+a.as*0.28)));
-      if(candidates.length) return 'https://covers.openlibrary.org/b/id/'+candidates[0].cover_i+'-M.jpg';
-    } catch { /* Continue with the next catalogue query. */ }
-  }
-  return null;
+async function resolve(entry){
+ if(MANUAL[entry.title])return MANUAL[entry.title];
+ const isbn=MANUAL_ISBN[entry.title],author=authorFrom(entry.authorAndNote);
+ return await googleCover(entry.title,author,isbn)||await openLibraryCover(entry.title,author,isbn);
 }
-async function resolve(entry) {
-  if (MANUAL[entry.title]) return MANUAL[entry.title];
-  if (FEATURED[entry.title]) return FEATURED[entry.title];
-  const author=authorFrom(entry.authorAndNote);
-  const isbn=MANUAL_ISBN[entry.title];
-  return await googleCover(entry.title,author,isbn) || await openLibraryCover(entry.title,author,isbn);
-}
-
 const doc=await fs.readFile(DOC,'utf8');
 const lines=doc.split(/\r?\n/);
-let section='', output=[], currentRows=[];
-const unique=new Map();
-for (const line of lines) {
-  if (/^##\s+/.test(line)) section=line;
-  const entry=parseImageBullet(line,section);
-  if (entry && isBook(entry)) {
-    const key=norm(entry.title)+'|'+norm(authorFrom(entry.authorAndNote));
-    if (!unique.has(key)) unique.set(key,entry);
-    currentRows.push({entry,key});
-    continue;
-  }
-  if (currentRows.length) { output.push(...currentRows.map(x=>'@@BOOKROW:'+x.key+'@@')); currentRows=[]; }
-  if (entry && !isBook(entry)) output.push('- ['+entry.title+']('+entry.href+') — '+entry.authorAndNote);
-  else output.push(line);
+let section='';
+const output=[],unique=new Map();
+for(const line of lines){
+ if(/^##\s+/.test(line))section=line;
+ const entry=parseImageBullet(line,section)||parseUnverifiedRow(line,section);
+ if(entry&&isBook(entry)){
+  const key=norm(entry.title)+'|'+norm(authorFrom(entry.authorAndNote));
+  if(!unique.has(key))unique.set(key,entry);
+  output.push('@@BOOKROW:'+key+'@@');
+  continue;
+ }
+ if(entry&&!isBook(entry)){output.push('- ['+entry.title+']('+entry.href+') — '+entry.authorAndNote);continue;}
+ output.push(line);
 }
-if (currentRows.length) output.push(...currentRows.map(x=>'@@BOOKROW:'+x.key+'@@'));
-
-const resolved=new Map();
-const todo=[...unique.entries()];
+const resolved=new Map(),todo=[...unique.entries()];
 let cursor=0;
-async function worker() {
-  while(cursor<todo.length) {
-    const [key,entry]=todo[cursor++];
-    const cover=await resolve(entry);
-    resolved.set(key,cover);
-    if (!cover) console.log('UNRESOLVED: '+entry.title+' — '+entry.authorAndNote);
-  }
+async function worker(){
+ while(cursor<todo.length){
+  const [key,entry]=todo[cursor++],cover=await resolve(entry);
+  resolved.set(key,cover);
+  if(!cover)console.log('UNRESOLVED: '+entry.title+' — '+entry.authorAndNote);
+ }
 }
-await Promise.all(Array.from({length:3},worker));
-
-const tableRow = (entry,cover) => {
-  const img=cover ? '<img src="'+cover+'" alt="Cover of '+escapeCell(entry.title)+'" width="84" />' : '**Cover not verified**';
-  return '| '+img+' | **['+escapeCell(entry.title)+']('+entry.href+')**<br/>'+escapeCell(authorFrom(entry.authorAndNote))+' | '+escapeCell(entry.authorAndNote)+' |';
+await Promise.all(Array.from({length:5},worker));
+const tableRow=(entry,cover)=>{
+ const img=cover?'<img src="'+cover+'" alt="Cover of '+escapeCell(entry.title)+'" width="84" />':'**Cover not verified**';
+ return '| '+img+' | **['+escapeCell(entry.title)+']('+entry.href+')**<br/>'+escapeCell(authorFrom(entry.authorAndNote))+' | '+escapeCell(entry.authorAndNote)+' |';
 };
 const rendered=[];
 let tableOpen=false;
-for(const line of output) {
-  const m=line.match(/^@@BOOKROW:(.*)@@$/);
-  if(m) {
-    const key=m[1], entry=unique.get(key), cover=resolved.get(key);
-    if(!tableOpen) { rendered.push('| Cover | Book and author | Bibliographic note |','|---|---|---|'); tableOpen=true; }
-    rendered.push(tableRow(entry,cover));
-  } else {
-    if (tableOpen) tableOpen=false;
-    rendered.push(line);
-  }
+for(const line of output){
+ const m=line.match(/^@@BOOKROW:(.*)@@$/);
+ if(m){
+  const key=m[1],entry=unique.get(key),cover=resolved.get(key);
+  if(!tableOpen){rendered.push('| Cover | Book and author | Bibliographic note |','|---|---|---|');tableOpen=true;}
+  rendered.push(tableRow(entry,cover));
+ }else{
+  if(line.startsWith('| Cover | Book and author |')||line.startsWith('|---|---|---|'))tableOpen=true;
+  else if(!line.startsWith('|'))tableOpen=false;
+  rendered.push(line);
+ }
 }
-let updated=rendered.join('\n');
-updated=updated.replace(
-  /!\[The House of Morgan\]\(https:\/\/covers\.openlibrary\.org\/b\/isbn\/9780802144652-M\.jpg\)/,
-  '![The House of Morgan](https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217)'
+const updated=rendered.join('\n').replace(
+ /!\[The House of Morgan\]\(https:\/\/covers\.openlibrary\.org\/b\/isbn\/9780802144652-M\.jpg\)/,
+ '![The House of Morgan](https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217)'
 );
 await fs.writeFile(DOC,updated+'\n');
 await fs.writeFile(SITE_DOC,updated+'\n');
-
 const unresolved=[...unique.entries()].filter(([k])=>!resolved.get(k)).map(([k,e])=>'| '+escapeCell(e.title)+' | '+escapeCell(authorFrom(e.authorAndNote))+' | [Bibliographic record]('+e.href+') |');
-const audit=[
-  '# Book cover verification audit','',
-  'Generated by scripts/resolve-bookshelf-covers.mjs. '+(resolved.size-unresolved.length)+' of '+resolved.size+' unique book records received a title-and-author matched cover URL.',
-  '',
-  'A missing cover is intentionally not replaced with an unrelated image. Resolve these records against a publisher or library edition before claiming full cover coverage.',
-  '',
-  '| Title | Author | Record |','|---|---|---|',...unresolved
-].join('\n')+'\n';
+const audit=['# Book cover verification audit','',
+ 'Generated by scripts/resolve-bookshelf-covers.mjs. '+(resolved.size-unresolved.length)+' of '+resolved.size+' unique book records received a title-and-author matched cover URL.','',
+ 'A missing cover is intentionally not replaced with an unrelated image. Resolve these records against a publisher or library edition before claiming full cover coverage.','',
+ '| Title | Author | Record |','|---|---|---|',...unresolved].join('\n')+'\n';
 await fs.writeFile('docs/BOOK_COVER_AUDIT.md',audit);
-
 const readme=await fs.readFile(README,'utf8');
-const start=readme.indexOf('## 28. Books, Biographies and Financial History');
-const end=readme.indexOf('\n## 29.',start);
-if(start<0||end<0) throw new Error('README section 28 boundaries were not found');
+const start=readme.indexOf('## 28. Books, Biographies and Financial History'),end=readme.indexOf('\n## 29.',start);
+if(start<0||end<0)throw new Error('README section 28 boundaries were not found');
 const sectionText=updated.replace(/^# Banking, Finance & Financial History — Bookshelf/m,'### Banking, Finance & Financial History — Bookshelf').replace(/^## /gm,'#### ');
 await fs.writeFile(README,readme.slice(0,start)+'## 28. Books, Biographies and Financial History\n\n'+sectionText+'\n'+readme.slice(end));
 console.log('Resolved '+(resolved.size-unresolved.length)+'/'+resolved.size+' unique book covers. Audit: '+unresolved.length+' unresolved.');
