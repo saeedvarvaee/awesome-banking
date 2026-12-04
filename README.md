@@ -468,6 +468,42 @@ Core analytical measures include NIM, deposit beta, loan-to-deposit ratio, cost-
 
 **Important distinction:** These products occupy different layers. Core ledger, product engine, digital engagement, CRM, origination, decisioning, payment orchestration and API gateway are not interchangeable. Vendor material describes vendor capabilities and is not independent evidence of implementation quality, market share or total cost.
 
+### Bank Balance Sheet and Income Statement
+
+**Assets**
+- Cash, vault balances and central-bank reserves
+- Interbank placements and reverse repos
+- Government and corporate securities
+- Gross consumer, mortgage, SME and commercial loans
+- Expected-credit-loss allowances and net loan carrying values
+- Property, equipment, right-of-use assets, intangibles and other assets
+
+**Liabilities**
+- Current, savings, notice and term customer deposits
+- Business operating deposits and other customer funding
+- Interbank borrowing, repos and central-bank facilities
+- Commercial paper, covered bonds and senior debt
+- Accruals, provisions, lease liabilities and other obligations
+
+**Equity**
+- Common equity, paid-in capital and retained earnings
+- Reserves, accumulated other comprehensive income and qualifying capital instruments
+- Reconciliation from accounting equity to regulatory capital and deductions
+
+**Off-balance-sheet exposures**
+- Undrawn credit commitments, guarantees, letters of credit, derivatives and securitisation support
+- Analyse contingent credit and liquidity exposure separately from balance-sheet totals
+
+**Income statement**
+- Interest income and interest expense
+- Net interest income and net interest margin
+- Net fee and commission income
+- Trading, foreign-exchange and other operating income
+- Staff, premises, technology, depreciation and other operating expenses
+- Credit impairment charges, profit before tax and net profit
+
+**Analysis rule:** Reconcile average balance-sheet volumes to interest income and funding expense. Separate volume, price and mix effects. Do not compare ratios without checking definitions, accounting treatment, consolidation scope and reporting period.
+
 ### Bank Business Plan and Financial Model
 
 A bank business plan should cover the following workstreams:
@@ -503,6 +539,10 @@ A credible financial model links customer growth to account activity, deposit ba
 - [IFC — MSME Finance Gap Report 2026](https://www.ifc.org/en/insights-reports/2026/msme-finance-gap-in-emerging-markets-and-developing-economies)
 - [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-the-smallest-firms-finance-works-for-nano-micro-and-small)
 - [American Bankers Association](https://www.aba.com/)
+- [ABA Banking Basics Suite](https://www.aba.com/training-events/online-training/banking-basics-suite) — 12 courses on bank products, deposits, lending, payments and customer relationships.
+- [ABA Banking Fundamentals](https://www.aba.com/training-events/online-training/banking-fundamentals) — instructor-guided courses on the banking industry, lines of business and customer relationships.
+- [ABA Certificate in Business and Commercial Lending](https://www.aba.com/training-events/online-training/certificate-in-business-and-commercial-lending) — commercial credit analysis and underwriting training.
+- [CFPB Your Money, Your Goals Toolkit](https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/) — consumer financial education tools and practitioner training materials.
 - [UK Finance](https://www.ukfinance.org.uk/)
 - [European Banking Federation](https://www.ebf.eu/)
 
