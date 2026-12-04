@@ -39,31 +39,49 @@ const renderSection = (category) => {
   const relatedBlock = related.length ? (primaryBlock ? '\n\n' : '') + '### Related project cross-references\n\n' + related.map((project) => '- [#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '](#' + project.id + ')').join('\n') : '';
   return startMarker + '\n\n' + primaryBlock + relatedBlock + '\n\n' + endMarker + '\n\n';
 };
-const readmePath = new URL('../README.md', import.meta.url);
-let readme = await readFile(readmePath, 'utf8');
+const guidePaths = {
+  core: new URL('../docs/KNOWLEDGE_HUB_DOMAINS_01_27.md', import.meta.url),
+  additional: new URL('../docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md', import.meta.url),
+};
+const guides = {
+  core: await readFile(guidePaths.core, 'utf8'),
+  additional: await readFile(guidePaths.additional, 'utf8'),
+};
+const originalGuides = { ...guides };
+
 for (const category of categories) {
+  const guideKey = Number(category[0]) <= 27 ? 'core' : 'additional';
+  let guide = guides[guideKey];
   const heading = '## ' + category[0] + '. ' + category[2];
-  const start = readme.indexOf(heading);
-  if (start < 0) { failures.push('Missing README category heading: ' + heading); continue; }
-  const next = categories.find((candidate) => readme.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start);
-  const end = next ? readme.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : readme.indexOf('# CURATION METHODOLOGY', start + heading.length);
+  const start = guide.indexOf(heading);
+  if (start < 0) { failures.push('Missing guide category heading: ' + heading); continue; }
+  const next = categories.find((candidate) =>
+    Number(candidate[0]) <= 27 === (guideKey === 'core') &&
+    guide.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start
+  );
+  const end = next ? guide.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : guide.length;
   if (end < 0) { failures.push('Could not find end boundary for ' + heading); continue; }
-  let section = readme.slice(start, end);
+  let section = guide.slice(start, end);
   const block = renderSection(category);
   section = section.replace(new RegExp('\\n?' + startMarker + '[\\s\\S]*?' + endMarker + '\\n?', 'g'), '');
   if (block) {
-    const separator = section.lastIndexOf('\n---');
+    const separator = section.lastIndexOf('\\n---');
     const insertion = separator >= 0 ? separator : section.length;
-    section = section.slice(0, insertion).replace(/\s*$/, '\n\n') + block + section.slice(insertion);
+    section = section.slice(0, insertion).replace(/\\s*$/, '\\n\\n') + block + section.slice(insertion);
   }
-  readme = readme.slice(0, start) + section + readme.slice(end);
+  guides[guideKey] = guide.slice(0, start) + section + guide.slice(end);
 }
-if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
+
+if (failures.length) { console.error(failures.join('\\n')); process.exit(1); }
 if (process.argv.includes('--check')) {
-  const original = await readFile(readmePath, 'utf8');
-  if (original !== readme) { console.error('README open-source project sections are out of sync. Run npm run sync:projects.'); process.exit(1); }
-  console.log('Open-source project registry validated: ' + projects.length + ' entries mapped to matching README categories.');
+  const changed = Object.keys(guides).filter((key) => originalGuides[key] !== guides[key]);
+  if (changed.length) {
+    console.error('Open-source project sections are out of sync in: ' + changed.map((key) => guidePaths[key].pathname).join(', ') + '. Run npm run sync:projects.');
+    process.exit(1);
+  }
+  console.log('Open-source project registry validated: ' + projects.length + ' entries mapped to all 35 categories across the two knowledge guides.');
 } else {
-  await writeFile(readmePath, readme);
-  console.log('README updated from the canonical ' + projects.length + '-entry project registry.');
+  await writeFile(guidePaths.core, guides.core);
+  await writeFile(guidePaths.additional, guides.additional);
+  console.log('Knowledge guides updated from the canonical ' + projects.length + '-entry project registry.');
 }
