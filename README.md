@@ -1047,7 +1047,7 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 **Practical banking use:** Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1469,7 +1469,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.
 
-**Editorial status:** directory
+**Editorial status:** GitHub topic directory; not a software project
 
 </details>
 
@@ -1558,7 +1558,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.
 
-**Editorial status:** directory
+**Editorial status:** GitHub topic directory; not a software project
 
 </details>
 
@@ -1629,7 +1629,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1725,7 +1725,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it as a readable reference for domain modelling in a multi-product digital-bank prototype; assess maintenance before adopting it.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -1964,7 +1964,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2172,7 +2172,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2188,7 +2188,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2204,7 +2204,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it as a literature and tooling discovery index for finance-specific language-model research.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
@@ -2577,7 +2577,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.
 
-**Editorial status:** review
+**Maintenance status:** Listing only; maintenance status not audited
 
 </details>
 
