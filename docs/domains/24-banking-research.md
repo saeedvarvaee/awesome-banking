@@ -4,7 +4,7 @@
 
 A global research directory for banking, monetary economics, financial institutions, financial stability, regulation, payments, FinTech and development finance. It connects academic discovery, peer-reviewed journals, working papers, central-bank research, policy institutions, books, libraries, research tools and expert profiles.
 
-**Full research handbook:** [Banking Research and Publications](docs/BANKING_RESEARCH_PUBLICATIONS.md)
+**Full research handbook:** [Banking Research and Publications](../BANKING_RESEARCH_PUBLICATIONS.md)
 
 ### International Research Institutions
 
@@ -151,7 +151,7 @@ Profiles and portraits should be verified through the linked university or insti
 
 ### Full Research Handbook
 
-The complete handbook includes research methods, empirical design, Iran-specific sources, book catalogues, researcher identifiers, academic events, citation standards, reproducibility checklists and applied banking research projects: [docs/BANKING_RESEARCH_PUBLICATIONS.md](docs/BANKING_RESEARCH_PUBLICATIONS.md).
+The complete handbook includes research methods, empirical design, Iran-specific sources, book catalogues, researcher identifiers, academic events, citation standards, reproducibility checklists and applied banking research projects: [docs/BANKING_RESEARCH_PUBLICATIONS.md](../BANKING_RESEARCH_PUBLICATIONS.md).
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
