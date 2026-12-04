@@ -330,7 +330,7 @@ const accessLabels = {
       {hasSourceDomainDocument ? <a class="text-link" href="#source-domain-reference">{locale === 'fa' ? 'رفتن به سند مرجع کامل این حوزه' : locale === 'ar' ? 'انتقل إلى الوثيقة المرجعية الكاملة' : locale === 'zh-cn' ? '查看完整领域参考文档' : locale === 'es' ? 'Ir al documento de referencia completo' : locale === 'hi' ? 'पूर्ण संदर्भ दस्तावेज़ पर जाएँ' : locale === 'fr' ? 'Accéder au document de référence complet' : 'Open the complete domain reference'} ↗</a> : null}
     </div>
   {(category.id === 'careers' && (locale === 'fa' || locale === 'en')) ? (
-    <section class="field-guide careers-full-guide" aria-labelledby="careers-full-guide-title">
+    <section class="field-guide careers-full-guide" data-domain-source="32" aria-labelledby="careers-full-guide-title">
       <div class="field-guide-inner">
         <p class="section-kicker">{locale === 'fa' ? 'راهنمای تخصصی · حوزه ۳۲' : 'FIELD GUIDE · DOMAIN 32'}</p>
         <h2 id="careers-full-guide-title">{locale === 'fa' ? 'راهنمای مسیرهای شغلی و توسعه حرفه‌ای در بانکداری' : 'Banking careers and professional development'}</h2>
@@ -340,10 +340,10 @@ const accessLabels = {
       </div>
     </section>
   ) : category.id === 'careers' ? (
-    <section class="localized-guide-note"><p>{guideCopy.languageNote} <a href={base + 'en/knowledge/careers/'}>English careers guide ↗</a></p></section>
+    <section class="localized-guide-note" data-domain-source="32"><p>{guideCopy.languageNote} <a href={base + 'en/knowledge/careers/'}>English careers guide ↗</a></p></section>
   ) : null}
   {category.id === 'glossaries' ? (
-    <section class="glossary-guide" aria-labelledby="glossary-guide-title">
+    <section class="glossary-guide" data-domain-source="34" aria-labelledby="glossary-guide-title">
       <div class="glossary-guide-inner">
         <p class="section-kicker">{locale === 'fa' ? 'کتابخانه مرجع · حوزه ۳۴' : 'REFERENCE LIBRARY · DOMAIN 34'}</p>
         <h2 id="glossary-guide-title">{locale === 'fa' ? 'واژه‌نامه‌ها و کتابخانه منابع بانکی' : 'Glossaries and reference libraries'}</h2>
@@ -358,7 +358,7 @@ const accessLabels = {
   ) : null}
   
   {category.id === 'open-source' && (locale === 'fa' || locale === 'en') ? (
-    <section class="open-source-guide" aria-labelledby="open-source-guide-title">
+    <section class="open-source-guide" data-domain-source="35" aria-labelledby="open-source-guide-title">
       <div class="open-source-guide-inner">
         <p class="section-kicker">{locale === 'fa' ? 'راهنمای فنی و اجرایی · حوزه ۳۵' : 'TECHNICAL AND IMPLEMENTATION GUIDE · DOMAIN 35'}</p>
         <h2 id="open-source-guide-title">{locale === 'fa' ? 'نقشه جامع نرم‌افزارهای متن‌باز بانکداری و مالی' : 'Open-source banking, financial software and developer communities'}</h2>
@@ -384,7 +384,7 @@ const accessLabels = {
       </div>
     </section>
   ) : category.id === 'open-source' ? (
-    <section class="localized-guide-note"><p>{guideCopy.languageNote} <a href={base + 'en/knowledge/open-source/'}>English open-source guide ↗</a></p></section>
+    <section class="localized-guide-note" data-domain-source="35"><p>{guideCopy.languageNote} <a href={base + 'en/knowledge/open-source/'}>English open-source guide ↗</a></p></section>
   ) : null}
 
   {category.id !== 'careers' && category.id !== 'glossaries' && category.id !== 'open-source' ? (
@@ -974,7 +974,7 @@ const accessLabels = {
   ) : null}
 
   {hasSourceDomainDocument && DomainMarkdownContent ? (
-    <section class="source-domain-reference" id="source-domain-reference" aria-labelledby="source-domain-reference-title">
+    <section class="source-domain-reference" data-domain-source={categoryNumber} id="source-domain-reference" aria-labelledby="source-domain-reference-title">
       <div class="source-domain-reference-inner">
         <p class="section-kicker">{sourceReferenceCopy.kicker} · {categoryNumber}</p>
         <h2 id="source-domain-reference-title">{sourceReferenceCopy.title}</h2>
