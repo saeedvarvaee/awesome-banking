@@ -442,6 +442,20 @@ These tools can be dual-use. Do not run them against a bank, supplier, customer,
 
 Agentic security architecture should use sandboxed execution, scoped credentials, allowlisted tools, human approval gates, immutable audit logs, rate limits, budget limits and kill switches.
 
+## 18A. Open-source licences and procurement review
+
+A public GitHub repository is not automatically open source, production-ready, secure or free of commercial obligations. Before adopting a tool in a bank, review the exact licence file and version, dependencies, plugins, container images, documentation, trademark terms, support model and any separate enterprise edition.
+
+- **MIT and BSD 2-/3-Clause:** permissive licences that generally allow reuse, modification and distribution subject to preserving notices and disclaimers.
+- **Apache License 2.0:** permissive licence with express patent-grant and notice requirements; review patent termination and attribution provisions.
+- **GPL-2.0 / GPL-3.0:** copyleft licences. Distribution of modified or combined covered software can trigger source and licence obligations. GPLv3 includes additional provisions not present in GPLv2.
+- **AGPL-3.0:** network-use provision can require offering corresponding source to users interacting with a modified covered programme over a network. This matters when offering a modified tool as a hosted service.
+- **MPL-2.0:** file-level copyleft; modifications to MPL-covered files have source-disclosure obligations when distributed, while separate files may be under other terms.
+- **Elastic License, SSPL and other source-available terms:** do not assume these are OSI-approved open-source licences. Review the exact restrictions, especially managed service and SaaS use.
+- **Commercial, dual or custom licences:** check seat, node, telemetry, retention, support, redistribution, embedding, managed-service and audit restrictions.
+
+For bank procurement, maintain a software bill of materials (SBOM), licence inventory, approved-source policy, vulnerability disclosure process, dependency update plan, provenance and signature verification, support/exit strategy and legal approval for high-impact deployments. Internal use, modification, redistribution and providing a hosted service can produce different obligations. This section is a technical procurement checklist, not legal advice.
+
 ## 18. Open-source catalogues and security communities
 
 - [Awesome Security](https://github.com/sbilly/awesome-security) — broad curated security resource list.
@@ -492,7 +506,7 @@ These examples are useful for studying governance, architecture and operating-mo
 - **JPMorgan Chase — Information Security Program:** Its annual-report disclosures describe global cyber operations, monitoring, incident response, technology governance and controls, third-party risk, employee awareness and simulation exercises. Use the [annual-report archive](https://www.jpmorganchase.com/ir/annual-report) and read the relevant cybersecurity-risk and information-security-program sections for the reporting year.
 - **Italy — CERTFin and financial-sector coordination:** The IMF's 2026 Italy financial-sector cyber-risk technical note describes cooperation between ACN and CERTBI, the CERTFin coordination environment, sectoral CSIRTs, information sharing, system-wide exercises and supervisory coordination. See the [IMF technical note](https://www.elibrary.imf.org/view/journals/002/2026/240/article-A001-en.xml).
 - **United States — community and regional institutions:** Smaller banks should evaluate proportionate shared capabilities such as sector threat-sharing, managed detection and response, secure cloud services, incident-response retainers, tested backup services and joint exercises. The [CSBS threat-intelligence fact sheet](https://www.csbs.org/sites/default/files/other-files/Threat%20Intelligence%20Fact%20Sheet%2010-2025.pdf) notes FS-ISAC's Critical Notification Only Participant programme for qualifying US institutions with less than USD 1 billion in assets. Confirm current eligibility and terms directly with FS-ISAC.
-- **OCC — systemic oversight and threat sharing:** The OCC's [Cybersecurity and Financial System Resilience Report 2025/2026](https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/index-cybersecurity-and-financial-system-resilience.html) is a supervisory perspective on emerging threats, information sharing and systemic operational risk. Verify the current report edition and publication date before citing statistics.
+- **OCC — systemic oversight and threat sharing:** The OCC's [Cybersecurity and Financial System Resilience Report 2025/2026](https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/files/pub-2026-cybersecurity-report.pdf) is a supervisory perspective on emerging threats, information sharing and systemic operational risk. Verify the current report edition and publication date before citing statistics.
 
 ## 20. Sanctions, financial crime and cyber-enabled sanctions risk
 
