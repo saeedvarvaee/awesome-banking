@@ -2502,7 +2502,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       { title: 'Assess an AI or RegTech vendor', task: 'Review data provenance, false positives, model validation, explainability, human escalation, auditability, privacy and provider exit.', source: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/itl/ai-risk-management-framework' },
       { title: 'Conduct an Iran market-entry assessment', task: 'Map legal entities, current permissions, domestic payment rails, customer segment, competitors, AML/CFT, data and consumer-protection requirements using primary sources.', source: 'Central Bank of Iran and Securities and Exchange Organization', url: 'https://www.cbi.ir/' }
     ]
-  },,
+  },
 
   careers: {
     operatingFocus: 'Treat employability as a role-specific evidence problem. Translate job descriptions into observable competencies, build proof through realistic work samples, and distinguish academic learning, credentials, project experience and regulated professional authorisation.',
