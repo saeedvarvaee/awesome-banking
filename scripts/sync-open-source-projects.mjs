@@ -37,7 +37,7 @@ for (const category of categories) {
   const start = readme.indexOf(heading);
   if (start < 0) { failures.push('Missing README category heading: ' + heading); continue; }
   const next = categories.find((candidate) => readme.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start);
-  const end = next ? readme.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : readme.indexOf('## Curation Methodology', start + heading.length);
+  const end = next ? readme.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : readme.indexOf('# CURATION METHODOLOGY', start + heading.length);
   if (end < 0) { failures.push('Could not find end boundary for ' + heading); continue; }
   let section = readme.slice(start, end);
   const block = renderSection(category);
