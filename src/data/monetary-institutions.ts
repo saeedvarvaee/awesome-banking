@@ -55,7 +55,6 @@ export const monetaryInstitutions: MonetaryInstitution[] = [
   { jurisdiction: 'Hong Kong SAR', institution: 'Hong Kong Monetary Authority', type: 'monetary-authority', region: 'Asia-Pacific', url: 'https://www.hkma.gov.hk/eng/', note: 'Monetary authority and banking regulator under Hong Kong’s institutional framework.' },
   { jurisdiction: 'India', institution: 'Reserve Bank of India', type: 'central-bank', region: 'Asia-Pacific', url: 'https://www.rbi.org.in/' },
   { jurisdiction: 'Indonesia', institution: 'Bank Indonesia', type: 'central-bank', region: 'Asia-Pacific', url: 'https://www.bi.go.id/en/Default.aspx' },
-  { jurisdiction: 'Iran', institution: 'Central Bank of the Islamic Republic of Iran', type: 'central-bank', region: 'Middle East', url: 'https://www.cbi.ir/default_en.aspx' },
   { jurisdiction: 'Japan', institution: 'Bank of Japan', type: 'central-bank', region: 'Asia-Pacific', url: 'https://www.boj.or.jp/en/' },
   { jurisdiction: 'Kazakhstan', institution: 'National Bank of Kazakhstan', type: 'central-bank', region: 'Asia-Pacific', url: 'https://nationalbank.kz/en' },
   { jurisdiction: 'Malaysia', institution: 'Bank Negara Malaysia', type: 'central-bank', region: 'Asia-Pacific', url: 'https://www.bnm.gov.my/' },
