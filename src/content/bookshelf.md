@@ -15,14 +15,14 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| <img src="https://covers.openlibrary.org/b/isbn/9781119755647-M.jpg" alt="Cover of The Principles of Banking" width="84" /> | **[The Principles of Banking](https://www.wiley.com/)**<br/>Moorad Choudhry | Banking products, balance sheets, risk, and management. |
-| <img src="https://covers.openlibrary.org/b/isbn/9781292240336-M.jpg" alt="Cover of An Introduction to Banking" width="84" /> | **[An Introduction to Banking](https://books.google.com/books?q=An+Introduction+to+Banking+Casu+Girardone+Molyneux)**<br/>Barbara Casu, Claudia Girardone, and Philip Molyneux | Survey of banking institutions, products, regulation, and risk management. |
+| <img src="https://books.google.com/books/content?id=77GAEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of The Principles of Banking" width="84" /> | **[The Principles of Banking](https://www.wiley.com/)**<br/>Moorad Choudhry | Banking products, balance sheets, risk, and management. |
+| <img src="https://books.google.com/books/content?id=P2oXzgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of An Introduction to Banking" width="84" /> | **[An Introduction to Banking](https://books.google.com/books?q=An+Introduction+to+Banking+Casu+Girardone+Molyneux)**<br/>Barbara Casu, Claudia Girardone, and Philip Molyneux | Survey of banking institutions, products, regulation, and risk management. |
 | <img src="https://covers.openlibrary.org/b/id/1178478-M.jpg" alt="Cover of Bank Management" width="84" /> | **[Bank Management](https://books.google.com/books?q=Bank+Management+Koch+MacDonald)**<br/>Timothy W. Koch and S. Scott MacDonald | Management of commercial-bank operations, assets, liabilities, capital, and performance. |
 | <img src="https://covers.openlibrary.org/b/id/4277015-M.jpg" alt="Cover of Commercial Bank Financial Management" width="84" /> | **[Commercial Bank Financial Management](https://books.google.com/books?q=Commercial+Bank+Financial+Management+Joseph+Sinkey)**<br/>Joseph F. Sinkey Jr. | Financial management of commercial banks, including liquidity, capital, and balance-sheet decisions. |
 | <img src="https://covers.openlibrary.org/b/id/12685805-M.jpg" alt="Cover of The Economics of Money, Banking and Financial Markets" width="84" /> | **[The Economics of Money, Banking and Financial Markets](https://www.pearson.com/)**<br/>Frederic S. Mishkin | Money supply, central banking, interest rates, and financial-market structure. |
 | <img src="https://covers.openlibrary.org/b/id/1083646-M.jpg" alt="Cover of Money, Banking, and Financial Markets" width="84" /> | **[Money, Banking, and Financial Markets](https://books.google.com/books?q=Money+Banking+Financial+Markets+Cecchetti+Schoenholtz)**<br/>Stephen G. Cecchetti and Kermit L. Schoenholtz | Core concepts in monetary economics, banking institutions, and financial markets. |
 | <img src="https://covers.openlibrary.org/b/id/12770750-M.jpg" alt="Cover of The Oxford Handbook of Banking" width="84" /> | **[The Oxford Handbook of Banking](https://global.oup.com/)**<br/>Edited by Allen N. Berger, Philip Molyneux, and John O. S. Wilson | Research on banking institutions, markets, regulation, and bank performance. |
-- [The Oxford Handbook of Banking and Financial History](https://global.oup.com/) — research-oriented historical scholarship. research-oriented historical scholarship.
+| <img src="https://covers.openlibrary.org/b/isbn/9780198815730-M.jpg" alt="Cover of The Oxford Handbook of Banking and Financial History" width="84" /> | **[The Oxford Handbook of Banking and Financial History](https://academic.oup.com/edited-volume/28353)**<br/>Edited by Youssef Cassis, Richard S. Grossman, and Catherine R. Schenk | Research on the historical development of banks, financial institutions, and banking systems. |
 
 ## 02. Banking history and evolution of financial institutions
 
@@ -93,10 +93,7 @@ This section studies verifiable mechanisms: lobbying disclosures, campaign finan
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-- [Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation](https://doi.org/10.1086/680933) — Deniz Igan and Prachi Mishra. Deniz Igan and Prachi Mishra. Empirical study of lobbying, political connections, and financial deregulation.
 | <img src="https://covers.openlibrary.org/b/isbn/9780691156842-M.jpg" alt="Cover of The Bankers' New Clothes" width="84" /> | **[The Bankers' New Clothes](https://press.princeton.edu/books/paperback/9780691156842/the-bankers-new-clothes)**<br/>Anat Admati and Martin Hellwig | Bank capital, leverage, systemic risk, and the case for stronger prudential regulation. |
-| Cover | Book and author | Bibliographic note |
-|---|---|---|
 | <img src="https://target.scene7.com/is/image/Target/GUEST_e16736de-0924-49d0-ae65-33ea07a17015" alt="Cover of Other People's Money: The Real Business of Finance" width="84" /> | **[Other People's Money: The Real Business of Finance](https://books.google.com/books?q=Other+People%27s+Money+John+Kay)**<br/>John Kay | Critical examination of the purpose and public value of finance. |
 | <img src="https://covers.openlibrary.org/b/id/15272982-M.jpg" alt="Cover of The Finance Curse" width="84" /> | **[The Finance Curse](https://books.google.com/books?q=The+Finance+Curse+Nicholas+Shaxson)**<br/>Nicholas Shaxson | How an oversized financial sector can distort economic development and public policy. |
 | <img src="https://covers.openlibrary.org/b/id/6386926-M.jpg" alt="Cover of The Big Short" width="84" /> | **[The Big Short](https://books.google.com/books?q=The+Big+Short+Michael+Lewis)**<br/>Michael Lewis | The U.S. housing bubble, mortgage markets, and the 2008 financial crisis. |
@@ -104,8 +101,11 @@ This section studies verifiable mechanisms: lobbying disclosures, campaign finan
 | <img src="https://covers.openlibrary.org/b/id/10864342-M.jpg" alt="Cover of All the Devils Are Here" width="84" /> | **[All the Devils Are Here](https://books.google.com/books?q=All+the+Devils+Are+Here+McLean+Nocera)**<br/>Bethany McLean and Joe Nocera | The origins, incentives, and market structures behind the 2008 financial crisis. |
 | <img src="https://down-my.img.susercontent.com/file/sg-11134201-7qvev-lhsmdcnu90byf2" alt="Cover of The Lords of Easy Money" width="84" /> | **[The Lords of Easy Money](https://books.google.com/books?q=The+Lords+of+Easy+Money+Christopher+Leonard)**<br/>Christopher Leonard | Examines Federal Reserve policy and the effects of prolonged monetary accommodation. |
 | <img src="https://covers.openlibrary.org/b/id/298517-M.jpg" alt="Cover of The Cash Nexus" width="84" /> | **[The Cash Nexus](https://books.google.com/books?q=The+Cash+Nexus+Niall+Ferguson)**<br/>Niall Ferguson | Money, state power, and war. |
-- **Primary-source tools:** [U.S. Senate Lobbying Disclosure](https://www.senate.gov/legislative/Public_Disclosure/LDA_reports.htm), [U.S. House Lobbying Disclosure](https://lobbyingdisclosure.house.gov/), [OpenSecrets](https://www.opensecrets.org/), [Congressional Record](https://www.congress.gov/congressional-record), [FRASER](https://fraser.stlouisfed.org/).
 
+### Research records and primary-source tools
+
+- [Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation](https://doi.org/10.1086/680933) — Deniz Igan and Prachi Mishra. Empirical study of lobbying, political connections, and financial deregulation.
+- **Primary-source tools:** [U.S. Senate Lobbying Disclosure](https://www.senate.gov/legislative/Public_Disclosure/LDA_reports.htm), [U.S. House Lobbying Disclosure](https://lobbyingdisclosure.house.gov/), [OpenSecrets](https://www.opensecrets.org/), [Congressional Record](https://www.congress.gov/congressional-record), [FRASER](https://fraser.stlouisfed.org/).
 ## 07. Jewish economic history, moneylending and banking
 
 This is a historical and scholarly subject, not a claim that Jewish people collectively control finance. Jewish communities across different periods and regions pursued diverse occupations. Their access to credit markets was shaped by local law, restrictions on occupations, religious rules on interest, migration, literacy, commercial networks, state policy, and changing economic conditions. The history is not reducible to one family or one occupation.
@@ -117,13 +117,13 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg" alt="Cover of The Warburgs" width="84" /> | **[The Warburgs](https://ronchernow.com/the-warburgs/)**<br/>Ron Chernow | History of the Warburg banking family and its role in twentieth-century finance. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" alt="Cover of The House of Rothschild" width="84" /> | **[The House of Rothschild](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625)**<br/>Niall Ferguson | History of a major European banking dynasty and its international financial network. |
 | <img src="https://covers.openlibrary.org/b/id/4663652-M.jpg" alt="Cover of Jewish Bankers and the Holy See" width="84" /> | **[Jewish Bankers and the Holy See](https://www.routledge.com/Jewish-Bankers-and-the-Holy-See-RLE-Banking--Finance-From-the-Thirteenth/Poliakov/p/book/9780415751803)**<br/>Léon Poliakov | Historical study of Jewish banking and financial relations with the Holy See. |
-- [Banking — YIVO Encyclopedia](https://encyclopedia.yivo.org/article.aspx/Banking) — François Guesnet. François Guesnet. Scholarly overview of Jewish economic activity and banking in Eastern Europe.
-- [Jews and Money: The Medieval Origins of a Modern Stereotype](https://doi.org/10.1017/9781108637725.015) — Julie Mell, in *The Cambridge Companion to Antisemitism*. Julie Mell, in *The Cambridge Companion to Antisemitism*.
 | <img src="https://covers.openlibrary.org/b/id/2470511-M.jpg" alt="Cover of The Politics of Jewish Commerce" width="84" /> | **[The Politics of Jewish Commerce](https://www.cambridge.org/)**<br/>Jonathan Karp | Historical analysis of Jewish commerce, political institutions, and economic life. |
-| Cover | Book and author | Bibliographic note |
-|---|---|---|
 | <img src="https://pennsylvania-press-us.imgix.net/covers/9780812247305.jpg?auto=format&w=300" alt="Cover of Purchasing Power: The Economics of Modern Jewish History" width="84" /> | **[Purchasing Power: The Economics of Modern Jewish History](https://books.google.com/books?q=Purchasing+Power+The+Economics+of+Modern+Jewish+History)**<br/>Edited by Rebecca Kobrin and Adam Teller | Essays on the economic history of modern Jewish communities. |
 
+### Scholarly reference resources
+
+- [Banking — YIVO Encyclopedia](https://encyclopedia.yivo.org/article.aspx/Banking) — François Guesnet. Scholarly overview of Jewish economic activity and banking in Eastern Europe.
+- [Jews and Money: The Medieval Origins of a Modern Stereotype](https://doi.org/10.1017/9781108637725.015) — Julie Mell, in *The Cambridge Companion to Antisemitism*.
 ## 08. Islamic banking, Islamic economics and Sharia-compliant finance
 
 | Cover | Book and author | Bibliographic note |
@@ -132,7 +132,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/id/7479704-M.jpg" alt="Cover of An Introduction to Islamic Finance: Theory and Practice" width="84" /> | **[An Introduction to Islamic Finance: Theory and Practice](https://onlinelibrary.wiley.com/book/10.1002/9781118390474)**<br/>Zamir Iqbal and Abbas Mirakhor | Principles, contracts, institutions, and practice in Islamic finance. |
 | <img src="https://covers.openlibrary.org/b/id/6917598-M.jpg" alt="Cover of Introduction to Islamic Banking and Finance" width="84" /> | **[Introduction to Islamic Banking and Finance](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118467299)**<br/>Brian Kettell | Introduction to Islamic banking products, operations, and Sharia-compliant structures. |
 | <img src="https://covers.openlibrary.org/b/id/2283205-M.jpg" alt="Cover of An Introduction to Islamic Finance" width="84" /> | **[An Introduction to Islamic Finance](https://books.google.com/books?q=An+Introduction+to+Islamic+Finance+Muhammad+Taqi+Usmani)**<br/>Muhammad Taqi Usmani | Practical introduction to Islamic financial principles and jurisprudence. |
-- [Islamic Banking and Finance](https://books.google.com/books?q=Islamic+Banking+and+Finance+academic+books) — discover specialist academic editions and regional case studies. discover specialist academic editions and regional case studies.
+- Specialist academic editions and regional case studies can be located through university catalogues and the bibliographic discovery services listed in section 21.
 - [Islamic Financial Services Board](https://www.ifsb.org/) — standards, stability reports, and technical papers. standards, stability reports, and technical papers.
 - [AAOIFI](https://aaoifi.com/) — accounting, auditing, governance, and Sharia standards. accounting, auditing, governance, and Sharia standards.
 - [Institute of Islamic Banking and Insurance — digital books](https://islamic-banking.com/browse-books/) — the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online. the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online.
@@ -173,9 +173,13 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/id/6386926-M.jpg" alt="Cover of The Big Short" width="84" /> | **[The Big Short](https://books.google.com/books?q=The+Big+Short+Michael+Lewis)**<br/>Michael Lewis | The U.S. housing bubble, mortgage markets, and the 2008 financial crisis. |
 | <img src="https://covers.openlibrary.org/b/id/6714080-M.jpg" alt="Cover of Too Big to Fail" width="84" /> | **[Too Big to Fail](https://books.google.com/books?q=Too+Big+to+Fail+Andrew+Ross+Sorkin)**<br/>Andrew Ross Sorkin | The 2008 crisis and the rescue of major financial institutions. |
 | <img src="https://covers.openlibrary.org/b/id/8322185-M.jpg" alt="Cover of A Colossal Failure of Common Sense" width="84" /> | **[A Colossal Failure of Common Sense](https://books.google.com/books?q=A+Colossal+Failure+of+Common+Sense)**<br/>Lawrence G. McDonald and Patrick Robinson | Lehman Brothers, the financial crisis, and the institutional decisions behind the collapse. |
-- [The Financial Crisis Inquiry Report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) — U.S. U.S. Financial Crisis Inquiry Commission. **Free official full-text report.**
+### Official research report
+
 | <img src="https://covers.openlibrary.org/b/id/8431764-M.jpg" alt="Cover of The End of Banking" width="84" /> | **[The End of Banking](https://books.google.com/books?q=The+End+of+Banking+Jonathan+McMillan)**<br/>Jonathan McMillan | A critique of traditional banking structures and proposals for financial-system reform. |
 
+### Official research report
+
+- [The Financial Crisis Inquiry Report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) — U.S. Financial Crisis Inquiry Commission. **Free official full-text report.**
 ## 12. FinTech, digital banking and financial innovation
 
 | Cover | Book and author | Bibliographic note |
@@ -248,11 +252,13 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-- [The Green Swan](https://www.bis.org/publ/othp31.htm) — Patrick Bolton and co-authors. **Free BIS publication.**. Patrick Bolton and co-authors. **Free BIS publication.**
+| <img src="https://www.ecgi.global/sites/default/files/styles/portrait/public/2023-11/the-green-swan.png?itok=MtbAWVnt" alt="Cover of The Green Swan" width="84" /> | **[The Green Swan: Central Banking and Financial Stability in the Age of Climate Change](https://www.bis.org/publ/othp31.htm)**<br/>Patrick Bolton, Morgan Després, Luiz Awazu Pereira da Silva, Frédéric Samama, and Romain Svartzman | BIS book, published in 2020. Official full-text PDF is available from the BIS. |
+
+### Institutional data and research resources
+
 - [World Bank Global Findex](https://www.worldbank.org/en/publication/globalfindex) — free data and reports on financial inclusion.
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) — free institutional research and books.
 - [UNEP Finance Initiative publications](https://www.unepfi.org/publications/) — sustainable finance and responsible banking.
-
 ## 19. Banking technology, core banking and software architecture
 
 | Cover | Book and author | Bibliographic note |
@@ -314,10 +320,3 @@ For each future entry, record the exact title, author/editor, publisher, year, e
 ## 24. Contributions
 
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
-
-
-
-
-
-
-
