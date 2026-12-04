@@ -209,6 +209,21 @@ const accessLabels = {
             <div class="domain-card-grid">{guide.businessPlan.map((item) => <article><h4>{item.title}</h4><p><strong>Questions to answer</strong> · {item.questions}</p><small><strong>Evidence and deliverables</strong> · {item.evidence}</small></article>)}</div>
           </section>
         ) : null}
+        {guide.bankBalanceSheet?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">12 / BANK BALANCE SHEET</p>
+            <h3>How to read a commercial bank balance sheet</h3>
+            <p class="domain-intro">The balance sheet is a map of funding, asset deployment, liquidity and loss-absorbing capacity. Off-balance-sheet commitments must be analysed separately because they can still create material exposures.</p>
+            <div class="domain-card-grid">{guide.bankBalanceSheet.map((item) => <article><h4>{item.section}</h4><p><strong>Typical line items</strong> · {item.lineItems}</p><small><strong>Analyst lens</strong> · {item.analystLens}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.bankIncomeStatement?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">13 / BANK INCOME STATEMENT</p>
+            <h3>How a bank converts balance-sheet activity into earnings</h3>
+            <div class="domain-card-grid">{guide.bankIncomeStatement.map((item) => <article><h4>{item.line}</h4><p><strong>Components</strong> · {item.components}</p><small><strong>Analyst lens</strong> · {item.analystLens}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.unitEconomics?.length ? (
           <section class="domain-library">
             <p class="section-kicker">12 / FINANCIAL MODEL AND UNIT ECONOMICS</p>
