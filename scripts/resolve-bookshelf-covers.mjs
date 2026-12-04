@@ -20,6 +20,7 @@ const NON_BOOKS=new Set([
 ]);
 const MANUAL={
  'The House of Morgan':'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217',
+ 'Islamic Finance: Principles and Practice':'https://books.google.com/books/content?id=YcXMyAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api',
  'The Sixth Great Power: Barings, 1762–1929':'https://covers.openlibrary.org/b/olid/OL7255183M-M.jpg',
  'Lords of Finance: The Bankers Who Broke the World':'https://www.thebailliegiffordprize.co.uk/uploads/images/_xxs/33997/Lords-of-Finance.webp',
  'The Price of Time':'https://images.thalia.media/-/BF2000-2000/14113bdf3a1241a48894c383e0541423/the-price-of-time-gebundene-ausgabe-edward-chancellor-englisch.jpeg',
