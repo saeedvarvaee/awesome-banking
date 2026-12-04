@@ -432,6 +432,121 @@ Simulate a regional outage, corrupted ledger data, compromised privileged accoun
 | Payment hub | Platform for payment validation, routing, orchestration and connectivity |
 | Coreless banking | Architectural approach that decomposes traditional core capabilities into interoperable services |
 
+
+
+## 16. Core banking operating model and accountability
+
+A core is not operated by technology teams alone. Its control environment spans product owners, operations, finance, risk, compliance, security, architecture, data governance, procurement and third-party management. Define a service owner for each critical banking service and an accountable owner for each authoritative data domain.
+
+| Operating domain | Accountable outcomes | Minimum evidence |
+|---|---|---|
+| Product and parameter governance | Contract terms, eligibility, pricing, accruals and product lifecycle are correct | Approved product specification, version history, test evidence and effective-date record |
+| Transaction operations | Valid transactions are processed once, traceably and within agreed service levels | Transaction journal, exception queue, operator log and service dashboard |
+| Finance and accounting | Sub-ledgers reconcile to control accounts and the general ledger | Reconciliation results, trial balance, suspense ageing and signed close |
+| Technology operations | Capacity, availability, change and recovery remain controlled | SLO reports, deployment records, capacity tests and recovery evidence |
+| Security and access | Only authorised identities can perform approved actions | Access recertification, privileged-session logs, SoD matrix and security testing |
+| Data governance | Critical data is accurate, traceable, protected and fit for use | Data ownership map, lineage, quality controls, retention and access logs |
+| Supplier management | Outsourced components remain observable, recoverable and replaceable | Due diligence, subcontractor register, exit plan, audit rights and tested portability |
+
+### 16.1 Separate technical and financial service health
+
+A green infrastructure dashboard does not prove that the bank is financially correct. Monitor at least four distinct layers:
+
+1. **Technical availability:** whether a service endpoint, database, queue or runtime is reachable.
+2. **Transaction integrity:** whether authorised commands produce the intended durable and non-duplicated postings.
+3. **Financial reconciliation:** whether internal records agree with sub-ledgers, GL, payment processors and settlement accounts.
+4. **Customer outcome:** whether customers see accurate balances, transaction status, statements, fees and payment outcomes.
+
+Service objectives should include business measures such as successful account servicing, timely payment status and completion of critical close jobs, not only server uptime.
+
+## 17. Product configuration, accounting and lifecycle edge cases
+
+Product configuration is a high-risk control surface because a single parameter can affect thousands or millions of accounts. The product specification should state the contractual rule, accounting treatment, customer disclosure, operational owner, effective date and test cases.
+
+Test boundary conditions explicitly:
+
+- Leap years, month-end, year-end, public holidays and non-business-day maturity.
+- Rate changes effective before, on or after a payment date.
+- Negative, zero, tiered, capped and floored rates where legally and contractually permitted.
+- Day-count conventions, compounding frequency, rounding precision and currency minor units.
+- Partial repayment, overpayment, prepayment, missed instalment, grace period and restructuring.
+- Dormant accounts, deceased customers, legal holds, garnishments and sanctions restrictions.
+- Backdated corrections, reversals, returned payments and duplicate inbound messages.
+- Product migration where legacy contracts contain exceptions not represented in the target product factory.
+
+For every material parameter, retain a before-and-after value, approver, reason, effective timestamp, impacted population and regression-test result. Avoid undocumented database updates as a substitute for controlled product configuration.
+
+### 17.1 Islamic banking product support
+
+A core used by an Islamic bank must support the actual contract and its lifecycle, not merely rename interest fields. Depending on the product and jurisdiction, configuration may need to represent Murabaha cost and profit, Ijarah rental schedules and asset events, Musharakah or Mudarabah profit allocation, agency arrangements, purchase and sale sequence, ownership or possession evidence, late-payment treatment and Shariah approval references.
+
+The system should preserve contract version, asset linkage where relevant, event sequence, profit calculation, accounting mapping, customer disclosure and exception approval. Shariah compliance remains a matter of legal documentation, governance and actual execution. A software label or vendor feature statement is not proof of compliance.
+
+## 18. Performance engineering and production assurance
+
+Capacity planning must be based on workload shape, not a single headline transactions-per-second figure. Model normal, peak, seasonal, end-of-month, payroll, campaign, market-stress and recovery workloads. Distinguish read traffic, balance inquiries, authorisations, financial postings, batch jobs, event consumers and reconciliation workloads.
+
+A representative non-production test programme should include:
+
+- **Load testing:** expected sustained workload and service-level objectives.
+- **Stress testing:** behaviour beyond expected peak and identification of saturation points.
+- **Soak testing:** memory, connection, queue and storage behaviour over extended periods.
+- **Spike testing:** abrupt surges and recovery after burst traffic.
+- **Failover testing:** database, application, network, region and dependency loss.
+- **Data-volume testing:** realistic account, transaction-history, index and archive sizes.
+- **Batch-window testing:** simultaneous online traffic and close-of-business workloads.
+- **Correctness testing:** ledger invariants, idempotency, ordering, reversals and reconciliation under failure.
+
+Report p50, p95 and p99 latency by transaction type. Averages conceal tail latency. Report throughput together with error rate, retry rate, queue lag, database contention and reconciliation outcomes. A fast system that posts duplicates or loses accounting events is not a successful system.
+
+### 18.1 Production-readiness gates
+
+Before go-live, require signed evidence for functional completeness, financial reconciliation, security testing, resilience, performance, data migration, operational staffing, customer communication, regulatory approval where required, supplier readiness and rollback feasibility. A successful demonstration or proof of concept is not production-readiness evidence.
+
+## 19. Procurement, contracts and exit strategy
+
+A vendor evaluation should identify the exact legal contracting entity, product name, release, modules, deployment model, hosting region, subcontractors and support boundaries. Obtain a written responsibility matrix for the bank, software vendor, cloud provider, systems integrator and payment partners.
+
+Contract review should address:
+
+- Data ownership, export formats, portability, retention and verified deletion.
+- Service levels, maintenance windows, incident severity and notification deadlines.
+- Recovery commitments, recovery-test participation and evidence access.
+- Security assurance, penetration-test summaries, vulnerability remediation and audit rights.
+- Subcontractor approval, location changes and fourth-party dependencies.
+- Upgrade policy, backward compatibility, customisation support and end-of-life notice.
+- Intellectual property, escrow or continuity arrangements where appropriate.
+- Termination assistance, transition support, data extraction and exit testing.
+- Pricing indexation, usage metrics, minimum commitments and change-request rates.
+
+A credible exit plan is not a paragraph in a contract. It is an executable process that the bank has tested against realistic data volumes, time limits, staffing and alternative-provider capacity.
+
+## 20. Core banking research and market comparison
+
+Vendor landscapes change through product renaming, acquisitions, divestitures, cloud partnerships and changes in geographic focus. Maintain a dated evidence register rather than a static league table. For each platform record the official product page, current documentation, release or lifecycle information, deployment options, supported jurisdictions, reference customers, implementation partners and unresolved due-diligence questions.
+
+Use analyst research as a shortlist input, not a substitute for a bank-specific fit assessment. Gartner's 2026 European retail core banking critical-capabilities abstract identifies composability, cloud nativeness, functional granularity, interoperability, roadmap viability, value for money and experience across bank sizes as comparison dimensions. Its vendor inclusion list is not a universal ranking and does not establish suitability for a different jurisdiction or operating model.
+
+A useful market map distinguishes at least:
+- Enterprise universal-bank suites and large-bank core platforms.
+- U.S. community-bank and credit-union processing platforms.
+- Cloud-native and composable cores for digital banks and new propositions.
+- Specialist private-banking, wealth and securities platforms.
+- Open-source core engines and implementation ecosystems.
+- Adjacent ledgers, payment hubs, digital-engagement layers and API platforms.
+
+Do not compare unlike products as if they were interchangeable. Record whether a platform is a complete deposit-taking core, a lending engine, a ledger primitive, a digital channel, a payment processor or a specialist wealth system.
+
+### Additional market and technical references
+
+- [Gartner — Critical Capabilities for Retail Core Banking Systems, Europe (13 August 2026)](https://www.gartner.com/en/documents/8261357) — analyst comparison dimensions and product inclusion; full research may require a subscription.
+- [Federal Reserve Bank of Kansas City — Core Banking Systems and Options for Modernization](https://www.kansascityfed.org/research/payments-system-research-briefings/core-banking-systems-and-options-for-modernization/) — independent modernization options and implementation trade-offs.
+- [Apache Fineract stable documentation](https://fineract.apache.org/docs/stable/) — versioned architecture and deployment reference; consult the selected release and its security guidance.
+- [Temenos Core](https://www.temenos.com/products/core-banking/) — official product scope, modular capabilities and SaaS positioning.
+- [Infosys Finacle Core Banking](https://www.finacle.com/solution/core-banking-solution/) — official product overview and core-modernization positioning.
+- [Oracle FLEXCUBE](https://www.oracle.com/financial-services/banking/flexcube/) — official universal-banking product overview.
+- [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs) — official banking and financial-services platform portfolio.
+
 ## Editorial and implementation caveats
 
 - A vendor feature claim is not independent proof of performance, resilience or regulatory suitability.
