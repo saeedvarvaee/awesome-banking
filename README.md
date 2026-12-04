@@ -5620,6 +5620,14 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 - [Principles for Responsible Banking](https://www.unepfi.org/banking/bankingprinciples/)
 - [Global Reporting Initiative](https://www.globalreporting.org/)
 
+### Banking, climate-risk and commercial blueprint
+
+The [complete Sustainable and Green Finance field guide](docs/SUSTAINABLE_AND_GREEN_FINANCE.md) covers climate and nature risk, portfolio stress testing, financed-emissions accounting, green and sustainability-linked instruments, transition finance, carbon markets, bank business models, regulatory frameworks, global bank programmes, research, books, free courses and practical implementation.
+
+**Key learning and research sources:** [NGFS climate scenarios](https://www.ngfs.net/ngfs-scenarios-portal/) · [PCAF financed-emissions standard](https://carbonaccountingfinancials.com/en/standard) · [IFRS S1/S2](https://www.ifrs.org/sustainability/knowledge-hub/introduction-to-issb-and-ifrs-sustainability-disclosure-standards/) · [ICMA Principles](https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/) · [EU Taxonomy](https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en) · [TNFD](https://tnfd.global/recommendations/) · [UNEP FI](https://www.unepfi.org/).
+
+**Open-source research:** [OS-Climate physrisk](https://github.com/os-climate/physrisk) · [CLIMADA](https://github.com/CLIMADA-project/climada_python) · [SBTi Finance Tool](https://github.com/ScienceBasedTargets/SBTi-finance-tool) · [Equinox](https://github.com/open-risk/equinox) · [PyPSA](https://github.com/PyPSA/PyPSA) · [pyam](https://github.com/iamconsortium/pyam).
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
