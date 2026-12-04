@@ -1758,7 +1758,7 @@ Prefer original institutions, dated content and the version of the rule in force
 
 A bank-wide risk discipline connecting strategy, governance, risk appetite, exposure measurement, controls, capital, liquidity, resilience and recovery. The categories below are interconnected: a cyber incident can become an operational loss, trigger liquidity outflows, impair confidence and create capital pressure.
 
-[Open the complete Banking Risk Management field guide](docs/BANKING_RISK_MANAGEMENT.md) · [View the interactive website guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
+[Open the complete Banking Risk Management field guide](BANKING_RISK_MANAGEMENT.md) · [View the interactive website guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
 
 ### 01. Enterprise Risk Management and Governance
 - Enterprise Risk Management (ERM), risk taxonomy and enterprise risk inventory
@@ -2104,7 +2104,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 
 A practical reference to the bank treasury function, balance-sheet strategy, asset-liability management, funding, liquidity, market operations, collateral, interest-rate risk and the infrastructure used to manage a bank's financial position. Treasury is treated as a first-line business and execution function, while independent risk oversight, finance control and asset-liability governance retain distinct responsibilities.
 
-[Open the interactive Treasury, ALM and Liquidity field guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Read the standalone handbook](docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
+[Open the interactive Treasury, ALM and Liquidity field guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Read the standalone handbook](TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
 
 ### 01. Treasury operating model and governance
 
