@@ -5,7 +5,7 @@ const categories = [["01","banking-fundamentals","Banking Fundamentals"],["02","
 const startMarker = '<!-- OPEN_SOURCE_PROJECTS:START -->';
 const endMarker = '<!-- OPEN_SOURCE_PROJECTS:END -->';
 const failures = [];
-if (projects.length !== 100) failures.push('Expected exactly 100 curated entries; found ' + projects.length + '.');
+if (projects.length !== 105) failures.push('Expected exactly 105 curated entries; found ' + projects.length + '.');
 const ids = projects.map((project) => project.id);
 if (new Set(ids).size !== ids.length) failures.push('Project IDs must be unique.');
 const numbers = projects.map((project) => project.number).sort((a, b) => a - b);
@@ -62,8 +62,8 @@ if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 if (process.argv.includes('--check')) {
   const original = await readFile(readmePath, 'utf8');
   if (original !== readme) { console.error('README open-source project sections are out of sync. Run npm run sync:projects.'); process.exit(1); }
-  console.log('Open-source project registry validated: 100 entries mapped to matching README categories.');
+  console.log('Open-source project registry validated: 105 entries mapped to matching README categories.');
 } else {
   await writeFile(readmePath, readme);
-  console.log('README updated from the canonical 100-entry project registry.');
+  console.log('README updated from the canonical 105-entry project registry.');
 }
