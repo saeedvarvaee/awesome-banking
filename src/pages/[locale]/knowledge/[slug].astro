@@ -413,6 +413,63 @@ const accessLabels = {
             <div class="domain-card-grid">{guide.unitEconomics.map((item) => <article><h4>{item.metric}</h4><p class="metric-formula">{item.formula}</p><small>{item.interpretation}</small></article>)}</div>
           </section>
         ) : null}
+        {guide.marketSegments?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">01 / MARKET ARCHITECTURE</p>
+            <h3>Market segments, participants and risk mechanics</h3>
+            <p class="domain-intro">Each market has distinct instruments, trading conventions, participant incentives and risk channels. The same label can conceal very different legal claims and liquidity profiles.</p>
+            <div class="domain-card-grid">{guide.marketSegments.map((item) => <article><h4>{item.market}</h4><p><strong>Scope and instruments</strong> · {item.scope}</p><p><strong>Participants</strong> · {item.participants}</p><p><strong>Pricing conventions</strong> · {item.pricing}</p><small><strong>Principal risks</strong> · {item.risk}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.instrumentFamilies?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">02 / INSTRUMENT MECHANICS</p>
+            <h3>How financial instruments work and are valued</h3>
+            <div class="domain-card-grid">{guide.instrumentFamilies.map((item) => <article><h4>{item.family}</h4><p><strong>Contract mechanics</strong> · {item.mechanics}</p><p><strong>Valuation lens</strong> · {item.valuation}</p><small><strong>Risk factors</strong> · {item.risks}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.issuanceLifecycle?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">03 / PRIMARY MARKETS</p>
+            <h3>Capital raising: from mandate to post-issuance obligations</h3>
+            <div class="domain-card-grid">{guide.issuanceLifecycle.map((item) => <article><h4>{item.stage}</h4><p>{item.work}</p><small><strong>Evidence and documents</strong> · {item.evidence}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradingLifecycle?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">04 / SECONDARY MARKETS</p>
+            <h3>Trade lifecycle, execution and control points</h3>
+            <div class="domain-card-grid">{guide.tradingLifecycle.map((item) => <article><h4>{item.stage}</h4><p><strong>What happens</strong> · {item.mechanics}</p><small><strong>Controls and records</strong> · {item.controls}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.marketInfrastructure?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">05 / MARKET INFRASTRUCTURE</p>
+            <h3>Institutions that make trading and settlement possible</h3>
+            <div class="domain-card-grid">{guide.marketInfrastructure.map((item) => <article><h4>{item.component}</h4><p><strong>Role</strong> · {item.role}</p><p><strong>Risk channels</strong> · {item.risks}</p><small><strong>Standards and oversight</strong> · {item.standards}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.analyticsFramework?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">06 / ANALYTICAL METHODS</p>
+            <h3>Valuation, portfolio, execution and risk analytics</h3>
+            <div class="domain-card-grid">{guide.analyticsFramework.map((item) => <article><h4>{item.discipline}</h4><p><strong>Methods</strong> · {item.methods}</p><p><strong>Interpretation</strong> · {item.interpretation}</p><small><strong>Limitations</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.investmentVehicles?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">07 / INVESTMENT VEHICLES</p>
+            <h3>How investment products are structured</h3>
+            <div class="domain-card-grid">{guide.investmentVehicles.map((item) => <article><h4>{item.vehicle}</h4><p><strong>Structure</strong> · {item.structure}</p><p><strong>Economic exposure</strong> · {item.exposure}</p><small><strong>Investor risks</strong> · {item.risks}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.marketDataSources?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">08 / MARKET DATA AND RESEARCH</p>
+            <h3>Data sources, research use and limitations</h3>
+            <div class="domain-card-grid">{guide.marketDataSources.map((item) => <article><h4>{item.source}</h4><p><strong>Coverage</strong> · {item.coverage}</p><p><strong>Research use</strong> · {item.use}</p><small><strong>Limitations</strong> · {item.limitations}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.learningSequence?.length ? (
           <section class="learning-sequence" aria-labelledby="learning-sequence-title">
             <p class="section-kicker">04 / STUDY PLAN</p>
