@@ -189,22 +189,22 @@ Understand the fundamental principles, structures, functions, and economics of b
 
 ### Core Topics
 
-- Introduction to Banking
-- Banking Systems and Financial Intermediation
-- Money Creation and Credit Creation
-- Bank Balance Sheets
-- Assets, Liabilities and Equity
-- Deposits and Deposit Products
-- Lending and Credit Facilities
-- Interest Rates and Net Interest Margin
-- Bank Capital and Capital Structure
-- Banking Business Models
-- Financial Intermediation
-- Financial Stability
-- Banking Competition
-- Banking Governance
-- Banking Operations
-- Banking Performance Measurement
+- The role and economic functions of banks
+- Banking systems and institutional structure
+- Financial intermediation and bank-based versus market-based finance
+- Money and credit creation
+- Bank balance sheets, income statements and cash-flow disclosures
+- Assets, liabilities and shareholders’ equity
+- Customer deposits and wholesale funding
+- Lending products and credit facilities
+- Interest rates, net interest income and net interest margin
+- Bank capital, leverage and loss-absorption capacity
+- Bank business models and revenue composition
+- Bank governance, ownership and accountability
+- Bank operations and service delivery
+- Banking competition, concentration and efficiency
+- Financial stability and systemic interconnectedness
+- Bank performance measurement and peer comparison
 
 ### Essential Resources
 
