@@ -10,6 +10,7 @@ on:
       - 'scripts/check-repository-health.mjs'
       - 'scripts/create-link-health-issue.mjs'
       - 'src/data/knowledge.ts'
+      - 'src/data/open-source-projects.json'
   schedule:
     - cron: '17 6 * * 1'
   workflow_dispatch:
@@ -47,6 +48,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/check-repository-health.mjs
+
+      - name: Verify upstream open-source project maintenance
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run verify:projects
 
       - name: Upload maintenance health reports
         if: always()
