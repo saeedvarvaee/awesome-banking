@@ -181,6 +181,10 @@ src/
 - `src/data/category-locales.ts` contains localized category titles and descriptions.
 - `src/data/resource-locales.ts` contains localized resource summaries.
 - `src/data/category-guides.ts` contains the practical category guides. These guides are currently authored in English.
+- `docs/domains/01-35` contains the complete numbered domain reference documents. The website renders these source documents on their corresponding category routes: domains 01–27, 29–31 and 33 use an expandable Markdown reference; Careers (32), Glossaries (34) and Open Source (35) use dedicated structured renderers.
+- The Books route (28) uses `src/content/bookshelf.md` and `src/content/bookshelf-resources.md` for its catalogue and supplementary resources, and links to the Domain 28 reference document.
+- Domain reference prose is currently maintained in English. The seven locale routes localize the surrounding interface and category metadata while identifying English source content explicitly.
+- `scripts/check-domain-docs.mjs` validates the 35-document sequence, category and locale ordering, all seven README indexes, and local links across Markdown files. `scripts/check-site.mjs` verifies that each locale/domain route includes its corresponding source reference and valid page metadata.
 - `scripts/check-data.mjs` validates registry structure and cross-file coverage. `npm run check` separately runs Astro and TypeScript diagnostics.
 
 Do not edit generated files in `dist/`. Changes to canonical data belong in the source files above and must pass the repository validation workflow.
