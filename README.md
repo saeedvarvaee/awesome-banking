@@ -18,7 +18,7 @@
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **93 unique repositories**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
@@ -132,6 +132,7 @@ The repository includes implementation standards, editorial policy and research 
 - [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
 - [Open-source banking and financial infrastructure](docs/OPEN_SOURCE_BANKING_STACK.md)
 - [Treasury, ALM and liquidity management handbook](docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
+- [Financial markets and capital markets handbook](docs/FINANCIAL_MARKETS_CAPITAL_MARKETS.md)
 - [100-entry open-source project catalogue and editorial status](docs/OPEN_SOURCE_PROJECT_CATALOG.md)
 - [Accessibility requirements](docs/ACCESSIBILITY.md)
 - [Deployment and release operations](docs/DEPLOYMENT.md)
