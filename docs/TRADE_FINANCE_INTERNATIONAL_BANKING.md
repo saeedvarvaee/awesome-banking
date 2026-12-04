@@ -645,7 +645,7 @@ No repository listed here is certified by ICC, SWIFT, a bank regulator or a cust
 
 ### Free and open learning
 
-- [ITC SME Trade Academy](https://learning.intracen.org/) — free online courses on export development, market access, trade finance, logistics and trade facilitation.
+- [ITC SME Trade Academy](https://learning.intracen.org/) — many free online courses on export development, market access, trade finance, logistics and trade facilitation.
 - **Export Finance and Payments — ITC SME Trade Academy:** look for this course in the official [ITC SME Trade Academy catalogue](https://learning.intracen.org/). Its published course outline covers documentary credits, collections, FX risk, export-credit insurance and demand guarantees; confirm current enrolment, duration and fee on the live course page.
 - **Introduction to the WTO Trade Facilitation Agreement — ITC SME Trade Academy:** search the official [ITC course catalogue](https://learning.intracen.org/) for the current course page, enrolment and fee details.
 - [WTO e-Learning](https://www.wto.org/english/tratop_e/devel_e/teccop_e/elearning_e.htm) — official learning on WTO agreements and trade policy.
