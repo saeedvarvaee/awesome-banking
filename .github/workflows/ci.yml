@@ -49,6 +49,9 @@ jobs:
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
+      - name: Validate 100-project catalog and README category synchronization
+        run: npm run check:projects
+
       - name: Validate maintenance scripts
         run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs
 
