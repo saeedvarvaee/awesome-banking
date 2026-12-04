@@ -51,12 +51,12 @@ const originalGuides = { ...guides };
 
 for (const category of categories) {
   const guideKey = Number(category[0]) <= 27 ? 'core' : 'additional';
-  let guide = guides[guideKey];
+  const guide = guides[guideKey];
   const heading = '## ' + category[0] + '. ' + category[2];
   const start = guide.indexOf(heading);
   if (start < 0) { failures.push('Missing guide category heading: ' + heading); continue; }
   const next = categories.find((candidate) =>
-    Number(candidate[0]) <= 27 === (guideKey === 'core') &&
+    (Number(candidate[0]) <= 27) === (guideKey === 'core') &&
     guide.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start
   );
   const end = next ? guide.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : guide.length;
@@ -65,14 +65,14 @@ for (const category of categories) {
   const block = renderSection(category);
   section = section.replace(new RegExp('\\n?' + startMarker + '[\\s\\S]*?' + endMarker + '\\n?', 'g'), '');
   if (block) {
-    const separator = section.lastIndexOf('\\n---');
+    const separator = section.lastIndexOf('\n---');
     const insertion = separator >= 0 ? separator : section.length;
-    section = section.slice(0, insertion).replace(/\\s*$/, '\\n\\n') + block + section.slice(insertion);
+    section = section.slice(0, insertion).replace(/\s*$/, '\n\n') + block + section.slice(insertion);
   }
   guides[guideKey] = guide.slice(0, start) + section + guide.slice(end);
 }
 
-if (failures.length) { console.error(failures.join('\\n')); process.exit(1); }
+if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 if (process.argv.includes('--check')) {
   const changed = Object.keys(guides).filter((key) => originalGuides[key] !== guides[key]);
   if (changed.length) {
