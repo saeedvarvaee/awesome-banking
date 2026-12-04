@@ -25,6 +25,18 @@ const groups = [
     { name: 'Banking data and research guide', detail: 'Official data portals, research series, metadata and cross-country comparability cautions.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATA_AND_RESEARCH_SOURCES.md' },
     { name: 'Open-source banking stack', detail: 'A role-based map of core banking, ledgers, payment orchestration, interoperability and financial data tools.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/OPEN_SOURCE_BANKING_STACK.md' },
   ]},
+  { title: 'Academic research and discovery', items: [
+    { name: 'Banking Research and Publications handbook', detail: 'The complete Awesome Banking directory: journals, central-bank research, think tanks, academic databases, Iranian research sources, books, scholars and research methods.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_RESEARCH_PUBLICATIONS.md' },
+    { name: 'BIS Central Bank Research Hub', detail: 'Central-bank working-paper series indexed across monetary authorities.', url: 'https://www.bis.org/cbhub/index.htm' },
+    { name: 'RePEc / IDEAS', detail: 'Economics and finance working papers, articles, books, authors and institutions.', url: 'https://ideas.repec.org/' },
+    { name: 'OpenAlex', detail: 'Open scholarly metadata for works, authors, institutions and research topics.', url: 'https://openalex.org/' },
+    { name: 'NBER Working Papers', detail: 'Economics and finance working papers with research areas and author information.', url: 'https://www.nber.org/papers' },
+    { name: 'SSRN', detail: 'Working papers and preprints across finance, economics, law and management. Not all records are peer-reviewed.', url: 'https://www.ssrn.com/' },
+    { name: 'DOAJ', detail: 'Directory of open-access journals and article discovery.', url: 'https://doaj.org/' },
+    { name: 'Unpaywall', detail: 'Find legal open-access versions of journal articles by DOI.', url: 'https://unpaywall.org/' },
+    { name: 'Zotero', detail: 'Reference management, annotations, bibliographies and research libraries.', url: 'https://www.zotero.org/' },
+    { name: 'Monetary and Banking Research Institute', detail: 'Iran-focused monetary and banking research associated with the Central Bank of Iran.', url: 'https://www.mbri.ac.ir/' },
+  ]},
   { title: copy.data, items: [
     { name: 'BIS Data Portal', detail: 'International banking statistics, global liquidity, credit and debt securities.', url: 'https://data.bis.org/' },
     { name: 'IMF Data Explorer', detail: 'Financial Soundness Indicators, Financial Access Survey and macro-financial datasets.', url: 'https://data.imf.org/en/Data-Explorer' },
@@ -71,6 +83,26 @@ const groups = [
           </div>
         </div>
       ))}
+      <div class="resource-group">
+        <h2>Selected banking research leaders</h2>
+        <div class="resource-list">
+          <article class="resource-card">
+            <img src="https://cepr.org/sites/default/files/styles/og_image/public/profile-photos/50586-borio_claudio_photo_for_external_events_f5b8b43cfb88995ef413a6ce01ee092b.jpg?itok=__WDBVky" alt="Claudio Borio portrait" loading="lazy" width="112" height="112" style="width:112px;height:112px;object-fit:cover;border-radius:50%;" />
+            <h3>Claudio Borio</h3><p>Financial cycles, monetary policy and macroprudential policy.</p>
+            <a class="text-link" href="https://www.bis.org/author/claudio-borio.htm" target="_blank" rel="noopener noreferrer">Institutional research profile ↗</a>
+          </article>
+          <article class="resource-card">
+            <img src="https://www.bis.org/img/videos/sp230625b.jpg" alt="Hyun Song Shin portrait" loading="lazy" width="112" height="112" style="width:112px;height:112px;object-fit:cover;border-radius:50%;" />
+            <h3>Hyun Song Shin</h3><p>Global liquidity, international banking and financial markets.</p>
+            <a class="text-link" href="https://www.bis.org/author/hyun_song_shin.htm" target="_blank" rel="noopener noreferrer">Institutional research profile ↗</a>
+          </article>
+          <article class="resource-card">
+            <img src="https://tiac.um.edu.my/img/files/6%20Beck.png" alt="Thorsten Beck portrait" loading="lazy" width="112" height="112" style="width:112px;height:112px;object-fit:cover;border-radius:50%;" />
+            <h3>Thorsten Beck</h3><p>Banking, financial development, inclusion and regulation.</p>
+            <a class="text-link" href="https://www.thorstenbeck.com/" target="_blank" rel="noopener noreferrer">Research profile ↗</a>
+          </article>
+        </div>
+      </div>
       <p class="knowledge-empty">{copy.note}</p>
     </section>
   </main>
