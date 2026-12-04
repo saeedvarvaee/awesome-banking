@@ -5,11 +5,11 @@ const categories = [["01","banking-fundamentals","Banking Fundamentals"],["02","
 const startMarker = '<!-- OPEN_SOURCE_PROJECTS:START -->';
 const endMarker = '<!-- OPEN_SOURCE_PROJECTS:END -->';
 const failures = [];
-if (projects.length !== 110) failures.push('Expected exactly 110 curated entries; found ' + projects.length + '.');
+if (projects.length !== 114) failures.push('Expected exactly 114 curated entries; found ' + projects.length + '.');
 const ids = projects.map((project) => project.id);
 if (new Set(ids).size !== ids.length) failures.push('Project IDs must be unique.');
 const numbers = projects.map((project) => project.number).sort((a, b) => a - b);
-if (numbers.some((number, index) => number !== index + 1)) failures.push('Project numbers must cover 1 through 110 exactly once.');
+if (numbers.some((number, index) => number !== index + 1)) failures.push('Project numbers must cover 1 through 114 exactly once.');
 const categoryIds = new Set(categories.map((category) => category[1]));
 for (const project of projects) {
   if (!project.name || !project.summary || !project.useCase || !project.summaryFa || !project.useCaseFa || !project.url) failures.push('Incomplete bilingual project record: ' + project.id);
@@ -62,8 +62,8 @@ if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 if (process.argv.includes('--check')) {
   const original = await readFile(readmePath, 'utf8');
   if (original !== readme) { console.error('README open-source project sections are out of sync. Run npm run sync:projects.'); process.exit(1); }
-  console.log('Open-source project registry validated: 110 entries mapped to matching README categories.');
+  console.log('Open-source project registry validated: 114 entries mapped to matching README categories.');
 } else {
   await writeFile(readmePath, readme);
-  console.log('README updated from the canonical 110-entry project registry.');
+  console.log('README updated from the canonical 114-entry project registry.');
 }
