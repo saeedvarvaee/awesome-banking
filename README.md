@@ -1634,6 +1634,10 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 - [#038 · Mojaloop](#project-038)
 - [#075 · Actual Budget](#project-075)
 - [#076 · Firefly III](#project-076)
+- [#102 · Mifos X Web App](#project-102)
+- [#103 · Mifos Mobile Banking App](#project-103)
+- [#104 · Open Bank Project API](#project-104)
+- [#105 · Mifos Community App (Deprecated)](#project-105)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -1841,6 +1845,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 - [#036 · Adorsys Ledgers](#project-036)
 - [#037 · Ballerine](#project-037)
+- [#104 · Open Bank Project API](#project-104)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -2003,6 +2008,9 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 ### Related project cross-references
 
 - [#090 · Apache Camel](#project-090)
+- [#101 · Apache Fineract](#project-101)
+- [#102 · Mifos X Web App](#project-102)
+- [#105 · Mifos Community App (Deprecated)](#project-105)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -3209,6 +3217,10 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [#038 · Mojaloop](#project-038)
 - [#039 · Apache Fineract](#project-039)
 - [#040 · Mifos X](#project-040)
+- [#101 · Apache Fineract](#project-101)
+- [#102 · Mifos X Web App](#project-102)
+- [#103 · Mifos Mobile Banking App](#project-103)
+- [#105 · Mifos Community App (Deprecated)](#project-105)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -3556,6 +3568,8 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 - [#093 · Apache Fineract (software-stack cross-reference)](#project-093)
 - [#099 · Open Banking GitHub Topic](#project-099)
 - [#100 · FinTech GitHub Topic](#project-100)
+- [#101 · Apache Fineract](#project-101)
+- [#104 · Open Bank Project API](#project-104)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
