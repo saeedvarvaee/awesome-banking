@@ -832,7 +832,7 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
-### Related open-source project cross-references
+### Related project cross-references
 
 - [#004 · Dexter](#project-004)
 - [#070 · FinanceToolkit](#project-070)
