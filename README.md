@@ -5174,6 +5174,21 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [OWASP ZAP](https://github.com/zaproxy/zaproxy), [Semgrep](https://github.com/semgrep/semgrep), [Trivy](https://github.com/aquasecurity/trivy) and [Gitleaks](https://github.com/gitleaks/gitleaks) — application and supply-chain security.
 - [garak](https://github.com/NVIDIA/garak), [promptfoo](https://github.com/promptfoo/promptfoo) and [PyRIT](https://github.com/Azure/PyRIT) — AI security evaluation.
 
+### Bank Programmes and Case Studies
+
+- [DBS Tech Future Town / R.I.S.E.](https://www.dbs.com/annualreports/2025/cio-statement.html) — a public three-year technology blueprint spanning resilience, security, governance, observability and recovery.
+- [OCBC Cybersecurity Programme](https://www.ocbc.com/group/sustainability/responsible-business/our-cybersecurity-programme) — a disclosed approach covering security reviews, monitoring, adversarial simulations and disaster-recovery tests.
+- [JPMorgan Chase Annual Reports](https://www.jpmorganchase.com/ir/annual-report) — disclosures on global cyber operations, incident response, technology governance and third-party risk.
+- [Italy financial-sector cyber risk assessment](https://www.elibrary.imf.org/view/journals/002/2026/240/article-A001-en.xml) — IMF analysis of DORA supervision, national coordination and CERTFin.
+
+### Threat Intelligence and Cybersecurity News
+
+- [ENISA Finance Threat Landscape](https://www.enisa.europa.eu/topics/cybersecurity-of-critical-sectors/finance)
+- [OCC Cybersecurity and Financial System Resilience Report](https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/files/pub-2026-cybersecurity-report.pdf)
+- [FS-ISAC Threat Intelligence](https://www.fsisac.com/what-we-do/intelligence)
+- [CISA Advisories and KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+- [The Record](https://therecord.media/) · [KrebsOnSecurity](https://krebsonsecurity.com/) · [BleepingComputer](https://www.bleepingcomputer.com/) · [Dark Reading](https://www.darkreading.com/)
+
 ### Complete Field Guide
 
 The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
