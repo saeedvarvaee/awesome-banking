@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 
 const DOC = 'docs/BOOKS_AND_READING_LISTS.md';
+const SITE_DOC = 'src/content/bookshelf.md';
 const README = 'README.md';
 const NON_BOOKS = new Set([
   'Basel Framework','IMF Global Financial Stability Report','Payments Systems in the U.S.',
@@ -152,6 +153,7 @@ updated=updated.replace(
   '![The House of Morgan](https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217)'
 );
 await fs.writeFile(DOC,updated+'\n');
+await fs.writeFile(SITE_DOC,updated+'\n');
 
 const unresolved=[...unique.entries()].filter(([k])=>!resolved.get(k)).map(([k,e])=>'| '+escapeCell(e.title)+' | '+escapeCell(authorFrom(e.authorAndNote))+' | [Bibliographic record]('+e.href+') |');
 const audit=[
