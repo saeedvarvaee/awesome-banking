@@ -49,7 +49,7 @@ jobs:
         run: npm run test:site
 
       - name: Upload social preview for GitHub repository settings
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: awesome-banking-social-preview-1200x630
           path: public/social-preview.png
