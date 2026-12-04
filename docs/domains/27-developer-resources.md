@@ -77,6 +77,4 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 
 ---
 
----
-
 [← Previous: Financial Data and Datasets](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/26-financial-datasets.md) · [Next: Books, Biographies and Financial History →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/28-books.md)
