@@ -899,7 +899,7 @@ const summaries: Record<string, ResourceSummary> = {
     es: "Kit de herramientas y hojas de trabajo sobre ahorro, flujo de caja, deuda, informes crediticios, productos financieros y protección al consumidor.",
     hi: "बचत, नकदी प्रवाह, ऋण, क्रेडिट रिपोर्ट, वित्तीय उत्पाद चयन और उपभोक्ता संरक्षण के लिए प्रशिक्षण टूलकिट।",
     fr: "Boîte à outils et fiches sur l’épargne, les flux de trésorerie, l’endettement, les rapports de crédit et la protection des consommateurs.",
-  },,
+  },
   'fca-cib-services': {
     fa: 'واژه‌نامه نهاد ناظر بریتانیا درباره خدمات بانکداری شرکتی، تأمین مالی، بازارهای اولیه و بانکداری سرمایه‌گذاری.',
     ar: 'مسرد الجهة الرقابية البريطانية لخدمات البنوك للشركات والتمويل والأسواق الأولية والخدمات المصرفية الاستثمارية.',
