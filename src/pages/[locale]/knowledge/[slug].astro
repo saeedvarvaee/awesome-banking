@@ -37,6 +37,7 @@ const projectStatusLabels: Record<string, string> = { listed: projectCopy.listed
 const projectStatusLabel = (status: string) => projectStatusLabels[status] ?? 'Reviewed listing';
 const guide = categoryGuides[category.id];
 const showMonetaryDirectory = category.id === 'central-banking';
+const monetaryRegions = ['Africa', 'Asia-Pacific', 'Europe', 'Middle East', 'Americas', 'Caribbean', 'Regional'] as const;
 const relatedCategoryIds = [...new Set(related.flatMap((resource) => resource.categories))]
   .filter((id) => id !== category.id)
   .map((id) => ({ id, score: related.filter((resource) => resource.categories.includes(id)).length }))
@@ -180,7 +181,7 @@ const accessLabels = {
             <p class="directory-intro">A curated directory of official institutional websites. It includes national central banks, regional central banks and selected monetary authorities. It is not an exhaustive legal register. The BIS membership list covers 63 members; additional jurisdictions and regional institutions are included here. Always confirm the current mandate and jurisdiction on the institution’s own website.</p>
             <div class="directory-source-links"><a href="https://www.bis.org/about/organisation/members" target="_blank" rel="noopener noreferrer">BIS member list ↗</a><a href="https://www.boj.or.jp/en/about/link/cb.htm" target="_blank" rel="noopener noreferrer">Bank of Japan directory ↗</a></div>
             <div class="directory-groups">
-              {(['Africa','Asia-Pacific','Europe','Middle East','Americas','Caribbean','Regional'] as const).map((region) => {
+              {monetaryRegions.map((region) => {
                 const entries = monetaryInstitutions.filter((item) => item.region === region);
                 return entries.length ? <section class="directory-region"><h4>{region} <span>{entries.length}</span></h4><div class="directory-grid">{entries.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction} · {item.type.replaceAll('-', ' ')}</small>{item.note ? <p>{item.note}</p> : null}</article>)}</div></section> : null;
               })}
