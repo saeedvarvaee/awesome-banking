@@ -10,7 +10,7 @@ This catalogue maps the 100 entries supplied for the project to the repository's
 
 Each entry has one primary domain. Where a project is relevant to additional domains, the website displays it in each relevant category and the README adds a cross-reference to the canonical full entry. This avoids repeating the same long description and image throughout the root README.
 
-The current set contains 100 numbered entries and 94 distinct GitHub repositories. The count includes deliberate cross-references, two GitHub topic directories, and one unverified GreenLang discovery lead. A directory or discovery lead is not represented as a deployable software project.
+The current set contains 100 numbered entries and 93 distinct GitHub repositories. The count includes deliberate cross-references, two GitHub topic directories, and one unverified GreenLang discovery lead. A directory or discovery lead is not represented as a deployable software project.
 
 ## Website presentation
 
