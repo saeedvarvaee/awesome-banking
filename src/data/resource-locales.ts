@@ -2413,7 +2413,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Marco de compromisos de los miembros de AFI para fijar objetivos medibles de inclusión financiera e informar avances.",
     'hi': "AFI सदस्यों द्वारा मापनीय वित्तीय समावेशन लक्ष्य निर्धारित करने और प्रगति रिपोर्ट करने का नीतिगत ढाँचा।",
     'fr': "Cadre d’engagements des membres de l’AFI pour fixer des objectifs mesurables d’inclusion financière et rendre compte des progrès.",
-  }
+  },
   'cgap-inclusive-finance': {
     'fa': "پژوهش و راهنمای عملی درباره تأمین مالی فراگیر، مالی خرد، خدمات دیجیتال و پیامدهای مشتریان.",
     'ar': "أبحاث وإرشادات عملية حول التمويل الشامل والتمويل الأصغر والخدمات الرقمية ونتائج العملاء.",
@@ -2421,7 +2421,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Investigación y orientación práctica sobre finanzas inclusivas, microfinanzas, servicios digitales y resultados para clientes.",
     'hi': "समावेशी वित्त, माइक्रोफाइनेंस, डिजिटल सेवाओं और ग्राहक परिणामों पर शोध तथा व्यावहारिक मार्गदर्शन।",
     'fr': "Recherches et conseils pratiques sur la finance inclusive, la microfinance, les services numériques et les résultats pour les clients.",
-  }
+  },
   'gpfi-global-partnership': {
     'fa': "بستر همکاری گروه ۲۰ برای هماهنگی سیاست‌ها و تبادل تجربه در شمول مالی و خدمات دیجیتال.",
     'ar': "منصة مجموعة العشرين لتنسيق السياسات وتبادل الخبرات في الشمول المالي والخدمات الرقمية.",
@@ -2429,7 +2429,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Plataforma del G20 para coordinar políticas e intercambiar conocimientos sobre inclusión financiera y servicios digitales.",
     'hi': "वित्तीय समावेशन और डिजिटल वित्तीय सेवाओं पर नीतिगत समन्वय और ज्ञान-विनिमय का G20 मंच।",
     'fr': "Plateforme du G20 pour coordonner les politiques et échanger des connaissances sur l’inclusion financière et les services numériques.",
-  }
+  },
   'uncdf-digital-economy': {
     'fa': "برنامه‌ها و منابع توسعه اقتصاد دیجیتال فراگیر، پرداخت‌های دیجیتال و تأمین مالی محلی.",
     'ar': "برامج وموارد لتطوير الاقتصادات الرقمية الشاملة والمدفوعات الرقمية والتمويل المحلي.",
@@ -2437,7 +2437,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Programas y recursos para economías digitales inclusivas, pagos digitales y financiación local.",
     'hi': "समावेशी डिजिटल अर्थव्यवस्थाओं, डिजिटल भुगतान और स्थानीय विकास वित्त के कार्यक्रम तथा संसाधन।",
     'fr': "Programmes et ressources pour les économies numériques inclusives, les paiements numériques et le financement local.",
-  }
+  },
   'better-than-cash-alliance': {
     'fa': "پژوهش و راهنمای اجرای مسئولانه پرداخت‌های دیجیتال در دولت‌ها و کسب‌وکارها.",
     'ar': "أبحاث وإرشادات للتنفيذ المسؤول للمدفوعات الرقمية لدى الحكومات والشركات.",
@@ -2445,7 +2445,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Investigación y orientación para digitalizar pagos de forma responsable en gobiernos y empresas.",
     'hi': "सरकारों और व्यवसायों में जिम्मेदारी से डिजिटल भुगतान लागू करने हेतु शोध और मार्गदर्शन।",
     'fr': "Recherches et conseils pour la numérisation responsable des paiements dans les gouvernements et les entreprises.",
-  }
+  },
   'gsma-state-mobile-internet-connectivity': {
     'fa': "داده‌ها و تحلیل‌های صنعت پول همراه، شبکه نمایندگی و تعامل‌پذیری خدمات مالی موبایلی.",
     'ar': "بيانات وتحليلات صناعة الأموال عبر الهاتف وشبكات الوكلاء وقابلية التشغيل البيني للخدمات المالية المحمولة.",
@@ -2453,7 +2453,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Datos y análisis del sector del dinero móvil, redes de agentes e interoperabilidad de servicios financieros móviles.",
     'hi': "मोबाइल मनी उद्योग, एजेंट नेटवर्क और मोबाइल वित्तीय सेवाओं की इंटरऑपरेबिलिटी पर आँकड़े और विश्लेषण।",
     'fr': "Données et analyses sur le mobile money, les réseaux d’agents et l’interopérabilité des services financiers mobiles.",
-  }
+  },
   'worldbank-enterprise-surveys': {
     'fa': "داده‌های بنگاه‌ها درباره دسترسی به اعتبار، محدودیت‌های مالی و محیط کسب‌وکار.",
     'ar': "بيانات الشركات حول الوصول إلى الائتمان والقيود التمويلية وبيئة الأعمال.",
@@ -2461,7 +2461,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Datos empresariales sobre acceso al crédito, restricciones financieras y entorno empresarial.",
     'hi': "ऋण तक पहुँच, वित्तीय बाधाओं और कारोबारी माहौल पर उद्यम सर्वेक्षण डेटा।",
     'fr': "Données d’enquêtes auprès des entreprises sur l’accès au crédit, les contraintes de financement et l’environnement des affaires.",
-  }
+  },
   'worldbank-remittance-prices': {
     'fa': "پایش هزینه ارسال حواله در مسیرهای بین‌المللی و مقایسه ارائه‌دهندگان خدمات.",
     'ar': "رصد تكلفة إرسال التحويلات عبر الممرات الدولية ومقارنة مقدمي الخدمات.",
@@ -2469,7 +2469,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Seguimiento del coste de las remesas en corredores internacionales y comparación de proveedores.",
     'hi': "अंतरराष्ट्रीय गलियारों में प्रेषण लागत की निगरानी और सेवा प्रदाताओं की तुलना।",
     'fr': "Suivi du coût des transferts de fonds sur les corridors internationaux et comparaison des prestataires.",
-  }
+  },
   'sme-finance-forum': {
     'fa': "شبکه و پایگاه دانشی جهانی برای توسعه تأمین مالی بنگاه‌های کوچک و متوسط.",
     'ar': "شبكة ومنصة معرفية عالمية لتوسيع تمويل الشركات الصغيرة والمتوسطة.",
@@ -2477,7 +2477,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Red y plataforma mundial de conocimiento para ampliar la financiación de las pymes.",
     'hi': "लघु और मध्यम उद्यमों के वित्तपोषण को बढ़ाने के लिए वैश्विक नेटवर्क और ज्ञान मंच।",
     'fr': "Réseau et plateforme mondiale de connaissances pour développer le financement des PME.",
-  }
+  },
   'convergence-blended-finance': {
     'fa': "داده‌ها، مطالعات موردی و تحلیل معاملات تأمین مالی ترکیبی و جذب سرمایه خصوصی.",
     'ar': "بيانات ودراسات حالة وتحليلات لصفقات التمويل المختلط وتعبئة رأس المال الخاص.",
@@ -2485,7 +2485,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Datos, estudios de caso y análisis de operaciones de financiación combinada y movilización de capital privado.",
     'hi': "ब्लेंडेड फाइनेंस लेनदेन और निजी पूँजी जुटाने पर डेटा, केस स्टडी और विश्लेषण।",
     'fr': "Données, études de cas et analyses sur les opérations de financement mixte et la mobilisation de capitaux privés.",
-  }
+  },
   'oecd-blended-finance': {
     'fa': "اصول و راهنمای سیاستی برای استفاده هدفمند از منابع توسعه‌ای جهت جذب سرمایه تجاری.",
     'ar': "مبادئ وإرشادات سياساتية لاستخدام التمويل الإنمائي لتعبئة التمويل التجاري الإضافي.",
@@ -2493,7 +2493,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Principios y orientación para utilizar financiación para el desarrollo y movilizar capital comercial adicional.",
     'hi': "अतिरिक्त वाणिज्यिक पूँजी जुटाने के लिए विकास वित्त के उपयोग पर नीतिगत सिद्धांत और मार्गदर्शन।",
     'fr': "Principes et orientations pour mobiliser des capitaux commerciaux supplémentaires grâce au financement du développement.",
-  }
+  },
   'giin-iris-plus': {
     'fa': "مجموعه شاخص‌های استاندارد برای سنجش و مدیریت آثار سرمایه‌گذاری اثرگذار.",
     'ar': "مجموعة مقاييس معيارية لقياس وإدارة أثر الاستثمارات ذات الأثر.",
@@ -2501,7 +2501,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Catálogo de métricas estandarizadas para medir y gestionar el impacto de las inversiones de impacto.",
     'hi': "इम्पैक्ट निवेश के प्रभाव को मापने और प्रबंधित करने के लिए मानकीकृत मेट्रिक्स।",
     'fr': "Catalogue d’indicateurs normalisés pour mesurer et gérer l’impact des investissements à impact.",
-  }
+  },
   'impact-frontiers': {
     'fa': "چارچوب‌ها و منابع عملی برای تحلیل، سنجش و مدیریت اثر اجتماعی و توسعه‌ای.",
     'ar': "أطر وموارد عملية لتحليل وقياس وإدارة الأثر الاجتماعي والإنمائي.",
@@ -2509,7 +2509,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Marcos y recursos prácticos para analizar, medir y gestionar el impacto social y de desarrollo.",
     'hi': "सामाजिक और विकास प्रभाव का विश्लेषण, मापन और प्रबंधन करने के ढाँचे और संसाधन।",
     'fr': "Cadres et ressources pratiques pour analyser, mesurer et gérer l’impact social et de développement.",
-  }
+  },
   'cerise-sptf-standards': {
     'fa': "استانداردهای مدیریت عملکرد اجتماعی و زیست‌محیطی و حفاظت از مشتری در مالی فراگیر.",
     'ar': "معايير إدارة الأداء الاجتماعي والبيئي وحماية العملاء في التمويل الشامل.",
@@ -2517,7 +2517,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Estándares de gestión del desempeño social y ambiental y protección al cliente en finanzas inclusivas.",
     'hi': "समावेशी वित्त में सामाजिक और पर्यावरणीय प्रदर्शन प्रबंधन तथा ग्राहक संरक्षण के मानक।",
     'fr': "Normes de gestion de la performance sociale et environnementale et de protection des clients dans la finance inclusive.",
-  }
+  },
   'womens-world-banking': {
     'fa': "پژوهش و توسعه بازار برای گسترش دسترسی و استفاده مؤثر زنان از خدمات مالی.",
     'ar': "أبحاث وتطوير الأسواق لتوسيع وصول النساء إلى الخدمات المالية واستخدامها بفاعلية.",
@@ -2525,7 +2525,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Investigación y desarrollo de mercado para ampliar el acceso de las mujeres a los servicios financieros y su uso efectivo.",
     'hi': "महिलाओं की वित्तीय सेवाओं तक पहुँच और प्रभावी उपयोग बढ़ाने के लिए शोध और बाजार विकास।",
     'fr': "Recherche et développement de marché pour élargir l’accès des femmes aux services financiers et leur utilisation effective.",
-  }
+  },
   'worldbank-pafi': {
     'fa': "چارچوب سیاستی پیونددهنده حساب‌های تراکنشی و زیرساخت پرداخت با اهداف شمول مالی.",
     'ar': "إطار سياساتي يربط الحسابات والمعاملات وبنية المدفوعات بأهداف الشمول المالي.",
@@ -2533,7 +2533,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Marco de políticas que vincula las cuentas transaccionales y la infraestructura de pagos con los objetivos de inclusión financiera.",
     'hi': "लेन-देन खातों और भुगतान अवसंरचना को वित्तीय समावेशन लक्ष्यों से जोड़ने वाला नीतिगत ढाँचा।",
     'fr': "Cadre politique reliant les comptes de transaction et l’infrastructure de paiement aux objectifs d’inclusion financière.",
-  }
+  },
 
 };
 
