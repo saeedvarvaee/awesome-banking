@@ -1158,36 +1158,219 @@ This section is an educational and research directory. It does not issue fatwas 
  
 ## 06. Banking Accounting and Financial Analysis
 
-### Core Topics
+A bank-specific learning and research domain covering transaction-level bookkeeping, financial instruments, IFRS reporting, expected credit losses, financial statement analysis, asset quality, earnings quality, capital, liquidity, audit, valuation and data-driven benchmarking.
 
-- Bank Financial Statements
-- IFRS for Financial Institutions
-- Financial Reporting
-- International Accounting Standards
-- IFRS 9
-- Expected Credit Loss
-- Loan Loss Provisions
-- Impairment Accounting
-- Asset Quality
-- Non-Performing Loans
-- Net Interest Income
-- Net Interest Margin
-- Return on Assets
-- Return on Equity
-- Cost-to-Income Ratio
-- Capital Adequacy
-- Liquidity Ratios
-- Bank Valuation
-- Financial Statement Analysis
-- Earnings Quality
+### 01. Accounting Foundations and Banking Bookkeeping
+- Accounting equation, debit and credit logic, double-entry bookkeeping
+- Journal entries, general ledger, sub-ledgers, trial balance and closing entries
+- Bank chart of accounts and mapping to financial-statement line items
+- Accrual accounting, effective interest rate, amortisation and deferrals
+- Suspense accounts, nostro and vostro reconciliation, settlement accounts
+- Deposits, withdrawals, transfers, loan disbursement, repayment, interest and fees
+- Securities transactions, foreign-currency accounting and realised/unrealised FX
+- Inter-branch accounting, consolidation adjustments and audit trails
 
-### Resources
+### 02. Bank Financial Statements and Disclosures
+- Statement of financial position, profit or loss and OCI, changes in equity and cash flows
+- Notes to accounts, accounting policies, estimates and management judgements
+- Segment, related-party, concentration and geographic disclosures
+- Financial guarantees, undrawn commitments, derivatives and off-balance-sheet exposures
+- Consolidated versus solo accounts, subsidiaries, associates and joint ventures
+- Annual and interim reports, audit opinions, key audit matters and restatements
+- Trace a loan, deposit or security through all statements and disclosures
 
-- [IFRS Foundation](https://www.ifrs.org/)
-- [International Accounting Standards Board](https://www.ifrs.org/groups/international-accounting-standards-board/)
-- [Financial Accounting Standards Board](https://www.fasb.org/)
-- [CFA Institute](https://www.cfainstitute.org/)
-- [IAS Plus](https://www.iasplus.com/)
+### 03. IFRS, IAS and US GAAP
+- IFRS 9: classification, measurement, impairment and hedge accounting
+- IFRS 7: financial-instrument risk disclosures
+- IFRS 13: fair-value measurement and valuation hierarchy
+- IAS 1: presentation of financial statements
+- IAS 7: cash-flow statements
+- IAS 12: current and deferred taxes
+- IAS 19: employee benefits
+- IAS 21: foreign-exchange effects
+- IAS 32: financial-instrument presentation and liability/equity classification
+- IAS 36 and IAS 37: impairment, provisions and contingencies
+- IFRS 10 and IFRS 12: consolidation and interests in other entities
+- IFRS 16: leases; IFRS 18: presentation developments and effective dates
+- US GAAP CECL under ASC 326 and relevant FASB guidance
+- Local GAAP, regulatory accounting instructions and adoption differences
+
+### 04. Financial Instruments and Product Accounting
+- Loans and advances at amortised cost
+- Debt securities at amortised cost, FVOCI and FVTPL
+- Customer deposits and other financial liabilities
+- Effective interest rate, transaction costs, premiums, discounts and origination fees
+- Loan modifications, restructurings, derecognition and refinancing
+- Purchased or originated credit-impaired assets
+- Derivatives, embedded features and hedge accounting
+- Repo, reverse repo, securities lending, collateral and securitisation
+- Financial guarantees, loan commitments and contingent exposures
+- Fair-value hierarchy, valuation adjustments and model uncertainty
+
+### 05. IFRS 9, Impairment and Expected Credit Loss
+- Three-stage impairment model and 12-month versus lifetime ECL
+- Business-model assessment and contractual cash-flow characteristics
+- Significant increase in credit risk (SICR), default and credit-impaired assets
+- Probability of default (PD), loss given default (LGD) and exposure at default (EAD)
+- Discounting, expected cash shortfalls, prepayments and contractual life
+- Historical data, current conditions and forward-looking macroeconomic information
+- Multiple scenarios, probability weights, management overlays and expert judgement
+- Collective versus individual assessment, collateral, guarantees and recovery costs
+- Stage migration, vintage analysis, back-testing and independent model validation
+- ECL on loan commitments and guarantees; comparison with US CECL
+- Accounting ECL versus regulatory expected loss and capital
+
+### 06. Bank Profitability and Earnings Quality
+- Interest income, interest expense, net interest income (NII) and NIM
+- Deposit beta, funding cost, repricing and asset-liability mix
+- Fee and commission income, payments and transaction banking
+- Trading income, securities gains, FX and derivative results
+- Operating expenses, staff, technology, branch and outsourcing costs
+- Pre-provision operating profit (PPOP), impairment and cost of risk
+- Recurring versus non-recurring income, accruals and non-cash gains
+- Earnings management, sustainable earnings and dividend capacity
+
+### 07. Balance-Sheet and Asset-Quality Analysis
+- Asset composition, liability structure and funding concentration
+- Gross loans, net loans, allowances and loan growth
+- NPLs, past-due exposures, forbearance and restructurings
+- NPL formation, cure rates, write-offs, recoveries and collateral
+- Stage 2 and Stage 3 exposures and migration trends
+- Coverage, sector/geographic concentration and connected lending
+- Securities portfolios, duration, credit spreads and unrealised losses
+- Asset encumbrance, repossessed collateral and contingent liabilities
+
+### 08. Capital, Liquidity and Regulatory Reconciliation
+- Accounting equity, tangible equity and regulatory capital
+- CET1, Tier 1, total capital, deductions and prudential filters
+- Risk-weighted assets, RWA density and leverage ratio
+- Basel buffers, Pillar 3 disclosures and capital planning
+- Loan-to-deposit ratio and its analytical limitations
+- LCR, NSFR, high-quality liquid assets and maturity ladders
+- Encumbered assets, collateral, central-bank facilities and stress tests
+- Accounting cash flows versus prudential liquidity reporting
+
+### 09. Ratios and Performance Measurement
+- NIM = net interest income / average interest-earning assets
+- ROAA = profit after tax / average total assets
+- ROAE = profit attributable to ordinary shareholders / average ordinary equity
+- Cost-to-income = operating expenses / operating income
+- Cost of risk = impairment charge / average gross loans
+- NPL ratio = gross NPLs / gross customer loans
+- Allowance coverage = loan ECL allowance / gross NPLs
+- Loan-to-deposit = gross customer loans / customer deposits
+- CET1 ratio = CET1 capital / risk-weighted assets
+- Price-to-tangible-book = market capitalisation / tangible common equity
+- DuPont-style ROE decomposition, common-size, vintage and peer analysis
+- Definition discipline: average vs closing, gross vs net, solo vs consolidated
+
+### 10. Bank Valuation and Financial Modelling
+- Why EV/EBITDA is generally unsuitable for conventional bank valuation
+- Dividend discount and excess-return / residual-income models
+- Price-to-book and price-to-tangible-book multiples
+- Sustainable ROE, cost of equity, growth and payout assumptions
+- Forecast NII, fees, expenses, impairment, capital and dividends
+- Asset-quality, interest-rate, deposit-beta and funding-cost sensitivities
+- Capital issuance, buybacks, regulatory constraints and scenario analysis
+
+### 11. Audit, Internal Control and Reporting Governance
+- Internal control over financial reporting and segregation of duties
+- Sub-ledger, general-ledger and regulatory-return reconciliation
+- Journal-entry controls, manual adjustments and management override
+- ECL model governance, independent validation and audit evidence
+- IT general controls, access management and change management
+- Data lineage, completeness, accuracy and report-production controls
+- External audit, internal audit, audit committee and key audit matters
+- Fraud indicators, misclassification, premature revenue and concealed losses
+- XBRL tagging, taxonomy mapping and digital reporting controls
+
+### 12. Tax, Consolidation and Specialist Reporting
+- Current tax, deferred tax and temporary differences
+- Tax effects of impairment, fair value and OCI
+- Deferred tax assets and recoverability constraints
+- Group consolidation, intercompany eliminations and non-controlling interests
+- Foreign subsidiaries, currency translation and segment reporting
+- Regulatory returns, prudential templates and Pillar 3
+- Local statutory reporting and jurisdiction-specific filing requirements
+
+### 13. Digital Accounting, Data and Automation
+- Core-banking general ledger and sub-ledger architecture
+- Automated journal generation, straight-through processing and reconciliation engines
+- Financial data warehouses and chart-of-accounts mapping
+- XBRL, taxonomy, tagging and machine-readable reporting
+- Excel: Power Query, PivotTables, scenario models and reconciliation
+- Power BI: semantic models, KPI dashboards and management reporting
+- SQL: joins, aggregations, data-quality tests and ledger queries
+- Python and pandas: cleaning, time series and reproducible analysis
+- RPA and AI-assisted extraction, anomaly detection and close processes
+- Model risk, explainability, privacy, auditability and human review
+
+### 14. Tools, Data Platforms and Software
+**Accounting and ledger practice**
+- [ERPNext](https://github.com/frappe/erpnext) — open ERP for accounting, receivables, payables and asset workflows; not a bank core system.
+- [Odoo](https://github.com/odoo/odoo) — business accounting and invoicing workflows for corporate-client analysis.
+- [Beancount](https://github.com/beancount/beancount) — text-based double-entry bookkeeping practice.
+- [Fava](https://github.com/beancount/fava) — browser-based Beancount reporting.
+
+**Analysis and data**
+- [Microsoft Excel](https://support.microsoft.com/excel) — reconciliations, Power Query, pivot tables and financial models.
+- [Power BI](https://learn.microsoft.com/power-bi/) — KPI dashboards and management reporting.
+- [Python](https://www.python.org/) and [pandas](https://pandas.pydata.org/) — reproducible financial-data analysis.
+- [SQLBolt](https://sqlbolt.com/) — interactive SQL foundations.
+- [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) — Python financial-analysis functions; validate assumptions before applying to banks.
+- [XBRL International](https://www.xbrl.org/) — structured business-reporting standards and learning material.
+
+**Banking and regulatory datasets**
+- [FFIEC Call Reports](https://cdr.ffiec.gov/public/) — US bank regulatory filings.
+- [FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile) — US banking-sector performance.
+- [SEC EDGAR](https://www.sec.gov/edgar/search/) — listed-bank annual and quarterly filings.
+- [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — euro-area supervisory indicators.
+- [IMF Data](https://data.imf.org/) — financial soundness and macro-financial datasets.
+- [FRED](https://fred.stlouisfed.org/) — macroeconomic and financial time series.
+
+### 15. Books, Courses, Videos and Research
+**Books**
+- [Bank Management — Timothy W. Koch and S. Scott MacDonald](https://www.cengage.com/c/bank-management-8e-koch-macdonald/9781133494683) — bank statements, profitability, capital, liquidity and risk. Older edition; pair with current sources.
+- [The Principles of Banking — Moorad Choudhry](https://www.wiley.com/en-us/the-principles-of-banking-p-9781119755647) — practitioner reference connecting products, balance sheets and financial management.
+- [Financial Statement Analysis and Security Valuation — Stephen H. Penman](https://www.mheducation.com/) — advanced accounting-based analysis; not bank-specific.
+- [Financial Statement Analysis — K. R. Subramanyam](https://www.mheducation.com/) — accounting analysis, credit analysis, forecasting and valuation.
+
+**Courses and institutional learning**
+- [IMF Online Learning](https://www.imf.org/en/capacity-development/online-learning) — financial-sector and macro-financial courses.
+- [CFA Institute](https://www.cfainstitute.org/) — financial statement analysis and professional curriculum.
+- [IFRS Foundation](https://www.ifrs.org/) — standards, educational material and implementation resources.
+- [BIS / Basel Committee](https://www.bis.org/bcbs/) — supervisory guidance, capital and ECL material.
+- [Federal Reserve accounting and CECL resources](https://www.federalreserve.gov/supervisionreg/resources-for-supervised-institutions.htm) — US accounting and supervisory tools.
+
+**Videos and recorded material**
+- [CFA Institute YouTube](https://www.youtube.com/@CFAInstitute) — accounting analysis and valuation explainers.
+- [IFRS Foundation webinars](https://www.ifrs.org/news-and-events/events/) — standard-setting and implementation discussions.
+- [Federal Reserve YouTube](https://www.youtube.com/@federalreserve) — supervisory and financial-system explainers.
+- [Microsoft Learn](https://learn.microsoft.com/training/) — Excel, Power BI and data skills.
+
+### 16. Practical Projects and Case Studies
+- Build a bank chart of accounts and map it to the five financial statements.
+- Post journal entries for deposits, payments, loans, interest, fees, securities and write-offs.
+- Reconstruct a bank's financial statements from its annual report and notes.
+- Calculate three-year NIM, ROAA, ROAE, cost-to-income and cost of risk.
+- Build a simplified IFRS 9 ECL model using illustrative PD, LGD, EAD and scenario weights.
+- Analyse Stage 2 migration, NPL formation, coverage and recoveries.
+- Reconcile accounting equity to CET1 using Pillar 3 disclosures.
+- Compare three banks using consistent definitions and a documented peer-selection method.
+- Build an Excel or Power BI bank-performance dashboard with source lineage.
+- Write a bank financial-analysis report with trend, peer, risk and sensitivity sections.
+
+### Core Resources
+- [IFRS 9](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/)
+- [IFRS 7](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/)
+- [IAS 1](https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/)
+- [IAS 32](https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/)
+- [IFRS 13](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-13-fair-value-measurement/)
+- [Basel ECL Guidance](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/pap/20)
+- [IMF IFRS 9 Supervisory Technical Note](https://www.imf.org/-/media/files/publications/tnm/2026/english/tnmea2026004.pdf)
+- [CFA Institute — Financial Statement Analysis](https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/introduction-financial-statement-analysis)
+
+**Analytical discipline:** IFRS 9 and US CECL are not identical. Accounting capital is not regulatory capital. NPL, default, forbearance and coverage definitions differ. State jurisdiction, reporting framework, period, consolidation scope and metric definition. Resource availability and effective dates can change; confirm them with the original publisher. Educational material only, not accounting, audit, investment or regulatory advice.
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
