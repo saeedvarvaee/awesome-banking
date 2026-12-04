@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../../components/SiteHeader.astro';
+const locale = Astro.params.locale ?? 'en';
+const rtl = locale === 'fa' || locale === 'ar';
+const base = import.meta.env.BASE_URL;
+const title = locale === 'fa' ? 'راهنمای جامع مبارزه با پول‌شویی، احراز هویت و جرایم مالی' : 'AML, KYC and Financial Crime: Professional Field Guide';
+const description = locale === 'fa' ? 'چارچوب تخصصی بانکداری برای شناخت مشتری، مبارزه با پول‌شویی، تحریم‌ها، پایش تراکنش، تحقیقات مالی و فناوری‌های تطبیق.' : 'A structured banking reference for customer due diligence, sanctions, transaction monitoring, financial investigations, virtual assets and compliance technology.';
+---
+<BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={title + ' | Awesome Banking'} description={description}>
+  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : 'Language'} />
+  <main class="category-page" style="max-width:1120px;margin:0 auto;padding:3rem 1.5rem 6rem">
+    <p class="eyebrow">19 / FINANCIAL CRIME CONTROLS</p>
+    <h1 style="font-size:clamp(2rem,5vw,4rem);line-height:1.12;max-width:900px">{title}</h1>
+    <p style="font-size:1.15rem;line-height:1.8;max-width:850px">{description}</p>
+    <p><a href={base + locale + '/knowledge/aml-kyc/'}>← {locale === 'fa' ? 'بازگشت به حوزه AML و KYC' : 'Back to AML and KYC knowledge area'}</a></p>
+    <section style="margin-top:3rem">
+      <h2>{locale === 'fa' ? 'راهنمای کامل و منابع اجرایی' : 'Complete handbook and implementation resources'}</h2>
+      <p>{locale === 'fa' ? 'نسخه تفصیلی این حوزه در مخزن Awesome Banking نگهداری می‌شود و شامل استانداردهای بین‌المللی، قوانین منطقه‌ای، فرایندهای KYC و CDD، شناسایی مالک ذی‌نفع، PEP و تحریم‌ها، گونه‌شناسی پول‌شویی، پایش تراکنش، تحلیل شبکه، رمزارزها، پروژه‌های متن‌باز، نمونه‌های بانکی، کتاب‌ها، دوره‌ها و نقشه یادگیری ۱۲ هفته‌ای است.' : 'The full handbook covers international standards, jurisdictional laws, KYC and CDD workflows, beneficial ownership, PEP and sanctions controls, money-laundering typologies, transaction monitoring, network analytics, virtual assets, open-source projects, bank case studies, books, courses and a 12-week learning blueprint.'}</p>
+      <p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/AML_KYC_FINANCIAL_CRIME.md" target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مطالعه راهنمای کامل در GitHub' : 'Read the complete AML / KYC handbook on GitHub'} ↗</a></p>
+    </section>
+    <section style="margin-top:2.5rem">
+      <h2>{locale === 'fa' ? 'ساختار حوزه' : 'Field architecture'}</h2>
+      <ol style="line-height:2">
+        <li>AML / CFT / CPF governance and enterprise-wide risk assessment</li>
+        <li>KYC, customer identification, CDD, EDD and beneficial ownership</li>
+        <li>PEP, sanctions, adverse media and payment transparency</li>
+        <li>Cash-intensive sectors, shell entities, trade-based laundering, real estate and precious metals</li>
+        <li>Fraud, mule accounts, organised crime, tax crime and virtual assets</li>
+        <li>Transaction monitoring, alert triage, investigations and FIU reporting</li>
+        <li>Financial intelligence, asset tracing, confiscation and public-private partnerships</li>
+        <li>Regulatory frameworks, supervisory expectations and enforcement</li>
+        <li>Identity technology, biometrics, screening, graph analytics and blockchain analytics</li>
+        <li>Open-source software, bank programmes, research, books and professional education</li>
+      </ol>
+    </section>
+    <section style="margin-top:2.5rem">
+      <h2>{locale === 'fa' ? 'منابع مرجع برای شروع' : 'Primary sources to start with'}</h2>
+      <ul style="line-height:2">
+        <li><a href="https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html">FATF Recommendations</a></li>
+        <li><a href="https://www.fatf-gafi.org/en/publications/Methodsandtrends/Virtual-assets-red-flag-indicators.html">FATF Virtual Asset Red Flags</a></li>
+        <li><a href="https://wolfsberg-group.org/resources">Wolfsberg Group Guidance</a></li>
+        <li><a href="https://www.amla.europa.eu/">European Anti-Money Laundering Authority (AMLA)</a></li>
+        <li><a href="https://www.fincen.gov/">FinCEN</a> and <a href="https://ofac.treasury.gov/">OFAC</a></li>
+        <li><a href="https://www.unodc.org/">UNODC</a> and <a href="https://www.europol.europa.eu/">Europol</a></li>
+        <li><a href="https://www.opensanctions.org/">OpenSanctions</a> and <a href="https://github.com/opensanctions/yente">yente</a></li>
+      </ul>
+    </section>
+    <p style="margin-top:3rem;font-size:.9rem;opacity:.75">{locale === 'fa' ? 'این محتوا آموزشی است و جایگزین نظر حقوقی، دستورالعمل نهاد ناظر یا ارزیابی ریسک مؤسسه نیست. قوانین و فهرست‌های تحریمی باید در زمان استفاده از منبع رسمی بررسی شوند.' : 'Educational reference only. It is not legal advice or a substitute for supervisory instructions, institution-specific risk assessment or current official sanctions lists.'}</p>
+  </main>
+</BaseLayout>
