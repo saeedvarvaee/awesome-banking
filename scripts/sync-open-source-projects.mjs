@@ -36,7 +36,7 @@ const categories = [
   ["30","media","YouTube Channels and Podcasts","30-media.md"],
   ["31","associations","Banking Associations and Professional Networks","31-associations.md"],
   ["32","careers","Banking Careers and Professional Development","32-careers.md"],
-  ["33","regional-banking","Banking in Different Regions","33-regional-banking.md"],
+  ["33","regional-banking","Global Banking Systems, Regulation and Country Directory","33-regional-banking.md"],
   ["34","glossaries","Glossaries and Reference Libraries","34-glossaries.md"],
   ["35","open-source","Open-Source Communities","35-open-source.md"]
 ];
