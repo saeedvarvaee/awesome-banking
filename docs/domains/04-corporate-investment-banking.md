@@ -1,4 +1,4 @@
-[← Previous: Commercial and Retail Banking](03-commercial-retail-banking.md) · [Next: Islamic Banking and Finance →](05-islamic-banking.md)
+[← Previous: Commercial and Retail Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md) · [Next: Islamic Banking and Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/05-islamic-banking.md)
 
 ## 04. Corporate and Investment Banking
 
@@ -165,4 +165,4 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 
 ---
 
-[← Previous: Commercial and Retail Banking](03-commercial-retail-banking.md) · [Next: Islamic Banking and Finance →](05-islamic-banking.md)
+[← Previous: Commercial and Retail Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md) · [Next: Islamic Banking and Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/05-islamic-banking.md)
