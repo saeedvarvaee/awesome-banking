@@ -355,36 +355,178 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 
 ## 03. Commercial and Retail Banking
 
-### Core Topics
+### Scope and Core Topics
 
-- Retail Banking
-- Commercial Banking
-- Consumer Banking
-- Private Banking
-- Personal Finance Services
-- Current and Savings Accounts
-- Deposit Mobilization
-- Consumer Lending
-- Mortgage Lending
-- SME Banking
-- Branch Banking
-- Relationship Management
-- Customer Experience
-- Customer Lifetime Value
-- Bank Distribution Channels
-- Bancassurance
-- Financial Inclusion
-- Customer Segmentation
-- Banking Product Development
-- Cross-Selling and Upselling
+- Commercial banking, retail banking and universal banking
+- Retail-focused banks, community banks, cooperative banks and mutual institutions
+- Savings banks, postal banks, specialist banks and niche lenders
+- Digital banks, challenger banks, branch-light models and licensed-bank versus e-money distinctions
+- Mass-market, affluent, private-banking and high-net-worth customer segments
+- Microfinance institutions, micro-enterprise banking and SME banking
+- Business banking, mid-market banking and corporate relationship coverage
+- Current accounts, transaction accounts and payment accounts
+- Savings accounts, notice deposits, term deposits and foreign-currency deposits
+- Business operating accounts, escrow and safeguarded accounts
+- Deposit mobilisation, deposit pricing, deposit beta and deposit retention
+- Consumer lending, personal instalment loans and revolving credit
+- Credit cards, charge cards, auto finance and asset finance
+- Residential mortgages, home equity and property-backed lending
+- SME working-capital facilities, overdrafts and revolving credit
+- SME term loans, equipment finance and commercial real-estate lending
+- Asset-based lending, receivables finance and invoice discounting
+- Trade finance, supply-chain finance and cash management
+- Credit origination, underwriting, scoring and affordability
+- Loan servicing, collections, restructuring and recoveries
+- Bank balance sheets, product-level economics and funds transfer pricing
+- Net interest income, fee income, NIM, ROA, ROE and cost-to-income
+- Cost of risk, NPLs, impairment, vintage analysis and portfolio quality
+- Customer acquisition, onboarding, KYC, segmentation and lifecycle management
+- CRM, relationship pricing, customer lifetime value and product penetration
+- Branch networks, service hubs, contact centres, agents and digital channels
+- Bancassurance, merchant services, embedded finance and Banking-as-a-Service
+- Customer experience, complaints, vulnerable customers and conduct risk
+- Product governance, responsible lending, data privacy and fraud prevention
+- Core banking, digital engagement, loan origination and open-banking platforms
+- Retail and commercial banking business plans, unit economics and financial projections
 
-### Further Resources
+### Types of Commercial and Retail Banking Institutions
 
-- [European Banking Authority](https://www.eba.europa.eu/)
+- Universal commercial banks
+- Retail-focused banks
+- Community and relationship banks
+- Cooperative banks, credit unions and mutual institutions
+- Savings banks and postal banks
+- SME and business banks
+- Private banks and affluent-banking divisions
+- Digital banks and challenger banks
+- Specialist mortgage, auto-finance and agricultural banks
+- Islamic commercial and retail banks
+
+**Classification note:** These are overlapping business and ownership archetypes, not mutually exclusive legal categories. A digital bank may also be a retail bank; a cooperative may serve SMEs; and a universal bank may operate a private-banking division. A fintech or e-money institution is not automatically a licensed deposit-taking bank.
+
+### Deposit and Account Product Families
+
+- Current and transaction accounts
+- Savings and high-yield savings accounts
+- Notice and term deposits
+- Youth, student and basic accounts
+- Business operating and merchant accounts
+- Escrow, trust and safeguarded accounts
+- Foreign-currency and multi-currency accounts
+- Brokered and intermediary deposits
+
+Analyse each product by customer purpose, contractual access, pricing, fees, behavioural stability, deposit-insurance eligibility, liquidity value, servicing cost and concentration risk.
+
+### Lending and Credit Product Families
+
+- Personal instalment and unsecured consumer loans
+- Credit cards and revolving credit
+- Residential mortgages and home-equity finance
+- Auto, equipment and asset finance
+- Student and education finance
+- Overdrafts and revolving credit facilities
+- SME working-capital and term loans
+- Commercial real-estate loans
+- Asset-based lending and receivables finance
+- Trade and supply-chain finance
+- Syndicated and club loans
+
+Underwriting should connect verified repayment capacity, cash flow, debt service, collateral, covenants, affordability, borrower concentration and portfolio-level risk. Collateral is not a substitute for repayment capacity.
+
+### Business Models and Bank Economics
+
+- Deposit-funded relationship banking
+- Wholesale-funded commercial banking
+- High-volume transactional retail banking
+- SME relationship and cash-management banking
+- Specialist asset origination and servicing
+- Digital-first and branch-light banking
+- Banking-as-a-Service and embedded distribution
+- Mutual and cooperative banking
+
+Core analytical measures include NIM, deposit beta, loan-to-deposit ratio, cost-to-income ratio, ROA, ROE, cost of risk, NPL ratio, coverage ratio, CAC, CLV, product penetration, branch contribution and risk-adjusted relationship profitability. Definitions must be consistent before peer comparisons.
+
+### FinTech and Banking Platforms
+
+**Core banking and ledger platforms**
+- [Apache Fineract](https://github.com/apache/fineract) — open-source core banking platform and APIs
+- [Mifos X](https://mifos.org/mifos-x/) — financial-inclusion suite built around Fineract
+- [Temenos Core](https://www.temenos.com/products/core-banking/) — commercial core banking across retail, business and corporate segments
+- [Mambu](https://mambu.com/en/cloud-banking-platform) — cloud-native lending and deposit product platform
+- [Thought Machine Vault Core](https://www.thoughtmachine.net/vault-core) — configurable core and ledger platform
+- [Infosys Finacle](https://www.finacle.com/about-us/) — universal and digital banking suite
+- [Finastra](https://www.finastra.com/) — universal banking, lending, corporate finance and payments
+
+**Digital engagement and open banking**
+- [Backbase](https://www.backbase.com/) — digital customer engagement and channel platform
+- [Open Bank Project API](https://github.com/OpenBankProject/OBP-API) — open banking API infrastructure
+- [Mifos X Web App](https://github.com/openMF/web-app) — staff-facing web interface
+- [Mifos Mobile](https://github.com/openMF/mifos-mobile) — customer-facing mobile application
+
+**Commercial lending and relationship workflows**
+- [nCino](https://www.ncino.com/) — commercial lending and banker workflow platform
+
+**Important distinction:** These products occupy different layers. Core ledger, product engine, digital engagement, CRM, origination, decisioning, payment orchestration and API gateway are not interchangeable. Vendor material describes vendor capabilities and is not independent evidence of implementation quality, market share or total cost.
+
+### Bank Business Plan and Financial Model
+
+A bank business plan should cover the following workstreams:
+
+1. Executive thesis, target jurisdiction, licence perimeter and permitted activities
+2. Market sizing, customer research, competitor analysis and unmet needs
+3. Customer proposition, product catalogue, pricing and eligibility
+4. Acquisition strategy, distribution channels, CAC and retention assumptions
+5. Deposit strategy, wholesale funding, liquidity and balance-sheet growth
+6. Credit policy, underwriting, portfolio limits, collections and recoveries
+7. Technology architecture, core systems, data, cyber and third-party risk
+8. Governance, AML/KYC, conduct, complaints, privacy and internal audit
+9. Five-year P&L, balance sheet, cash flow, capital and liquidity forecasts
+10. Base, downside and severe-but-plausible scenarios, milestones and viability gates
+
+A credible financial model links customer growth to account activity, deposit balances, loan origination, utilisation, pricing, interest income, fee income, funding costs, impairment, operating expenses, capital and liquidity. A revenue forecast without a balance-sheet and risk model is not a bank business plan.
+
+### Official Data, Research and Learning Resources
+
+- [BIS — Bank business models](https://www.bis.org/publications/bank-business-models)
+- [World Bank — Global Findex 2025](https://www.worldbank.org/en/publication/globalfindex/report)
+- [FDIC — Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile)
+- [FDIC — BankFind Suite](https://banks.data.fdic.gov/bankfind-suite/)
+- [FDIC — Summary of Deposits](https://banks.data.fdic.gov/bankfind-suite/sod)
+- [FDIC — Bank Data API](https://api.fdic.gov/banks/docs/)
+- [FFIEC — Central Data Repository and Call Reports](https://www.ffiec.gov/node/31)
+- [Federal Reserve — Senior Loan Officer Opinion Survey](https://www.federalreserve.gov/data/sloos.htm)
+- [Federal Reserve — Survey of Consumer Finances](https://www.federalreserve.gov/econres/scfindex.htm)
+- [OCC — Comptroller’s Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html)
+- [OCC — Retail Lending Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/retail-lending/index-retail-lending.html)
+- [CFPB — Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
+- [EBA — Consumer Trends Report 2024/25](https://eba.europa.eu/sites/default/files/2025-03/514b651f-091b-42d3-b738-1fae79264044/Consumer%20Trends%20Report%202024-2025.pdf)
+- [IFC — MSME Finance Gap Report 2026](https://www.ifc.org/en/insights-reports/2026/msme-finance-gap-in-emerging-markets-and-developing-economies)
+- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-the-smallest-firms-finance-works-for-nano-micro-and-small)
 - [American Bankers Association](https://www.aba.com/)
 - [UK Finance](https://www.ukfinance.org.uk/)
 - [European Banking Federation](https://www.ebf.eu/)
-- [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/)
+
+### Books
+
+- [Commercial Banking: Distinct Value, Roles, and Methods (2025)](https://shop.elsevier.com/books/commercial-banking/berger/978-0-443-36398-6) — Allen N. Berger, Stephen Karolyi and Raluca A. Roman
+- [Bank Management and Financial Services, 9th edition](https://www.mheducation.com/highered/product/Bank-Management-and-Financial-Services-Rose.html) — Peter S. Rose and Sylvia C. Hudgins. Published in 2013; useful for foundations, not current regulatory or technology details.
+- [The Principles of Banking](https://www.wiley.com/en-us/the-principles-of-banking-p-9781119755647) — Moorad Choudhry
+- [An Introduction to Banking](https://books.google.com/books?q=An+Introduction+to+Banking+Casu+Girardone+Molyneux) — Barbara Casu, Claudia Girardone and Philip Molyneux
+
+### Practical Analyst and Business-Planning Exercises
+
+1. Reconstruct a commercial bank’s balance sheet and reconcile assets, liabilities and equity.
+2. Build a deposit-product matrix and compare cost, stability, pricing and liquidity value.
+3. Underwrite a household loan using verified cash flow and stressed debt service.
+4. Analyse an SME working-capital request using receivable, inventory and payable days.
+5. Calculate customer and product profitability after funding, credit, service, capital and liquidity costs.
+6. Compare branch, agent, contact-centre and digital distribution economics across three districts.
+7. Build a five-year bank business plan with balance-sheet-linked financial projections and downside scenarios.
+8. Map a fintech architecture and distinguish core banking, ledger, CRM, origination, engagement and API layers.
+
+### Scope and Jurisdiction Note
+
+This field covers general commercial and retail banking concepts. OCC, FDIC, FFIEC, CFPB and Federal Reserve materials are US-specific; EBA material is EU-specific. Deposit protection, licensing, consumer-credit rules, mortgage law, permissible activities, capital requirements and outsourcing obligations must be checked against the relevant jurisdiction.
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -422,10 +564,87 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 
 </details>
 
+<a id="project-101"></a>
+<details>
+<summary><strong>#101 · Apache Fineract</strong> — An Apache-licensed open-source core banking platform with APIs and product capabilities for financial institutions, microfinance and digital financial services.</summary>
+
+<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [apache/fineract](https://github.com/apache/fineract)
+
+**Practical banking use:** Study customer, savings, loan, accounting and API workflows; build a controlled sandbox to understand how core banking products are represented and serviced.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-102"></a>
+<details>
+<summary><strong>#102 · Mifos X Web App</strong> — The current Mifos X staff-facing web application, built on Apache Fineract and used to manage clients, savings, loans and operational workflows.</summary>
+
+<p><a href="https://github.com/openMF/web-app"><img src="https://opengraph.githubassets.com/1/openMF/web-app" alt="GitHub repository preview for Mifos X Web App" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/openMF/web-app?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/web-app?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/web-app?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [openMF/web-app](https://github.com/openMF/web-app)
+
+**Practical banking use:** Explore how bank and microfinance staff interact with a core banking platform, including customer servicing, loan operations and role-based workflows.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-103"></a>
+<details>
+<summary><strong>#103 · Mifos Mobile Banking App</strong> — An open-source customer mobile banking application in the Mifos ecosystem, designed to connect end users with financial services backed by the Fineract platform.</summary>
+
+<p><a href="https://github.com/openMF/mifos-mobile"><img src="https://opengraph.githubassets.com/1/openMF/mifos-mobile" alt="GitHub repository preview for Mifos Mobile Banking App" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/openMF/mifos-mobile?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/mifos-mobile?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/mifos-mobile?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [openMF/mifos-mobile](https://github.com/openMF/mifos-mobile)
+
+**Practical banking use:** Study customer-facing mobile journeys for account access, balances, transactions and financial-service self-service; verify feature availability against the current release.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-104"></a>
+<details>
+<summary><strong>#104 · Open Bank Project API</strong> — An open-source REST API platform for banks covering accounts, transactions, payments, counterparties, entitlements and open-banking integration patterns.</summary>
+
+<p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
+
+**Practical banking use:** Prototype bank-as-a-platform concepts and study API consent, permissions, account-data access and third-party integration. Review AGPLv3 and commercial licensing before deployment.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-105"></a>
+<details>
+<summary><strong>#105 · Mifos Community App (Deprecated)</strong> — The former Mifos X web application, now archived and deprecated upstream in favour of the maintained Mifos X Web App.</summary>
+
+<p><a href="https://github.com/openMF/community-app"><img src="https://opengraph.githubassets.com/1/openMF/community-app" alt="GitHub repository preview for Mifos Community App (Deprecated)" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/openMF/community-app?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/community-app?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/community-app?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [openMF/community-app](https://github.com/openMF/community-app)
+
+**Practical banking use:** Use only as a historical codebase or migration reference. New implementations should evaluate the current Mifos X Web App instead.
+
+**Editorial status:** Archived
+
+</details>
+
 <!-- OPEN_SOURCE_PROJECTS:END -->
-
-
----
 
 ## 04. Corporate and Investment Banking
 
