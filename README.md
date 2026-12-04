@@ -4606,6 +4606,10 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 
 ## 18. Blockchain, Digital Assets and Tokenization
 
+### Complete field guide
+
+Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank and central-bank case studies, regulation, open-source engineering stack, books, free courses, video channels and practical labs.
+
 ### Core Topics
 
 - Blockchain in Banking
@@ -4629,6 +4633,56 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 - Unified Ledger
 - Wholesale CBDC
 - Cross-Border Settlement
+
+
+### Digital-asset taxonomy and financial claims
+
+- Native cryptoassets, protocol tokens and utility / governance tokens
+- Stablecoins: fiat-backed, commodity-backed, crypto-collateralised and algorithmic designs
+- Tokenized bank deposits, tokenized central-bank reserves and CBDCs
+- Tokenized bonds, funds, equities, private credit, real estate, commodities and receivables
+- Legal ownership, issuer liability, redemption rights, custody and insolvency treatment
+
+### Protocols, cryptography and engineering
+
+- Hash functions, digital signatures, Merkle trees and public-key infrastructure
+- UTXO and account-based ledger models
+- Public, private, permissioned, consortium and hybrid DLT
+- Proof of Work, Proof of Stake, BFT, Proof of Authority, finality and fork choice
+- Bitcoin Core, Ethereum, EVM, execution clients, validators and nodes
+- Solidity, ERC standards, smart-contract testing, fuzzing and security audits
+- Wallets, hardware custody, multisignature, MPC, identity and recovery
+- Oracles, bridges, interoperability, indexing and blockchain analytics
+
+### Institutional banking and tokenization
+
+- Tokenized deposits, wholesale CBDC and unified-ledger architectures
+- Atomic delivery-versus-payment and payment-versus-payment
+- Programmable payments, cross-border settlement and liquidity management
+- Tokenized securities, fund units, repo, collateral and corporate actions
+- RWA legal structuring, SPVs, custodians, transfer agents and authoritative registers
+- Issuance, distribution, transfer restrictions, servicing, redemption and default
+- Privacy-preserving compliance, AML/CFT, sanctions and Travel Rule
+
+### Regulation, market structure and economics
+
+- EU MiCA, DLT Pilot Regime, DORA and Transfer of Funds Regulation
+- US GENIUS Act and applicable securities, commodities, banking and state rules
+- FATF virtual-asset standards and VASP/CASP licensing
+- FSB, IOSCO, CPMI and Basel Committee policy work
+- Exchanges, OTC, market makers, order books, AMMs, derivatives and DeFi
+- Mining, staking, validator economics, slashing, liquidity and market integrity
+- Revenue models, unit economics, custody, compliance and operational risk
+
+### Global institutional projects
+
+- [BIS Project Agorá](https://www.bis.org/project/agora)
+- [BIS Unified Ledger research](https://www.bis.org/publ/arpdf/ar2023e.htm)
+- [MAS Project Guardian](https://www.mas.gov.sg/schemes-and-initiatives/project-guardian)
+- [J.P. Morgan Kinexys](https://www.jpmorgan.com/kinexys/about)
+- [ESMA DLT Pilot Regime](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime)
+- [FATF Virtual Assets and VASPs](https://www.fatf-gafi.org/en/topics/virtual-assets.html)
+- [FSB Crypto-assets and Global Stablecoins](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/)
 
 ### International Research
 
