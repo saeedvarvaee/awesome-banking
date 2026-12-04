@@ -1340,14 +1340,7 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "जारीकर्ताओं और प्रतिपक्षों की पहचान के लिए LEI और संदर्भ डेटा खोज।",
     fr: "Recherche d’identifiants LEI et de données de référence pour identifier les émetteurs et contreparties.",
   },
-  'bis-pfmi': {
-    'fa': "استانداردهای بین‌المللی برای سامانه‌های پرداخت و زیرساخت‌های بازار مالی، با تمرکز بر حاکمیت، مدیریت ریسک، نقدینگی و قطعیت تسویه.",
-    'ar': "المعايير الدولية لأنظمة الدفع والبنى التحتية للأسواق المالية، مع التركيز على الحوكمة والمخاطر والسيولة ونهائية التسوية.",
-    'zh-cn': "支付系统和金融市场基础设施的国际标准，重点涵盖治理、风险管理、流动性和结算终局性。",
-    'es': "Normas internacionales para sistemas de pago e infraestructuras de mercado, con énfasis en gobernanza, riesgos, liquidez y firmeza de la liquidación.",
-    'hi': "भुगतान प्रणालियों और वित्तीय बाजार अवसंरचना के अंतरराष्ट्रीय मानक, जिनमें शासन, जोखिम, तरलता और निपटान की अंतिमता शामिल हैं।",
-    'fr': "Normes internationales pour les systèmes de paiement et les infrastructures de marché, axées sur la gouvernance, les risques, la liquidité et le caractère définitif du règlement.",
-  },
+
   'bis-cpmi': {
     'fa': "کمیته بانک‌های مرکزی درباره سیاست‌ها و استانداردهای پرداخت، پایاپای و تسویه.",
     'ar': "لجنة تعاون البنوك المركزية بشأن سياسات ومعايير الدفع والمقاصة والتسوية.",
