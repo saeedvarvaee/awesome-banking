@@ -125,6 +125,17 @@ for (const resource of resources) {
   if (resource.canonicalUrl && !/^https:\/\//.test(resource.canonicalUrl)) failures.push('canonicalUrl must use HTTPS: ' + resource.id);
   if (resource.difficulty && !['introductory', 'intermediate', 'advanced', 'reference'].includes(resource.difficulty)) failures.push('Invalid difficulty for ' + resource.id);
   if (resource.maintenanceStatus && !['active', 'stable', 'limited', 'archived', 'unknown'].includes(resource.maintenanceStatus)) failures.push('Invalid maintenanceStatus for ' + resource.id);
+  if (resource.provenance !== undefined) {
+    const provenance = resource.provenance;
+    const sourceKinds = ['official-institution', 'regulator', 'standards-body', 'official-data', 'professional-association', 'open-source-project', 'publisher', 'research-institution'];
+    const evidenceBases = ['official-site', 'official-documentation', 'official-standard-page', 'official-data-portal', 'official-repository'];
+    if (!provenance || typeof provenance !== 'object') failures.push('Invalid provenance object for ' + resource.id);
+    else {
+      if (!sourceKinds.includes(provenance.sourceKind)) failures.push('Invalid provenance sourceKind for ' + resource.id);
+      if (!evidenceBases.includes(provenance.basis)) failures.push('Invalid provenance basis for ' + resource.id);
+      if (typeof provenance.evidenceUrl !== 'string' || !/^https:\/\//.test(provenance.evidenceUrl)) failures.push('Provenance evidenceUrl must use HTTPS for ' + resource.id);
+    }
+  }
   if (resource.license !== undefined && !resource.license.trim()) failures.push('Blank license metadata for ' + resource.id);
   for (const field of ['jurisdiction', 'audience']) if (resource[field] !== undefined && (!Array.isArray(resource[field]) || resource[field].some((value) => typeof value !== 'string' || !value.trim()))) failures.push('Invalid ' + field + ' metadata for ' + resource.id);
 }
