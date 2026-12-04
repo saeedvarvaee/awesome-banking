@@ -9,6 +9,9 @@ export function getStaticPaths() { return locales.map((locale) => ({ params: { l
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
 const typeParam = Astro.url.searchParams.get('type') ?? '';
+const publisherParam = Astro.url.searchParams.get('publisher') ?? '';
+const accessParam = Astro.url.searchParams.get('access') ?? '';
+const languageParam = Astro.url.searchParams.get('language') ?? '';
 const translatedTypeLabels: Record<string, Record<string, string>> = {
   es: { institution: 'Instituciones', standard: 'Normas', research: 'Investigación', data: 'Datos', tool: 'Herramientas y software', learning: 'Aprendizaje' },
   hi: { institution: 'संस्थान', standard: 'मानक', research: 'शोध', data: 'डेटा', tool: 'उपकरण और सॉफ्टवेयर', learning: 'शिक्षण' },
@@ -46,24 +49,30 @@ const accessLabels = {
   fr: { open: 'Accès ouvert', mixed: 'Vérifier les conditions de l’éditeur' },
 }[locale] ?? { open: 'Open access', mixed: 'Check publisher terms' };
 const copy = {
-  en: { title: 'Resource Library', intro: 'A structured catalogue of institutional sources, standards, research, datasets, tools and learning resources.', search: 'Search the library', all: 'All types', publisher: 'Publisher', type: 'Type', access: 'Access', open: 'Open source', home: 'Home', about: 'About', language: 'Language' },
-  fa: { title: 'کتابخانه منابع', intro: 'فهرستی ساختاریافته از نهادهای رسمی، استانداردها، پژوهش‌ها، داده‌ها، ابزارها و منابع آموزشی.', search: 'جست‌وجو در کتابخانه', all: 'همه انواع', publisher: 'ناشر', type: 'نوع', access: 'دسترسی', open: 'مشاهده منبع', home: 'خانه', about: 'درباره پروژه', language: 'زبان' },
-  ar: { title: 'مكتبة المصادر', intro: 'فهرس منظم للمؤسسات والمعايير والأبحاث والبيانات والأدوات والمواد التعليمية.', search: 'ابحث في المكتبة', all: 'كل الأنواع', publisher: 'الناشر', type: 'النوع', access: 'الوصول', open: 'افتح المصدر', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة' },
-  'zh-cn': { title: '资源库', intro: '系统整理机构来源、标准、研究、数据集、工具与学习资源。', search: '搜索资源库', all: '全部类型', publisher: '发布机构', type: '类型', access: '访问', open: '打开来源', home: '首页', about: '关于项目', language: '语言' },
-  es: { title: 'Biblioteca de recursos', intro: 'Un catálogo estructurado de instituciones, normas, investigaciones, conjuntos de datos, herramientas y materiales de aprendizaje.', search: 'Buscar en la biblioteca', all: 'Todos los tipos', publisher: 'Editor', type: 'Tipo', access: 'Acceso', open: 'Abrir fuente', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma' },
-  hi: { title: 'संसाधन पुस्तकालय', intro: 'संस्थानों, मानकों, शोध, डेटासेट, उपकरणों और शिक्षण सामग्री की सुव्यवस्थित सूची।', search: 'पुस्तकालय में खोजें', all: 'सभी प्रकार', publisher: 'प्रकाशक', type: 'प्रकार', access: 'पहुँच', open: 'मूल स्रोत खोलें', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा' },
-  fr: { title: 'Bibliothèque de ressources', intro: 'Un catalogue structuré d’institutions, de normes, de recherches, de jeux de données, d’outils et de ressources pédagogiques.', search: 'Rechercher dans la bibliothèque', all: 'Tous les types', publisher: 'Éditeur', type: 'Type', access: 'Accès', open: 'Ouvrir la source', home: 'Accueil', about: 'À propos', language: 'Langue' },
-}[locale] ?? { title: 'Resource Library', intro: 'A structured catalogue of authoritative resources.', search: 'Search the library', all: 'All types', publisher: 'Publisher', type: 'Type', access: 'Access', open: 'Open source', home: 'Home', about: 'About', language: 'Language' };
+  en: { allPublishers: 'All publishers', allAccess: 'All access types', allLanguages: 'All languages', title: 'Resource Library', intro: 'A structured catalogue of institutional sources, standards, research, datasets, tools and learning resources.', search: 'Search the library', all: 'All types', publisher: 'Publisher', type: 'Type', access: 'Access', open: 'Open source', home: 'Home', about: 'About', language: 'Language' },
+  fa: { allPublishers: 'همه ناشران', allAccess: 'همه انواع دسترسی', allLanguages: 'همه زبان‌ها', title: 'کتابخانه منابع', intro: 'فهرستی ساختاریافته از نهادهای رسمی، استانداردها، پژوهش‌ها، داده‌ها، ابزارها و منابع آموزشی.', search: 'جست‌وجو در کتابخانه', all: 'همه انواع', publisher: 'ناشر', type: 'نوع', access: 'دسترسی', open: 'مشاهده منبع', home: 'خانه', about: 'درباره پروژه', language: 'زبان' },
+  ar: { allPublishers: 'كل الناشرين', allAccess: 'كل أنواع الوصول', allLanguages: 'كل اللغات', title: 'مكتبة المصادر', intro: 'فهرس منظم للمؤسسات والمعايير والأبحاث والبيانات والأدوات والمواد التعليمية.', search: 'ابحث في المكتبة', all: 'كل الأنواع', publisher: 'الناشر', type: 'النوع', access: 'الوصول', open: 'افتح المصدر', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة' },
+  'zh-cn': { allPublishers: '所有发布机构', allAccess: '所有访问类型', allLanguages: '所有语言', title: '资源库', intro: '系统整理机构来源、标准、研究、数据集、工具与学习资源。', search: '搜索资源库', all: '全部类型', publisher: '发布机构', type: '类型', access: '访问', open: '打开来源', home: '首页', about: '关于项目', language: '语言' },
+  es: { allPublishers: 'Todos los editores', allAccess: 'Todos los tipos de acceso', allLanguages: 'Todos los idiomas', title: 'Biblioteca de recursos', intro: 'Un catálogo estructurado de instituciones, normas, investigaciones, conjuntos de datos, herramientas y materiales de aprendizaje.', search: 'Buscar en la biblioteca', all: 'Todos los tipos', publisher: 'Editor', type: 'Tipo', access: 'Acceso', open: 'Abrir fuente', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma' },
+  hi: { allPublishers: 'सभी प्रकाशक', allAccess: 'पहुँच के सभी प्रकार', allLanguages: 'सभी भाषाएँ', title: 'संसाधन पुस्तकालय', intro: 'संस्थानों, मानकों, शोध, डेटासेट, उपकरणों और शिक्षण सामग्री की सुव्यवस्थित सूची।', search: 'पुस्तकालय में खोजें', all: 'सभी प्रकार', publisher: 'प्रकाशक', type: 'प्रकार', access: 'पहुँच', open: 'मूल स्रोत खोलें', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा' },
+  fr: { allPublishers: 'Tous les éditeurs', allAccess: 'Tous les types d’accès', allLanguages: 'Toutes les langues', title: 'Bibliothèque de ressources', intro: 'Un catalogue structuré d’institutions, de normes, de recherches, de jeux de données, d’outils et de ressources pédagogiques.', search: 'Rechercher dans la bibliothèque', all: 'Tous les types', publisher: 'Éditeur', type: 'Type', access: 'Accès', open: 'Ouvrir la source', home: 'Accueil', about: 'À propos', language: 'Langue' },
+}[locale] ?? { allPublishers: 'All publishers', allAccess: 'All access types', allLanguages: 'All languages', title: 'Resource Library', intro: 'A structured catalogue of authoritative resources.', search: 'Search the library', all: 'All types', publisher: 'Publisher', type: 'Type', access: 'Access', open: 'Open source', home: 'Home', about: 'About', language: 'Language' };
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
   <main id="main-content" class="library-page">
     <section class="library-hero"><p class="eyebrow">RESOURCE DIRECTORY / VERSION 1</p><h1>{copy.title}</h1><p>{copy.intro}</p><div class="library-total"><strong>{resources.length}</strong><span>{locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated records'}</span></div></section>
     <section class="library-content">
-      <div class="library-controls"><label><span class="sr-only">{copy.search}</span><input id="resource-search" type="search" placeholder={copy.search} /></label><label><span class="sr-only">{copy.type}</span><select id="resource-type"><option value="">{copy.all}</option>{resourceTypes.map((type) => <option value={type.id} selected={type.id === typeParam}>{typeLabels[type.id]}</option>)}</select></label></div>
+      <div class="library-controls">
+        <label><span class="sr-only">{copy.search}</span><input id="resource-search" type="search" placeholder={copy.search} autocomplete="off" /></label>
+        <label><span class="sr-only">{copy.type}</span><select id="resource-type"><option value="">{copy.all}</option>{resourceTypes.map((type) => <option value={type.id} selected={type.id === typeParam}>{typeLabels[type.id]}</option>)}</select></label>
+        <label><span class="sr-only">{copy.publisher}</span><select id="resource-publisher"><option value="">{copy.allPublishers}</option>{[...new Set(resources.map((resource) => resource.publisher))].sort((a, b) => a.localeCompare(b)).map((publisher) => <option value={publisher} selected={publisher === publisherParam}>{publisher}</option>)}</select></label>
+        <label><span class="sr-only">{copy.access}</span><select id="resource-access"><option value="">{copy.allAccess}</option><option value="open" selected={accessParam === 'open'}>{accessLabels.open}</option><option value="mixed" selected={accessParam === 'mixed'}>{accessLabels.mixed}</option></select></label>
+        <label><span class="sr-only">{copy.language}</span><select id="resource-language"><option value="">{copy.allLanguages}</option><option value="en" selected={languageParam === 'en'}>{resourceLanguageLabels.english}</option><option value="multilingual" selected={languageParam === 'multilingual'}>{resourceLanguageLabels.multilingual}</option></select></label>
+      </div>
       <div class="resource-list" id="resource-list">
         {resources.map((resource) => (
-          <article class="resource-card library-card" data-type={resource.type} data-search={(resource.title + ' ' + resource.publisher + ' ' + localizedResourceDescription(resource, locale) + ' ' + resource.description + ' ' + resource.categories.join(' ')).toLowerCase()}>
+          <article class="resource-card library-card" data-type={resource.type} data-publisher={resource.publisher} data-access={resource.access} data-language={resource.language} data-search={resource.title + ' ' + resource.publisher + ' ' + localizedResourceDescription(resource, locale) + ' ' + resource.description + ' ' + resource.categories.join(' ')}>
             <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
             <h2>{resource.title}</h2><p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
             <div class="resource-meta"><span>{copy.publisher}: {resource.publisher}</span><span>{copy.access}: {resource.access === 'open' ? accessLabels.open : accessLabels.mixed}</span><span>{reviewLabels.label}: {resource.lastEditorialReview ?? reviewLabels.pending}</span></div>
@@ -79,14 +88,29 @@ const copy = {
   <script>
     const search = document.querySelector<HTMLInputElement>('#resource-search');
     const filter = document.querySelector<HTMLSelectElement>('#resource-type');
+    const publisherFilter = document.querySelector<HTMLSelectElement>('#resource-publisher');
+    const accessFilter = document.querySelector<HTMLSelectElement>('#resource-access');
+    const languageFilter = document.querySelector<HTMLSelectElement>('#resource-language');
+    const normalizeSearch = (value: string) => value
+      .normalize('NFKD')
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/\p{M}/gu, '')
+      .replace(/[يى]/g, 'ی')
+      .replace(/ك/g, 'ک')
+      .toLocaleLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim();
     const cards = [...document.querySelectorAll<HTMLElement>('.library-card')];
     const empty = document.querySelector<HTMLElement>('#resource-empty');
     const apply = () => {
-      const query = search?.value.trim().toLowerCase() ?? '';
+      const query = normalizeSearch(search?.value ?? '');
       const type = filter?.value ?? '';
+      const publisher = publisherFilter?.value ?? '';
+      const access = accessFilter?.value ?? '';
+      const language = languageFilter?.value ?? '';
       let count = 0;
       for (const card of cards) {
-        const visible = (!type || card.dataset.type === type) && (card.dataset.search ?? '').includes(query);
+        const visible = (!type || card.dataset.type === type) && (!publisher || card.dataset.publisher === publisher) && (!access || card.dataset.access === access) && (!language || card.dataset.language === language) && normalizeSearch(card.dataset.search ?? '').includes(query);
         card.hidden = !visible;
         if (visible) count += 1;
       }
@@ -94,6 +118,9 @@ const copy = {
     };
     search?.addEventListener('input', apply);
     filter?.addEventListener('change', apply);
+    publisherFilter?.addEventListener('change', apply);
+    accessFilter?.addEventListener('change', apply);
+    languageFilter?.addEventListener('change', apply);
     apply();
   </script>
 </BaseLayout>
