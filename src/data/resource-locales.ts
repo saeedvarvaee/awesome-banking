@@ -2131,6 +2131,72 @@ const summaries: Record<string, ResourceSummary> = {
     fr: "Ouvrage universitaire sur l’analyse des données, les séries temporelles, la prévision et les applications en gestion, banque et finance. Accès payant ou institutionnel possible.",
   },
 
+
+  'apache-kafka-docs': {
+    fa: "مستندات رسمی پلتفرم رویدادمحور Apache Kafka درباره تولیدکننده‌ها، مصرف‌کننده‌ها، موضوع‌ها، تکثیر، اتصال‌دهنده‌ها، امنیت و عملیات.",
+    ar: "الوثائق الرسمية لمنصة Apache Kafka للأحداث، وتشمل المنتجين والمستهلكين والموضوعات والنسخ والموصلات والأمن والتشغيل.",
+    'zh-cn': "Apache Kafka 官方事件流平台文档，涵盖生产者、消费者、主题、复制、连接器、安全和运维。",
+    es: "Documentación oficial de Apache Kafka sobre productores, consumidores, temas, replicación, conectores, seguridad y operaciones.",
+    hi: "Apache Kafka की आधिकारिक इवेंट-स्ट्रीमिंग दस्तावेज़ीकरण, जिसमें producers, consumers, topics, replication, connectors, सुरक्षा और संचालन शामिल हैं।",
+    fr: "Documentation officielle d’Apache Kafka sur les producteurs, consommateurs, topics, réplication, connecteurs, sécurité et exploitation.",
+  },
+  'apache-spark-docs': {
+    fa: "مستندات موتور پردازش توزیع‌شده Apache Spark برای SQL، پردازش دسته‌ای، جریان داده، یادگیری ماشین و مهندسی داده در مقیاس بزرگ.",
+    ar: "وثائق محرك المعالجة الموزعة Apache Spark لـ SQL والمعالجة الدفعية والتدفق وتعلم الآلة وهندسة البيانات واسعة النطاق.",
+    'zh-cn': "Apache Spark 分布式处理引擎文档，涵盖 SQL、批处理、流处理、机器学习和大规模数据工程。",
+    es: "Documentación del motor distribuido Apache Spark para SQL, procesamiento por lotes y streaming, aprendizaje automático e ingeniería de datos a gran escala.",
+    hi: "SQL, batch और stream processing, machine learning तथा बड़े पैमाने के डेटा इंजीनियरिंग के लिए Apache Spark वितरित प्रोसेसिंग दस्तावेज़।",
+    fr: "Documentation du moteur distribué Apache Spark pour SQL, batch, streaming, apprentissage automatique et ingénierie des données à grande échelle.",
+  },
+  'dbt-docs': {
+    fa: "مستندات مهندسی تحلیل داده dbt برای تبدیل‌های SQL، آزمون، مستندسازی، تبار داده و مدل‌سازی ماژولار. قابلیت‌های dbt Core را از خدمات مدیریت‌شده تفکیک کنید.",
+    ar: "وثائق هندسة التحليلات dbt لتحويلات SQL والاختبارات والتوثيق وتتبع البيانات والنمذجة المعيارية. ميّز بين dbt Core والخدمات المُدارة.",
+    'zh-cn': "dbt 分析工程文档，涵盖 SQL 转换、测试、文档、数据血缘和模块化建模。请区分 dbt Core 与托管服务功能。",
+    es: "Documentación de ingeniería analítica de dbt para transformaciones SQL, pruebas, documentación, linaje y modelado modular. Distinga dbt Core de las funciones gestionadas.",
+    hi: "SQL परिवर्तन, परीक्षण, दस्तावेज़ीकरण, डेटा lineage और modular modelling के लिए dbt analytics engineering दस्तावेज़। dbt Core और managed सुविधाओं में अंतर करें।",
+    fr: "Documentation dbt pour les transformations SQL, tests, documentation, traçabilité et modélisation modulaire. Distinguer dbt Core des fonctions gérées.",
+  },
+  'great-expectations-docs': {
+    fa: "مستندات چارچوب Great Expectations برای اعتبارسنجی و کنترل کیفیت داده. مدل استقرار، نسخه، اتصال‌ها و پشتیبانی را جداگانه ارزیابی کنید.",
+    ar: "وثائق إطار Great Expectations للتحقق من البيانات وضبط جودتها. قيّم نموذج النشر والإصدار والتكاملات والدعم بشكل مستقل.",
+    'zh-cn': "Great Expectations 数据验证与质量检查框架文档。应单独评估部署方式、版本、集成和支持。",
+    es: "Documentación del marco Great Expectations para validación y calidad de datos. Evalúe por separado el despliegue, la versión, las integraciones y el soporte.",
+    hi: "डेटा सत्यापन और गुणवत्ता जाँच के लिए Great Expectations framework दस्तावेज़। deployment, version, integrations और support का अलग मूल्यांकन करें।",
+    fr: "Documentation du framework Great Expectations pour la validation et la qualité des données. Évaluer séparément le déploiement, la version, les intégrations et le support.",
+  },
+  'clickhouse-docs': {
+    fa: "مستندات پایگاه داده تحلیلی ستونی ClickHouse برای پرس‌وجوهای سریع و پردازش حجم بالای داده.",
+    ar: "وثائق قاعدة بيانات ClickHouse التحليلية العمودية للاستعلامات عالية الأداء ومعالجة أحجام كبيرة من البيانات.",
+    'zh-cn': "ClickHouse 列式分析数据库文档，面向高性能查询和大规模分析工作负载。",
+    es: "Documentación de la base de datos analítica columnar ClickHouse para consultas de alto rendimiento y grandes volúmenes de datos.",
+    hi: "तेज़ क्वेरी और बड़े विश्लेषणात्मक workloads के लिए ClickHouse columnar analytics database दस्तावेज़।",
+    fr: "Documentation de la base analytique colonnaire ClickHouse pour les requêtes performantes et les grands volumes de données.",
+  },
+  'duckdb-docs': {
+    fa: "مستندات پایگاه داده تحلیلی درون‌فرایندی DuckDB برای تحلیل محلی، تحلیل تعبیه‌شده و جریان‌های کاری مهندسی داده.",
+    ar: "وثائق قاعدة DuckDB التحليلية المدمجة داخل العملية للتحليل المحلي والتحليلات المضمنة وسير عمل هندسة البيانات.",
+    'zh-cn': "DuckDB 进程内分析数据库文档，适用于本地分析、嵌入式分析和数据工程工作流。",
+    es: "Documentación de DuckDB, base analítica embebida útil para análisis local, analítica integrada y flujos de ingeniería de datos.",
+    hi: "स्थानीय विश्लेषण, embedded analytics और डेटा इंजीनियरिंग workflows के लिए DuckDB in-process analytics database दस्तावेज़।",
+    fr: "Documentation de DuckDB, base analytique embarquée pour l’analyse locale, l’analytique intégrée et les flux d’ingénierie des données.",
+  },
+  'designing-data-intensive-applications': {
+    fa: "مرجع فنی سیستم‌های توزیع‌شده، تکثیر، سازگاری، پارتیشن‌بندی، تراکنش‌ها و پردازش دسته‌ای و جریانی. کتابی بنیادین در مهندسی داده، نه کتابی اختصاصی درباره بانکداری.",
+    ar: "مرجع تقني للأنظمة الموزعة والنسخ والاتساق والتقسيم والمعاملات ومعالجة البيانات الدفعية والمتدفقة. كتاب تأسيسي لهندسة البيانات وليس كتاباً مصرفياً متخصصاً.",
+    'zh-cn': "关于分布式系统、复制、一致性、分区、事务、批处理和流处理的技术参考书。它是数据工程基础读物，并非银行业专著。",
+    es: "Referencia técnica sobre sistemas distribuidos, replicación, consistencia, particionado, transacciones y procesamiento batch y streaming. Es una obra fundamental de ingeniería de datos, no un libro bancario especializado.",
+    hi: "वितरित प्रणालियों, replication, consistency, partitioning, transactions और batch/stream processing पर तकनीकी पुस्तक। यह data engineering की आधारभूत पुस्तक है, बैंकिंग-विशिष्ट नहीं।",
+    fr: "Ouvrage technique sur les systèmes distribués, la réplication, la cohérence, le partitionnement, les transactions et le traitement batch/stream. Référence d’ingénierie des données, non spécifique à la banque.",
+  },
+  'fundamentals-data-engineering-book': {
+    fa: "کتاب کاربردی درباره چرخه عمر مهندسی داده، معماری، هماهنگ‌سازی، ذخیره‌سازی، حاکمیت و عملیات داده.",
+    ar: "كتاب عملي حول دورة حياة هندسة البيانات والهندسة المعمارية والتنسيق والتخزين والحوكمة وتشغيل البيانات.",
+    'zh-cn': "关于数据工程生命周期、架构、编排、存储、治理和运维的实践参考书。",
+    es: "Referencia práctica sobre el ciclo de vida de la ingeniería de datos, arquitectura, orquestación, almacenamiento, gobierno y operaciones.",
+    hi: "डेटा इंजीनियरिंग lifecycle, architecture, orchestration, storage, governance और operations पर व्यावहारिक पुस्तक।",
+    fr: "Ouvrage pratique sur le cycle de vie de l’ingénierie des données, l’architecture, l’orchestration, le stockage, la gouvernance et l’exploitation.",
+  },
+
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
