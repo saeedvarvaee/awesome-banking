@@ -7,9 +7,7 @@
 
 [中文网站](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/) · [资源库](https://saeedvarvaee.github.io/awesome-banking/zh-cn/resources/) · [GitHub 仓库](https://github.com/saeedvarvaee/awesome-banking)
 
-**语言：** [English](README.md) · [فارسی](https://translate.google.com/translate?sl=en&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [العربية](https://translate.google.com/translate?sl=en&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · 简体中文 · [Español](https://translate.google.com/translate?sl=en&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [हिन्दी](https://translate.google.com/translate?sl=en&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Français](https://translate.google.com/translate?sl=en&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md)
-
-*选择语言后，Google Translate 会自动翻译当前同一页面。服务可用性和显示效果取决于 Google，代码、表格及部分视觉元素可能无法准确翻译。*
+**语言：** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · 简体中文 · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 
