@@ -265,6 +265,73 @@ const accessLabels = {
             <div class="domain-card-grid">{guide.riskFramework.map((item) => <article><h4>{item.risk}</h4><p><strong>Risk transmission</strong> · {item.transmission}</p><small><strong>Management response</strong> · {item.management}</small></article>)}</div>
           </section>
         ) : null}
+        {guide.regulatoryFrameworks?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">01 / GLOBAL STANDARDS AND PRUDENTIAL ARCHITECTURE</p>
+            <h3>International regulatory frameworks and how supervisors use them</h3>
+            <p class="domain-intro">International standards are not automatically domestic law. Identify the issuing body, legal status, implementation date, national transposition and the institution to which each requirement applies.</p>
+            <div class="domain-card-grid">{guide.regulatoryFrameworks.map((item) => <article><h4>{item.framework}</h4><p><strong>Scope</strong> · {item.scope}</p><p><strong>Core elements</strong> · {item.coreElements}</p><small><strong>Supervisory application</strong> · {item.supervisoryUse}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.supervisoryCycle?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">02 / SUPERVISORY OPERATING MODEL</p>
+            <h3>The end-to-end supervisory cycle</h3>
+            <div class="domain-card-grid">{guide.supervisoryCycle.map((item) => <article><h4>{item.stage}</h4><p><strong>Activities</strong> · {item.activities}</p><small><strong>Evidence and output</strong> · {item.evidenceAndOutput}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.supervisoryMethods?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">03 / SUPERVISORY METHODS</p>
+            <h3>How regulators examine banks and form supervisory judgements</h3>
+            <div class="domain-card-grid">{guide.supervisoryMethods.map((item) => <article><h4>{item.method}</h4><p><strong>Objective</strong> · {item.objective}</p><p><strong>Techniques</strong> · {item.techniques}</p><small><strong>Limitations and judgement</strong> · {item.limitations}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.prudentialMetrics?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">04 / PRUDENTIAL METRICS</p>
+            <h3>Capital, leverage, liquidity and supervisory indicators</h3>
+            <div class="domain-card-grid">{guide.prudentialMetrics.map((item) => <article><h4>{item.metric}</h4><p><strong>Definition</strong> · {item.definition}</p><p><strong>Supervisory interpretation</strong> · {item.supervisoryInterpretation}</p><small><strong>Comparability caveat</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.enforcementTools?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">05 / CORRECTIVE ACTION AND ENFORCEMENT</p>
+            <h3>Supervisory intervention powers and due-process safeguards</h3>
+            <div class="domain-card-grid">{guide.enforcementTools.map((item) => <article><h4>{item.tool}</h4><p><strong>Typical trigger</strong> · {item.trigger}</p><p><strong>Supervisory purpose</strong> · {item.supervisoryPurpose}</p><small><strong>Safeguards</strong> · {item.safeguards}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.resolutionTools?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">06 / BANK RECOVERY AND RESOLUTION</p>
+            <h3>Resolution tools, depositor protection and execution challenges</h3>
+            <div class="domain-card-grid">{guide.resolutionTools.map((item) => <article><h4>{item.tool}</h4><p><strong>Objective</strong> · {item.objective}</p><small><strong>Execution issues</strong> · {item.executionIssues}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.jurisdictionFrameworks?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">07 / COMPARATIVE REGULATORY SYSTEMS</p>
+            <h3>How banking supervision is organised across jurisdictions</h3>
+            <p class="domain-intro">The same label can describe different legal powers. Always identify the regulated legal entity, charter, home and host supervisors, applicable statute and the boundary between prudential, conduct, resolution and deposit-insurance mandates.</p>
+            <div class="domain-card-grid">{guide.jurisdictionFrameworks.map((item) => <article><h4>{item.jurisdiction}</h4><p><strong>Architecture</strong> · {item.architecture}</p><p><strong>Main authorities</strong> · {item.mainAuthorities}</p><p><strong>Key frameworks</strong> · {item.keyFrameworks}</p><p><strong>Supervisory focus</strong> · {item.supervisoryFocus}</p><small><strong>Jurisdictional caveat</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.iranSupervision?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">08 / IRAN · BANKING LAW AND SUPERVISION</p>
+            <h3>Iran’s Central Bank Law, prudential supervision and distressed-bank oversight</h3>
+            <p class="domain-intro">This is a research map, not a consolidated legal opinion. Use the Persian Official Gazette, current Central Bank directives and later amendments as controlling sources. Reproduced databases and unofficial translations are useful for discovery but should not be treated as authoritative legal texts.</p>
+            <div class="domain-card-grid">{guide.iranSupervision.map((item) => <article><h4>{item.subject}</h4><p><strong>Legal architecture</strong> · {item.legalArchitecture}</p><p><strong>Supervisory question</strong> · {item.supervisoryQuestion}</p><small><strong>Evidence to obtain</strong> · {item.evidence}</small></article>)}</div>
+            <div class="directory-source-links"><a href="https://www.irancodify.com/b/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%A8%D8%A7%D9%86%DA%A9_%D9%85%D8%B1%DA%A9%D8%B2%DB%8C_%D9%85%D8%B5%D9%88%D8%A8_1402-03-30" target="_blank" rel="noopener noreferrer">Reproduced Persian text of the 1402 Central Bank Law ↗</a><a href="https://irandataportal.syr.edu/law-for-usury-interest-free-banking" target="_blank" rel="noopener noreferrer">English translation of the 1362 Usury-Free Banking Law ↗</a><a href="https://www.cbi.ir/" target="_blank" rel="noopener noreferrer">Central Bank of Iran ↗</a></div>
+          </section>
+        ) : null}
+        {guide.regulatoryChangeLifecycle?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">09 / REGULATORY CHANGE MANAGEMENT</p>
+            <h3>From a new rule to an implemented and evidenced control</h3>
+            <div class="domain-card-grid">{guide.regulatoryChangeLifecycle.map((item) => <article><h4>{item.stage}</h4><p><strong>Work</strong> · {item.work}</p><small><strong>Expected deliverable</strong> · {item.deliverable}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.bankArchetypes?.length ? (
           <section class="domain-library">
             <p class="section-kicker">04 / INSTITUTION LANDSCAPE</p>
