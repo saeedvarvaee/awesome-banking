@@ -15,7 +15,8 @@ const NON_BOOKS=new Set([
  'Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation',
  'Banking — YIVO Encyclopedia','Jews and Money: The Medieval Origins of a Modern Stereotype',
  'Islamic Banking and Finance','Islamic Financial Services Board','AAOIFI',
- 'Institute of Islamic Banking and Insurance — digital books'
+ 'Institute of Islamic Banking and Insurance — digital books',
+ 'The Oxford Handbook of Banking and Financial History','The Financial Crisis Inquiry Report','The Green Swan'
 ]);
 const MANUAL={'The House of Morgan':'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217'};
 const MANUAL_ISBN={
@@ -33,7 +34,7 @@ const tokens=s=>norm(s).split(' ').filter(x=>x.length>2&&!['and','the','for','wi
 const escapeCell=s=>(s||'').replace(/\|/g,'&#124;').replace(/\r?\n/g,' ').trim();
 function sectionNumber(section){return Number((section.match(/^##\s+(\d+)/)||[])[1]||0);}
 function isBook(entry){return !NON_BOOKS.has(entry.title)&&sectionNumber(entry.section)>=1&&sectionNumber(entry.section)<=20;}
-function authorFrom(text){return (text||'').split(/(?<=\.)\s+(?=[A-Z])/)[0].replace(/\.$/,'').trim();}
+function authorFrom(text){return (text||'').split(/(?<=[a-z])\.\s+(?=[A-Z])/)[0].replace(/\.$/,'').trim();}
 function parseImageBullet(line,section){
  const m=line.match(/^- !\[Cover image for (.*?)\]\((.*?)\) \[(.*?)\]\((.*?)\) — (.*)$/);
  return m?{section,title:m[3].trim(),href:m[4],authorAndNote:m[5].trim()}:null;
