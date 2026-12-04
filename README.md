@@ -6149,7 +6149,6 @@ Use publisher or library records to confirm edition, publication details and leg
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
-
 ## 24. Banking Research and Publications
 
 A global research directory for banking, monetary economics, financial institutions, financial stability, regulation, payments, FinTech and development finance. It connects academic discovery, peer-reviewed journals, working papers, central-bank research, policy institutions, books, libraries, research tools and expert profiles.
