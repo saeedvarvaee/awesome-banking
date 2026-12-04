@@ -81,7 +81,7 @@ The historical 4 December 2026 post-merge check verified 93 unique upstream repo
 
 ## Coverage boundary
 
-The scheduled HTTP monitor probes the 229 canonical URLs in the curated resource registry. It does not probe every external link embedded in the 35 domain Markdown documents. Those documents contain more than 3,600 external Markdown link references, including repeated sources. The repository-wide `check:domains` test verifies local Markdown paths, the 35-domain order and the seven README indexes, but it does not claim that every external publisher URL is reachable. A separate, rate-limited external-link audit is still needed before the project can claim full remote-link coverage.
+The scheduled HTTP monitor probes the 229 canonical URLs in the curated resource registry. It does not probe every external link embedded in the 35 domain Markdown documents. Those documents contain more than 3,600 Markdown link occurrences, including internal GitHub source links and repeated external sources. The repository-wide `check:domains` test verifies local Markdown paths, the 35-domain order and the seven README indexes, but it does not claim that every external publisher URL is reachable. A separate, rate-limited external-link audit is still needed before the project can claim full remote-link coverage.
 
 ## Schedule and report retention
 
