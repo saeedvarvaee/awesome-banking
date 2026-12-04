@@ -2057,14 +2057,7 @@ const summaries: Record<string, ResourceSummary> = {
     fr: "Outil open source pour évaluer et surveiller la qualité des données, les performances des modèles et la dérive.",
   },
 
-  'bcbs-239-implementation-2026': {
-    fa: "خلاصه به‌روزرسانی کمیته بازل در ژانویه ۲۰۲۶ درباره حاکمیت داده، تبار داده، تجمیع ریسک و چالش‌های اجرای BCBS 239. این متن راهنمای نظارتی جدیدی ایجاد نمی‌کند.",
-    ar: "ملخص لجنة بازل الصادر في يناير 2026 حول حوكمة البيانات وتتبع مصدرها وتجميع المخاطر وتحديات تطبيق BCBS 239. لا يشكل هذا النص إرشادات رقابية جديدة.",
-    'zh-cn': "巴塞尔委员会 2026 年 1 月发布的材料，概述 BCBS 239 在数据治理、数据血缘、风险汇总和实施方面的挑战。该材料不构成新的监管指引。",
-    es: "Resumen de enero de 2026 del Comité de Basilea sobre gobierno, linaje, agregación de riesgos y retos de implementación de BCBS 239. No constituye nueva orientación supervisora.",
-    hi: "BCBS 239 के डेटा गवर्नेंस, lineage, जोखिम एकत्रीकरण और कार्यान्वयन चुनौतियों पर जनवरी 2026 का बेसल समिति सारांश। यह नया पर्यवेक्षी मार्गदर्शन नहीं है।",
-    fr: "Synthèse de janvier 2026 du Comité de Bâle sur la gouvernance, la traçabilité, l’agrégation des risques et les défis de mise en œuvre de BCBS 239. Ce document ne constitue pas une nouvelle exigence prudentielle.",
-  },
+
   'oracle-ai-database-security-26ai': {
     fa: "مستندات امنیتی نسخه Oracle AI Database 26ai درباره Database Vault، Data Safe، رمزنگاری TDE، Key Vault، ممیزی و پوشاندن داده. قابلیت‌ها و مجوزها را با نسخه و ویرایش مستقر تطبیق دهید.",
     ar: "وثائق أمن Oracle AI Database 26ai حول Database Vault وData Safe وتشفير TDE وإدارة المفاتيح والتدقيق وإخفاء البيانات. تحقق من توافق الميزات والتراخيص مع الإصدار المستخدم.",
