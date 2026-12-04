@@ -249,21 +249,21 @@ For analytical roles, bring a concise portfolio item that you can explain line b
 
 ## 10. Related Awesome Banking domains
 
-- [Banking Fundamentals](01-banking-fundamentals.md) — foundational banking concepts and business models.
-- [Banking Accounting and Financial Analysis](06-banking-accounting.md) — financial statements and bank analysis.
-- [Banking Regulation and Supervision](07-regulation-supervision.md) — regulatory frameworks and supervisory expectations.
-- [Banking Risk Management](08-risk-management.md) — risk disciplines and measurement.
-- [Treasury, ALM and Liquidity Management](09-treasury-alm.md) — balance-sheet and liquidity roles.
-- [Investment Banking](04-corporate-investment-banking.md) — corporate finance and transaction work.
-- [Artificial Intelligence in Banking](16-ai-banking.md) — AI use cases, models and governance.
-- [Banking Data and Analytics](17-banking-data-analytics.md) — data skills and analytical workflows.
-- [AML, KYC and Financial Crime](19-aml-kyc.md) — financial-crime prevention and compliance.
-- [Cybersecurity and Operational Resilience](20-cyber-resilience.md) — technology and operational-risk skills.
-- [Banking Research and Publications](24-banking-research.md) — research methods and publications.
-- [Online Courses and Certifications](29-courses.md) — structured learning options.
-- [Banking Associations and Professional Networks](31-associations.md) — professional communities and networks.
-- [Banking in Different Regions](33-regional-banking.md) — jurisdiction-specific institutions and labour-market context.
+- [Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) — foundational banking concepts and business models.
+- [Banking Accounting and Financial Analysis](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md) — financial statements and bank analysis.
+- [Banking Regulation and Supervision](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md) — regulatory frameworks and supervisory expectations.
+- [Banking Risk Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md) — risk disciplines and measurement.
+- [Treasury, ALM and Liquidity Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/09-treasury-alm.md) — balance-sheet and liquidity roles.
+- [Investment Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md) — corporate finance and transaction work.
+- [Artificial Intelligence in Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/16-ai-banking.md) — AI use cases, models and governance.
+- [Banking Data and Analytics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md) — data skills and analytical workflows.
+- [AML, KYC and Financial Crime](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md) — financial-crime prevention and compliance.
+- [Cybersecurity and Operational Resilience](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md) — technology and operational-risk skills.
+- [Banking Research and Publications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/24-banking-research.md) — research methods and publications.
+- [Online Courses and Certifications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md) — structured learning options.
+- [Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) — professional communities and networks.
+- [Banking in Different Regions](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) — jurisdiction-specific institutions and labour-market context.
 
 ---
 
-[← Previous: Banking Associations and Professional Networks](31-associations.md) · [Next: Banking in Different Regions →](33-regional-banking.md) · [Back to main index](../../README.md)
+[← Previous: Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) · [Next: Banking in Different Regions →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
