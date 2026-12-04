@@ -199,7 +199,7 @@
     ],
     "summary": "Tools and datasets for collecting and processing internet-scale financial text and market-related information.",
     "useCase": "Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "repository"
   },
@@ -601,7 +601,7 @@
     ],
     "summary": "A reference implementation of deposit-account and core-banking services for open-banking scenarios.",
     "useCase": "Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "repository"
   },
@@ -767,7 +767,7 @@
     ],
     "summary": "A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.",
     "useCase": "Use it as a readable reference for domain modelling in a multi-product digital-bank prototype; assess maintenance before adopting it.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "repository"
   },
@@ -1016,7 +1016,7 @@
     ],
     "summary": "A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.",
     "useCase": "Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "repository"
   },
@@ -1581,7 +1581,7 @@
     ],
     "summary": "A curated directory of open-source trading systems, backtesting tools and market-data projects.",
     "useCase": "Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "directory"
   },
@@ -1598,7 +1598,7 @@
     ],
     "summary": "A collection of LLM-based trading agents, MCP integrations and related research tools.",
     "useCase": "Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "directory"
   },
@@ -1615,7 +1615,7 @@
     ],
     "summary": "A directory of AI agents for financial research, operations, risk, compliance and accounting.",
     "useCase": "Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "directory"
   },
@@ -1632,7 +1632,7 @@
     ],
     "summary": "A curated collection of research, models and tools applying large language models to financial services.",
     "useCase": "Use it as a literature and tooling discovery index for finance-specific language-model research.",
-    "status": "review",
+    "status": "listed",
     "preview": true,
     "kind": "directory"
   },
