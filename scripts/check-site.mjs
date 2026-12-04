@@ -116,7 +116,7 @@ const faviconPath = path.join(distRoot, 'favicon.svg');
 if (!(await exists(faviconPath))) failures.push('Missing generated SVG favicon: dist/favicon.svg');
 else {
   const favicon = await readFile(faviconPath, 'utf8');
-  if (!/<svg\\b/i.test(favicon) || !/viewBox=/.test(favicon)) failures.push('Generated favicon is not a valid SVG document.');
+  if (!/<svg\b/i.test(favicon) || !/viewBox=/.test(favicon)) failures.push('Generated favicon is not a valid SVG document.');
 }
 const socialPreviewPath = path.join(distRoot, 'social-preview.png');
 if (!(await exists(socialPreviewPath))) failures.push('Missing generated social preview: dist/social-preview.png');
