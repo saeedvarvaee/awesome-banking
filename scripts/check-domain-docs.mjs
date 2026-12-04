@@ -86,7 +86,7 @@ for (let index = 0; index < 35; index += 1) {
     continue;
   }
   const source = await readFile(filePath, 'utf8');
-  const hasNumberedHeading = source.split('\n').some((line) => /^#{1,2}\s+/.test(line) && line.trim().startsWith(number + '. '));
+  const hasNumberedHeading = source.split('\n').some((line) => { const match = line.match(/^#{1,2}\s+(0?\d+)\.\s+/); return match && Number(match[1]) === index + 1; });
   if (!hasNumberedHeading) failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
 }
 
@@ -97,8 +97,8 @@ const readmes = [
 for (const [locale, filename] of readmes) {
   const source = await readFile(path.join(root, filename), 'utf8');
   const rows = source.split('\n').map((line) => {
-    const match = line.match(/^\s*0?(\d{1,2})\.\s+\[[^\]]+\]\(docs\/domains\/([^)]+)\).*?(?:\[([^\]]+)\]\((https:\/\/saeedvarvaee\.github\.io\/awesome-banking\/([^/]+)\/knowledge\/([^/]+)\/)\))?/);
-    return match ? { number: Number(match[1]), file: match[2], webLocale: match[5], slug: match[6] } : null;
+    const match = line.match(/^\s*0?(\d{1,2})\.\s+\[[^\]]+\]\(docs\/domains\/([^)]+)\).*?\[[^\]]+\]\(https:\/\/saeedvarvaee\.github\.io\/awesome-banking\/([^/]+)\/knowledge\/([^/]+)\/\)/);
+    return match ? { number: Number(match[1]), file: match[2], webLocale: match[3], slug: match[4] } : null;
   }).filter(Boolean);
   if (rows.length !== 35) failures.push(filename + ': expected 35 numbered domain index rows; found ' + rows.length + '.');
   rows.forEach((row, index) => {
