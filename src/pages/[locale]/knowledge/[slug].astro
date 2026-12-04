@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
+import GlossarySource from '../../../../docs/domains/34-glossaries.md';
 import { categories, resources } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
 import { localizedCategoryTitle, localizedCategoryDescription } from '../../../data/category-locales';
@@ -147,6 +148,14 @@ const accessLabels = {
         ))}</div> : <p class="empty-state">No project has been mapped to this category yet.</p>}
       </div>
     </section>
+  {category.id === 'glossaries' ? (
+    <section class="source-domain-content" aria-labelledby="source-domain-content-title">
+      <div class="source-domain-content-inner">
+        <p class="section-kicker">{locale === 'fa' ? 'مرجع کامل اصطلاحات و منابع' : 'COMPLETE DOMAIN REFERENCE'}</p>
+        <GlossarySource />
+      </div>
+    </section>
+  ) : null}
   </main>
   {locale === 'en' && guide ? (
     <section class="field-guide" aria-labelledby="field-guide-title">
@@ -702,6 +711,16 @@ const accessLabels = {
 </BaseLayout>
 
 <style>
+    .source-domain-content{padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#fff;color:#172438}
+    .source-domain-content-inner{max-width:var(--content-width);margin-inline:auto}
+    .source-domain-content h2{margin:0 0 1rem;font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.3}
+    .source-domain-content h3{margin:2rem 0 .75rem;padding-top:1.1rem;border-top:1px solid #e1e6ed;font-size:1.2rem;line-height:1.5}
+    .source-domain-content p,.source-domain-content li{color:#596579;font-size:.9rem;line-height:1.85}
+    .source-domain-content ul{padding-inline-start:1.35rem}
+    .source-domain-content li+li{margin-top:.45rem}
+    .source-domain-content a{color:#8b6a30;text-decoration:none;overflow-wrap:anywhere}
+    .source-domain-content a:hover{text-decoration:underline}
+    .source-domain-content code{overflow-wrap:anywhere}
     .resource-card-heading{display:flex;align-items:center;gap:1rem;margin:.75rem 0}
     .resource-card-image{width:96px;height:64px;flex:0 0 96px;object-fit:contain;border:1px solid #e1e6ed;border-radius:12px;background:#fff;padding:.25rem}
     .resource-card-heading h3{margin:.35rem 0 0}
