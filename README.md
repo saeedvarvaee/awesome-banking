@@ -890,6 +890,11 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 
 - [#004 · Dexter](#project-004)
 - [#070 · FinanceToolkit](#project-070)
+- [#125 · Trade Finance and Logistics Demo](#project-125)
+- [#126 · Optima Payment ERPNext App](#project-126)
+- [#127 · Export LC for ERPNext](#project-127)
+- [#128 · Import LC for ERPNext](#project-128)
+- [#129 · OpenBoxes](#project-129)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -6019,6 +6024,11 @@ The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OP
 - [#091 · Moov Wire](#project-091)
 - [#092 · Moov Wire20022](#project-092)
 - [#097 · Awesome Finance Agents](#project-097)
+- [#125 · Trade Finance and Logistics Demo](#project-125)
+- [#126 · Optima Payment ERPNext App](#project-126)
+- [#127 · Export LC for ERPNext](#project-127)
+- [#128 · Import LC for ERPNext](#project-128)
+- [#129 · OpenBoxes](#project-129)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
