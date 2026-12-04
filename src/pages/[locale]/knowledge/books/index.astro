@@ -11,10 +11,10 @@ const base = import.meta.env.BASE_URL;
 const books = [
  { title: 'The Ascent of Money', author: 'Niall Ferguson', isbn: '9780143116172', href: 'https://www.penguinrandomhouse.com/books/302900/the-ascent-of-money-by-niall-ferguson/', topic: 'Financial history' },
  { title: 'The House of Morgan', author: 'Ron Chernow', isbn: '9780802144652', cover: 'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217', href: 'https://groveatlantic.com/book/the-house-of-morgan/', topic: 'Banking dynasties' },
- { title: 'Titan', author: 'Ron Chernow', isbn: '9780679438083', href: 'https://books.google.com/books?id=WFONPwAACAAJ', topic: 'Rockefeller biography' },
- { title: 'The House of Rothschild', author: 'Niall Ferguson', isbn: '9780140286625', href: 'https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625', topic: 'Banking family history' },
+ { title: 'Titan: The Life of John D. Rockefeller, Sr.', author: 'Ron Chernow', isbn: '9780679438083', href: 'https://books.google.com/books?id=WFONPwAACAAJ', topic: 'Rockefeller biography' },
+ { title: 'The House of Rothschild: Money\'s Prophets, 1798–1848', author: 'Niall Ferguson', isbn: '9780140286625', href: 'https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625', topic: 'Banking family history' },
  { title: 'The Warburgs', author: 'Ron Chernow', isbn: '9780525431831', href: 'https://ronchernow.com/the-warburgs/', topic: 'Financial biographies' },
- { title: 'Lords of Finance', author: 'Liaquat Ahamed', isbn: '9780143116806', href: 'https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/', topic: 'Central banking' },
+ { title: 'Lords of Finance: The Bankers Who Broke the World', author: 'Liaquat Ahamed', isbn: '9780143116806', href: 'https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/', topic: 'Central banking' },
  { title: "The Bankers' New Clothes", author: 'Anat Admati and Martin Hellwig', isbn: '9780691156842', href: 'https://press.princeton.edu/books/paperback/9780691156842/the-bankers-new-clothes', topic: 'Bank regulation' },
  { title: 'The Courage to Act', author: 'Ben S. Bernanke', isbn: '9780393247213', href: 'https://books.google.com/books?q=The+Courage+to+Act+Ben+Bernanke', topic: 'Crisis leadership' },
 ];
@@ -40,16 +40,11 @@ function parseCatalogue(source: string): CatalogueGroup[] {
   seen.add(key);
   current.books.push({ title: title[1].trim(), href: title[2], cover: image[1], author: author ? author[1].trim() : 'Author details in catalogue', note: cells[2].replace(/<[^>]+>/g, '').trim() });
  }
- const featuredAliases = new Set<string>([
-  'titan: the life of john d. rockefeller, sr.',
-  'lords of finance: the bankers who broke the world',
-  "the house of rothschild: money's prophets, 1798–1848"
- ]);
  return groups.map((group: CatalogueGroup) => ({
   ...group,
   books: group.books.filter((book: CatalogueBook) => {
    const key = book.title.toLocaleLowerCase();
-   return !books.some((featured: { title: string }) => featured.title.toLocaleLowerCase() === key) && !featuredAliases.has(key);
+   return !books.some((featured: { title: string }) => featured.title.toLocaleLowerCase() === key);
   })
  })).filter((group: CatalogueGroup) => group.books.length > 0);
 }
