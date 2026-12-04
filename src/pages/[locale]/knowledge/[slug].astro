@@ -572,6 +572,22 @@ const accessLabels = {
             <section class="supervisory-directory"><h4>Separate supervisory and deposit-insurance authorities</h4><p>These bodies should not be mislabelled as central banks. Some central banks also supervise banks, while other jurisdictions assign supervision or deposit insurance to separate agencies.</p><div class="directory-grid">{supervisoryAuthorities.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction}</small><p>{item.role}</p></article>)}</div></section>
           </section>
         ) : null}
+        {guide.cyberSections?.length ? (
+          <section class="domain-library cyber-library">
+            <p class="section-kicker">08 / BANKING CYBERSECURITY AND OPERATIONAL RESILIENCE</p>
+            <h3>Security engineering, financial-sector programmes and authoritative sources</h3>
+            <p class="domain-intro">A curated map of defensive tools, threat-intelligence platforms, authorised testing projects, financial-sector programmes and official legal sources. Inclusion is not an endorsement or security audit. Verify maintenance, licence, scope and jurisdiction before adoption.</p>
+            {guide.cyberSections.map((section) => (
+              <div class="blockchain-resource-group">
+                <h4>{section.title}</h4><p>{section.description}</p>
+                <div class="domain-card-grid">{section.items.map((item) => (
+                  <article><h4><a href={item.url} target="_blank" rel="noopener noreferrer">{item.name} ↗</a></h4><p>{item.description}</p></article>
+                ))}</div>
+              </div>
+            ))}
+            <p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md">Open the complete cybersecurity and operational resilience field guide ↗</a></p>
+          </section>
+        ) : null}
         {guide.blockchainSections?.length ? (
           <section class="domain-library blockchain-library">
             <p class="section-kicker">07 / BLOCKCHAIN AND DIGITAL-ASSET LANDSCAPE</p>

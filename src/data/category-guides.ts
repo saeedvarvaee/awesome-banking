@@ -71,6 +71,7 @@ export interface CategoryGuide {
   fintechInnovation?: { theme: string; applications: string; constraints: string; readiness: string }[];
   fintechResearch?: { source: string; coverage: string; use: string; limitation: string }[];
   blockchainSections?: { title: string; description: string; items: { name: string; description: string; url: string }[] }[];
+  cyberSections?: { title: string; description: string; items: { name: string; description: string; url: string }[] }[];
 }
 
 export const categoryGuides: Record<string, CategoryGuide> = {
@@ -1661,13 +1662,109 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     illustrativeExample: "Illustrative only: 24 substantiated cases from 600 investigated alerts gives 4%. A low or high rate is not a quality verdict without typology coverage, false-negative testing and risk context.",
     analystQuestions: ['Does the control identify the typology it is designed for?', 'Are thresholds calibrated to customer and product risk?', 'Can investigators reconstruct why a decision was made?'],
   },
+
   'cyber-resilience': {
-    operatingFocus: 'Identify important business services, map people, processes, technology and third parties, set impact tolerances and test the ability to remain within them during disruption.',
-    metrics: ['Service availability and recovery time', 'Recovery point and data-loss exposure', 'Critical vulnerability remediation time', 'Third-party concentration and incident frequency'],
-    controlPoints: ['Test backup restoration and immutable recovery copies', 'Exercise incident command, communications and regulator notification', 'Assess subcontractors and fourth-party dependencies'],
-    formula: "Recovery time objective (RTO) measures the target time to restore a service; recovery point objective (RPO) measures tolerable data loss in time.",
-    illustrativeExample: "Illustrative only: an RTO of 2 hours and RPO of 15 minutes mean the service should be restored within two hours with no more than 15 minutes of data loss. Validate both through recovery exercises.",
-    analystQuestions: ['Which customer service would fail first under a severe disruption?', 'Can the bank recover cleanly from compromised credentials or systems?', 'Have impact tolerances been tested with realistic scenarios?'],
+    operatingFocus: 'Start with critical customer and market services, map every dependency, set disruption tolerances, and connect cyber controls to the ability to prevent, detect, respond, recover and learn. A bank is not resilient merely because it owns security tools or maintains a backup data centre.',
+    formula: 'Residual cyber risk = inherent likelihood × inherent impact adjusted for control effectiveness, exposure, dependency and recovery capability. Service availability = (agreed service time − unplanned unavailable time) / agreed service time.',
+    illustrativeExample: 'Illustrative only: for an instant-payments service, map mobile/API channels, identity, fraud decisioning, payment switch, ledger, network, cloud/telecom suppliers and settlement rail. Define an impact tolerance, test degraded service, restore data, reconcile transactions and verify settlement integrity before declaring recovery.',
+    metrics: ['Critical-service availability and disruption duration', 'Impact-tolerance, RTO and RPO test attainment', 'Mean time to detect, contain and recover with explicit definitions', 'Critical vulnerabilities overdue, weighted by exposure and exploitation', 'Privileged identity and phishing-resistant MFA coverage', 'Logging, EDR and detection coverage for critical assets', 'Immutable backup coverage and successful clean-room restore tests', 'Critical supplier concentration, exit readiness and test coverage', 'Fraud losses, account takeover and payment-recall outcomes', 'Open high-risk findings, remediation age and recurrence rate'],
+    controlPoints: ['Map important business services end to end before selecting controls', 'Separate preventive, detective, response and recovery controls', 'Use least privilege, phishing-resistant MFA, PAM and separation of duties for high-risk workflows', 'Segment production, payment, management, backup and recovery environments', 'Secure software supply chains, APIs, cloud control planes and machine identities', 'Protect keys, logs, backups and transaction integrity independently', 'Test incident response, BCP, DR and cyber recovery against severe but plausible scenarios', 'Assess third-party concentration, subcontractors, portability and executable exit plans', 'Map legal obligations by entity, jurisdiction, service and effective date', 'Keep offensive security testing authorised, scoped, isolated and independently reviewed'],
+    analystQuestions: ['Which critical banking services would cause intolerable harm if disrupted?', 'Can every technology, data, people, facility and supplier dependency be mapped?', 'Can the bank recover if identity, management tooling and backups are simultaneously compromised?', 'Are transaction integrity and reconciliation proven after failover?', 'Which third party or shared technology is a common point of failure?', 'Do board metrics measure service impact and recovery rather than tool counts?', 'Are sanctions and legal constraints considered before responding to ransomware demands?', 'Can the institution evidence compliance with the correct legal entity and regulator?'],
+    learningSequence: [
+      { stage: '1. IT and security foundations', objective: 'Learn networking, operating systems, identity, cryptography, databases, cloud fundamentals and secure configuration.' },
+      { stage: '2. Defensive security engineering', objective: 'Study threat modelling, IAM/PAM, endpoint and network controls, vulnerability management, secure SDLC and API security.' },
+      { stage: '3. SOC and incident response', objective: 'Build a lab for log analysis, SIEM, detection engineering, threat intelligence, incident triage and digital forensics.' },
+      { stage: '4. Banking infrastructure', objective: 'Map core banking, payments, SWIFT, cards, ATM/POS, treasury, customer channels and transaction-integrity controls.' },
+      { stage: '5. Operational resilience', objective: 'Perform BIA, service mapping, impact tolerance, RTO/RPO analysis, BCP, DR, cyber recovery and scenario testing.' },
+      { stage: '6. Governance and regulation', objective: 'Map Basel, DORA, NIS2, NIST CSF, ISO 27001, PCI DSS, third-party risk and jurisdiction-specific requirements.' }
+    ],
+    learningResources: [
+      { title: 'NIST Cybersecurity Framework 2.0', publisher: 'NIST', format: 'Free framework and implementation resources', url: 'https://www.nist.gov/cyberframework', description: 'Govern, Identify, Protect, Detect, Respond and Recover outcomes for cybersecurity risk management.', access: 'Free' },
+      { title: 'DORA — Regulation (EU) 2022/2554', publisher: 'European Union / EUR-Lex', format: 'Primary legislation', url: 'https://eur-lex.europa.eu/eli/reg/2022/2554/oj', description: 'EU digital operational resilience requirements for in-scope financial entities.', access: 'Free' },
+      { title: 'Basel operational risk and resilience', publisher: 'Basel Committee on Banking Supervision', format: 'Supervisory standards and consolidated guidelines', url: 'https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr', description: 'Operational risk, operational resilience and third-party risk guidance.', access: 'Free' },
+      { title: 'ISO/IEC 27001:2022 overview', publisher: 'ISO', format: 'Standard overview', url: 'https://www.iso.org/standard/27001', description: 'Information security management system requirements; the full standard is generally paid.', access: 'Overview free; standard paid' },
+      { title: 'CIS Critical Security Controls', publisher: 'Center for Internet Security', format: 'Free controls and implementation guidance', url: 'https://www.cisecurity.org/controls', description: 'Prioritised safeguards for enterprise cyber defence.', access: 'Free' },
+      { title: 'OWASP Web Security Academy', publisher: 'PortSwigger', format: 'Free video lessons and interactive labs', url: 'https://portswigger.net/web-security', description: 'Web application vulnerabilities, testing methodology and safe labs.', access: 'Free' },
+      { title: 'MITRE ATT&CK', publisher: 'MITRE', format: 'Free knowledge base and training resources', url: 'https://attack.mitre.org/', description: 'Adversary tactics and techniques for threat modelling and detection coverage.', access: 'Free' },
+      { title: 'CISA Known Exploited Vulnerabilities Catalog', publisher: 'CISA', format: 'Free vulnerability prioritisation source', url: 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog', description: 'Known exploited vulnerabilities useful for risk-based remediation.', access: 'Free' },
+      { title: 'SWIFT Customer Security Programme', publisher: 'SWIFT', format: 'Financial messaging security programme', url: 'https://www.swift.com/myswift/customer-security-programme', description: 'Customer Security Controls Framework, assessment and attestation resources.', access: 'Core materials subject to programme access' },
+      { title: 'FS-ISAC Resilience Lessons', publisher: 'FS-ISAC', format: 'Financial-sector research and incident lessons', url: 'https://www.fsisac.com/knowledge/resilience/resilience-lessons-from-incidents-and-exercises', description: 'Lessons from financial-sector incidents and exercises.', access: 'Public summary; membership resources vary' },
+      { title: 'CISA Training', publisher: 'CISA', format: 'Free cybersecurity training resources', url: 'https://www.cisa.gov/resources-tools/training', description: 'Cybersecurity and critical-infrastructure training materials.', access: 'Free' },
+      { title: 'Microsoft Learn Security', publisher: 'Microsoft', format: 'Free technical learning paths', url: 'https://learn.microsoft.com/en-us/training/browse/?products=security', description: 'Identity, cloud security, incident response and platform-specific learning.', access: 'Free' }
+    ],
+    practicalExercises: [
+      { title: 'Map an instant-payments service', task: 'Draw the end-to-end service, dependencies, trust boundaries, failure modes, impact tolerance, RTO and RPO.', source: 'Basel operational resilience and DORA', url: 'https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr' },
+      { title: 'Build an isolated SOC lab', task: 'In a local lab, ingest sample endpoint and network logs into Wazuh or another SIEM; add Sigma detections and document false positives.', source: 'Wazuh and Sigma documentation', url: 'https://github.com/wazuh/wazuh' },
+      { title: 'Write a ransomware playbook', task: 'Define command roles, evidence preservation, payment containment, legal escalation, clean-room recovery and customer communications.', source: 'CISA and NIST incident-response guidance', url: 'https://www.cisa.gov/stopransomware' },
+      { title: 'Test backup integrity', task: 'Restore synthetic banking data into an isolated environment, verify checksums and transaction reconciliation, and record actual RTO/RPO.', source: 'NIST and ISO 22301 principles', url: 'https://www.nist.gov/cyberframework' },
+      { title: 'Map DORA controls', task: 'Create a control matrix with legal entity, article, owner, evidence, testing frequency, third-party dependency and remediation status.', source: 'EUR-Lex and EBA DORA materials', url: 'https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act' }
+    ],
+    cyberSections: [
+      { title: 'Security operations and defensive platforms', description: 'SIEM, endpoint visibility, network detection and incident-response infrastructure. Verify deployment model, maintenance and licence before production use.', items: [
+        { name: 'Wazuh', description: 'Open-source security monitoring, endpoint telemetry, log analysis and configuration assessment.', url: 'https://github.com/wazuh/wazuh' },
+        { name: 'Security Onion', description: 'Integrated network security monitoring and threat-hunting distribution.', url: 'https://github.com/Security-Onion-Solutions/securityonion' },
+        { name: 'osquery', description: 'Endpoint state and telemetry exposed through SQL tables.', url: 'https://github.com/osquery/osquery' },
+        { name: 'Velociraptor', description: 'Endpoint visibility, incident response and digital forensics.', url: 'https://github.com/Velocidex/velociraptor' },
+        { name: 'Zeek', description: 'Protocol-aware network security monitoring and rich telemetry.', url: 'https://github.com/zeek/zeek' },
+        { name: 'Suricata', description: 'Network IDS/IPS and network security monitoring engine.', url: 'https://github.com/OISF/suricata' },
+        { name: 'Falco', description: 'Runtime threat detection for hosts, containers and Kubernetes.', url: 'https://github.com/falcosecurity/falco' },
+        { name: 'Tetragon', description: 'eBPF-based runtime security observability and enforcement.', url: 'https://github.com/cilium/tetragon' }
+      ]},
+      { title: 'Threat intelligence, SOAR and incident response', description: 'Collect, enrich, share and operationalise threat intelligence. Treat indicators as time-sensitive evidence, not proof of compromise.', items: [
+        { name: 'MISP', description: 'Threat-intelligence sharing and structured indicators.', url: 'https://github.com/MISP/MISP' },
+        { name: 'OpenCTI', description: 'Cyber threat-intelligence knowledge platform.', url: 'https://github.com/OpenCTI-Platform/opencti' },
+        { name: 'Shuffle', description: 'Security workflow automation and SOAR.', url: 'https://github.com/Shuffle/Shuffle' },
+        { name: 'TheHive', description: 'Security incident case management; verify current edition, maintenance and licence.', url: 'https://github.com/TheHive-Project/TheHive' },
+        { name: 'DFIR IRIS', description: 'Collaborative incident-response and investigation case management.', url: 'https://github.com/dfir-iris/iris-web' },
+        { name: 'Sigma', description: 'Portable detection-rule format for log analytics.', url: 'https://github.com/SigmaHQ/sigma' }
+      ]},
+      { title: 'Application, cloud and supply-chain security', description: 'Secure the software lifecycle, APIs, cloud infrastructure, containers, dependencies and build artefacts.', items: [
+        { name: 'OWASP ZAP', description: 'Open-source web application security testing proxy and scanner.', url: 'https://github.com/zaproxy/zaproxy' },
+        { name: 'Semgrep', description: 'Static analysis and code security checks.', url: 'https://github.com/semgrep/semgrep' },
+        { name: 'Trivy', description: 'Vulnerability, misconfiguration, secret and SBOM scanning.', url: 'https://github.com/aquasecurity/trivy' },
+        { name: 'Gitleaks', description: 'Secret detection for repositories and files.', url: 'https://github.com/gitleaks/gitleaks' },
+        { name: 'Checkov', description: 'Infrastructure-as-code security analysis.', url: 'https://github.com/bridgecrewio/checkov' },
+        { name: 'Dependency-Track', description: 'Software composition and SBOM risk tracking.', url: 'https://github.com/DependencyTrack/dependency-track' },
+        { name: 'Cosign', description: 'Signing and verification of software artefacts.', url: 'https://github.com/sigstore/cosign' },
+        { name: 'Greenbone Community Edition', description: 'Open vulnerability-management components.', url: 'https://github.com/greenbone' }
+      ]},
+      { title: 'Ethical testing and adversary emulation', description: 'Dual-use tools belong in isolated labs and explicitly authorised engagements with written scope, rules of engagement and emergency stop procedures.', items: [
+        { name: 'MITRE CALDERA', description: 'Automated adversary emulation for controlled defensive validation.', url: 'https://github.com/mitre/caldera' },
+        { name: 'Atomic Red Team', description: 'Small tests mapped to ATT&CK techniques for validating defensive controls.', url: 'https://github.com/redcanaryco/atomic-red-team' },
+        { name: 'Stratus Red Team', description: 'Cloud attack-technique simulations for authorised test environments.', url: 'https://github.com/DataDog/stratus-red-team' },
+        { name: 'Metasploit Framework', description: 'Penetration-testing framework for authorised labs and assessments.', url: 'https://github.com/rapid7/metasploit-framework' },
+        { name: 'BloodHound', description: 'Identity and Active Directory attack-path analysis for defensive exposure review.', url: 'https://github.com/SpecterOps/BloodHound' },
+        { name: 'OWASP Juice Shop', description: 'Intentionally vulnerable application for isolated security training.', url: 'https://github.com/juice-shop/juice-shop' }
+      ]},
+      { title: 'AI security and agent evaluation', description: 'Use these projects to test AI systems and agent workflows. Never grant an autonomous agent unrestricted production access or permission to move funds or disable controls.', items: [
+        { name: 'garak', description: 'LLM vulnerability scanning and robustness testing.', url: 'https://github.com/NVIDIA/garak' },
+        { name: 'promptfoo', description: 'Prompt, model and red-team evaluation with regression testing.', url: 'https://github.com/promptfoo/promptfoo' },
+        { name: 'PyRIT', description: 'Framework for assessing generative-AI system risks.', url: 'https://github.com/Azure/PyRIT' },
+        { name: 'Giskard', description: 'Testing and evaluation for AI/ML systems.', url: 'https://github.com/Giskard-AI/giskard' },
+        { name: 'Inspect AI', description: 'Framework for evaluating AI systems.', url: 'https://github.com/UKGovernmentBEIS/inspect_ai' }
+      ]},
+      { title: 'Financial-sector programmes, standards and supervisors', description: 'Primary sources for banking-specific cyber resilience, testing, supervision and incident lessons.', items: [
+        { name: 'SWIFT Customer Security Programme', description: 'Customer Security Controls Framework and attestation for SWIFT-connected institutions.', url: 'https://www.swift.com/myswift/customer-security-programme' },
+        { name: 'FS-ISAC', description: 'Financial-sector information sharing, threat intelligence and resilience exercises.', url: 'https://www.fsisac.com/' },
+        { name: 'TIBER-EU', description: 'ECB framework for threat-intelligence-led ethical red teaming.', url: 'https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html' },
+        { name: 'UK CBEST and STAR-FS', description: 'Threat-led cyber resilience testing approaches for financial institutions.', url: 'https://www.bankofengland.co.uk/financial-stability/operational-resilience-of-the-financial-sector' },
+        { name: 'BIS operational resilience', description: 'Basel operational risk, resilience and third-party risk standards.', url: 'https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr' },
+        { name: 'EBA DORA hub', description: 'EU supervisory materials on digital operational resilience.', url: 'https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act' },
+        { name: 'Banca d’Italia cyber security', description: 'Italian financial-sector cyber risk and supervisory context.', url: 'https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html' },
+        { name: 'DBS Tech Future Town and R.I.S.E.', description: 'Publicly disclosed bank technology-resilience blueprint covering Predict–Prevent–Detect–Recover, mainframe transformation, governance, observability and cyber controls.', url: 'https://www.dbs.com/annualreports/2025/cio-statement.html' },
+        { name: 'OCBC Cybersecurity Programme', description: 'Public bank programme describing review, security transformation, monitoring, penetration tests, cyber exercises and disaster-recovery tests.', url: 'https://www.ocbc.com/group/sustainability/responsible-business/our-cybersecurity-programme' },
+        { name: 'JPMorgan Chase Information Security', description: 'Annual-report disclosures on global cyber operations, monitoring, incident response, technology governance and supplier risk.', url: 'https://www.jpmorganchase.com/ir/annual-report' },
+        { name: 'OCC Cybersecurity and Financial System Resilience Report', description: 'US banking supervisor perspective on cyber threats, information sharing and systemic operational risk.', url: 'https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/files/pub-2026-cybersecurity-report.pdf' },
+        { name: 'ENISA Finance Threat Landscape', description: 'EU-level analysis of cyber incidents, attack patterns and threats affecting the finance sector.', url: 'https://www.enisa.europa.eu/topics/cybersecurity-of-critical-sectors/finance' }
+      ]},
+      { title: 'Sanctions and official legal sources', description: 'Sanctions obligations are jurisdiction- and nexus-dependent. Use official consolidated sources and legal review; do not attempt to evade restrictions.', items: [
+        { name: 'UN Security Council Consolidated List', description: 'Official UN sanctions list.', url: 'https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list' },
+        { name: 'OFAC Sanctions List Service', description: 'Official US Treasury sanctions data and list downloads.', url: 'https://ofac.treasury.gov/sanctions-list-service' },
+        { name: 'EU Sanctions Map', description: 'Official European Union restrictive-measures information.', url: 'https://www.sanctionsmap.eu/' },
+        { name: 'UK Sanctions List', description: 'Official UK sanctions designation list.', url: 'https://www.gov.uk/government/publications/the-uk-sanctions-list' },
+        { name: 'FATF Recommendations', description: 'International AML/CFT standards relevant to financial crime and sanctions risk.', url: 'https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html' }
+      ]}
+    ]
   },
   'trade-finance': {
     operatingFocus: 'Follow the commercial transaction, documents, payment undertaking, goods movement and bank obligations. Evaluate documentary compliance separately from the commercial quality and performance of the underlying trade.',
