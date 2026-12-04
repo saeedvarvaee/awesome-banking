@@ -2,7 +2,7 @@
 
 ## 21. Trade Finance and International Banking
 
-> **Complete field guide:** [Trade Finance and International Banking](docs/TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
+> **Complete field guide:** [Trade Finance and International Banking](../TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
 
 ### Core Topics
 
