@@ -23,15 +23,15 @@ function parseCatalogue(source) {
  const groups = [];
  const seen = new Set();
  let current = null;
- for (const line of source.split('\\n')) {
-  const heading = line.match(/^## (\\d{2}\\. .+)$/);
+ for (const line of source.split('\n')) {
+  const heading = line.match(/^## (\d{2}\. .+)$/);
   if (heading) { current = { title: heading[1], books: [] }; groups.push(current); continue; }
   if (!current || !line.startsWith('| <img src=')) continue;
   const cells = line.split('|').slice(1, -1).map(cell => cell.trim());
   if (cells.length !== 3) continue;
   const image = cells[0].match(/<img src="([^"]+)"/);
-  const title = cells[1].match(/\\*\\*\\[([^\\]]+)\\]\\(([^)]+)\\)\\*\\*/);
-  const author = cells[1].match(/<br\\s*\\/?>([^|]+)/);
+  const title = cells[1].match(/\*\*\[([^\]]+)\]\(([^)]+)\)\*\*/);
+  const author = cells[1].match(/<br\s*\/?>([^|]+)/);
   if (!image || !title) continue;
   const key = title[1].trim().toLocaleLowerCase();
   if (seen.has(key)) continue;
@@ -42,7 +42,6 @@ function parseCatalogue(source) {
 }
 const catalogueGroups = parseCatalogue(bookshelfSource);
 const catalogueBookCount = books.length + catalogueGroups.reduce((sum, group) => sum + group.books.length, 0);
-
 const copy = {
  en: { title: 'Books, Biographies & Financial History', kicker: 'THE BANKING BOOKSHELF', intro: 'A curated library spanning banking practice, financial history, banking dynasties, central-bank leadership, political economy, Islamic finance, financial technology, risk and regulation.', home: 'Home', about: 'About', language: 'Language', all: 'Open the complete catalogue', access: 'Access and copyright', accessText: 'Every title links to a publisher, author, library or institutional archive. Free full text is identified separately from previews, borrowing, and purchase pages. Copyrighted books are not mirrored here.', open: 'Explore legal open-access collections', openText: 'Start with FRASER, IIBI digital books, the World Bank Open Knowledge Repository, BIS and IMF publications, DOAB, OAPEN and Project Gutenberg.', catalog: 'Research and reference resources', catalogText: 'Institutional archives, bibliographic discovery services, open-access collections, and the legal access policy.' },
  fa: { title: 'کتابخانه بانکداری، زندگی‌نامه و تاریخ مالی', kicker: 'کتابخانه تخصصی بانکداری', intro: 'مجموعه‌ای گزینش‌شده از کتاب‌های بانکداری، تاریخ مالی، خاندان‌های بانکی، مدیران بانک مرکزی، اقتصاد سیاسی، مالی اسلامی، فناوری مالی، ریسک و مقررات.', home: 'خانه', about: 'درباره', language: 'زبان', all: 'مشاهده فهرست کامل کتاب‌ها', access: 'دسترسی و حقوق نشر', accessText: 'هر عنوان به ناشر، نویسنده، کتابخانه یا آرشیو نهادی پیوند دارد. متن کامل رایگان از پیش‌نمایش، امانت و خرید تفکیک شده است. نسخه غیرمجاز کتاب‌های دارای حق نشر میزبانی نمی‌شود.', open: 'مجموعه‌های قانونی دسترسی آزاد', openText: 'از FRASER، کتاب‌های دیجیتال IIBI، مخزن بانک جهانی، انتشارات BIS و IMF، و پایگاه‌های DOAB و OAPEN شروع کنید.', catalog: 'منابع پژوهشی و کتاب‌شناختی', catalogText: 'آرشیوهای نهادی، پایگاه‌های شناسایی کتاب، مجموعه‌های دسترسی آزاد و سیاست حقوق نشر.' },
@@ -60,7 +59,7 @@ const copy = {
     <section class="books-featured" id="selected-books">
       <div class="section-head"><p class="eyebrow">01 / COMPLETE ILLUSTRATED BOOKSHELF</p><h2>Selected books and biographies</h2><p class="books-count">{catalogueBookCount} illustrated catalogue entries, including the featured shelf and additional titles organized by subject.</p></div>
       <div class="book-grid">{books.map((book) => <article class="book-card"><a class="cover-link" href={book.href} target="_blank" rel="noopener noreferrer"><img src={book.cover ?? ('https://covers.openlibrary.org/b/isbn/' + book.isbn + '-L.jpg?default=false')} alt={'Cover of ' + book.title} loading="eager"/></a><div class="book-meta"><span>{book.topic}</span><h3><a href={book.href} target="_blank" rel="noopener noreferrer">{book.title}</a></h3><p>{book.author}</p><a class="book-access" href={book.href} target="_blank" rel="noopener noreferrer">Publisher / library record ↗</a></div></article>)}</div>
-      {catalogueGroups.map((group) => <div class="catalogue-group"><h3>{group.title}</h3><div class="book-grid">{group.books.map((book) => <article class="book-card"><a class="cover-link" href={book.href} target="_blank" rel="noopener noreferrer"><img src={book.cover} alt={'Cover of ' + book.title} loading="lazy"/></a><div class="book-meta"><span>{group.title.replace(/^\\d{2}\\. /, '')}</span><h3><a href={book.href} target="_blank" rel="noopener noreferrer">{book.title}</a></h3><p>{book.author}</p><p class="book-note">{book.note}</p><a class="book-access" href={book.href} target="_blank" rel="noopener noreferrer">Publisher / library record ↗</a></div></article>)}</div></div>)}
+      {catalogueGroups.map((group) => <div class="catalogue-group"><h3>{group.title}</h3><div class="book-grid">{group.books.map((book) => <article class="book-card"><a class="cover-link" href={book.href} target="_blank" rel="noopener noreferrer"><img src={book.cover} alt={'Cover of ' + book.title} loading="lazy"/></a><div class="book-meta"><span>{group.title.replace(/^\d{2}\. /, '')}</span><h3><a href={book.href} target="_blank" rel="noopener noreferrer">{book.title}</a></h3><p>{book.author}</p><p class="book-note">{book.note}</p><a class="book-access" href={book.href} target="_blank" rel="noopener noreferrer">Publisher / library record ↗</a></div></article>)}</div></div>)}
     </section>
     <section class="books-catalog" id="complete-reading-list"><div class="catalog-heading"><p class="eyebrow">02 / REFERENCE DESK</p><h2>{copy.catalog}</h2><p>{copy.catalogText}</p></div><div class="bookshelf-markdown"><BookshelfResources /></div></section>
     <section class="books-info"><article><p class="eyebrow">02 / OPEN ACCESS</p><h2>{copy.open}</h2><p>{copy.openText}</p><div class="access-links"><a href="https://fraser.stlouisfed.org/">FRASER ↗</a><a href="https://islamic-banking.com/browse-books/">IIBI ↗</a><a href="https://openknowledge.worldbank.org/">World Bank ↗</a><a href="https://www.bis.org/list/publ.htm">BIS ↗</a><a href="https://www.imf.org/en/Publications">IMF ↗</a><a href="https://www.doabooks.org/">DOAB ↗</a><a href="https://www.oapen.org/">OAPEN ↗</a></div></article><article><p class="eyebrow">03 / RIGHTS & ACCESS</p><h2>{copy.access}</h2><p>{copy.accessText}</p><p class="rights-note">A book cover or bibliographic link does not grant permission to download, reproduce, upload, or redistribute the book. Copyright and license terms remain with each rights holder.</p></article></section>
