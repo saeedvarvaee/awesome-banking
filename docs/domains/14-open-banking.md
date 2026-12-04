@@ -1,4 +1,4 @@
-[← Previous: FinTech Ecosystem](13-fintech.md) · [Next: Core Banking Systems →](15-core-banking.md)
+[← Previous: FinTech Ecosystem](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md) · [Next: Core Banking Systems →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/15-core-banking.md)
 
 ## 14. Open Banking and Open Finance
 
@@ -91,4 +91,4 @@
 
 ---
 
-[← Previous: FinTech Ecosystem](13-fintech.md) · [Next: Core Banking Systems →](15-core-banking.md)
+[← Previous: FinTech Ecosystem](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md) · [Next: Core Banking Systems →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/15-core-banking.md)
