@@ -141,7 +141,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[Islamic Finance: Principles and Practice](https://www.e-elgar.com/shop/usd/islamic-finance-9781781001738.html)**<br/>Hans Visser | Hans Visser. Hans Visser. Hans Visser. Hans Visser. |
+| <img src="https://books.google.com/books/content?id=YcXMyAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of Islamic Finance: Principles and Practice" width="84" /> | **[Islamic Finance: Principles and Practice](https://www.e-elgar.com/shop/usd/islamic-finance-9781781001738.html)**<br/>Hans Visser | Hans Visser. Hans Visser. Hans Visser. Hans Visser. Hans Visser. |
 | <img src="https://covers.openlibrary.org/b/id/7479704-M.jpg" alt="Cover of An Introduction to Islamic Finance: Theory and Practice" width="84" /> | **[An Introduction to Islamic Finance: Theory and Practice](https://onlinelibrary.wiley.com/book/10.1002/9781118390474)**<br/>Zamir Iqbal and Abbas Mirakhor | Zamir Iqbal and Abbas Mirakhor. Zamir Iqbal and Abbas Mirakhor. |
 | <img src="https://covers.openlibrary.org/b/id/6917598-M.jpg" alt="Cover of Introduction to Islamic Banking and Finance" width="84" /> | **[Introduction to Islamic Banking and Finance](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118467299)**<br/>Brian Kettell | Brian Kettell. |
 | <img src="https://covers.openlibrary.org/b/id/2283205-M.jpg" alt="Cover of An Introduction to Islamic Finance" width="84" /> | **[An Introduction to Islamic Finance](https://books.google.com/books?q=An+Introduction+to+Islamic+Finance+Muhammad+Taqi+Usmani)**<br/>Muhammad Taqi Usmani | Muhammad Taqi Usmani. |
@@ -156,7 +156,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/id/13213700-M.jpg" alt="Cover of Financial Institutions Management: A Risk Management Approach" width="84" /> | **[Financial Institutions Management: A Risk Management Approach](https://books.google.com/books?q=Financial+Institutions+Management+Saunders+Cornett)**<br/>Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts | Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts. Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts. |
 | <img src="https://covers.openlibrary.org/b/id/1240308-M.jpg" alt="Cover of Bank Asset and Liability Management" width="84" /> | **[Bank Asset and Liability Management](https://books.google.com/books?q=Bank+Asset+and+Liability+Management+Moorad+Choudhry)**<br/>Moorad Choudhry | Moorad Choudhry. Moorad Choudhry. |
-| **Cover not verified** | **[The Handbook of ALM in Banking: Managing New Challenges for Interest Rates, Liquidity and the Balance Sheet](https://www.risk.net/the-handbook-of-alm-in-banking-0)**<br/>Edited by Andreas Bohn and Marije Elkenbracht-Huizing | Second edition, 2017. Risk Books. ISBN 9781782723455 and 9781782720119. |
+| <img src="https://www.riskbooks.com/cdn/shop/files/tho_almib-crop-616pix.png?v=1751976924" alt="Cover of The Handbook of ALM in Banking: Managing New Challenges for Interest Rates, Liquidity and the Balance Sheet" width="84" /> | **[The Handbook of ALM in Banking: Managing New Challenges for Interest Rates, Liquidity and the Balance Sheet](https://www.risk.net/the-handbook-of-alm-in-banking-0)**<br/>Edited by Andreas Bohn and Marije Elkenbracht-Huizing | Edited by Andreas Bohn and Marije Elkenbracht-Huizing. Second edition, 2017. Risk Books. ISBN 9781782723455 and 9781782720119. |
 | <img src="https://covers.openlibrary.org/b/id/2423726-M.jpg" alt="Cover of Managing Credit Risk" width="84" /> | **[Managing Credit Risk](https://books.google.com/books?q=Managing+Credit+Risk+Caouette+Altman+Narayanan)**<br/>John B | John B. Caouette, Edward I. Altman, and Paul Narayanan. |
 | <img src="https://covers.openlibrary.org/b/id/1079724-M.jpg" alt="Cover of Credit Risk Management" width="84" /> | **[Credit Risk Management](https://books.google.com/books?q=Credit+Risk+Management+Joetta+Colquitt)**<br/>Joetta Colquitt | Joetta Colquitt. |
 | <img src="https://covers.openlibrary.org/b/id/6727886-M.jpg" alt="Cover of The Essentials of Risk Management" width="84" /> | **[The Essentials of Risk Management](https://books.google.com/books?q=The+Essentials+of+Risk+Management+Crouhy+Galai+Mark)**<br/>Michel Crouhy, Dan Galai, and Robert Mark | Michel Crouhy, Dan Galai, and Robert Mark. Michel Crouhy, Dan Galai, and Robert Mark. |
@@ -327,6 +327,7 @@ For each future entry, record the exact title, author/editor, publisher, year, e
 ## 24. Contributions
 
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
+
 
 
 
