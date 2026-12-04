@@ -1696,3 +1696,12 @@ A high-quality Awesome Banking record should be identifiable, traceable, accurat
 The catalogue should favor a smaller number of well-described and well-reviewed records over a large collection of weakly classified links. Stable identities and explicit relationships should make the knowledge base more useful as it grows, while controlled vocabularies and validation should prevent the content model from dissolving into inconsistent metadata.
 
 The purpose of this model is not to capture every possible fact about every source. It is to capture the facts that help readers discover, evaluate, understand, and revisit reliable financial knowledge.
+
+
+## 33. Resource provenance and lifecycle metadata
+
+The `BankingResource` interface now supports optional `lastVerified`, `jurisdiction`, `audience`, `difficulty`, `license`, `canonicalUrl`, and `maintenanceStatus` fields in addition to `lastEditorialReview`.
+
+These fields are deliberately optional. Contributors must not populate them from assumptions or from a resource's mere public availability. In particular, a publicly reachable page is not evidence of an open-source license, and an HTTP response is not evidence that a software project is actively maintained.
+
+See [EDITORIAL_METADATA_AND_PARITY.md](EDITORIAL_METADATA_AND_PARITY.md) for field definitions, controlled values, review workflow and current localization boundaries.
