@@ -18,7 +18,7 @@ const localizedChrome = {
   hi: { title: 'विकास रोडमैप', intro: 'Awesome Banking में उपलब्ध क्षमताओं, जारी कार्य और दीर्घकालिक दिशा का सार्वजनिक विवरण।', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', skip: 'मुख्य सामग्री पर जाएँ', updated: 'रोडमैप स्थिति · 4 दिसंबर 2026', notice: 'विवरण फिलहाल अंग्रेज़ी में उपलब्ध हैं। स्थानीयकरण कार्य के तहत इनका क्रमशः अनुवाद किया जाएगा।', completed: 'पूरा', progress: 'जारी', planned: 'नियोजित', foundation: 'पूर्ण आधारभूत कार्य', current: 'वर्तमान प्राथमिकताएँ', future: 'दीर्घकालिक उत्पाद विकास', noteTitle: 'रोडमैप कैसे पढ़ें', note: 'स्थिति रिपॉज़िटरी में वास्तविक कार्यान्वयन को दर्शाती है, किसी वादे या समय-सीमा को नहीं। किसी सुविधा को पूरा तभी माना जाता है जब उसका कार्यान्वयन और सत्यापन हो चुका हो।' },
   fr: { title: 'Feuille de route', intro: 'Une vue publique des fonctionnalités livrées, des travaux en cours et de l’orientation à long terme d’Awesome Banking.', home: 'Accueil', about: 'À propos', language: 'Langue', skip: 'Aller au contenu', updated: 'État de la feuille de route · 4 décembre 2026', notice: 'Les détails des éléments sont actuellement présentés en anglais. Leur traduction sera réalisée progressivement dans le cadre de la localisation.', completed: 'Livré', progress: 'En cours', planned: 'Prévu', foundation: 'Socle achevé', current: 'Priorités actuelles', future: 'Développement produit à plus long terme', noteTitle: 'Comment lire cette feuille de route', note: 'Les statuts reflètent l’implémentation réelle dans le dépôt, et non une promesse ou une date de livraison. Une fonctionnalité n’est considérée comme livrée qu’après implémentation et validation.' },
 };
-const chrome = localizedChrome[locale] ?? localizedChrome.en;
+const chrome = localizedChrome[locale as keyof typeof localizedChrome] ?? localizedChrome.en;
 const en = {
   sections: [
     { title: chrome.foundation, description: 'Core infrastructure that is already implemented and maintained.', items: [
@@ -78,7 +78,7 @@ const fa = {
   ],
 };
 const content = locale === 'fa' ? fa : en;
-const statusLabel = { done: chrome.completed, progress: chrome.progress, planned: chrome.planned };
+const statusLabel: Record<string, string> = { done: chrome.completed, progress: chrome.progress, planned: chrome.planned };
 const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={chrome.title + ' | Awesome Banking'} description={chrome.intro}>
