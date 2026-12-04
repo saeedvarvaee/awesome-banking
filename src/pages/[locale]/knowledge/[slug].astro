@@ -200,6 +200,28 @@ const accessLabels = {
             <div class="directory-source-links"><a href="https://hoghogh.ai/circulars/c-b8d1fc69" target="_blank" rel="noopener noreferrer">Reproduced text of the 1398 Central Bank circular ↗</a><a href="https://estandards.aaoifi.com/aaoifi-standards" target="_blank" rel="noopener noreferrer">AAOIFI standards, including procrastinating debtor ↗</a></div>
           </section>
         ) : null}
+        {guide.riskDomains?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">01 / BANK-WIDE RISK TAXONOMY</p>
+            <h3>Risk domains, transmission channels and management disciplines</h3>
+            <p class="domain-intro">Risk categories are analytically distinct but operationally connected. A single event can transmit through credit quality, market prices, funding, liquidity, capital, operations and confidence. Assess both each risk and the interaction between them.</p>
+            <div class="domain-card-grid">{guide.riskDomains.map((item) => <article><h4>{item.title}</h4><p><strong>Scope</strong> · {item.scope}</p><p><strong>How it transmits</strong> · {item.transmission}</p><p><strong>Measurement methods</strong> · {item.methods}</p><small><strong>Management and controls</strong> · {item.controls}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.riskGovernance?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">02 / GOVERNANCE AND CONTROL ARCHITECTURE</p>
+            <h3>From board oversight to evidence of control effectiveness</h3>
+            <div class="domain-card-grid">{guide.riskGovernance.map((item) => <article><h4>{item.pillar}</h4><p>{item.practice}</p><small><strong>Evidence to inspect</strong> · {item.evidence}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.riskMethods?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">03 / MEASUREMENT AND ANALYTICAL METHODS</p>
+            <h3>What each method can and cannot tell you</h3>
+            <div class="domain-card-grid">{guide.riskMethods.map((item) => <article><h4>{item.method}</h4><p><strong>Purpose</strong> · {item.purpose}</p><small><strong>Limitations</strong> · {item.limitations}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.riskFramework?.length ? (
           <section class="domain-library">
             <p class="section-kicker">07 / RISK AND CONTROL FRAMEWORK</p>
