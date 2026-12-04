@@ -20,20 +20,18 @@ A 403 is not evidence that a source is deleted. Institutional sites may block au
 
 The 4 December 2026 run checked 71 curated URLs:
 
-- 66 responded with HTTP 2xx or 3xx.
+- 68 responded with HTTP 2xx or 3xx.
 - 0 were confirmed broken (404 or 410).
 - 0 returned transient 5xx errors.
-- 5 were inconclusive because the server returned HTTP 403.
+- 3 were inconclusive because the server returned HTTP 403.
 
-The five inconclusive destinations were:
+The three inconclusive destinations were:
 
 - FATF Recommendations — `https://www.fatf-gafi.org/en/topics/fatf-recommendations.html`
 - FATF Guidance and Best Practices — `https://www.fatf-gafi.org/en/publications.html`
 - Islamic Financial Services Board — `https://www.ifsb.org/`
-- IMF Online Learning — `https://www.imf.org/en/capacity-development/online-learning`
-- IMF Podcasts — `https://www.imf.org/en/news/podcasts`
 
-These sources remain listed. Their 403 responses require human/browser verification, not deletion.
+These sources remain listed. Their 403 responses require human/browser verification, not deletion. IMF Online Learning and IMF Podcasts returned successful responses in the later post-merge run.
 
 ## Open-source repository maintenance
 
@@ -52,7 +50,9 @@ The report uses conservative signals:
 - `no-push-in-12-months`: no push was recorded during the previous 12 months. This triggers editorial review, not an automatic abandoned label.
 - `unknown`: the last push date is unavailable.
 
-An archived upstream repository must have the catalogue lifecycle status `archived`. CI fails if the two disagree. A repository with recent commits is not automatically considered secure, production-ready or maintained by a responsive team.
+An archived upstream repository must have the catalogue lifecycle status `archived`. CI fails if the two disagree. A repository with recent commits is not automatically considered secure, production-ready or maintained by a responsive team. Workflow-failure attention signals are scoped to completed runs on the default branch; failed pull-request experiments are not treated as production repository failures.
+
+The 4 December 2026 post-merge check verified all 93 unique upstream repositories. Four were archived and correctly labelled. Six had no push activity for more than 12 months and were flagged for editorial review: `AI4Finance-Foundation/FinNLP`, `adorsys/ledgers`, `compound-finance/compound-protocol`, `mementum/backtrader`, `mit-dci/opencbdc-tx` and `mojaloop/mojaloop`. None was automatically labelled abandoned.
 
 ## Schedule and report retention
 
