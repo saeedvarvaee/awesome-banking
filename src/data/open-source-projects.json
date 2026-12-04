@@ -2059,7 +2059,7 @@
     ],
     "summary": "An educational Hyperledger-based demonstration of letter-of-credit and proof-of-shipment workflows.",
     "useCase": "Study the transaction model, chaincode, document flow and participant roles. Treat as a historical learning prototype and verify compatibility with current framework releases.",
-    "status": "listed",
+    "status": "research",
     "preview": true,
     "kind": "repository",
     "summaryFa": "نمونه آموزشی مبتنی بر هایپرلجر برای نمایش فرایند اعتبار اسنادی و اثبات حمل.",
