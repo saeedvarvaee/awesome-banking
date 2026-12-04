@@ -3797,44 +3797,86 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ## 15. Core Banking Systems
 
-### Core Banking Concepts
+Core banking systems are the transaction-processing and record-keeping foundation of a bank. This domain covers the business functions, accounting controls, architecture, integration patterns, operational model and transformation programmes behind the systems that maintain customer accounts and financial records.
 
-- Core Banking Architecture
-- Deposit Management
-- Loan Management
-- Customer Information Files
-- General Ledger
-- Product Configuration
-- Transaction Processing
-- Banking APIs
-- Real-Time Processing
-- Multi-Tenant Banking
-- Core Banking Migration
-- Mainframe Banking
-- Cloud-Native Core Banking
-- Event-Driven Architecture
+**Full handbook:** [Core Banking Systems — Architecture, Accounting Integrity, Operations and Modernization](docs/CORE_BANKING_SYSTEMS.md)
 
-### Open-Source Core Banking
+### Core banking scope and system boundaries
 
-- [Apache Fineract](https://github.com/apache/fineract) — Open-source core banking platform.
-- [Mifos X](https://github.com/openMF/mifos-x) — Open-source digital financial services platform.
-- [Mifos Initiative](https://mifos.org/) — Financial inclusion and open-source banking ecosystem.
-- [Apache Fineract Documentation](https://fineract.apache.org/)
-- [Mifos Developer Documentation](https://mifos.readme.io/)
-- [Fineract API](https://github.com/apache/fineract)
+- Core banking system (CBS), system of record, customer and party master, account lifecycle and product factory
+- Deposit products: current/checking, savings, term deposits, notice accounts, certificates, escrow and virtual accounts
+- Lending: facilities, drawdowns, amortisation, repayments, interest accrual, delinquency, restructuring, collateral, covenants, write-off and recovery
+- Transaction engine: validation, authorisation, posting, reversals, idempotency, value dates, audit trail and transaction status
+- Fees, interest, day-count conventions, accruals, capitalisation, rounding, taxes and holiday calendars
+- Sub-ledger, double-entry accounting, chart of accounts, general ledger, suspense accounts and financial close
+- Distinction between core, digital channels, CRM, loan origination, payment hub, settlement infrastructure, risk systems, AML, fraud and data platforms
 
-### Commercial Core Banking Platforms
+### Architecture and engineering
 
-- [Temenos](https://www.temenos.com/)
-- [Thought Machine](https://www.thoughtmachine.net/)
-- [Mambu](https://mambu.com/)
-- [Oracle Financial Services](https://www.oracle.com/financial-services/)
-- [Finastra](https://www.finastra.com/)
-- [FIS](https://www.fisglobal.com/)
-- [Fiserv](https://www.fiserv.com/)
-- [Infosys Finacle](https://www.edgeverve.com/finacle/)
-- [10x Banking](https://www.10xbanking.com/)
-- [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs)
+- Mainframe and integrated core architectures
+- Modular monolith, service-oriented architecture, microservices and composable core
+- Coreless banking, thin ledger, headless core and domain-oriented architecture
+- Hybrid deployment, public/private cloud, SaaS, on-premises and multi-cloud considerations
+- API gateway, OpenAPI, REST, event-driven architecture, Kafka, transactional outbox, event versioning and replay
+- Data ownership, master data, data lineage, CDC, read replicas, analytical offloading and archival
+- High availability, disaster recovery, RTO/RPO, cyber recovery, observability and capacity planning
+- Security architecture: IAM, privileged access, maker-checker, segregation of duties, encryption, secrets, audit and supplier controls
+
+### Banking operations and financial controls
+
+- Online transaction processing, batch processing, end-of-day / close-of-business jobs
+- Product configuration, versioning, effective dating, approval and release governance
+- Customer and account restrictions, dormant accounts, holds, liens, mandates and signatories
+- Payment initiation, routing, clearing, settlement, returns, chargebacks and reconciliation
+- General-ledger mapping, inter-branch accounting, multi-currency and multi-entity controls
+- Reconciliation across core, payment processors, settlement accounts and GL
+- Exception management, suspense ageing, transaction monitoring and operational runbooks
+
+### Modernization, migration and procurement
+
+- Full core replacement, component replacement, augmentation and progressive coexistence
+- Legacy mainframe modernization, greenfield digital banks and cloud-native core adoption
+- Data profiling, cleansing, mapping, parallel run, cutover, rollback and historical-data strategy
+- Reconciliation gates for customer records, accounts, balances, accrued amounts, schedules, pending items and trial balance
+- Vendor due diligence, functional fit, architecture, security, migration risk, implementation model and reference checks
+- Total cost of ownership: licence, implementation, cloud, integration, staffing, support, upgrades, security, migration and exit
+- Contractual exit rights, data portability, service levels, subcontractor visibility and concentration risk
+
+### Standards, reference architectures and official resources
+
+- [Federal Reserve Bank of Kansas City — Core Banking Systems and Options for Modernization](https://www.kansascityfed.org/research/payments-system-research-briefings/core-banking-systems-and-options-for-modernization/) — independent comparison of modernization paths.
+- [BIAN Service Landscape](https://bian.org/deliverables/service-landscape/) — banking service-domain reference architecture.
+- [BIAN Coreless Banking and Deliverables](https://bian.org/deliverables/) — interoperability, APIs and modularization resources.
+- [ISO 20022](https://www.iso20022.org/about-iso-20022) — financial messaging methodology and message repository.
+- [Apache Fineract documentation](https://fineract.apache.org/docs/stable/) — open core architecture, APIs, events, data and integration.
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) — cybersecurity risk governance and resilience.
+- [Basel Framework](https://www.bis.org/basel_framework/) — prudential context for capital, liquidity and risk management.
+
+### Global core banking platforms
+
+- [Temenos Core](https://www.temenos.com/products/core-banking/) — modular core capabilities across retail, business, corporate, treasury and Islamic banking.
+- [Oracle FLEXCUBE Universal Banking](https://www.oracle.com/financial-services/banking/flexcube/core-banking-software/) — universal banking platform and product configuration.
+- [Oracle FLEXCUBE Documentation](https://docs.oracle.com/en/industries/financial-services/flexcube/index.html) — versioned official documentation libraries.
+- [Infosys Finacle Core Banking](https://www.finacle.com/solution/core-banking-solution/) — product factory, real-time processing, APIs and componentised architecture.
+- [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs) — banking and wider financial-services platform portfolio.
+- [FIS Modern Banking Platform](https://www.fisglobal.com/products/fis-modern-banking-platform) — modular core modernization.
+- [Fiserv Core Platforms](https://www.fiserv.com/en/solutions/core-platforms-for-banks.html) — DNA, Finxact and related core products.
+- [Thought Machine Vault Core](https://www.thoughtmachine.net/vault-core) — programmable, cloud-native core platform.
+- [Mambu Documentation](https://docs.mambu.com/docs/) — composable cloud banking, deposits, lending and APIs.
+- [10x Banking](https://www.10xbanking.com/) and [SBS](https://sbs-software.com/) — additional core platform providers; assess geography and product scope directly.
+
+### Open-source projects and practical tools
+
+- [Apache Fineract](https://github.com/apache/fineract) — inspectable core engine for clients, accounts, deposits, loans, transactions, ledger and APIs.
+- [Mifos X](https://github.com/openMF/mifos-x) and [Mifos Initiative](https://mifos.org/) — financial-inclusion platform and operational ecosystem around Fineract.
+- [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) — high-integrity financial transaction database; not a complete core banking suite.
+- [Adorsys Ledgers](https://github.com/adorsys/ledgers) — ledger and account services for open-banking-oriented scenarios.
+- [Apache Fineract Backoffice UI](https://github.com/apache/fineract-backoffice-ui) — staff-facing interface for Fineract.
+- [Apache Camel](https://github.com/apache/camel) — enterprise integration and routing patterns, not a banking ledger.
+
+**Architecture rule:** a channel, payment rail, ledger database, loan-origination system and core banking suite solve different problems. Classify each resource by its actual role and do not infer a complete bank platform from a single feature or product label.
+
+**Practical work:** design a deposit product, post and reverse a transfer, reconcile a sub-ledger to the GL, trace a payment to settlement, build a migration control matrix and compare enterprise, cloud-native and open-source cores using a five-to-ten-year TCO model.
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
