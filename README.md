@@ -115,6 +115,7 @@ The project provides English, Persian, Arabic, Simplified Chinese, Spanish, Hind
 | Understand the structure of banking | [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) |
 | Find institutions and regulators | [Global banking institutions](#33-banking-in-different-regions) |
 | Study banking technology and software | [Banking technology & software](#25-banking-technology-and-software) |
+| Explore the curated open-source project catalogue | [Browse projects by banking domain](#16-artificial-intelligence-in-banking) · [Payments](#11-payments-and-financial-infrastructure) · [Core banking](#15-core-banking-systems) · [Digital assets](#18-blockchain-digital-assets-and-tokenization) |
 | Find data and research sources | [Research & data desk](https://saeedvarvaee.github.io/awesome-banking/en/research/) |
 | Discover books and biographies | [Books and financial history](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) |
 | Learn through courses and lectures | [Courses and certifications](#29-online-courses-and-certifications) |
@@ -132,6 +133,7 @@ The repository includes implementation standards, editorial policy and research 
 - [Editorial content operations](docs/CONTENT_OPERATIONS.md)
 - [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
 - [Open-source banking and financial infrastructure](docs/OPEN_SOURCE_BANKING_STACK.md)
+- [100-entry open-source project catalogue and editorial status](docs/OPEN_SOURCE_PROJECT_CATALOG.md)
 - [Accessibility requirements](docs/ACCESSIBILITY.md)
 - [Deployment and release operations](docs/DEPLOYMENT.md)
 - [Localization glossary](docs/LOCALIZATION_GLOSSARY.md)
