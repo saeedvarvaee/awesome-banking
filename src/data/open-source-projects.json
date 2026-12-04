@@ -1592,20 +1592,21 @@
   {
     "id": "project-086",
     "number": 86,
-    "name": "GreenLang (repository link unverified)",
-    "repo": null,
-    "url": "https://github.com/search?q=GreenLang&type=repositories",
+    "name": "OS-Climate physrisk",
+    "repo": "os-climate/physrisk",
+    "url": "https://github.com/os-climate/physrisk",
     "categories": [
       "sustainable-finance",
+      "risk-management",
       "banking-data-analytics"
     ],
-    "summary": "The supplied GreenLang GitHub repository address could not be verified as an accessible public repository during review.",
-    "useCase": "Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.",
-    "status": "unverified",
-    "preview": false,
-    "kind": "unverified",
-    "summaryFa": "نشانی مخزن GreenLang ارائه‌شده در فهرست اولیه به‌عنوان مخزن عمومی تأیید نشد.",
-    "useCaseFa": "تا زمان یافتن مخزن رسمی و مجوز روشن، آن را وابستگی متن‌باز معتبر تلقی نکن."
+    "summary": "An open-source engine for bottom-up physical climate-risk assessment of individual assets and operations.",
+    "useCase": "Map borrower sites, collateral and financed assets to climate hazards and vulnerability models, then translate physical impacts into financial-risk analysis.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "موتور متن‌باز ارزیابی ریسک فیزیکی اقلیم برای دارایی‌ها و عملیات.",
+    "useCaseFa": "برای اتصال موقعیت وثیقه و دارایی‌های تأمین‌مالی‌شده به مخاطرات اقلیمی و تحلیل اثر مالی."
   },
   {
     "id": "project-087",
@@ -2305,5 +2306,205 @@
     "kind": "repository",
     "summaryFa": "پروژه متن‌باز OpenSSF Scorecard برای امنیت سایبری و عملیات دفاعی.",
     "useCaseFa": "برای مطالعه، آزمایش کنترل‌شده و ارزیابی دفاعی در محیط مجاز؛ پیش از استقرار، وضعیت نگهداری و مجوز را بررسی کنید."
+  },
+  {
+    "id": "project-125",
+    "number": 125,
+    "name": "OS-Climate physical-risk financial valuation",
+    "repo": "os-climate/osc-physrisk-financial",
+    "url": "https://github.com/os-climate/osc-physrisk-financial",
+    "categories": [
+      "sustainable-finance",
+      "risk-management"
+    ],
+    "summary": "A companion project exploring the financial valuation of physical climate risk.",
+    "useCase": "Use as a research and engineering reference for translating physical climate hazard and vulnerability outputs into financial valuation. Check model assumptions and current project status.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه مکمل برای ارزش‌گذاری مالی ریسک فیزیکی اقلیم.",
+    "useCaseFa": "برای مطالعه تبدیل خروجی مخاطرات و آسیب‌پذیری اقلیمی به ارزش‌گذاری مالی؛ فرض‌های مدل و وضعیت پروژه را بررسی کن."
+  },
+  {
+    "id": "project-126",
+    "number": 126,
+    "name": "OS-Climate hazard",
+    "repo": "os-climate/hazard",
+    "url": "https://github.com/os-climate/hazard",
+    "categories": [
+      "sustainable-finance",
+      "banking-data-analytics"
+    ],
+    "summary": "Open-source tooling for onboarding, creating and transforming climate hazard models.",
+    "useCase": "Explore hazard-data processing and model pipelines that can support asset-level climate-risk assessment; validate source coverage and scientific assumptions.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار متن‌باز برای آماده‌سازی و تبدیل داده‌ها و مدل‌های مخاطرات اقلیمی.",
+    "useCaseFa": "برای ساخت خط لوله داده مخاطرات دارایی‌محور؛ پوشش جغرافیایی و فرض‌های علمی را اعتبارسنجی کن."
+  },
+  {
+    "id": "project-127",
+    "number": 127,
+    "name": "OS-Climate physrisk API",
+    "repo": "os-climate/physrisk-api",
+    "url": "https://github.com/os-climate/physrisk-api",
+    "categories": [
+      "sustainable-finance",
+      "developer-resources"
+    ],
+    "summary": "An API project for exposing physical climate-risk calculations as a service.",
+    "useCase": "Use as an architectural reference for integrating physical climate-risk calculations into a bank's risk-data platform; assess deployment maturity and controls.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه API برای ارائه محاسبات ریسک فیزیکی اقلیم به‌صورت سرویس.",
+    "useCaseFa": "برای طراحی اتصال محاسبات ریسک اقلیمی به پلتفرم داده ریسک بانک؛ بلوغ استقرار و کنترل‌ها را بررسی کن."
+  },
+  {
+    "id": "project-128",
+    "number": 128,
+    "name": "SBTi Finance Tool",
+    "repo": "ScienceBasedTargets/SBTi-finance-tool",
+    "url": "https://github.com/ScienceBasedTargets/SBTi-finance-tool",
+    "categories": [
+      "sustainable-finance",
+      "risk-management",
+      "banking-research"
+    ],
+    "summary": "A Python toolkit for assessing temperature alignment of financial-institution targets and investment or lending portfolios; methodology version must be checked.",
+    "useCase": "Use as a research implementation for portfolio temperature-rating and target-alignment analysis, while checking the methodology version and current SBTi rules.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار پایتونی برای سنجش هم‌راستایی دمایی اهداف و پرتفوی‌های مالی.",
+    "useCaseFa": "برای تحلیل دمای هم‌راستایی پرتفوی و اهداف؛ نسخه روش‌شناسی و قواعد جاری SBTi را بررسی کن."
+  },
+  {
+    "id": "project-129",
+    "number": 129,
+    "name": "Equinox Sustainable Finance Platform",
+    "repo": "open-risk/equinox",
+    "url": "https://github.com/open-risk/equinox",
+    "categories": [
+      "sustainable-finance",
+      "risk-management"
+    ],
+    "summary": "An open-source platform for sustainable project-finance and portfolio-risk management, including geospatial, GHG and Equator Principles concepts.",
+    "useCase": "Study project-level data schemas, geospatial features, environmental and social risk workflows and portfolio reporting. Project documentation warns that it is not production-ready.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم متن‌باز مدیریت ریسک پروژه‌های مالی پایدار و پرتفوی، با داده مکانی و انتشار گازهای گلخانه‌ای.",
+    "useCaseFa": "برای مطالعه شِمای داده پروژه، ریسک‌های محیط‌زیستی و اجتماعی و گزارش پرتفوی؛ مستندات پروژه درباره آماده‌نبودن برای تولید هشدار می‌دهد."
+  },
+  {
+    "id": "project-130",
+    "number": 130,
+    "name": "PyPSA",
+    "repo": "PyPSA/PyPSA",
+    "url": "https://github.com/PyPSA/PyPSA",
+    "categories": [
+      "sustainable-finance",
+      "banking-research"
+    ],
+    "summary": "An open-source framework for optimisation and simulation of electricity and integrated energy systems.",
+    "useCase": "Use energy-system pathways and infrastructure investment scenarios to inform bank analysis of power, renewables, storage, grids and transition-finance pipelines.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب متن‌باز بهینه‌سازی و شبیه‌سازی سامانه‌های برق و انرژی.",
+    "useCaseFa": "برای تحلیل مسیر سرمایه‌گذاری در برق، انرژی تجدیدپذیر، ذخیره‌سازی و شبکه در تأمین مالی گذار."
+  },
+  {
+    "id": "project-131",
+    "number": 131,
+    "name": "pyam IAMC",
+    "repo": "IAMconsortium/pyam",
+    "url": "https://github.com/IAMconsortium/pyam",
+    "categories": [
+      "sustainable-finance",
+      "banking-data-analytics",
+      "banking-research"
+    ],
+    "summary": "A Python package for analysis and visualisation of integrated-assessment and energy-climate scenarios.",
+    "useCase": "Inspect and compare scenario datasets, sector pathways and model outputs used in transition-risk and portfolio-alignment analysis.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "بسته پایتونی تحلیل و نمایش سناریوهای یکپارچه انرژی و اقلیم.",
+    "useCaseFa": "برای مقایسه داده سناریوها، مسیرهای بخشی و خروجی مدل‌ها در تحلیل ریسک گذار و هم‌راستایی پرتفوی."
+  },
+  {
+    "id": "project-132",
+    "number": 132,
+    "name": "Green Metrics Tool",
+    "repo": "green-coding-solutions/green-metrics-tool",
+    "url": "https://github.com/green-coding-solutions/green-metrics-tool",
+    "categories": [
+      "sustainable-finance",
+      "banking-software"
+    ],
+    "summary": "Measures energy use and carbon emissions of software workloads across development and operations; AGPL-3.0-or-later with commercial licensing options stated upstream.",
+    "useCase": "Measure the operational footprint of banking applications, batch jobs, cloud workloads and AI pipelines. Review AGPL obligations, commercial terms and measurement boundaries.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار سنجش انرژی و انتشار کربن بارهای کاری نرم‌افزاری؛ دارای مجوز AGPL و گزینه‌های تجاری اعلام‌شده توسط سازنده.",
+    "useCaseFa": "برای اندازه‌گیری ردپای عملیاتی نرم‌افزار بانکی، پردازش‌های دسته‌ای، ابر و هوش مصنوعی؛ تعهدات AGPL و مرز اندازه‌گیری را بررسی کن."
+  },
+  {
+    "id": "project-133",
+    "number": 133,
+    "name": "Open Climate Investing",
+    "repo": "opentaps/open-climate-investing",
+    "url": "https://github.com/opentaps/open-climate-investing",
+    "categories": [
+      "sustainable-finance",
+      "financial-markets",
+      "banking-research"
+    ],
+    "summary": "A research-oriented application and data project for climate-aware investment and portfolio analysis; activity and data freshness should be checked.",
+    "useCase": "Explore carbon-risk factors, portfolio optimisation and climate-aware investment research. Do not treat historical research outputs as a current production signal.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه پژوهشی برای تحلیل سرمایه‌گذاری و پرتفوی با درنظرگرفتن ریسک اقلیمی.",
+    "useCaseFa": "برای مطالعه عوامل ریسک کربن و بهینه‌سازی پرتفوی؛ خروجی پژوهشی تاریخی را سیگنال معاملاتی روز تلقی نکن."
+  },
+  {
+    "id": "project-134",
+    "number": 134,
+    "name": "Awesome Sustainable Finance",
+    "repo": "open-risk/awesome-sustainable-finance",
+    "url": "https://github.com/open-risk/awesome-sustainable-finance",
+    "categories": [
+      "sustainable-finance",
+      "open-source",
+      "banking-research"
+    ],
+    "summary": "A curated directory of sustainable-finance software, open data, climate-finance models and research resources.",
+    "useCase": "Use as a discovery index for additional software and datasets, then verify each upstream project, licence, maintenance status and data rights independently.",
+    "status": "فهرست گزینش‌شده نرم‌افزارها، داده‌های باز و منابع پژوهشی مالی پایدار.",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "برای کشف ابزارها و داده‌های بیشتر؛ هر مخزن، مجوز، وضعیت نگهداری و حق استفاده از داده را جداگانه بررسی کن."
+  },
+  {
+    "id": "project-135",
+    "number": 135,
+    "name": "Cloud Energy",
+    "repo": "green-coding-solutions/cloud-energy",
+    "url": "https://github.com/green-coding-solutions/cloud-energy",
+    "categories": [
+      "sustainable-finance",
+      "banking-data-analytics"
+    ],
+    "summary": "An open-source model estimating cloud-server power consumption from workload and infrastructure characteristics.",
+    "useCase": "Use as an exploratory input for estimating data-centre and cloud energy demand; validate its assumptions against measured bank infrastructure.",
+    "status": "مدلی متن‌باز برای برآورد مصرف برق سرورهای ابری بر اساس ویژگی‌های بار کاری و زیرساخت.",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "برای برآورد اولیه مصرف انرژی مرکز داده و ابر؛ فرض‌ها را با اندازه‌گیری زیرساخت واقعی بانک تطبیق بده."
   }
 ]
