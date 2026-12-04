@@ -323,3 +323,14 @@ For each future entry, record the exact title, author/editor, publisher, year, e
 ## 24. Contributions
 
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
+
+
+## 25. Commercial and retail banking management
+
+- **[Commercial Banking: Distinct Value, Roles, and Methods](https://shop.elsevier.com/books/commercial-banking/berger/978-0-443-36398-6)** — Allen N. Berger, Stephen Karolyi and Raluca A. Roman, Academic Press, 1st edition, 2025. A current, applied introduction to the roles of commercial banks, intermediation, risk, regulation, competition, global banking and technology. Publisher access; check institutional library availability.
+- **[Bank Management and Financial Services, 9th edition](https://www.mheducation.com/highered/product/Bank-Management-and-Financial-Services-Rose.html)** — Peter S. Rose and Sylvia C. Hudgins, McGraw Hill, 2013. A broad textbook on bank products, competition, financial services and management. This is an older edition: use it for foundational concepts and historical context, not as a source for current regulation, products or technology.
+- **[The Principles of Banking](https://www.wiley.com/en-us/the-principles-of-banking-p-9781119755647)** — Moorad Choudhry, Wiley. A practitioner-oriented treatment of banking products, balance sheets, risk and management. Also listed in the banking fundamentals section.
+
+**Suggested reading order:** Start with Berger, Karolyi and Roman for the modern commercial-bank framework. Use Rose and Hudgins selectively for foundational management concepts, then consult current regulator handbooks, bank filings and platform documentation for jurisdiction-specific practice.
+
+**Access note:** Publisher pages describe editions and legitimate purchase or library routes. They do not imply that a complete free PDF is available.
