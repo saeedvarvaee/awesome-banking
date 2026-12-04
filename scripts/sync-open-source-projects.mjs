@@ -1,0 +1,61 @@
+import { readFile, writeFile } from 'node:fs/promises';
+
+const root = new URL('../', import.meta.url);
+const projects = JSON.parse(await readFile(new URL('../src/data/open-source-projects.json', import.meta.url), 'utf8'));
+const categories = [["01","banking-fundamentals","Banking Fundamentals"],["02","central-banking","Central Banking and Monetary Economics"],["03","commercial-retail-banking","Commercial and Retail Banking"],["04","corporate-investment-banking","Corporate and Investment Banking"],["05","islamic-banking","Islamic Banking and Finance"],["06","banking-accounting","Banking Accounting and Financial Analysis"],["07","regulation-supervision","Banking Regulation and Supervision"],["08","risk-management","Banking Risk Management"],["09","treasury-alm","Treasury, ALM and Liquidity Management"],["10","financial-markets","Financial Markets and Capital Markets"],["11","payments-infrastructure","Payments and Financial Infrastructure"],["12","digital-banking","Digital Banking and Neobanks"],["13","fintech","FinTech Ecosystem"],["14","open-banking","Open Banking and Open Finance"],["15","core-banking","Core Banking Systems"],["16","ai-banking","Artificial Intelligence in Banking"],["17","banking-data-analytics","Banking Data and Analytics"],["18","blockchain-tokenization","Blockchain, Digital Assets and Tokenization"],["19","aml-kyc","AML, KYC and Financial Crime"],["20","cyber-resilience","Cybersecurity and Operational Resilience"],["21","trade-finance","Trade Finance and International Banking"],["22","sustainable-finance","Sustainable and Green Finance"],["23","financial-inclusion","Financial Inclusion and Development Finance"],["24","banking-research","Banking Research and Publications"],["25","banking-software","Banking Technology and Software"],["26","financial-datasets","Financial Data and Datasets"],["27","developer-resources","Developer Resources and APIs"],["28","books","Books and Reading Lists"],["29","courses","Online Courses and Certifications"],["30","media","YouTube Channels and Podcasts"],["31","associations","Banking Associations and Professional Networks"],["32","careers","Banking Careers and Professional Development"],["33","regional-banking","Banking in Different Regions"],["34","glossaries","Glossaries and Reference Libraries"],["35","open-source","Open-Source Communities"]];
+const startMarker = '<!-- OPEN_SOURCE_PROJECTS:START -->';
+const endMarker = '<!-- OPEN_SOURCE_PROJECTS:END -->';
+const failures = [];
+if (projects.length !== 100) failures.push('Expected exactly 100 curated entries; found ' + projects.length + '.');
+const ids = projects.map((project) => project.id);
+if (new Set(ids).size !== ids.length) failures.push('Project IDs must be unique.');
+const categoryIds = new Set(categories.map((category) => category[1]));
+for (const project of projects) {
+  if (!project.name || !project.summary || !project.useCase || !project.url) failures.push('Incomplete project record: ' + project.id);
+  if (!Array.isArray(project.categories) || !project.categories.length) failures.push('Missing category mapping: ' + project.id);
+  for (const id of project.categories ?? []) if (!categoryIds.has(id)) failures.push('Unknown category ' + id + ' in ' + project.id);
+  if (!/^https:\/\//.test(project.url)) failures.push('Non-HTTPS project URL: ' + project.id);
+  if (project.repo && project.url !== 'https://github.com/' + project.repo) failures.push('Repository URL mismatch: ' + project.id);
+}
+if (failures.length) { console.error(failures.join('\\n')); process.exit(1); }
+
+const esc = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+const renderProject = (project) => {
+  const repo = project.repo ? '[' + project.repo + '](' + project.url + ')' : '[' + project.url.replace('https://github.com/', '') + '](' + project.url + ')';
+  const preview = project.preview && project.repo ? '\\n\\n<p><a href="' + project.url + '"><img src="https://opengraph.githubassets.com/1/' + project.repo + '" alt="GitHub repository preview for ' + esc(project.name) + '" width="640" /></a></p>' : '';
+  const status = project.status === 'active' ? '' : '\\n\\n**Editorial status:** ' + esc(project.status);
+  return '<details>\\n<summary><strong>#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '</strong> — ' + esc(project.summary) + '</summary>' + preview + '\\n\\n**Repository:** ' + repo + '\\n\\n**Practical banking use:** ' + esc(project.useCase) + status + '\\n\\n</details>';
+};
+const renderSection = (category) => {
+  const entries = projects.filter((project) => project.categories.includes(category[1]));
+  if (!entries.length) return '';
+  return startMarker + '\\n\\n### Open-source projects and practical tools\\n\\n' + entries.map(renderProject).join('\\n\\n') + '\\n\\n' + endMarker + '\\n\\n';
+};
+const readmePath = new URL('../README.md', import.meta.url);
+let readme = await readFile(readmePath, 'utf8');
+for (const category of categories) {
+  const heading = '## ' + category[0] + '. ' + category[2];
+  const start = readme.indexOf(heading);
+  if (start < 0) { failures.push('Missing README category heading: ' + heading); continue; }
+  const next = categories.find((candidate) => readme.indexOf('## ' + candidate[0] + '. ' + candidate[2]) > start);
+  const end = next ? readme.indexOf('## ' + next[0] + '. ' + next[2], start + heading.length) : readme.indexOf('## Curation Methodology', start + heading.length);
+  if (end < 0) { failures.push('Could not find end boundary for ' + heading); continue; }
+  let section = readme.slice(start, end);
+  const block = renderSection(category);
+  section = section.replace(new RegExp('\\\\n?' + startMarker + '[\\\\s\\\\S]*?' + endMarker + '\\\\n?', 'g'), '');
+  if (block) {
+    const separator = section.lastIndexOf('\\n---');
+    const insertion = separator >= 0 ? separator : section.length;
+    section = section.slice(0, insertion).replace(/\\s*$/, '\\n\\n') + block + section.slice(insertion);
+  }
+  readme = readme.slice(0, start) + section + readme.slice(end);
+}
+if (failures.length) { console.error(failures.join('\\n')); process.exit(1); }
+if (process.argv.includes('--check')) {
+  const original = await readFile(readmePath, 'utf8');
+  if (original !== readme) { console.error('README open-source project sections are out of sync. Run npm run sync:projects.'); process.exit(1); }
+  console.log('Open-source project registry validated: 100 entries mapped to matching README categories.');
+} else {
+  await writeFile(readmePath, readme);
+  console.log('README updated from the canonical 100-entry project registry.');
+}
