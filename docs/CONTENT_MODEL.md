@@ -1678,6 +1678,8 @@ The model should evolve in response to real catalogue needs. It should not becom
 This document must be read alongside:
 
 - docs/TECHNICAL_ARCHITECTURE.md — application architecture, build, validation, and deployment.
+- docs/EDITORIAL_METADATA_AND_PARITY.md — resource provenance, lifecycle metadata, and localization boundaries.
+- docs/RESOURCE_COVERAGE.md — category-level resource coverage and editorial priorities.
 - docs/ACCESSIBILITY.md — accessible content and interface requirements.
 - docs/BRAND_GUIDELINES.md — editorial voice and visual identity.
 - docs/DESIGN_TOKENS.md — visual implementation tokens.
