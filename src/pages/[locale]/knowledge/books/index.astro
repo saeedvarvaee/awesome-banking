@@ -19,15 +19,17 @@ const books = [
  { title: 'The Courage to Act', author: 'Ben S. Bernanke', isbn: '9780393247213', href: 'https://books.google.com/books?q=The+Courage+to+Act+Ben+Bernanke', topic: 'Crisis leadership' },
 ];
 
-function parseCatalogue(source) {
- const groups = [];
- const seen = new Set();
- let current = null;
+type CatalogueBook = { title: string; href: string; cover: string; author: string; note: string };
+type CatalogueGroup = { title: string; books: CatalogueBook[] };
+function parseCatalogue(source: string): CatalogueGroup[] {
+ const groups: CatalogueGroup[] = [];
+ const seen = new Set<string>();
+ let current: CatalogueGroup | null = null;
  for (const line of source.split('\n')) {
   const heading = line.match(/^## (\d{2}\. .+)$/);
   if (heading) { current = { title: heading[1], books: [] }; groups.push(current); continue; }
   if (!current || !line.startsWith('| <img src=')) continue;
-  const cells = line.split('|').slice(1, -1).map(cell => cell.trim());
+  const cells: string[] = line.split('|').slice(1, -1).map((cell: string) => cell.trim());
   if (cells.length !== 3) continue;
   const image = cells[0].match(/<img src="([^"]+)"/);
   const title = cells[1].match(/\*\*\[([^\]]+)\]\(([^)]+)\)\*\*/);
@@ -38,18 +40,21 @@ function parseCatalogue(source) {
   seen.add(key);
   current.books.push({ title: title[1].trim(), href: title[2], cover: image[1], author: author ? author[1].trim() : 'Author details in catalogue', note: cells[2].replace(/<[^>]+>/g, '').trim() });
  }
- const featuredAliases = new Set([
+ const featuredAliases = new Set<string>([
   'titan: the life of john d. rockefeller, sr.',
   'lords of finance: the bankers who broke the world',
   "the house of rothschild: money's prophets, 1798–1848"
  ]);
- return groups.map(group => ({ ...group, books: group.books.filter(book => {
-  const key = book.title.toLocaleLowerCase();
-  return !books.some(featured => featured.title.toLocaleLowerCase() === key) && !featuredAliases.has(key);
- }) })).filter(group => group.books.length);
+ return groups.map((group: CatalogueGroup) => ({
+  ...group,
+  books: group.books.filter((book: CatalogueBook) => {
+   const key = book.title.toLocaleLowerCase();
+   return !books.some((featured: { title: string }) => featured.title.toLocaleLowerCase() === key) && !featuredAliases.has(key);
+  })
+ })).filter((group: CatalogueGroup) => group.books.length > 0);
 }
-const catalogueGroups = parseCatalogue(bookshelfSource);
-const catalogueBookCount = books.length + catalogueGroups.reduce((sum, group) => sum + group.books.length, 0);
+const catalogueGroups: CatalogueGroup[] = parseCatalogue(bookshelfSource);
+const catalogueBookCount = books.length + catalogueGroups.reduce((sum: number, group: CatalogueGroup) => sum + group.books.length, 0);
 const copy = {
  en: { title: 'Books, Biographies & Financial History', kicker: 'THE BANKING BOOKSHELF', intro: 'A curated library spanning banking practice, financial history, banking dynasties, central-bank leadership, political economy, Islamic finance, financial technology, risk and regulation.', home: 'Home', about: 'About', language: 'Language', all: 'Open the complete catalogue', access: 'Access and copyright', accessText: 'Every title links to a publisher, author, library or institutional archive. Free full text is identified separately from previews, borrowing, and purchase pages. Copyrighted books are not mirrored here.', open: 'Explore legal open-access collections', openText: 'Start with FRASER, IIBI digital books, the World Bank Open Knowledge Repository, BIS and IMF publications, DOAB, OAPEN and Project Gutenberg.', catalog: 'Research and reference resources', catalogText: 'Institutional archives, bibliographic discovery services, open-access collections, and the legal access policy.' },
  fa: { title: 'کتابخانه بانکداری، زندگی‌نامه و تاریخ مالی', kicker: 'کتابخانه تخصصی بانکداری', intro: 'مجموعه‌ای گزینش‌شده از کتاب‌های بانکداری، تاریخ مالی، خاندان‌های بانکی، مدیران بانک مرکزی، اقتصاد سیاسی، مالی اسلامی، فناوری مالی، ریسک و مقررات.', home: 'خانه', about: 'درباره', language: 'زبان', all: 'مشاهده فهرست کامل کتاب‌ها', access: 'دسترسی و حقوق نشر', accessText: 'هر عنوان به ناشر، نویسنده، کتابخانه یا آرشیو نهادی پیوند دارد. متن کامل رایگان از پیش‌نمایش، امانت و خرید تفکیک شده است. نسخه غیرمجاز کتاب‌های دارای حق نشر میزبانی نمی‌شود.', open: 'مجموعه‌های قانونی دسترسی آزاد', openText: 'از FRASER، کتاب‌های دیجیتال IIBI، مخزن بانک جهانی، انتشارات BIS و IMF، و پایگاه‌های DOAB و OAPEN شروع کنید.', catalog: 'منابع پژوهشی و کتاب‌شناختی', catalogText: 'آرشیوهای نهادی، پایگاه‌های شناسایی کتاب، مجموعه‌های دسترسی آزاد و سیاست حقوق نشر.' },
