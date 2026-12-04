@@ -1790,6 +1790,32 @@ const summaries: Record<string, ResourceSummary> = {
     'fr': "Référence de Federal Deposit Insurance Corporation sur Deposit Insurance, utile pour étudier la banque numérique, les technologies financières et les infrastructures bancaires.",
   },
 
+
+  'oracle-flexcube-core': {
+    'fa': "معرفی رسمی Oracle FLEXCUBE برای بانکداری جامع، بانکداری خرد و شرکتی، تأمین مالی بنگاه‌ها و بانکداری اسلامی. این صفحه منبع معرفی محصول است و ارزیابی مستقل عملکرد محسوب نمی‌شود.",
+    'ar': "نظرة رسمية على Oracle FLEXCUBE للخدمات المصرفية الشاملة والتجزئة والشركات والتمويل المصرفي الإسلامي. هذه مادة تعريفية من المورّد وليست تقييماً مستقلاً للأداء.",
+    'zh-cn': "Oracle FLEXCUBE 官方产品概览，涵盖综合银行、零售银行、企业银行及伊斯兰银行业务。该页面属于供应商资料，并非独立性能评估。",
+    'es': "Descripción oficial de Oracle FLEXCUBE para banca universal, minorista, corporativa e islámica. Es información del proveedor, no una evaluación independiente del rendimiento.",
+    'hi': "यूनिवर्सल, रिटेल, कॉर्पोरेट और इस्लामिक बैंकिंग के लिए Oracle FLEXCUBE का आधिकारिक उत्पाद परिचय। यह विक्रेता की सामग्री है, स्वतंत्र प्रदर्शन मूल्यांकन नहीं।",
+    'fr': "Présentation officielle d’Oracle FLEXCUBE pour la banque universelle, de détail, d’entreprise et islamique. Il s’agit d’une documentation fournisseur, pas d’une évaluation indépendante des performances.",
+  },
+  'tcs-bancs-banking': {
+    'fa': "معرفی رسمی مجموعه TCS BaNCS و قابلیت‌های بانکی آن در پرداخت، بانکداری تراکنشی، خزانه‌داری و تطبیق حساب‌ها. دامنه دقیق محصول و مسئولیت پیاده‌سازی باید جداگانه بررسی شود.",
+    'ar': "عرض رسمي لمحفظة TCS BaNCS وقدراتها المصرفية في المدفوعات والخدمات المصرفية للمعاملات والخزينة والتسوية. يجب التحقق بشكل منفصل من نطاق المنتج ومسؤوليات التنفيذ.",
+    'zh-cn': "TCS BaNCS 官方平台介绍，涉及支付、交易银行、资金管理和对账等银行能力。具体模块范围和实施责任需另行核实。",
+    'es': "Presentación oficial de TCS BaNCS y sus capacidades bancarias en pagos, banca transaccional, tesorería y conciliación. Deben verificarse por separado los módulos y las responsabilidades de implementación.",
+    'hi': "TCS BaNCS का आधिकारिक प्लेटफ़ॉर्म परिचय, जिसमें भुगतान, ट्रांज़ैक्शन बैंकिंग, ट्रेजरी और रिकन्सिलिएशन क्षमताएँ शामिल हैं। मॉड्यूल और कार्यान्वयन की जिम्मेदारियों की अलग से पुष्टि करें।",
+    'fr': "Présentation officielle de TCS BaNCS et de ses capacités bancaires en matière de paiements, banque transactionnelle, trésorerie et rapprochement. Les modules et responsabilités de mise en œuvre doivent être vérifiés séparément.",
+  },
+  'gartner-core-banking-europe-2026': {
+    'fa': "چکیده پژوهش گارتنر در ۱۳ اوت ۲۰۲۶ درباره قابلیت‌های سامانه‌های بانکداری متمرکز خرد در اروپا. معیارهایی مانند ترکیب‌پذیری، بومی‌بودن ابری، دانه‌بندی قابلیت‌ها، تعامل‌پذیری و تناسب با اندازه بانک را معرفی می‌کند. دسترسی به گزارش کامل ممکن است نیازمند اشتراک باشد.",
+    'ar': "ملخص بحث Gartner المنشور في 13 أغسطس 2026 حول القدرات الأساسية لأنظمة الخدمات المصرفية للأفراد في أوروبا. يتناول قابلية التركيب والسحابة الأصلية ودقة الوظائف والتشغيل البيني وملاءمة حجم البنك. قد يتطلب التقرير الكامل اشتراكاً.",
+    'zh-cn': "Gartner 于 2026 年 8 月 13 日发布的欧洲零售核心银行系统关键能力研究摘要，涉及可组合性、云原生程度、功能粒度、互操作性及不同银行规模的适配性。完整报告可能需要订阅。",
+    'es': "Resumen del estudio de Gartner publicado el 13 de agosto de 2026 sobre capacidades críticas de sistemas bancarios centrales minoristas en Europa. Examina composabilidad, cloud nativo, granularidad funcional, interoperabilidad y adecuación al tamaño del banco. El informe completo puede requerir suscripción.",
+    'hi': "यूरोप में रिटेल कोर बैंकिंग प्रणालियों की महत्वपूर्ण क्षमताओं पर Gartner के 13 अगस्त 2026 के शोध का सारांश। इसमें composability, cloud nativeness, functional granularity, interoperability और बैंक के आकार के अनुसार उपयुक्तता शामिल है। पूर्ण रिपोर्ट के लिए सदस्यता आवश्यक हो सकती है।",
+    'fr': "Résumé de l’étude Gartner publiée le 13 août 2026 sur les capacités critiques des systèmes bancaires centraux de détail en Europe. Elle examine la composabilité, le cloud natif, la granularité fonctionnelle, l’interopérabilité et l’adéquation à la taille des banques. Le rapport complet peut nécessiter un abonnement.",
+  },
+
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
