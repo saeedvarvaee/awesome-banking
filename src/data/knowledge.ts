@@ -806,21 +806,6 @@ export const resources: BankingResource[] = [
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://berlin-group.org/standard/open-finance/' }
   },
   {
-    id: 'bi-an-api',
-    title: 'BIAN Banking APIs',
-    publisher: 'Banking Industry Architecture Network',
-    url: 'https://bian.org/',
-    type: 'standard',
-    description: 'Banking service landscape and semantic API architecture for interoperable banking capabilities.',
-    categories: ['developer-resources'],
-    language: 'en',
-    access: 'open',
-    audience: ['developers', 'architects', 'financial technology teams'],
-    difficulty: 'intermediate',
-    maintenanceStatus: 'active',
-    provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://bian.org/' }
-  },
-  {
     id: 'visa-developer',
     title: 'Visa Developer',
     publisher: 'Visa',
@@ -999,21 +984,6 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://www.sec.gov/edgar/sec-api-documentation' }
-  },
-  {
-    id: 'ecb-data-api',
-    title: 'ECB Data Portal API',
-    publisher: 'European Central Bank',
-    url: 'https://data.ecb.europa.eu/',
-    type: 'data',
-    description: 'Official statistical data portal and API resources for euro-area and European financial and economic series.',
-    categories: ['developer-resources'],
-    language: 'en',
-    access: 'open',
-    audience: ['developers', 'architects', 'financial technology teams'],
-    difficulty: 'intermediate',
-    maintenanceStatus: 'active',
-    provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data.ecb.europa.eu/' }
   },
   {
     id: 'fred-api',
@@ -1209,21 +1179,6 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://grafana.com/docs/k6/latest/' }
-  },
-  {
-    id: 'openbankproject',
-    title: 'Open Bank Project',
-    publisher: 'TESOBE',
-    url: 'https://www.openbankproject.com/',
-    type: 'tool',
-    description: 'Open-source and commercial open banking API platform and ecosystem for financial institutions and developers.',
-    categories: ['developer-resources'],
-    language: 'en',
-    access: 'mixed',
-    audience: ['developers', 'architects', 'financial technology teams'],
-    difficulty: 'intermediate',
-    maintenanceStatus: 'active',
-    provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.openbankproject.com/' }
   },
   {
     id: 'nager-date',
