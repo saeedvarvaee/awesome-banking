@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="public/favicon.svg" alt="Awesome Banking A logo" width="88" height="88" />
+
 # AWESOME BANKING
 ### वैश्विक बैंकिंग ज्ञान और वित्तीय प्रौद्योगिकी केंद्र
 

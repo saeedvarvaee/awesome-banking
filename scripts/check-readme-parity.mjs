@@ -33,6 +33,7 @@ for (const edition of editions) {
   if (!source.includes('# AWESOME BANKING')) failures.push(edition.file + ': missing project heading.');
   if (/translate\.google\.com/i.test(source)) failures.push(edition.file + ': language navigation still relies on machine-translation URLs.');
   if (!source.includes('social-preview.png')) failures.push(edition.file + ': missing linked project cover image.');
+  if (!source.includes('src="public/favicon.svg"')) failures.push(edition.file + ': missing the vector A brand mark (public/favicon.svg).');
   const targets = [...source.matchAll(/\]\((README(?:\.[A-Za-z-]+)?\.md)\)/g)].map((match) => match[1]);
   for (const target of expectedTargets) {
     if (target === edition.file) continue;

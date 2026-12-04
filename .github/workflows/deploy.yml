@@ -39,8 +39,25 @@ jobs:
       - name: Install exact dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Validate README language and brand asset parity
+        run: npm run check:readmes
+
       - name: Validate domain documents and Markdown links
         run: npm run check:domains
+
+      - name: Validate resource registry and taxonomy references
+        run: npm run test:data
+
+      - name: Validate open-source project catalogue and README synchronization
+        run: npm run check:projects
+
+      - name: Verify upstream GitHub repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run verify:projects
+
+      - name: Validate maintenance scripts
+        run: node --check scripts/check-data.mjs && node --check scripts/check-readme-parity.mjs && node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs && node --check scripts/check-domain-docs.mjs
 
       - name: Run Astro type checks
         run: npm run check

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="public/favicon.svg" alt="Awesome Banking A logo" width="88" height="88" />
+
 # AWESOME BANKING
 
 ### The Global Banking Knowledge & Technology Hub
