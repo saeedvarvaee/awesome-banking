@@ -67,13 +67,13 @@ async function exists(filePath) {
 }
 function metaContent(html, key, attributeName) {
   for (const tag of html.match(/<meta\b[^>]*>/gi) ?? []) {
-    const attribute = tag.match(new RegExp('\\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
+    const attribute = tag.match(new RegExp('\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
     if (attribute === key) return tag.match(/\bcontent="([^"]*)"/i)?.[1] ?? null;
   }
   return null;
 }
 function allAttributes(html, name) {
-  const expression = new RegExp('\\b' + name + '="([^"]*)"', 'gi');
+  const expression = new RegExp('\b' + name + '="([^"]*)"', 'gi');
   return [...html.matchAll(expression)].map((match) => match[1]);
 }
 async function resolveLocalTarget(rawValue, sourceFile) {
@@ -131,12 +131,12 @@ for (const filePath of htmlFiles) {
   const relative = path.relative(distRoot, filePath);
   const routeLocale = locales.includes(relative.split(path.sep)[0]) ? relative.split(path.sep)[0] : 'en';
   const expectedHtmlLang = routeLocale === 'zh-cn' ? 'zh-CN' : routeLocale;
-  const htmlLang = html.match(/<html\\b[^>]*\\blang="([^"]+)"/i)?.[1];
-  const htmlDir = html.match(/<html\\b[^>]*\\bdir="([^"]+)"/i)?.[1];
+  const htmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1];
+  const htmlDir = html.match(/<html\b[^>]*\bdir="([^"]+)"/i)?.[1];
   const expectedDir = routeLocale === 'fa' || routeLocale === 'ar' ? 'rtl' : 'ltr';
   if (htmlLang !== expectedHtmlLang) failures.push('Incorrect HTML language tag in ' + relative + ': expected ' + expectedHtmlLang + ', found ' + (htmlLang ?? '(missing)') + '.');
   if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
-  const h1Count = (html.match(/<h1\\b/gi) ?? []).length;
+  const h1Count = (html.match(/<h1\b/gi) ?? []).length;
   if (h1Count !== 1) failures.push('Expected exactly one h1 in ' + relative + '; found ' + h1Count + '.');
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
   if (!title) failures.push('Missing title in ' + relative);
