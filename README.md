@@ -5189,6 +5189,8 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [CISA Advisories and KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [The Record](https://therecord.media/) · [KrebsOnSecurity](https://krebsonsecurity.com/) · [BleepingComputer](https://www.bleepingcomputer.com/) · [Dark Reading](https://www.darkreading.com/)
 
+Explore the [English cybersecurity and operational resilience page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/cyber-resilience/) or the [Persian category page](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/cyber-resilience/). These routes are generated from the existing multilingual category taxonomy; specialist long-form resources currently link to the English field guide.
+
 ### Complete Field Guide
 
 The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
