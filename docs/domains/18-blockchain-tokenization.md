@@ -28,7 +28,7 @@
 
 ### Complete field guide
 
-Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank case studies, regulation, open-source engineering stack, books, free courses, video learning and practical labs.
+Read the [Blockchain, Digital Assets and Tokenization field guide](../BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) for a full learning sequence, protocol architecture, cryptography, consensus, tokenization lifecycle, bank case studies, regulation, open-source engineering stack, books, free courses, video learning and practical labs.
 
 ### International Research
 
