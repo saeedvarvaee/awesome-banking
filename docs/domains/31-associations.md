@@ -22,14 +22,13 @@ Membership notes below summarise publicly stated routes. Where an organisation d
 |---|---|---|
 | [International Banking Federation (IBFed)](https://www.ibfed.org.uk/) | Global coordination among national banking associations. | Institutional network. Founding and associate members are national banking associations and federations; not a general individual membership. |
 | [Institute of International Finance (IIF)](https://www.iif.com/) | Global financial-industry policy, sovereign debt, capital markets, sustainable and digital finance. | Organisation-only. Banks, securities firms, asset managers, insurers, public agencies, banking associations, exchanges, law firms and other eligible organisations apply; dues depend on organisation type and size. No individual membership. |
-| [International Institute of Banking Studies / Global Banking Education Standards Board (GBESB)](https://www.globalbankingstandards.org/) | Banking education standards, professional development and institutional training networks. | Institutional and education-provider participation; contact the organisation for current eligibility and dues. |
+| [Global Banking Education Standards Board (GBESB)](https://www.globalbankingstandards.org/) | Banking education standards, professional development and institutional training networks. | Institutional and education-provider participation; contact the organisation for current eligibility and dues. |
 | [Global Alliance for Banking on Values (GABV)](https://www.gabv.org/) | Values-based, sustainable and impact-oriented banking network. | Selective institutional membership for regulated, operating banks and credit unions. Published criteria include a values-based mission, CEO-level commitment, at least USD 50m in assets, transparent reporting and an approved GABV Scorecard assessment. |
 | [World Council of Credit Unions (WOCCU)](https://www.woccu.org/) | Global credit-union and cooperative-finance network. | Primarily institutional membership for credit-union associations, leagues and sector bodies; direct and network membership routes vary by country and organisation. |
 | [International Cooperative Banking Association (ICBA)](https://ica.coop/en/our-work/cooperative-banking) | Cooperative banking within the international cooperative movement. | Institutional/cooperative network participation; enquire through the International Cooperative Alliance and relevant national cooperative body. |
 | [International Association of Deposit Insurers (IADI)](https://www.iadi.org/) | Deposit insurance, depositor protection and bank-resolution policy. | Institutional membership for deposit insurers and relevant public authorities; associate/partner participation is governed by IADI rules. |
 | [International Association of Deposit Insurers – Members](https://www.iadi.org/en/about-iadi/members/) | Directory of deposit-insurance authorities and organisations. | Use the member directory to identify national and regional peers; ordinary individual membership is not the core route. |
 | [International Association of Credit Portfolio Managers (IACPM)](https://www.iacpm.org/) | Credit portfolio management, bank credit risk transfer and portfolio practice. | Institutional membership for financial institutions and eligible organisations active in credit portfolio management; individual participation is normally through a member organisation. |
-| [International Financial Centres Forum (IFC Forum)](https://www.ifcforum.org/) | Collaboration among international financial centres. | Institutional and jurisdictional participation; contact the forum for eligibility. |
 
 ### 2. Regional and national banking associations
 
@@ -49,7 +48,6 @@ Membership notes below summarise publicly stated routes. Where an organisation d
 | [European Association of CCP Clearing Houses (EACH)](https://eachccp.eu/) | Central counterparties and post-trade infrastructure. | Institutional membership for eligible central counterparties. |
 | [UK Finance](https://www.ukfinance.org.uk/) | UK banking, finance, payments, mortgage and lending sectors. | Trade-association membership for eligible financial-services firms; categories and fees depend on business type and scale. |
 | [Building Societies Association (BSA)](https://www.bsa.org.uk/) | UK building societies and mutual lenders. | Institutional membership for building societies and associate participation for relevant suppliers/partners. |
-| [British Chambers of Commerce – Financial Services Networks](https://www.britishchambers.org.uk/) | Business representation and regional financial-services ecosystems. | Membership generally through a local chamber or eligible corporate membership; not a banking-only professional body. |
 | [Association of German Banks (BdB)](https://bankenverband.de/) | Private commercial banks in Germany. | Institutional membership for eligible banks; associated participation is governed by the association's statutes. |
 | [German Savings Banks Association (DSGV)](https://www.dsgv.de/) | German Sparkassen savings-bank sector. | Sector membership through the public-law savings-bank network and its institutions. |
 | [German Cooperative and Raiffeisen Confederation (DGRV)](https://www.dgrv.de/) | Cooperative banking and cooperative enterprise. | Institutional/cooperative membership and affiliation through eligible cooperative organisations. |
@@ -61,7 +59,6 @@ Membership notes below summarise publicly stated routes. Where an organisation d
 | [Dutch Banking Association (NVB)](https://www.nvb.nl/) | Netherlands banking sector. | Institutional membership for banks operating in the Netherlands and eligible sector participants. |
 | [Swedish Bankers' Association](https://www.swedishbankers.se/) | Swedish banking sector. | Institutional membership for banks and banking groups. |
 | [Finance Finland (FFI)](https://www.finanssiala.fi/en/) | Finnish banking, insurance, finance and securities sectors. | Institutional membership for eligible financial-sector companies and associations. |
-| [Irish Banking Culture Board](https://www.irishbankingcultureboard.ie/) | Banking culture and trust in Ireland. | Industry-led participation; check current institutional participation arrangements. |
 
 #### North America
 
