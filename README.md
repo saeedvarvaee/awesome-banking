@@ -270,7 +270,7 @@ Study central-bank mandates, monetary-policy regimes, implementation frameworks,
 
 ### Global Central Bank and Monetary Authority Directory
 
-The following is a curated directory of official institutional websites, organised by region. It includes national central banks, regional monetary institutions and selected monetary authorities. It is **not an exhaustive legal register**. The BIS currently lists 63 member central banks and monetary authorities; membership is not the same as a complete worldwide census. Regional central banks serve multiple jurisdictions and should not be counted as separate national central banks.
+The following is a curated directory of official institutional websites, organised by region. [Browse the full structured directory, including additional jurisdictions and separate supervisors, on the website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/central-banking/). It includes national central banks, regional monetary institutions and selected monetary authorities. It is **not an exhaustive legal register**. The BIS currently lists 63 member central banks and monetary authorities; membership is not the same as a complete worldwide census. Regional central banks serve multiple jurisdictions and should not be counted as separate national central banks.
 
 - **Africa:** [Bank of Algeria](https://www.bank-of-algeria.dz/) · [Bank of Ghana](https://www.bog.gov.gh/) · [Central Bank of Kenya](https://www.centralbank.go.ke/) · [Bank Al-Maghrib](https://www.bkam.ma/) · [Central Bank of Nigeria](https://www.cbn.gov.ng/) · [South African Reserve Bank](https://www.resbank.co.za/) · [Bank of Tanzania](https://www.bot.go.tz/) · [Bank of Uganda](https://www.bou.or.ug/) · [Bank of Zambia](https://www.boz.zm/)
 - **Regional African institutions:** [BCEAO](https://www.bceao.int/en/) serves the West African Economic and Monetary Union; [BEAC](https://www.beac.int/) serves the Central African Economic and Monetary Community.
@@ -291,6 +291,7 @@ The following is a curated directory of official institutional websites, organis
 - [IMF Monetary Policy course](https://www.imf.org/en/capacity-development/training/icdtc/courses/mp) — technical course on regimes, transmission and macroeconomic stabilization, mainly for policy officials.
 - [IMF Foundations of Central Bank Law](https://www.imf.org/en/capacity-development/training/icdtc/courses/fcblx) — specialist course on central-bank mandates, powers, autonomy and accountability.
 - [ECB Monetary Policy Explainers](https://www.ecb.europa.eu/ecb-and-you/explainers/html/monetary_policy.en.html) — videos, quizzes, podcasts and plain-language explanations of the Eurosystem framework.
+- [BIS Podcasts](https://www.bis.org/media/podcasts) and [IMF Podcasts](https://www.imf.org/en/news/podcasts) — institutional discussions on monetary policy, central banking and macro-financial issues.
 - [Bank of Canada Core Functions](https://www.bankofcanada.ca/core-functions/) — institutional overview of monetary policy and other central-bank responsibilities.
 
 ### Monetary and Financial Data
