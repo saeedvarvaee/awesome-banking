@@ -4,7 +4,7 @@
 
 A practical reference to the bank treasury function, balance-sheet strategy, asset-liability management, funding, liquidity, market operations, collateral, interest-rate risk and the infrastructure used to manage a bank's financial position. Treasury is treated as a first-line business and execution function, while independent risk oversight, finance control and asset-liability governance retain distinct responsibilities.
 
-[Open the interactive Treasury, ALM and Liquidity field guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Read the standalone handbook](docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
+[Open the interactive Treasury, ALM and Liquidity field guide](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Read the standalone handbook](../TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
 
 ### 01. Treasury operating model and governance
 
