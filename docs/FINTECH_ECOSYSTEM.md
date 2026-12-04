@@ -148,7 +148,7 @@ Subscription, data enrichment, risk scoring, workflow automation or decision sup
 | Southeast Asia | QR interoperability, wallets, cross-border payments, digital banks and platform commerce | Grab, SeaMoney, GCash, Maya, GoTo Financial, Xendit, Nium, Aspire |
 | Australia and New Zealand | New Payments Platform, open banking, digital lenders and embedded finance | Airwallex, Afterpay/Cash App ecosystem, Tyro, Prospa, Xero financial services |
 | Japan and South Korea | Cashless adoption, bank-led ecosystems, brokerage technology and platform finance | PayPay, Rakuten, Kakao Pay, Toss, LINE-related financial services, SBI |
-| Iran | Domestic payment infrastructure, payment gateways, fintech lending, digital investment and regulated crypto-related activity | Zarinpal, Asan Pardakht, IDPay, Digipay, TapsiPay, Balad?; verify each firm's current product, ownership and legal status before classifying |
+| Iran | Domestic payment infrastructure, payment gateways, fintech lending, digital investment and regulated crypto-related activity | Zarinpal, Asan Pardakht, IDPay, Digipay and TapsiPay; verify each firm's current product, ownership and legal status before classifying |
 
 Regional examples are discovery leads, not a complete market census. Some companies operate through subsidiaries, partnerships or licensed affiliates. Do not infer a licence from a brand or app.
 
@@ -315,6 +315,22 @@ Common valuation lenses:
 - **Exchanges / digital assets:** custody, transaction revenue, spreads, assets, regulatory permissions, counterparty and market risk.
 
 Public market capitalisation = quoted share price × diluted shares outstanding under the relevant convention. Private valuation is a negotiated transaction or financing reference, not a continuously observable market price. A secondary share sale does not necessarily fund the company. Report date, currency, security class, dilution, preference rights and source.
+
+## 12A. Market snapshot and how to interpret it
+
+There is no single universally accepted FinTech market-size figure. Research firms draw the industry boundary differently: some count only specialist FinTech providers, while others include a broader set of technology-enabled revenue pools inside financial services. The figures below should therefore be treated as separate estimates, not combined or averaged.
+
+| Measure | Reported figure | Period and source | What it measures |
+|---|---:|---|---|
+| Global FinTech revenue | US$504 billion | 2025; BCG and FT Partners, Global FinTech Report 2026 | Revenue across the report's defined FinTech verticals |
+| Global FinTech revenue | About US$650 billion | 2025; McKinsey, The next age of fintech (April 2026) | Broader FinTech revenue perimeter used in McKinsey analysis |
+| Global FinTech investment | US$116 billion | 2025; KPMG Pulse of Fintech H2 2025 | Announced global investment activity under KPMG's transaction methodology |
+| Global FinTech equity funding | US$58 billion | 2025; BCG and FT Partners | Equity funding counted in the BCG report; not the same perimeter or transaction set as KPMG |
+| Listed FinTech market capitalisation | About US$850 billion | 2025; McKinsey | Aggregate market capitalisation of listed FinTechs, not private valuations |
+
+The apparent difference between US$504 billion and US$650 billion is a perimeter and methodology issue, not evidence that one figure should be silently substituted for the other. The US$116 billion investment figure and US$58 billion equity figure also measure different transaction universes. Always cite the source, report edition, year, geography, definition and inclusion criteria.
+
+**Primary report links:** [BCG Global FinTech Report 2026](https://www.bcg.com/publications/2026/from-recovery-to-resurgence-in-global-fintech) · [McKinsey, The next age of fintech](https://www.mckinsey.com/industries/financial-services/our-insights/the-next-age-of-fintech-ai-digital-assets-and-new-paths-to-success) · [KPMG Pulse of Fintech H2 2025](https://kpmg.com/ua/en/insights/2026/03/pulse-of-fintech-h2-2025.html).
 
 ## 13. Failure modes and risk taxonomy
 
