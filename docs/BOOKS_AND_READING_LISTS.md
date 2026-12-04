@@ -34,8 +34,8 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 | <img src="https://covers.openlibrary.org/b/id/4277015-M.jpg" alt="Cover of Commercial Bank Financial Management" width="84" /> | **[Commercial Bank Financial Management](https://books.google.com/books?q=Commercial+Bank+Financial+Management+Joseph+Sinkey)**<br/>Joseph F | Joseph F. Sinkey Jr. |
 | <img src="https://covers.openlibrary.org/b/id/12685805-M.jpg" alt="Cover of The Economics of Money, Banking and Financial Markets" width="84" /> | **[The Economics of Money, Banking and Financial Markets](https://www.pearson.com/)**<br/>Frederic S | Frederic S. Mishkin. |
 | <img src="https://covers.openlibrary.org/b/id/1083646-M.jpg" alt="Cover of Money, Banking, and Financial Markets" width="84" /> | **[Money, Banking, and Financial Markets](https://books.google.com/books?q=Money+Banking+Financial+Markets+Cecchetti+Schoenholtz)**<br/>Stephen G | Stephen G. Cecchetti and Kermit L. Schoenholtz. |
-| **Cover not verified** | **[The Oxford Handbook of Banking](https://global.oup.com/)**<br/>edited by Allen N | edited by Allen N. Berger, Philip Molyneux, and John O. S. Wilson. |
-| **Cover not verified** | **[The Oxford Handbook of Banking and Financial History](https://global.oup.com/)**<br/>research-oriented historical scholarship | research-oriented historical scholarship. |
+| <img src="https://covers.openlibrary.org/b/id/12770750-M.jpg" alt="Cover of The Oxford Handbook of Banking" width="84" /> | **[The Oxford Handbook of Banking](https://global.oup.com/)**<br/>edited by Allen N. edited by Allen N. Berger, Philip Molyneux, and John O. S. Wilson | edited by Allen N. edited by Allen N. Berger, Philip Molyneux, and John O. S. Wilson. |
+- [The Oxford Handbook of Banking and Financial History](https://global.oup.com/) — research-oriented historical scholarship. research-oriented historical scholarship.
 
 ## 02. Banking history and evolution of financial institutions
 
@@ -43,12 +43,12 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg" alt="Cover of The Ascent of Money" width="84" /> | **[The Ascent of Money](https://www.penguinrandomhouse.com/books/302900/the-ascent-of-money-by-niall-ferguson/)**<br/>Niall Ferguson | Niall Ferguson. Credit, bonds, insurance, bubbles, and crises. |
 | <img src="https://covers.openlibrary.org/b/id/5711511-M.jpg" alt="Cover of A History of Banking in the United States" width="84" /> | **[A History of Banking in the United States](https://books.google.com/books?id=b0lHyBxVR9YC)**<br/>John Jay Knox | John Jay Knox. Digitized 1900 historical source; not a guide to today's banking system. |
-| **Cover not verified** | **[A Monetary History of the United States, 1867–1960](https://press.princeton.edu/)**<br/>Milton Friedman and Anna Jacobson Schwartz | Milton Friedman and Anna Jacobson Schwartz. |
-| **Cover not verified** | **[The History of Money](https://books.google.com/books?q=The+History+of+Money+Glyn+Davies)**<br/>Glyn Davies | Glyn Davies. |
-| **Cover not verified** | **[The Origins of Value](https://books.google.com/books?q=The+Origins+of+Value+Goetzmann+Rouwenhorst)**<br/>edited by William N | edited by William N. Goetzmann and K. Geert Rouwenhorst. |
+| <img src="https://covers.openlibrary.org/b/id/15019808-M.jpg" alt="Cover of A Monetary History of the United States, 1867–1960" width="84" /> | **[A Monetary History of the United States, 1867–1960](https://press.princeton.edu/)**<br/>Milton Friedman and Anna Jacobson Schwartz | Milton Friedman and Anna Jacobson Schwartz. Milton Friedman and Anna Jacobson Schwartz. |
+| **Cover not verified** | **[The History of Money](https://books.google.com/books?q=The+History+of+Money+Glyn+Davies)**<br/>Glyn Davies | Glyn Davies. Glyn Davies. |
+| <img src="https://covers.openlibrary.org/b/id/14626096-M.jpg" alt="Cover of The Origins of Value" width="84" /> | **[The Origins of Value](https://books.google.com/books?q=The+Origins+of+Value+Goetzmann+Rouwenhorst)**<br/>edited by William N. edited by William N. Goetzmann and K. Geert Rouwenhorst | edited by William N. edited by William N. Goetzmann and K. Geert Rouwenhorst. |
 | <img src="https://covers.openlibrary.org/b/id/298517-M.jpg" alt="Cover of The Cash Nexus" width="84" /> | **[The Cash Nexus](https://books.google.com/books?q=The+Cash+Nexus+Niall+Ferguson)**<br/>Niall Ferguson | Niall Ferguson. Money, state power, and war. |
 | <img src="https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217" alt="Cover of The House of Morgan" width="84" /> | **[The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/)**<br/>Ron Chernow | Ron Chernow. |
-| **Cover not verified** | **[The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler)**<br/>Philip Ziegler | Philip Ziegler. |
+| **Cover not verified** | **[The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler)**<br/>Philip Ziegler | Philip Ziegler. Philip Ziegler. |
 - **Free historical collections:** [FRASER](https://fraser.stlouisfed.org/), [Library of Congress banking history guide](https://guides.loc.gov/banking/general-resources/digitized-resources), [Federal Reserve historical central-banking booklets](https://fraser.stlouisfed.org/title/learning-resource-series-chapters-history-central-banking-5958).
 
 ## 03. Central banking, monetary policy and macro-finance
@@ -56,12 +56,12 @@ A curated reading catalogue for banking students, researchers, bankers, policy p
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/isbn/9780262035811-M.jpg" alt="Cover of Monetary Theory and Policy" width="84" /> | **[Monetary Theory and Policy](https://books.google.com/books?q=Monetary+Theory+and+Policy+Carl+Walsh)**<br/>Carl E | Carl E. Walsh. |
-| **Cover not verified** | **[Lords of Finance: The Bankers Who Broke the World](https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/)**<br/>Liaquat Ahamed | Liaquat Ahamed. |
+| **Cover not verified** | **[Lords of Finance: The Bankers Who Broke the World](https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/)**<br/>Liaquat Ahamed | Liaquat Ahamed. Liaquat Ahamed. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780143124993-M.jpg" alt="Cover of The Alchemists: Three Central Bankers and a World on Fire" width="84" /> | **[The Alchemists: Three Central Bankers and a World on Fire](https://books.google.com/books?q=The+Alchemists+Neil+Irwin)**<br/>Neil Irwin | Neil Irwin. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780393247213-M.jpg" alt="Cover of The Courage to Act" width="84" /> | **[The Courage to Act](https://books.google.com/books?q=The+Courage+to+Act+Ben+Bernanke)**<br/>Ben S | Ben S. Bernanke. |
 | <img src="https://covers.openlibrary.org/b/id/2762542-M.jpg" alt="Cover of The Age of Turbulence" width="84" /> | **[The Age of Turbulence](https://books.google.com/books?q=The+Age+of+Turbulence+Alan+Greenspan)**<br/>Alan Greenspan | Alan Greenspan. |
-| **Cover not verified** | **[The Man Who Knew: The Life and Times of Alan Greenspan](https://books.google.com/books?q=The+Man+Who+Knew+Sebastian+Mallaby)**<br/>Sebastian Mallaby | Sebastian Mallaby. |
-| **Cover not verified** | **[The Price of Time](https://books.google.com/books?q=The+Price+of+Time+Edward+Chancellor)**<br/>Edward Chancellor | Edward Chancellor. |
+| **Cover not verified** | **[The Man Who Knew: The Life and Times of Alan Greenspan](https://books.google.com/books?q=The+Man+Who+Knew+Sebastian+Mallaby)**<br/>Sebastian Mallaby | Sebastian Mallaby. Sebastian Mallaby. |
+| **Cover not verified** | **[The Price of Time](https://books.google.com/books?q=The+Price+of+Time+Edward+Chancellor)**<br/>Edward Chancellor | Edward Chancellor. Edward Chancellor. |
 
 ## 04. Bank executives, founders and financial leadership biographies
 
@@ -70,17 +70,17 @@ Memoirs are first-person accounts. Compare them with independent biographies, ar
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
 | <img src="https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217" alt="Cover of The House of Morgan" width="84" /> | **[The House of Morgan](https://groveatlantic.com/book/the-house-of-morgan/)**<br/>Ron Chernow | Ron Chernow. |
-| **Cover not verified** | **[Titan: The Life of John D. Rockefeller, Sr.](https://books.google.com/books?id=WFONPwAACAAJ)**<br/>Ron Chernow | Ron Chernow. |
-| **Cover not verified** | **[The House of Rothschild: Money's Prophets, 1798–1848](https://www.niallferguson.com/)**<br/>Niall Ferguson | Niall Ferguson. |
-| **Cover not verified** | **[The House of Rothschild: The World's Banker, 1849–1999](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625)**<br/>Niall Ferguson | Niall Ferguson. |
+| <img src="https://covers.openlibrary.org/b/id/12373738-M.jpg" alt="Cover of Titan: The Life of John D. Rockefeller, Sr." width="84" /> | **[Titan: The Life of John D. Rockefeller, Sr.](https://books.google.com/books?id=WFONPwAACAAJ)**<br/>Ron Chernow | Ron Chernow. Ron Chernow. |
+| **Cover not verified** | **[The House of Rothschild: Money's Prophets, 1798–1848](https://www.niallferguson.com/)**<br/>Niall Ferguson | Niall Ferguson. Niall Ferguson. |
+| <img src="https://covers.openlibrary.org/b/id/402474-M.jpg" alt="Cover of The House of Rothschild: The World's Banker, 1849–1999" width="84" /> | **[The House of Rothschild: The World's Banker, 1849–1999](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625)**<br/>Niall Ferguson | Niall Ferguson. Niall Ferguson. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg" alt="Cover of The Warburgs" width="84" /> | **[The Warburgs](https://ronchernow.com/the-warburgs/)**<br/>Ron Chernow | Ron Chernow. |
-| **Cover not verified** | **[The Money Kings](https://books.google.com/books?q=The+Money+Kings+Daniel+Schulman)**<br/>Daniel Schulman | Daniel Schulman. Jewish immigrant financiers and the making of modern Wall Street. |
-| **Cover not verified** | **[Memoirs](https://books.google.com/books?q=David+Rockefeller+Memoirs)**<br/>David Rockefeller | David Rockefeller. First-person reflections on banking, diplomacy, and institutional networks. |
+| <img src="https://covers.openlibrary.org/b/id/14570051-M.jpg" alt="Cover of The Money Kings" width="84" /> | **[The Money Kings](https://books.google.com/books?q=The+Money+Kings+Daniel+Schulman)**<br/>Daniel Schulman | Daniel Schulman. Daniel Schulman. Jewish immigrant financiers and the making of modern Wall Street. |
+| **Cover not verified** | **[Memoirs](https://books.google.com/books?q=David+Rockefeller+Memoirs)**<br/>David Rockefeller | David Rockefeller. David Rockefeller. First-person reflections on banking, diplomacy, and institutional networks. |
 | <img src="https://covers.openlibrary.org/b/id/6302388-M.jpg" alt="Cover of On the Brink" width="84" /> | **[On the Brink](https://books.google.com/books?q=On+the+Brink+Henry+Paulson)**<br/>Henry M | Henry M. Paulson Jr. Crisis leadership from a former investment-bank chief executive and Treasury Secretary. |
 | <img src="https://covers.openlibrary.org/b/id/7285073-M.jpg" alt="Cover of Stress Test" width="84" /> | **[Stress Test](https://books.google.com/books?q=Stress+Test+Timothy+Geithner)**<br/>Timothy F | Timothy F. Geithner. |
-| **Cover not verified** | **[The Partnership: The Making of Goldman Sachs](https://books.google.com/books?q=The+Partnership+Charles+Ellis)**<br/>Charles D | Charles D. Ellis. |
-| **Cover not verified** | **[The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler)**<br/>Philip Ziegler | Philip Ziegler. |
-| **Cover not verified** | **[The Last of the Imperious Rich](https://books.google.com/books?q=The+Last+of+the+Imperious+Rich)**<br/>Andrew Kirk | Andrew Kirk. |
+| **Cover not verified** | **[The Partnership: The Making of Goldman Sachs](https://books.google.com/books?q=The+Partnership+Charles+Ellis)**<br/>Charles D. Charles D. Ellis | Charles D. Charles D. Ellis. |
+| **Cover not verified** | **[The House of Baring](https://books.google.com/books?q=The+House+of+Baring+Philip+Ziegler)**<br/>Philip Ziegler | Philip Ziegler. Philip Ziegler. |
+| **Cover not verified** | **[The Last of the Imperious Rich](https://books.google.com/books?q=The+Last+of+the+Imperious+Rich)**<br/>Andrew Kirk | Andrew Kirk. Andrew Kirk. |
 
 ## 05. Banking dynasties, family firms and concentrated financial power
 
@@ -101,14 +101,16 @@ This section studies verifiable mechanisms: lobbying disclosures, campaign finan
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation](https://doi.org/10.1086/680933)**<br/>Deniz Igan and Prachi Mishra | Deniz Igan and Prachi Mishra. Empirical study of lobbying, political connections, and financial deregulation. |
+- [Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation](https://doi.org/10.1086/680933) — Deniz Igan and Prachi Mishra. Deniz Igan and Prachi Mishra. Empirical study of lobbying, political connections, and financial deregulation.
 | <img src="https://covers.openlibrary.org/b/isbn/9780691156842-M.jpg" alt="Cover of The Bankers' New Clothes" width="84" /> | **[The Bankers' New Clothes](https://press.princeton.edu/books/paperback/9780691156842/the-bankers-new-clothes)**<br/>Anat Admati and Martin Hellwig | Anat Admati and Martin Hellwig. |
-| **Cover not verified** | **[Other People's Money: The Real Business of Finance](https://books.google.com/books?q=Other+People%27s+Money+John+Kay)**<br/>John Kay | John Kay. |
+| Cover | Book and author | Bibliographic note |
+|---|---|---|
+| **Cover not verified** | **[Other People's Money: The Real Business of Finance](https://books.google.com/books?q=Other+People%27s+Money+John+Kay)**<br/>John Kay | John Kay. John Kay. |
 | <img src="https://covers.openlibrary.org/b/id/15272982-M.jpg" alt="Cover of The Finance Curse" width="84" /> | **[The Finance Curse](https://books.google.com/books?q=The+Finance+Curse+Nicholas+Shaxson)**<br/>Nicholas Shaxson | Nicholas Shaxson. |
 | <img src="https://covers.openlibrary.org/b/id/6386926-M.jpg" alt="Cover of The Big Short" width="84" /> | **[The Big Short](https://books.google.com/books?q=The+Big+Short+Michael+Lewis)**<br/>Michael Lewis | Michael Lewis. |
 | <img src="https://covers.openlibrary.org/b/id/6714080-M.jpg" alt="Cover of Too Big to Fail" width="84" /> | **[Too Big to Fail](https://books.google.com/books?q=Too+Big+to+Fail+Andrew+Ross+Sorkin)**<br/>Andrew Ross Sorkin | Andrew Ross Sorkin. |
-| **Cover not verified** | **[All the Devils Are Here](https://books.google.com/books?q=All+the+Devils+Are+Here+McLean+Nocera)**<br/>Bethany McLean and Joe Nocera | Bethany McLean and Joe Nocera. |
-| **Cover not verified** | **[The Lords of Easy Money](https://books.google.com/books?q=The+Lords+of+Easy+Money+Christopher+Leonard)**<br/>Christopher Leonard | Christopher Leonard. |
+| <img src="https://covers.openlibrary.org/b/id/10864342-M.jpg" alt="Cover of All the Devils Are Here" width="84" /> | **[All the Devils Are Here](https://books.google.com/books?q=All+the+Devils+Are+Here+McLean+Nocera)**<br/>Bethany McLean and Joe Nocera | Bethany McLean and Joe Nocera. Bethany McLean and Joe Nocera. |
+| **Cover not verified** | **[The Lords of Easy Money](https://books.google.com/books?q=The+Lords+of+Easy+Money+Christopher+Leonard)**<br/>Christopher Leonard | Christopher Leonard. Christopher Leonard. |
 | <img src="https://covers.openlibrary.org/b/id/298517-M.jpg" alt="Cover of The Cash Nexus" width="84" /> | **[The Cash Nexus](https://books.google.com/books?q=The+Cash+Nexus+Niall+Ferguson)**<br/>Niall Ferguson | Niall Ferguson. Money, state power, and war. |
 - **Primary-source tools:** [U.S. Senate Lobbying Disclosure](https://www.senate.gov/legislative/Public_Disclosure/LDA_reports.htm), [U.S. House Lobbying Disclosure](https://lobbyingdisclosure.house.gov/), [OpenSecrets](https://www.opensecrets.org/), [Congressional Record](https://www.congress.gov/congressional-record), [FRASER](https://fraser.stlouisfed.org/).
 
@@ -123,34 +125,36 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/isbn/9780525431831-M.jpg" alt="Cover of The Warburgs" width="84" /> | **[The Warburgs](https://ronchernow.com/the-warburgs/)**<br/>Ron Chernow | Ron Chernow. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" alt="Cover of The House of Rothschild" width="84" /> | **[The House of Rothschild](https://www.penguin.co.uk/books/25537/the-house-of-rothschild-by-niall-ferguson/9780140286625)**<br/>Niall Ferguson | Niall Ferguson. |
 | <img src="https://covers.openlibrary.org/b/id/4663652-M.jpg" alt="Cover of Jewish Bankers and the Holy See" width="84" /> | **[Jewish Bankers and the Holy See](https://www.routledge.com/Jewish-Bankers-and-the-Holy-See-RLE-Banking--Finance-From-the-Thirteenth/Poliakov/p/book/9780415751803)**<br/>Léon Poliakov | Léon Poliakov. |
-| **Cover not verified** | **[Banking — YIVO Encyclopedia](https://encyclopedia.yivo.org/article.aspx/Banking)**<br/>François Guesnet | François Guesnet. Scholarly overview of Jewish economic activity and banking in Eastern Europe. |
-| **Cover not verified** | **[Jews and Money: The Medieval Origins of a Modern Stereotype](https://doi.org/10.1017/9781108637725.015)**<br/>Julie Mell, in *The Cambridge Companion to Antisemitism* | Julie Mell, in *The Cambridge Companion to Antisemitism*. |
+- [Banking — YIVO Encyclopedia](https://encyclopedia.yivo.org/article.aspx/Banking) — François Guesnet. François Guesnet. Scholarly overview of Jewish economic activity and banking in Eastern Europe.
+- [Jews and Money: The Medieval Origins of a Modern Stereotype](https://doi.org/10.1017/9781108637725.015) — Julie Mell, in *The Cambridge Companion to Antisemitism*. Julie Mell, in *The Cambridge Companion to Antisemitism*.
 | <img src="https://covers.openlibrary.org/b/id/2470511-M.jpg" alt="Cover of The Politics of Jewish Commerce" width="84" /> | **[The Politics of Jewish Commerce](https://www.cambridge.org/)**<br/>Jonathan Karp | Jonathan Karp. |
-| **Cover not verified** | **[Purchasing Power: The Economics of Modern Jewish History](https://books.google.com/books?q=Purchasing+Power+The+Economics+of+Modern+Jewish+History)**<br/>edited by Rebecca Kobrin and Adam Teller | edited by Rebecca Kobrin and Adam Teller. |
+| Cover | Book and author | Bibliographic note |
+|---|---|---|
+| **Cover not verified** | **[Purchasing Power: The Economics of Modern Jewish History](https://books.google.com/books?q=Purchasing+Power+The+Economics+of+Modern+Jewish+History)**<br/>edited by Rebecca Kobrin and Adam Teller. edited by Rebecca Kobrin and Adam Teller | edited by Rebecca Kobrin and Adam Teller. edited by Rebecca Kobrin and Adam Teller. |
 
 ## 08. Islamic banking, Islamic economics and Sharia-compliant finance
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[Islamic Finance: Principles and Practice](https://www.e-elgar.com/shop/usd/islamic-finance-9781781001738.html)**<br/>Hans Visser | Hans Visser. |
-| **Cover not verified** | **[An Introduction to Islamic Finance: Theory and Practice](https://onlinelibrary.wiley.com/book/10.1002/9781118390474)**<br/>Zamir Iqbal and Abbas Mirakhor | Zamir Iqbal and Abbas Mirakhor. |
+| **Cover not verified** | **[Islamic Finance: Principles and Practice](https://www.e-elgar.com/shop/usd/islamic-finance-9781781001738.html)**<br/>Hans Visser | Hans Visser. Hans Visser. |
+| <img src="https://covers.openlibrary.org/b/id/7479704-M.jpg" alt="Cover of An Introduction to Islamic Finance: Theory and Practice" width="84" /> | **[An Introduction to Islamic Finance: Theory and Practice](https://onlinelibrary.wiley.com/book/10.1002/9781118390474)**<br/>Zamir Iqbal and Abbas Mirakhor | Zamir Iqbal and Abbas Mirakhor. Zamir Iqbal and Abbas Mirakhor. |
 | <img src="https://covers.openlibrary.org/b/id/6917598-M.jpg" alt="Cover of Introduction to Islamic Banking and Finance" width="84" /> | **[Introduction to Islamic Banking and Finance](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118467299)**<br/>Brian Kettell | Brian Kettell. |
 | <img src="https://covers.openlibrary.org/b/id/2283205-M.jpg" alt="Cover of An Introduction to Islamic Finance" width="84" /> | **[An Introduction to Islamic Finance](https://books.google.com/books?q=An+Introduction+to+Islamic+Finance+Muhammad+Taqi+Usmani)**<br/>Muhammad Taqi Usmani | Muhammad Taqi Usmani. |
-| **Cover not verified** | **[Islamic Banking and Finance](https://books.google.com/books?q=Islamic+Banking+and+Finance+academic+books)**<br/>discover specialist academic editions and regional case studies | discover specialist academic editions and regional case studies. |
-| **Cover not verified** | **[Islamic Financial Services Board](https://www.ifsb.org/)**<br/>standards, stability reports, and technical papers | standards, stability reports, and technical papers. |
-| **Cover not verified** | **[AAOIFI](https://aaoifi.com/)**<br/>accounting, auditing, governance, and Sharia standards | accounting, auditing, governance, and Sharia standards. |
-| **Cover not verified** | **[Institute of Islamic Banking and Insurance — digital books](https://islamic-banking.com/browse-books/)**<br/>the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online | the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online. |
+- [Islamic Banking and Finance](https://books.google.com/books?q=Islamic+Banking+and+Finance+academic+books) — discover specialist academic editions and regional case studies. discover specialist academic editions and regional case studies.
+- [Islamic Financial Services Board](https://www.ifsb.org/) — standards, stability reports, and technical papers. standards, stability reports, and technical papers.
+- [AAOIFI](https://aaoifi.com/) — accounting, auditing, governance, and Sharia standards. accounting, auditing, governance, and Sharia standards.
+- [Institute of Islamic Banking and Insurance — digital books](https://islamic-banking.com/browse-books/) — the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online. the institute states that its own publications and selected out-of-copyright or otherwise freely available titles are digitized and available online.
 
 ## 09. Financial institutions, credit risk and balance-sheet management
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[Financial Institutions Management: A Risk Management Approach](https://books.google.com/books?q=Financial+Institutions+Management+Saunders+Cornett)**<br/>Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts | Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts. |
-| **Cover not verified** | **[Bank Asset and Liability Management](https://books.google.com/books?q=Bank+Asset+and+Liability+Management+Moorad+Choudhry)**<br/>Moorad Choudhry | Moorad Choudhry. |
-| **Cover not verified** | **[The Handbook of ALM in Banking](https://books.google.com/books?q=Handbook+of+ALM+in+Banking+Moorad+Choudhry)**<br/>Moorad Choudhry | Moorad Choudhry. |
+| <img src="https://covers.openlibrary.org/b/id/13213700-M.jpg" alt="Cover of Financial Institutions Management: A Risk Management Approach" width="84" /> | **[Financial Institutions Management: A Risk Management Approach](https://books.google.com/books?q=Financial+Institutions+Management+Saunders+Cornett)**<br/>Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts | Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts. Anthony Saunders, Marcia Millon Cornett, and Otgo Erhemjamts. |
+| <img src="https://covers.openlibrary.org/b/id/1240308-M.jpg" alt="Cover of Bank Asset and Liability Management" width="84" /> | **[Bank Asset and Liability Management](https://books.google.com/books?q=Bank+Asset+and+Liability+Management+Moorad+Choudhry)**<br/>Moorad Choudhry | Moorad Choudhry. Moorad Choudhry. |
+| **Cover not verified** | **[The Handbook of ALM in Banking](https://books.google.com/books?q=Handbook+of+ALM+in+Banking+Moorad+Choudhry)**<br/>Moorad Choudhry | Moorad Choudhry. Moorad Choudhry. |
 | <img src="https://covers.openlibrary.org/b/id/2423726-M.jpg" alt="Cover of Managing Credit Risk" width="84" /> | **[Managing Credit Risk](https://books.google.com/books?q=Managing+Credit+Risk+Caouette+Altman+Narayanan)**<br/>John B | John B. Caouette, Edward I. Altman, and Paul Narayanan. |
 | <img src="https://covers.openlibrary.org/b/id/1079724-M.jpg" alt="Cover of Credit Risk Management" width="84" /> | **[Credit Risk Management](https://books.google.com/books?q=Credit+Risk+Management+Joetta+Colquitt)**<br/>Joetta Colquitt | Joetta Colquitt. |
-| **Cover not verified** | **[The Essentials of Risk Management](https://books.google.com/books?q=The+Essentials+of+Risk+Management+Crouhy+Galai+Mark)**<br/>Michel Crouhy, Dan Galai, and Robert Mark | Michel Crouhy, Dan Galai, and Robert Mark. |
+| <img src="https://covers.openlibrary.org/b/id/6727886-M.jpg" alt="Cover of The Essentials of Risk Management" width="84" /> | **[The Essentials of Risk Management](https://books.google.com/books?q=The+Essentials+of+Risk+Management+Crouhy+Galai+Mark)**<br/>Michel Crouhy, Dan Galai, and Robert Mark | Michel Crouhy, Dan Galai, and Robert Mark. Michel Crouhy, Dan Galai, and Robert Mark. |
 | <img src="https://covers.openlibrary.org/b/id/9388440-M.jpg" alt="Cover of Risk Management and Financial Institutions" width="84" /> | **[Risk Management and Financial Institutions](https://www.wiley.com/)**<br/>John C | John C. Hull. |
 - [Basel Framework](https://www.bis.org/basel_framework/) — official prudential standards.
 - [IMF Global Financial Stability Report](https://www.imf.org/en/Publications/GFSR) — systemic-risk research.
@@ -160,11 +164,11 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/id/4229284-M.jpg" alt="Cover of Principles of Corporate Finance" width="84" /> | **[Principles of Corporate Finance](https://www.mheducation.com/)**<br/>Richard A | Richard A. Brealey, Stewart C. Myers, and Franklin Allen. |
-| **Cover not verified** | **[Investment Valuation](https://pages.stern.nyu.edu/~adamodar/)**<br/>Aswath Damodaran; author-hosted teaching materials are also available | Aswath Damodaran; author-hosted teaching materials are also available. |
+| <img src="https://covers.openlibrary.org/b/id/13278467-M.jpg" alt="Cover of Investment Valuation" width="84" /> | **[Investment Valuation](https://pages.stern.nyu.edu/~adamodar/)**<br/>Aswath Damodaran; author-hosted teaching materials are also available | Aswath Damodaran; author-hosted teaching materials are also available. Aswath Damodaran; author-hosted teaching materials are also available. |
 | <img src="https://covers.openlibrary.org/b/id/8702910-M.jpg" alt="Cover of Options, Futures, and Other Derivatives" width="84" /> | **[Options, Futures, and Other Derivatives](https://www.pearson.com/)**<br/>John C | John C. Hull. |
-| **Cover not verified** | **[Fixed Income Securities](https://books.google.com/books?q=Fixed+Income+Securities+Tuckman+Serrat)**<br/>Bruce Tuckman and Angel Serrat | Bruce Tuckman and Angel Serrat. |
+| <img src="https://covers.openlibrary.org/b/id/1242596-M.jpg" alt="Cover of Fixed Income Securities" width="84" /> | **[Fixed Income Securities](https://books.google.com/books?q=Fixed+Income+Securities+Tuckman+Serrat)**<br/>Bruce Tuckman and Angel Serrat | Bruce Tuckman and Angel Serrat. Bruce Tuckman and Angel Serrat. |
 | <img src="https://covers.openlibrary.org/b/id/60000-M.jpg" alt="Cover of The Handbook of Fixed Income Securities" width="84" /> | **[The Handbook of Fixed Income Securities](https://books.google.com/books?q=Handbook+of+Fixed+Income+Securities+Fabozzi)**<br/>Frank J | Frank J. Fabozzi. |
-| **Cover not verified** | **[Investment Banking](https://books.google.com/books?q=Investment+Banking+Rosenbaum+Pearl)**<br/>Joshua Rosenbaum and Joshua Pearl | Joshua Rosenbaum and Joshua Pearl. |
+| <img src="https://covers.openlibrary.org/b/id/9233432-M.jpg" alt="Cover of Investment Banking" width="84" /> | **[Investment Banking](https://books.google.com/books?q=Investment+Banking+Rosenbaum+Pearl)**<br/>Joshua Rosenbaum and Joshua Pearl | Joshua Rosenbaum and Joshua Pearl. Joshua Rosenbaum and Joshua Pearl. |
 | <img src="https://covers.openlibrary.org/b/id/1249948-M.jpg" alt="Cover of Valuation" width="84" /> | **[Valuation](https://books.google.com/books?q=Valuation+McKinsey+Koller+Goedhart+Wessels)**<br/>Tim Koller, Marc Goedhart, and David Wessels | Tim Koller, Marc Goedhart, and David Wessels. |
 | <img src="https://covers.openlibrary.org/b/id/15287893-M.jpg" alt="Cover of The Little Book of Valuation" width="84" /> | **[The Little Book of Valuation](https://books.google.com/books?q=The+Little+Book+of+Valuation+Aswath+Damodaran)**<br/>Aswath Damodaran | Aswath Damodaran. |
 
@@ -177,19 +181,19 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/id/6386926-M.jpg" alt="Cover of The Big Short" width="84" /> | **[The Big Short](https://books.google.com/books?q=The+Big+Short+Michael+Lewis)**<br/>Michael Lewis | Michael Lewis. |
 | <img src="https://covers.openlibrary.org/b/id/6714080-M.jpg" alt="Cover of Too Big to Fail" width="84" /> | **[Too Big to Fail](https://books.google.com/books?q=Too+Big+to+Fail+Andrew+Ross+Sorkin)**<br/>Andrew Ross Sorkin | Andrew Ross Sorkin. |
 | <img src="https://covers.openlibrary.org/b/id/8322185-M.jpg" alt="Cover of A Colossal Failure of Common Sense" width="84" /> | **[A Colossal Failure of Common Sense](https://books.google.com/books?q=A+Colossal+Failure+of+Common+Sense)**<br/>Lawrence G | Lawrence G. McDonald and Patrick Robinson. |
-| **Cover not verified** | **[The Financial Crisis Inquiry Report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf)**<br/>U.S | U.S. Financial Crisis Inquiry Commission. **Free official full-text report.** |
+- [The Financial Crisis Inquiry Report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) — U.S. U.S. Financial Crisis Inquiry Commission. **Free official full-text report.**
 | <img src="https://covers.openlibrary.org/b/id/8431764-M.jpg" alt="Cover of The End of Banking" width="84" /> | **[The End of Banking](https://books.google.com/books?q=The+End+of+Banking+Jonathan+McMillan)**<br/>Jonathan McMillan | Jonathan McMillan. |
 
 ## 12. FinTech, digital banking and financial innovation
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[The FINTECH Book](https://books.google.com/books?q=The+FINTECH+Book+Chishti+Barberis)**<br/>Susanne Chishti and Janos Barberis | Susanne Chishti and Janos Barberis. |
-| **Cover not verified** | **[The PAYTECH Book](https://books.google.com/books?q=The+PAYTECH+Book+Chishti)**<br/>Susanne Chishti and colleagues | Susanne Chishti and colleagues. |
-| **Cover not verified** | **[The AI Book](https://books.google.com/books?q=The+AI+Book+Susanne+Chishti)**<br/>Susanne Chishti and colleagues | Susanne Chishti and colleagues. |
-| **Cover not verified** | **[The RegTech Book](https://books.google.com/books?q=The+RegTech+Book+Janos+Barberis)**<br/>Janos Barberis and colleagues | Janos Barberis and colleagues. |
+| <img src="https://covers.openlibrary.org/b/id/7905091-M.jpg" alt="Cover of The FINTECH Book" width="84" /> | **[The FINTECH Book](https://books.google.com/books?q=The+FINTECH+Book+Chishti+Barberis)**<br/>Susanne Chishti and Janos Barberis | Susanne Chishti and Janos Barberis. Susanne Chishti and Janos Barberis. |
+| <img src="https://covers.openlibrary.org/b/id/10503896-M.jpg" alt="Cover of The PAYTECH Book" width="84" /> | **[The PAYTECH Book](https://books.google.com/books?q=The+PAYTECH+Book+Chishti)**<br/>Susanne Chishti and colleagues | Susanne Chishti and colleagues. Susanne Chishti and colleagues. |
+| <img src="https://covers.openlibrary.org/b/id/13887397-M.jpg" alt="Cover of The AI Book" width="84" /> | **[The AI Book](https://books.google.com/books?q=The+AI+Book+Susanne+Chishti)**<br/>Susanne Chishti and colleagues | Susanne Chishti and colleagues. Susanne Chishti and colleagues. |
+| **Cover not verified** | **[The RegTech Book](https://books.google.com/books?q=The+RegTech+Book+Janos+Barberis)**<br/>Janos Barberis and colleagues | Janos Barberis and colleagues. Janos Barberis and colleagues. |
 | <img src="https://covers.openlibrary.org/b/id/9233384-M.jpg" alt="Cover of Bank 4.0" width="84" /> | **[Bank 4.0](https://books.google.com/books?q=Bank+4.0+Brett+King)**<br/>Brett King | Brett King. |
-| **Cover not verified** | **[Bank 3.0](https://books.google.com/books?q=Bank+3.0+Brett+King)**<br/>Brett King | Brett King. |
+| <img src="https://covers.openlibrary.org/b/id/14443234-M.jpg" alt="Cover of Bank 3.0" width="84" /> | **[Bank 3.0](https://books.google.com/books?q=Bank+3.0+Brett+King)**<br/>Brett King | Brett King. Brett King. |
 | <img src="https://covers.openlibrary.org/b/id/13320008-M.jpg" alt="Cover of Digital Bank" width="84" /> | **[Digital Bank](https://books.google.com/books?q=Digital+Bank+Chris+Skinner)**<br/>Chris Skinner | Chris Skinner. |
 | <img src="https://covers.openlibrary.org/b/id/12948377-M.jpg" alt="Cover of The Future of Finance" width="84" /> | **[The Future of Finance](https://books.google.com/books?q=The+Future+of+Finance+Moorad+Choudhry)**<br/>Moorad Choudhry | Moorad Choudhry. |
 
@@ -197,7 +201,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[The Pay Off](https://books.google.com/books?q=The+Pay+Off+Gottfried+Leibbrandt+Tim+Jones)**<br/>Gottfried Leibbrandt and Tim Jones | Gottfried Leibbrandt and Tim Jones. Payments networks and the global payments industry. |
+| **Cover not verified** | **[The Pay Off](https://books.google.com/books?q=The+Pay+Off+Gottfried+Leibbrandt+Tim+Jones)**<br/>Gottfried Leibbrandt and Tim Jones | Gottfried Leibbrandt and Tim Jones. Gottfried Leibbrandt and Tim Jones. Payments networks and the global payments industry. |
 - [Payments Systems in the U.S.](https://www.federalreserve.gov/paymentsystems.htm) — Federal Reserve educational and technical publications.
 - [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/cpmi/) — standards, reports, and research.
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging and standards.
@@ -208,12 +212,12 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/id/14796056-M.jpg" alt="Cover of The Business Blockchain" width="84" /> | **[The Business Blockchain](https://books.google.com/books?q=The+Business+Blockchain+William+Mougayar)**<br/>William Mougayar | William Mougayar. |
-| **Cover not verified** | **[Blockchain Revolution](https://books.google.com/books?q=Blockchain+Revolution+Tapscott)**<br/>Don Tapscott and Alex Tapscott | Don Tapscott and Alex Tapscott. |
+| <img src="https://covers.openlibrary.org/b/id/10482117-M.jpg" alt="Cover of Blockchain Revolution" width="84" /> | **[Blockchain Revolution](https://books.google.com/books?q=Blockchain+Revolution+Tapscott)**<br/>Don Tapscott and Alex Tapscott | Don Tapscott and Alex Tapscott. Don Tapscott and Alex Tapscott. |
 | <img src="https://covers.openlibrary.org/b/id/8513486-M.jpg" alt="Cover of Mastering Bitcoin" width="84" /> | **[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)**<br/>Andreas M | Andreas M. Antonopoulos. Author-maintained source repository; check the current edition and license. |
 | <img src="https://covers.openlibrary.org/b/id/8507633-M.jpg" alt="Cover of Mastering Ethereum" width="84" /> | **[Mastering Ethereum](https://github.com/ethereumbook/ethereumbook)**<br/>Andreas M | Andreas M. Antonopoulos and Gavin Wood. Author-maintained source repository. |
 | <img src="https://covers.openlibrary.org/b/id/11064833-M.jpg" alt="Cover of Token Economy" width="84" /> | **[Token Economy](https://token.kitchen/)**<br/>Shermin Voshmgir | Shermin Voshmgir. Token design and crypto-economics; check current edition and access terms. |
-| **Cover not verified** | **[The Truth Machine](https://books.google.com/books?q=The+Truth+Machine+Michael+Casey+Paul+Vigna)**<br/>Michael J | Michael J. Casey and Paul Vigna. |
-| **Cover not verified** | **[Cryptoassets](https://books.google.com/books?q=Cryptoassets+Burniske+Tatar)**<br/>Chris Burniske and Jack Tatar | Chris Burniske and Jack Tatar. |
+| **Cover not verified** | **[The Truth Machine](https://books.google.com/books?q=The+Truth+Machine+Michael+Casey+Paul+Vigna)**<br/>Michael J. Michael J. Casey and Paul Vigna | Michael J. Michael J. Casey and Paul Vigna. |
+| <img src="https://covers.openlibrary.org/b/id/10315586-M.jpg" alt="Cover of Cryptoassets" width="84" /> | **[Cryptoassets](https://books.google.com/books?q=Cryptoassets+Burniske+Tatar)**<br/>Chris Burniske and Jack Tatar | Chris Burniske and Jack Tatar. Chris Burniske and Jack Tatar. |
 | <img src="https://covers.openlibrary.org/b/id/11084591-M.jpg" alt="Cover of The Basics of Bitcoins and Blockchains" width="84" /> | **[The Basics of Bitcoins and Blockchains](https://books.google.com/books?q=The+Basics+of+Bitcoins+and+Blockchains+Antony+Lewis)**<br/>Antony Lewis | Antony Lewis. |
 - [BIS financial market infrastructure publications](https://www.bis.org/topics/fmi.htm) and [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm).
 
@@ -244,7 +248,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 |---|---|---|
 | <img src="https://covers.openlibrary.org/b/id/2382614-M.jpg" alt="Cover of Principles of Risk Management and Insurance" width="84" /> | **[Principles of Risk Management and Insurance](https://books.google.com/books?q=Principles+of+Risk+Management+and+Insurance+Rejda)**<br/>George E | George E. Rejda and Michael McNamara. |
 | <img src="https://covers.openlibrary.org/b/id/1082997-M.jpg" alt="Cover of Risk Management and Insurance" width="84" /> | **[Risk Management and Insurance](https://books.google.com/books?q=Risk+Management+and+Insurance+Harrington+Niehaus)**<br/>Scott E | Scott E. Harrington and Gregory R. Niehaus. |
-| **Cover not verified** | **[Life Insurance Mathematics](https://books.google.com/books?q=Life+Insurance+Mathematics+Dickson+Hardy+Waters)**<br/>David C | David C. M. Dickson, Mary R. Hardy, and Howard R. Waters. |
+| **Cover not verified** | **[Life Insurance Mathematics](https://books.google.com/books?q=Life+Insurance+Mathematics+Dickson+Hardy+Waters)**<br/>David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters | David C. David C. M. Dickson, Mary R. Hardy, and Howard R. Waters. |
 - [International Association of Insurance Supervisors](https://www.iais.org/) — insurance supervision and standards.
 - [OECD Finance and Insurance](https://www.oecd.org/finance/) — comparative policy and market research.
 
@@ -252,7 +256,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 
 | Cover | Book and author | Bibliographic note |
 |---|---|---|
-| **Cover not verified** | **[The Green Swan](https://www.bis.org/publ/othp31.htm)**<br/>Patrick Bolton and co-authors. **Free BIS publication.** | Patrick Bolton and co-authors. **Free BIS publication.** |
+- [The Green Swan](https://www.bis.org/publ/othp31.htm) — Patrick Bolton and co-authors. **Free BIS publication.**. Patrick Bolton and co-authors. **Free BIS publication.**
 - [World Bank Global Findex](https://www.worldbank.org/en/publication/globalfindex) — free data and reports on financial inclusion.
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) — free institutional research and books.
 - [UNEP Finance Initiative publications](https://www.unepfi.org/publications/) — sustainable finance and responsible banking.
@@ -264,7 +268,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/id/8434671-M.jpg" alt="Cover of Designing Data-Intensive Applications" width="84" /> | **[Designing Data-Intensive Applications](https://dataintensive.net/)**<br/>Martin Kleppmann | Martin Kleppmann. |
 | <img src="https://covers.openlibrary.org/b/id/8513315-M.jpg" alt="Cover of Building Microservices" width="84" /> | **[Building Microservices](https://samnewman.io/books/building_microservices_2nd_edition/)**<br/>Sam Newman | Sam Newman. |
 | <img src="https://covers.openlibrary.org/b/id/5548424-M.jpg" alt="Cover of Domain-Driven Design" width="84" /> | **[Domain-Driven Design](https://www.domainlanguage.com/ddd/)**<br/>Eric Evans | Eric Evans. |
-| **Cover not verified** | **[Fundamentals of Software Architecture](https://books.google.com/books?q=Fundamentals+of+Software+Architecture+Richards+Ford)**<br/>Mark Richards and Neal Ford | Mark Richards and Neal Ford. |
+| <img src="https://covers.openlibrary.org/b/id/10193363-M.jpg" alt="Cover of Fundamentals of Software Architecture" width="84" /> | **[Fundamentals of Software Architecture](https://books.google.com/books?q=Fundamentals+of+Software+Architecture+Richards+Ford)**<br/>Mark Richards and Neal Ford | Mark Richards and Neal Ford. Mark Richards and Neal Ford. |
 - [Apache Fineract](https://fineract.apache.org/) — open-source core banking platform documentation.
 - [Mifos](https://mifos.org/) — open-source financial inclusion and banking technology.
 
@@ -275,7 +279,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://covers.openlibrary.org/b/id/14609-M.jpg" alt="Cover of Econometric Analysis" width="84" /> | **[Econometric Analysis](https://books.google.com/books?q=Econometric+Analysis+Greene)**<br/>William H | William H. Greene. |
 | <img src="https://covers.openlibrary.org/b/id/12629418-M.jpg" alt="Cover of Introductory Econometrics" width="84" /> | **[Introductory Econometrics](https://books.google.com/books?q=Introductory+Econometrics+Wooldridge)**<br/>Jeffrey M | Jeffrey M. Wooldridge. |
 | <img src="https://covers.openlibrary.org/b/id/304546-M.jpg" alt="Cover of Analysis of Financial Time Series" width="84" /> | **[Analysis of Financial Time Series](https://books.google.com/books?q=Analysis+of+Financial+Time+Series+Ruey+Tsay)**<br/>Ruey S | Ruey S. Tsay. |
-| **Cover not verified** | **[Investment Valuation](https://pages.stern.nyu.edu/~adamodar/)**<br/>Aswath Damodaran; extensive author-hosted teaching materials | Aswath Damodaran; extensive author-hosted teaching materials. |
+| <img src="https://covers.openlibrary.org/b/id/13278467-M.jpg" alt="Cover of Investment Valuation" width="84" /> | **[Investment Valuation](https://pages.stern.nyu.edu/~adamodar/)**<br/>Aswath Damodaran; extensive author-hosted teaching materials | Aswath Damodaran; extensive author-hosted teaching materials. Aswath Damodaran; extensive author-hosted teaching materials. |
 - [BIS Statistics](https://www.bis.org/statistics/), [IMF Data](https://www.imf.org/en/Data), [FRED](https://fred.stlouisfed.org/), and [World Bank Data](https://data.worldbank.org/).
 
 ## 21. Book cover and bibliographic discovery
@@ -318,5 +322,6 @@ For each future entry, record the exact title, author/editor, publisher, year, e
 ## 24. Contributions
 
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
+
 
 
