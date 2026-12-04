@@ -46,6 +46,9 @@ jobs:
       - name: Build static site
         run: npm run build
 
+      - name: Validate README language navigation parity
+        run: npm run check:readmes
+
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
@@ -58,7 +61,7 @@ jobs:
         run: npm run verify:projects
 
       - name: Validate maintenance scripts
-        run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs
+        run: node --check scripts/check-readme-parity.mjs && node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs
 
       - name: Validate routes, metadata, and internal links
         run: npm run test:site
