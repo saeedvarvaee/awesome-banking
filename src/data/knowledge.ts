@@ -16,6 +16,20 @@ export interface BankingResource {
   language: 'en' | 'multilingual';
   access: 'open' | 'mixed';
   lastEditorialReview?: string;
+  /** ISO 8601 date when the original publisher or canonical destination was last checked. */
+  lastVerified?: string;
+  /** ISO 3166-1 alpha-2/alpha-3 code or a documented regional scope; omit when not applicable. */
+  jurisdiction?: string[];
+  /** Intended user groups, such as students, practitioners, researchers or developers. */
+  audience?: string[];
+  /** Editorially assigned learning depth; not a claim made by the publisher. */
+  difficulty?: 'introductory' | 'intermediate' | 'advanced' | 'reference';
+  /** SPDX identifier or a clearly documented access/licensing note; omit when unknown. */
+  license?: string;
+  /** Canonical URL when it differs from the primary destination URL. */
+  canonicalUrl?: string;
+  /** Editorial lifecycle state, distinct from whether the external URL responds. */
+  maintenanceStatus?: 'active' | 'stable' | 'limited' | 'archived' | 'unknown';
 }
 
 export const categories: BankingCategory[] = [
