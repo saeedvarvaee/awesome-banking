@@ -1,10 +1,10 @@
-[← Previous: Digital Banking and Neobanks](12-digital-banking.md) · [Next: Open Banking and Open Finance →](14-open-banking.md)
+[← Previous: Digital Banking and Neobanks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/12-digital-banking.md) · [Next: Open Banking and Open Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/14-open-banking.md)
 
 ## 13. FinTech Ecosystem
 
 FinTech is the technology-enabled redesign of financial products, infrastructure, distribution and control functions. This domain covers customer-facing services and the institutional plumbing behind them. It is deliberately broader than digital banking, payments or crypto.
 
-**Professional field guide:** [FinTech Ecosystem — Global Industry, Business Models and Technology Reference](../FINTECH_ECOSYSTEM.md)
+**Professional field guide:** [FinTech Ecosystem — Global Industry, Business Models and Technology Reference](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/FINTECH_ECOSYSTEM.md)
 
 ### Industry map
 
@@ -135,4 +135,4 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ---
 
-[← Previous: Digital Banking and Neobanks](12-digital-banking.md) · [Next: Open Banking and Open Finance →](14-open-banking.md)
+[← Previous: Digital Banking and Neobanks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/12-digital-banking.md) · [Next: Open Banking and Open Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/14-open-banking.md)
