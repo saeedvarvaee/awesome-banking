@@ -312,7 +312,7 @@ export function localizedCategoryDescription(category: BankingCategory, locale: 
   return index >= 0 ? content[locale]?.descriptions[index] ?? category.description : category.description;
 }
 
-export function localizedCategoryTopics(category: BankingCategory, locale: string): string[] {
+export function localizedCategoryTopics(category: BankingCategory, _locale: string): string[] {
   return category.topics;
 }
 
