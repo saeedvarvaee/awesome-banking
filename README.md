@@ -16,9 +16,9 @@
 
 <img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking — global banking knowledge and technology hub" width="100%" />
 
-**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **Open-source** &nbsp;·&nbsp; **Continuously maintained**
+**35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **94 unique repositories**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/)
 
 **Languages:** English · [فارسی](https://translate.google.com/translate?sl=en&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [العربية](https://translate.google.com/translate?sl=en&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [简体中文](https://translate.google.com/translate?sl=en&tl=zh&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Español](https://translate.google.com/translate?sl=en&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [हिन्दी](https://translate.google.com/translate?sl=en&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md) · [Français](https://translate.google.com/translate?sl=en&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2FREADME.md)
 
@@ -4080,6 +4080,7 @@ awesome-banking/
 │   ├── INTERNATIONAL_BENCHMARK.md
 │   ├── DATA_AND_RESEARCH_SOURCES.md
 │   ├── OPEN_SOURCE_BANKING_STACK.md
+│   ├── OPEN_SOURCE_PROJECT_CATALOG.md
 │   ├── CONTENT_MODEL.md
 │   ├── TAXONOMY.md
 │   ├── TECHNICAL_ARCHITECTURE.md
@@ -4089,11 +4090,14 @@ awesome-banking/
 │   └── favicon.svg
 ├── scripts/
 │   ├── check-data.mjs
+│   ├── check-open-source-projects.mjs
+│   ├── sync-open-source-projects.mjs
 │   └── check-site.mjs
 ├── src/
 │   ├── components/
 │   ├── data/
 │   │   ├── knowledge.ts
+│   │   ├── open-source-projects.json
 │   │   ├── category-locales.ts
 │   │   └── locales.ts
 │   ├── layouts/
@@ -4112,7 +4116,7 @@ awesome-banking/
 └── astro.config.mjs
 ```
 
-The resource registry is currently maintained in src/data/knowledge.ts. Documentation describes both implemented behavior and explicitly identified future work; a proposed schema or roadmap item must not be interpreted as an already shipped feature.
+The institutional and learning-resource registry is maintained in src/data/knowledge.ts. The 100-entry software catalogue is maintained separately in src/data/open-source-projects.json and synchronized into the numbered README domains. Documentation distinguishes shipped behavior from future work; a proposed schema or roadmap item must not be interpreted as an already shipped feature.
 
 ---
 
