@@ -25,12 +25,15 @@ const renderProject = (project) => {
   const metrics = project.repo ? '\n\n<p><img src="https://img.shields.io/github/stars/' + project.repo + '?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/' + project.repo + '?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/' + project.repo + '?style=flat-square" alt="Repository license" /></p>' : '';
   const statusLabels = { listed: 'Listing only; maintenance status not audited', archived: 'Archived', deprecated: 'Deprecated by upstream maintainer', legacy: 'Legacy reference; verify before adoption', unverified: 'Repository URL not verified; discovery link only', 'cross-reference': 'Cross-reference to a canonical entry', research: 'Research project; not a production banking system' };
   const status = project.status === 'listed' ? '\n\n**Maintenance status:** ' + statusLabels.listed : '\n\n**Editorial status:** ' + esc(statusLabels[project.status] ?? project.status);
-  return '<details>\n<summary><strong>#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '</strong> — ' + esc(project.summary) + '</summary>' + preview + metrics + '\n\n**Repository:** ' + repo + '\n\n**Practical banking use:** ' + esc(project.useCase) + status + '\n\n</details>';
+  return '<a id="' + project.id + '"></a>\n<details>\n<summary><strong>#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '</strong> — ' + esc(project.summary) + '</summary>' + preview + metrics + '\n\n**Repository:** ' + repo + '\n\n**Practical banking use:** ' + esc(project.useCase) + status + '\n\n</details>';
 };
 const renderSection = (category) => {
-  const entries = projects.filter((project) => project.categories.includes(category[1]));
-  if (!entries.length) return '';
-  return startMarker + '\n\n### Open-source projects and practical tools\n\n' + entries.map(renderProject).join('\n\n') + '\n\n' + endMarker + '\n\n';
+  const primary = projects.filter((project) => project.categories[0] === category[1]);
+  const related = projects.filter((project) => project.categories.slice(1).includes(category[1]));
+  if (!primary.length && !related.length) return '';
+  const primaryBlock = primary.length ? '### Open-source projects and practical tools\\n\\n' + primary.map(renderProject).join('\\n\\n') : '';
+  const relatedBlock = related.length ? (primaryBlock ? '\\n\\n' : '') + '### Related project cross-references\\n\\n' + related.map((project) => '- [#' + String(project.number).padStart(3, '0') + ' · ' + esc(project.name) + '](#' + project.id + ')').join('\\n') : '';
+  return startMarker + '\\n\\n' + primaryBlock + relatedBlock + '\\n\\n' + endMarker + '\\n\\n';
 };
 const readmePath = new URL('../README.md', import.meta.url);
 let readme = await readFile(readmePath, 'utf8');
