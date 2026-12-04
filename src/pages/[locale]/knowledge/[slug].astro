@@ -541,6 +541,55 @@ const accessLabels = {
             <div class="learning-sequence-grid">{guide.learningSequence.map((step) => <article><h4>{step.stage}</h4><p>{step.objective}</p></article>)}</div>
           </section>
         ) : null}
+        {guide.tradeFinanceProducts?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">07 / TRADE FINANCE PRODUCT ARCHITECTURE</p>
+            <h3>Instruments, bank roles and risk allocation</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceProducts.map((item) => <article><h4>{item.product}</h4><p><strong>Mechanics</strong> · {item.mechanics}</p><p><strong>Bank role</strong> · {item.bankRole}</p><small><strong>Principal risks</strong> · {item.risk}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradeFinanceLifecycle?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">08 / END-TO-END OPERATING MODEL</p>
+            <h3>From counterparty onboarding to settlement and close-out</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceLifecycle.map((item) => <article><h4>{item.stage}</h4><p><strong>Accountable parties</strong> · {item.owner}</p><p><strong>Evidence</strong> · {item.evidence}</p><small><strong>Control gate</strong> · {item.control}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradeFinanceMessages?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">09 / SWIFT AND FINANCIAL MESSAGING</p>
+            <h3>Trade-finance message families and operational boundaries</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceMessages.map((item) => <article><h4>{item.message}</h4><p>{item.businessUse}</p><small><strong>Operational caveat</strong> · {item.operationalCaveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradeFinanceNetworks?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">10 / GLOBAL INSTITUTIONS AND NETWORKS</p>
+            <h3>Who sets standards, provides infrastructure and supports trade</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceNetworks.map((item) => <article><h4>{item.network}</h4><p><strong>Role</strong> · {item.role}</p><p><strong>Participants</strong> · {item.participants}</p><small><strong>Access and limitations</strong> · {item.accessAndLimitations}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradeFinanceJurisdictions?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">11 / JURISDICTION RESEARCH MAP</p>
+            <h3>Primary legal and regulatory portals by corridor</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceJurisdictions.map((item) => <article><h4>{item.jurisdiction}</h4><p><strong>Primary portals</strong> · {item.primaryPortals}</p><p><strong>Regulatory focus</strong> · {item.regulatoryFocus}</p><small><strong>Legal caveat</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradeFinanceCases?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">12 / BANK AND MARKET CASE STUDIES</p>
+            <h3>Documented trade-finance programmes and deployments</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceCases.map((item) => <article><h4>{item.programme}</h4><p><strong>Participants</strong> · {item.participants}</p><p><strong>Scope</strong> · {item.scope}</p><p><strong>Evidence</strong> · {item.evidence}</p><small><strong>Qualification</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.tradeFinanceMetrics?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">13 / PORTFOLIO ANALYTICS</p>
+            <h3>Trade-finance metrics and interpretation</h3>
+            <div class="domain-card-grid">{guide.tradeFinanceMetrics.map((item) => <article><h4>{item.metric}</h4><p><strong>Definition</strong> · {item.definition}</p><small><strong>Interpretation</strong> · {item.interpretation}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.learningResources?.length ? (
           <section class="learning-library" aria-labelledby="learning-library-title">
             <p class="section-kicker">05 / CURATED LEARNING LIBRARY</p>
