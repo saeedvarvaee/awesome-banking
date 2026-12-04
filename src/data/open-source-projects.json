@@ -811,20 +811,20 @@
     "id": "project-044",
     "number": 44,
     "name": "Midaz",
-    "repo": "LerianStudio/midaz",
-    "url": "https://github.com/LerianStudio/midaz",
+    "repo": null,
+    "url": "https://github.com/orgs/LerianStudio/repositories?q=midaz&type=all",
     "categories": [
       "core-banking",
       "banking-software",
       "developer-resources"
     ],
-    "summary": "A multi-currency and multi-asset ledger infrastructure built around double-entry accounting concepts.",
-    "useCase": "Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.",
-    "status": "listed",
-    "preview": true,
-    "kind": "repository",
-    "summaryFa": "زیرساخت دفترکل چندارزی و چنددارایی بر پایه مفاهیم حسابداری دوطرفه.",
-    "useCaseFa": "برای نمونه‌سازی دفترکل حساب‌های دیجیتال و بررسی ثبت و مانده تراکنش."
+    "summary": "The supplied LerianStudio/midaz repository returned HTTP 404 during the automated GitHub API check; this link opens the organisation's repository directory for discovery.",
+    "useCase": "Use this entry only to locate the current official ledger repository. Confirm the repository's availability and Elastic License 2.0 terms before evaluation or adoption.",
+    "status": "unverified",
+    "preview": false,
+    "kind": "unverified",
+    "summaryFa": "نشانی مخزن LerianStudio/midaz در بررسی خودکار GitHub پاسخ ۴۰۴ داد. این پیوند به فهرست مخزن‌های سازمان برای یافتن نسخه رسمی فعلی می‌رود.",
+    "useCaseFa": "این مدخل را فقط برای یافتن مخزن رسمی دفترکل دنبال کن. پیش از استفاده، دسترسی مخزن و شرایط مجوز Elastic License 2.0 را بررسی کن."
   },
   {
     "id": "project-045",
