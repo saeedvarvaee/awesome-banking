@@ -1004,13 +1004,13 @@ const accessLabels = {
 
 <style>
     .source-domain-content{padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#fff;color:#172438}
-    .source-domain-content-inner{max-width:var(--content-width);margin-inline:auto}
-    .source-domain-content h2{margin:0 0 1rem;font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.3}
-    .source-domain-content h3{margin:2rem 0 .75rem;padding-top:1.1rem;border-top:1px solid #e1e6ed;font-size:1.2rem;line-height:1.5}
-    .source-domain-content p,.source-domain-content li{color:#596579;font-size:.9rem;line-height:1.85}
-    .source-domain-content ul{padding-inline-start:1.35rem}
-    .source-domain-content li+li{margin-top:.45rem}
-    .source-domain-content a{color:#8b6a30;text-decoration:none;overflow-wrap:anywhere}
+    :global(.source-domain-content-inner){max-width:var(--content-width);margin-inline:auto}
+    :global(.source-domain-content h2){margin:0 0 1rem;font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.3}
+    :global(.source-domain-content h3){margin:2rem 0 .75rem;padding-top:1.1rem;border-top:1px solid #e1e6ed;font-size:1.2rem;line-height:1.5}
+    :global(.source-domain-content p),:global(.source-domain-content li){color:#596579;font-size:.9rem;line-height:1.85}
+    :global(.source-domain-content ul){padding-inline-start:1.35rem}
+    :global(.source-domain-content li+li){margin-top:.45rem}
+    :global(.source-domain-content a){color:#8b6a30;text-decoration:none;overflow-wrap:anywhere}
 
     .source-domain-reference{padding:clamp(2.5rem,6vw,4.5rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f4f6f8}
     .source-domain-reference-inner{max-width:var(--content-width);margin-inline:auto}
@@ -1019,28 +1019,28 @@ const accessLabels = {
     .source-domain-details{border:1px solid #dfe4eb;border-radius:12px;background:#fff;overflow:hidden}
     .source-domain-details>summary{padding:1rem 1.2rem;color:#243247;font-weight:700;cursor:pointer;list-style-position:inside}
     .source-domain-details[open]>summary{border-bottom:1px solid #e5e9ef;background:#f8f9fb}
-    .source-domain-content{max-width:100%;padding:clamp(1rem,3vw,2rem);overflow-wrap:anywhere}
-    .source-domain-content h1,.source-domain-content h2,.source-domain-content h3,.source-domain-content h4,.source-domain-content h5{color:#172438;line-height:1.45;scroll-margin-top:6rem}
-    .source-domain-content h1{font-size:1.8rem}
-    .source-domain-content h2{margin:2rem 0 .8rem;font-size:1.45rem}
-    .source-domain-content h3{margin:1.6rem 0 .65rem;font-size:1.12rem}
-    .source-domain-content h4{margin:1.3rem 0 .55rem;font-size:1rem}
-    .source-domain-content p{margin:.7rem 0 1rem}
-    .source-domain-content strong{color:#27364a}
-    .source-domain-content table{display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.2rem 0;font-size:.82rem}
-    .source-domain-content th,.source-domain-content td{padding:.65rem .75rem;border:1px solid #dfe4eb;text-align:start;vertical-align:top;min-width:8rem}
-    .source-domain-content th{background:#f2f4f7;color:#27364a}
-    .source-domain-content img{max-width:100%;height:auto}
-    .source-domain-content pre{max-width:100%;overflow-x:auto;padding:1rem;border-radius:8px;background:#101827;color:#f5f7fa}
-    .source-domain-content code{overflow-wrap:anywhere}
-    .source-domain-content blockquote{margin:1rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:#f7f8fa}
-    .source-domain-content hr{border:0;border-top:1px solid #e2e7ed;margin:1.6rem 0}
+    :global(.source-domain-content){max-width:100%;padding:clamp(1rem,3vw,2rem);overflow-wrap:anywhere}
+    :global(.source-domain-content h1),:global(.source-domain-content h2),:global(.source-domain-content h3),:global(.source-domain-content h4),:global(.source-domain-content h5){color:#172438;line-height:1.45;scroll-margin-top:6rem}
+    :global(.source-domain-content h1){font-size:1.8rem}
+    :global(.source-domain-content h2){margin:2rem 0 .8rem;font-size:1.45rem}
+    :global(.source-domain-content h3){margin:1.6rem 0 .65rem;font-size:1.12rem}
+    :global(.source-domain-content h4){margin:1.3rem 0 .55rem;font-size:1rem}
+    :global(.source-domain-content p){margin:.7rem 0 1rem}
+    :global(.source-domain-content strong){color:#27364a}
+    :global(.source-domain-content table){display:block;width:100%;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.2rem 0;font-size:.82rem}
+    :global(.source-domain-content th),:global(.source-domain-content td){padding:.65rem .75rem;border:1px solid #dfe4eb;text-align:start;vertical-align:top;min-width:8rem}
+    :global(.source-domain-content th){background:#f2f4f7;color:#27364a}
+    :global(.source-domain-content img){max-width:100%;height:auto}
+    :global(.source-domain-content pre){max-width:100%;overflow-x:auto;padding:1rem;border-radius:8px;background:#101827;color:#f5f7fa}
+    :global(.source-domain-content code){overflow-wrap:anywhere}
+    :global(.source-domain-content blockquote){margin:1rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:#f7f8fa}
+    :global(.source-domain-content hr){border:0;border-top:1px solid #e2e7ed;margin:1.6rem 0}
     .source-domain-source-link{margin:1rem 0 0;font-size:.84rem;font-weight:700}
     .source-domain-source-link a{color:#87652c;text-decoration:none}
-    @media(max-width:640px){.source-domain-content{padding:1rem}.source-domain-content th,.source-domain-content td{min-width:7rem}}
+    @media(max-width:640px){:global(.source-domain-content){padding:1rem}:global(.source-domain-content th),:global(.source-domain-content td){min-width:7rem}}
 
-    .source-domain-content a:hover{text-decoration:underline}
-    .source-domain-content code{overflow-wrap:anywhere}
+    :global(.source-domain-content a:hover){text-decoration:underline}
+    :global(.source-domain-content code){overflow-wrap:anywhere}
     .resource-card-heading{display:flex;align-items:center;gap:1rem;margin:.75rem 0}
     .resource-card-image{width:96px;height:64px;flex:0 0 96px;object-fit:contain;border:1px solid #e1e6ed;border-radius:12px;background:#fff;padding:.25rem}
     .resource-card-heading h3{margin:.35rem 0 0}
@@ -1129,20 +1129,20 @@ const accessLabels = {
 
   .careers-full-guide { margin-top: 2rem; }
   .careers-guide-intro { max-width: 76ch; line-height: 1.9; margin-bottom: 2rem; }
-  .careers-markdown-content { line-height: 1.9; overflow-wrap: anywhere; }
-  .careers-markdown-content h3 { margin: 2.2rem 0 .75rem; font-size: 1.25rem; }
-  .careers-markdown-content h4 { margin: 1.5rem 0 .6rem; font-size: 1.08rem; }
-  .careers-markdown-content p { margin: .75rem 0 1rem; }
-  .careers-markdown-content ul, .careers-markdown-content ol { padding-inline-start: 1.5rem; margin: .7rem 0 1.2rem; }
-  .careers-markdown-content li { margin: .45rem 0; padding-inline-start: .2rem; }
-  .careers-markdown-content a, .careers-source-link a { text-decoration: underline; text-underline-offset: .2em; }
-  .careers-markdown-content strong { font-weight: 700; }
-  .careers-markdown-content blockquote { border-inline-start: 3px solid var(--color-accent, #c59b55); padding: .6rem 1rem; margin: 1.2rem 0; background: rgba(128,128,128,.07); }
+  :global(.careers-markdown-content){ line-height: 1.9; overflow-wrap: anywhere; }
+  :global(.careers-markdown-content h3){ margin: 2.2rem 0 .75rem; font-size: 1.25rem; }
+  :global(.careers-markdown-content h4){ margin: 1.5rem 0 .6rem; font-size: 1.08rem; }
+  :global(.careers-markdown-content p){ margin: .75rem 0 1rem; }
+  :global(.careers-markdown-content ul), :global(.careers-markdown-content ol){ padding-inline-start: 1.5rem; margin: .7rem 0 1.2rem; }
+  :global(.careers-markdown-content li){ margin: .45rem 0; padding-inline-start: .2rem; }
+  :global(.careers-markdown-content a), .careers-source-link a { text-decoration: underline; text-underline-offset: .2em; }
+  :global(.careers-markdown-content strong){ font-weight: 700; }
+  :global(.careers-markdown-content blockquote){ border-inline-start: 3px solid var(--color-accent, #c59b55); padding: .6rem 1rem; margin: 1.2rem 0; background: rgba(128,128,128,.07); }
   .careers-table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
   .careers-table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: .92rem; }
   .careers-table th, .careers-table td { border: 1px solid var(--border, rgba(128,128,128,.25)); padding: .7rem .8rem; text-align: start; vertical-align: top; }
   .careers-table th { background: rgba(128,128,128,.1); font-weight: 700; }
-  .careers-markdown-content hr { border: 0; border-top: 1px solid var(--border, rgba(128,128,128,.25)); margin: 2rem 0; }
+  :global(.careers-markdown-content hr){ border: 0; border-top: 1px solid var(--border, rgba(128,128,128,.25)); margin: 2rem 0; }
   .careers-source-link { margin-top: 2rem; font-weight: 700; }
 
 
@@ -1150,23 +1150,23 @@ const accessLabels = {
 .careers-full-guide{background:#f4f6f8}
 .careers-full-guide .field-guide-inner{max-width:1120px}
 .careers-guide-intro{max-width:78ch;color:#596579;font-size:.98rem;line-height:1.9}
-.careers-markdown-content{max-width:100%;padding:clamp(1.2rem,3vw,2.4rem);background:#fff;border:1px solid #dfe4eb;border-radius:14px;color:#243247;line-height:1.85;overflow-wrap:anywhere}
-.careers-markdown-content>h3{margin:2.6rem 0 1.1rem;padding-top:1.2rem;border-top:1px solid #e4e8ee;color:#152238;font-size:clamp(1.25rem,2.3vw,1.65rem);line-height:1.4}
-.careers-markdown-content>h3:first-child{margin-top:0;padding-top:0;border-top:0}
-.careers-markdown-content>h4{margin:1.6rem 0 .65rem;padding:.75rem 1rem;border-inline-start:3px solid #c5a15d;background:#f6f7f9;color:#1b2b42;font-size:1.04rem;line-height:1.5}
-.careers-markdown-content p,.careers-markdown-content li{color:#536174;font-size:.9rem;line-height:1.85}
-.careers-markdown-content p{margin:.65rem 0 1rem}
-.careers-markdown-content ul,.careers-markdown-content ol{padding-inline-start:1.5rem;margin:.7rem 0 1.25rem}
-.careers-markdown-content li+li{margin-top:.45rem}
-.careers-markdown-content a{color:#87652c;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
-.careers-markdown-content strong{color:#243247}
-.careers-markdown-content blockquote{margin:1.2rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:#f7f8fa}
+:global(.careers-markdown-content){max-width:100%;padding:clamp(1.2rem,3vw,2.4rem);background:#fff;border:1px solid #dfe4eb;border-radius:14px;color:#243247;line-height:1.85;overflow-wrap:anywhere}
+:global(.careers-markdown-content>h3){margin:2.6rem 0 1.1rem;padding-top:1.2rem;border-top:1px solid #e4e8ee;color:#152238;font-size:clamp(1.25rem,2.3vw,1.65rem);line-height:1.4}
+:global(.careers-markdown-content>h3:first-child){margin-top:0;padding-top:0;border-top:0}
+:global(.careers-markdown-content>h4){margin:1.6rem 0 .65rem;padding:.75rem 1rem;border-inline-start:3px solid #c5a15d;background:#f6f7f9;color:#1b2b42;font-size:1.04rem;line-height:1.5}
+:global(.careers-markdown-content p),:global(.careers-markdown-content li){color:#536174;font-size:.9rem;line-height:1.85}
+:global(.careers-markdown-content p){margin:.65rem 0 1rem}
+:global(.careers-markdown-content ul),:global(.careers-markdown-content ol){padding-inline-start:1.5rem;margin:.7rem 0 1.25rem}
+:global(.careers-markdown-content li+li){margin-top:.45rem}
+:global(.careers-markdown-content a){color:#87652c;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
+:global(.careers-markdown-content strong){color:#243247}
+:global(.careers-markdown-content blockquote){margin:1.2rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:#f7f8fa}
 .careers-table-wrap{max-width:100%;overflow-x:auto;margin:1.2rem 0 1.7rem;border:1px solid #dfe4eb;border-radius:10px}
 .careers-table{width:100%;min-width:620px;border-collapse:collapse;font-size:.84rem}
 .careers-table th,.careers-table td{padding:.8rem .9rem;border-bottom:1px solid #e7ebf0;text-align:start;vertical-align:top}
 .careers-table th{background:#eef1f5;color:#243247;font-weight:700}
 .careers-table tr:last-child td{border-bottom:0}
-.careers-markdown-content hr{border:0;border-top:1px solid #e2e7ed;margin:2rem 0}
+:global(.careers-markdown-content hr){border:0;border-top:1px solid #e2e7ed;margin:2rem 0}
 .careers-source-link,.glossary-source-link{margin-top:1.5rem;font-size:.85rem;font-weight:700}
 .careers-source-link a,.glossary-source-link a{color:#87652c;text-decoration:none}
 .glossary-guide{padding:clamp(3rem,7vw,5.5rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#f4f6f8;color:#152238}
@@ -1177,7 +1177,7 @@ const accessLabels = {
 .glossary-index a{display:flex;align-items:flex-start;gap:.65rem;min-width:0;padding:.8rem .9rem;border:1px solid #dfe4eb;border-radius:8px;background:#fff;color:#344054;font-size:.78rem;line-height:1.55;text-decoration:none}
 .glossary-index a:hover{border-color:#c5a15d;color:#87652c}
 .glossary-index a span{flex:0 0 auto;color:#98763a;font:600 .68rem var(--font-mono)}
-.glossary-markdown-content{padding:clamp(1rem,2.6vw,2rem);border:1px solid #dfe4eb;border-radius:14px;background:#fff}
+:global(.glossary-markdown-content){padding:clamp(1rem,2.6vw,2rem);border:1px solid #dfe4eb;border-radius:14px;background:#fff}
 .glossary-section+.glossary-section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid #e5e9ef}
 .glossary-section-heading{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.8rem;margin-bottom:1rem}
 .glossary-section-heading>span{display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:7px;background:#172438;color:#e4cc98;font:600 .75rem var(--font-mono)}
@@ -1194,7 +1194,7 @@ const accessLabels = {
 .glossary-principle-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0 0;padding:0;list-style:none}
 .glossary-principle-list li{padding:.85rem 1rem;border-inline-start:2px solid #c5a15d;background:#f7f8fa;color:#596579;font-size:.83rem;line-height:1.75}
 @media(max-width:980px){.glossary-index{grid-template-columns:repeat(2,minmax(0,1fr))}.glossary-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.careers-markdown-content{padding:1rem}.glossary-index,.glossary-resource-grid,.glossary-principle-list{grid-template-columns:1fr}.glossary-section-heading{grid-template-columns:auto minmax(0,1fr)}.glossary-section-heading small{grid-column:2;white-space:normal}.glossary-markdown-content{padding:1rem}}
+@media(max-width:650px){:global(.careers-markdown-content){padding:1rem}.glossary-index,.glossary-resource-grid,.glossary-principle-list{grid-template-columns:1fr}.glossary-section-heading{grid-template-columns:auto minmax(0,1fr)}.glossary-section-heading small{grid-column:2;white-space:normal}:global(.glossary-markdown-content){padding:1rem}}
 
 
 /* Domain 35: complete open-source banking reference */
@@ -1209,17 +1209,17 @@ const accessLabels = {
 .open-source-index a{display:flex;align-items:flex-start;gap:.65rem;min-width:0;padding:.8rem .9rem;border:1px solid #dfe4eb;border-radius:8px;background:#fff;color:#344054;font-size:.78rem;line-height:1.55;text-decoration:none}
 .open-source-index a:hover{border-color:#c5a15d;color:#87652c}
 .open-source-index a span{flex:0 0 auto;color:#98763a;font:600 .68rem var(--font-mono)}
-.open-source-markdown-content{padding:clamp(1rem,2.6vw,2rem);border:1px solid #dfe4eb;border-radius:14px;background:#fff;color:#243247;line-height:1.85;overflow-wrap:anywhere}
+:global(.open-source-markdown-content){padding:clamp(1rem,2.6vw,2rem);border:1px solid #dfe4eb;border-radius:14px;background:#fff;color:#243247;line-height:1.85;overflow-wrap:anywhere}
 .open-source-introduction{padding-bottom:1.3rem;border-bottom:1px solid #e5e9ef}
-.open-source-markdown-content p,.open-source-markdown-content li{color:#536174;font-size:.88rem;line-height:1.85}
-.open-source-markdown-content p{margin:.65rem 0 1rem}
-.open-source-markdown-content ul,.open-source-markdown-content ol{padding-inline-start:1.5rem;margin:.7rem 0 1.25rem}
-.open-source-markdown-content li+li{margin-top:.4rem}
-.open-source-markdown-content a{color:#87652c;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
-.open-source-markdown-content strong{color:#243247}
-.open-source-markdown-content code{padding:.12rem .32rem;border-radius:4px;background:#f0f2f5;color:#29384d;font-size:.86em}
-.open-source-markdown-content blockquote{margin:1.2rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:#f7f8fa}
-.open-source-markdown-content hr{border:0;border-top:1px solid #e2e7ed;margin:1.7rem 0}
+:global(.open-source-markdown-content p),:global(.open-source-markdown-content li){color:#536174;font-size:.88rem;line-height:1.85}
+:global(.open-source-markdown-content p){margin:.65rem 0 1rem}
+:global(.open-source-markdown-content ul),:global(.open-source-markdown-content ol){padding-inline-start:1.5rem;margin:.7rem 0 1.25rem}
+:global(.open-source-markdown-content li+li){margin-top:.4rem}
+:global(.open-source-markdown-content a){color:#87652c;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
+:global(.open-source-markdown-content strong){color:#243247}
+:global(.open-source-markdown-content code){padding:.12rem .32rem;border-radius:4px;background:#f0f2f5;color:#29384d;font-size:.86em}
+:global(.open-source-markdown-content blockquote){margin:1.2rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:#f7f8fa}
+:global(.open-source-markdown-content hr){border:0;border-top:1px solid #e2e7ed;margin:1.7rem 0}
 .open-source-section{scroll-margin-top:6rem}
 .open-source-section+.open-source-section{margin-top:2rem;padding-top:1.8rem;border-top:1px solid #e5e9ef}
 .open-source-section>header{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.8rem;margin-bottom:1rem}
@@ -1230,7 +1230,7 @@ const accessLabels = {
 .open-source-source-link{margin-top:1.5rem;font-size:.85rem;font-weight:700}
 .open-source-source-link a{color:#87652c;text-decoration:none}
 @media(max-width:980px){.open-source-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.open-source-index,.open-source-metrics{grid-template-columns:1fr}.open-source-markdown-content{padding:1rem}.open-source-metrics span{justify-content:flex-start}}
+@media(max-width:650px){.open-source-index,.open-source-metrics{grid-template-columns:1fr}:global(.open-source-markdown-content){padding:1rem}.open-source-metrics span{justify-content:flex-start}}
 
 </style>
 
