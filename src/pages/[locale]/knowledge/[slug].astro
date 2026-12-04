@@ -30,6 +30,8 @@ const projectCopy = {
   hi: { kicker: '03 / ओपन-सोर्स परियोजनाएँ', title: 'परियोजनाएँ और उपयोगी उपकरण', intro: 'इस बैंकिंग क्षेत्र के लिए चुने गए रिपॉज़िटरी। पूर्वावलोकन GitHub द्वारा बनाए जाते हैं; ये चल रहे उत्पाद के स्क्रीनशॉट नहीं हैं।', use: 'बैंकिंग में व्यावहारिक उपयोग', repository: 'रिपॉज़िटरी खोलें', preview: 'GitHub रिपॉज़िटरी पूर्वावलोकन', directory: 'खोज निर्देशिका', listed: 'सूचीबद्ध; रखरखाव का ऑडिट नहीं हुआ', archived: 'संग्रहीत', deprecated: 'अप्रचलित', legacy: 'पुराना संदर्भ', unverified: 'असत्यापित लिंक', cross: 'क्रॉस-रेफरेंस', research: 'शोध परियोजना' },
   fr: { kicker: '03 / PROJETS OPEN SOURCE', title: 'Projets et outils pratiques', intro: 'Dépôts sélectionnés pour ce domaine bancaire. Les aperçus sont générés par GitHub et ne sont pas des captures d’un produit en fonctionnement.', use: 'Application bancaire pratique', repository: 'Ouvrir le dépôt', preview: 'Aperçu du dépôt GitHub', directory: 'Répertoire de découverte', listed: 'Répertorié; maintenance non auditée', archived: 'Archivé', deprecated: 'Obsolète', legacy: 'Référence historique', unverified: 'Lien non vérifié', cross: 'Référence croisée', research: 'Projet de recherche' }
 }[locale] ?? { kicker: '03 / OPEN-SOURCE PROJECTS', title: 'Projects and practical tools', intro: 'Selected repositories for this banking domain.', use: 'Practical use', repository: 'Open repository', preview: 'GitHub preview', directory: 'Discovery directory', listed: 'Maintenance not audited', archived: 'Archived', deprecated: 'Deprecated', legacy: 'Legacy', unverified: 'Unverified', cross: 'Cross-reference', research: 'Research project' };
+const localizedProjectSummary = (project: (typeof openSourceProjects)[number]) => locale === 'fa' ? project.summaryFa : project.summary;
+const localizedProjectUseCase = (project: (typeof openSourceProjects)[number]) => locale === 'fa' ? project.useCaseFa : project.useCase;
 const projectStatusLabels: Record<string, string> = { listed: projectCopy.listed, archived: projectCopy.archived, deprecated: projectCopy.deprecated, legacy: projectCopy.legacy, unverified: projectCopy.unverified, 'cross-reference': projectCopy.cross, research: projectCopy.research, directory: projectCopy.directory };
 const projectStatusLabel = (status: string) => projectStatusLabels[status] ?? 'Reviewed listing';
 const guide = categoryGuides[category.id];
@@ -123,9 +125,9 @@ const accessLabels = {
             <div class="project-card-content">
               <div class="project-card-meta"><span>#{String(project.number).padStart(3, '0')}</span><span>{projectStatusLabel(project.status)}</span></div>
               <h3><a href={project.url} target="_blank" rel="noopener noreferrer">{project.name}</a></h3>
-              <p>{project.summary}</p>
+              <p>{localizedProjectSummary(project)}</p>
               {project.repo ? <div class="project-badges"><img src={'https://img.shields.io/github/stars/' + project.repo + '?style=flat-square&label=stars'} alt="GitHub stars" loading="lazy" /><img src={'https://img.shields.io/github/last-commit/' + project.repo + '?style=flat-square&label=last%20commit'} alt="Last commit" loading="lazy" /><img src={'https://img.shields.io/github/license/' + project.repo + '?style=flat-square'} alt="Repository license" loading="lazy" /></div> : null}
-              <div class="project-use"><strong>{projectCopy.use}</strong><p>{project.useCase}</p></div>
+              <div class="project-use"><strong>{projectCopy.use}</strong><p>{localizedProjectUseCase(project)}</p></div>
               <a class="project-link" href={project.url} target="_blank" rel="noopener noreferrer">{projectCopy.repository} ↗</a>
             </div>
           </article>
