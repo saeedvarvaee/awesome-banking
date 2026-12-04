@@ -71,6 +71,7 @@ export interface CategoryGuide {
   fintechInnovation?: { theme: string; applications: string; constraints: string; readiness: string }[];
   fintechResearch?: { source: string; coverage: string; use: string; limitation: string }[];
   blockchainSections?: { title: string; description: string; items: { name: string; description: string; url: string }[] }[];
+  blockchainSections?: { title: string; description: string; items: { name: string; description: string; url: string }[] }[];
 }
 
 export const categoryGuides: Record<string, CategoryGuide> = {
@@ -1520,12 +1521,90 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     analystQuestions: ['Can two teams reproduce the same KPI from the same definition?', 'Which upstream defect could materially change a credit or risk decision?', 'Is the data fit for its intended purpose and time horizon?'],
   },
   'blockchain-tokenization': {
-    operatingFocus: 'Map the legal claim, issuer, custodian, transfer restrictions, settlement asset and redemption mechanism behind each token. Distinguish a tokenised claim from the underlying asset and from the ledger technology.',
-    metrics: ['Outstanding tokenised value and holder concentration', 'Settlement finality and transaction failure rate', 'Redemption time and liquidity depth', 'Smart-contract incidents and reconciliation breaks'],
-    controlPoints: ['Establish enforceable ownership, insolvency treatment and redemption rights', 'Govern keys, validators, smart contracts and upgrade controls', 'Assess AML, sanctions, privacy and cross-border legal requirements'],
-    formula: "Redemption coverage = legally eligible backing assets available for redemption ÷ outstanding redeemable token claims.",
-    illustrativeExample: "Illustrative only: 100 million of eligible, available backing against 100 million of redeemable claims gives 100% nominal coverage. Legal enforceability, custody, encumbrance and liquidity still need separate tests.",
-    analystQuestions: ['What legal right does the token represent?', 'Can the holder redeem at par and under what conditions?', 'How do cash legs, asset legs and finality align?'],
+    operatingFocus: 'Start with the legal and economic claim, then design the ledger, token, identity, custody, settlement, servicing, controls and operating model around it. A token is a technical record and does not by itself establish ownership, redemption or legal enforceability.',
+    formula: 'Tokenization unit economics = issuance and servicing revenue + transaction revenue − custody − compliance − platform − liquidity − integration − legal − security and operating costs.',
+    illustrativeExample: 'Illustrative only: a tokenized bond platform may earn issuance, transfer-agent, custody and servicing fees. Gross fees are not profit; legal structuring, distribution, custody, market-making, integration and ongoing compliance costs must be deducted.',
+    metrics: ['Outstanding tokenized value and primary issuance volume', 'Eligible holder count, concentration and transfer velocity', 'Settlement finality latency and failed or pending settlement rate', 'Cash-leg and asset-leg reconciliation breaks', 'Stablecoin reserve quality, redemption time and secondary-market deviation', 'Validator and stake concentration and network uptime', 'Smart-contract incidents, critical findings and remediation time', 'Custody concentration, privileged-key concentration and recovery test results'],
+    controlPoints: ['Separate cryptoassets, stablecoins, CBDCs, tokenized deposits and tokenized securities by legal claim and issuer', 'Identify the authoritative legal ownership register and reconcile it to ledger state', 'Verify issuer authority, custody, asset existence, encumbrances, valuation and redemption rights', 'Review mint, burn, freeze, pause, upgrade, recovery and emergency powers', 'Assess identity, investor eligibility, sanctions, AML/CFT and Travel Rule obligations', 'Test smart contracts, dependencies, oracles, bridges, keys and incident recovery', 'Distinguish production deployments from pilots, prototypes and research experiments', 'Review liquidity, market integrity, custody segregation and insolvency treatment'],
+    analystQuestions: ['What legally enforceable right does each token holder own?', 'Which record controls if the token ledger conflicts with the legal register?', 'Who can mint, freeze, upgrade, redeem or recover tokens?', 'What is the settlement asset and when is settlement final?', 'Which entity holds the underlying asset and how is insolvency remoteness achieved?', 'What risks are introduced by bridges, oracles, custodians and privileged keys?', 'Does DLT materially outperform a database or existing FMI for this workflow?', 'Can the economics remain viable after compliance, liquidity and integration costs?'],
+    learningSequence: [
+      { stage: '1. Cryptography and distributed systems', objective: 'Learn hashes, signatures, Merkle trees, peer-to-peer networks, state machines, consensus, finality, fault models and ledger data structures.' },
+      { stage: '2. Protocols and digital-asset types', objective: 'Compare Bitcoin, Ethereum, enterprise DLT, native cryptoassets, stablecoins, CBDCs, tokenized deposits and securities. Identify issuer, liability and settlement asset.' },
+      { stage: '3. Smart contracts and custody', objective: 'Build and test contracts locally; understand token standards, wallet architecture, key management, multisignature, MPC, access control and recovery.' },
+      { stage: '4. Tokenization and institutional finance', objective: 'Design the legal and operational lifecycle of a bond, fund, deposit or receivable token, including issuance, transfer, servicing, redemption, custody and settlement.' },
+      { stage: '5. Regulation, risk and business economics', objective: 'Map licensing, AML/CFT, investor protection, prudential exposure, operational resilience, market integrity, revenue pools and risk-adjusted unit economics.' }
+    ],
+    learningResources: [
+      { title: 'Ethereum Developer Documentation', publisher: 'Ethereum.org', format: 'Free technical documentation', url: 'https://ethereum.org/developers/docs/', description: 'Accounts, transactions, blocks, nodes, consensus, smart contracts, EVM and developer tooling.', access: 'Free' },
+      { title: 'Bitcoin Developer Guide', publisher: 'Bitcoin Project', format: 'Free technical guide', url: 'https://developer.bitcoin.org/devguide/', description: 'Bitcoin transactions, scripts, peer-to-peer networking, mining and node operation.', access: 'Free' },
+      { title: 'Mastering Bitcoin', publisher: 'Andreas M. Antonopoulos and David A. Harding', format: 'Technical book and open online edition', url: 'https://github.com/bitcoinbook/bitcoinbook', description: 'Bitcoin architecture, wallets, transactions, nodes and protocol mechanics.', access: 'Free online edition' },
+      { title: 'Mastering Ethereum', publisher: 'Andreas M. Antonopoulos and Gavin Wood', format: 'Technical book and open online edition', url: 'https://github.com/ethereumbook/ethereumbook', description: 'Ethereum architecture, accounts, transactions, smart contracts and developer tooling.', access: 'Free online edition' },
+      { title: 'Solidity Documentation', publisher: 'Ethereum Foundation', format: 'Free language reference', url: 'https://docs.soliditylang.org/', description: 'Solidity language, compiler and security documentation.', access: 'Free' },
+      { title: 'OpenZeppelin Learn', publisher: 'OpenZeppelin', format: 'Free tutorials', url: 'https://docs.openzeppelin.com/learn/', description: 'Smart-contract development, reusable components, access control and security.', access: 'Free' },
+      { title: 'Foundry Book', publisher: 'Foundry', format: 'Free developer documentation', url: 'https://book.getfoundry.sh/', description: 'Build, test, fuzz and deploy Solidity contracts locally.', access: 'Free' },
+      { title: 'Hyperledger Fabric Documentation', publisher: 'LF Decentralized Trust', format: 'Free enterprise DLT documentation', url: 'https://hyperledger-fabric.readthedocs.io/', description: 'Permissioned network architecture, identity, endorsement, ordering and operations.', access: 'Free' },
+      { title: 'BIS Annual Economic Report 2023', publisher: 'Bank for International Settlements', format: 'Open institutional research', url: 'https://www.bis.org/publ/arpdf/ar2023e.htm', description: 'Unified-ledger vision combining tokenized central-bank money, deposits and assets.', access: 'Free' },
+      { title: 'Project Agorá', publisher: 'Bank for International Settlements', format: 'Official project research', url: 'https://www.bis.org/project/agora', description: 'Tokenized deposits and central-bank reserves for wholesale cross-border payments.', access: 'Free' },
+      { title: 'FATF Virtual Assets and VASPs', publisher: 'Financial Action Task Force', format: 'International AML/CFT standards', url: 'https://www.fatf-gafi.org/en/topics/virtual-assets.html', description: 'Risk-based guidance on licensing, supervision and Travel Rule implementation.', access: 'Free' },
+      { title: 'ESMA MiCA resources', publisher: 'European Securities and Markets Authority', format: 'Regulatory framework and supervisory materials', url: 'https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica', description: 'EU crypto-asset regulation, technical standards and supervisory updates.', access: 'Free' }
+    ],
+    practicalExercises: [
+      { title: 'Map a tokenized bond lifecycle', task: 'Specify issuer, legal instrument, investor rights, register, custodian, token standard, transfer restrictions, cash leg, coupon servicing, redemption and default workflow.', source: 'BIS, ICMA, ESMA and primary securities law', url: 'https://www.bis.org/' },
+      { title: 'Deploy and test a token locally', task: 'Use Foundry and OpenZeppelin on a local development chain. Write unit, invariant and fuzz tests; do not use production assets or keys.', source: 'Foundry Book and OpenZeppelin documentation', url: 'https://book.getfoundry.sh/' },
+      { title: 'Compare stablecoin reserve structures', task: 'Build a reserve-quality scorecard covering asset liquidity, maturity, custodian, segregation, disclosure, redemption and concentration.', source: 'FSB and FATF publications', url: 'https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/' },
+      { title: 'Design institutional custody controls', task: 'Document signer roles, MPC or multisig policy, approval thresholds, key ceremonies, recovery, transaction monitoring and incident response.', source: 'NIST cybersecurity guidance', url: 'https://www.nist.gov/cyberframework' },
+      { title: 'Compare DLT and conventional settlement', task: 'Model a DvP workflow and compare legal finality, liquidity, reconciliation, operating hours, resilience, interoperability and total cost.', source: 'BIS CPMI and Project Agorá', url: 'https://www.bis.org/cpmi/' },
+      { title: 'Prepare a jurisdictional perimeter memo', task: 'Compare issuer, exchange, custody, transfer, payment and distribution requirements in the EU, US, UK and Singapore using current primary legislation.', source: 'EUR-Lex, ESMA, SEC, FCA and MAS', url: 'https://eur-lex.europa.eu/' }
+    ],
+    blockchainSections: [
+      { title: 'Protocols and enterprise DLT', description: 'Compare public protocols with permissioned institutional platforms.', items: [
+        { name: 'Bitcoin Core', description: 'Reference Bitcoin full-node implementation, transaction validation and peer-to-peer networking.', url: 'https://github.com/bitcoin/bitcoin' },
+        { name: 'Hyperledger Fabric', description: 'Permissioned enterprise DLT with modular identity, endorsement and ordering architecture.', url: 'https://github.com/hyperledger/fabric' },
+        { name: 'Hyperledger Besu', description: 'Ethereum client supporting public and permissioned network deployments.', url: 'https://github.com/hyperledger/besu' },
+        { name: 'CometBFT', description: 'BFT consensus engine for replicated state machines.', url: 'https://github.com/cometbft/cometbft' },
+        { name: 'Cosmos SDK', description: 'Framework for application-specific blockchains.', url: 'https://github.com/cosmos/cosmos-sdk' },
+        { name: 'Polkadot SDK', description: 'Framework for custom blockchain runtimes and network architectures.', url: 'https://github.com/paritytech/polkadot-sdk' }
+      ]},
+      { title: 'Smart contracts and token standards', description: 'Technical standards are interfaces, not legal opinions or complete compliance systems.', items: [
+        { name: 'OpenZeppelin Contracts', description: 'Reusable token, access-control and security components for Solidity.', url: 'https://github.com/OpenZeppelin/openzeppelin-contracts' },
+        { name: 'ERC-3643', description: 'Permissioned token framework for regulated assets with identity and transfer-compliance components.', url: 'https://github.com/ERC-3643/ERC-3643' },
+        { name: 'Foundry', description: 'Solidity build, unit testing, fuzzing and deployment toolkit.', url: 'https://github.com/foundry-rs/foundry' },
+        { name: 'Hardhat', description: 'Ethereum development environment for compiling, testing and deploying contracts.', url: 'https://github.com/NomicFoundation/hardhat' },
+        { name: 'Slither', description: 'Static analysis framework for Solidity security review.', url: 'https://github.com/crytic/slither' },
+        { name: 'Echidna', description: 'Property-based smart-contract fuzzing and invariant testing.', url: 'https://github.com/crytic/echidna' }
+      ]},
+      { title: 'Wallets, custody and interoperability', description: 'Institutional key management requires governance, recovery and segregation of duties.', items: [
+        { name: 'Safe Smart Account', description: 'Programmable smart accounts and multisignature controls.', url: 'https://github.com/safe-global/safe-smart-account' },
+        { name: 'Trezor Firmware', description: 'Open hardware-wallet firmware and device implementation.', url: 'https://github.com/trezor/trezor-firmware' },
+        { name: 'WalletConnect', description: 'Wallet-to-application connectivity infrastructure.', url: 'https://github.com/WalletConnect' },
+        { name: 'Hyperledger Cacti', description: 'Interoperability framework for connecting distributed ledger platforms.', url: 'https://github.com/hyperledger-cacti/cacti' },
+        { name: 'Chainlink', description: 'Oracle and off-chain connectivity infrastructure; assess trust assumptions for each integration.', url: 'https://github.com/smartcontractkit/chainlink' },
+        { name: 'The Graph', description: 'Indexing infrastructure for querying blockchain data.', url: 'https://github.com/graphprotocol/graph-node' }
+      ]},
+      { title: 'Bank and central-bank initiatives', description: 'Separate research prototypes and pilots from commercially deployed services.', items: [
+        { name: 'BIS Project Agorá', description: 'Tokenized commercial-bank deposits and central-bank reserves for wholesale cross-border settlement.', url: 'https://www.bis.org/project/agora' },
+        { name: 'MAS Project Guardian', description: 'Institutional trials involving tokenized funds, bonds, FX and other financial products.', url: 'https://www.mas.gov.sg/schemes-and-initiatives/project-guardian' },
+        { name: 'J.P. Morgan Kinexys', description: 'Bank-led programmable payments and digital-asset infrastructure.', url: 'https://www.jpmorgan.com/kinexys/about' },
+        { name: 'Partior', description: 'Multi-bank blockchain-based payment and settlement network.', url: 'https://www.partior.com/' },
+        { name: 'Fnality', description: 'Wholesale payment systems using tokenized funds held at central banks.', url: 'https://fnality.com/' },
+        { name: 'Project mBridge', description: 'Multi-CBDC cross-border payment and settlement research initiative.', url: 'https://www.bis.org/about/bisih/topics/cbdc/mcbdc_bridge.htm' }
+      ]},
+      { title: 'Regulatory and policy sources', description: 'Verify current consolidated text, effective date, national implementation and licensing perimeter.', items: [
+        { name: 'EU MiCA', description: 'Crypto-asset issuance, offers, trading and service-provider framework; financial instruments remain subject to relevant securities law.', url: 'https://eur-lex.europa.eu/eli/reg/2023/1114/oj' },
+        { name: 'EU DLT Pilot Regime', description: 'Framework for DLT market infrastructures dealing in qualifying financial instruments.', url: 'https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime' },
+        { name: 'US GENIUS Act', description: 'Federal statutory framework for payment stablecoins, enacted 18 July 2025; implementation and rulemaking must be checked.', url: 'https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm' },
+        { name: 'FATF Recommendations', description: 'International AML/CFT standards including virtual assets, VASPs and Travel Rule as implemented by jurisdictions.', url: 'https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html' },
+        { name: 'FSB Cryptoasset Framework', description: 'Global recommendations for cryptoasset activities and global stablecoin arrangements.', url: 'https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/' }
+      ]},
+      { title: 'Analytics and operating tools', description: 'Treat analytics as evidence with source, methodology, timestamp and coverage limitations.', items: [
+        { name: 'Etherscan', description: 'Ethereum block, transaction, address and contract explorer.', url: 'https://etherscan.io/' },
+        { name: 'Blockscout', description: 'Open-source blockchain explorer and indexing stack.', url: 'https://github.com/blockscout/blockscout' },
+        { name: 'Dune', description: 'SQL-based on-chain analytics platform; query coverage and licensing vary.', url: 'https://dune.com/' },
+        { name: 'DefiLlama', description: 'DeFi protocol and market data aggregator; methodologies should be checked.', url: 'https://defillama.com/' },
+        { name: 'Coin Metrics', description: 'Cryptoasset network and market data with documented metrics and methodologies.', url: 'https://coinmetrics.io/' },
+        { name: 'Bitcoin Optech', description: 'Technical updates and educational resources for Bitcoin developers.', url: 'https://bitcoinops.org/' }
+      ]}
+    ]
   },
   'aml-kyc': {
     operatingFocus: 'Design risk-based customer due diligence from onboarding through ongoing monitoring, sanctions screening, suspicious activity escalation and record retention. Distinguish alert generation from investigation and filing decisions.',
