@@ -3176,22 +3176,6 @@ const summaries: Record<string, ResourceSummary> = {
     hi: 'PayPal उत्पादों के लिए API दस्तावेज़, SDK और Sandbox उपकरण।',
     fr: 'Documentation API, SDK et outils Sandbox pour les produits PayPal.',
   },
-  'plaid-docs': {
-    fa: 'مستندات اتصال داده مالی، احراز هویت و پرداخت Plaid، متناسب با بازارهای پشتیبانی‌شده.',
-    ar: 'وثائق Plaid لربط البيانات المالية والتحقق من الهوية والمدفوعات وفق الأسواق المدعومة.',
-    'zh-cn': 'Plaid 金融数据连接、身份验证和支付文档，适用范围因市场而异。',
-    es: 'Documentación de Plaid para conexión de datos financieros, identidad y pagos según mercados disponibles.',
-    hi: 'समर्थित बाज़ारों में Plaid के वित्तीय डेटा कनेक्शन, पहचान और भुगतान दस्तावेज़।',
-    fr: 'Documentation Plaid pour la connexion de données financières, l’identité et les paiements selon les marchés disponibles.',
-  },
-  'truelayer-docs': {
-    fa: 'راهنمای API و SDK برای داده بانکی، پرداخت، واریز و تأیید حساب.',
-    ar: 'وثائق API وSDK لبيانات الحسابات والمدفوعات والتحويلات والتحقق من الحساب.',
-    'zh-cn': '银行数据、支付、付款和账户验证的 API 与 SDK 文档。',
-    es: 'Documentación API y SDK para datos bancarios, pagos, desembolsos y verificación de cuentas.',
-    hi: 'बैंक डेटा, भुगतान, पेआउट और खाता सत्यापन के लिए API और SDK दस्तावेज़।',
-    fr: 'Documentation API et SDK pour les données bancaires, paiements, versements et vérification de comptes.',
-  },
   'tink-docs': {
     fa: 'مستندات توسعه‌دهندگان Tink برای داده مالی و خدمات پرداخت.',
     ar: 'وثائق مطوري Tink لبيانات التمويل وخدمات الدفع.',
