@@ -18,7 +18,7 @@
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **93 unique repositories**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
@@ -132,6 +132,7 @@ The repository includes implementation standards, editorial policy and research 
 - [Banking data and research sources](docs/DATA_AND_RESEARCH_SOURCES.md)
 - [Open-source banking and financial infrastructure](docs/OPEN_SOURCE_BANKING_STACK.md)
 - [Treasury, ALM and liquidity management handbook](docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
+- [Financial markets and capital markets handbook](docs/FINANCIAL_MARKETS_CAPITAL_MARKETS.md)
 - [100-entry open-source project catalogue and editorial status](docs/OPEN_SOURCE_PROJECT_CATALOG.md)
 - [Accessibility requirements](docs/ACCESSIBILITY.md)
 - [Deployment and release operations](docs/DEPLOYMENT.md)
@@ -2525,37 +2526,187 @@ Use current legal texts and supervisory standards first, then central-bank and m
 
 ## 10. Financial Markets and Capital Markets
 
-### Core Topics
+A practical field guide to the architecture of financial markets: how governments, banks and companies raise capital; how investors price and trade financial claims; how dealers, exchanges and market makers provide liquidity; and how clearing, settlement, custody, regulation and data systems connect the full market lifecycle.
 
-- Money Markets
-- Bond Markets
-- Equity Markets
-- Foreign Exchange Markets
-- Derivatives Markets
-- Fixed Income
-- Government Securities
-- Corporate Bonds
-- Repo Markets
-- Securities Lending
-- Commodities Markets
-- Capital Markets
-- Market Liquidity
-- Market Microstructure
-- Portfolio Management
-- Asset Management
-- Investment Funds
-- Exchange-Traded Funds
-- Private Equity
-- Venture Capital
+This domain is not a trading-strategy list. It connects instrument mechanics, issuer finance, investor objectives, valuation, market structure, infrastructure and controls. It is designed for banking and finance students, analysts, treasury teams, investment professionals, researchers and financial-technology builders.
 
-### Resources
+### 10.1 Market architecture and participants
 
-- [CFA Institute](https://www.cfainstitute.org/)
-- [IOSCO](https://www.iosco.org/)
-- [International Capital Market Association](https://www.icmagroup.org/)
-- [Securities Industry and Financial Markets Association](https://www.sifma.org/)
-- [FINRA](https://www.finra.org/)
-- [London Stock Exchange Group](https://www.lseg.com/)
+- Financial system map: borrowers, issuers, investors, intermediaries, market operators, infrastructure providers and supervisors
+- Primary markets versus secondary markets; public offerings, private placements and private markets
+- Buy-side, sell-side, dealer-intermediated and agency models
+- Exchange-traded, OTC, bilateral, RFQ, order-driven and quote-driven markets
+- Institutional, wholesale, professional and retail market segments
+- Market making, underwriting, brokerage, research, custody, administration and investment management
+- Market concentration, fragmentation, dark pools, internalisation and alternative trading systems
+
+### 10.2 Market segments
+
+- Money markets: Treasury bills, commercial paper, certificates of deposit, interbank deposits, repo and central-bank instruments
+- Sovereign and public debt: bills, notes, bonds, inflation-linked debt, floating-rate notes and sovereign sukuk
+- Corporate credit: investment grade, high yield, secured debt, private placements, convertibles, loans and structured credit
+- Equity markets: common and preferred shares, IPOs, follow-on offerings, rights issues, depositary receipts and warrants
+- Foreign exchange: spot, forwards, swaps, options, NDFs, fixings, deliverable and restricted currencies
+- Interest-rate derivatives: futures, FRAs, swaps, caps, floors, swaptions and basis swaps
+- Equity, FX, credit and commodity derivatives
+- Commodities: energy, metals, agriculture, emissions, freight, physical delivery and financial contracts
+- Private capital: private equity, venture capital, private credit, infrastructure, real estate, secondaries and hedge funds
+- Islamic capital markets: sukuk, Shariah-compliant equities and funds, Islamic REITs and compliant hedging structures
+
+### 10.3 Instruments, contract mechanics and valuation
+
+- Security identifiers, issuer and obligor, seniority, collateral, covenants, maturity and embedded options
+- Bond cash flows, clean and dirty price, accrued interest, yield conventions and day-count fractions
+- Discount factors, spot and forward curves, bootstrapping, par curves and curve interpolation
+- Duration, modified duration, convexity, DV01, key-rate duration and spread duration
+- Credit spreads, z-spread, option-adjusted spread, default probability and recovery assumptions
+- Equity valuation: DCF, dividend discount, comparable companies, transaction multiples and residual income
+- Futures fair value, cost of carry, basis, roll yield, cheapest-to-deliver and delivery options
+- Option payoff, intrinsic and time value, implied volatility, Greeks, volatility skew and term structure
+- Swap cash flows, multi-curve discounting, collateral terms and valuation adjustments
+- Repo rate, haircut, collateral value, specialness, securities lending fee and margining
+- ETF NAV, premium/discount, tracking difference, tracking error, creation/redemption and authorised participants
+- Structured products, securitisation waterfalls, tranching, prepayment and embedded optionality
+
+### 10.4 Issuance and capital raising
+
+- Issuer funding strategy, debt capacity, capital structure and funding-cost analysis
+- IPO, direct listing, follow-on equity, rights issue and private placement
+- Bond programmes, syndicated issuance, bookbuilding, auctions and private debt
+- Underwriting, syndicate roles, due diligence, prospectus and offering circular
+- Ratings, covenant design, seniority, security package and investor presentation
+- Pricing, order-book quality, allocation, stabilisation and settlement
+- Ongoing disclosure, financial covenants, events of default and investor relations
+
+### 10.5 Trading, execution and market microstructure
+
+- Order types: market, limit, stop, stop-limit, iceberg, pegged, immediate-or-cancel and fill-or-kill
+- Auctions, continuous limit order books, RFQ, dealer quotes and voice execution
+- Bid, ask, quoted spread, effective spread, realised spread, depth and order imbalance
+- Price discovery, adverse selection, information asymmetry and inventory costs
+- Market impact, implementation shortfall, VWAP, TWAP and arrival-price benchmarks
+- Best execution, transaction-cost analysis and broker selection
+- High-frequency trading, algorithmic execution, latency, co-location and market access controls
+- Circuit breakers, volatility interruptions, price limits and market-disorder safeguards
+
+### 10.6 Clearing, settlement and custody
+
+- Trade capture, allocation, affirmation, confirmation and matching
+- Central counterparties, clearing members, novation, multilateral netting and default waterfalls
+- Initial margin, variation margin, eligible collateral, haircuts and margin disputes
+- Central securities depositories, international CSDs, custodians and securities accounts
+- Delivery-versus-payment, payment-versus-payment, settlement finality and fails management
+- Corporate actions, income collection, proxy voting, asset servicing and reconciliation
+- Trade repositories, transaction reporting, LEI, UTI and UPI data standards
+- Financial Market Infrastructures and CPMI-IOSCO Principles for Financial Market Infrastructures
+
+### 10.7 Portfolio management and investment vehicles
+
+- Investment policy statements, objectives, constraints, benchmarks and risk budgets
+- Strategic and tactical asset allocation, diversification and rebalancing
+- Equity, fixed-income, multi-asset, liability-driven and cash-management portfolios
+- Mutual funds, UCITS, ETFs, closed-end funds, investment trusts and money-market funds
+- Private equity, venture capital, private credit, hedge funds and infrastructure vehicles
+- Portfolio return, benchmark-relative return, attribution, tracking error and information ratio
+- Liquidity buckets, concentration, leverage, collateral and redemption terms
+- Fiduciary duties, conflicts of interest, stewardship and investment governance
+
+### 10.8 Market risk, regulation and conduct
+
+- Interest-rate, credit-spread, equity, FX, commodity, volatility and basis risk
+- Market liquidity, funding liquidity, counterparty, settlement and concentration risk
+- VaR, expected shortfall, stress testing, scenario analysis and sensitivity measures
+- Securities disclosure, prospectus requirements, market abuse, insider dealing and manipulation
+- Broker-dealer, investment adviser, asset manager, exchange and CCP oversight
+- Short selling, securities lending, margin, client assets and conflicts of interest
+- IOSCO securities regulation principles and CPMI-IOSCO PFMI
+- Jurisdictional differences: securities law, exchange rules, clearing mandates and investor classification
+- Islamic capital-market structures, sukuk ownership rights, tradability and Shariah governance
+
+### 10.9 Data, research and technology
+
+- Official data: BIS, WFE, FRED, ECB, SEC EDGAR, CFTC and World Bank
+- Exchange data: trades, quotes, order books, auctions, reference data and corporate actions
+- Data licensing, timestamps, stale prices, survivorship bias, revisions and point-in-time history
+- Python, pandas, Jupyter, SQL, R, Excel and reproducible research workflows
+- QuantLib for curve construction, fixed-income analytics and derivatives valuation
+- OpenBB for financial research and data-provider integration
+- Market-data terminals and services: LSEG Workspace, Bloomberg, FactSet, S&P Capital IQ and exchange feeds
+- OMS, EMS, FIX connectivity, risk engines, portfolio systems and post-trade platforms
+- Data lineage, instrument master, LEI, identifiers, model governance and independent price verification
+
+### 10.10 Tools and analytical workflow
+
+| Tool | Practical application | Important limitation |
+|---|---|---|
+| Excel / Google Sheets | Cash flows, bond maths, portfolio analysis and scenario tables | Versioning and formula controls are essential |
+| Python + pandas | Data cleaning, time series, return analysis and research pipelines | Data rights and point-in-time integrity remain the analyst’s responsibility |
+| QuantLib | Yield curves, calendars, day counts, bonds and derivatives valuation | Model assumptions and market conventions must be validated |
+| OpenBB | Research workflows and multi-provider market data | Provider availability, terms and API coverage vary |
+| Jupyter | Reproducible market research and analytical notebooks | Record environment, data versions and assumptions |
+| SQL / DuckDB | Market-data storage, joins and time-series research | Avoid look-ahead bias and identifier mismatches |
+| Bloomberg / LSEG / FactSet | Professional market data, analytics and workflow | Commercial licences and entitlements apply |
+| Exchange feeds | Executable venue data and reference information | Exchange-specific licensing, latency and coverage apply |
+
+### 10.11 Books, courses and learning resources
+
+**Core textbooks**
+
+- John C. Hull — *Options, Futures, and Other Derivatives*
+- Bruce Tuckman and Angel Serrat — *Fixed Income Securities*
+- Zvi Bodie, Alex Kane and Alan J. Marcus — *Investments*
+- Larry Harris — *Trading and Exchanges*
+- Maureen O’Hara — *Market Microstructure Theory*
+- Burton G. Malkiel — *A Random Walk Down Wall Street*
+- Moorad Choudhry — *The Principles of Banking* and fixed-income references
+- Frank J. Fabozzi — fixed-income analysis, portfolio management and bond-market references
+
+**Official learning and research**
+
+- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf)
+- [BIS / CPMI — Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/pfmi/overview)
+- [World Federation of Exchanges — Statistics](https://www.world-exchanges.org/our-work/statistics)
+- [SEC Investor.gov — Investment Products](https://www.investor.gov/introduction-investing/investing-basics/investment-products)
+- [CME Institute — Education and Courses](https://www.cmegroup.com/education)
+- [FINRA — Investor Education](https://www.finra.org/investors)
+- [ICMA — Repo and Collateral Markets](https://www.icmagroup.org/market-practice-and-regulatory-policy/repo-and-collateral-markets/)
+- [ISDA — Documentation and Research](https://www.isda.org/)
+- [Cboe Options Institute](https://www.cboe.com/optionsinstitute/)
+- [CFTC — Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm)
+- [FRED](https://fred.stlouisfed.org/) · [BIS Data](https://data.bis.org/) · [ECB Data](https://data.ecb.europa.eu/) · [SEC EDGAR](https://www.sec.gov/edgar/search/)
+
+### 10.12 Practical projects
+
+1. Build a market-structure map for one issuer across bank loans, bonds, equity and private capital.
+2. Price a government bond and calculate accrued interest, yield, duration, convexity and DV01.
+3. Build a sovereign yield-curve dashboard with source metadata and event annotations.
+4. Write an equity initiation report with DCF, comparables, scenarios and disconfirming evidence.
+5. Reconstruct an IPO or bond issue from its prospectus through pricing and settlement.
+6. Analyse order-book liquidity, effective spread, depth and implementation shortfall.
+7. Calculate an FX forward and explain cross-currency basis and settlement conventions.
+8. Hedge a hypothetical bond or commodity exposure with futures and forecast margin liquidity.
+9. Build option payoff diagrams and a Greeks-based stress analysis.
+10. Compare repo collateral, haircut and specialness under market stress.
+11. Evaluate an ETF’s NAV premium/discount, tracking difference, spread and underlying liquidity.
+12. Map a securities transaction through broker, CCP, CSD, custodian and payment system; run a settlement-failure scenario.
+
+### 10.13 Learning sequence
+
+Start with market participants and legal claims, then learn instrument cash flows and conventions. Move to valuation and risk measures before studying execution and market microstructure. After that, follow the full issuance and post-trade lifecycle. Finish with portfolio construction, regulation, data engineering and an applied research project.
+
+**Analytical discipline:** a quoted price is not necessarily executable, a market value is not necessarily a liquidation value, a hedge is not the elimination of risk, and an exchange listing does not guarantee liquidity. Always document data source, timestamp, currency, units, conventions, assumptions and limitations.
+
+### Primary reference links
+
+- [IOSCO Principles](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf)
+- [BIS CPMI-IOSCO PFMI](https://www.bis.org/committees/cpmi/pfmi/overview)
+- [WFE Statistics](https://www.world-exchanges.org/our-work/statistics)
+- [CME Education](https://www.cmegroup.com/education)
+- [SEC Investor.gov](https://www.investor.gov/introduction-investing)
+- [FINRA Investor Education](https://www.finra.org/investors)
+- [BIS Data Portal](https://data.bis.org/)
+- [FRED](https://fred.stlouisfed.org/)
+- [ECB Data Portal](https://data.ecb.europa.eu/)
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
