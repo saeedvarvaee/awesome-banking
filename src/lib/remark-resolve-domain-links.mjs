@@ -5,7 +5,7 @@
  */
 export default function remarkResolveDomainLinks() {
   return (tree, file) => {
-    const sourcePath = String(file?.path ?? file?.history?.[0] ?? '').replaceAll('\\\\', '/');
+    const sourcePath = String(file?.path ?? file?.history?.[0] ?? '').split(String.fromCharCode(92)).join('/');
     if (!sourcePath.includes('/docs/domains/')) return;
 
     const filename = sourcePath.split('/').at(-1);
