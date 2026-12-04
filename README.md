@@ -363,37 +363,25 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 
 ### Open-source projects and practical tools
 
-<a id="project-075"></a>
+<a id="project-047"></a>
 <details>
-<summary><strong>#075 · Actual Budget</strong> — An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.</summary>
+<summary><strong>#047 · MIT OpenCBDC</strong> — An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.</summary>
 
-<p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
+<p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/actualbudget/actual?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/actualbudget/actual?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/actualbudget/actual?style=flat-square" alt="Repository license" /></p>
+<p><img src="https://img.shields.io/github/stars/mit-dci/opencbdc-tx?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mit-dci/opencbdc-tx?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mit-dci/opencbdc-tx?style=flat-square" alt="Repository license" /></p>
 
-**Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
+**Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
 
-**Practical banking use:** Use it to study personal-finance-management features that banks can integrate into digital customer journeys.
+**Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
 
-**Maintenance status:** Listing only; maintenance status not audited
+**Editorial status:** Research project; not a production banking system
 
 </details>
 
-<a id="project-076"></a>
-<details>
-<summary><strong>#076 · Firefly III</strong> — A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.</summary>
+### Related project cross-references
 
-<p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
-
-<p><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/firefly-iii/firefly-iii?style=flat-square" alt="Repository license" /></p>
-
-**Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
-
-**Practical banking use:** Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.
-
-**Maintenance status:** Listing only; maintenance status not audited
-
-</details>
+- [#048 · Hyperledger Besu](#project-048)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
