@@ -4,7 +4,7 @@
 
 Banking data is a control-critical asset. This domain covers the lifecycle from source systems and databases to governed data products, risk reporting, analytics, AI and customer decisions. It distinguishes authoritative financial records from analytical copies and treats lineage, reconciliation, privacy, security and recovery as core design requirements.
 
-**Full technical handbook:** [Banking Data and Analytics — Databases, Oracle, Data Engineering, Governance, Analytics and Security](docs/BANKING_DATA_AND_ANALYTICS.md)
+**Full technical handbook:** [Banking Data and Analytics — Databases, Oracle, Data Engineering, Governance, Analytics and Security](../BANKING_DATA_AND_ANALYTICS.md)
 
 **Interactive knowledge page:** [Banking Data and Analytics on the seven-language website](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
 
