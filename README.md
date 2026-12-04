@@ -133,6 +133,7 @@ The repository includes implementation standards, editorial policy and research 
 - [Open-source banking and financial infrastructure](docs/OPEN_SOURCE_BANKING_STACK.md)
 - [Treasury, ALM and liquidity management handbook](docs/TREASURY_ALM_LIQUIDITY_MANAGEMENT.md)
 - [Financial markets and capital markets handbook](docs/FINANCIAL_MARKETS_CAPITAL_MARKETS.md)
+- [Open Banking and Open Finance global reference](docs/OPEN_BANKING_OPEN_FINANCE.md)
 - [100-entry open-source project catalogue and editorial status](docs/OPEN_SOURCE_PROJECT_CATALOG.md)
 - [Accessibility requirements](docs/ACCESSIBILITY.md)
 - [Deployment and release operations](docs/DEPLOYMENT.md)
@@ -3708,33 +3709,55 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ## 14. Open Banking and Open Finance
 
+A global reference to customer-permissioned financial data sharing, account-information services, payment initiation, financial-data portability and the economics of API-based financial services.
+
+**Full field guide:** [Open Banking and Open Finance — global reference](docs/OPEN_BANKING_OPEN_FINANCE.md)
+
 ### Core Topics
 
-- Open Banking
-- Open Finance
-- Open Data
-- Banking APIs
-- Account Information Services
-- Payment Initiation Services
-- Consent Management
-- Customer Data Portability
-- API Security
-- Financial Data Sharing
-- Embedded Finance
-- Financial Data Infrastructure
-- API Monetization
-- Banking-as-a-Service
+- Open Banking, Open Finance, Open Data and data portability
+- Account Information Services (AIS) and Payment Initiation Services (PIS)
+- API aggregation, connectivity, normalization and data enrichment
+- Consent lifecycle, customer rights, authorization and revocation
+- OAuth 2.0, OpenID Connect, FAPI, API security and third-party risk
+- PSD2, PSD3/PSR, FiDA, UK Open Banking, FDX and jurisdictional frameworks
+- Brazil Open Finance, India Account Aggregators and Australia's Consumer Data Right
+- Pay-by-bank, account-to-account payments and Variable Recurring Payments
+- SME cash-flow underwriting, embedded treasury and financial-data products
+- Platform business models, pricing, unit economics and API monetization
+- Cross-border interoperability, trust frameworks and BIS Project Aperta
+- Privacy, fraud, consumer protection, operational resilience and governance
 
-### Standards and Institutions
+### Standards, Regulators and Global Ecosystems
 
-- [Open Banking Limited - UK](https://www.openbanking.org.uk/)
-- [Open Finance - Brazil](https://www.bcb.gov.br/en/financialstability/openfinance)
+- [UK Open Banking API Specifications](https://standards.openbanking.org.uk/api-specifications/latest/)
+- [Open Banking Limited](https://www.openbanking.org.uk/)
 - [Berlin Group](https://www.berlin-group.org/)
 - [Financial Data Exchange](https://financialdataexchange.org/)
-- [OpenID Foundation](https://openid.net/)
-- [OpenAPI Initiative](https://www.openapis.org/)
-- [FAPI Working Group](https://openid.net/wg/fapi/)
-- [Consumer Financial Protection Bureau - Personal Financial Data Rights](https://www.consumerfinance.gov/personal-financial-data-rights/)
+- [OpenID Foundation — FAPI](https://openid.net/wg/fapi/)
+- [European Commission — Financial Data Access Framework](https://finance.ec.europa.eu/digital-finance/framework-financial-data-access_en)
+- [Banco Central do Brasil — Open Finance](https://www.bcb.gov.br/en/financialstability/openfinance)
+- [Sahamati — India Account Aggregator ecosystem](https://sahamati.org.in/)
+- [Australia Consumer Data Right](https://www.cdr.gov.au/)
+- [BIS Innovation Hub — Project Aperta](https://www.bis.org/project/aperta)
+- [CFPB — Personal Financial Data Rights](https://www.consumerfinance.gov/personal-financial-data-rights/)
+
+### Global Providers and Infrastructure
+
+**Connectivity and aggregation:** [Plaid](https://plaid.com/), [Mastercard Open Banking / Finicity](https://www.mastercard.com/global/en/business/open-finance.html), [Visa / Tink](https://tink.com/), [MX](https://www.mx.com/), [Yodlee](https://www.yodlee.com/), [Salt Edge](https://www.saltedge.com/), [TrueLayer](https://truelayer.com/), [Yapily](https://www.yapily.com/), [Token.io](https://token.io/), [Belvo](https://belvo.com/), [Pluggy](https://pluggy.ai/), [Tarabut](https://tarabut.com/), [Lean Technologies](https://leantech.me/), [Basiq](https://basiq.io/), [Frollo](https://frollo.com.au/), [Setu](https://setu.co/) and [Finvu](https://finvu.in/).
+
+**API and developer infrastructure:** [Open Bank Project](https://www.openbankproject.com/), [Adorsys Open Banking Gateway](https://github.com/adorsys/open-banking-gateway), [Kong](https://konghq.com/), [Apigee](https://cloud.google.com/apigee), [Gravitee](https://www.gravitee.io/), [WSO2](https://wso2.com/), [Keycloak](https://www.keycloak.org/), [Postman](https://www.postman.com/) and [OpenTelemetry](https://opentelemetry.io/).
+
+### Commercial Models and Use Cases
+
+- API connectivity and data aggregation priced by account, user, call or enterprise tier
+- Payment initiation priced by successful transaction, volume or contract
+- Account ownership, income and affordability verification priced per check or application
+- Transaction enrichment, cash-flow analytics and credit-decision services
+- Consent management, API governance, certification and compliance software
+- Embedded finance, accounting, ERP, payroll and SME treasury integrations
+
+**Editorial note:** Open-banking market-size estimates vary materially because commercial reports use different scopes. The field guide records estimates as directional third-party research, not audited industry revenue. Provider coverage, licensing, ownership and product status must be verified for the relevant jurisdiction.
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -3791,9 +3814,6 @@ A technology provider is not automatically a regulated financial institution. Ve
 - [#104 · Open Bank Project API](#project-104)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
-
-
----
 
 ## 15. Core Banking Systems
 
