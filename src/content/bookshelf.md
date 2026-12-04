@@ -248,7 +248,6 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 - [International Association of Insurance Supervisors](https://www.iais.org/) — insurance supervision and standards.
 - [OECD Finance and Insurance](https://www.oecd.org/finance/) — comparative policy and market research.
 
-| <img src="https://www.ecgi.global/sites/default/files/styles/portrait/public/2023-11/the-green-swan.png?itok=MtbAWVnt" alt="Cover of The Green Swan" width="84" /> | **[The Green Swan: Central Banking and Financial Stability in the Age of Climate Change](https://www.bis.org/publ/othp31.htm)**<br/>Patrick Bolton, Morgan Després, Luiz Awazu Pereira da Silva, Frédéric Samama, and Romain Svartzman | BIS book, published in 2020. Official full-text PDF is available from the BIS. |
 ## 18. Sustainable finance, development and financial inclusion
 
 | Cover | Book and author | Bibliographic note |
