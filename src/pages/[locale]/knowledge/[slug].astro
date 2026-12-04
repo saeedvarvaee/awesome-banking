@@ -112,28 +112,28 @@ const renderCareersMarkdown = (markdown: string) => {
 const careersGuideHtml = renderCareersMarkdown(careersMarkdown);
 
 const glossaryData = (() => {
-  const lines = glossaryMarkdown.replace(/\\r/g, '').split('\\n');
+  const lines = glossaryMarkdown.replace(/\r/g, '').split('\n');
   const sections: { number: string; title: string; id: string; paragraphs: string[]; resources: { title: string; url: string; description: string }[]; notes: string[] }[] = [];
   let current: (typeof sections)[number] | undefined;
   for (const rawLine of lines) {
     const line = rawLine.trim();
     if (!line) continue;
-    const heading = line.match(/^###\\s+(\\d+)\\.\\s+(.+)$/);
+    const heading = line.match(/^###\s+(\d+)\.\s+(.+)$/);
     if (heading) {
       const number = heading[1].padStart(2, '0');
       current = { number, title: heading[2], id: 'glossary-' + number, paragraphs: [], resources: [], notes: [] };
       sections.push(current);
       continue;
     }
-    if (!current || /^\\[← Previous:/.test(line) || /^##\\s+34\\./.test(line)) continue;
-    const bullet = line.match(/^[-*]\\s+(.+)$/);
+    if (!current || /^\[← Previous:/.test(line) || /^##\s+34\./.test(line)) continue;
+    const bullet = line.match(/^[-*]\s+(.+)$/);
     if (bullet) {
-      const linked = bullet[1].match(/^\\[([^\\]]+)\\]\\((https?:\\/\\/[^)]+)\\)(?:\\s*[—–-]\\s*(.*))?$/);
+      const linked = bullet[1].match(/^\[([^\]]+)\]\((https?:\/\/[^)]+)\)(?:\s*[—–-]\s*(.*))?$/);
       if (linked) current.resources.push({ title: linked[1], url: linked[2], description: linked[3] ?? '' });
       else current.notes.push(bullet[1]);
       continue;
     }
-    const ordered = line.match(/^\\d+\\.\\s+(.+)$/);
+    const ordered = line.match(/^\d+\.\s+(.+)$/);
     if (ordered) { current.notes.push(ordered[1]); continue; }
     current.paragraphs.push(line);
   }
