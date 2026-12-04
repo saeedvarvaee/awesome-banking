@@ -18,7 +18,23 @@ const NON_BOOKS=new Set([
  'Institute of Islamic Banking and Insurance — digital books',
  'The Oxford Handbook of Banking and Financial History','The Financial Crisis Inquiry Report','The Green Swan'
 ]);
-const MANUAL={'The House of Morgan':'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217'};
+const MANUAL={
+ 'The House of Morgan':'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217',
+ 'The Sixth Great Power: Barings, 1762–1929':'https://covers.openlibrary.org/b/olid/OL7255183M-M.jpg',
+ 'Lords of Finance: The Bankers Who Broke the World':'https://www.thebailliegiffordprize.co.uk/uploads/images/_xxs/33997/Lords-of-Finance.webp',
+ 'The Price of Time':'https://images.thalia.media/-/BF2000-2000/14113bdf3a1241a48894c383e0541423/the-price-of-time-gebundene-ausgabe-edward-chancellor-englisch.jpeg',
+ "The House of Rothschild: Money's Prophets, 1798–1848":'https://bizweb.dktcdn.net/thumb/1024x1024/100/431/180/products/tbs-2026-04-17t061601-927-1776381461830.png?v=1776381466280',
+ 'The Partnership: The Making of Goldman Sachs':'https://d3525k1ryd2155.cloudfront.net/f/899/201/9781594201899.PE.0.l.jpg',
+ 'Memoirs':'https://cdn2.penguin.com.au/covers/original/9780307789389.jpg',
+ "Other People's Money: The Real Business of Finance":'https://target.scene7.com/is/image/Target/GUEST_e16736de-0924-49d0-ae65-33ea07a17015',
+ 'The Lords of Easy Money':'https://down-my.img.susercontent.com/file/sg-11134201-7qvev-lhsmdcnu90byf2',
+ 'Purchasing Power: The Economics of Modern Jewish History':'https://pennsylvania-press-us.imgix.net/covers/9780812247305.jpg?auto=format&w=300',
+ 'The Handbook of ALM in Banking: Managing New Challenges for Interest Rates, Liquidity and the Balance Sheet':'https://www.riskbooks.com/cdn/shop/files/tho_almib-crop-616pix.png?v=1751976924',
+ 'The Pay Off':'https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630321412i/58889716.jpg',
+ 'The Truth Machine':'https://down-id.img.susercontent.com/file/561a7c3aa890093eb32071b7822fc6af',
+ 'The RegTech Book':'https://www.pbookshop.com/media/catalog/product/cache/1/image/400x500/602f0fa2c1f0d1ba5e241f914e856ff9/1/1/1119362148.jpg',
+ 'Actuarial Mathematics for Life Contingent Risks':'https://www.book2look.com/BookContent/FlipBooks/vhUL6gOVHR_assets/images/vhUL6gOVHR_coverPage_lookinside.jpg'
+};
 const MANUAL_ISBN={
  'The Principles of Banking':'9781119755647','An Introduction to Banking':'9781292240336',
  'Monetary Theory and Policy':'9780262035811','The Alchemists: Three Central Bankers and a World on Fire':'9780143124993',
