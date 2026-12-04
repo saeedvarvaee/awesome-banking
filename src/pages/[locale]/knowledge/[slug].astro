@@ -580,7 +580,7 @@ const accessLabels = {
           <section class="domain-library">
             <p class="section-kicker">12 / BANK AND MARKET CASE STUDIES</p>
             <h3>Documented trade-finance programmes and deployments</h3>
-            <div class="domain-card-grid">{guide.tradeFinanceCases.map((item) => <article><h4>{item.programme}</h4><p><strong>Participants</strong> · {item.participants}</p><p><strong>Scope</strong> · {item.scope}</p><p><strong>Evidence</strong> · {item.evidence}</p><small><strong>Qualification</strong> · {item.caveat}</small></article>)}</div>
+            <div class="domain-card-grid">{guide.tradeFinanceCases.map((item) => <article><h4>{item.url ? <a href={item.url} target="_blank" rel="noopener noreferrer">{item.programme} ↗</a> : item.programme}</h4><p><strong>Participants</strong> · {item.participants}</p><p><strong>Scope</strong> · {item.scope}</p><p><strong>Evidence</strong> · {item.evidence}</p><small><strong>Qualification</strong> · {item.caveat}</small></article>)}</div>
           </section>
         ) : null}
         {guide.tradeFinanceMetrics?.length ? (
