@@ -299,9 +299,7 @@ Membership notes below summarise publicly stated routes. Where an organisation d
 #### Iran and Iranian participation in international banking networks
 
 - [Asian Bankers Association — member directory](https://www.aba.org.tw/members/) — The official member directory lists several Iranian financial institutions, including Ayandeh Bank, EN Bank, Bank Pasargad, Shahr Bank, Karafarin Bank, Saman Bank, Refah Kargaran Bank, Tourism Bank, Sina Bank, Bank Hekmat Iranian and Tamadon Investment Bank. This is **institutional bank membership**, not a direct individual membership route. The directory is a snapshot and should be rechecked before treating any named bank's status as current.
-- [Iranian banking industry association listing](https://traidb.net/Associations) — A third-party directory refers to an Iranian banking-industry association established in 2015. The directory page has a potentially confusing English/Persian naming mismatch with an unrelated bunkering label, so it is not treated here as a verified official membership destination. Confirm its legal name, registration, official website and current activity through the Iran Chamber of Commerce or relevant registry before applying.
-- [Iranian Association of Certified Public Accountants (IACPA)](https://www.iacpa.ir/) — Relevant to banking audit, financial reporting and assurance. Membership is governed by Iranian professional and legal qualification rules; it is not an open international student network.
-- [Iran Chamber of Commerce, Industries, Mines and Agriculture](https://iccima.ir/) — A route to identify registered Iranian economic associations and sectoral bodies. Chamber membership and professional association membership are distinct and may have different eligibility rules.
+- No separate, currently active national association offering open individual membership specifically for Iranian banking professionals could be verified from authoritative sources in this review. Do not confuse a bank's membership in an international trade association with an individual's eligibility to join that association.
 
 
 ### 10. Membership, certification and participation: important distinctions
