@@ -6960,6 +6960,48 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 
 **Editorial rule:** every resource should be labelled by source type, access model and intended use. A community dataset, a licensed terminal, a regulator's filing and a central-bank statistical series must never be presented as if they carry the same authority.
 
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<a id="project-007"></a>
+<details>
+<summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
+
+<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
+
+**Practical banking use:** Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-071"></a>
+<details>
+<summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
+
+<p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
+
+**Practical banking use:** Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+### Related project cross-references
+
+- [#006 · Fincept Terminal](#project-006)
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
+
 ## 27. Developer Resources and APIs
 
 ### API Documentation and Standards
