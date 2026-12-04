@@ -11,7 +11,11 @@ const NON_BOOKS = new Set([
   'International Association of Insurance Supervisors','OECD Finance and Insurance',
   'World Bank Global Findex','World Bank Open Knowledge Repository','UNEP Finance Initiative publications',
   'Apache Fineract','Mifos','Open Library','Google Books','WorldCat','Library of Congress Catalog',
-  'Crossref','DOAB','OAPEN Library','Project Gutenberg','Internet Archive'
+  'Crossref','DOAB','OAPEN Library','Project Gutenberg','Internet Archive',
+  'Wall Street, Capitol Hill, and K Street: Political Influence and Financial Regulation',
+  'Banking — YIVO Encyclopedia','Jews and Money: The Medieval Origins of a Modern Stereotype',
+  'Islamic Banking and Finance','Islamic Financial Services Board','AAOIFI',
+  'Institute of Islamic Banking and Insurance — digital books'
 ]);
 const MANUAL = {
   'The House of Morgan': 'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217',
@@ -19,6 +23,18 @@ const MANUAL = {
   'An Introduction to Banking': 'https://covers.openlibrary.org/b/isbn/9781292240336-M.jpg',
   'Monetary Theory and Policy': 'https://covers.openlibrary.org/b/isbn/9780262035811-M.jpg',
   'The Alchemists: Three Central Bankers and a World on Fire': 'https://covers.openlibrary.org/b/isbn/9780143124993-M.jpg'
+};
+const MANUAL_ISBN = {
+  'The Money Kings':'9780451493545',
+  'Financial Institutions Management: A Risk Management Approach':'9781260571479',
+  'Bank Asset and Liability Management':'9780470821350',
+  'Other People\'s Money: The Real Business of Finance':'9781610396035',
+  'The FINTECH Book':'9781119218876',
+  'The PAYTECH Book':'9781119551911',
+  'The AI Book':'9781119551904',
+  'The RegTech Book':'9781119362142',
+  'Investment Valuation':'9781118011522',
+  'Investment Banking':'9781118656210'
 };
 const FEATURED = {
   'The Ascent of Money': 'https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg',
@@ -63,39 +79,54 @@ function scoreAuthor(target, authors=[]) {
   const matches=wanted.filter(x=>got.includes(x)).length;
   return matches / Math.max(1, Math.min(wanted.length,3));
 }
-async function googleCover(title, author) {
-  const q = 'intitle:"' + title + '"' + (author ? ' inauthor:"' + author + '"' : '');
-  const url = 'https://www.googleapis.com/books/v1/volumes?q=' + encodeURIComponent(q) + '&maxResults=8&printType=books';
-  try {
-    const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
-    if(!res.ok) return null;
-    const data=await res.json();
-    const candidates=(data.items||[]).map(item=>{
-      const v=item.volumeInfo||{};
-      return {title:v.title||'',authors:v.authors||[],image:v.imageLinks?.thumbnail||v.imageLinks?.smallThumbnail||''};
-    }).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.authors)}))
-      .filter(x=>x.image && x.ts>=0.88 && x.as>=0.34)
-      .sort((a,b)=>(b.ts*0.72+b.as*0.28)-(a.ts*0.72+a.as*0.28));
-    return candidates.length ? candidates[0].image.replace(/^http:/,'https:').replace('&edge=curl','') : null;
-  } catch { return null; }
+async function googleCover(title, author, isbn) {
+  const queries = [];
+  if (isbn) queries.push('isbn:' + isbn);
+  if (author) queries.push('intitle:"' + title + '" inauthor:"' + author + '"');
+  queries.push('intitle:"' + title + '"');
+  for (const q of queries) {
+    const url = 'https://www.googleapis.com/books/v1/volumes?q=' + encodeURIComponent(q) + '&maxResults=10&printType=books';
+    try {
+      const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
+      if(!res.ok) continue;
+      const data=await res.json();
+      const candidates=(data.items||[]).map(item=>{
+        const v=item.volumeInfo||{};
+        const ids=(v.industryIdentifiers||[]).map(x=>x.identifier);
+        return {title:v.title||'',authors:v.authors||[],ids,image:v.imageLinks?.thumbnail||v.imageLinks?.smallThumbnail||''};
+      }).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.authors),isbnMatch:isbn && x.ids.includes(isbn)}))
+        .filter(x=>x.image && (x.isbnMatch || (x.ts>=0.84 && x.as>=0.2)))
+        .sort((a,b)=>(Number(b.isbnMatch)-Number(a.isbnMatch)) || ((b.ts*0.72+b.as*0.28)-(a.ts*0.72+a.as*0.28)));
+      if(candidates.length) return candidates[0].image.replace(/^http:/,'https:').replace('&edge=curl','');
+    } catch { /* Continue with the next bibliographic query. */ }
+  }
+  return null;
 }
-async function openLibraryCover(title, author) {
-  const url='https://openlibrary.org/search.json?title='+encodeURIComponent(title)+'&author='+encodeURIComponent(author)+'&limit=8&fields=title,author_name,cover_i,isbn';
-  try {
-    const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
-    if(!res.ok) return null;
-    const data=await res.json();
-    const candidates=(data.docs||[]).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.author_name||[])}))
-      .filter(x=>x.cover_i && x.ts>=0.88 && x.as>=0.34)
-      .sort((a,b)=>(b.ts*0.72+b.as*0.28)-(a.ts*0.72+a.as*0.28));
-    return candidates.length ? 'https://covers.openlibrary.org/b/id/'+candidates[0].cover_i+'-M.jpg' : null;
-  } catch { return null; }
+async function openLibraryCover(title, author, isbn) {
+  const queries = [];
+  if (isbn) queries.push('isbn=' + encodeURIComponent(isbn));
+  queries.push('title='+encodeURIComponent(title)+'&author='+encodeURIComponent(author));
+  queries.push('title='+encodeURIComponent(title));
+  for (const q of queries) {
+    const url='https://openlibrary.org/search.json?'+q+'&limit=10&fields=title,author_name,cover_i,isbn';
+    try {
+      const res=await fetch(url,{headers:{'User-Agent':'AwesomeBankingBookshelf/1.0'}});
+      if(!res.ok) continue;
+      const data=await res.json();
+      const candidates=(data.docs||[]).map(x=>({...x,ts:scoreTitle(title,x.title),as:scoreAuthor(author,x.author_name||[]),isbnMatch:isbn && (x.isbn||[]).includes(isbn)}))
+        .filter(x=>x.cover_i && (x.isbnMatch || (x.ts>=0.84 && x.as>=0.2)))
+        .sort((a,b)=>(Number(b.isbnMatch)-Number(a.isbnMatch)) || ((b.ts*0.72+b.as*0.28)-(a.ts*0.72+a.as*0.28)));
+      if(candidates.length) return 'https://covers.openlibrary.org/b/id/'+candidates[0].cover_i+'-M.jpg';
+    } catch { /* Continue with the next catalogue query. */ }
+  }
+  return null;
 }
 async function resolve(entry) {
   if (MANUAL[entry.title]) return MANUAL[entry.title];
   if (FEATURED[entry.title]) return FEATURED[entry.title];
   const author=authorFrom(entry.authorAndNote);
-  return await googleCover(entry.title,author) || await openLibraryCover(entry.title,author);
+  const isbn=MANUAL_ISBN[entry.title];
+  return await googleCover(entry.title,author,isbn) || await openLibraryCover(entry.title,author,isbn);
 }
 
 const doc=await fs.readFile(DOC,'utf8');
