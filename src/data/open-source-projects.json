@@ -1,0 +1,1873 @@
+[
+  {
+    "id": "project-001",
+    "number": 1,
+    "name": "TradingAgents",
+    "repo": "TauricResearch/TradingAgents",
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A multi-agent framework that separates financial research into analyst roles such as fundamentals, sentiment, technical analysis and risk.",
+    "useCase": "Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوبی چندعاملی برای تحلیل بازار با نقش‌های تخصصی بنیادی، تکنیکال و مدیریت ریسک.",
+    "useCaseFa": "برای شبیه‌سازی جلسه کمیته سرمایه‌گذاری و مقایسه استدلال تحلیلگران."
+  },
+  {
+    "id": "project-002",
+    "number": 2,
+    "name": "AI Hedge Fund",
+    "repo": "virattt/ai-hedge-fund",
+    "url": "https://github.com/virattt/ai-hedge-fund",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "An educational multi-agent investment research and portfolio simulation project.",
+    "useCase": "Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نمونه آموزشی صندوق سرمایه‌گذاری با عامل‌های هوشمند و راهبردهای تحلیلی متفاوت.",
+    "useCaseFa": "برای شناخت تقسیم کار تحلیلگر، مدیر پرتفوی و فرایند تصمیم‌گیری سرمایه‌گذاری."
+  },
+  {
+    "id": "project-003",
+    "number": 3,
+    "name": "Vibe-Trading",
+    "repo": "HKUDS/Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "categories": [
+      "ai-banking",
+      "financial-markets"
+    ],
+    "summary": "A natural-language-oriented trading agent that helps translate investment ideas into strategy workflows.",
+    "useCase": "Use it to prototype an analyst interface that turns a research question into a testable trading hypothesis.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "عامل معاملاتی مبتنی بر زبان طبیعی برای تبدیل ایده‌های سرمایه‌گذاری به راهبرد قابل آزمایش.",
+    "useCaseFa": "برای ساخت نمونه اولیه رابط کاربری تحلیلگر و تبدیل پرسش به فرضیه معاملاتی."
+  },
+  {
+    "id": "project-004",
+    "number": 4,
+    "name": "Dexter",
+    "repo": "virattt/dexter",
+    "url": "https://github.com/virattt/dexter",
+    "categories": [
+      "ai-banking",
+      "corporate-investment-banking",
+      "banking-research"
+    ],
+    "summary": "An autonomous agent for deep financial research and multi-step company analysis.",
+    "useCase": "Use it to assemble a first-pass company research brief before a corporate credit or investment review.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "عامل خودکار پژوهش مالی برای بررسی عمیق شرکت‌ها و پاسخ به پرسش‌های چندمرحله‌ای.",
+    "useCaseFa": "برای تهیه گزارش اولیه شرکت پیش از بررسی اعتباری یا سرمایه‌گذاری."
+  },
+  {
+    "id": "project-005",
+    "number": 5,
+    "name": "FinRobot",
+    "repo": "AI4Finance-Foundation/FinRobot",
+    "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "banking-research"
+    ],
+    "summary": "An AI-agent platform for financial analysis, equity research, valuation and investment workflows.",
+    "useCase": "Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم عامل‌های هوش مصنوعی برای پژوهش سهام، ارزش‌گذاری و تحلیل مالی.",
+    "useCaseFa": "برای ساخت دستیار تحلیلگر جهت تهیه نمایه شرکت و پیش‌نویس گزارش سرمایه‌گذاری."
+  },
+  {
+    "id": "project-006",
+    "number": 6,
+    "name": "Fincept Terminal",
+    "repo": "Fincept-Corporation/FinceptTerminal",
+    "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "financial-datasets"
+    ],
+    "summary": "A desktop-oriented financial terminal combining market data, macroeconomic research and analytical tools.",
+    "useCase": "Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ترمینال مالی دسکتاپ با داده بازار، تحلیل اقتصاد کلان و ابزارهای پژوهشی.",
+    "useCaseFa": "برای تمرین پایش بازار و تحلیل اقتصاد کلان، با توجه به تفاوت نسخه‌های محصول."
+  },
+  {
+    "id": "project-007",
+    "number": 7,
+    "name": "OpenBB",
+    "repo": "OpenBB-finance/OpenBB",
+    "url": "https://github.com/OpenBB-finance/OpenBB",
+    "categories": [
+      "financial-datasets",
+      "banking-data-analytics",
+      "financial-markets",
+      "developer-resources"
+    ],
+    "summary": "An open financial data and research platform for accessing and analysing market, economic and alternative datasets.",
+    "useCase": "Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت متن‌باز گردآوری و تحلیل داده‌های بازار، اقتصاد و منابع مالی جایگزین.",
+    "useCaseFa": "برای ساخت میز پژوهش و مقایسه شاخص‌های کلان، قیمت دارایی‌ها و اطلاعات شرکت‌ها."
+  },
+  {
+    "id": "project-008",
+    "number": 8,
+    "name": "FinGPT",
+    "repo": "AI4Finance-Foundation/FinGPT",
+    "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+    "categories": [
+      "ai-banking",
+      "banking-data-analytics",
+      "banking-research"
+    ],
+    "summary": "Open financial language-model research covering financial sentiment, news and domain adaptation.",
+    "useCase": "Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پژوهش و ابزارهای مدل زبانی تخصصی مالی برای تحلیل متن و احساسات بازار.",
+    "useCaseFa": "برای استخراج احساسات از گزارش‌های مالی، اخبار و بیانیه‌های بانک مرکزی."
+  },
+  {
+    "id": "project-009",
+    "number": 9,
+    "name": "FinRL",
+    "repo": "AI4Finance-Foundation/FinRL",
+    "url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A research framework for financial reinforcement learning and portfolio or trading experiments.",
+    "useCase": "Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب یادگیری تقویتی برای آزمایش راهبردهای معاملاتی و تخصیص پرتفوی.",
+    "useCaseFa": "برای مقایسه سیاست‌های سرمایه‌گذاری در محیط تاریخی کنترل‌شده و آزمون خارج از نمونه."
+  },
+  {
+    "id": "project-010",
+    "number": 10,
+    "name": "FinRL-Trading / FinRL-X",
+    "repo": "AI4Finance-Foundation/FinRL-Trading",
+    "url": "https://github.com/AI4Finance-Foundation/FinRL-Trading",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A modular AI-native quantitative-trading stack connecting data, strategy composition, backtesting and broker execution.",
+    "useCase": "Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت ماژولار هوش مصنوعی برای اتصال داده، طراحی راهبرد، بک‌تست و اجرای معامله.",
+    "useCaseFa": "برای بررسی چرخه کامل پژوهش کمی از ساخت پرتفوی تا اجرای آزمایشی."
+  },
+  {
+    "id": "project-011",
+    "number": 11,
+    "name": "FinRL-Meta",
+    "repo": "AI4Finance-Foundation/FinRL-Meta",
+    "url": "https://github.com/AI4Finance-Foundation/FinRL-Meta",
+    "categories": [
+      "ai-banking",
+      "banking-data-analytics",
+      "financial-markets"
+    ],
+    "summary": "Dynamic datasets and market environments for training and evaluating financial reinforcement-learning agents.",
+    "useCase": "Use it to test how market regimes and environment design affect the robustness of trading agents.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "مجموعه محیط‌ها و داده‌های پویا برای آموزش و ارزیابی عامل‌های یادگیری تقویتی مالی.",
+    "useCaseFa": "برای سنجش اثر رژیم‌های مختلف بازار بر پایداری مدل‌های معاملاتی."
+  },
+  {
+    "id": "project-012",
+    "number": 12,
+    "name": "FinNLP",
+    "repo": "AI4Finance-Foundation/FinNLP",
+    "url": "https://github.com/AI4Finance-Foundation/FinNLP",
+    "categories": [
+      "ai-banking",
+      "banking-data-analytics",
+      "banking-research"
+    ],
+    "summary": "Tools and datasets for collecting and processing internet-scale financial text and market-related information.",
+    "useCase": "Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزارها و داده‌های پردازش متن مالی در مقیاس گسترده.",
+    "useCaseFa": "برای ساخت مجموعه‌داده پژوهشی از اخبار، متون مالی و احساسات سرمایه‌گذاران."
+  },
+  {
+    "id": "project-013",
+    "number": 13,
+    "name": "FinBERT",
+    "repo": "ProsusAI/finBERT",
+    "url": "https://github.com/ProsusAI/finBERT",
+    "categories": [
+      "ai-banking",
+      "banking-data-analytics"
+    ],
+    "summary": "A BERT-based language model adapted to financial text and sentiment classification.",
+    "useCase": "Use it to classify earnings-call statements and financial headlines as positive, negative or neutral, then validate against human labels.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "مدل زبانی BERT تنظیم‌شده برای طبقه‌بندی احساسات متن‌های مالی.",
+    "useCaseFa": "برای دسته‌بندی اخبار و گزارش‌های مالی و سنجش دقت برچسب‌ها."
+  },
+  {
+    "id": "project-014",
+    "number": 14,
+    "name": "ElegantRL",
+    "repo": "AI4Finance-Foundation/ElegantRL",
+    "url": "https://github.com/AI4Finance-Foundation/ElegantRL",
+    "categories": [
+      "ai-banking",
+      "financial-markets"
+    ],
+    "summary": "A lightweight deep reinforcement-learning library with algorithms that can be applied to financial decision problems.",
+    "useCase": "Use it to understand and benchmark RL algorithms before applying them to portfolio allocation or execution research.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه الگوریتم‌های یادگیری تقویتی عمیق برای مسائل تصمیم‌گیری.",
+    "useCaseFa": "برای شناخت و مقایسه الگوریتم‌های قابل استفاده در تخصیص پرتفوی."
+  },
+  {
+    "id": "project-015",
+    "number": 15,
+    "name": "Agentic Trading Lab",
+    "repo": "Open-Finance-Lab/AgenticTrading",
+    "url": "https://github.com/Open-Finance-Lab/AgenticTrading",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "banking-research"
+    ],
+    "summary": "A research environment for designing and evaluating LLM-based trading agents.",
+    "useCase": "Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "محیط پژوهشی برای طراحی و ارزیابی عامل‌های معاملاتی مبتنی بر مدل‌های زبانی.",
+    "useCaseFa": "برای مقایسه رفتار عامل‌ها در سناریوهای بازار و بررسی اعتبار نتایج بک‌تست."
+  },
+  {
+    "id": "project-016",
+    "number": 16,
+    "name": "OpenSanctions",
+    "repo": "opensanctions/opensanctions",
+    "url": "https://github.com/opensanctions/opensanctions",
+    "categories": [
+      "aml-kyc",
+      "regulation-supervision",
+      "ai-banking"
+    ],
+    "summary": "Open data and tooling for identifying sanctioned, politically exposed and otherwise high-risk people and entities.",
+    "useCase": "Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "داده و ابزار غربالگری اشخاص و نهادهای تحریم‌شده یا پرریسک.",
+    "useCaseFa": "برای نمونه‌سازی غربالگری نام مشتری و طرف معامله در فرایندهای KYC و AML."
+  },
+  {
+    "id": "project-017",
+    "number": 17,
+    "name": "Microsoft Presidio",
+    "repo": "microsoft/presidio",
+    "url": "https://github.com/microsoft/presidio",
+    "categories": [
+      "cyber-resilience",
+      "ai-banking",
+      "banking-data-analytics"
+    ],
+    "summary": "A framework for detecting and anonymising personal and sensitive information in text and data.",
+    "useCase": "Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب شناسایی و ناشناس‌سازی اطلاعات شخصی و حساس در متن و داده.",
+    "useCaseFa": "برای حذف شناسه مشتری از اسناد نمونه پیش از آزمایش دستیار هوشمند."
+  },
+  {
+    "id": "project-018",
+    "number": 18,
+    "name": "PyOD",
+    "repo": "yzhao062/pyod",
+    "url": "https://github.com/yzhao062/pyod",
+    "categories": [
+      "ai-banking",
+      "risk-management",
+      "banking-data-analytics"
+    ],
+    "summary": "A Python toolkit for detecting outliers and anomalous observations across many algorithms.",
+    "useCase": "Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه تشخیص داده‌های پرت و ناهنجاری در مجموعه‌داده‌ها.",
+    "useCaseFa": "برای علامت‌گذاری الگوهای غیرعادی تراکنش و رفتار حساب جهت بررسی انسانی."
+  },
+  {
+    "id": "project-019",
+    "number": 19,
+    "name": "XGBoost",
+    "repo": "dmlc/xgboost",
+    "url": "https://github.com/dmlc/xgboost",
+    "categories": [
+      "ai-banking",
+      "risk-management",
+      "banking-data-analytics"
+    ],
+    "summary": "A high-performance gradient-boosting library for classification and prediction.",
+    "useCase": "Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه قدرتمند یادگیری ماشین برای طبقه‌بندی و پیش‌بینی داده‌های ساختاریافته.",
+    "useCaseFa": "برای ساخت مدل پایه احتمال نکول با داده اعتباری ناشناس و کنترل‌شده."
+  },
+  {
+    "id": "project-020",
+    "number": 20,
+    "name": "LightGBM",
+    "repo": "microsoft/LightGBM",
+    "url": "https://github.com/microsoft/LightGBM",
+    "categories": [
+      "ai-banking",
+      "risk-management",
+      "banking-data-analytics"
+    ],
+    "summary": "A gradient-boosting framework designed for efficient learning on large structured datasets.",
+    "useCase": "Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب یادگیری ماشین مبتنی بر گرادیان بوستینگ برای داده‌های حجیم.",
+    "useCaseFa": "برای مقایسه مدل‌های ریسک اعتباری و تقلب و پایش تغییر عملکرد آن‌ها."
+  },
+  {
+    "id": "project-021",
+    "number": 21,
+    "name": "SHAP",
+    "repo": "shap/shap",
+    "url": "https://github.com/shap/shap",
+    "categories": [
+      "ai-banking",
+      "risk-management"
+    ],
+    "summary": "A model-explanation toolkit that attributes predictions to input features.",
+    "useCase": "Use it to explain which variables drive a credit-risk model score and support model-risk review. Explanations do not establish causal relationships.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار توضیح‌پذیری برای مشخص‌کردن سهم متغیرها در پیش‌بینی مدل.",
+    "useCaseFa": "برای توضیح عوامل مؤثر بر امتیاز اعتباری و پشتیبانی از اعتبارسنجی مدل."
+  },
+  {
+    "id": "project-022",
+    "number": 22,
+    "name": "River",
+    "repo": "online-ml/river",
+    "url": "https://github.com/online-ml/river",
+    "categories": [
+      "ai-banking",
+      "banking-data-analytics",
+      "risk-management"
+    ],
+    "summary": "A library for online machine learning on continuously arriving data streams.",
+    "useCase": "Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه یادگیری ماشین برخط برای داده‌هایی که پیوسته وارد سیستم می‌شوند.",
+    "useCaseFa": "برای مطالعه کشف تقلب در جریان تراکنش و تغییر الگوی رفتاری مشتری."
+  },
+  {
+    "id": "project-023",
+    "number": 23,
+    "name": "Cleanlab",
+    "repo": "cleanlab/cleanlab",
+    "url": "https://github.com/cleanlab/cleanlab",
+    "categories": [
+      "ai-banking",
+      "banking-data-analytics",
+      "risk-management"
+    ],
+    "summary": "Tools for identifying label errors and quality problems in machine-learning datasets.",
+    "useCase": "Use it to audit historical loan-performance labels before training a default prediction model.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار شناسایی برچسب‌های اشتباه و مشکلات کیفیت داده در مدل‌های یادگیری ماشین.",
+    "useCaseFa": "برای ممیزی برچسب نکول در سوابق تسهیلات پیش از آموزش مدل."
+  },
+  {
+    "id": "project-024",
+    "number": 24,
+    "name": "MLflow",
+    "repo": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "categories": [
+      "ai-banking",
+      "banking-software",
+      "risk-management"
+    ],
+    "summary": "An open platform for tracking experiments, packaging models and managing machine-learning lifecycles.",
+    "useCase": "Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت ثبت آزمایش‌ها، بسته‌بندی و مدیریت چرخه عمر مدل‌های یادگیری ماشین.",
+    "useCaseFa": "برای ثبت نسخه مدل اعتبارسنجی، داده آموزشی و نتایج ارزیابی."
+  },
+  {
+    "id": "project-025",
+    "number": 25,
+    "name": "Langfuse",
+    "repo": "langfuse/langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "categories": [
+      "ai-banking",
+      "banking-software",
+      "cyber-resilience"
+    ],
+    "summary": "Observability and evaluation infrastructure for LLM applications and AI agents.",
+    "useCase": "Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار پایش و ارزیابی برنامه‌های مبتنی بر مدل زبانی و عامل‌های هوشمند.",
+    "useCaseFa": "برای ردیابی پاسخ‌ها، فراخوانی ابزارها و خطاهای دستیار بانکی در محیط آزمایشی."
+  },
+  {
+    "id": "project-026",
+    "number": 26,
+    "name": "Hyperswitch",
+    "repo": "juspay/hyperswitch",
+    "url": "https://github.com/juspay/hyperswitch",
+    "categories": [
+      "payments-infrastructure",
+      "fintech",
+      "banking-software"
+    ],
+    "summary": "Open payment orchestration software for routing transactions across payment processors and managing payment operations.",
+    "useCase": "Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "سامانه هماهنگ‌سازی پرداخت برای اتصال پردازشگرها و مسیریابی هوشمند تراکنش.",
+    "useCaseFa": "برای آزمایش مسیریابی پرداخت، جایگزینی پردازشگر و تحلیل نرخ موفقیت."
+  },
+  {
+    "id": "project-027",
+    "number": 27,
+    "name": "Moov ACH",
+    "repo": "moov-io/ach",
+    "url": "https://github.com/moov-io/ach",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A Go library and service for creating, reading and validating ACH files used in US bank transfers.",
+    "useCase": "Use it to study batch payments, payroll files, direct debit and payment-file validation. ACH is a US rail, not an Iranian payment format.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه پردازش فایل‌های ACH برای انتقال‌های بانکی دسته‌ای در آمریکا.",
+    "useCaseFa": "برای شناخت پرداخت حقوق و برداشت مستقیم؛ این استاندارد مختص شبکه پرداخت آمریکاست."
+  },
+  {
+    "id": "project-028",
+    "number": 28,
+    "name": "Moov ISO 8583",
+    "repo": "moov-io/iso8583",
+    "url": "https://github.com/moov-io/iso8583",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "A library for encoding and decoding ISO 8583 financial transaction messages.",
+    "useCase": "Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه کدگذاری و خواندن پیام‌های تراکنش مالی با استاندارد ISO 8583.",
+    "useCaseFa": "برای بررسی پیام خرید کارتی، درخواست مجوز، برگشت و پاسخ شبکه پرداخت."
+  },
+  {
+    "id": "project-029",
+    "number": 29,
+    "name": "Moov Fedwire ISO 20022",
+    "repo": "moov-io/fedwire20022",
+    "url": "https://github.com/moov-io/fedwire20022",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "Tools and message structures for ISO 20022 payments in the US Fedwire context.",
+    "useCase": "Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار پردازش پیام‌های ISO 20022 در بستر شبکه Fedwire آمریکا.",
+    "useCaseFa": "برای شناخت ساختار داده پیام‌های پرداخت بین‌بانکی و نگاشت فیلدهای استاندارد."
+  },
+  {
+    "id": "project-030",
+    "number": 30,
+    "name": "Moov ACH Gateway",
+    "repo": "moov-io/achgateway",
+    "url": "https://github.com/moov-io/achgateway",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A fault-tolerant gateway for automating ACH operations across distributed services.",
+    "useCase": "Use it to study the operational workflow for submitting, receiving and monitoring batch payment files.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "درگاه خودکار عملیات ACH با معماری توزیع‌شده و تحمل خطا.",
+    "useCaseFa": "برای مطالعه ارسال، دریافت و پایش فایل‌های پرداخت دسته‌ای."
+  },
+  {
+    "id": "project-031",
+    "number": 31,
+    "name": "Moov Watchman",
+    "repo": "moov-io/watchman",
+    "url": "https://github.com/moov-io/watchman",
+    "categories": [
+      "aml-kyc",
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A watchlist and sanctions-screening service for AML, CTF, KYC and OFAC-related checks.",
+    "useCase": "Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "سرویس جست‌وجو در فهرست‌های نظارتی و تحریمی برای کنترل AML و KYC.",
+    "useCaseFa": "برای غربالگری طرف‌های تراکنش پیش از آزادسازی پرداخت و بررسی انسانی موارد مشابه."
+  },
+  {
+    "id": "project-032",
+    "number": 32,
+    "name": "Moov Image Cash Letter",
+    "repo": "moov-io/imagecashletter",
+    "url": "https://github.com/moov-io/imagecashletter",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A toolkit for processing US Check 21 Image Cash Letter files and related check-clearing workflows.",
+    "useCase": "Use it to understand electronic check presentment and the data exchanged during cheque clearing.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار پردازش فایل‌های تصویری چک در چارچوب استاندارد Check 21 آمریکا.",
+    "useCaseFa": "برای شناخت وصول الکترونیکی چک و تبادل داده در فرایند پایاپای."
+  },
+  {
+    "id": "project-033",
+    "number": 33,
+    "name": "Stripe CLI",
+    "repo": "stripe/stripe-cli",
+    "url": "https://github.com/stripe/stripe-cli",
+    "categories": [
+      "payments-infrastructure",
+      "developer-resources",
+      "fintech"
+    ],
+    "summary": "A command-line tool for developing and testing Stripe integrations, webhooks and payment events.",
+    "useCase": "Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار خط فرمان برای توسعه و آزمایش اتصال نرم‌افزار به Stripe.",
+    "useCaseFa": "برای شبیه‌سازی رویداد پرداخت و آزمون وب‌هوک بدون تراکنش واقعی مشتری."
+  },
+  {
+    "id": "project-034",
+    "number": 34,
+    "name": "Open Bank Project API",
+    "repo": "OpenBankProject/OBP-API",
+    "url": "https://github.com/OpenBankProject/OBP-API",
+    "categories": [
+      "open-banking",
+      "developer-resources",
+      "digital-banking"
+    ],
+    "summary": "An open REST API platform for bank accounts, transactions, payments, counterparties and permissioned financial services.",
+    "useCase": "Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم API بانکداری باز برای دسترسی مجاز به حساب، تراکنش و پرداخت.",
+    "useCaseFa": "برای نمونه‌سازی اپلیکیشن مدیریت مالی شخصی با رضایت و سطح دسترسی مشخص مشتری."
+  },
+  {
+    "id": "project-035",
+    "number": 35,
+    "name": "Adorsys Open Banking Gateway",
+    "repo": "adorsys/open-banking-gateway",
+    "url": "https://github.com/adorsys/open-banking-gateway",
+    "categories": [
+      "open-banking",
+      "developer-resources",
+      "cyber-resilience"
+    ],
+    "summary": "An API gateway implementation supporting open-banking connectivity and PSD2-oriented integration patterns.",
+    "useCase": "Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "درگاه اتصال APIهای بانکداری باز با الگوهای مبتنی بر PSD2.",
+    "useCaseFa": "برای بررسی نقش بانک، ارائه‌دهنده اطلاعات حساب و آغازگر پرداخت در اکوسیستم API."
+  },
+  {
+    "id": "project-036",
+    "number": 36,
+    "name": "Adorsys Ledgers",
+    "repo": "adorsys/ledgers",
+    "url": "https://github.com/adorsys/ledgers",
+    "categories": [
+      "core-banking",
+      "open-banking",
+      "banking-software"
+    ],
+    "summary": "A reference implementation of deposit-account and core-banking services for open-banking scenarios.",
+    "useCase": "Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نمونه زیرساخت حساب سپرده و خدمات پایه بانکی در سناریوهای بانکداری باز.",
+    "useCaseFa": "برای مطالعه چرخه عمر حساب، مانده و ارتباط دفترکل با API اطلاعات حساب."
+  },
+  {
+    "id": "project-037",
+    "number": 37,
+    "name": "Ballerine",
+    "repo": "ballerine-io/ballerine",
+    "url": "https://github.com/ballerine-io/ballerine",
+    "categories": [
+      "aml-kyc",
+      "open-banking",
+      "fintech"
+    ],
+    "summary": "An open-source workflow platform for onboarding, identity verification and business-risk operations.",
+    "useCase": "Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم گردش‌کار پذیرش مشتری، احراز هویت و ارزیابی ریسک کسب‌وکار.",
+    "useCaseFa": "برای طراحی فرایند KYB مشتری شرکتی از دریافت مدارک تا بررسی نهایی."
+  },
+  {
+    "id": "project-038",
+    "number": 38,
+    "name": "Mojaloop",
+    "repo": "mojaloop/mojaloop",
+    "url": "https://github.com/mojaloop/mojaloop",
+    "categories": [
+      "payments-infrastructure",
+      "financial-inclusion",
+      "digital-banking"
+    ],
+    "summary": "Open-source infrastructure and specifications for interoperable real-time payment ecosystems.",
+    "useCase": "Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت متن‌باز پرداخت آنی و تعامل‌پذیر میان ارائه‌دهندگان خدمات مالی.",
+    "useCaseFa": "برای بررسی انتقال وجه میان بانک‌ها و کیف پول‌ها در شبکه چندارائه‌دهنده."
+  },
+  {
+    "id": "project-039",
+    "number": 39,
+    "name": "Apache Fineract",
+    "repo": "apache/fineract",
+    "url": "https://github.com/apache/fineract",
+    "categories": [
+      "core-banking",
+      "banking-software",
+      "financial-inclusion"
+    ],
+    "summary": "An Apache-licensed core-banking platform for customer, account, deposit, loan and servicing workflows.",
+    "useCase": "Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "هسته بانکداری متن‌باز برای مدیریت مشتری، حساب، سپرده و تسهیلات.",
+    "useCaseFa": "برای ساخت بانک آزمایشی با افتتاح حساب، اعطای وام، ثبت اقساط و API عملیاتی."
+  },
+  {
+    "id": "project-040",
+    "number": 40,
+    "name": "Mifos X",
+    "repo": "openMF/mifos-x",
+    "url": "https://github.com/openMF/mifos-x",
+    "categories": [
+      "core-banking",
+      "banking-software",
+      "financial-inclusion"
+    ],
+    "summary": "A digital financial-services stack and implementation ecosystem built around Fineract.",
+    "useCase": "Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "مجموعه فناوری خدمات مالی دیجیتال مبتنی بر هسته Fineract.",
+    "useCaseFa": "برای بررسی ارتباط هسته بانکداری با عملیات شعب، کارکنان و کانال‌های مشتری."
+  },
+  {
+    "id": "project-041",
+    "number": 41,
+    "name": "Apache Fineract Backoffice UI",
+    "repo": "apache/fineract-backoffice-ui",
+    "url": "https://github.com/apache/fineract-backoffice-ui",
+    "categories": [
+      "core-banking",
+      "banking-software"
+    ],
+    "summary": "An Angular back-office interface for the Apache Fineract core-banking platform.",
+    "useCase": "Use it to inspect how operational staff can manage customers and core workflows through a user interface.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "رابط مدیریتی تحت وب برای عملیات پشتیبان هسته بانکداری Apache Fineract.",
+    "useCaseFa": "برای مشاهده نحوه مدیریت مشتری و گردش‌کارهای بانکی توسط کارکنان."
+  },
+  {
+    "id": "project-042",
+    "number": 42,
+    "name": "ERPNext",
+    "repo": "frappe/erpnext",
+    "url": "https://github.com/frappe/erpnext",
+    "categories": [
+      "banking-accounting",
+      "banking-software"
+    ],
+    "summary": "An open ERP platform with accounting, receivables, payables, assets and business-finance workflows.",
+    "useCase": "Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "سامانه برنامه‌ریزی منابع سازمانی با حسابداری، دریافت، پرداخت و دارایی ثابت.",
+    "useCaseFa": "برای تحلیل صورت‌های مالی بنگاه و ارتباط ثبت‌های حسابداری با جریان نقد."
+  },
+  {
+    "id": "project-043",
+    "number": 43,
+    "name": "Odoo",
+    "repo": "odoo/odoo",
+    "url": "https://github.com/odoo/odoo",
+    "categories": [
+      "banking-accounting",
+      "banking-software"
+    ],
+    "summary": "An integrated ERP suite with accounting, invoicing, payments and business operations modules.",
+    "useCase": "Use it to understand the financial operations and transaction records of a corporate banking client.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نرم‌افزار ERP یکپارچه با ماژول‌های حسابداری، صورتحساب و عملیات کسب‌وکار.",
+    "useCaseFa": "برای شناخت سوابق مالی مشتریان شرکتی و گردش عملیات مالی آن‌ها."
+  },
+  {
+    "id": "project-044",
+    "number": 44,
+    "name": "Midaz",
+    "repo": null,
+    "url": "https://github.com/orgs/LerianStudio/repositories?q=midaz&type=all",
+    "categories": [
+      "core-banking",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "The supplied LerianStudio/midaz repository returned HTTP 404 during the automated GitHub API check; this link opens the organisation's repository directory for discovery.",
+    "useCase": "Use this entry only to locate the current official ledger repository. Confirm the repository's availability and Elastic License 2.0 terms before evaluation or adoption.",
+    "status": "unverified",
+    "preview": false,
+    "kind": "unverified",
+    "summaryFa": "نشانی مخزن LerianStudio/midaz در بررسی خودکار GitHub پاسخ ۴۰۴ داد. این پیوند به فهرست مخزن‌های سازمان برای یافتن نسخه رسمی فعلی می‌رود.",
+    "useCaseFa": "این مدخل را فقط برای یافتن مخزن رسمی دفترکل دنبال کن. پیش از استفاده، دسترسی مخزن و شرایط مجوز Elastic License 2.0 را بررسی کن."
+  },
+  {
+    "id": "project-045",
+    "number": 45,
+    "name": "TigerBeetle",
+    "repo": "tigerbeetle/tigerbeetle",
+    "url": "https://github.com/tigerbeetle/tigerbeetle",
+    "categories": [
+      "core-banking",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "A high-performance database designed specifically for financial transaction recording and correctness.",
+    "useCase": "Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پایگاه داده تخصصی ثبت تراکنش مالی با تمرکز بر صحت و سازگاری.",
+    "useCaseFa": "برای مطالعه انتقال اتمی، جلوگیری از ثبت تکراری و حفظ توازن حساب‌ها."
+  },
+  {
+    "id": "project-046",
+    "number": 46,
+    "name": "FinAegis Core Banking Prototype",
+    "repo": "FinAegis/core-banking-prototype-laravel",
+    "url": "https://github.com/FinAegis/core-banking-prototype-laravel",
+    "categories": [
+      "core-banking",
+      "banking-software"
+    ],
+    "summary": "A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.",
+    "useCase": "Use it as a readable reference for domain modelling in a multi-product digital-bank prototype; assess maintenance before adopting it.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نمونه هسته بانکداری مبتنی بر Laravel برای حساب، پرداخت و وام‌دهی.",
+    "useCaseFa": "برای بررسی مدل‌سازی دامنه در بانک دیجیتال چندمحصولی، پس از ارزیابی نگهداری."
+  },
+  {
+    "id": "project-047",
+    "number": 47,
+    "name": "MIT OpenCBDC",
+    "repo": "mit-dci/opencbdc-tx",
+    "url": "https://github.com/mit-dci/opencbdc-tx",
+    "categories": [
+      "central-banking",
+      "blockchain-tokenization",
+      "payments-infrastructure"
+    ],
+    "summary": "An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.",
+    "useCase": "Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.",
+    "status": "research",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروژه پژوهشی MIT برای بررسی معماری پردازش تراکنش پول دیجیتال بانک مرکزی.",
+    "useCaseFa": "برای مقایسه مدل‌های پردازش CBDC، ظرفیت تراکنش و ملاحظات حریم خصوصی."
+  },
+  {
+    "id": "project-048",
+    "number": 48,
+    "name": "Hyperledger Besu",
+    "repo": "hyperledger/besu",
+    "url": "https://github.com/hyperledger/besu",
+    "categories": [
+      "blockchain-tokenization",
+      "central-banking",
+      "banking-software"
+    ],
+    "summary": "An Ethereum client suitable for public networks and permissioned enterprise blockchain deployments.",
+    "useCase": "Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی سازمانی اتریوم برای شبکه‌های عمومی و مجوزدار.",
+    "useCaseFa": "برای ساخت شبکه آزمایشی تسویه سپرده توکن‌شده و اجرای قرارداد هوشمند."
+  },
+  {
+    "id": "project-049",
+    "number": 49,
+    "name": "Hyperledger Fabric",
+    "repo": "hyperledger/fabric",
+    "url": "https://github.com/hyperledger/fabric",
+    "categories": [
+      "blockchain-tokenization",
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A permissioned distributed-ledger framework designed for enterprise networks with known participants.",
+    "useCase": "Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب دفترکل توزیع‌شده مجوزدار برای شبکه‌های سازمانی.",
+    "useCaseFa": "برای مدل‌سازی ثبت مشترک ضمانت‌نامه، اسناد مالی و تسویه میان چند بانک."
+  },
+  {
+    "id": "project-050",
+    "number": 50,
+    "name": "Go Ethereum (Geth)",
+    "repo": "ethereum/go-ethereum",
+    "url": "https://github.com/ethereum/go-ethereum",
+    "categories": [
+      "blockchain-tokenization",
+      "developer-resources"
+    ],
+    "summary": "The Go implementation of the Ethereum protocol and execution client.",
+    "useCase": "Use it to understand node operation, transaction validation and smart-contract execution in an Ethereum-compatible test network.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی پروتکل اتریوم با زبان Go و ابزار اجرای گره شبکه.",
+    "useCaseFa": "برای شناخت راه‌اندازی گره، اعتبارسنجی تراکنش و اجرای قرارداد هوشمند."
+  },
+  {
+    "id": "project-051",
+    "number": 51,
+    "name": "Solidity",
+    "repo": "ethereum/solidity",
+    "url": "https://github.com/ethereum/solidity",
+    "categories": [
+      "blockchain-tokenization",
+      "developer-resources"
+    ],
+    "summary": "The primary high-level programming language for Ethereum smart contracts.",
+    "useCase": "Use it to inspect how token transfers, access controls and settlement conditions are expressed in programmable financial instruments.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زبان برنامه‌نویسی قرارداد هوشمند در شبکه اتریوم.",
+    "useCaseFa": "برای مطالعه برنامه‌ریزی انتقال توکن، کنترل دسترسی و شروط تسویه مالی."
+  },
+  {
+    "id": "project-052",
+    "number": 52,
+    "name": "Bitcoin Core",
+    "repo": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "categories": [
+      "blockchain-tokenization",
+      "financial-markets"
+    ],
+    "summary": "The reference implementation of the Bitcoin peer-to-peer protocol and node software.",
+    "useCase": "Use it to compare a decentralised cryptoasset network with bank deposits and central-bank money.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی مرجع پروتکل بیت‌کوین و نرم‌افزار گره شبکه.",
+    "useCaseFa": "برای مقایسه پول غیرمتمرکز با سپرده بانکی و پول بانک مرکزی."
+  },
+  {
+    "id": "project-053",
+    "number": 53,
+    "name": "Hyperledger Cacti",
+    "repo": "hyperledger-cacti/cacti",
+    "url": "https://github.com/hyperledger-cacti/cacti",
+    "categories": [
+      "blockchain-tokenization",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "An interoperability framework for connecting heterogeneous distributed-ledger networks.",
+    "useCase": "Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب تعامل‌پذیری برای اتصال شبکه‌های مختلف دفترکل توزیع‌شده.",
+    "useCaseFa": "برای بررسی پیام‌رسانی و انتقال دارایی میان شبکه‌های بلاکچینی مستقل."
+  },
+  {
+    "id": "project-054",
+    "number": 54,
+    "name": "Chainlink",
+    "repo": "smartcontractkit/chainlink",
+    "url": "https://github.com/smartcontractkit/chainlink",
+    "categories": [
+      "blockchain-tokenization",
+      "developer-resources",
+      "financial-markets"
+    ],
+    "summary": "Decentralised oracle infrastructure connecting smart contracts with external data and services.",
+    "useCase": "Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت اوراکل برای اتصال قرارداد هوشمند به داده‌ها و خدمات بیرونی.",
+    "useCaseFa": "برای بررسی ورود قیمت دارایی، نرخ و داده مرجع به قراردادهای مالی."
+  },
+  {
+    "id": "project-055",
+    "number": 55,
+    "name": "ERC-3643",
+    "repo": "ERC-3643/ERC-3643",
+    "url": "https://github.com/ERC-3643/ERC-3643",
+    "categories": [
+      "blockchain-tokenization",
+      "regulation-supervision"
+    ],
+    "summary": "A token standard for permissioned assets with identity, eligibility and transfer-compliance controls.",
+    "useCase": "Use it to model a security token that can move only between verified and eligible investors under defined transfer rules.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "استاندارد توکن دارایی‌های مجوزدار با کنترل هویت و محدودیت انتقال.",
+    "useCaseFa": "برای طراحی اوراق بهادار توکن‌شده که فقط میان سرمایه‌گذاران واجد شرایط منتقل شود."
+  },
+  {
+    "id": "project-056",
+    "number": 56,
+    "name": "ONCHAINID",
+    "repo": "ERC-3643/ONCHAINID",
+    "url": "https://github.com/ERC-3643/ONCHAINID",
+    "categories": [
+      "blockchain-tokenization",
+      "aml-kyc",
+      "developer-resources"
+    ],
+    "summary": "A digital-identity framework used in the ERC-3643 ecosystem.",
+    "useCase": "Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب هویت دیجیتال در اکوسیستم ERC-3643.",
+    "useCaseFa": "برای پیوند دادن ادعای هویت و صلاحیت سرمایه‌گذار به مجوز انتقال توکن."
+  },
+  {
+    "id": "project-057",
+    "number": 57,
+    "name": "T-REX by Tokeny",
+    "repo": "TokenySolutions/T-REX",
+    "url": "https://github.com/TokenySolutions/T-REX",
+    "categories": [
+      "blockchain-tokenization",
+      "regulation-supervision"
+    ],
+    "summary": "A legacy implementation of tokenised securities with identity and transfer-restriction features.",
+    "useCase": "Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.",
+    "status": "legacy",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی قدیمی توکن اوراق بهادار با قابلیت هویت و محدودیت انتقال.",
+    "useCaseFa": "برای مطالعه معماری انتشار دارایی توکن‌شده؛ نه به‌عنوان مسیر توسعه جدید بدون بررسی."
+  },
+  {
+    "id": "project-058",
+    "number": 58,
+    "name": "OpenZeppelin Contracts",
+    "repo": "OpenZeppelin/openzeppelin-contracts",
+    "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+    "categories": [
+      "blockchain-tokenization",
+      "developer-resources",
+      "cyber-resilience"
+    ],
+    "summary": "A widely used library of reusable smart-contract components, access controls and token standards.",
+    "useCase": "Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه قراردادهای هوشمند استاندارد برای توکن و کنترل دسترسی.",
+    "useCaseFa": "برای شناخت الگوهای قراردادی امن و اجزای پایه توسعه ابزار مالی روی بلاکچین."
+  },
+  {
+    "id": "project-059",
+    "number": 59,
+    "name": "Aave V3 / V3 Origin",
+    "repo": "aave/aave-v3-origin",
+    "url": "https://github.com/aave/aave-v3-origin",
+    "categories": [
+      "blockchain-tokenization",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "Aave's current V3 Origin codebase for decentralised liquidity markets; the older aave-v3-core repository is archived.",
+    "useCase": "Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کدبیس Aave V3 Origin برای بازارهای وام‌دهی و نقدینگی غیرمتمرکز.",
+    "useCaseFa": "برای مقایسه وثیقه، نرخ بهره، آستانه تصفیه و ریسک نقدینگی با تسهیلات بانکی."
+  },
+  {
+    "id": "project-060",
+    "number": 60,
+    "name": "Uniswap V4 Core",
+    "repo": "Uniswap/v4-core",
+    "url": "https://github.com/Uniswap/v4-core",
+    "categories": [
+      "blockchain-tokenization",
+      "financial-markets"
+    ],
+    "summary": "The core smart contracts for Uniswap V4 automated market-making infrastructure.",
+    "useCase": "Use it to study liquidity pools, pricing, market-making mechanics and the design of programmable trading venues.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "قراردادهای اصلی زیرساخت بازارسازی خودکار Uniswap V4.",
+    "useCaseFa": "برای شناخت استخر نقدینگی، قیمت‌گذاری و سازوکار بازارهای معاملاتی برنامه‌پذیر."
+  },
+  {
+    "id": "project-061",
+    "number": 61,
+    "name": "Compound Protocol",
+    "repo": "compound-finance/compound-protocol",
+    "url": "https://github.com/compound-finance/compound-protocol",
+    "categories": [
+      "blockchain-tokenization",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.",
+    "useCase": "Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پروتکل وام‌دهی هوشمند با سازوکار نقدینگی تجمیع‌شده و نرخ بهره الگوریتمی.",
+    "useCaseFa": "برای مقایسه ضریب وثیقه، نرخ مبتنی بر استفاده و ریسک تصفیه با وام بانکی."
+  },
+  {
+    "id": "project-062",
+    "number": 62,
+    "name": "Hummingbot",
+    "repo": "hummingbot/hummingbot",
+    "url": "https://github.com/hummingbot/hummingbot",
+    "categories": [
+      "financial-markets",
+      "banking-software"
+    ],
+    "summary": "An open-source framework for automated market making and algorithmic trading across supported venues.",
+    "useCase": "Use it to understand bid-ask spreads, inventory risk and liquidity provision in digital-asset markets.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب متن‌باز بازارسازی خودکار و معامله الگوریتمی در بازارهای پشتیبانی‌شده.",
+    "useCaseFa": "برای مطالعه فاصله خرید و فروش، ریسک موجودی و تأمین نقدشوندگی."
+  },
+  {
+    "id": "project-063",
+    "number": 63,
+    "name": "CCXT",
+    "repo": "ccxt/ccxt",
+    "url": "https://github.com/ccxt/ccxt",
+    "categories": [
+      "financial-markets",
+      "developer-resources"
+    ],
+    "summary": "A unified API library for connecting to cryptocurrency exchanges and retrieving market data or placing orders.",
+    "useCase": "Use it to build a market-data adapter for research across exchanges. Exchange access, jurisdiction and API permissions must be checked separately.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه یکپارچه اتصال به صرافی‌های رمزارزی و دریافت داده بازار.",
+    "useCaseFa": "برای ساخت اتصال داده‌ای به چند صرافی و تحلیل بازار؛ مجوز و دسترسی هر صرافی جداگانه است."
+  },
+  {
+    "id": "project-064",
+    "number": 64,
+    "name": "Freqtrade",
+    "repo": "freqtrade/freqtrade",
+    "url": "https://github.com/freqtrade/freqtrade",
+    "categories": [
+      "financial-markets",
+      "banking-software"
+    ],
+    "summary": "An open-source crypto-trading bot with backtesting, strategy evaluation and dry-run capabilities.",
+    "useCase": "Use it to study systematic strategy testing and risk controls in a simulated environment, not as evidence of future returns.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ربات معامله‌گر متن‌باز با بک‌تست و اجرای آزمایشی راهبردها.",
+    "useCaseFa": "برای تمرین ارزیابی راهبرد و کنترل ریسک در محیط شبیه‌سازی‌شده."
+  },
+  {
+    "id": "project-065",
+    "number": 65,
+    "name": "PyPortfolioOpt",
+    "repo": "PyPortfolio/PyPortfolioOpt",
+    "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+    "categories": [
+      "treasury-alm",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A Python library for portfolio optimisation, including mean-variance and Black-Litterman approaches.",
+    "useCase": "Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه پایتون برای بهینه‌سازی پرتفوی با روش‌هایی مانند مارکویتز و بلک‌لیترمن.",
+    "useCaseFa": "برای تخصیص دارایی و مقایسه بازده مورد انتظار با ریسک و محدودیت‌های پرتفوی."
+  },
+  {
+    "id": "project-066",
+    "number": 66,
+    "name": "Riskfolio-Lib",
+    "repo": "dcajasn/Riskfolio-Lib",
+    "url": "https://github.com/dcajasn/Riskfolio-Lib",
+    "categories": [
+      "treasury-alm",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A portfolio-optimisation library with risk measures such as CVaR and risk-parity methods.",
+    "useCase": "Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار بهینه‌سازی پرتفوی با سنجه‌هایی مانند CVaR و برابری ریسک.",
+    "useCaseFa": "برای مقایسه ترکیب دارایی‌ها تحت محدودیت زیان و سناریوهای تنش."
+  },
+  {
+    "id": "project-067",
+    "number": 67,
+    "name": "skfolio",
+    "repo": "skfolio/skfolio",
+    "url": "https://github.com/skfolio/skfolio",
+    "categories": [
+      "treasury-alm",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A scikit-learn-compatible library for portfolio optimisation and quantitative investment workflows.",
+    "useCase": "Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه سازگار با scikit-learn برای بهینه‌سازی و پژوهش پرتفوی.",
+    "useCaseFa": "برای اجرای آزمایش‌های تکرارپذیر درباره برآوردگرها، محدودیت‌ها و سنجه‌های ریسک."
+  },
+  {
+    "id": "project-068",
+    "number": 68,
+    "name": "QuantStats",
+    "repo": "ranaroussi/quantstats",
+    "url": "https://github.com/ranaroussi/quantstats",
+    "categories": [
+      "treasury-alm",
+      "financial-markets",
+      "risk-management"
+    ],
+    "summary": "A toolkit for analysing portfolio and strategy performance using return and risk statistics.",
+    "useCase": "Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار محاسبه و تحلیل عملکرد راهبردها با شاخص‌های بازده و ریسک.",
+    "useCaseFa": "برای محاسبه افت سرمایه، نوسان و نسبت شارپ در ارزیابی صندوق یا پرتفوی."
+  },
+  {
+    "id": "project-069",
+    "number": 69,
+    "name": "QuantLib",
+    "repo": "lballabio/QuantLib",
+    "url": "https://github.com/lballabio/QuantLib",
+    "categories": [
+      "treasury-alm",
+      "financial-markets",
+      "banking-software"
+    ],
+    "summary": "A quantitative-finance library for pricing, yield curves, fixed income, derivatives and risk calculations.",
+    "useCase": "Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه ریاضیات مالی برای قیمت‌گذاری اوراق، منحنی بازده و مشتقات.",
+    "useCaseFa": "برای تحلیل قیمت اوراق بدهی، مدت‌زمان و حساسیت ابزارهای مالی به نرخ بهره."
+  },
+  {
+    "id": "project-070",
+    "number": 70,
+    "name": "FinanceToolkit",
+    "repo": "JerBouma/FinanceToolkit",
+    "url": "https://github.com/JerBouma/FinanceToolkit",
+    "categories": [
+      "banking-accounting",
+      "corporate-investment-banking",
+      "financial-markets"
+    ],
+    "summary": "A Python toolkit for financial statement analysis, valuation ratios and company-level metrics.",
+    "useCase": "Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار پایتون برای تحلیل صورت‌های مالی، نسبت‌ها و ارزش‌گذاری شرکت.",
+    "useCaseFa": "برای محاسبه نسبت‌های سودآوری، اهرمی و نقدینگی در ارزیابی اولیه مشتری شرکتی."
+  },
+  {
+    "id": "project-071",
+    "number": 71,
+    "name": "yfinance",
+    "repo": "ranaroussi/yfinance",
+    "url": "https://github.com/ranaroussi/yfinance",
+    "categories": [
+      "financial-datasets",
+      "financial-markets",
+      "banking-research"
+    ],
+    "summary": "A Python interface for retrieving publicly available Yahoo Finance market data.",
+    "useCase": "Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ابزار دریافت داده تاریخی بازار از Yahoo Finance.",
+    "useCaseFa": "برای تحلیل آموزشی بازده، نوسان و همبستگی؛ نه جایگزین داده رسمی بورس."
+  },
+  {
+    "id": "project-072",
+    "number": 72,
+    "name": "vectorbt",
+    "repo": "polakowo/vectorbt",
+    "url": "https://github.com/polakowo/vectorbt",
+    "categories": [
+      "treasury-alm",
+      "financial-markets",
+      "banking-data-analytics"
+    ],
+    "summary": "A vectorised quantitative-analysis and backtesting framework for testing many strategy configurations.",
+    "useCase": "Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب تحلیل کمی و بک‌تست برداری برای آزمایش تعداد زیادی راهبرد.",
+    "useCaseFa": "برای مقایسه راهبردهای سرمایه‌گذاری با کنترل سوگیری نگاه به آینده و بقا."
+  },
+  {
+    "id": "project-073",
+    "number": 73,
+    "name": "Beancount",
+    "repo": "beancount/beancount",
+    "url": "https://github.com/beancount/beancount",
+    "categories": [
+      "banking-accounting",
+      "banking-software"
+    ],
+    "summary": "A text-based double-entry bookkeeping system with explicit transaction records.",
+    "useCase": "Use it to practise debit-credit logic, journal entries and ledger reconciliation with transparent, auditable records.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "سامانه حسابداری دوطرفه مبتنی بر ثبت شفاف رویدادهای مالی.",
+    "useCaseFa": "برای تمرین منطق بدهکار و بستانکار، ثبت روزنامه و تطبیق دفترکل."
+  },
+  {
+    "id": "project-074",
+    "number": 74,
+    "name": "Fava",
+    "repo": "beancount/fava",
+    "url": "https://github.com/beancount/fava",
+    "categories": [
+      "banking-accounting",
+      "banking-software"
+    ],
+    "summary": "A web interface for exploring and reporting Beancount accounting data.",
+    "useCase": "Use it to inspect ledger balances, cash flows and spending reports through a browser-based interface.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "رابط وب برای مشاهده و گزارش‌گیری از داده‌های حسابداری Beancount.",
+    "useCaseFa": "برای بررسی مانده حساب، جریان نقد و گزارش‌های دفترکل در محیط مرورگر."
+  },
+  {
+    "id": "project-075",
+    "number": 75,
+    "name": "Actual Budget",
+    "repo": "actualbudget/actual",
+    "url": "https://github.com/actualbudget/actual",
+    "categories": [
+      "commercial-retail-banking",
+      "digital-banking",
+      "banking-software"
+    ],
+    "summary": "An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.",
+    "useCase": "Use it to study personal-finance-management features that banks can integrate into digital customer journeys.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نرم‌افزار مدیریت بودجه شخصی با روش بودجه‌بندی پاکتی.",
+    "useCaseFa": "برای شناخت قابلیت‌های مدیریت مالی شخصی که می‌توانند در بانکداری دیجیتال ارائه شوند."
+  },
+  {
+    "id": "project-076",
+    "number": 76,
+    "name": "Firefly III",
+    "repo": "firefly-iii/firefly-iii",
+    "url": "https://github.com/firefly-iii/firefly-iii",
+    "categories": [
+      "commercial-retail-banking",
+      "digital-banking",
+      "banking-software"
+    ],
+    "summary": "A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.",
+    "useCase": "Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "سامانه خودمیزبان مدیریت مالی شخصی، حساب‌ها، تراکنش‌ها و بودجه.",
+    "useCaseFa": "برای بررسی دسته‌بندی تراکنش و تحلیل جریان نقد خانوار در محصولات بانکی."
+  },
+  {
+    "id": "project-077",
+    "number": 77,
+    "name": "Lago",
+    "repo": "getlago/lago",
+    "url": "https://github.com/getlago/lago",
+    "categories": [
+      "fintech",
+      "banking-accounting",
+      "banking-software"
+    ],
+    "summary": "Open-source billing and metering infrastructure for subscription and usage-based products.",
+    "useCase": "Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت صورتحساب و سنجش مصرف برای مدل‌های درآمدی اشتراکی.",
+    "useCaseFa": "برای طراحی کارمزد و قیمت‌گذاری مبتنی بر میزان استفاده در خدمات مالی دیجیتال."
+  },
+  {
+    "id": "project-078",
+    "number": 78,
+    "name": "QuantConnect LEAN",
+    "repo": "QuantConnect/Lean",
+    "url": "https://github.com/QuantConnect/Lean",
+    "categories": [
+      "financial-markets",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "An open algorithmic-trading engine supporting research, backtesting and live trading workflows.",
+    "useCase": "Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "موتور متن‌باز معاملات الگوریتمی برای پژوهش، بک‌تست و اجرای زنده.",
+    "useCaseFa": "برای شناخت چرخه راهبرد از داده و آزمون تاریخی تا ساخت پرتفوی و اجرا."
+  },
+  {
+    "id": "project-079",
+    "number": 79,
+    "name": "Backtrader",
+    "repo": "mementum/backtrader",
+    "url": "https://github.com/mementum/backtrader",
+    "categories": [
+      "financial-markets",
+      "banking-data-analytics"
+    ],
+    "summary": "A Python framework for strategy development and historical backtesting.",
+    "useCase": "Use it to test investment rules and compare performance metrics before considering any real-money deployment.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب پایتون برای طراحی راهبرد و آزمون آن روی داده‌های تاریخی.",
+    "useCaseFa": "برای مقایسه قواعد سرمایه‌گذاری و سنجش عملکرد پیش از هرگونه اجرای واقعی."
+  },
+  {
+    "id": "project-080",
+    "number": 80,
+    "name": "NautilusTrader",
+    "repo": "nautechsystems/nautilus_trader",
+    "url": "https://github.com/nautechsystems/nautilus_trader",
+    "categories": [
+      "financial-markets",
+      "banking-software"
+    ],
+    "summary": "A high-performance trading engine designed for multi-asset research and deployment workflows.",
+    "useCase": "Use it to study order management, execution simulation and consistent strategy logic across backtesting and live environments.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "موتور معاملات چنددارایی برای پژوهش و اجرای راهبرد با منطق مشترک.",
+    "useCaseFa": "برای مطالعه مدیریت سفارش و شبیه‌سازی اجرا در کنار بک‌تست."
+  },
+  {
+    "id": "project-081",
+    "number": 81,
+    "name": "Jesse",
+    "repo": "jesse-ai/jesse",
+    "url": "https://github.com/jesse-ai/jesse",
+    "categories": [
+      "financial-markets",
+      "banking-software"
+    ],
+    "summary": "A framework for developing, backtesting and optimising algorithmic trading strategies, particularly in crypto markets.",
+    "useCase": "Use it to inspect strategy design, indicators and risk controls in a repeatable research environment.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب طراحی و بهینه‌سازی ربات‌های معاملاتی، به‌ویژه در بازار رمزارز.",
+    "useCaseFa": "برای بررسی طراحی راهبرد، اندیکاتورها و کنترل ریسک در محیط پژوهشی."
+  },
+  {
+    "id": "project-082",
+    "number": 82,
+    "name": "VectorBT (quant research cross-reference)",
+    "repo": "polakowo/vectorbt",
+    "url": "https://github.com/polakowo/vectorbt",
+    "categories": [
+      "financial-markets",
+      "banking-research"
+    ],
+    "summary": "A cross-reference to vectorbt for the quantitative-finance research workflow; the canonical project entry is listed in the treasury and portfolio section.",
+    "useCase": "Use this reference when studying quantitative research methods alongside market microstructure and strategy evaluation.",
+    "status": "cross-reference",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ارجاع دوباره به vectorbt در حوزه پژوهش کمی و بازارهای مالی.",
+    "useCaseFa": "برای دسترسی از بخش پژوهش بازار به مدخل اصلی ابزار و ارزیابی راهبرد."
+  },
+  {
+    "id": "project-083",
+    "number": 83,
+    "name": "CLIMADA",
+    "repo": "CLIMADA-project/climada_python",
+    "url": "https://github.com/CLIMADA-project/climada_python",
+    "categories": [
+      "sustainable-finance",
+      "risk-management",
+      "banking-research"
+    ],
+    "summary": "An open-source framework for modelling climate-related hazards, exposure and impact.",
+    "useCase": "Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب مدل‌سازی مخاطرات اقلیمی، میزان مواجهه و خسارت احتمالی.",
+    "useCaseFa": "برای برآورد اثر سیل و گرما بر ارزش وثیقه و جریان نقد مشتریان بانک."
+  },
+  {
+    "id": "project-084",
+    "number": 84,
+    "name": "CLIMADA Petals",
+    "repo": "CLIMADA-project/climada_petals",
+    "url": "https://github.com/CLIMADA-project/climada_petals",
+    "categories": [
+      "sustainable-finance",
+      "risk-management",
+      "banking-data-analytics"
+    ],
+    "summary": "An extension package adding specialised hazard and impact modules to CLIMADA.",
+    "useCase": "Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "بسته تکمیلی CLIMADA برای افزودن ماژول‌های تخصصی مخاطرات و اثرات اقلیمی.",
+    "useCaseFa": "برای گسترش سناریوهای ریسک فیزیکی در پرتفوی تسهیلات و سرمایه‌گذاری."
+  },
+  {
+    "id": "project-085",
+    "number": 85,
+    "name": "PACTA Analysis",
+    "repo": "RMI-PACTA/PACTA_analysis",
+    "url": "https://github.com/RMI-PACTA/PACTA_analysis",
+    "categories": [
+      "sustainable-finance",
+      "risk-management",
+      "banking-research"
+    ],
+    "summary": "The R-based PACTA analysis code for assessing equity and corporate-bond portfolios against climate transition pathways; this repository is archived.",
+    "useCase": "Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.",
+    "status": "archived",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کد تحلیل PACTA برای سنجش هم‌راستایی پرتفوی اوراق و سهام با مسیر گذار اقلیمی.",
+    "useCaseFa": "برای مطالعه ریسک گذار در پرتفوی؛ مخزن آرشیوشده و داده‌ها تابع مجوز جداگانه‌اند."
+  },
+  {
+    "id": "project-086",
+    "number": 86,
+    "name": "GreenLang (repository link unverified)",
+    "repo": null,
+    "url": "https://github.com/search?q=GreenLang&type=repositories",
+    "categories": [
+      "sustainable-finance",
+      "banking-data-analytics"
+    ],
+    "summary": "The supplied GreenLang GitHub repository address could not be verified as an accessible public repository during review.",
+    "useCase": "Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.",
+    "status": "unverified",
+    "preview": false,
+    "kind": "unverified",
+    "summaryFa": "نشانی مخزن GreenLang ارائه‌شده در فهرست اولیه به‌عنوان مخزن عمومی تأیید نشد.",
+    "useCaseFa": "تا زمان یافتن مخزن رسمی و مجوز روشن، آن را وابستگی متن‌باز معتبر تلقی نکن."
+  },
+  {
+    "id": "project-087",
+    "number": 87,
+    "name": "Hyperledger Fabric (payments cross-reference)",
+    "repo": "hyperledger/fabric",
+    "url": "https://github.com/hyperledger/fabric",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A cross-reference to Hyperledger Fabric for permissioned payment and settlement-network research; the canonical entry is in the digital-assets section.",
+    "useCase": "Use this reference when studying shared settlement records and multi-bank workflow interoperability.",
+    "status": "cross-reference",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ارجاع دوباره به Hyperledger Fabric از منظر پرداخت و تسویه بین‌بانکی.",
+    "useCaseFa": "برای دسترسی از حوزه پرداخت به مدخل اصلی چارچوب دفترکل مجوزدار."
+  },
+  {
+    "id": "project-088",
+    "number": 88,
+    "name": "Apache Kafka",
+    "repo": "apache/kafka",
+    "url": "https://github.com/apache/kafka",
+    "categories": [
+      "banking-software",
+      "banking-data-analytics",
+      "payments-infrastructure"
+    ],
+    "summary": "A distributed event-streaming platform for high-throughput data pipelines and event-driven systems.",
+    "useCase": "Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "زیرساخت جریان رویداد برای انتقال و پردازش داده در مقیاس بالا.",
+    "useCaseFa": "برای تغذیه سامانه کشف تقلب، تطبیق پرداخت و داشبورد عملیاتی با رویدادهای لحظه‌ای."
+  },
+  {
+    "id": "project-089",
+    "number": 89,
+    "name": "Keycloak",
+    "repo": "keycloak/keycloak",
+    "url": "https://github.com/keycloak/keycloak",
+    "categories": [
+      "cyber-resilience",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "An open identity and access-management platform supporting authentication and authorisation workflows.",
+    "useCase": "Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "سامانه مدیریت هویت، ورود و سطح دسترسی کاربران.",
+    "useCaseFa": "برای نمونه‌سازی کنترل دسترسی کارکنان و مشتریان و نقش‌های عملیاتی سامانه بانکی."
+  },
+  {
+    "id": "project-090",
+    "number": 90,
+    "name": "Apache Camel",
+    "repo": "apache/camel",
+    "url": "https://github.com/apache/camel",
+    "categories": [
+      "banking-software",
+      "developer-resources",
+      "core-banking"
+    ],
+    "summary": "An integration framework with components and routing patterns for connecting software systems.",
+    "useCase": "Use it to model data and process integration between core banking, payments, CRM and reporting services.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "چارچوب یکپارچه‌سازی سامانه‌ها و مسیردهی پیام میان نرم‌افزارها.",
+    "useCaseFa": "برای اتصال هسته بانکداری به پرداخت، CRM، حسابداری و گزارش‌گیری."
+  },
+  {
+    "id": "project-091",
+    "number": 91,
+    "name": "Moov Wire",
+    "repo": "moov-io/wire",
+    "url": "https://github.com/moov-io/wire",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software"
+    ],
+    "summary": "A library for legacy US Fedwire message formats and wire-transfer workflows.",
+    "useCase": "Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.",
+    "status": "legacy",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه قالب قدیمی پیام‌های انتقال وجه Fedwire آمریکا.",
+    "useCaseFa": "برای شناخت ساختار پیام‌های قدیمی در مطالعه مهاجرت زیرساخت پرداخت؛ پیش از استفاده سازگاری را بررسی کن."
+  },
+  {
+    "id": "project-092",
+    "number": 92,
+    "name": "Moov Wire20022",
+    "repo": "moov-io/wire20022",
+    "url": "https://github.com/moov-io/wire20022",
+    "categories": [
+      "payments-infrastructure",
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.",
+    "useCase": "Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.",
+    "status": "deprecated",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "کتابخانه منسوخ‌شده پیام XML استاندارد ISO 20022 برای Fedwire.",
+    "useCaseFa": "برای شناخت مسیر مهاجرت؛ توسعه جدید باید به مخزن fedwire20022 هدایت شود."
+  },
+  {
+    "id": "project-093",
+    "number": 93,
+    "name": "Apache Fineract (software-stack cross-reference)",
+    "repo": "apache/fineract",
+    "url": "https://github.com/apache/fineract",
+    "categories": [
+      "banking-software",
+      "developer-resources"
+    ],
+    "summary": "A cross-reference to Apache Fineract for software architecture and implementation discovery; the canonical core-banking entry is in section 15.",
+    "useCase": "Use this reference when mapping core-banking APIs and integration patterns in the wider banking software stack.",
+    "status": "cross-reference",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "ارجاع دوباره به Apache Fineract از منظر معماری نرم‌افزار بانکی.",
+    "useCaseFa": "برای دسترسی از بخش فناوری به مدخل اصلی هسته بانکداری و APIهای آن."
+  },
+  {
+    "id": "project-094",
+    "number": 94,
+    "name": "Awesome AI4Finance",
+    "repo": "AI4Finance-Foundation/Awesome_AI4Finance",
+    "url": "https://github.com/AI4Finance-Foundation/Awesome_AI4Finance",
+    "categories": [
+      "ai-banking",
+      "open-source",
+      "banking-research"
+    ],
+    "summary": "A curated index of AI-for-finance repositories, research and learning resources.",
+    "useCase": "Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.",
+    "status": "listed",
+    "preview": true,
+    "kind": "directory",
+    "summaryFa": "فهرست گزینش‌شده پروژه‌های هوش مصنوعی در مالی و پژوهش سرمایه‌گذاری.",
+    "useCaseFa": "برای کشف ابزارهای مرتبط با NLP مالی، یادگیری تقویتی و بهینه‌سازی پرتفوی."
+  },
+  {
+    "id": "project-095",
+    "number": 95,
+    "name": "Awesome Open Source Trading",
+    "repo": "WallStreetPete/awesome-open-source-trading",
+    "url": "https://github.com/WallStreetPete/awesome-open-source-trading",
+    "categories": [
+      "financial-markets",
+      "open-source",
+      "banking-research"
+    ],
+    "summary": "A curated directory of open-source trading systems, backtesting tools and market-data projects.",
+    "useCase": "Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.",
+    "status": "listed",
+    "preview": true,
+    "kind": "directory",
+    "summaryFa": "مجموعه‌ای از ابزارهای متن‌باز معامله‌گری و بک‌تست.",
+    "useCaseFa": "برای یافتن گزینه‌های جایگزین در زنجیره ابزارهای تحلیل کمی و داده بازار."
+  },
+  {
+    "id": "project-096",
+    "number": 96,
+    "name": "Awesome Trading Agents",
+    "repo": "LLMQuant/awesome-trading-agents",
+    "url": "https://github.com/LLMQuant/awesome-trading-agents",
+    "categories": [
+      "ai-banking",
+      "financial-markets",
+      "open-source"
+    ],
+    "summary": "A collection of LLM-based trading agents, MCP integrations and related research tools.",
+    "useCase": "Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.",
+    "status": "listed",
+    "preview": true,
+    "kind": "directory",
+    "summaryFa": "فهرست عامل‌های معاملاتی مبتنی بر مدل زبانی و ابزارهای مرتبط.",
+    "useCaseFa": "برای مرور معماری عامل‌ها و انتخاب نمونه‌هایی جهت ارزیابی کنترل‌شده."
+  },
+  {
+    "id": "project-097",
+    "number": 97,
+    "name": "Awesome Finance Agents",
+    "repo": "aowang-ai/awesome-finance-agents",
+    "url": "https://github.com/aowang-ai/awesome-finance-agents",
+    "categories": [
+      "ai-banking",
+      "banking-software",
+      "open-source"
+    ],
+    "summary": "A directory of AI agents for financial research, operations, risk, compliance and accounting.",
+    "useCase": "Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.",
+    "status": "listed",
+    "preview": true,
+    "kind": "directory",
+    "summaryFa": "مجموعه عامل‌های هوش مصنوعی برای پژوهش، عملیات، ریسک و انطباق مالی.",
+    "useCaseFa": "برای کشف الگوهای عامل هوشمند در فرایندهای داخلی مؤسسات مالی."
+  },
+  {
+    "id": "project-098",
+    "number": 98,
+    "name": "Awesome LLM Finance",
+    "repo": "simonpierreboucher02/awesome-llm-finance",
+    "url": "https://github.com/simonpierreboucher02/awesome-llm-finance",
+    "categories": [
+      "ai-banking",
+      "banking-research",
+      "open-source"
+    ],
+    "summary": "A curated collection of research, models and tools applying large language models to financial services.",
+    "useCase": "Use it as a literature and tooling discovery index for finance-specific language-model research.",
+    "status": "listed",
+    "preview": true,
+    "kind": "directory",
+    "summaryFa": "فهرست پژوهش‌ها، مدل‌ها و ابزارهای مدل زبانی بزرگ در صنعت مالی.",
+    "useCaseFa": "برای پیدا کردن منابع پژوهشی و ابزارهای تخصصی LLM در خدمات مالی."
+  },
+  {
+    "id": "project-099",
+    "number": 99,
+    "name": "Open Banking GitHub Topic",
+    "repo": null,
+    "url": "https://github.com/topics/open-banking",
+    "categories": [
+      "open-banking",
+      "developer-resources",
+      "open-source"
+    ],
+    "summary": "A live GitHub topic directory rather than a single software project.",
+    "useCase": "Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.",
+    "status": "directory",
+    "preview": false,
+    "kind": "directory",
+    "summaryFa": "صفحه موضوعی GitHub برای کشف مخزن‌های مرتبط با بانکداری باز.",
+    "useCaseFa": "برای یافتن APIها، پیاده‌سازی استانداردها و ابزارهای مدیریت رضایت مشتری."
+  },
+  {
+    "id": "project-100",
+    "number": 100,
+    "name": "FinTech GitHub Topic",
+    "repo": null,
+    "url": "https://github.com/topics/fintech",
+    "categories": [
+      "fintech",
+      "open-source",
+      "developer-resources"
+    ],
+    "summary": "A live GitHub topic directory covering a broad range of fintech repositories.",
+    "useCase": "Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.",
+    "status": "directory",
+    "preview": false,
+    "kind": "directory",
+    "summaryFa": "صفحه موضوعی GitHub برای کشف مخزن‌های حوزه فین‌تک.",
+    "useCaseFa": "برای پیدا کردن پروژه‌های پرداخت، وام‌دهی، بانکداری دیجیتال و زیرساخت مالی."
+  }
+]

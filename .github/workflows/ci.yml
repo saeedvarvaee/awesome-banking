@@ -49,8 +49,16 @@ jobs:
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
+      - name: Validate 100-project catalog and README category synchronization
+        run: npm run check:projects
+
+      - name: Verify upstream GitHub repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run verify:projects
+
       - name: Validate maintenance scripts
-        run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs
+        run: node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs
 
       - name: Validate routes, metadata, and internal links
         run: npm run test:site
