@@ -16,6 +16,27 @@ The scheduled monitor checks the canonical URLs in `src/data/knowledge.ts`. It f
 
 A 403 is not evidence that a source is deleted. Institutional sites may block automated clients while remaining available to ordinary visitors.
 
+### Latest health check
+
+The post-merge monitor run on 4 December 2026 at 20:21 UTC checked 229 curated resource URLs:
+
+- 206 responded successfully with HTTP 2xx or 3xx.
+- 0 were confirmed broken (404 or 410).
+- 0 returned transient 5xx errors.
+- 23 were inconclusive, mostly HTTP 403 or 401 responses, plus two request failures. These are not confirmed broken links.
+
+The same run verified all 132 unique GitHub repositories in the current catalogue: 132 verified, 0 unavailable, 5 explicitly archived, 120 with a push in the previous 12 months and 7 with no push in the previous 12 months. The seven repositories without a push in 12 months are flagged for editorial review, not automatically marked abandoned:
+
+- `AI4Finance-Foundation/FinNLP` — 886 days
+- `adorsys/ledgers` — 490 days
+- `compound-finance/compound-protocol` — 907 days
+- `mementum/backtrader` — 837 days
+- `mit-dci/opencbdc-tx` — 624 days
+- `mojaloop/mojaloop` — 632 days
+- `opentaps/open-climate-investing` — 1,505 days
+
+The machine-readable reports are available in the [maintenance health workflow artifact](https://github.com/saeedvarvaee/awesome-banking/actions/runs/47417683005).
+
 ### Historical checked snapshot
 
 The recorded post-merge check on 4 December 2026 at 09:14 UTC checked 71 curated URLs. This is a historical snapshot, not a live status report:
@@ -56,7 +77,11 @@ The report uses conservative signals:
 
 An archived upstream repository must have the catalogue lifecycle status `archived`. CI fails if the two disagree. A repository with recent commits is not automatically considered secure, production-ready or maintained by a responsive team. Workflow-failure attention signals are scoped to completed runs on the default branch; failed pull-request experiments are not treated as production repository failures.
 
-The historical 4 December 2026 post-merge check verified 93 unique upstream repositories from the then-current catalogue. It does not describe the current 132-repository registry. Four were archived and correctly labelled. Six had no push activity for more than 12 months and were flagged for editorial review: `AI4Finance-Foundation/FinNLP`, `adorsys/ledgers`, `compound-finance/compound-protocol`, `mementum/backtrader`, `mit-dci/opencbdc-tx` and `mojaloop/mojaloop`. None was automatically labelled abandoned.
+The historical 4 December 2026 post-merge check verified 93 unique upstream repositories from the then-current catalogue. It does not describe the current 132-repository registry. At that time, four were archived and correctly labelled. Six had no push activity for more than 12 months and were flagged for editorial review: `AI4Finance-Foundation/FinNLP`, `adorsys/ledgers`, `compound-finance/compound-protocol`, `mementum/backtrader`, `mit-dci/opencbdc-tx` and `mojaloop/mojaloop`. None was automatically labelled abandoned.
+
+## Coverage boundary
+
+The scheduled HTTP monitor probes the 229 canonical URLs in the curated resource registry. It does not probe every external link embedded in the 35 domain Markdown documents. Those documents contain more than 3,600 external Markdown link references, including repeated sources. The repository-wide `check:domains` test verifies local Markdown paths, the 35-domain order and the seven README indexes, but it does not claim that every external publisher URL is reachable. A separate, rate-limited external-link audit is still needed before the project can claim full remote-link coverage.
 
 ## Schedule and report retention
 
