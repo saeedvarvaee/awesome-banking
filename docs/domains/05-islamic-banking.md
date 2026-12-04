@@ -1,4 +1,4 @@
-[← Previous: Corporate and Investment Banking](04-corporate-investment-banking.md) · [Next: Banking Accounting and Financial Analysis →](06-banking-accounting.md)
+[← Previous: Corporate and Investment Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md) · [Next: Banking Accounting and Financial Analysis →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md)
 
 ## 05. Islamic Banking and Finance
 
@@ -314,4 +314,4 @@ This section is an educational and research directory. It does not issue fatwas 
 
 ---
 
-[← Previous: Corporate and Investment Banking](04-corporate-investment-banking.md) · [Next: Banking Accounting and Financial Analysis →](06-banking-accounting.md)
+[← Previous: Corporate and Investment Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md) · [Next: Banking Accounting and Financial Analysis →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md)
