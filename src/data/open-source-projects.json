@@ -779,7 +779,8 @@
     "url": "https://github.com/frappe/erpnext",
     "categories": [
       "banking-accounting",
-      "banking-software"
+      "banking-software",
+      "trade-finance"
     ],
     "summary": "An open ERP platform with accounting, receivables, payables, assets and business-finance workflows.",
     "useCase": "Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.",
@@ -2139,24 +2140,5 @@
     "kind": "repository",
     "summaryFa": "پلتفرم متن‌باز مدیریت موجودی و زنجیره تأمین برای خرید، انبار و توزیع.",
     "useCaseFa": "برای بررسی ردیابی موجودی، خرید و عملیات انبار در کنترل‌های وثیقه و تأمین مالی زنجیره تأمین."
-  },
-  {
-    "id": "project-115",
-    "number": 115,
-    "name": "Open Logistics Foundation",
-    "repo": "openlogisticsfoundation",
-    "url": "https://github.com/openlogisticsfoundation",
-    "categories": [
-      "trade-finance",
-      "corporate-investment-banking",
-      "banking-software"
-    ],
-    "summary": "Open-source logistics projects and interoperability work for transport and supply-chain data.",
-    "useCase": "Discover reusable logistics components and data standards; inspect each repository's separate status and licence.",
-    "status": "listed",
-    "preview": true,
-    "kind": "repository",
-    "summaryFa": "بنیاد پروژه‌های متن‌باز لجستیک و تعامل‌پذیری داده‌های حمل‌ونقل و زنجیره تأمین.",
-    "useCaseFa": "وضعیت نگهداری و مجوز هر مخزن را جداگانه بررسی کنید."
   }
 ]
