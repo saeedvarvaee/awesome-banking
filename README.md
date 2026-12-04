@@ -1284,7 +1284,7 @@ Resources on central banks, monetary policy, monetary systems, inflation, and fi
 
 **Practical banking use:** Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.
 
-**Editorial status:** Legacy reference; verify before adoption
+**Editorial status:** Archived
 
 </details>
 
@@ -2507,7 +2507,7 @@ FinTech is a broad ecosystem of technology-enabled financial services.
 
 **Practical banking use:** Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.
 
-**Editorial status:** Legacy reference; verify before adoption
+**Editorial status:** Archived
 
 </details>
 
