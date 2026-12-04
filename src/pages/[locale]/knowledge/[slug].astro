@@ -215,6 +215,42 @@ const accessLabels = {
             <div class="domain-card-grid">{guide.riskGovernance.map((item) => <article><h4>{item.pillar}</h4><p>{item.practice}</p><small><strong>Evidence to inspect</strong> · {item.evidence}</small></article>)}</div>
           </section>
         ) : null}
+        {guide.treasuryDomains?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">01 / TREASURY OPERATING MODEL</p>
+            <h3>Desks, mandates and management outputs</h3>
+            <p class="domain-intro">Treasury is not one dealing desk. Its operating model combines balance-sheet governance, cash and liquidity management, funding, markets, collateral, operations and internal pricing. The precise split varies by institution, but decision rights and independent controls must remain explicit.</p>
+            <div class="domain-card-grid">{guide.treasuryDomains.map((item) => <article><h4>{item.desk}</h4><p><strong>Mandate</strong> · {item.mandate}</p><p><strong>Core activities</strong> · {item.activities}</p><small><strong>Management outputs</strong> · {item.outputs}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.almFramework?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">02 / ASSET-LIABILITY MANAGEMENT</p>
+            <h3>How the bank steers its structural balance sheet</h3>
+            <div class="domain-card-grid">{guide.almFramework.map((item) => <article><h4>{item.dimension}</h4><p><strong>Core question</strong> · {item.question}</p><p><strong>Analytical methods</strong> · {item.methods}</p><small><strong>Governance and controls</strong> · {item.controls}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.liquidityMetrics?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">03 / LIQUIDITY MEASUREMENT</p>
+            <h3>Metrics, management uses and interpretation limits</h3>
+            <div class="domain-card-grid">{guide.liquidityMetrics.map((item) => <article><h4>{item.metric}</h4><p><strong>Definition</strong> · {item.definition}</p><p><strong>Management use</strong> · {item.use}</p><small><strong>Interpretation caution</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.treasuryInstruments?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">04 / TREASURY PRODUCTS AND MARKETS</p>
+            <h3>Instrument mechanics, purpose and risk</h3>
+            <div class="domain-card-grid">{guide.treasuryInstruments.map((item) => <article><h4>{item.instrument}</h4><p><strong>How it works</strong> · {item.mechanics}</p><p><strong>Why treasury uses it</strong> · {item.purpose}</p><small><strong>Key risks</strong> · {item.risks}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.treasurySystems?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">05 / SYSTEMS AND TECHNOLOGY</p>
+            <h3>From dealing and cash positioning to governed reporting</h3>
+            <div class="domain-card-grid">{guide.treasurySystems.map((item) => <article><h4>{item.layer}</h4><p><strong>Examples</strong> · {item.examples}</p><p><strong>Purpose</strong> · {item.purpose}</p><small><strong>Selection and control questions</strong> · {item.control}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.riskMethods?.length ? (
           <section class="domain-library">
             <p class="section-kicker">03 / MEASUREMENT AND ANALYTICAL METHODS</p>
