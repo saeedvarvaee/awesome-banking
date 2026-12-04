@@ -18,7 +18,7 @@
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **105 project entries** &nbsp;·&nbsp; **96 unique repositories**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [FinTech Ecosystem](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [AML, KYC & Financial Crime](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Treasury, ALM & Liquidity](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/) · [Financial Markets & Capital Markets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/) · [FinTech Ecosystem](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [AML, KYC & Financial Crime](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/) · [Trade Finance & International Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
@@ -5200,6 +5200,8 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHA
 ---
 
 ## 21. Trade Finance and International Banking
+
+> **Complete field guide:** [Trade Finance and International Banking](docs/TRADE_FINANCE_INTERNATIONAL_BANKING.md) · [Website category](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
 
 ### Core Topics
 
