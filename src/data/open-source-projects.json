@@ -14,7 +14,9 @@
     "useCase": "Use it to model an investment committee workflow and compare how specialist agents justify a portfolio decision.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوبی چندعاملی برای تحلیل بازار با نقش‌های تخصصی بنیادی، تکنیکال و مدیریت ریسک.",
+    "useCaseFa": "برای شبیه‌سازی جلسه کمیته سرمایه‌گذاری و مقایسه استدلال تحلیلگران."
   },
   {
     "id": "project-002",
@@ -31,7 +33,9 @@
     "useCase": "Use it to study analyst roles, investment theses and portfolio-level decision support. It is not a licensed hedge fund or a validated trading system.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "نمونه آموزشی صندوق سرمایه‌گذاری با عامل‌های هوشمند و راهبردهای تحلیلی متفاوت.",
+    "useCaseFa": "برای شناخت تقسیم کار تحلیلگر، مدیر پرتفوی و فرایند تصمیم‌گیری سرمایه‌گذاری."
   },
   {
     "id": "project-003",
@@ -47,7 +51,9 @@
     "useCase": "Use it to prototype an analyst interface that turns a research question into a testable trading hypothesis.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "عامل معاملاتی مبتنی بر زبان طبیعی برای تبدیل ایده‌های سرمایه‌گذاری به راهبرد قابل آزمایش.",
+    "useCaseFa": "برای ساخت نمونه اولیه رابط کاربری تحلیلگر و تبدیل پرسش به فرضیه معاملاتی."
   },
   {
     "id": "project-004",
@@ -64,7 +70,9 @@
     "useCase": "Use it to assemble a first-pass company research brief before a corporate credit or investment review.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "عامل خودکار پژوهش مالی برای بررسی عمیق شرکت‌ها و پاسخ به پرسش‌های چندمرحله‌ای.",
+    "useCaseFa": "برای تهیه گزارش اولیه شرکت پیش از بررسی اعتباری یا سرمایه‌گذاری."
   },
   {
     "id": "project-005",
@@ -81,7 +89,9 @@
     "useCase": "Use it to prototype an analyst assistant that drafts a company profile, valuation inputs and investment memo for human review.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پلتفرم عامل‌های هوش مصنوعی برای پژوهش سهام، ارزش‌گذاری و تحلیل مالی.",
+    "useCaseFa": "برای ساخت دستیار تحلیلگر جهت تهیه نمایه شرکت و پیش‌نویس گزارش سرمایه‌گذاری."
   },
   {
     "id": "project-006",
@@ -98,7 +108,9 @@
     "useCase": "Use it as a learning environment for market monitoring and macro-financial research. Check AGPL and edition boundaries before redistribution.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ترمینال مالی دسکتاپ با داده بازار، تحلیل اقتصاد کلان و ابزارهای پژوهشی.",
+    "useCaseFa": "برای تمرین پایش بازار و تحلیل اقتصاد کلان، با توجه به تفاوت نسخه‌های محصول."
   },
   {
     "id": "project-007",
@@ -116,7 +128,9 @@
     "useCase": "Build a research workspace that compares macro indicators, asset prices and company data for treasury or investment analysis.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت متن‌باز گردآوری و تحلیل داده‌های بازار، اقتصاد و منابع مالی جایگزین.",
+    "useCaseFa": "برای ساخت میز پژوهش و مقایسه شاخص‌های کلان، قیمت دارایی‌ها و اطلاعات شرکت‌ها."
   },
   {
     "id": "project-008",
@@ -133,7 +147,9 @@
     "useCase": "Use it to test sentiment extraction from earnings releases, central-bank statements and financial news.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پژوهش و ابزارهای مدل زبانی تخصصی مالی برای تحلیل متن و احساسات بازار.",
+    "useCaseFa": "برای استخراج احساسات از گزارش‌های مالی، اخبار و بیانیه‌های بانک مرکزی."
   },
   {
     "id": "project-009",
@@ -150,7 +166,9 @@
     "useCase": "Use it to compare reinforcement-learning policies in controlled historical-market experiments, with careful out-of-sample testing.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب یادگیری تقویتی برای آزمایش راهبردهای معاملاتی و تخصیص پرتفوی.",
+    "useCaseFa": "برای مقایسه سیاست‌های سرمایه‌گذاری در محیط تاریخی کنترل‌شده و آزمون خارج از نمونه."
   },
   {
     "id": "project-010",
@@ -167,7 +185,9 @@
     "useCase": "Use it to study a deployment-consistent research pipeline from portfolio weights to paper-trading execution.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت ماژولار هوش مصنوعی برای اتصال داده، طراحی راهبرد، بک‌تست و اجرای معامله.",
+    "useCaseFa": "برای بررسی چرخه کامل پژوهش کمی از ساخت پرتفوی تا اجرای آزمایشی."
   },
   {
     "id": "project-011",
@@ -184,7 +204,9 @@
     "useCase": "Use it to test how market regimes and environment design affect the robustness of trading agents.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "مجموعه محیط‌ها و داده‌های پویا برای آموزش و ارزیابی عامل‌های یادگیری تقویتی مالی.",
+    "useCaseFa": "برای سنجش اثر رژیم‌های مختلف بازار بر پایداری مدل‌های معاملاتی."
   },
   {
     "id": "project-012",
@@ -201,7 +223,9 @@
     "useCase": "Use it to build reproducible datasets for news analytics, investor sentiment and financial text research.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزارها و داده‌های پردازش متن مالی در مقیاس گسترده.",
+    "useCaseFa": "برای ساخت مجموعه‌داده پژوهشی از اخبار، متون مالی و احساسات سرمایه‌گذاران."
   },
   {
     "id": "project-013",
@@ -217,7 +241,9 @@
     "useCase": "Use it to classify earnings-call statements and financial headlines as positive, negative or neutral, then validate against human labels.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "مدل زبانی BERT تنظیم‌شده برای طبقه‌بندی احساسات متن‌های مالی.",
+    "useCaseFa": "برای دسته‌بندی اخبار و گزارش‌های مالی و سنجش دقت برچسب‌ها."
   },
   {
     "id": "project-014",
@@ -233,7 +259,9 @@
     "useCase": "Use it to understand and benchmark RL algorithms before applying them to portfolio allocation or execution research.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه الگوریتم‌های یادگیری تقویتی عمیق برای مسائل تصمیم‌گیری.",
+    "useCaseFa": "برای شناخت و مقایسه الگوریتم‌های قابل استفاده در تخصیص پرتفوی."
   },
   {
     "id": "project-015",
@@ -250,7 +278,9 @@
     "useCase": "Use it to compare agent behaviour under different market scenarios and evaluate whether apparent backtest gains survive realistic constraints.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "محیط پژوهشی برای طراحی و ارزیابی عامل‌های معاملاتی مبتنی بر مدل‌های زبانی.",
+    "useCaseFa": "برای مقایسه رفتار عامل‌ها در سناریوهای بازار و بررسی اعتبار نتایج بک‌تست."
   },
   {
     "id": "project-016",
@@ -267,7 +297,9 @@
     "useCase": "Use it to prototype name screening and entity-resolution workflows for KYC and AML research. It does not replace licensed screening or legal review.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "داده و ابزار غربالگری اشخاص و نهادهای تحریم‌شده یا پرریسک.",
+    "useCaseFa": "برای نمونه‌سازی غربالگری نام مشتری و طرف معامله در فرایندهای KYC و AML."
   },
   {
     "id": "project-017",
@@ -284,7 +316,9 @@
     "useCase": "Use it to redact customer identifiers from sample statements and support safer testing of AI assistants with synthetic or approved data.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب شناسایی و ناشناس‌سازی اطلاعات شخصی و حساس در متن و داده.",
+    "useCaseFa": "برای حذف شناسه مشتری از اسناد نمونه پیش از آزمایش دستیار هوشمند."
   },
   {
     "id": "project-018",
@@ -301,7 +335,9 @@
     "useCase": "Use it to flag unusual transaction patterns or abnormal account behaviour for investigation, not as an autonomous fraud verdict.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه تشخیص داده‌های پرت و ناهنجاری در مجموعه‌داده‌ها.",
+    "useCaseFa": "برای علامت‌گذاری الگوهای غیرعادی تراکنش و رفتار حساب جهت بررسی انسانی."
   },
   {
     "id": "project-019",
@@ -318,7 +354,9 @@
     "useCase": "Use it to build a baseline probability-of-default model from a properly governed, de-identified credit dataset.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه قدرتمند یادگیری ماشین برای طبقه‌بندی و پیش‌بینی داده‌های ساختاریافته.",
+    "useCaseFa": "برای ساخت مدل پایه احتمال نکول با داده اعتباری ناشناس و کنترل‌شده."
   },
   {
     "id": "project-020",
@@ -335,7 +373,9 @@
     "useCase": "Use it to compare credit-risk and fraud models against simpler baselines while monitoring bias and model drift.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب یادگیری ماشین مبتنی بر گرادیان بوستینگ برای داده‌های حجیم.",
+    "useCaseFa": "برای مقایسه مدل‌های ریسک اعتباری و تقلب و پایش تغییر عملکرد آن‌ها."
   },
   {
     "id": "project-021",
@@ -351,7 +391,9 @@
     "useCase": "Use it to explain which variables drive a credit-risk model score and support model-risk review. Explanations do not establish causal relationships.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار توضیح‌پذیری برای مشخص‌کردن سهم متغیرها در پیش‌بینی مدل.",
+    "useCaseFa": "برای توضیح عوامل مؤثر بر امتیاز اعتباری و پشتیبانی از اعتبارسنجی مدل."
   },
   {
     "id": "project-022",
@@ -368,7 +410,9 @@
     "useCase": "Use it to study incremental fraud detection and concept drift as customer transaction patterns evolve.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه یادگیری ماشین برخط برای داده‌هایی که پیوسته وارد سیستم می‌شوند.",
+    "useCaseFa": "برای مطالعه کشف تقلب در جریان تراکنش و تغییر الگوی رفتاری مشتری."
   },
   {
     "id": "project-023",
@@ -385,7 +429,9 @@
     "useCase": "Use it to audit historical loan-performance labels before training a default prediction model.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار شناسایی برچسب‌های اشتباه و مشکلات کیفیت داده در مدل‌های یادگیری ماشین.",
+    "useCaseFa": "برای ممیزی برچسب نکول در سوابق تسهیلات پیش از آموزش مدل."
   },
   {
     "id": "project-024",
@@ -402,7 +448,9 @@
     "useCase": "Use it to record model versions, training data references and validation results for a bank credit-scoring prototype.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت ثبت آزمایش‌ها، بسته‌بندی و مدیریت چرخه عمر مدل‌های یادگیری ماشین.",
+    "useCaseFa": "برای ثبت نسخه مدل اعتبارسنجی، داده آموزشی و نتایج ارزیابی."
   },
   {
     "id": "project-025",
@@ -419,7 +467,9 @@
     "useCase": "Use it to trace a banking assistant's prompts, tool calls, latency and evaluation scores during controlled testing.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار پایش و ارزیابی برنامه‌های مبتنی بر مدل زبانی و عامل‌های هوشمند.",
+    "useCaseFa": "برای ردیابی پاسخ‌ها، فراخوانی ابزارها و خطاهای دستیار بانکی در محیط آزمایشی."
   },
   {
     "id": "project-026",
@@ -436,7 +486,9 @@
     "useCase": "Use it to model smart routing, processor failover and payment-success analytics in a sandbox. Review component licensing before commercial use.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "سامانه هماهنگ‌سازی پرداخت برای اتصال پردازشگرها و مسیریابی هوشمند تراکنش.",
+    "useCaseFa": "برای آزمایش مسیریابی پرداخت، جایگزینی پردازشگر و تحلیل نرخ موفقیت."
   },
   {
     "id": "project-027",
@@ -452,7 +504,9 @@
     "useCase": "Use it to study batch payments, payroll files, direct debit and payment-file validation. ACH is a US rail, not an Iranian payment format.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه پردازش فایل‌های ACH برای انتقال‌های بانکی دسته‌ای در آمریکا.",
+    "useCaseFa": "برای شناخت پرداخت حقوق و برداشت مستقیم؛ این استاندارد مختص شبکه پرداخت آمریکاست."
   },
   {
     "id": "project-028",
@@ -469,7 +523,9 @@
     "useCase": "Use it to inspect card purchase, reversal and authorisation message structures in a simulated card-switch workflow.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه کدگذاری و خواندن پیام‌های تراکنش مالی با استاندارد ISO 8583.",
+    "useCaseFa": "برای بررسی پیام خرید کارتی، درخواست مجوز، برگشت و پاسخ شبکه پرداخت."
   },
   {
     "id": "project-029",
@@ -486,7 +542,9 @@
     "useCase": "Use it to examine structured interbank payment messages and map data fields in a payment integration prototype.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار پردازش پیام‌های ISO 20022 در بستر شبکه Fedwire آمریکا.",
+    "useCaseFa": "برای شناخت ساختار داده پیام‌های پرداخت بین‌بانکی و نگاشت فیلدهای استاندارد."
   },
   {
     "id": "project-030",
@@ -502,7 +560,9 @@
     "useCase": "Use it to study the operational workflow for submitting, receiving and monitoring batch payment files.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "درگاه خودکار عملیات ACH با معماری توزیع‌شده و تحمل خطا.",
+    "useCaseFa": "برای مطالعه ارسال، دریافت و پایش فایل‌های پرداخت دسته‌ای."
   },
   {
     "id": "project-031",
@@ -519,7 +579,9 @@
     "useCase": "Use it to prototype screening of counterparties before a payment is released, with human review of potential matches.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "سرویس جست‌وجو در فهرست‌های نظارتی و تحریمی برای کنترل AML و KYC.",
+    "useCaseFa": "برای غربالگری طرف‌های تراکنش پیش از آزادسازی پرداخت و بررسی انسانی موارد مشابه."
   },
   {
     "id": "project-032",
@@ -535,7 +597,9 @@
     "useCase": "Use it to understand electronic check presentment and the data exchanged during cheque clearing.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار پردازش فایل‌های تصویری چک در چارچوب استاندارد Check 21 آمریکا.",
+    "useCaseFa": "برای شناخت وصول الکترونیکی چک و تبادل داده در فرایند پایاپای."
   },
   {
     "id": "project-033",
@@ -552,7 +616,9 @@
     "useCase": "Use it to simulate payment lifecycle events and test a fintech application's webhook handling without relying on live customer transactions.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار خط فرمان برای توسعه و آزمایش اتصال نرم‌افزار به Stripe.",
+    "useCaseFa": "برای شبیه‌سازی رویداد پرداخت و آزمون وب‌هوک بدون تراکنش واقعی مشتری."
   },
   {
     "id": "project-034",
@@ -569,7 +635,9 @@
     "useCase": "Use it to prototype a personal-finance app that accesses sandbox account data through explicit consent and scoped permissions.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پلتفرم API بانکداری باز برای دسترسی مجاز به حساب، تراکنش و پرداخت.",
+    "useCaseFa": "برای نمونه‌سازی اپلیکیشن مدیریت مالی شخصی با رضایت و سطح دسترسی مشخص مشتری."
   },
   {
     "id": "project-035",
@@ -586,7 +654,9 @@
     "useCase": "Use it to study the roles of an ASPSP, account-information provider and payment-initiation provider in an API ecosystem.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "درگاه اتصال APIهای بانکداری باز با الگوهای مبتنی بر PSD2.",
+    "useCaseFa": "برای بررسی نقش بانک، ارائه‌دهنده اطلاعات حساب و آغازگر پرداخت در اکوسیستم API."
   },
   {
     "id": "project-036",
@@ -603,7 +673,9 @@
     "useCase": "Use it to examine account lifecycle, balances and ledger interactions behind an account-information API.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "نمونه زیرساخت حساب سپرده و خدمات پایه بانکی در سناریوهای بانکداری باز.",
+    "useCaseFa": "برای مطالعه چرخه عمر حساب، مانده و ارتباط دفترکل با API اطلاعات حساب."
   },
   {
     "id": "project-037",
@@ -620,7 +692,9 @@
     "useCase": "Use it to map a KYB onboarding journey for a small-business banking customer, including evidence collection and review stages.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پلتفرم گردش‌کار پذیرش مشتری، احراز هویت و ارزیابی ریسک کسب‌وکار.",
+    "useCaseFa": "برای طراحی فرایند KYB مشتری شرکتی از دریافت مدارک تا بررسی نهایی."
   },
   {
     "id": "project-038",
@@ -637,7 +711,9 @@
     "useCase": "Use it to study how banks, wallets and payment providers can exchange value across a multi-provider instant-payment network.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت متن‌باز پرداخت آنی و تعامل‌پذیر میان ارائه‌دهندگان خدمات مالی.",
+    "useCaseFa": "برای بررسی انتقال وجه میان بانک‌ها و کیف پول‌ها در شبکه چندارائه‌دهنده."
   },
   {
     "id": "project-039",
@@ -654,7 +730,9 @@
     "useCase": "Use it to build a sandbox bank that opens accounts, originates loans, posts repayments and exposes operational APIs.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "هسته بانکداری متن‌باز برای مدیریت مشتری، حساب، سپرده و تسهیلات.",
+    "useCaseFa": "برای ساخت بانک آزمایشی با افتتاح حساب، اعطای وام، ثبت اقساط و API عملیاتی."
   },
   {
     "id": "project-040",
@@ -671,7 +749,9 @@
     "useCase": "Use it to explore the relationship between core banking, branch operations, staff workflows and customer-facing channels.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "مجموعه فناوری خدمات مالی دیجیتال مبتنی بر هسته Fineract.",
+    "useCaseFa": "برای بررسی ارتباط هسته بانکداری با عملیات شعب، کارکنان و کانال‌های مشتری."
   },
   {
     "id": "project-041",
@@ -687,7 +767,9 @@
     "useCase": "Use it to inspect how operational staff can manage customers and core workflows through a user interface.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "رابط مدیریتی تحت وب برای عملیات پشتیبان هسته بانکداری Apache Fineract.",
+    "useCaseFa": "برای مشاهده نحوه مدیریت مشتری و گردش‌کارهای بانکی توسط کارکنان."
   },
   {
     "id": "project-042",
@@ -703,7 +785,9 @@
     "useCase": "Use it to analyse SME financial statements and understand how accounting records connect to cash flow and working capital.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "سامانه برنامه‌ریزی منابع سازمانی با حسابداری، دریافت، پرداخت و دارایی ثابت.",
+    "useCaseFa": "برای تحلیل صورت‌های مالی بنگاه و ارتباط ثبت‌های حسابداری با جریان نقد."
   },
   {
     "id": "project-043",
@@ -719,7 +803,9 @@
     "useCase": "Use it to understand the financial operations and transaction records of a corporate banking client.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "نرم‌افزار ERP یکپارچه با ماژول‌های حسابداری، صورتحساب و عملیات کسب‌وکار.",
+    "useCaseFa": "برای شناخت سوابق مالی مشتریان شرکتی و گردش عملیات مالی آن‌ها."
   },
   {
     "id": "project-044",
@@ -736,7 +822,9 @@
     "useCase": "Use it to prototype a financial ledger for digital accounts and inspect posting, balance and transaction semantics.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت دفترکل چندارزی و چنددارایی بر پایه مفاهیم حسابداری دوطرفه.",
+    "useCaseFa": "برای نمونه‌سازی دفترکل حساب‌های دیجیتال و بررسی ثبت و مانده تراکنش."
   },
   {
     "id": "project-045",
@@ -753,7 +841,9 @@
     "useCase": "Use it to study idempotency, atomic transfers and ledger invariants that prevent inconsistent account balances.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پایگاه داده تخصصی ثبت تراکنش مالی با تمرکز بر صحت و سازگاری.",
+    "useCaseFa": "برای مطالعه انتقال اتمی، جلوگیری از ثبت تکراری و حفظ توازن حساب‌ها."
   },
   {
     "id": "project-046",
@@ -769,7 +859,9 @@
     "useCase": "Use it as a readable reference for domain modelling in a multi-product digital-bank prototype; assess maintenance before adopting it.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "نمونه هسته بانکداری مبتنی بر Laravel برای حساب، پرداخت و وام‌دهی.",
+    "useCaseFa": "برای بررسی مدل‌سازی دامنه در بانک دیجیتال چندمحصولی، پس از ارزیابی نگهداری."
   },
   {
     "id": "project-047",
@@ -786,7 +878,9 @@
     "useCase": "Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.",
     "status": "research",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پروژه پژوهشی MIT برای بررسی معماری پردازش تراکنش پول دیجیتال بانک مرکزی.",
+    "useCaseFa": "برای مقایسه مدل‌های پردازش CBDC، ظرفیت تراکنش و ملاحظات حریم خصوصی."
   },
   {
     "id": "project-048",
@@ -803,7 +897,9 @@
     "useCase": "Use it to create a controlled network for testing tokenised deposits, settlement assets and smart-contract workflows.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی سازمانی اتریوم برای شبکه‌های عمومی و مجوزدار.",
+    "useCaseFa": "برای ساخت شبکه آزمایشی تسویه سپرده توکن‌شده و اجرای قرارداد هوشمند."
   },
   {
     "id": "project-049",
@@ -820,7 +916,9 @@
     "useCase": "Use it to model shared records among banks for guarantees, document exchange or multi-party settlement.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب دفترکل توزیع‌شده مجوزدار برای شبکه‌های سازمانی.",
+    "useCaseFa": "برای مدل‌سازی ثبت مشترک ضمانت‌نامه، اسناد مالی و تسویه میان چند بانک."
   },
   {
     "id": "project-050",
@@ -836,7 +934,9 @@
     "useCase": "Use it to understand node operation, transaction validation and smart-contract execution in an Ethereum-compatible test network.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی پروتکل اتریوم با زبان Go و ابزار اجرای گره شبکه.",
+    "useCaseFa": "برای شناخت راه‌اندازی گره، اعتبارسنجی تراکنش و اجرای قرارداد هوشمند."
   },
   {
     "id": "project-051",
@@ -852,7 +952,9 @@
     "useCase": "Use it to inspect how token transfers, access controls and settlement conditions are expressed in programmable financial instruments.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زبان برنامه‌نویسی قرارداد هوشمند در شبکه اتریوم.",
+    "useCaseFa": "برای مطالعه برنامه‌ریزی انتقال توکن، کنترل دسترسی و شروط تسویه مالی."
   },
   {
     "id": "project-052",
@@ -868,7 +970,9 @@
     "useCase": "Use it to compare a decentralised cryptoasset network with bank deposits and central-bank money.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی مرجع پروتکل بیت‌کوین و نرم‌افزار گره شبکه.",
+    "useCaseFa": "برای مقایسه پول غیرمتمرکز با سپرده بانکی و پول بانک مرکزی."
   },
   {
     "id": "project-053",
@@ -885,7 +989,9 @@
     "useCase": "Use it to study cross-ledger messaging and asset transfer between otherwise separate permissioned networks.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب تعامل‌پذیری برای اتصال شبکه‌های مختلف دفترکل توزیع‌شده.",
+    "useCaseFa": "برای بررسی پیام‌رسانی و انتقال دارایی میان شبکه‌های بلاکچینی مستقل."
   },
   {
     "id": "project-054",
@@ -902,7 +1008,9 @@
     "useCase": "Use it to examine how tokenised financial contracts consume verified prices, rates or reference data from outside a blockchain.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت اوراکل برای اتصال قرارداد هوشمند به داده‌ها و خدمات بیرونی.",
+    "useCaseFa": "برای بررسی ورود قیمت دارایی، نرخ و داده مرجع به قراردادهای مالی."
   },
   {
     "id": "project-055",
@@ -918,7 +1026,9 @@
     "useCase": "Use it to model a security token that can move only between verified and eligible investors under defined transfer rules.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "استاندارد توکن دارایی‌های مجوزدار با کنترل هویت و محدودیت انتقال.",
+    "useCaseFa": "برای طراحی اوراق بهادار توکن‌شده که فقط میان سرمایه‌گذاران واجد شرایط منتقل شود."
   },
   {
     "id": "project-056",
@@ -935,7 +1045,9 @@
     "useCase": "Use it to explore how investor identity claims and eligibility checks can be linked to token-transfer permissions.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب هویت دیجیتال در اکوسیستم ERC-3643.",
+    "useCaseFa": "برای پیوند دادن ادعای هویت و صلاحیت سرمایه‌گذار به مجوز انتقال توکن."
   },
   {
     "id": "project-057",
@@ -951,7 +1063,9 @@
     "useCase": "Use it as an architectural reference for compliant security-token issuance, but do not assume the repository is the current development path.",
     "status": "legacy",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پیاده‌سازی قدیمی توکن اوراق بهادار با قابلیت هویت و محدودیت انتقال.",
+    "useCaseFa": "برای مطالعه معماری انتشار دارایی توکن‌شده؛ نه به‌عنوان مسیر توسعه جدید بدون بررسی."
   },
   {
     "id": "project-058",
@@ -968,7 +1082,9 @@
     "useCase": "Use it to understand secure contract patterns and the role of audited libraries in financial smart-contract development.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه قراردادهای هوشمند استاندارد برای توکن و کنترل دسترسی.",
+    "useCaseFa": "برای شناخت الگوهای قراردادی امن و اجزای پایه توسعه ابزار مالی روی بلاکچین."
   },
   {
     "id": "project-059",
@@ -985,7 +1101,9 @@
     "useCase": "Use it to compare collateralised lending, liquidation thresholds, interest-rate models and liquidity risk with conventional bank lending.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کدبیس Aave V3 Origin برای بازارهای وام‌دهی و نقدینگی غیرمتمرکز.",
+    "useCaseFa": "برای مقایسه وثیقه، نرخ بهره، آستانه تصفیه و ریسک نقدینگی با تسهیلات بانکی."
   },
   {
     "id": "project-060",
@@ -1001,7 +1119,9 @@
     "useCase": "Use it to study liquidity pools, pricing, market-making mechanics and the design of programmable trading venues.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "قراردادهای اصلی زیرساخت بازارسازی خودکار Uniswap V4.",
+    "useCaseFa": "برای شناخت استخر نقدینگی، قیمت‌گذاری و سازوکار بازارهای معاملاتی برنامه‌پذیر."
   },
   {
     "id": "project-061",
@@ -1018,7 +1138,9 @@
     "useCase": "Use it to compare collateral factors, utilisation-based rates and liquidation risk with bank credit products. Check whether this legacy repository is the intended version before implementation.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "پروتکل وام‌دهی هوشمند با سازوکار نقدینگی تجمیع‌شده و نرخ بهره الگوریتمی.",
+    "useCaseFa": "برای مقایسه ضریب وثیقه، نرخ مبتنی بر استفاده و ریسک تصفیه با وام بانکی."
   },
   {
     "id": "project-062",
@@ -1034,7 +1156,9 @@
     "useCase": "Use it to understand bid-ask spreads, inventory risk and liquidity provision in digital-asset markets.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب متن‌باز بازارسازی خودکار و معامله الگوریتمی در بازارهای پشتیبانی‌شده.",
+    "useCaseFa": "برای مطالعه فاصله خرید و فروش، ریسک موجودی و تأمین نقدشوندگی."
   },
   {
     "id": "project-063",
@@ -1050,7 +1174,9 @@
     "useCase": "Use it to build a market-data adapter for research across exchanges. Exchange access, jurisdiction and API permissions must be checked separately.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه یکپارچه اتصال به صرافی‌های رمزارزی و دریافت داده بازار.",
+    "useCaseFa": "برای ساخت اتصال داده‌ای به چند صرافی و تحلیل بازار؛ مجوز و دسترسی هر صرافی جداگانه است."
   },
   {
     "id": "project-064",
@@ -1066,7 +1192,9 @@
     "useCase": "Use it to study systematic strategy testing and risk controls in a simulated environment, not as evidence of future returns.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ربات معامله‌گر متن‌باز با بک‌تست و اجرای آزمایشی راهبردها.",
+    "useCaseFa": "برای تمرین ارزیابی راهبرد و کنترل ریسک در محیط شبیه‌سازی‌شده."
   },
   {
     "id": "project-065",
@@ -1083,7 +1211,9 @@
     "useCase": "Use it to model asset allocation and compare expected return, volatility and portfolio constraints in an investment portfolio.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه پایتون برای بهینه‌سازی پرتفوی با روش‌هایی مانند مارکویتز و بلک‌لیترمن.",
+    "useCaseFa": "برای تخصیص دارایی و مقایسه بازده مورد انتظار با ریسک و محدودیت‌های پرتفوی."
   },
   {
     "id": "project-066",
@@ -1100,7 +1230,9 @@
     "useCase": "Use it to compare portfolio allocations under downside-risk constraints and stress scenarios.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار بهینه‌سازی پرتفوی با سنجه‌هایی مانند CVaR و برابری ریسک.",
+    "useCaseFa": "برای مقایسه ترکیب دارایی‌ها تحت محدودیت زیان و سناریوهای تنش."
   },
   {
     "id": "project-067",
@@ -1117,7 +1249,9 @@
     "useCase": "Use it to build repeatable portfolio experiments and compare estimators, constraints and risk measures.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه سازگار با scikit-learn برای بهینه‌سازی و پژوهش پرتفوی.",
+    "useCaseFa": "برای اجرای آزمایش‌های تکرارپذیر درباره برآوردگرها، محدودیت‌ها و سنجه‌های ریسک."
   },
   {
     "id": "project-068",
@@ -1134,7 +1268,9 @@
     "useCase": "Use it to calculate drawdown, volatility, Sharpe ratio and other performance measures for a fund or model portfolio.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار محاسبه و تحلیل عملکرد راهبردها با شاخص‌های بازده و ریسک.",
+    "useCaseFa": "برای محاسبه افت سرمایه، نوسان و نسبت شارپ در ارزیابی صندوق یا پرتفوی."
   },
   {
     "id": "project-069",
@@ -1151,7 +1287,9 @@
     "useCase": "Use it to study bond pricing, duration, interest-rate curves and valuation of financial instruments held by a bank.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه ریاضیات مالی برای قیمت‌گذاری اوراق، منحنی بازده و مشتقات.",
+    "useCaseFa": "برای تحلیل قیمت اوراق بدهی، مدت‌زمان و حساسیت ابزارهای مالی به نرخ بهره."
   },
   {
     "id": "project-070",
@@ -1168,7 +1306,9 @@
     "useCase": "Use it to calculate profitability, leverage and liquidity ratios when preparing an initial corporate credit analysis.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار پایتون برای تحلیل صورت‌های مالی، نسبت‌ها و ارزش‌گذاری شرکت.",
+    "useCaseFa": "برای محاسبه نسبت‌های سودآوری، اهرمی و نقدینگی در ارزیابی اولیه مشتری شرکتی."
   },
   {
     "id": "project-071",
@@ -1185,7 +1325,9 @@
     "useCase": "Use it to collect historical prices for classroom analysis of volatility and correlation. It is not an exchange-authoritative data feed.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ابزار دریافت داده تاریخی بازار از Yahoo Finance.",
+    "useCaseFa": "برای تحلیل آموزشی بازده، نوسان و همبستگی؛ نه جایگزین داده رسمی بورس."
   },
   {
     "id": "project-072",
@@ -1202,7 +1344,9 @@
     "useCase": "Use it to compare portfolio or trading strategies across historical data while controlling for look-ahead and survivorship bias.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب تحلیل کمی و بک‌تست برداری برای آزمایش تعداد زیادی راهبرد.",
+    "useCaseFa": "برای مقایسه راهبردهای سرمایه‌گذاری با کنترل سوگیری نگاه به آینده و بقا."
   },
   {
     "id": "project-073",
@@ -1218,7 +1362,9 @@
     "useCase": "Use it to practise debit-credit logic, journal entries and ledger reconciliation with transparent, auditable records.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "سامانه حسابداری دوطرفه مبتنی بر ثبت شفاف رویدادهای مالی.",
+    "useCaseFa": "برای تمرین منطق بدهکار و بستانکار، ثبت روزنامه و تطبیق دفترکل."
   },
   {
     "id": "project-074",
@@ -1234,7 +1380,9 @@
     "useCase": "Use it to inspect ledger balances, cash flows and spending reports through a browser-based interface.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "رابط وب برای مشاهده و گزارش‌گیری از داده‌های حسابداری Beancount.",
+    "useCaseFa": "برای بررسی مانده حساب، جریان نقد و گزارش‌های دفترکل در محیط مرورگر."
   },
   {
     "id": "project-075",
@@ -1251,7 +1399,9 @@
     "useCase": "Use it to study personal-finance-management features that banks can integrate into digital customer journeys.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "نرم‌افزار مدیریت بودجه شخصی با روش بودجه‌بندی پاکتی.",
+    "useCaseFa": "برای شناخت قابلیت‌های مدیریت مالی شخصی که می‌توانند در بانکداری دیجیتال ارائه شوند."
   },
   {
     "id": "project-076",
@@ -1268,7 +1418,9 @@
     "useCase": "Use it to explore transaction categorisation, household cash-flow analysis and customer-facing money-management tools.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "سامانه خودمیزبان مدیریت مالی شخصی، حساب‌ها، تراکنش‌ها و بودجه.",
+    "useCaseFa": "برای بررسی دسته‌بندی تراکنش و تحلیل جریان نقد خانوار در محصولات بانکی."
   },
   {
     "id": "project-077",
@@ -1285,7 +1437,9 @@
     "useCase": "Use it to model fee schedules, usage-based pricing and recurring revenue for a digital financial service.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت صورتحساب و سنجش مصرف برای مدل‌های درآمدی اشتراکی.",
+    "useCaseFa": "برای طراحی کارمزد و قیمت‌گذاری مبتنی بر میزان استفاده در خدمات مالی دیجیتال."
   },
   {
     "id": "project-078",
@@ -1302,7 +1456,9 @@
     "useCase": "Use it to understand a professional-style strategy lifecycle across data, backtests, portfolio construction and execution.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "موتور متن‌باز معاملات الگوریتمی برای پژوهش، بک‌تست و اجرای زنده.",
+    "useCaseFa": "برای شناخت چرخه راهبرد از داده و آزمون تاریخی تا ساخت پرتفوی و اجرا."
   },
   {
     "id": "project-079",
@@ -1318,7 +1474,9 @@
     "useCase": "Use it to test investment rules and compare performance metrics before considering any real-money deployment.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب پایتون برای طراحی راهبرد و آزمون آن روی داده‌های تاریخی.",
+    "useCaseFa": "برای مقایسه قواعد سرمایه‌گذاری و سنجش عملکرد پیش از هرگونه اجرای واقعی."
   },
   {
     "id": "project-080",
@@ -1334,7 +1492,9 @@
     "useCase": "Use it to study order management, execution simulation and consistent strategy logic across backtesting and live environments.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "موتور معاملات چنددارایی برای پژوهش و اجرای راهبرد با منطق مشترک.",
+    "useCaseFa": "برای مطالعه مدیریت سفارش و شبیه‌سازی اجرا در کنار بک‌تست."
   },
   {
     "id": "project-081",
@@ -1350,7 +1510,9 @@
     "useCase": "Use it to inspect strategy design, indicators and risk controls in a repeatable research environment.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب طراحی و بهینه‌سازی ربات‌های معاملاتی، به‌ویژه در بازار رمزارز.",
+    "useCaseFa": "برای بررسی طراحی راهبرد، اندیکاتورها و کنترل ریسک در محیط پژوهشی."
   },
   {
     "id": "project-082",
@@ -1366,7 +1528,9 @@
     "useCase": "Use this reference when studying quantitative research methods alongside market microstructure and strategy evaluation.",
     "status": "cross-reference",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ارجاع دوباره به vectorbt در حوزه پژوهش کمی و بازارهای مالی.",
+    "useCaseFa": "برای دسترسی از بخش پژوهش بازار به مدخل اصلی ابزار و ارزیابی راهبرد."
   },
   {
     "id": "project-083",
@@ -1383,7 +1547,9 @@
     "useCase": "Use it to estimate how flood, heat or other physical hazards could affect collateral values and borrower cash flows in a bank portfolio.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب مدل‌سازی مخاطرات اقلیمی، میزان مواجهه و خسارت احتمالی.",
+    "useCaseFa": "برای برآورد اثر سیل و گرما بر ارزش وثیقه و جریان نقد مشتریان بانک."
   },
   {
     "id": "project-084",
@@ -1400,7 +1566,9 @@
     "useCase": "Use it to expand physical-risk scenarios for geographic concentrations in a loan or investment portfolio.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "بسته تکمیلی CLIMADA برای افزودن ماژول‌های تخصصی مخاطرات و اثرات اقلیمی.",
+    "useCaseFa": "برای گسترش سناریوهای ریسک فیزیکی در پرتفوی تسهیلات و سرمایه‌گذاری."
   },
   {
     "id": "project-085",
@@ -1417,7 +1585,9 @@
     "useCase": "Use it as a research reference for portfolio alignment analysis. Data licensing and the archived status limit direct reuse.",
     "status": "archived",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کد تحلیل PACTA برای سنجش هم‌راستایی پرتفوی اوراق و سهام با مسیر گذار اقلیمی.",
+    "useCaseFa": "برای مطالعه ریسک گذار در پرتفوی؛ مخزن آرشیوشده و داده‌ها تابع مجوز جداگانه‌اند."
   },
   {
     "id": "project-086",
@@ -1433,7 +1603,9 @@
     "useCase": "Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.",
     "status": "unverified",
     "preview": false,
-    "kind": "unverified"
+    "kind": "unverified",
+    "summaryFa": "نشانی مخزن GreenLang ارائه‌شده در فهرست اولیه به‌عنوان مخزن عمومی تأیید نشد.",
+    "useCaseFa": "تا زمان یافتن مخزن رسمی و مجوز روشن، آن را وابستگی متن‌باز معتبر تلقی نکن."
   },
   {
     "id": "project-087",
@@ -1449,7 +1621,9 @@
     "useCase": "Use this reference when studying shared settlement records and multi-bank workflow interoperability.",
     "status": "cross-reference",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ارجاع دوباره به Hyperledger Fabric از منظر پرداخت و تسویه بین‌بانکی.",
+    "useCaseFa": "برای دسترسی از حوزه پرداخت به مدخل اصلی چارچوب دفترکل مجوزدار."
   },
   {
     "id": "project-088",
@@ -1466,7 +1640,9 @@
     "useCase": "Use it to model real-time transaction events feeding fraud monitoring, payment reconciliation and operational dashboards.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "زیرساخت جریان رویداد برای انتقال و پردازش داده در مقیاس بالا.",
+    "useCaseFa": "برای تغذیه سامانه کشف تقلب، تطبیق پرداخت و داشبورد عملیاتی با رویدادهای لحظه‌ای."
   },
   {
     "id": "project-089",
@@ -1483,7 +1659,9 @@
     "useCase": "Use it to prototype staff and customer access controls, single sign-on and role-based permissions in a banking application.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "سامانه مدیریت هویت، ورود و سطح دسترسی کاربران.",
+    "useCaseFa": "برای نمونه‌سازی کنترل دسترسی کارکنان و مشتریان و نقش‌های عملیاتی سامانه بانکی."
   },
   {
     "id": "project-090",
@@ -1500,7 +1678,9 @@
     "useCase": "Use it to model data and process integration between core banking, payments, CRM and reporting services.",
     "status": "listed",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "چارچوب یکپارچه‌سازی سامانه‌ها و مسیردهی پیام میان نرم‌افزارها.",
+    "useCaseFa": "برای اتصال هسته بانکداری به پرداخت، CRM، حسابداری و گزارش‌گیری."
   },
   {
     "id": "project-091",
@@ -1516,7 +1696,9 @@
     "useCase": "Use it to understand legacy payment-message structures during a migration study. Confirm maintenance and compatibility before adoption.",
     "status": "legacy",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه قالب قدیمی پیام‌های انتقال وجه Fedwire آمریکا.",
+    "useCaseFa": "برای شناخت ساختار پیام‌های قدیمی در مطالعه مهاجرت زیرساخت پرداخت؛ پیش از استفاده سازگاری را بررسی کن."
   },
   {
     "id": "project-092",
@@ -1533,7 +1715,9 @@
     "useCase": "Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.",
     "status": "deprecated",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "کتابخانه منسوخ‌شده پیام XML استاندارد ISO 20022 برای Fedwire.",
+    "useCaseFa": "برای شناخت مسیر مهاجرت؛ توسعه جدید باید به مخزن fedwire20022 هدایت شود."
   },
   {
     "id": "project-093",
@@ -1549,7 +1733,9 @@
     "useCase": "Use this reference when mapping core-banking APIs and integration patterns in the wider banking software stack.",
     "status": "cross-reference",
     "preview": true,
-    "kind": "repository"
+    "kind": "repository",
+    "summaryFa": "ارجاع دوباره به Apache Fineract از منظر معماری نرم‌افزار بانکی.",
+    "useCaseFa": "برای دسترسی از بخش فناوری به مدخل اصلی هسته بانکداری و APIهای آن."
   },
   {
     "id": "project-094",
@@ -1566,7 +1752,9 @@
     "useCase": "Use it to discover related projects in financial NLP, reinforcement learning, quantitative research and portfolio optimisation.",
     "status": "listed",
     "preview": true,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "فهرست گزینش‌شده پروژه‌های هوش مصنوعی در مالی و پژوهش سرمایه‌گذاری.",
+    "useCaseFa": "برای کشف ابزارهای مرتبط با NLP مالی، یادگیری تقویتی و بهینه‌سازی پرتفوی."
   },
   {
     "id": "project-095",
@@ -1583,7 +1771,9 @@
     "useCase": "Use it to expand a quantitative-finance toolchain and compare alternative research frameworks.",
     "status": "listed",
     "preview": true,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "مجموعه‌ای از ابزارهای متن‌باز معامله‌گری و بک‌تست.",
+    "useCaseFa": "برای یافتن گزینه‌های جایگزین در زنجیره ابزارهای تحلیل کمی و داده بازار."
   },
   {
     "id": "project-096",
@@ -1600,7 +1790,9 @@
     "useCase": "Use it to survey agent architectures and identify projects for controlled evaluation rather than assuming trading performance.",
     "status": "listed",
     "preview": true,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "فهرست عامل‌های معاملاتی مبتنی بر مدل زبانی و ابزارهای مرتبط.",
+    "useCaseFa": "برای مرور معماری عامل‌ها و انتخاب نمونه‌هایی جهت ارزیابی کنترل‌شده."
   },
   {
     "id": "project-097",
@@ -1617,7 +1809,9 @@
     "useCase": "Use it to discover agent patterns for internal bank workflows and compare their maturity and evidence.",
     "status": "listed",
     "preview": true,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "مجموعه عامل‌های هوش مصنوعی برای پژوهش، عملیات، ریسک و انطباق مالی.",
+    "useCaseFa": "برای کشف الگوهای عامل هوشمند در فرایندهای داخلی مؤسسات مالی."
   },
   {
     "id": "project-098",
@@ -1634,7 +1828,9 @@
     "useCase": "Use it as a literature and tooling discovery index for finance-specific language-model research.",
     "status": "listed",
     "preview": true,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "فهرست پژوهش‌ها، مدل‌ها و ابزارهای مدل زبانی بزرگ در صنعت مالی.",
+    "useCaseFa": "برای پیدا کردن منابع پژوهشی و ابزارهای تخصصی LLM در خدمات مالی."
   },
   {
     "id": "project-099",
@@ -1651,7 +1847,9 @@
     "useCase": "Use it to discover additional open-banking APIs, standards implementations and consent-management repositories.",
     "status": "directory",
     "preview": false,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "صفحه موضوعی GitHub برای کشف مخزن‌های مرتبط با بانکداری باز.",
+    "useCaseFa": "برای یافتن APIها، پیاده‌سازی استانداردها و ابزارهای مدیریت رضایت مشتری."
   },
   {
     "id": "project-100",
@@ -1668,6 +1866,8 @@
     "useCase": "Use it to discover adjacent payment, lending, digital banking and financial infrastructure projects.",
     "status": "directory",
     "preview": false,
-    "kind": "directory"
+    "kind": "directory",
+    "summaryFa": "صفحه موضوعی GitHub برای کشف مخزن‌های حوزه فین‌تک.",
+    "useCaseFa": "برای پیدا کردن پروژه‌های پرداخت، وام‌دهی، بانکداری دیجیتال و زیرساخت مالی."
   }
 ]
