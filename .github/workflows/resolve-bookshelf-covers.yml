@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: bookshelf-cover-resolution
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   resolve-covers:
@@ -18,8 +18,10 @@ jobs:
     steps:
       - name: Check out branch
         uses: actions/checkout@v4
-        with:
-          persist-credentials: true
+      - name: Synchronize to the latest branch commit
+        run: |
+          git fetch origin fix/bookshelf-complete-cards-and-covers
+          git reset --hard origin/fix/bookshelf-complete-cards-and-covers
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -32,6 +34,6 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add docs/BOOKS_AND_READING_LISTS.md docs/BOOK_COVER_AUDIT.md README.md src/content/bookshelf.md
-            git commit -m "Render bookshelf entries as verified cover tables"
-            git push
+            git commit -m "Update verified book cover metadata"
+            git push origin HEAD:fix/bookshelf-complete-cards-and-covers
           fi
