@@ -2052,7 +2052,7 @@
     "repo": "wazuh/wazuh",
     "url": "https://github.com/wazuh/wazuh",
     "categories": [
-      "cybersecurity-resilience",
+      "cyber-resilience",
       "risk-management"
     ],
     "summary": "Open-source security monitoring platform for endpoint telemetry, log analysis, configuration assessment and security operations.",
@@ -2070,7 +2070,7 @@
     "repo": "Security-Onion-Solutions/securityonion",
     "url": "https://github.com/Security-Onion-Solutions/securityonion",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Integrated platform for network security monitoring, threat hunting and log analysis.",
     "useCase": "Use it to study network telemetry and defensive investigation workflows in a lab.",
@@ -2087,7 +2087,7 @@
     "repo": "zeek/zeek",
     "url": "https://github.com/zeek/zeek",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Network security monitoring framework that produces rich protocol-aware telemetry.",
     "useCase": "Use it to analyse network metadata and build detections for authorised network environments.",
@@ -2104,7 +2104,7 @@
     "repo": "OISF/suricata",
     "url": "https://github.com/OISF/suricata",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Open-source network IDS, IPS and network security monitoring engine.",
     "useCase": "Use it to learn signature-based network detection and inspect alerts in a controlled lab.",
@@ -2121,7 +2121,7 @@
     "repo": "Velocidex/velociraptor",
     "url": "https://github.com/Velocidex/velociraptor",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Endpoint visibility, digital forensics and incident-response collection platform.",
     "useCase": "Use it to practise forensic collection and endpoint investigation with synthetic lab endpoints.",
@@ -2138,7 +2138,7 @@
     "repo": "MISP/MISP",
     "url": "https://github.com/MISP/MISP",
     "categories": [
-      "cybersecurity-resilience",
+      "cyber-resilience",
       "aml-kyc"
     ],
     "summary": "Threat-intelligence sharing platform for structured indicators and collaborative analysis.",
@@ -2156,7 +2156,7 @@
     "repo": "OpenCTI-Platform/opencti",
     "url": "https://github.com/OpenCTI-Platform/opencti",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Cyber threat-intelligence knowledge platform for connecting actors, campaigns, observables and reports.",
     "useCase": "Use it to organise threat intelligence and relate adversary activity to banking assets.",
@@ -2173,7 +2173,7 @@
     "repo": "Shuffle/Shuffle",
     "url": "https://github.com/Shuffle/Shuffle",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Security workflow automation and SOAR platform.",
     "useCase": "Use it to prototype alert enrichment and analyst approval workflows without autonomous production actions.",
@@ -2190,7 +2190,7 @@
     "repo": "mitre/caldera",
     "url": "https://github.com/mitre/caldera",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Adversary-emulation platform for controlled security validation.",
     "useCase": "Use it to validate defensive detections in an isolated lab with explicit rules of engagement.",
@@ -2207,7 +2207,7 @@
     "repo": "redcanaryco/atomic-red-team",
     "url": "https://github.com/redcanaryco/atomic-red-team",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Library of small, ATT&CK-mapped tests for security-control validation.",
     "useCase": "Use it to test whether approved defensive telemetry and detections observe known techniques.",
@@ -2224,7 +2224,7 @@
     "repo": "zaproxy/zaproxy",
     "url": "https://github.com/zaproxy/zaproxy",
     "categories": [
-      "cybersecurity-resilience",
+      "cyber-resilience",
       "developer-resources"
     ],
     "summary": "Open-source web application security testing proxy and scanner.",
@@ -2242,7 +2242,7 @@
     "repo": "aquasecurity/trivy",
     "url": "https://github.com/aquasecurity/trivy",
     "categories": [
-      "cybersecurity-resilience",
+      "cyber-resilience",
       "developer-resources"
     ],
     "summary": "Scanner for vulnerabilities, misconfigurations, secrets and software components.",
@@ -2260,7 +2260,7 @@
     "repo": "gitleaks/gitleaks",
     "url": "https://github.com/gitleaks/gitleaks",
     "categories": [
-      "cybersecurity-resilience",
+      "cyber-resilience",
       "developer-resources"
     ],
     "summary": "Secret-scanning tool for detecting exposed credentials in repositories and files.",
@@ -2278,7 +2278,7 @@
     "repo": "falcosecurity/falco",
     "url": "https://github.com/falcosecurity/falco",
     "categories": [
-      "cybersecurity-resilience"
+      "cyber-resilience"
     ],
     "summary": "Runtime threat-detection engine for hosts, containers and Kubernetes.",
     "useCase": "Use it to study runtime detections and suspicious workload behaviour.",
@@ -2295,7 +2295,7 @@
     "repo": "ossf/scorecard",
     "url": "https://github.com/ossf/scorecard",
     "categories": [
-      "cybersecurity-resilience",
+      "cyber-resilience",
       "developer-resources"
     ],
     "summary": "Automated security-health checks for open-source software repositories.",
