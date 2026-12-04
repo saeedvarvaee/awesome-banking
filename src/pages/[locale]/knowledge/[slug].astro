@@ -169,6 +169,7 @@ const renderOpenSourceInline = (value: string) => {
 };
 const openSourceData = (() => {
   const lines = openSourceMarkdown.replace(/\r/g, '').split('\n');
+  const referenceSource = openSourceMarkdown.split('<!-- OPEN_SOURCE_PROJECTS:START -->')[0].split('\n').filter((line) => !line.startsWith('[← Previous:') && !line.startsWith('[Back to main index]')).join('\n');
   const sections: { number: string; title: string; id: string; blocks: string[] }[] = [];
   const intro: string[] = [];
   let current: { number: string; title: string; id: string; blocks: string[] } | undefined;
@@ -238,7 +239,7 @@ const openSourceData = (() => {
     introHtml: intro.join(''),
     sections,
     numberedSections: sections.filter((section) => Boolean(section.number)).length,
-    referenceCount: (openSourceMarkdown.match(/\]\(https?:\/\//g) ?? []).length,
+    referenceCount: (referenceSource.match(/\]\(https?:\/\//g) ?? []).length,
   };
 })();
 
