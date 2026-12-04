@@ -1646,6 +1646,7 @@ For each future entry, record the exact title, author/editor, publisher, year, e
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
 
 
+
 ## 29. Online Courses and Certifications
 
 Course availability, pricing, eligibility, certificates, and free audit options can change. Check the provider's current terms before enrolling.

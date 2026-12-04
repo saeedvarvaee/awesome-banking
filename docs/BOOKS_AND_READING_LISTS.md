@@ -319,3 +319,4 @@ For each future entry, record the exact title, author/editor, publisher, year, e
 
 Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesome-banking/issues). Include bibliographic details, a stable official link, the relevant category, and legal access status. Prioritize scholarly quality, institutional credibility, and clear banking relevance.
 
+
