@@ -1,4 +1,4 @@
-[← Previous: Banking Careers and Professional Development](32-careers.md) · [Next: Glossaries and Reference Libraries →](34-glossaries.md)
+[← Previous: Banking Careers and Professional Development](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md) · [Next: Glossaries and Reference Libraries →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/34-glossaries.md)
 
 ## 33. Global Banking Systems, Regulation and Country Directory
 
@@ -531,4 +531,4 @@ country:
 
 ---
 
-[← Previous: Banking Careers and Professional Development](32-careers.md) · [Next: Glossaries and Reference Libraries →](34-glossaries.md)
+[← Previous: Banking Careers and Professional Development](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md) · [Next: Glossaries and Reference Libraries →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/34-glossaries.md)
