@@ -18,20 +18,24 @@ A 403 is not evidence that a source is deleted. Institutional sites may block au
 
 ### Latest checked snapshot
 
-The 4 December 2026 run checked 71 curated URLs:
+The latest post-merge check on 4 December 2026 at 09:14 UTC checked 71 curated URLs:
 
-- 68 responded with HTTP 2xx or 3xx.
+- 64 responded with HTTP 2xx or 3xx.
 - 0 were confirmed broken (404 or 410).
 - 0 returned transient 5xx errors.
-- 3 were inconclusive because the server returned HTTP 403.
+- 7 were inconclusive because the server returned HTTP 403.
 
-The three inconclusive destinations were:
+The seven inconclusive destinations in that run were:
 
 - FATF Recommendations — `https://www.fatf-gafi.org/en/topics/fatf-recommendations.html`
 - FATF Guidance and Best Practices — `https://www.fatf-gafi.org/en/publications.html`
 - Islamic Financial Services Board — `https://www.ifsb.org/`
+- IMF Online Learning — `https://www.imf.org/en/capacity-development/online-learning`
+- IMF Podcasts — `https://www.imf.org/en/news/podcasts`
+- World Bank Data — `https://data.worldbank.org/`
+- World Bank Financial Development Data — `https://data.worldbank.org/collections/findata`
 
-These sources remain listed. Their 403 responses require human/browser verification, not deletion. IMF Online Learning and IMF Podcasts returned successful responses in the later post-merge run.
+These sources remain listed. Their 403 responses require human/browser verification, not deletion. The number of inconclusive responses varies between runs because institutional publishers may rate-limit or block automated clients. A 403 must not be treated as a confirmed broken link.
 
 ## Open-source repository maintenance
 
