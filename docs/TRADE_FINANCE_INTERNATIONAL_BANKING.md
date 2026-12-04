@@ -546,6 +546,16 @@ Legal recognition, interoperability, cybersecurity, data privacy, governance, pl
 - **ICC Trade Register / Global Trade Intelligence:** trade-finance credit-risk and market intelligence; check current publication and data access.
 - **Berne Union:** export-credit and investment-insurance industry data.
 
+### Dated market context — December 2026
+
+Use dated statistics rather than treating global trade and trade-finance volumes as static facts:
+
+- The **ADB Global Trade Finance Gap Survey**, published in December 2025, estimates the unmet global demand for trade finance at **US$2.5 trillion**. It draws on more than 110 trade-finance providers. This is a survey-based estimate of unmet financing demand, not the value of all trade-finance assets outstanding. See the [ADB publication](https://www.adb.org/publications/adb-global-trade-finance-gap-survey).
+- The **ICC Global Trade Intelligence Report 2026**, published on 4 November 2026, expands the former ICC Trade Register into broader trade and trade-finance intelligence. ICC reports 18 years of risk data and more than 62 million transactions, with coverage of trade-finance performance and global trade trends. See the [ICC report page](https://iccwbo.org/news-publications/report/icc-global-trade-intelligence-report-2026/).
+- **UNCTAD's Global Trade Update of 3 December 2026** estimates that the value of global goods and services trade may reach about **US$41 trillion in 2026**. UNCTAD notes that higher prices account for much of the increase, while goods-trade volume growth is closer to 4%. Treat this as a forecast, not a final annual observation. See the [UNCTAD update](https://unctad.org/news/global-trade-set-reach-record-41-trillion-2026).
+
+Always record publication date, data period, methodology, currency basis, nominal versus volume measure and whether a number is an estimate, forecast or realised observation.
+
 ### Customs and tariff research
 
 - World Customs Organization (WCO): HS nomenclature, classification and customs valuation guidance.
