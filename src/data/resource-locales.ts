@@ -2381,6 +2381,38 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "वैश्विक व्यापार पूर्वानुमान, मूल्य और मात्रा वृद्धि के अंतर तथा व्यापार पैटर्न में बदलाव पर UNCTAD की दिसंबर 2026 अपडेट।",
     fr: "Mise à jour de l’UNCTAD de décembre 2026 sur les prévisions commerciales, l’écart entre valeur et volume et l’évolution des échanges.",
   },
+  'tfg-video-channel': {
+    fa: "ویدئوهای آموزشی رایگان و مصاحبه‌های تخصصی درباره اعتبار اسنادی، فاکتورینگ، اینکوترمز و تجارت دیجیتال.",
+    ar: "مقاطع تعليمية مجانية ومقابلات متخصصة حول الاعتمادات المستندية والتمويل بالفواتير والإنكوتيرمز والتجارة الرقمية.",
+    'zh-cn': "关于跟单信用证、发票融资、Incoterms和数字贸易的免费视频讲解与专家访谈。",
+    es: "Vídeos gratuitos y entrevistas especializadas sobre créditos documentarios, financiación de facturas, Incoterms y comercio digital.",
+    hi: "लेटर ऑफ क्रेडिट, इनवॉइस फाइनेंस, Incoterms और डिजिटल व्यापार पर निःशुल्क वीडियो और विशेषज्ञ साक्षात्कार।",
+    fr: "Vidéos gratuites et entretiens spécialisés sur les crédits documentaires, le financement de factures, les Incoterms et le commerce numérique.",
+  },
+  'icc-academy-video-channel': {
+    fa: "مصاحبه‌ها و نشست‌های ضبط‌شده کارشناسان ICC درباره اعتبار اسنادی، دیجیتالی‌سازی تجارت و اینکوترمز.",
+    ar: "مقابلات وجلسات مسجلة لخبراء ICC حول الاعتمادات المستندية ورقمنة التجارة والإنكوتيرمز.",
+    'zh-cn': "ICC专家关于跟单信用证、贸易数字化和Incoterms的访谈与录播课程。",
+    es: "Entrevistas y sesiones grabadas de expertos de ICC sobre créditos documentarios, digitalización comercial e Incoterms.",
+    hi: "लेटर ऑफ क्रेडिट, व्यापार डिजिटलीकरण और Incoterms पर ICC विशेषज्ञों के साक्षात्कार और रिकॉर्डेड सत्र।",
+    fr: "Entretiens et sessions enregistrées d’experts ICC sur les crédits documentaires, la numérisation du commerce et les Incoterms.",
+  },
+  'tfg-webinar-archive': {
+    fa: "آرشیو نشست‌های تخصصی درباره تأمین مالی تجارت، زنجیره تأمین، خزانه‌داری، اعتبار صادراتی و تجارت دیجیتال.",
+    ar: "أرشيف ندوات متخصصة حول تمويل التجارة وسلاسل الإمداد والخزانة وائتمان الصادرات والتجارة الرقمية.",
+    'zh-cn': "关于贸易融资、供应链金融、资金管理、出口信贷和数字贸易的专业网络研讨会档案。",
+    es: "Archivo de seminarios sobre financiación comercial, cadenas de suministro, tesorería, crédito a la exportación y comercio digital.",
+    hi: "व्यापार वित्त, सप्लाई-चेन, ट्रेजरी, निर्यात ऋण और डिजिटल व्यापार पर वेबिनार संग्रह।",
+    fr: "Archives de webinaires sur le financement du commerce, les chaînes d’approvisionnement, la trésorerie, le crédit export et le commerce numérique.",
+  },
+  'swift-webinars': {
+    fa: "وبینارهای ضبط‌شده سوئیفت درباره پیام‌رسانی مالی، استانداردها، پرداخت فرامرزی و کنترل‌های عملیاتی.",
+    ar: "ندوات سويفت المسجلة حول الرسائل المالية والمعايير والمدفوعات العابرة للحدود والضوابط التشغيلية.",
+    'zh-cn': "SWIFT关于金融报文、标准、跨境支付和运营控制的点播网络研讨会。",
+    es: "Seminarios grabados de SWIFT sobre mensajería financiera, estándares, pagos transfronterizos y controles operativos.",
+    hi: "वित्तीय संदेश, मानक, सीमा-पार भुगतान और परिचालन नियंत्रण पर SWIFT के रिकॉर्डेड वेबिनार।",
+    fr: "Webinaires SWIFT à la demande sur la messagerie financière, les normes, les paiements transfrontaliers et les contrôles opérationnels.",
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
