@@ -1,4 +1,4 @@
-[← Previous: Books, Biographies and Financial History](28-books.md) · [Next: YouTube Channels and Podcasts →](30-media.md)
+[← Previous: Books, Biographies and Financial History](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/28-books.md) · [Next: YouTube Channels and Podcasts →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/30-media.md)
 
 ## 29. Online Courses and Certifications
 
@@ -386,4 +386,4 @@ For a CV or LinkedIn profile, describe the credential exactly as issued. Do not 
 
 ---
 
-[← Previous: Books, Biographies and Financial History](28-books.md) · [Next: YouTube Channels and Podcasts →](30-media.md)
+[← Previous: Books, Biographies and Financial History](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/28-books.md) · [Next: YouTube Channels and Podcasts →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/30-media.md)
