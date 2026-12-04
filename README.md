@@ -18,7 +18,7 @@
 
 **35 knowledge domains** &nbsp;·&nbsp; **7 languages** &nbsp;·&nbsp; **100 project entries** &nbsp;·&nbsp; **93 unique repositories**
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [AI in Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) · [Core Banking Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/) · [Books & Financial History](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
@@ -4041,13 +4041,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 ### Current priorities
 
-- [ ] Add automated external-link monitoring with retry and false-positive handling.
-- [ ] Add source review dates, lifecycle states and editorial provenance to resource records.
+- [x] Implement automated external-link monitoring with retry and conservative false-positive handling.
+- [x] Implement optional source review-date and lifecycle fields in the resource model.
+- [ ] Add structured editorial provenance to resource records. **In progress:** the first 13 records now include source-origin classification, evidence basis and a first-party evidence URL.
 - [ ] Expand institution-level directories by jurisdiction and region.
-- [ ] Add structured learning paths for banking students and professional roles.
-- [ ] Add dataset metadata: coverage, frequency, units, series identifiers and API access.
+- [ ] Extend the three existing subject-based homepage routes into structured learning paths for banking students and professional roles.
+- [ ] Add dataset metadata: coverage, frequency, units, series identifiers, update cadence and API access.
 - [ ] Expand specialist coverage of treasury, ALM, bank resolution, deposit insurance, trade finance and Islamic finance.
-- [ ] Improve localization of category descriptions, topic names and resource metadata across all seven languages.
+- [ ] Complete localization of category descriptions, topic names and resource metadata across all seven languages. Category descriptions and resource summaries already have a localized baseline.
+
+The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) shows delivery status and distinguishes implemented foundations from work still in progress.
 
 ### Longer-term product development
 

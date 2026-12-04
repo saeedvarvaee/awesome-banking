@@ -852,7 +852,23 @@ The content model should distinguish relatedResourceIds, which are resources rec
 
 Every published resource must make it possible to identify who publishes or maintains the source, where it can be accessed, what the underlying work is, which language or languages the source provides, when the source was published if known, and when the project last substantively reviewed the record.
 
-### 12.2 Canonical URL
+### 12.2 Structured editorial provenance
+
+The TypeScript resource registry supports an optional `provenance` object. It records the editorial basis for identifying a source, not a quality endorsement and not proof that every statement on the destination is accurate.
+
+The object contains:
+
+- `sourceKind`: a controlled classification such as official institution, regulator, standards body, official data portal, professional association, open-source project, publisher or research institution.
+- `basis`: the type of first-party evidence used, such as an official site, official documentation, official standards page, official data portal or official repository.
+- `evidenceUrl`: an HTTPS first-party page that supports the source-origin classification.
+
+The evidence URL may be the same as the resource URL when the official landing page itself is the evidence. Do not use a search result, aggregator, badge, logo, or third-party description as first-party provenance evidence. Do not infer a license, endorsement, technical quality, regulatory approval or current maintenance status from this field.
+
+Provenance is being populated incrementally. Missing provenance means that the editorial basis has not yet been recorded in the structured field; it does not automatically mean that the resource is unofficial or unreliable. Contributors MUST leave unknown values absent rather than guessing.
+
+The initial implementation validates the controlled values and HTTPS evidence URL and displays the provenance classification and evidence link in the resource library. The first rollout covers 13 selected institutional, regulatory, standards and data records. Broader coverage and a dated editorial review history remain future work.
+
+### 12.3 Canonical URL
 
 canonicalUrl should point to the most stable official landing page for the source.
 
@@ -866,19 +882,19 @@ Preferred order:
 
 Avoid temporary session URLs, tracking URLs, search-result pages, personal file shares, or unofficial mirrors when a stable official page exists.
 
-### 12.3 URL normalization
+### 12.4 URL normalization
 
 Validation may normalize safe, non-semantic differences such as trailing slashes where appropriate, but must not silently change the target.
 
 Do not strip query parameters when they are required to identify a specific document or dataset. Remove tracking parameters only when their removal is known not to change the resource.
 
-### 12.4 Source verification status
+### 12.5 Source verification status
 
 The initial model may use the editorial lifecycle plus review dates. If more detailed verification is needed, add a separate verificationStatus field with controlled values such as unverified, publisher-confirmed, metadata-checked, link-checked, and needs-investigation.
 
 These statuses must be defined carefully. A link check does not verify scholarly quality or factual accuracy.
 
-### 12.5 Review dates
+### 12.6 Review dates
 
 Use distinct fields:
 
@@ -889,7 +905,7 @@ Use distinct fields:
 
 A scheduled HTTP check must not automatically update lastReviewedAt.
 
-### 12.6 Review cadence
+### 12.7 Review cadence
 
 Review frequency should reflect the volatility of the material.
 

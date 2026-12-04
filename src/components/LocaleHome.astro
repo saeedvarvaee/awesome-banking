@@ -23,6 +23,15 @@ const {
 const base = import.meta.env.BASE_URL;
 const featuredIds = ['banking-fundamentals','central-banking','commercial-retail-banking','regulation-supervision','risk-management','treasury-alm','payments-infrastructure','digital-banking','ai-banking','banking-data-analytics','blockchain-tokenization','trade-finance'];
 const featuredCategories = featuredIds.map((id) => categories.find((category) => category.id === id)).filter((category) => category !== undefined);
+const roadmapCopy = {
+  en: { kicker: '06 / DEVELOPMENT', title: 'A transparent plan for what comes next', body: 'See what is already delivered, what is being built now and which capabilities are planned for later. The roadmap separates working features from proposals.', link: 'Explore the development roadmap' },
+  fa: { kicker: '۰۶ / توسعه پروژه', title: 'مسیر روشن توسعه در ادامه راه', body: 'ببینید چه قابلیت‌هایی آماده شده‌اند، چه بخش‌هایی در حال توسعه‌اند و چه برنامه‌هایی برای مراحل بعدی داریم. نقشه راه، امکانات موجود را از پیشنهادهای آینده جدا می‌کند.', link: 'مشاهده نقشه راه توسعه' },
+  ar: { kicker: '06 / التطوير', title: 'خطة واضحة لما سيأتي', body: 'تعرّف على ما تم إنجازه وما يجري تطويره وما هو مخطط للمراحل اللاحقة. تميّز خارطة الطريق بين الميزات المتاحة والمقترحات المستقبلية.', link: 'استكشف خارطة الطريق' },
+  'zh-cn': { kicker: '06 / 项目开发', title: '清晰呈现下一步计划', body: '查看已交付内容、正在建设的功能以及后续规划。路线图明确区分现有功能与未来提案。', link: '查看开发路线图' },
+  es: { kicker: '06 / DESARROLLO', title: 'Un plan transparente para lo que viene', body: 'Consulta lo que ya está disponible, lo que se está desarrollando y las capacidades previstas. La hoja de ruta distingue las funciones existentes de las propuestas.', link: 'Ver la hoja de ruta' },
+  hi: { kicker: '06 / विकास', title: 'आगे की योजना स्पष्ट रूप से', body: 'देखें कि क्या उपलब्ध है, क्या विकसित हो रहा है और आगे क्या प्रस्तावित है। रोडमैप मौजूदा सुविधाओं और भविष्य की योजनाओं में अंतर करता है।', link: 'विकास रोडमैप देखें' },
+  fr: { kicker: '06 / DÉVELOPPEMENT', title: 'Un plan transparent pour la suite', body: 'Découvrez ce qui est déjà livré, ce qui est en cours de développement et les fonctionnalités prévues. La feuille de route distingue les fonctions disponibles des propositions futures.', link: 'Consulter la feuille de route' },
+}[locale] ?? { kicker: '06 / DEVELOPMENT', title: 'A transparent plan for what comes next', body: 'See what is already delivered, what is being built now and which capabilities are planned for later.', link: 'Explore the development roadmap' };
 ---
 <BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description}>
   <SiteHeader locale={locale} homeLabel={homeLabel} aboutLabel={aboutLabel} languageLabel={languageLabel} />
@@ -83,6 +92,16 @@ const featuredCategories = featuredIds.map((id) => categories.find((category) =>
           <article class="pathway-card"><span class="pathway-number">0{index + 1}</span><h3>{path.title}</h3><p>{path.description}</p><div class="pathway-tags">{path.categoryIds.map((id) => { const category = categories.find((item) => item.id === id); return category ? <a href={base + locale + '/knowledge/' + id + '/'}>{category.title}</a> : null; })}</div></article>
         ))}
       </div>
+    </section>
+
+    <section class="roadmap-teaser" aria-labelledby="roadmap-teaser-title">
+      <div class="roadmap-teaser-inner">
+        <p class="section-overline">{roadmapCopy.kicker}</p>
+        <h2 id="roadmap-teaser-title">{roadmapCopy.title}</h2>
+        <p>{roadmapCopy.body}</p>
+        <a href={base + locale + '/roadmap/'}>{roadmapCopy.link}<span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="roadmap-teaser-mark" aria-hidden="true"><span>AB</span><small>BUILD / REVIEW / IMPROVE</small></div>
     </section>
 
     <section class="home-section scope-v2">
@@ -180,7 +199,8 @@ const featuredCategories = featuredIds.map((id) => categories.find((category) =>
 .library-cta p:not(.section-overline){max-width:650px;color:#657184;line-height:1.8}
 .library-cta .button-primary{flex-shrink:0}
 .bookshelf-cta{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:3rem;padding:4.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#e9edf2}.bookshelf-copy h2{max-width:650px;margin:.6rem 0 1rem;font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;letter-spacing:-.045em}.bookshelf-copy>p:not(.section-overline){max-width:650px;color:#657184;line-height:1.8}.bookshelf-link{display:inline-flex;gap:1rem;margin-top:1rem;padding:.85rem 1.1rem;background:#d6b36a;color:#101827;text-decoration:none;font-weight:650}.bookshelf-covers{display:flex;align-items:center;justify-content:center;gap:.7rem;min-height:250px;padding:1.5rem;background:linear-gradient(135deg,#101b2c,#263d59)}.bookshelf-covers img{width:22%;max-height:210px;object-fit:contain;box-shadow:0 12px 26px rgba(0,0,0,.25)}
-@media(max-width:850px){.home-section{grid-template-columns:1fr;gap:1.5rem}.section-aside{align-items:center}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pathways-grid{grid-template-columns:1fr}.pathway-card>p{min-height:0}.hero-side-note{display:none}}
+.roadmap-teaser{display:flex;align-items:center;justify-content:space-between;gap:3rem;padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f5f7fa}.roadmap-teaser-inner{max-width:760px}.roadmap-teaser .section-overline{color:#d6b36a}.roadmap-teaser h2{max-width:720px;margin:.6rem 0 1rem;font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;letter-spacing:-.04em}.roadmap-teaser p:not(.section-overline){max-width:680px;color:#aab5c5;line-height:1.85}.roadmap-teaser a{display:inline-flex;align-items:center;gap:1rem;margin-top:1rem;padding:.85rem 1.1rem;background:#d6b36a;color:#101827;text-decoration:none;font-weight:700}.roadmap-teaser-mark{display:flex;flex-direction:column;align-items:center;gap:.8rem;color:rgba(214,179,106,.65)}.roadmap-teaser-mark span{display:grid;place-items:center;width:150px;height:150px;border:1px solid rgba(214,179,106,.4);border-radius:50%;font:500 3rem var(--font-mono)}.roadmap-teaser-mark small{font:.58rem var(--font-mono);letter-spacing:.16em;color:#8e9aad}
+@media(max-width:850px){.roadmap-teaser{align-items:flex-start}.roadmap-teaser-mark{display:none}.home-section{grid-template-columns:1fr;gap:1.5rem}.section-aside{align-items:center}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pathways-grid{grid-template-columns:1fr}.pathway-card>p{min-height:0}.hero-side-note{display:none}}
 @media(max-width:600px){.hero-v2{min-height:600px;padding-bottom:5rem}.hero-v2 h1{font-size:clamp(3rem,15vw,5rem)}.hero-bottomline{flex-wrap:wrap;justify-content:flex-start;gap:.7rem 1.2rem}.metric-strip{grid-template-columns:repeat(2,1fr);gap:1rem}.metric-strip>div{padding:.2rem .6rem}.metric-strip>div:nth-child(odd){border-inline-start:0;padding-inline-start:0}.metric-strip strong{font-size:1.55rem}.featured-grid,.scope-grid-v2{grid-template-columns:1fr}.featured-card{min-height:230px}.section-heading-row,.library-cta{align-items:flex-start;flex-direction:column}.library-cta .button-primary{width:100%}}
 @media(prefers-reduced-motion:reduce){.button-primary,.button-secondary,.button-outline,.featured-card{transition:none}}
 </style>
