@@ -10,7 +10,7 @@ This catalogue maps the 100 entries supplied for the project to the repository's
 
 Each entry has one primary domain. Where a project is relevant to additional domains, the website displays it in each relevant category and the README adds a cross-reference to the canonical full entry. This avoids repeating the same long description and image throughout the root README.
 
-The current set contains 100 numbered entries and 93 distinct GitHub repositories. The count includes deliberate cross-references, two GitHub topic directories, and one unverified GreenLang discovery lead. A directory or discovery lead is not represented as a deployable software project.
+The current set contains 100 numbered entries and 93 distinct GitHub repositories. The remaining seven entries comprise three deliberate cross-references, two GitHub topic directories, and two unverified discovery entries (Midaz and GreenLang). A directory or discovery lead is not represented as a deployable software project.
 
 ## Website presentation
 
@@ -41,7 +41,8 @@ A `listed` status must not be interpreted as a finding that a repository is acti
 
 ## Corrections and qualifications
 
-- **GreenLang:** the supplied `greenlang-ai/greenlang` repository address did not resolve as a public repository during this review. The entry remains visible as an explicitly unverified discovery lead. It is not counted as a validated repository.
+- **Midaz:** the supplied `LerianStudio/midaz` repository address did not resolve during the automated GitHub API check. The entry points to the LerianStudio repository directory for discovery and remains explicitly unverified.
+- **GreenLang:** the supplied `greenlang-ai/greenlang` repository address did not resolve as a public repository during this review. The entry points to GitHub repository search and remains explicitly unverified. Neither discovery entry is counted as a validated repository.
 - **PACTA:** the linked PACTA analysis code is available at [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis), but that repository is archived. PACTA's official software page also explains that underlying company and financial datasets are subject to separate data licensing.
 - **Aave V3:** the supplied `aave-v3-core` repository is archived and identifies itself as deprecated. The catalogue points to [aave-v3-origin](https://github.com/aave/aave-v3-origin) as the V3 Origin codebase instead.
 - **Moov Wire20022:** the repository describes itself as deprecated and directs users to [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022).
