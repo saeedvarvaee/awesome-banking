@@ -572,6 +572,22 @@ const accessLabels = {
             <section class="supervisory-directory"><h4>Separate supervisory and deposit-insurance authorities</h4><p>These bodies should not be mislabelled as central banks. Some central banks also supervise banks, while other jurisdictions assign supervision or deposit insurance to separate agencies.</p><div class="directory-grid">{supervisoryAuthorities.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction}</small><p>{item.role}</p></article>)}</div></section>
           </section>
         ) : null}
+        {guide.sustainableSections?.length ? (
+          <section class="domain-library sustainable-finance-library">
+            <p class="section-kicker">09 / SUSTAINABLE AND GREEN FINANCE</p>
+            <h3>Climate risk, transition finance, standards, banking programmes and analytical tools</h3>
+            <p class="domain-intro">A curated map of primary institutions, disclosure and accounting standards, climate and nature data, sustainable debt frameworks, regulatory sources, bank programmes and open-source research. Voluntary standards are not legislation; project inclusion is not a production endorsement.</p>
+            {guide.sustainableSections.map((section) => (
+              <div class="blockchain-resource-group">
+                <h4>{section.title}</h4><p>{section.description}</p>
+                <div class="domain-card-grid">{section.items.map((item) => (
+                  <article><h4><a href={item.url} target="_blank" rel="noopener noreferrer">{item.name} ↗</a></h4><p>{item.description}</p></article>
+                ))}</div>
+              </div>
+            ))}
+            <p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/SUSTAINABLE_AND_GREEN_FINANCE.md">Open the complete sustainable and green finance field guide ↗</a></p>
+          </section>
+        ) : null}
         {guide.cyberSections?.length ? (
           <section class="domain-library cyber-library">
             <p class="section-kicker">08 / BANKING CYBERSECURITY AND OPERATIONAL RESILIENCE</p>
