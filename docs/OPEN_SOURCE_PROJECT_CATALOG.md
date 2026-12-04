@@ -45,6 +45,7 @@ A `listed` status must not be interpreted as a finding that a repository is acti
 - **GreenLang:** the supplied `greenlang-ai/greenlang` repository address did not resolve as a public repository during this review. The entry points to GitHub repository search and remains explicitly unverified. Neither discovery entry is counted as a validated repository.
 - **PACTA:** the linked PACTA analysis code is available at [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis), but that repository is archived. PACTA's official software page also explains that underlying company and financial datasets are subject to separate data licensing.
 - **Aave V3:** the supplied `aave-v3-core` repository is archived and identifies itself as deprecated. The catalogue points to [aave-v3-origin](https://github.com/aave/aave-v3-origin) as the V3 Origin codebase instead.
+- **T-REX and Moov Wire:** GitHub marks both upstream repositories as archived. Their entries are labelled archived and should be treated as historical references rather than actively maintained dependencies.
 - **Moov Wire20022:** the repository describes itself as deprecated and directs users to [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022).
 - **Open Banking and FinTech topic pages:** these are discovery directories on GitHub, not individual software packages.
 - **Cross-references:** Hyperledger Fabric, Apache Fineract and vectorbt are given one full canonical entry each. Their other relevant domains link back to that entry.
