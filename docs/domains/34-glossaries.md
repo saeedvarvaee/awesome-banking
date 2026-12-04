@@ -1,4 +1,4 @@
-[← Previous: Banking in Different Regions](33-regional-banking.md) · [Next: Open-Source Communities →](35-open-source.md)
+[← Previous: Banking in Different Regions](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Next: Open-Source Communities →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/35-open-source.md)
 
 ## 34. Glossaries and Reference Libraries
 
@@ -381,4 +381,4 @@ For a high-quality, maintainable glossary entry, capture the following fields:
 
 ---
 
-[← Previous: Banking in Different Regions](33-regional-banking.md) · [Next: Open-Source Communities →](35-open-source.md)
+[← Previous: Banking in Different Regions](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Next: Open-Source Communities →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/35-open-source.md)
