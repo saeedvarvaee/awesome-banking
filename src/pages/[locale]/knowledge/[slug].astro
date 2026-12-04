@@ -113,6 +113,7 @@ const accessLabels = {
         <p class="section-kicker">02 / LIBRARY</p><h2>{copy.resources}</h2>
         {related.length ? related.map((resource) => (
           <article class="resource-card">
+            {resource.image ? <a class="resource-image" href={resource.url} target="_blank" rel="noopener noreferrer" aria-label={resource.title}><img src={resource.image} alt={resource.publisher + ' logo'} loading="lazy" /></a> : null}
             <div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
             <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3>
             <p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
@@ -780,5 +781,10 @@ const accessLabels = {
 @media(max-width:980px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.project-grid{grid-template-columns:1fr}}
 
+
+.resource-image{display:flex;align-items:center;justify-content:center;min-height:112px;margin:-1.1rem -1.1rem 1rem;padding:1.2rem;background:linear-gradient(135deg,rgba(13,25,43,.96),rgba(31,48,70,.92));border-bottom:1px solid rgba(214,179,106,.22);overflow:hidden}
+.resource-image img{display:block;width:auto;max-width:min(70%,220px);height:64px;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(0,0,0,.18))}
+.resource-card:has(.resource-image){overflow:hidden}
+@media(max-width:640px){.resource-image{min-height:92px}.resource-image img{height:52px}}
 </style>
 
