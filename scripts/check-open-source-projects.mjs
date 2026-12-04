@@ -1,44 +1,117 @@
-import { readFile } from 'node:fs/promises';
+import { readFile, mkdir, writeFile, appendFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const projects = JSON.parse(await readFile(new URL('../src/data/open-source-projects.json', import.meta.url), 'utf8'));
-const repositories = [...new Set(projects.map((project) => project.repo).filter(Boolean))];
+const repositories = [...new Set(projects.map((project) => project.repo).filter(Boolean))].sort();
 const token = process.env.GITHUB_TOKEN;
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
 const warnings = [];
-let cursor = 0;
 const results = [];
+let cursor = 0;
+const now = Date.now();
+const day = 24 * 60 * 60 * 1000;
 
 async function worker() {
   while (cursor < repositories.length) {
     const repo = repositories[cursor++];
-    const response = await fetch('https://api.github.com/repos/' + repo, {
-      headers: {
-        Accept: 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-        ...(token ? { Authorization: 'Bearer ' + token } : {}),
-      },
-    });
-    if (!response.ok) {
-      failures.push(repo + ': GitHub API returned HTTP ' + response.status);
-      continue;
+    try {
+      const response = await fetch('https://api.github.com/repos/' + repo, {
+        headers: {
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
+          'User-Agent': 'Awesome-Banking-Project-Maintenance/1.0',
+          ...(token ? { Authorization: 'Bearer ' + token } : {}),
+        },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (!response.ok) {
+        failures.push(repo + ': GitHub API returned HTTP ' + response.status);
+        results.push({ repo, verification: 'unavailable', httpStatus: response.status });
+        continue;
+      }
+
+      const data = await response.json();
+      const linkedProjects = projects.filter((project) => project.repo === repo);
+      const catalogueStatuses = [...new Set(linkedProjects.map((project) => project.status))];
+      const lastPushAt = data.pushed_at ?? null;
+      const daysSincePush = lastPushAt ? Math.max(0, Math.floor((now - Date.parse(lastPushAt)) / day)) : null;
+      const maintenanceSignal = data.archived ? 'archived'
+        : daysSincePush === null ? 'unknown'
+        : daysSincePush > 365 ? 'no-push-in-12-months'
+        : 'recent-activity';
+
+      if (data.archived && linkedProjects.some((project) => project.status !== 'archived')) {
+        failures.push(repo + ': upstream is archived but catalogue lifecycle status is not archived.');
+      }
+      if (!data.archived && linkedProjects.some((project) => project.status === 'archived')) {
+        failures.push(repo + ': catalogue marks this repository archived, but GitHub does not.');
+      }
+      if (maintenanceSignal === 'no-push-in-12-months') {
+        warnings.push(repo + ': no push activity for ' + daysSincePush + ' days; editorial review recommended.');
+      }
+
+      results.push({
+        repo: data.full_name,
+        verification: 'verified',
+        archived: data.archived,
+        maintenanceSignal,
+        pushedAt: lastPushAt,
+        daysSincePush,
+        stars: data.stargazers_count,
+        forks: data.forks_count,
+        license: data.license?.spdx_id ?? null,
+        catalogueStatuses,
+        projectIds: linkedProjects.map((project) => project.id),
+      });
+    } catch (error) {
+      failures.push(repo + ': ' + String(error?.message ?? error));
+      results.push({ repo, verification: 'unavailable', error: String(error?.message ?? error) });
     }
-    const data = await response.json();
-    const linkedProjects = projects.filter((project) => project.repo === repo);
-    if (linkedProjects.some((project) => project.status === 'archived') && !data.archived) {
-      failures.push(repo + ': catalogue marks this repository archived, but GitHub does not.');
-    }
-    if (data.archived && linkedProjects.some((project) => project.status === 'listed')) {
-      warnings.push(repo + ': repository is archived; review the catalogue lifecycle label.');
-    }
-    results.push({ repo: data.full_name, archived: data.archived, stars: data.stargazers_count, pushed_at: data.pushed_at, license: data.license?.spdx_id ?? null });
   }
 }
-await Promise.all(Array.from({ length: 8 }, () => worker()));
-if (failures.length) {
-  console.error('Open-source repository verification failed:');
-  for (const failure of failures) console.error('- ' + failure);
-  process.exit(1);
+
+await Promise.all(Array.from({ length: 8 }, worker));
+results.sort((a, b) => a.repo.localeCompare(b.repo));
+const checkedAt = new Date().toISOString();
+const summary = {
+  total: results.length,
+  verified: results.filter((item) => item.verification === 'verified').length,
+  unavailable: results.filter((item) => item.verification !== 'verified').length,
+  archived: results.filter((item) => item.maintenanceSignal === 'archived').length,
+  recentActivity: results.filter((item) => item.maintenanceSignal === 'recent-activity').length,
+  noPushIn12Months: results.filter((item) => item.maintenanceSignal === 'no-push-in-12-months').length,
+  unknown: results.filter((item) => item.maintenanceSignal === 'unknown').length,
+};
+const report = { checkedAt, catalogueEntries: projects.length, uniqueRepositories: repositories.length, summary, warnings, failures, results };
+const outDir = path.join(root, 'reports');
+await mkdir(outDir, { recursive: true });
+await writeFile(path.join(outDir, 'project-repository-health.json'), JSON.stringify(report, null, 2) + '\n');
+
+console.log(JSON.stringify({ checkedAt, catalogueEntries: projects.length, uniqueRepositories: repositories.length, summary, warnings, failures }, null, 2));
+if (process.env.GITHUB_STEP_SUMMARY) {
+  const lines = [
+    '## Upstream project maintenance signals',
+    '',
+    '- Checked at: ' + checkedAt,
+    '- Catalogue entries: ' + projects.length,
+    '- Unique repositories checked: ' + repositories.length,
+    '- Verified: ' + summary.verified,
+    '- Unavailable: ' + summary.unavailable,
+    '- Archived: ' + summary.archived,
+    '- Recent push activity (12 months): ' + summary.recentActivity,
+    '- No push in 12 months: ' + summary.noPushIn12Months,
+    '- Unknown activity: ' + summary.unknown,
+    '',
+    'Recent push activity is not proof of active maintenance, security or production readiness.',
+    warnings.length ? '' : '',
+    ...warnings.map((item) => '- Review: ' + item),
+  ];
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.filter((line) => line !== '').join('\n') + '\n');
 }
-for (const warning of warnings) console.warn('WARNING: ' + warning);
-console.log('Verified ' + results.length + ' unique public GitHub repositories referenced by ' + projects.length + ' catalogue entries.');
-console.log('Repository metadata checked: existence, archive state, current stars, last push and declared license.');
+if (failures.length) {
+  console.error('Open-source project verification failed:');
+  for (const failure of failures) console.error('- ' + failure);
+  process.exitCode = 1;
+}
