@@ -25,7 +25,7 @@ The 4 December 2026 run checked 71 curated URLs:
 - 0 returned transient 5xx errors.
 - 3 were inconclusive because the server returned HTTP 403.
 
-The five inconclusive destinations were:
+The three inconclusive destinations were:
 
 - FATF Recommendations — `https://www.fatf-gafi.org/en/topics/fatf-recommendations.html`
 - FATF Guidance and Best Practices — `https://www.fatf-gafi.org/en/publications.html`
