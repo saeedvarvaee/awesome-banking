@@ -52,7 +52,7 @@ jobs:
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
-      - name: Validate 100-project catalog and README category synchronization
+      - name: Validate 105-project catalog and README category synchronization
         run: npm run check:projects
 
       - name: Verify upstream GitHub repositories
