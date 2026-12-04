@@ -7,8 +7,9 @@
 
 [الموقع العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [مركز المعرفة](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/) · [مكتبة المصادر](https://saeedvarvaee.github.io/awesome-banking/ar/resources/) · [مستودع GitHub](https://github.com/saeedvarvaee/awesome-banking)
 
-**اللغات:** [English](README.md) · [فارسی](README.fa.md) · العربية · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="معاينة مشروع Awesome Banking" width="100%" /></a>
 
+**Languages / اللغات / زبان‌ها:** [English](README.md) · [فارسی](README.fa.md) · العربية · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 </div>
 
 ---
@@ -30,45 +31,47 @@ Awesome Banking مشروع معرفي مفتوح ومستقل يهدف إلى ت
 
 ## خريطة المعرفة: ٣٥ مجالاً
 
-١. أساسيات الخدمات المصرفية  
-٢. البنوك المركزية والاقتصاد النقدي  
-٣. الخدمات المصرفية التجارية والتجزئة  
-٤. الخدمات المصرفية للشركات والاستثمار  
-٥. الصيرفة والتمويل الإسلامي  
-٦. المحاسبة المصرفية والتحليل المالي  
-٧. التنظيم والرقابة المصرفية  
-٨. إدارة المخاطر المصرفية  
-٩. الخزانة وإدارة الأصول والخصوم والسيولة  
-١٠. الأسواق المالية وأسواق رأس المال  
-١١. المدفوعات والبنية التحتية المالية  
-١٢. الخدمات المصرفية الرقمية والبنوك الجديدة  
-١٣. منظومة التكنولوجيا المالية  
-١٤. الخدمات المصرفية المفتوحة والتمويل المفتوح  
-١٥. الأنظمة المصرفية الأساسية  
-١٦. الذكاء الاصطناعي في الخدمات المصرفية  
-١٧. البيانات والتحليلات المصرفية  
-١٨. البلوك تشين والأصول الرقمية والترميز  
-١٩. مكافحة غسل الأموال ومعرفة العميل والجرائم المالية  
-٢٠. الأمن السيبراني والمرونة التشغيلية  
-٢١. تمويل التجارة والخدمات المصرفية الدولية  
-٢٢. التمويل المستدام والأخضر  
-٢٣. الشمول المالي وتمويل التنمية  
-٢٤. أبحاث ومنشورات القطاع المصرفي  
-٢٥. التكنولوجيا والبرمجيات المصرفية  
-٢٦. البيانات ومجموعات البيانات المالية  
-٢٧. موارد المطورين وواجهات البرمجة  
-٢٨. الكتب وقوائم القراءة  
-٢٩. الدورات عبر الإنترنت والشهادات  
-٣٠. قنوات يوتيوب والبودكاست  
-٣١. الجمعيات المصرفية والشبكات المهنية  
-٣٢. المسارات المهنية والتطوير المهني  
-٣٣. الخدمات المصرفية في مناطق العالم  
-٣٤. المسارد والمراجع  
-٣٥. مجتمعات البرمجيات مفتوحة المصدر
+1. [أساسيات الخدمات المصرفية](docs/domains/01-banking-fundamentals.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/banking-fundamentals/)
+2. [البنوك المركزية والاقتصاد النقدي](docs/domains/02-central-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/central-banking/)
+3. [الخدمات المصرفية التجارية والتجزئة](docs/domains/03-commercial-retail-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/commercial-retail-banking/)
+4. [الخدمات المصرفية للشركات والاستثمار](docs/domains/04-corporate-investment-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/corporate-investment-banking/)
+5. [الصيرفة والتمويل الإسلامي](docs/domains/05-islamic-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/islamic-banking/)
+6. [المحاسبة المصرفية والتحليل المالي](docs/domains/06-banking-accounting.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/banking-accounting/)
+7. [التنظيم والرقابة المصرفية](docs/domains/07-regulation-supervision.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/regulation-supervision/)
+8. [إدارة المخاطر المصرفية](docs/domains/08-risk-management.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/risk-management/)
+9. [الخزانة وإدارة الأصول والخصوم والسيولة](docs/domains/09-treasury-alm.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/treasury-alm/)
+10. [الأسواق المالية وأسواق رأس المال](docs/domains/10-financial-markets.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/financial-markets/)
+11. [المدفوعات والبنية التحتية المالية](docs/domains/11-payments-infrastructure.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/payments-infrastructure/)
+12. [الخدمات المصرفية الرقمية والبنوك الجديدة](docs/domains/12-digital-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/digital-banking/)
+13. [منظومة التكنولوجيا المالية](docs/domains/13-fintech.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/fintech/)
+14. [الخدمات المصرفية المفتوحة والتمويل المفتوح](docs/domains/14-open-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/open-banking/)
+15. [الأنظمة المصرفية الأساسية](docs/domains/15-core-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/core-banking/)
+16. [الذكاء الاصطناعي في الخدمات المصرفية](docs/domains/16-ai-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/ai-banking/)
+17. [البيانات والتحليلات المصرفية](docs/domains/17-banking-data-analytics.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/banking-data-analytics/)
+18. [البلوك تشين والأصول الرقمية والترميز](docs/domains/18-blockchain-tokenization.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/blockchain-tokenization/)
+19. [مكافحة غسل الأموال ومعرفة العميل والجرائم المالية](docs/domains/19-aml-kyc.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/aml-kyc/)
+20. [الأمن السيبراني والمرونة التشغيلية](docs/domains/20-cyber-resilience.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/cyber-resilience/)
+21. [تمويل التجارة والخدمات المصرفية الدولية](docs/domains/21-trade-finance.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/trade-finance/)
+22. [التمويل المستدام والأخضر](docs/domains/22-sustainable-finance.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/sustainable-finance/)
+23. [الشمول المالي وتمويل التنمية](docs/domains/23-financial-inclusion.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/financial-inclusion/)
+24. [أبحاث ومنشورات القطاع المصرفي](docs/domains/24-banking-research.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/banking-research/)
+25. [التكنولوجيا والبرمجيات المصرفية](docs/domains/25-banking-software.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/banking-software/)
+26. [البيانات ومجموعات البيانات المالية](docs/domains/26-financial-datasets.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/financial-datasets/)
+27. [موارد المطورين وواجهات البرمجة](docs/domains/27-developer-resources.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/developer-resources/)
+28. [الكتب وقوائم القراءة](docs/domains/28-books.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/books/)
+29. [الدورات عبر الإنترنت والشهادات](docs/domains/29-courses.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/courses/)
+30. [قنوات يوتيوب والبودكاست](docs/domains/30-media.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/media/)
+31. [الجمعيات المصرفية والشبكات المهنية](docs/domains/31-associations.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/associations/)
+32. [المسارات المهنية والتطوير المهني](docs/domains/32-careers.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/careers/)
+33. [الخدمات المصرفية في مناطق العالم](docs/domains/33-regional-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/regional-banking/)
+34. [المسارد والمراجع](docs/domains/34-glossaries.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/glossaries/)
+35. [مجتمعات البرمجيات مفتوحة المصدر](docs/domains/35-open-source.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/open-source/)
 
 يمكن استكشاف الصفحات المتخصصة عبر [مركز المعرفة باللغة العربية](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/).
 
 ## مكتبة المصادر
+
+يرتبط كل مجال بدليل تفصيلي مستقل في المستودع، كما تتوفر صفحة الويب المحلية لاستكشاف المحتوى المترجم.
 
 تضم المكتبة مؤسسات رسمية ومعايير وأبحاثاً وبيانات وأدوات برمجية ومواد تعليمية. وترتبط السجلات، قدر الإمكان، بالناشر أو الجهة الأصلية مع توضيح نوع المصدر وشروط الوصول إليه.
 
@@ -92,51 +95,3 @@ Awesome Banking مشروع معرفي مفتوح ومستقل يهدف إلى ت
 ## الترخيص
 
 يُنشر المشروع وفق الترخيص المحدد في ملف [LICENSE](LICENSE). وتبقى حقوق المواد الخارجية لأصحابها وناشريها الأصليين.
-
----
-
-## خريطة تفصيلية للمجالات المصرفية الـ35
-
-عناوين المجالات وأوصافها مترجمة هنا. لا تزال الأدلة التخصصية الكاملة قيد الترجمة والمراجعة المستقلة. وإلى حين نشر كل ترجمة كاملة، تقود الروابط إلى النص المرجعي الإنجليزي.
-
-| # | المجال | الوصف | الدليل المرجعي |
-|---:|---|---|---|
-| 01 | أساسيات العمل المصرفي | يتناول الوظائف الأساسية للبنوك والوساطة المالية والميزانيات العمومية ونماذج الأعمال ودور البنوك في النظام المالي. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#01-banking-fundamentals) |
-| 02 | البنوك المركزية والاقتصاد النقدي | يغطي السياسة النقدية وعمليات البنك المركزي وخلق النقود وانتقال أسعار الفائدة والتصميم المؤسسي للنظام النقدي. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#02-central-banking-and-monetary-economics) |
-| 03 | الخدمات المصرفية التجارية والتجزئة | يتناول أنواع البنوك التجارية وبنوك التجزئة ونماذج الأعمال ومنتجات الودائع والتمويل وخدمات الأفراد والمنشآت واقتصاد العملاء والفروع ومنصات التكنولوجيا المالية وخطط الأعمال المصرفية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#03-commercial-and-retail-banking) |
-| 04 | الخدمات المصرفية للشركات والاستثمار | يغطي تمويل الشركات وأسواق الدين والأسهم والاكتتاب والاستشارات وعمليات الاندماج والاستحواذ والخدمات المؤسسية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#04-corporate-and-investment-banking) |
-| 05 | الصيرفة والتمويل الإسلامي | يشرح العقود المتوافقة مع الشريعة والحوكمة الشرعية وإدارة السيولة وهياكل الأسواق المالية الإسلامية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#05-islamic-banking-and-finance) |
-| 06 | المحاسبة المصرفية والتحليل المالي | يتناول القوائم المالية للبنوك ومعايير المحاسبة والخسائر الائتمانية المتوقعة وهامش الفائدة وقياس الأداء. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#06-banking-accounting-and-financial-analysis) |
-| 07 | التنظيم والرقابة المصرفية | يغطي القوانين والهياكل الرقابية ومعايير بازل ورأس المال والسيولة والفحص والتقييم الإشرافي والإبلاغ وإنفاذ القواعد ومكافحة الجرائم المالية وإدارة الأزمات وتسوية البنوك وضمان الودائع، مع مقارنة بين الدول ودراسة لإطار إيران. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#07-banking-regulation-and-supervision) |
-| 08 | إدارة المخاطر المصرفية | يتناول تحديد وقياس ومراقبة وضبط مخاطر الائتمان والسوق والسيولة والتشغيل والنماذج. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#08-banking-risk-management) |
-| 09 | الخزينة وإدارة الأصول والخصوم والسيولة | يغطي إدارة الميزانية العمومية والتمويل واحتياطيات السيولة وتسعير تحويل الأموال ومخاطر أسعار الفائدة في الدفتر المصرفي. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#09-treasury-alm-and-liquidity-management) |
-| 10 | الأسواق المالية وأسواق رأس المال | يتناول أسواق النقد والدخل الثابت والعملات والمشتقات والأوراق المالية وآليات اكتشاف الأسعار. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#10-financial-markets-and-capital-markets) |
-| 11 | المدفوعات والبنية التحتية المالية | يتناول هندسة واقتصاد أنظمة الدفع، ومسارات التجزئة والجملة، والبطاقات والمدفوعات الفورية، والرسائل المالية وISO 20022، والمقاصة والتسوية، والمدفوعات العابرة للحدود، والمراسلة المصرفية، وقبول التجار، والمحافظ، والاحتيال والمرونة ونماذج إيرادات مزودي خدمات الدفع. كما يحلل بنية المدفوعات الإيرانية، بما فيها شتاب وشاپرک وساتنا وبايا وپل وسپام وأنظمة الشيكات. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#11-payments-and-financial-infrastructure) |
-| 12 | الخدمات المصرفية الرقمية والبنوك الجديدة | يتناول الخدمات الرقمية ونماذج التشغيل القائمة على المنصات والبنوك الجديدة والخدمات المصرفية المدمجة وتجربة العملاء. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_01_12.md#12-digital-banking-and-neobanks) |
-| 13 | منظومة التكنولوجيا المالية | يغطي الابتكار التقني في الخدمات المالية ونماذج الأعمال والبنية التحتية والأطر التنظيمية للتكنولوجيا المالية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#13-fintech-ecosystem) |
-| 14 | المصرفية المفتوحة والتمويل المفتوح | يتناول مشاركة البيانات بموافقة العميل وواجهات API المالية والتشغيل البيني وقابلية نقل البيانات وأمن الوصول. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#14-open-banking-and-open-finance) |
-| 15 | الأنظمة المصرفية الأساسية | يغطي بنية منصات معالجة المعاملات والدفاتر الأساسية ومعالجة الحسابات ومحركات المدفوعات وتحديث الأنظمة المصرفية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#15-core-banking-systems) |
-| 16 | الذكاء الاصطناعي في الخدمات المصرفية | يتناول التعلم الآلي والذكاء الاصطناعي التوليدي في الائتمان وكشف الاحتيال ومعالجة المستندات وحوكمة النماذج. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#16-artificial-intelligence-in-banking) |
-| 17 | البيانات والتحليلات المصرفية | يغطي هندسة البيانات المصرفية وقواعد البيانات العلائقية وNoSQL ومنصات Oracle والمنصات المؤسسية وهندسة البيانات ومستودعات البيانات والحوكمة والجودة وتتبع المصدر والتحليلات المتقدمة والذكاء الاصطناعي والخصوصية وأمن قواعد البيانات والمرونة السيبرانية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#17-banking-data-and-analytics) |
-| 18 | البلوك تشين والأصول الرقمية والترميز | يتناول السجلات الموزعة والودائع المرمّزة والنقود الرقمية والأصول الواقعية والتسوية بالعقود الذكية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#18-blockchain-digital-assets-and-tokenization) |
-| 19 | مكافحة غسل الأموال ومعرفة العميل والجرائم المالية | يغطي العناية الواجبة بالعملاء وفحص العقوبات ومراقبة المعاملات والملكية المستفيدة والوقاية من الجرائم المالية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#19-aml-kyc-and-financial-crime) |
-| 20 | الأمن السيبراني والمرونة التشغيلية | يتناول المخاطر السيبرانية واعتماد المؤسسات على الأطراف الثالثة واستمرارية الأعمال والاستجابة للحوادث ومرونة الخدمات المالية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#20-cybersecurity-and-operational-resilience) |
-| 21 | تمويل التجارة والخدمات المصرفية الدولية | يتناول دورة التجارة الدولية والاعتمادات المستندية والتحصيلات والضمانات وتمويل الاستيراد والتصدير وسلاسل الإمداد والمصارف المراسلة ومعايير SWIFT وISO 20022 والجمارك والتصنيف والتقييم والمنشأ والعقوبات وضوابط التصدير وتمويل السلع والتجارة الرقمية ومخاطر المعاملات العابرة للحدود. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#21-trade-finance-and-international-banking) |
-| 22 | التمويل المستدام والأخضر | يتناول المخاطر المناخية والسندات الخضراء وتمويل التحول والإفصاح المستدام ودمج الاعتبارات البيئية في العمل المصرفي. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#22-sustainable-and-green-finance) |
-| 23 | الشمول المالي وتمويل التنمية | يغطي الوصول إلى الخدمات المالية وتكلفتها وتقديمها بمسؤولية للأسر والمنشآت المحرومة من الخدمات. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#23-financial-inclusion-and-development-finance) |
-| 24 | البحوث والمنشورات المصرفية | يجمع البحوث الأكاديمية والسياساتية حول البنوك والأنظمة النقدية والاستقرار المالي والتنظيم والابتكار. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#24-banking-research-and-publications) |
-| 25 | التكنولوجيا والبرمجيات المصرفية | يعرض المنصات مفتوحة المصدر والبرمجيات المؤسسية وأدوات الهندسة المستخدمة في الخدمات المالية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#25-banking-technology-and-software) |
-| 26 | البيانات ومجموعات البيانات المالية | يعرض المؤشرات المالية الكلية والإحصاءات المصرفية وبيانات الأسواق والائتمان ومجموعات البيانات البحثية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#26-financial-data-and-datasets) |
-| 27 | موارد المطورين وواجهات API | يغطي الوثائق التقنية ومعايير API والبيئات التجريبية والبروتوكولات وأدوات تطوير الأنظمة المالية. | [قراءة](docs/KNOWLEDGE_HUB_DOMAINS_13_27.md#27-developer-resources-and-apis) |
-| 28 | الكتب وقوائم القراءة | يعرض الكتب الدراسية والمراجع المهنية المختارة في المصارف والاقتصاد النقدي والتمويل وإدارة المخاطر والتكنولوجيا. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#28-books-biographies-and-financial-history) |
-| 29 | الدورات عبر الإنترنت والشهادات | يجمع برامج تعليمية منظمة من البنوك المركزية والجامعات والهيئات المهنية والمنصات التعليمية المعروفة. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#29-online-courses-and-certifications) |
-| 30 | القنوات الإعلامية والبودكاست | يعرض الإحاطات المؤسسية والنقاشات المتخصصة والبودكاست البحثي والمواد التعليمية للمهنيين الماليين. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#30-youtube-channels-and-podcasts) |
-| 31 | الجمعيات المصرفية والشبكات المهنية | يعرض الجمعيات الصناعية والهيئات المهنية والشبكات المتخصصة الداعمة للممارسة المصرفية والمالية. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#31-banking-associations-and-professional-networks) |
-| 32 | المسارات الوظيفية والتطوير المهني المصرفي | يتناول المسارات الوظيفية والمهارات والمؤهلات المهنية والكفاءات العملية في الخدمات المالية. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#32-banking-careers-and-professional-development) |
-| 33 | الخدمات المصرفية في مناطق العالم | يقارن الأنظمة المصرفية والبنوك المركزية والقواعد التنظيمية وهياكل الأسواق المالية في مناطق العالم. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#33-banking-in-different-regions) |
-| 34 | المسارد والمراجع | يجمع التعريفات الموثوقة والمصطلحات المصرفية والتنظيمية ومعايير الدفع والمراجع المالية. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#34-glossaries-and-reference-libraries) |
-| 35 | مجتمعات البرمجيات مفتوحة المصدر | يعرض المجتمعات والمشروعات مفتوحة المصدر ذات الصلة بالمصارف والسجلات المالية والمدفوعات والبنية التحتية. | [قراءة](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#35-open-source-communities) |
-
-### الكتب وقوائم القراءة
-
-[فهرس الكتب الكامل مع الأغلفة والمؤلفين والموضوعات وروابط الناشرين](docs/BOOKS_AND_READING_LISTS.md)
