@@ -7,8 +7,9 @@
 
 [وب‌سایت فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مرکز دانش](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/) · [کتابخانه منابع](https://saeedvarvaee.github.io/awesome-banking/fa/resources/) · [مخزن GitHub](https://github.com/saeedvarvaee/awesome-banking)
 
-**زبان‌ها:** [English](README.md) · فارسی · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="پیش‌نمایش پروژه Awesome Banking" width="100%" /></a>
 
+**Languages / اللغات / زبان‌ها:** [English](README.md) · فارسی · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 </div>
 
 ---
@@ -36,47 +37,49 @@ Awesome Banking یک پروژه دانش‌باز و مستقل برای ساز�
 
 ## نقشه دانش: ۳۵ حوزه تخصصی
 
-۱. مبانی بانکداری  
-۲. بانکداری مرکزی و اقتصاد پولی  
-۳. بانکداری تجاری و خرد  
-۴. بانکداری شرکتی و سرمایه‌گذاری  
-۵. بانکداری و مالی اسلامی  
-۶. حسابداری بانکی و تحلیل مالی  
-۷. مقررات و نظارت بانکی  
-۸. مدیریت ریسک بانکی  
-۹. خزانه‌داری، مدیریت دارایی و بدهی و نقدینگی  
-۱۰. بازارهای مالی و بازار سرمایه  
-۱۱. پرداخت‌ها و زیرساخت مالی  
-۱۲. بانکداری دیجیتال و نئوبانک‌ها  
-۱۳. زیست‌بوم فین‌تک  
-۱۴. بانکداری باز و امور مالی باز  
-۱۵. سامانه‌های بانکداری متمرکز  
-۱۶. هوش مصنوعی در بانکداری  
-۱۷. داده و تحلیل‌گری بانکی  
-۱۸. بلاکچین، دارایی دیجیتال و توکنیزه‌سازی  
-۱۹. مبارزه با پول‌شویی، شناخت مشتری و جرایم مالی  
-۲۰. امنیت سایبری و تاب‌آوری عملیاتی  
-۲۱. تأمین مالی تجارت و بانکداری بین‌الملل  
-۲۲. مالی پایدار و تأمین مالی سبز  
-۲۳. شمول مالی و تأمین مالی توسعه  
-۲۴. پژوهش‌ها و انتشارات بانکداری  
-۲۵. فناوری و نرم‌افزارهای بانکی  
-۲۶. داده‌ها و مجموعه‌داده‌های مالی  
-۲۷. منابع توسعه‌دهندگان و رابط‌های برنامه‌نویسی  
-۲۸. کتاب‌ها و فهرست‌های مطالعاتی  
-۲۹. دوره‌های آنلاین و گواهی‌نامه‌ها  
-۳۰. کانال‌های یوتیوب و پادکست‌ها  
-۳۱. انجمن‌های بانکی و شبکه‌های حرفه‌ای  
-۳۲. مسیرهای شغلی و توسعه حرفه‌ای در بانکداری  
-۳۳. بانکداری در مناطق مختلف جهان  
-۳۴. واژه‌نامه‌ها و کتابخانه‌های مرجع  
-۳۵. جوامع متن‌باز
+1. [مبانی بانکداری](docs/domains/01-banking-fundamentals.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/banking-fundamentals/)
+2. [بانکداری مرکزی و اقتصاد پولی](docs/domains/02-central-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/central-banking/)
+3. [بانکداری تجاری و خرد](docs/domains/03-commercial-retail-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/commercial-retail-banking/)
+4. [بانکداری شرکتی و سرمایه‌گذاری](docs/domains/04-corporate-investment-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/corporate-investment-banking/)
+5. [بانکداری و مالی اسلامی](docs/domains/05-islamic-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/islamic-banking/)
+6. [حسابداری بانکی و تحلیل مالی](docs/domains/06-banking-accounting.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/banking-accounting/)
+7. [مقررات و نظارت بانکی](docs/domains/07-regulation-supervision.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/regulation-supervision/)
+8. [مدیریت ریسک بانکی](docs/domains/08-risk-management.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/risk-management/)
+9. [خزانه‌داری، مدیریت دارایی و بدهی و نقدینگی](docs/domains/09-treasury-alm.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/treasury-alm/)
+10. [بازارهای مالی و بازار سرمایه](docs/domains/10-financial-markets.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/financial-markets/)
+11. [پرداخت‌ها و زیرساخت مالی](docs/domains/11-payments-infrastructure.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/payments-infrastructure/)
+12. [بانکداری دیجیتال و نئوبانک‌ها](docs/domains/12-digital-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/digital-banking/)
+13. [زیست‌بوم فین‌تک](docs/domains/13-fintech.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/fintech/)
+14. [بانکداری باز و امور مالی باز](docs/domains/14-open-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/open-banking/)
+15. [سامانه‌های بانکداری متمرکز](docs/domains/15-core-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/core-banking/)
+16. [هوش مصنوعی در بانکداری](docs/domains/16-ai-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/ai-banking/)
+17. [داده و تحلیل‌گری بانکی](docs/domains/17-banking-data-analytics.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/banking-data-analytics/)
+18. [بلاکچین، دارایی دیجیتال و توکنیزه‌سازی](docs/domains/18-blockchain-tokenization.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/blockchain-tokenization/)
+19. [مبارزه با پول‌شویی، شناخت مشتری و جرایم مالی](docs/domains/19-aml-kyc.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/aml-kyc/)
+20. [امنیت سایبری و تاب‌آوری عملیاتی](docs/domains/20-cyber-resilience.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/cyber-resilience/)
+21. [تأمین مالی تجارت و بانکداری بین‌الملل](docs/domains/21-trade-finance.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/trade-finance/)
+22. [مالی پایدار و تأمین مالی سبز](docs/domains/22-sustainable-finance.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/sustainable-finance/)
+23. [شمول مالی و تأمین مالی توسعه](docs/domains/23-financial-inclusion.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/financial-inclusion/)
+24. [پژوهش‌ها و انتشارات بانکداری](docs/domains/24-banking-research.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/banking-research/)
+25. [فناوری و نرم‌افزارهای بانکی](docs/domains/25-banking-software.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/banking-software/)
+26. [داده‌ها و مجموعه‌داده‌های مالی](docs/domains/26-financial-datasets.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/financial-datasets/)
+27. [منابع توسعه‌دهندگان و رابط‌های برنامه‌نویسی](docs/domains/27-developer-resources.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/developer-resources/)
+28. [کتاب‌ها و فهرست‌های مطالعاتی](docs/domains/28-books.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/books/)
+29. [دوره‌های آنلاین و گواهی‌نامه‌ها](docs/domains/29-courses.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/courses/)
+30. [کانال‌های یوتیوب و پادکست‌ها](docs/domains/30-media.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/media/)
+31. [انجمن‌های بانکی و شبکه‌های حرفه‌ای](docs/domains/31-associations.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/associations/)
+32. [مسیرهای شغلی و توسعه حرفه‌ای در بانکداری](docs/domains/32-careers.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/careers/)
+33. [بانکداری در مناطق مختلف جهان](docs/domains/33-regional-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/regional-banking/)
+34. [واژه‌نامه‌ها و کتابخانه‌های مرجع](docs/domains/34-glossaries.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/glossaries/)
+35. [جوامع متن‌باز](docs/domains/35-open-source.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/open-source/)
 
 برای مشاهده صفحه اختصاصی هر حوزه، از [مرکز دانش فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/) استفاده کنید.
 
 راهنمای تخصصی [بلاکچین، دارایی‌های دیجیتال و توکنیزه‌سازی](docs/BLOCKCHAIN_DIGITAL_ASSETS_TOKENIZATION.md) شامل معماری فنی، انواع دارایی‌ها، پروژه‌های بانکی، مقررات، مخازن متن‌باز، منابع آموزشی و تمرین‌های عملی است.
 
 ## کتابخانه منابع
+
+هر حوزه به راهنمای کامل مستقل در مخزن پیوند دارد. صفحه وب همان حوزه نیز برای مرور محتوای بومی‌سازی‌شده در دسترس است.
 
 کتابخانه منابع شامل نهادهای رسمی، استانداردها، پژوهش‌ها، داده‌ها، ابزارهای نرم‌افزاری و منابع آموزشی است. هر رکورد تا حد امکان به وب‌سایت ناشر یا مرجع اصلی پیوند دارد و نوع منبع و شرایط دسترسی آن مشخص شده است.
 
