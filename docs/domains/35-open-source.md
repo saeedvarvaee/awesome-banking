@@ -536,3 +536,18 @@ Do not show a badge when the repository does not expose that signal. A missing l
 - Use synthetic or explicitly authorised data for experiments. Never connect learning prototypes to real customer data or live payment rails without formal approval, security review and regulatory assessment.
 
 [← Previous: Glossaries and Reference Libraries](34-glossaries.md) · [Back to main index](../../README.md)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Related project cross-references
+
+- [#094 · Awesome AI4Finance](#project-094)
+- [#095 · Awesome Open Source Trading](#project-095)
+- [#096 · Awesome Trading Agents](#project-096)
+- [#097 · Awesome Finance Agents](#project-097)
+- [#098 · Awesome LLM Finance](#project-098)
+- [#099 · Open Banking GitHub Topic](#project-099)
+- [#100 · FinTech GitHub Topic](#project-100)
+- [#139 · Awesome Sustainable Finance](#project-139)
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
