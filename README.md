@@ -2251,7 +2251,11 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [#083 · CLIMADA](#project-083)
 - [#084 · CLIMADA Petals](#project-084)
 - [#085 · PACTA Analysis](#project-085)
+- [#086 · OS-Climate physrisk](#project-086)
 - [#110 · Wazuh](#project-110)
+- [#125 · OS-Climate physical-risk financial valuation](#project-125)
+- [#128 · SBTi Finance Tool](#project-128)
+- [#129 · Equinox Sustainable Finance Platform](#project-129)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -2938,6 +2942,7 @@ Start with market participants and legal claims, then learn instrument cash flow
 - [#071 · yfinance](#project-071)
 - [#072 · vectorbt](#project-072)
 - [#096 · Awesome Trading Agents](#project-096)
+- [#133 · Open Climate Investing](#project-133)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -4716,12 +4721,15 @@ SQL and relational modelling → banking data domains and accounting events → 
 - [#072 · vectorbt](#project-072)
 - [#079 · Backtrader](#project-079)
 - [#084 · CLIMADA Petals](#project-084)
-- [#086 · GreenLang (repository link unverified)](#project-086)
+- [#086 · OS-Climate physrisk](#project-086)
 - [#088 · Apache Kafka](#project-088)
 - [#106 · yente](#project-106)
 - [#107 · FollowTheMoney](#project-107)
 - [#108 · Aleph](#project-108)
 - [#109 · AML Platform (community project)](#project-109)
+- [#126 · OS-Climate hazard](#project-126)
+- [#131 · pyam IAMC](#project-131)
+- [#135 · Cloud Energy](#project-135)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -5682,13 +5690,193 @@ The [complete Sustainable and Green Finance field guide](docs/SUSTAINABLE_AND_GR
 
 <a id="project-086"></a>
 <details>
-<summary><strong>#086 · GreenLang (repository link unverified)</strong> — The supplied GreenLang GitHub repository address could not be verified as an accessible public repository during review.</summary>
+<summary><strong>#086 · OS-Climate physrisk</strong> — An open-source engine for bottom-up physical climate-risk assessment of individual assets and operations.</summary>
 
-**Repository:** [search?q=GreenLang&type=repositories](https://github.com/search?q=GreenLang&type=repositories)
+<p><a href="https://github.com/os-climate/physrisk"><img src="https://opengraph.githubassets.com/1/os-climate/physrisk" alt="GitHub repository preview for OS-Climate physrisk" width="640" /></a></p>
 
-**Practical banking use:** Do not treat this entry as a validated open-source dependency. Use it as a discovery lead only until an authoritative repository and licence are confirmed.
+<p><img src="https://img.shields.io/github/stars/os-climate/physrisk?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/physrisk?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/physrisk?style=flat-square" alt="Repository license" /></p>
 
-**Editorial status:** Repository URL not verified; discovery link only
+**Repository:** [os-climate/physrisk](https://github.com/os-climate/physrisk)
+
+**Practical banking use:** Map borrower sites, collateral and financed assets to climate hazards and vulnerability models, then translate physical impacts into financial-risk analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-125"></a>
+<details>
+<summary><strong>#125 · OS-Climate physical-risk financial valuation</strong> — A companion project exploring the financial valuation of physical climate risk.</summary>
+
+<p><a href="https://github.com/os-climate/osc-physrisk-financial"><img src="https://opengraph.githubassets.com/1/os-climate/osc-physrisk-financial" alt="GitHub repository preview for OS-Climate physical-risk financial valuation" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/os-climate/osc-physrisk-financial?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/osc-physrisk-financial?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/osc-physrisk-financial?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [os-climate/osc-physrisk-financial](https://github.com/os-climate/osc-physrisk-financial)
+
+**Practical banking use:** Use as a research and engineering reference for translating physical climate hazard and vulnerability outputs into financial valuation. Check model assumptions and current project status.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-126"></a>
+<details>
+<summary><strong>#126 · OS-Climate hazard</strong> — Open-source tooling for onboarding, creating and transforming climate hazard models.</summary>
+
+<p><a href="https://github.com/os-climate/hazard"><img src="https://opengraph.githubassets.com/1/os-climate/hazard" alt="GitHub repository preview for OS-Climate hazard" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/os-climate/hazard?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/hazard?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/hazard?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [os-climate/hazard](https://github.com/os-climate/hazard)
+
+**Practical banking use:** Explore hazard-data processing and model pipelines that can support asset-level climate-risk assessment; validate source coverage and scientific assumptions.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-127"></a>
+<details>
+<summary><strong>#127 · OS-Climate physrisk API</strong> — An API project for exposing physical climate-risk calculations as a service.</summary>
+
+<p><a href="https://github.com/os-climate/physrisk-api"><img src="https://opengraph.githubassets.com/1/os-climate/physrisk-api" alt="GitHub repository preview for OS-Climate physrisk API" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/os-climate/physrisk-api?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/physrisk-api?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/physrisk-api?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [os-climate/physrisk-api](https://github.com/os-climate/physrisk-api)
+
+**Practical banking use:** Use as an architectural reference for integrating physical climate-risk calculations into a bank's risk-data platform; assess deployment maturity and controls.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-128"></a>
+<details>
+<summary><strong>#128 · SBTi Finance Tool</strong> — A Python toolkit for assessing temperature alignment of financial-institution targets and investment or lending portfolios; methodology version must be checked.</summary>
+
+<p><a href="https://github.com/ScienceBasedTargets/SBTi-finance-tool"><img src="https://opengraph.githubassets.com/1/ScienceBasedTargets/SBTi-finance-tool" alt="GitHub repository preview for SBTi Finance Tool" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/ScienceBasedTargets/SBTi-finance-tool?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ScienceBasedTargets/SBTi-finance-tool?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ScienceBasedTargets/SBTi-finance-tool?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [ScienceBasedTargets/SBTi-finance-tool](https://github.com/ScienceBasedTargets/SBTi-finance-tool)
+
+**Practical banking use:** Use as a research implementation for portfolio temperature-rating and target-alignment analysis, while checking the methodology version and current SBTi rules.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-129"></a>
+<details>
+<summary><strong>#129 · Equinox Sustainable Finance Platform</strong> — An open-source platform for sustainable project-finance and portfolio-risk management, including geospatial, GHG and Equator Principles concepts.</summary>
+
+<p><a href="https://github.com/open-risk/equinox"><img src="https://opengraph.githubassets.com/1/open-risk/equinox" alt="GitHub repository preview for Equinox Sustainable Finance Platform" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/open-risk/equinox?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/open-risk/equinox?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/open-risk/equinox?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [open-risk/equinox](https://github.com/open-risk/equinox)
+
+**Practical banking use:** Study project-level data schemas, geospatial features, environmental and social risk workflows and portfolio reporting. Project documentation warns that it is not production-ready.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-130"></a>
+<details>
+<summary><strong>#130 · PyPSA</strong> — An open-source framework for optimisation and simulation of electricity and integrated energy systems.</summary>
+
+<p><a href="https://github.com/PyPSA/PyPSA"><img src="https://opengraph.githubassets.com/1/PyPSA/PyPSA" alt="GitHub repository preview for PyPSA" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/PyPSA/PyPSA?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/PyPSA/PyPSA?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/PyPSA/PyPSA?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [PyPSA/PyPSA](https://github.com/PyPSA/PyPSA)
+
+**Practical banking use:** Use energy-system pathways and infrastructure investment scenarios to inform bank analysis of power, renewables, storage, grids and transition-finance pipelines.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-131"></a>
+<details>
+<summary><strong>#131 · pyam IAMC</strong> — A Python package for analysis and visualisation of integrated-assessment and energy-climate scenarios.</summary>
+
+<p><a href="https://github.com/IAMconsortium/pyam"><img src="https://opengraph.githubassets.com/1/IAMconsortium/pyam" alt="GitHub repository preview for pyam IAMC" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/IAMconsortium/pyam?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/IAMconsortium/pyam?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/IAMconsortium/pyam?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [IAMconsortium/pyam](https://github.com/IAMconsortium/pyam)
+
+**Practical banking use:** Inspect and compare scenario datasets, sector pathways and model outputs used in transition-risk and portfolio-alignment analysis.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-132"></a>
+<details>
+<summary><strong>#132 · Green Metrics Tool</strong> — Measures energy use and carbon emissions of software workloads across development and operations; AGPL-3.0-or-later with commercial licensing options stated upstream.</summary>
+
+<p><a href="https://github.com/green-coding-solutions/green-metrics-tool"><img src="https://opengraph.githubassets.com/1/green-coding-solutions/green-metrics-tool" alt="GitHub repository preview for Green Metrics Tool" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/green-coding-solutions/green-metrics-tool?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/green-coding-solutions/green-metrics-tool?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/green-coding-solutions/green-metrics-tool?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [green-coding-solutions/green-metrics-tool](https://github.com/green-coding-solutions/green-metrics-tool)
+
+**Practical banking use:** Measure the operational footprint of banking applications, batch jobs, cloud workloads and AI pipelines. Review AGPL obligations, commercial terms and measurement boundaries.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-133"></a>
+<details>
+<summary><strong>#133 · Open Climate Investing</strong> — A research-oriented application and data project for climate-aware investment and portfolio analysis; activity and data freshness should be checked.</summary>
+
+<p><a href="https://github.com/opentaps/open-climate-investing"><img src="https://opengraph.githubassets.com/1/opentaps/open-climate-investing" alt="GitHub repository preview for Open Climate Investing" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/opentaps/open-climate-investing?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opentaps/open-climate-investing?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opentaps/open-climate-investing?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [opentaps/open-climate-investing](https://github.com/opentaps/open-climate-investing)
+
+**Practical banking use:** Explore carbon-risk factors, portfolio optimisation and climate-aware investment research. Do not treat historical research outputs as a current production signal.
+
+**Maintenance status:** Listing only; maintenance status not audited
+
+</details>
+
+<a id="project-134"></a>
+<details>
+<summary><strong>#134 · Awesome Sustainable Finance</strong> — A curated directory of sustainable-finance software, open data, climate-finance models and research resources.</summary>
+
+<p><a href="https://github.com/open-risk/awesome-sustainable-finance"><img src="https://opengraph.githubassets.com/1/open-risk/awesome-sustainable-finance" alt="GitHub repository preview for Awesome Sustainable Finance" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/open-risk/awesome-sustainable-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/open-risk/awesome-sustainable-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/open-risk/awesome-sustainable-finance?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [open-risk/awesome-sustainable-finance](https://github.com/open-risk/awesome-sustainable-finance)
+
+**Practical banking use:** Use as a discovery index for additional software and datasets, then verify each upstream project, licence, maintenance status and data rights independently.
+
+**Editorial status:** فهرست گزینش‌شده نرم‌افزارها، داده‌های باز و منابع پژوهشی مالی پایدار.
+
+</details>
+
+<a id="project-135"></a>
+<details>
+<summary><strong>#135 · Cloud Energy</strong> — An open-source model estimating cloud-server power consumption from workload and infrastructure characteristics.</summary>
+
+<p><a href="https://github.com/green-coding-solutions/cloud-energy"><img src="https://opengraph.githubassets.com/1/green-coding-solutions/cloud-energy" alt="GitHub repository preview for Cloud Energy" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/green-coding-solutions/cloud-energy?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/green-coding-solutions/cloud-energy?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/green-coding-solutions/cloud-energy?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [green-coding-solutions/cloud-energy](https://github.com/green-coding-solutions/cloud-energy)
+
+**Practical banking use:** Use as an exploratory input for estimating data-centre and cloud energy demand; validate its assumptions against measured bank infrastructure.
+
+**Editorial status:** مدلی متن‌باز برای برآورد مصرف برق سرورهای ابری بر اساس ویژگی‌های بار کاری و زیرساخت.
 
 </details>
 
@@ -5799,6 +5987,11 @@ The [complete Sustainable and Green Finance field guide](docs/SUSTAINABLE_AND_GR
 - [#094 · Awesome AI4Finance](#project-094)
 - [#095 · Awesome Open Source Trading](#project-095)
 - [#098 · Awesome LLM Finance](#project-098)
+- [#128 · SBTi Finance Tool](#project-128)
+- [#130 · PyPSA](#project-130)
+- [#131 · pyam IAMC](#project-131)
+- [#133 · Open Climate Investing](#project-133)
+- [#134 · Awesome Sustainable Finance](#project-134)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -5934,6 +6127,7 @@ The [complete Sustainable and Green Finance field guide](docs/SUSTAINABLE_AND_GR
 - [#091 · Moov Wire](#project-091)
 - [#092 · Moov Wire20022](#project-092)
 - [#097 · Awesome Finance Agents](#project-097)
+- [#132 · Green Metrics Tool](#project-132)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -6090,6 +6284,7 @@ The [complete Sustainable and Green Finance field guide](docs/SUSTAINABLE_AND_GR
 - [#121 · Trivy](#project-121)
 - [#122 · Gitleaks](#project-122)
 - [#124 · OpenSSF Scorecard](#project-124)
+- [#127 · OS-Climate physrisk API](#project-127)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
@@ -6742,6 +6937,7 @@ A global banking directory should represent different financial systems, legal e
 - [#098 · Awesome LLM Finance](#project-098)
 - [#099 · Open Banking GitHub Topic](#project-099)
 - [#100 · FinTech GitHub Topic](#project-100)
+- [#134 · Awesome Sustainable Finance](#project-134)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
 
