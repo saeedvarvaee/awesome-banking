@@ -2485,10 +2485,11 @@
     ],
     "summary": "A curated directory of sustainable-finance software, open data, climate-finance models and research resources.",
     "useCase": "Use as a discovery index for additional software and datasets, then verify each upstream project, licence, maintenance status and data rights independently.",
-    "status": "فهرست گزینش‌شده نرم‌افزارها، داده‌های باز و منابع پژوهشی مالی پایدار.",
+    "status": "directory",
     "preview": true,
     "kind": "repository",
-    "summaryFa": "برای کشف ابزارها و داده‌های بیشتر؛ هر مخزن، مجوز، وضعیت نگهداری و حق استفاده از داده را جداگانه بررسی کن."
+    "summaryFa": "فهرست گزینش‌شده نرم‌افزارها، داده‌های باز و منابع پژوهشی مالی پایدار.",
+    "useCaseFa": "برای کشف ابزارها و داده‌های بیشتر؛ هر مخزن، مجوز، وضعیت نگهداری و حق استفاده از داده را جداگانه بررسی کن."
   },
   {
     "id": "project-135",
@@ -2502,9 +2503,10 @@
     ],
     "summary": "An open-source model estimating cloud-server power consumption from workload and infrastructure characteristics.",
     "useCase": "Use as an exploratory input for estimating data-centre and cloud energy demand; validate its assumptions against measured bank infrastructure.",
-    "status": "مدلی متن‌باز برای برآورد مصرف برق سرورهای ابری بر اساس ویژگی‌های بار کاری و زیرساخت.",
+    "status": "listed",
     "preview": true,
     "kind": "repository",
-    "summaryFa": "برای برآورد اولیه مصرف انرژی مرکز داده و ابر؛ فرض‌ها را با اندازه‌گیری زیرساخت واقعی بانک تطبیق بده."
+    "summaryFa": "مدلی متن‌باز برای برآورد مصرف برق سرورهای ابری بر اساس ویژگی‌های بار کاری و زیرساخت.",
+    "useCaseFa": "برای برآورد اولیه مصرف انرژی مرکز داده و ابر؛ فرض‌ها را با اندازه‌گیری زیرساخت واقعی بانک تطبیق بده."
   }
 ]
