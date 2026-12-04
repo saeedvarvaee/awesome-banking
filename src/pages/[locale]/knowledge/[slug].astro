@@ -9,6 +9,7 @@ import { localizedResourceDescription, hasLocalizedResourceDescription } from '.
 import { categoryGuides } from '../../../data/category-guides';
 import openSourceProjects from '../../../data/open-source-projects.json';
 import { monetaryInstitutions, supervisoryAuthorities } from '../../../data/monetary-institutions';
+import careersMarkdown from '../../../../docs/domains/32-careers.md?raw';
 
 export function getStaticPaths() {
   // The books domain has a dedicated route at /[locale]/knowledge/books.
@@ -40,6 +41,76 @@ const localizedProjectUseCase = (project: (typeof openSourceProjects)[number]) =
 const projectStatusLabels: Record<string, string> = { listed: projectCopy.listed, archived: projectCopy.archived, deprecated: projectCopy.deprecated, legacy: projectCopy.legacy, unverified: projectCopy.unverified, 'cross-reference': projectCopy.cross, research: projectCopy.research, directory: projectCopy.directory };
 const projectStatusLabel = (status: string) => projectStatusLabels[status] ?? 'Reviewed listing';
 const guide = categoryGuides[category.id];
+
+const escapeHtml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+const renderInlineMarkdown = (value: string) => {
+  let html = escapeHtml(value);
+  html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_match, label, href) => {
+    const target = href.endsWith('.md') ? 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/' + href.replace(/^\.\//, '') : href;
+    return '<a href="' + target + '" target="_blank" rel="noopener noreferrer">' + label + '</a>';
+  });
+  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  html = html.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+  return html;
+};
+const renderCareersMarkdown = (markdown: string) => {
+  const lines = markdown.replace(/\r/g, '').split('\n');
+  const output: string[] = [];
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i].trim();
+    if (!line) { i++; continue; }
+    if (/^---+$/.test(line)) { output.push('<hr />'); i++; continue; }
+    const heading = line.match(/^(#{1,4})\s+(.+)$/);
+    if (heading) {
+      const level = Math.min(heading[1].length + 1, 6);
+      output.push('<h' + level + '>' + renderInlineMarkdown(heading[2]) + '</h' + level + '>');
+      i++; continue;
+    }
+    if (line.startsWith('|') && i + 1 < lines.length && /^\s*\|?\s*:?-{3,}/.test(lines[i + 1])) {
+      const cells = (row: string) => row.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((cell) => cell.trim());
+      const headers = cells(line);
+      i += 2;
+      let rows = '';
+      while (i < lines.length && lines[i].trim().startsWith('|')) {
+        const values = cells(lines[i]);
+        rows += '<tr>' + headers.map((_header, index) => '<td>' + renderInlineMarkdown(values[index] ?? '') + '</td>').join('') + '</tr>';
+        i++;
+      }
+      output.push('<div class="careers-table-wrap"><table class="careers-table"><thead><tr>' + headers.map((cell) => '<th>' + renderInlineMarkdown(cell) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>');
+      continue;
+    }
+    if (/^[-*]\s+/.test(line)) {
+      let items = '';
+      while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) {
+        items += '<li>' + renderInlineMarkdown(lines[i].trim().replace(/^[-*]\s+/, '')) + '</li>';
+        i++;
+      }
+      output.push('<ul>' + items + '</ul>'); continue;
+    }
+    if (/^\d+\.\s+/.test(line)) {
+      let items = '';
+      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
+        items += '<li>' + renderInlineMarkdown(lines[i].trim().replace(/^\d+\.\s+/, '')) + '</li>';
+        i++;
+      }
+      output.push('<ol>' + items + '</ol>'); continue;
+    }
+    if (line.startsWith('>')) {
+      const quote: string[] = [];
+      while (i < lines.length && lines[i].trim().startsWith('>')) quote.push(lines[i++].trim().replace(/^>\s?/, ''));
+      output.push('<blockquote>' + renderInlineMarkdown(quote.join(' ')) + '</blockquote>'); continue;
+    }
+    const paragraph = [line];
+    i++;
+    while (i < lines.length && lines[i].trim() && !/^(#{1,4}\s|---+$|\s*[-*]\s+|\s*\d+\.\s+|\s*>|\s*\|)/.test(lines[i])) paragraph.push(lines[i++].trim());
+    output.push('<p>' + renderInlineMarkdown(paragraph.join(' ')) + '</p>');
+  }
+  return output.join('\n');
+};
+const careersGuideHtml = renderCareersMarkdown(careersMarkdown);
+
 const showMonetaryDirectory = category.id === 'central-banking';
 const monetaryRegions = ['Africa', 'Asia-Pacific', 'Europe', 'Middle East', 'Americas', 'Caribbean', 'Regional'] as const;
 const relatedCategoryIds = [...new Set(related.flatMap((resource) => resource.categories))]
@@ -157,6 +228,17 @@ const accessLabels = {
     </section>
   ) : null}
   </main>
+  {locale === 'fa' && category.id === 'careers' ? (
+    <section class="field-guide careers-full-guide" aria-labelledby="careers-full-guide-title" dir="auto">
+      <div class="field-guide-inner">
+        <p class="section-kicker">04 / راهنمای کامل مسیرهای شغلی</p>
+        <h2 id="careers-full-guide-title">راهنمای جامع مشاغل و توسعه حرفه‌ای در بانکداری</h2>
+        <p class="careers-guide-intro">تمام محتوای سند مرجع دامنه ۳۲، شامل مسیرهای شغلی، مهارت‌ها، جدول‌های مقایسه، پروژه‌های نمونه، مدارک حرفه‌ای، منابع یادگیری، کاریابی، آمادگی مصاحبه و استانداردهای حرفه‌ای، در همین صفحه نمایش داده می‌شود. متن فنی اصلی برای حفظ دقت اصطلاحات بین‌المللی نگه داشته شده است.</p>
+        <div class="careers-markdown-content" set:html={careersGuideHtml} />
+        <p class="careers-source-link"><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md" target="_blank" rel="noopener noreferrer">مشاهده سند مرجع در GitHub ↗</a></p>
+      </div>
+    </section>
+  ) : null}
   {locale === 'en' && guide ? (
     <section class="field-guide" aria-labelledby="field-guide-title">
       <div class="field-guide-inner">
@@ -805,6 +887,25 @@ const accessLabels = {
 .project-link:hover{text-decoration:underline}
 @media(max-width:980px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.project-grid{grid-template-columns:1fr}}
+
+
+  .careers-full-guide { margin-top: 2rem; }
+  .careers-guide-intro { max-width: 76ch; line-height: 1.9; margin-bottom: 2rem; }
+  .careers-markdown-content { line-height: 1.9; overflow-wrap: anywhere; }
+  .careers-markdown-content h3 { margin: 2.2rem 0 .75rem; font-size: 1.25rem; }
+  .careers-markdown-content h4 { margin: 1.5rem 0 .6rem; font-size: 1.08rem; }
+  .careers-markdown-content p { margin: .75rem 0 1rem; }
+  .careers-markdown-content ul, .careers-markdown-content ol { padding-inline-start: 1.5rem; margin: .7rem 0 1.2rem; }
+  .careers-markdown-content li { margin: .45rem 0; padding-inline-start: .2rem; }
+  .careers-markdown-content a, .careers-source-link a { text-decoration: underline; text-underline-offset: .2em; }
+  .careers-markdown-content strong { font-weight: 700; }
+  .careers-markdown-content blockquote { border-inline-start: 3px solid var(--color-accent, #c59b55); padding: .6rem 1rem; margin: 1.2rem 0; background: rgba(128,128,128,.07); }
+  .careers-table-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
+  .careers-table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: .92rem; }
+  .careers-table th, .careers-table td { border: 1px solid var(--border, rgba(128,128,128,.25)); padding: .7rem .8rem; text-align: start; vertical-align: top; }
+  .careers-table th { background: rgba(128,128,128,.1); font-weight: 700; }
+  .careers-markdown-content hr { border: 0; border-top: 1px solid var(--border, rgba(128,128,128,.25)); margin: 2rem 0; }
+  .careers-source-link { margin-top: 2rem; font-weight: 700; }
 
 </style>
 
