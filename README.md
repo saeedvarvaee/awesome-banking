@@ -5120,37 +5120,65 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](docs/BLOCKCHA
 
 ## 20. Cybersecurity and Operational Resilience
 
+A banking-first reference to cyber defence, information security, fraud and payment security, ICT risk, incident response, critical-service mapping, business continuity, disaster recovery, cyber recovery, third-party concentration and financial-sector regulation.
+
 ### Core Topics
 
-- Banking Cybersecurity
-- Information Security
-- Operational Resilience
-- Business Continuity
-- Disaster Recovery
-- Cloud Security
-- Identity and Access Management
-- Zero Trust Architecture
-- Data Encryption
-- Application Security
-- API Security
-- Third-Party Risk
-- Cyber Threat Intelligence
-- Security Operations Centers
-- Incident Response
-- Digital Operational Resilience
-- Cyber Risk Quantification
-- Technology Governance
+- Cybersecurity governance, board accountability and cyber risk appetite
+- Banking threat landscape: ransomware, credential theft, payment fraud, DDoS, insider and supply-chain threats
+- Zero Trust, defence in depth, secure-by-design and security architecture
+- IAM, MFA, PAM, privileged access, service identities and segregation of duties
+- Network, endpoint, mainframe, server, database, cloud and Kubernetes security
+- Application security, secure SDLC, API security and mobile banking
+- Cryptography, PKI, HSM, key lifecycle, secrets and crypto-agility
+- Data security, privacy, encryption, integrity, DLP and retention
+- SWIFT, cards, ATM, POS, instant payments and payment-switch security
+- Vulnerability management, threat intelligence, attack-surface management and patch governance
+- SOC, SIEM, SOAR, EDR/XDR, NDR, detection engineering and threat hunting
+- Incident response, digital forensics, ransomware and crisis communications
+- Operational resilience, important business services and impact tolerances
+- BIA, RTO, RPO, MTPD, BCP, disaster recovery and cyber recovery
+- Cloud and ICT third-party risk, outsourcing, subcontractors, concentration and exit planning
+- AI security, agentic systems, prompt injection and human approval controls
+- Penetration testing, red teaming, purple teaming, TIBER-EU, CBEST and TLPT
+- Banking infrastructure: IBM Z, Linux, Windows, databases, cloud, HSM and payment gateways
+- Basel, DORA, NIS2, GDPR, PCI DSS, NIST CSF, ISO 27001 and local supervisory rules
+- Sanctions-related cyber risk, ransomware payments, screening and financial crime controls
+- Open-source security platforms, defensive AI agents, ethical testing labs and DFIR
+- Certifications, audit, professional skills, books, free courses and practical labs
 
-### Standards and Frameworks
+### Banking Cybersecurity and Resilience Frameworks
 
-- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
-- [ISO 27001](https://www.iso.org/isoiec-27001-information-security.html)
-- [ISO 22301](https://www.iso.org/standard/75106.html)
-- [CIS Controls](https://www.cisecurity.org/controls)
-- [OWASP](https://owasp.org/)
-- [MITRE ATT&CK](https://attack.mitre.org/)
-- [ENISA](https://www.enisa.europa.eu/)
-- [DORA](https://www.digital-operational-resilience-act.com/)
+- [Basel Committee — Operational Risk and Resilience](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr)
+- [Basel Core Principles — Principle 25](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25)
+- [DORA — Regulation (EU) 2022/2554](https://eur-lex.europa.eu/eli/reg/2022/2554/oj)
+- [European Banking Authority — DORA](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act)
+- [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
+- [ISO/IEC 27001](https://www.iso.org/standard/27001)
+- [ISO 22301 — Business Continuity](https://www.iso.org/standard/75106.html)
+- [PCI Security Standards Council](https://www.pcisecuritystandards.org/)
+- [SWIFT Customer Security Programme](https://www.swift.com/myswift/customer-security-programme)
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm)
+- [FS-ISAC](https://www.fsisac.com/)
+- [Banca d’Italia — Cybersecurity framework](https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html)
+
+### Open-source Security Engineering
+
+- [Wazuh](https://github.com/wazuh/wazuh) — endpoint monitoring, log analysis and security operations.
+- [Security Onion](https://github.com/Security-Onion-Solutions/securityonion) — network security monitoring and threat hunting.
+- [Zeek](https://github.com/zeek/zeek) and [Suricata](https://github.com/OISF/suricata) — network telemetry, IDS/IPS and detection.
+- [osquery](https://github.com/osquery/osquery) and [Velociraptor](https://github.com/Velocidex/velociraptor) — endpoint visibility and digital forensics.
+- [MISP](https://github.com/MISP/MISP) and [OpenCTI](https://github.com/OpenCTI-Platform/opencti) — threat intelligence.
+- [Shuffle](https://github.com/Shuffle/Shuffle) — SOAR and security workflow automation.
+- [MITRE CALDERA](https://github.com/mitre/caldera) and [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) — controlled adversary emulation.
+- [OWASP ZAP](https://github.com/zaproxy/zaproxy), [Semgrep](https://github.com/semgrep/semgrep), [Trivy](https://github.com/aquasecurity/trivy) and [Gitleaks](https://github.com/gitleaks/gitleaks) — application and supply-chain security.
+- [garak](https://github.com/NVIDIA/garak), [promptfoo](https://github.com/promptfoo/promptfoo) and [PyRIT](https://github.com/Azure/PyRIT) — AI security evaluation.
+
+### Complete Field Guide
+
+The [Cybersecurity and Operational Resilience field guide](docs/CYBERSECURITY_OPERATIONAL_RESILIENCE.md) contains the detailed architecture, threat taxonomy, server-security model, regulatory map, open-source catalogue, financial-sector programmes, sanctions controls, metrics, certifications, books, free courses, video learning, practical labs and implementation blueprint.
+
+**Scope note:** dual-use testing tools are for explicitly authorised and safely scoped environments only. Sanctions obligations depend on jurisdiction, entity and transaction nexus; use official lists and legal review. Repository listings are not security audits or production endorsements.
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
