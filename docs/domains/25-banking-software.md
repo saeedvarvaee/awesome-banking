@@ -1,10 +1,10 @@
-[← Previous: Banking Research and Publications](24-banking-research.md) · [Next: Financial Data and Datasets →](26-financial-datasets.md)
+[← Previous: Banking Research and Publications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/24-banking-research.md) · [Next: Financial Data and Datasets →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/26-financial-datasets.md)
 
 ## 25. Banking Technology and Software
 
 A technology map of the systems, infrastructure, platforms, standards, vendors and engineering disciplines used to design, operate, secure and modernise banks. This domain covers the full stack from transaction ledgers and core banking to customer channels, payment networks, cloud platforms, data engineering, cyber defence and production operations.
 
-**Full technical handbook:** [Banking Technology and Software](../BANKING_TECHNOLOGY_SOFTWARE.md) — architecture, vendors, platforms, standards, open-source infrastructure, procurement, implementation, engineering patterns and practical labs.
+**Full technical handbook:** [Banking Technology and Software](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_TECHNOLOGY_SOFTWARE.md) — architecture, vendors, platforms, standards, open-source infrastructure, procurement, implementation, engineering patterns and practical labs.
 
 > **Selection principle:** classify each product by the workload it performs, the system of record it owns, its integration boundary, deployment model and evidence of production suitability. A vendor catalogue, open-source repository or cloud reference architecture is not proof of regulatory approval or operational fitness.
 
@@ -429,4 +429,4 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 
 ---
 
-[← Previous: Banking Research and Publications](24-banking-research.md) · [Next: Financial Data and Datasets →](26-financial-datasets.md)
+[← Previous: Banking Research and Publications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/24-banking-research.md) · [Next: Financial Data and Datasets →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/26-financial-datasets.md)
