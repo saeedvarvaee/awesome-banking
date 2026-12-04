@@ -3744,14 +3744,6 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "बैंकिंग, वित्तीय बाज़ार, अर्थव्यवस्था या वित्तीय तकनीक पर चयनित मीडिया संसाधन। गहन विश्लेषण के लिए मूल सामग्री और प्राथमिक स्रोत भी देखें।",
     fr: "Ressource média sélectionnée sur la banque, les marchés financiers, l’économie ou les technologies financières. Pour une analyse spécialisée, consultez également le contenu original et les sources primaires.",
   },
-  'media-finextra': {
-    fa: "منبع رسانه‌ای منتخب برای پیگیری بانکداری، بازارهای مالی، اقتصاد یا فناوری مالی. برای تحلیل تخصصی، محتوای اصلی و منابع اولیه را نیز بررسی کنید.",
-    ar: "مصدر إعلامي مختار لمتابعة المصارف والأسواق المالية والاقتصاد أو التكنولوجيا المالية. للتحليل المتخصص، راجع المحتوى الأصلي والمصادر الأولية أيضاً.",
-    'zh-cn': "精选媒体资源，涵盖银行、金融市场、经济或金融科技。进行专业分析时，也请查阅原始内容和一手资料。",
-    es: "Recurso de medios seleccionado sobre banca, mercados financieros, economía o tecnología financiera. Para un análisis especializado, consulte también el contenido original y las fuentes primarias.",
-    hi: "बैंकिंग, वित्तीय बाज़ार, अर्थव्यवस्था या वित्तीय तकनीक पर चयनित मीडिया संसाधन। गहन विश्लेषण के लिए मूल सामग्री और प्राथमिक स्रोत भी देखें।",
-    fr: "Ressource média sélectionnée sur la banque, les marchés financiers, l’économie ou les technologies financières. Pour une analyse spécialisée, consultez également le contenu original et les sources primaires.",
-  },
   'media-fintech-futures': {
     fa: "منبع رسانه‌ای منتخب برای پیگیری بانکداری، بازارهای مالی، اقتصاد یا فناوری مالی. برای تحلیل تخصصی، محتوای اصلی و منابع اولیه را نیز بررسی کنید.",
     ar: "مصدر إعلامي مختار لمتابعة المصارف والأسواق المالية والاقتصاد أو التكنولوجيا المالية. للتحليل المتخصص، راجع المحتوى الأصلي والمصادر الأولية أيضاً.",
