@@ -457,6 +457,56 @@ Listing a company, product, service, or institution does not imply endorsement, 
 
 ---
 
+
+## 28. Books, Biographies and Financial History
+
+A curated bookshelf spanning banking textbooks, financial history, biographies, business histories, political economy and primary-source archives. The dedicated catalogue includes book-cover images, authors, subject notes and legitimate publisher, library or research links.
+
+- [Complete illustrated bookshelf](docs/BOOKS_AND_READING_LISTS.md)
+- [Domain 28 guide](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#28-books-biographies-and-financial-history)
+
+## 29. Online Courses and Certifications
+
+A structured directory of online learning, professional qualifications, university programmes, central-bank courses and specialist training. Availability, pricing, eligibility and certificate conditions must be checked with each provider.
+
+[Open domain 29](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#29-online-courses-and-certifications)
+
+## 30. YouTube Channels and Podcasts
+
+A curated discovery map of banking, economics, financial markets, monetary policy, fintech, financial history and technology channels, podcasts and expert-led educational media.
+
+[Open domain 30](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#30-youtube-channels-and-podcasts)
+
+## 31. Banking Associations and Professional Networks
+
+Professional associations, banking institutes, standards communities, research networks and industry groups that support professional development, knowledge exchange and sector collaboration.
+
+[Open domain 31](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#31-banking-associations-and-professional-networks)
+
+## 32. Banking Careers and Professional Development
+
+Career pathways, role families, competency frameworks, qualifications and practical development routes across retail, corporate, investment, risk, compliance, treasury, operations, data and banking technology.
+
+[Open domain 32](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#32-banking-careers-and-professional-development)
+
+## 33. Banking in Different Regions
+
+A comparative directory of banking systems, central banks, supervisory authorities, financial markets, payment infrastructures and regulatory environments across countries and regions.
+
+[Open domain 33](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#33-banking-in-different-regions)
+
+## 34. Glossaries and Reference Libraries
+
+A reference collection of banking, monetary, financial-market, regulatory, accounting, risk, payment and technology terminology, with priority given to authoritative definitions and standards.
+
+[Open domain 34](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#34-glossaries-and-reference-libraries)
+
+## 35. Open-Source Communities
+
+Open-source banking and financial infrastructure communities, maintained software projects, developer ecosystems and collaboration spaces covering core banking, payments, ledgers, data, identity and financial technology.
+
+[Open domain 35](docs/ADDITIONAL_KNOWLEDGE_DOMAINS_28_35.md#35-open-source-communities)
+
 # CONTRIBUTING
 
 Contributions are welcome from students, academics, bankers, researchers, developers, regulators, and financial technology professionals.
