@@ -324,6 +324,16 @@ For Iran-based readers, check university libraries, the National Library of Iran
 
 The following researchers have made influential contributions to banking, monetary economics, financial intermediation, financial stability or central banking. Their inclusion reflects research relevance, not a universal ranking. Follow the institutional profile for current affiliation, publications and portrait.
 
+### 7.0 Selected research leaders — institutional portraits
+
+Portraits are linked from institutional or university-hosted pages. Profiles are provided for research discovery, not as a ranking.
+
+| Researcher | Portrait | Research focus and profile |
+|---|---|---|
+| **Claudio Borio** | <img src="https://cepr.org/sites/default/files/styles/og_image/public/profile-photos/50586-borio_claudio_photo_for_external_events_f5b8b43cfb88995ef413a6ce01ee092b.jpg?itok=__WDBVky" alt="Claudio Borio portrait, hosted by CEPR" width="112" /> | Financial cycles, monetary policy and macroprudential policy. [BIS author profile](https://www.bis.org/author/claudio-borio.htm) · [CEPR portrait source](https://cepr.org/about/people/claudio-borio) |
+| **Hyun Song Shin** | <img src="https://www.bis.org/img/videos/sp230625b.jpg" alt="Hyun Song Shin portrait, hosted by BIS" width="112" /> | Global liquidity, international banking, financial markets and tokenisation. [BIS research profile](https://www.bis.org/author/hyun_song_shin.htm) · [BIS portrait source](https://www.bis.org/speeches/sp230625b.htm) |
+| **Thorsten Beck** | <img src="https://tiac.um.edu.my/img/files/6%20Beck.png" alt="Thorsten Beck portrait, hosted by University of Malaya" width="112" /> | Banking, financial development, inclusion and financial regulation. [Personal research site](https://www.thorstenbeck.com/) · [University of Malaya portrait source](https://tiac.um.edu.my/chairholders) |
+
 ### 7.1 Banking, financial intermediation and bank regulation
 
 - [Xavier Freixas](https://www.upf.edu/web/xavier-freixas) — banking theory, financial intermediation and regulation.
