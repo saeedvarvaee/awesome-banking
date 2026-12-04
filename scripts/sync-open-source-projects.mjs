@@ -76,7 +76,13 @@ if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
 if (process.argv.includes('--check')) {
   const changed = Object.keys(guides).filter((key) => originalGuides[key] !== guides[key]);
   if (changed.length) {
-    console.error('Open-source project sections are out of sync in: ' + changed.map((key) => guidePaths[key].pathname).join(', ') + '. Run npm run sync:projects.');
+    for (const key of changed) {
+      let index = 0;
+      while (index < originalGuides[key].length && originalGuides[key][index] === guides[key][index]) index += 1;
+      console.error(key + ': mismatch at ' + index + ', current length ' + originalGuides[key].length + ', expected length ' + guides[key].length);
+      console.error('CURRENT: ' + JSON.stringify(originalGuides[key].slice(Math.max(0, index - 80), index + 160)));
+      console.error('EXPECTED: ' + JSON.stringify(guides[key].slice(Math.max(0, index - 80), index + 160)));
+    }
     process.exit(1);
   }
   console.log('Open-source project registry validated: ' + projects.length + ' entries mapped to all 35 categories across the two knowledge guides.');
