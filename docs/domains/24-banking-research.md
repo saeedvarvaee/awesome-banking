@@ -1,10 +1,10 @@
-[← Previous: Financial Inclusion and Development Finance](23-financial-inclusion.md) · [Next: Banking Technology and Software →](25-banking-software.md)
+[← Previous: Financial Inclusion and Development Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/23-financial-inclusion.md) · [Next: Banking Technology and Software →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/25-banking-software.md)
 
 ## 24. Banking Research and Publications
 
 A global research directory for banking, monetary economics, financial institutions, financial stability, regulation, payments, FinTech and development finance. It connects academic discovery, peer-reviewed journals, working papers, central-bank research, policy institutions, books, libraries, research tools and expert profiles.
 
-**Full research handbook:** [Banking Research and Publications](../BANKING_RESEARCH_PUBLICATIONS.md)
+**Full research handbook:** [Banking Research and Publications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_RESEARCH_PUBLICATIONS.md)
 
 ### International Research Institutions
 
@@ -151,7 +151,7 @@ Profiles and portraits should be verified through the linked university or insti
 
 ### Full Research Handbook
 
-The complete handbook includes research methods, empirical design, Iran-specific sources, book catalogues, researcher identifiers, academic events, citation standards, reproducibility checklists and applied banking research projects: [docs/BANKING_RESEARCH_PUBLICATIONS.md](../BANKING_RESEARCH_PUBLICATIONS.md).
+The complete handbook includes research methods, empirical design, Iran-specific sources, book catalogues, researcher identifiers, academic events, citation standards, reproducibility checklists and applied banking research projects: [docs/BANKING_RESEARCH_PUBLICATIONS.md](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_RESEARCH_PUBLICATIONS.md).
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -182,4 +182,4 @@ The complete handbook includes research methods, empirical design, Iran-specific
 
 ---
 
-[← Previous: Financial Inclusion and Development Finance](23-financial-inclusion.md) · [Next: Banking Technology and Software →](25-banking-software.md)
+[← Previous: Financial Inclusion and Development Finance](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/23-financial-inclusion.md) · [Next: Banking Technology and Software →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/25-banking-software.md)
