@@ -43,7 +43,13 @@ const MANUAL_ISBN={
  'The FINTECH Book':'9781119218876','The PAYTECH Book':'9781119551911','The AI Book':'9781119551904',
  'The RegTech Book':'9781119362142','Investment Valuation':'9781118011522','Investment Banking':'9781118656210',
  'Titan: The Life of John D. Rockefeller, Sr.':'9780679438083',
- 'The House of Rothschild: The World\'s Banker, 1849–1999':'9780140286625'
+ 'The House of Rothschild: The World\'s Banker, 1849–1999':'9780140286625',
+ 'The History of Money':'9780708317730',
+ 'The Man Who Knew: The Life and Times of Alan Greenspan':'9780143111092',
+ 'The Rockefeller Century':'9780684189369',
+ 'The Last of the Imperious Rich: Lehman Brothers, 1844–2008':'9781591844327',
+ 'Islamic Finance: Principles and Practice':'9781786433497',
+ 'The Sixth Great Power: Barings, 1762–1929':'9780394573250'
 };
 const norm=s=>(s||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
 const tokens=s=>norm(s).split(' ').filter(x=>x.length>2&&!['and','the','for','with','edited','editors','author','authors','colleagues'].includes(x));
