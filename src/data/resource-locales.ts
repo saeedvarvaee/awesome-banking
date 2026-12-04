@@ -636,22 +636,6 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "मानकीकृत रिपोर्टिंग फॉर्म पर आधारित मौद्रिक समुच्चय, जिनमें देश-विशिष्ट घटक भी बने रहते हैं। तुलना से पहले राष्ट्रीय मेटाडेटा देखें।",
     fr: "Agrégats monétaires normalisés fondés sur des formulaires harmonisés, tout en conservant les composantes propres aux pays. Vérifier les métadonnées nationales avant toute comparaison.",
   },
-  'ecb-data-portal-central-banking': {
-    fa: "آمار رسمی منطقه یورو و کشورهای عضو در حوزه پولی، مالی و اقتصاد کلان، همراه با فراداده، دریافت داده و رابط SDMX 2.1.",
-    ar: "إحصاءات رسمية لمنطقة اليورو وبلدانها في المجالات النقدية والمالية والاقتصاد الكلي، مع البيانات الوصفية والتنزيل وواجهة SDMX 2.1.",
-    'zh-cn': "欧元区及各国官方货币、金融和宏观经济统计，提供元数据、数据下载和 SDMX 2.1 接口。",
-    es: "Estadísticas oficiales monetarias, financieras y macroeconómicas de la zona del euro y los países, con metadatos, descargas y API SDMX 2.1.",
-    hi: "यूरो क्षेत्र और देशों के आधिकारिक मौद्रिक, वित्तीय और व्यापक आर्थिक आँकड़े, मेटाडेटा, डाउनलोड और SDMX 2.1 API सहित।",
-    fr: "Statistiques officielles monétaires, financières et macroéconomiques de la zone euro et des pays, avec métadonnées, téléchargements et API SDMX 2.1.",
-  },
-  'fred-monetary-data': {
-    fa: "سری‌های زمانی قابل دریافت درباره نرخ‌های سیاستی، بازده اوراق، پول، ذخایر، اعتبار، تورم و شرایط مالی. منبع اصلی هر سری را بررسی کنید.",
-    ar: "سلاسل زمنية قابلة للتنزيل حول أسعار السياسة والعوائد والنقود والاحتياطيات والائتمان والتضخم والظروف المالية. تحقق من المصدر الأصلي لكل سلسلة.",
-    'zh-cn': "可下载的政策利率、收益率、货币、准备金、信贷、通胀和金融条件时间序列。请核实每条序列的原始来源。",
-    es: "Series descargables sobre tipos oficiales, rendimientos, dinero, reservas, crédito, inflación y condiciones financieras. Compruebe la fuente original de cada serie.",
-    hi: "नीतिगत दरों, प्रतिफल, मुद्रा, आरक्षित निधि, ऋण, मुद्रास्फीति और वित्तीय स्थितियों की डाउनलोड योग्य समय-श्रृंखलाएँ। प्रत्येक श्रृंखला का मूल स्रोत जाँचें।",
-    fr: "Séries téléchargeables sur les taux directeurs, rendements, monnaie, réserves, crédit, inflation et conditions financières. Vérifiez la source d’origine de chaque série.",
-  },
   'fed-h6-money-stock': {
     fa: "آمار رسمی ایالات متحده درباره M1، M2 و سنجه‌های مرتبط پولی. برنامه قدیمی دریافت داده فدرال رزرو در حال بازنشستگی مرحله‌ای است؛ صفحه انتشار جاری و FRED را دنبال کنید.",
     ar: "بيانات رسمية أمريكية عن M1 وM2 والمقاييس النقدية ذات الصلة. يجري إيقاف برنامج تنزيل البيانات القديم تدريجياً؛ راجع صفحة الإصدار الحالي وFRED.",
@@ -659,14 +643,6 @@ const summaries: Record<string, ResourceSummary> = {
     es: "Datos oficiales de EE. UU. sobre M1, M2 y medidas relacionadas. El antiguo programa de descarga de la Fed se retira por etapas; consulte la publicación vigente y FRED.",
     hi: "अमेरिका के M1, M2 और संबंधित मौद्रिक मापों के आधिकारिक आँकड़े। फेड का पुराना डेटा डाउनलोड कार्यक्रम चरणबद्ध रूप से बंद हो रहा है; वर्तमान रिलीज़ और FRED देखें।",
     fr: "Données officielles américaines sur M1, M2 et mesures associées. L’ancien programme de téléchargement de la Fed est progressivement retiré; consultez la publication actuelle et FRED.",
-  },
-  'imf-online-learning-monetary': {
-    fa: "درگاه آموزش آنلاین و ویدئوهای کوتاه صندوق بین‌المللی پول درباره سیاست کلان و مالی. زبان، پیش‌نیاز و شرایط ثبت‌نام هر دوره متفاوت است.",
-    ar: "بوابة للتعلم عبر الإنترنت ومقاطع تعليمية قصيرة لصندوق النقد حول السياسات الاقتصادية والمالية. تختلف اللغة والمتطلبات وشروط التسجيل حسب الدورة.",
-    'zh-cn': "国际货币基金组织关于宏观和金融政策的在线课程与短视频学习入口。课程语言、先修要求和报名条件各不相同。",
-    es: "Portal de cursos en línea y microaprendizaje del FMI sobre políticas macroeconómicas y financieras. El idioma, los requisitos y la inscripción varían según el curso.",
-    hi: "समष्टि आर्थिक और वित्तीय नीति पर IMF के ऑनलाइन पाठ्यक्रमों और लघु शिक्षण वीडियो का प्रवेश-द्वार। भाषा, पूर्वापेक्षाएँ और पात्रता पाठ्यक्रम के अनुसार बदलती हैं।",
-    fr: "Portail de cours en ligne et de microapprentissage du FMI sur les politiques macroéconomiques et financières. Langue, prérequis et admissibilité varient selon le cours.",
   },
   'imf-monetary-policy-course': {
     fa: "دوره تخصصی درباره رژیم‌های سیاست پولی، سازوکار انتقال و تثبیت اقتصاد کلان، با مباحث سیاست غیرمتعارف و ارتباطات بانک مرکزی. عمدتاً برای کارشناسان سیاست‌گذار.",
