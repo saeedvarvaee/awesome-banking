@@ -1503,12 +1503,12 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     ]
   },
   'ai-banking': {
-    operatingFocus: 'Define the decision being augmented, the model owner, data provenance, human oversight and customer impact. Evaluate predictive performance alongside explainability, fairness, drift and operational resilience.',
-    metrics: ['Precision, recall and false-positive rates', 'Population Stability Index and feature drift', 'Override and appeal rates', 'Model performance by relevant customer segment'],
-    controlPoints: ['Maintain model inventory, validation and change approval', 'Test bias, explainability, privacy and data leakage', 'Provide human escalation for material customer-impacting decisions'],
-    formula: "Precision = true positive model alerts ÷ all positive model alerts.",
-    illustrativeExample: "Illustrative only: 80 confirmed cases among 100 model alerts gives 80% precision. Review recall, false negatives, segment outcomes and the cost of each error as well.",
-    analystQuestions: ['What decision changes because the model exists?', 'Which errors are most costly for customers and the bank?', 'How will the bank detect drift and suspend a failing model?'],
+    operatingFocus: 'Treat AI as a governed portfolio of decision and workflow systems. Select the least complex method that meets the business need, separate model outputs from policy and transaction authority, and manage data, model, prompt, retrieval, tool and vendor dependencies across the full lifecycle.',
+    metrics: ['ROC-AUC and PR-AUC for discrimination, with calibration and Brier score', 'Precision, recall, false-positive rate and false-negative cost at operational thresholds', 'Population Stability Index, feature drift and outcome drift', 'RAG retrieval recall, citation correctness, groundedness and abstention quality', 'p95 latency, availability, cost per resolved task and human rework', 'Override, appeal, escalation and customer-harm indicators'],
+    controlPoints: ['Maintain a complete AI and model inventory with owners, purpose, materiality, dependencies and prohibited uses', 'Perform independent validation, data-leakage testing, calibration, fairness analysis and explainability review', 'Enforce privacy, source permissions, data lineage, retention and vendor exit controls', 'Keep identity, authorisation, policy decisions and payment execution outside the LLM', 'Test prompt injection, data exfiltration, model drift, tool misuse and provider outages', 'Require human approval for consequential, irreversible or customer-impacting actions', 'Monitor models, prompts, retrieval corpora and tools; version, approve and roll back changes'],
+    formula: "Precision = true positive alerts ÷ all positive alerts. Recall = true positive alerts ÷ all actual positive cases.",
+    illustrativeExample: "Illustrative only: 80 confirmed cases among 100 model alerts gives 80% precision. If the model found 80 of 120 actual cases, recall is 66.7%. Review false negatives, segment outcomes, calibration and the cost of each error before setting thresholds.",
+    analystQuestions: ['What precise decision or workflow changes because this system exists?', 'Why is this model family preferable to a rules engine or simpler baseline?', 'Which data, model, prompt, vendor and downstream services are critical dependencies?', 'Can the bank explain, challenge, suspend and safely fall back from the output?', 'What evidence demonstrates customer benefit without unacceptable harm?'],
   },
   'banking-data-analytics': {
     operatingFocus: 'Connect source systems to governed data products, business definitions, lineage, quality controls and decision use. Treat data ownership and semantic consistency as prerequisites for analytics.',

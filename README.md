@@ -4006,6 +4006,49 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 ## 16. Artificial Intelligence in Banking
 
+**Full field guide:** [Artificial Intelligence in Banking — architecture, models, banking chatbots, RAG, agentic AI, implementation blueprints, evaluation, governance, datasets, repositories, books and courses](docs/ARTIFICIAL_INTELLIGENCE_IN_BANKING.md). The [AI Banking knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/) brings together the curated resources and topic map.
+
+### Banking AI: scope and system design
+
+AI in banking spans more than chatbots. The domain includes credit risk and underwriting, fraud and AML, customer analytics, document intelligence, forecasting, treasury, cybersecurity, regulatory intelligence, employee copilots and customer-facing assistants. It includes classical statistical models, gradient boosting, graph learning, NLP, deep learning, foundation models and bounded AI agents.
+
+A bank-grade reference architecture connects authenticated channels to API and policy gateways, workflow orchestration, deterministic decision services, ML inference, an LLM/agent gateway, approved retrieval and tools, governed data platforms, model registries, evaluation, monitoring and immutable audit. The model must not become the authority for customer identity, account entitlements, policy interpretation or transaction execution.
+
+### Core engineering and learning tracks
+
+- **Predictive banking models:** logistic regression, scorecards, random forests, XGBoost, LightGBM, calibration, PD/LGD/EAD, fraud detection, anomaly detection and graph analytics.
+- **Generative AI:** foundation models, prompt design, structured outputs, embeddings, retrieval-augmented generation (RAG), fine-tuning, LoRA, model routing and evaluation.
+- **Banking assistants:** authenticated customer chatbots, employee knowledge copilots, policy search, document intelligence, voice analytics and human escalation.
+- **Agentic workflows:** tool calling, stateful orchestration, least-privilege access, approval gates, idempotency, audit trails, sandboxing and kill switches.
+- **MLOps / LLMOps:** data and feature pipelines, experiment tracking, model registry, CI/CD, canary release, drift monitoring, prompt and retrieval versioning, observability and rollback.
+- **Responsible AI:** model inventory, independent validation, explainability, fairness, privacy, cybersecurity, third-party risk, operational resilience and change control.
+
+### Selected authoritative references
+
+- [Bank of England and FCA — Artificial intelligence in UK financial services 2026](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026) — current survey of adoption, generative AI, use cases, materiality and risk.
+- [Financial Stability Board — The Financial Stability Implications of Artificial Intelligence](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/) — financial stability, concentration, cyber and model risk.
+- [OCC Bulletin 2026-13 — Revised Model Risk Management Guidance](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-13.html) — current US interagency model-risk guidance; it supersedes prior guidance identified in the bulletin and excludes generative and agentic AI models from its scope.
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) and [Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf).
+- [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) and [ISO/IEC 42001](https://www.iso.org/standard/81230.html).
+
+### Models, datasets and developer projects
+
+- **Finance language models:** [FinBERT](https://github.com/ProsusAI/finBERT), [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT), [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot).
+- **Finance ML companion code:** [ML Finance Codes](https://github.com/mfrdixon/ML_Finance_Codes), the authors' companion notebooks for *Machine Learning in Finance*.
+- **Financial QA and benchmarks:** [FinanceBench](https://github.com/patronus-ai/financebench), [FinQA](https://github.com/czyssrs/FinQA), TAT-QA and ConvFinQA.
+- **AML research:** [IBM AMLSim](https://github.com/IBM/AMLSim) for synthetic transaction networks; synthetic results must not be treated as production evidence.
+- **Fairness, explanation and monitoring:** [Fairlearn](https://github.com/fairlearn/fairlearn), [AI Fairness 360](https://github.com/Trusted-AI/AIF360), [SHAP](https://github.com/shap/shap), [Evidently](https://github.com/evidentlyai/evidently).
+- **RAG and LLM operations:** [Langfuse](https://github.com/langfuse/langfuse), [Ragas](https://github.com/explodinggradients/ragas), [Presidio](https://github.com/microsoft/presidio), [LangGraph](https://github.com/langchain-ai/langgraph).
+
+### Courses, books and practical learning
+
+Free learning starts include [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course), [Kaggle Learn](https://www.kaggle.com/learn), [fast.ai](https://course.fast.ai/), [Hugging Face Course](https://huggingface.co/learn), [Microsoft Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners), [Full Stack Deep Learning](https://fullstackdeeplearning.com/) and [scikit-learn MOOC](https://inria.github.io/scikit-learn-mooc/). Recommended books include *An Introduction to Statistical Learning*, *Machine Learning in Finance*, *Designing Machine Learning Systems* and *AI Engineering: Building Applications with Foundation Models*. The field guide provides a structured reading sequence and practical project blueprints.
+
+### Public banking examples
+
+Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbanking/mobilebanking/erica), JPMorganChase COiN, Morgan Stanley's advisor knowledge assistant, DBS's AI-led digital banking work, NatWest Cora, Capital One Eno and Mastercard Decision Intelligence. Erica is an important counterexample: Bank of America's service agreement describes its language understanding as AI/NLP with predefined responses and says it does not use generative AI or LLMs. These public examples illustrate different patterns; they are not independently verified performance benchmarks or proof that a design can be copied without controls.
+
+
 ### AI Applications
 
 - AI in Banking
