@@ -2,8 +2,8 @@
 
 **Snapshot date:** 2026-12-04  
 **Canonical registry:** `src/data/knowledge.ts`  
-**Records:** 88 unique resource records across 35 canonical domains  
-**Localized summaries:** 88 records × 6 non-English locales
+**Records:** 112 unique resource records across 35 canonical domains  
+**Localized summaries:** 112 records × 6 non-English locales
 
 This report measures direct taxonomy references, not resource quality, depth, independence or completeness. A single record may be tagged to several domains, so the category counts do not sum to the total number of resources. The counts cover only canonical records in `src/data/knowledge.ts`; category-specific learning sequences, curated reading links and practical exercises in `src/data/category-guides.ts` are a separate editorial layer and are not included in these counts.
 
@@ -11,7 +11,7 @@ This report measures direct taxonomy references, not resource quality, depth, in
 |---|---:|
 | banking-fundamentals | 3 |
 | central-banking | 33 |
-| commercial-retail-banking | 4 |
+| commercial-retail-banking | 28 |
 | corporate-investment-banking | 2 |
 | islamic-banking | 2 |
 | banking-accounting | 4 |

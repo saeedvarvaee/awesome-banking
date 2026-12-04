@@ -1,6 +1,6 @@
 # Open-Source Banking and Financial Project Catalogue
 
-**Catalogue edition:** 100 curated entries  
+**Catalogue edition:** 105 curated entries  
 **Canonical data source:** `src/data/open-source-projects.json`  
 **README synchronizer:** `scripts/sync-open-source-projects.mjs`
 

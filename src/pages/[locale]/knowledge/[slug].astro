@@ -150,6 +150,87 @@ const accessLabels = {
           <article><h3>{guideCopy.controls}</h3><ul>{guide.controlPoints.map((item) => <li>{item}</li>)}</ul></article>
           <article><h3>{guideCopy.questions}</h3><ul>{guide.analystQuestions.map((item) => <li>{item}</li>)}</ul></article>
         </div>
+        {guide.bankArchetypes?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">04 / INSTITUTION LANDSCAPE</p>
+            <h3>Types of commercial and retail banks</h3>
+            <p class="domain-intro">These are overlapping business and ownership archetypes, not mutually exclusive legal categories. A universal bank may also be digital, cooperative, specialist or retail-focused.</p>
+            <div class="domain-card-grid">{guide.bankArchetypes.map((item) => <article><h4>{item.title}</h4><p>{item.description}</p><small>{item.examples}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.businessModels?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">05 / BUSINESS MODEL ARCHITECTURE</p>
+            <h3>How banks make money and serve customers</h3>
+            <div class="domain-card-grid">{guide.businessModels.map((item) => <article><h4>{item.title}</h4><p>{item.description}</p><small>{item.economics}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.depositProducts?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">06 / DEPOSIT CATALOGUE</p>
+            <h3>Deposit and account products</h3>
+            <div class="domain-card-grid">{guide.depositProducts.map((item) => <article><h4>{item.title}</h4><p><strong>Customer purpose</strong> · {item.purpose}</p><small><strong>Pricing and balance-sheet lens</strong> · {item.pricing}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.lendingProducts?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">07 / CREDIT PRODUCT CATALOGUE</p>
+            <h3>Consumer, mortgage, SME and commercial lending</h3>
+            <div class="domain-card-grid">{guide.lendingProducts.map((item) => <article><h4>{item.title}</h4><p><strong>Typical borrower</strong> · {item.borrower}</p><small><strong>Underwriting focus</strong> · {item.underwriting}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.customerSegments?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">08 / CUSTOMER STRATEGY</p>
+            <h3>Customer segments and relationship economics</h3>
+            <div class="domain-card-grid">{guide.customerSegments.map((item) => <article><h4>{item.title}</h4><p><strong>Needs</strong> · {item.needs}</p><small><strong>Relationship model</strong> · {item.relationship}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.distributionChannels?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">09 / DISTRIBUTION AND OPERATING MODEL</p>
+            <h3>Branches, digital channels and partner distribution</h3>
+            <div class="domain-card-grid">{guide.distributionChannels.map((item) => <article><h4>{item.title}</h4><p><strong>Role</strong> · {item.role}</p><small><strong>Economics and controls</strong> · {item.economics}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.fintechPlatforms?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">10 / FINTECH AND BANKING TECHNOLOGY</p>
+            <h3>Platforms used in retail and commercial banking</h3>
+            <p class="domain-intro">The providers below operate at different architecture layers. A core ledger, a digital engagement platform, a lending workflow and an open-banking API are not interchangeable. Vendor pages describe their own products and should not be read as independent rankings.</p>
+            <div class="domain-card-grid">{guide.fintechPlatforms.map((item) => <article><h4><a href={item.url} target="_blank" rel="noopener noreferrer">{item.name} ↗</a></h4><p class="platform-layer">{item.layer}</p><p>{item.capability}</p><small><strong>Boundary and due diligence</strong> · {item.boundary}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.businessPlan?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">11 / BANK BUSINESS PLAN</p>
+            <h3>What a serious bank business plan must contain</h3>
+            <p class="domain-intro">This is a strategy and operating-plan framework, not a universal regulatory application template. Licensing, capital, governance and permissible activities must be adapted to the target jurisdiction.</p>
+            <div class="domain-card-grid">{guide.businessPlan.map((item) => <article><h4>{item.title}</h4><p><strong>Questions to answer</strong> · {item.questions}</p><small><strong>Evidence and deliverables</strong> · {item.evidence}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.bankBalanceSheet?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">12 / BANK BALANCE SHEET</p>
+            <h3>How to read a commercial bank balance sheet</h3>
+            <p class="domain-intro">The balance sheet is a map of funding, asset deployment, liquidity and loss-absorbing capacity. Off-balance-sheet commitments must be analysed separately because they can still create material exposures.</p>
+            <div class="domain-card-grid">{guide.bankBalanceSheet.map((item) => <article><h4>{item.section}</h4><p><strong>Typical line items</strong> · {item.lineItems}</p><small><strong>Analyst lens</strong> · {item.analystLens}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.bankIncomeStatement?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">13 / BANK INCOME STATEMENT</p>
+            <h3>How a bank converts balance-sheet activity into earnings</h3>
+            <div class="domain-card-grid">{guide.bankIncomeStatement.map((item) => <article><h4>{item.line}</h4><p><strong>Components</strong> · {item.components}</p><small><strong>Analyst lens</strong> · {item.analystLens}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.unitEconomics?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">12 / FINANCIAL MODEL AND UNIT ECONOMICS</p>
+            <h3>Banking ratios and product economics</h3>
+            <div class="domain-card-grid">{guide.unitEconomics.map((item) => <article><h4>{item.metric}</h4><p class="metric-formula">{item.formula}</p><small>{item.interpretation}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.learningSequence?.length ? (
           <section class="learning-sequence" aria-labelledby="learning-sequence-title">
             <p class="section-kicker">04 / STUDY PLAN</p>
@@ -228,6 +309,18 @@ const accessLabels = {
 .guide-grid ul{margin:0;padding-inline-start:1.2rem}
 .guide-grid li+li{margin-top:.55rem}
 .learning-sequence,.learning-library,.practical-exercises{margin-top:2rem}
+.domain-library{margin-top:2.4rem;padding-top:1.9rem;border-top:1px solid #dfe4eb}
+.domain-library>h3{margin:.5rem 0 1rem;font-size:1.55rem}
+.domain-intro{max-width:900px;color:#596579;font-size:.88rem;line-height:1.8}
+.domain-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.domain-card-grid article{padding:1.15rem;border:1px solid #dfe4eb;background:#fff;min-width:0}
+.domain-card-grid h4{margin:0 0 .65rem;font-size:1rem;line-height:1.5}
+.domain-card-grid h4 a{color:#172438;text-decoration:none}
+.domain-card-grid h4 a:hover{text-decoration:underline}
+.domain-card-grid p{margin:.35rem 0;color:#596579;font-size:.88rem;line-height:1.75}
+.domain-card-grid small{display:block;margin-top:.55rem;color:#596579;font-size:.8rem;line-height:1.75}
+.domain-card-grid .platform-layer,.domain-card-grid .metric-formula{color:#8b6a30;font-weight:650}
+
 .learning-sequence>h3,.learning-library>h3,.practical-exercises>h3{margin:.5rem 0 1rem;font-size:1.55rem}
 .learning-sequence-grid,.learning-library-grid,.practical-exercises-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
 .learning-sequence-grid article,.learning-resource-card,.practical-exercises-grid article{padding:1.15rem;border:1px solid #dfe4eb;background:#fff}
@@ -262,7 +355,7 @@ const accessLabels = {
 .related-fields-grid a{display:flex;justify-content:space-between;gap:1rem;padding:1rem;border:1px solid #dfe4eb;background:#fff;color:#344054;text-decoration:none}
 .related-fields-grid a:hover{border-color:#c9a96b}
 @media(max-width:980px){.directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.guide-grid,.related-fields-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid,.directory-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.guide-grid,.related-fields-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid,.directory-grid,.domain-card-grid{grid-template-columns:1fr}}
 
 .project-library{padding:clamp(3rem,7vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f7f8fb}
 .project-library-inner{max-width:var(--content-width);margin-inline:auto}

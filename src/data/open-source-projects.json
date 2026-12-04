@@ -1869,5 +1869,104 @@
     "kind": "directory",
     "summaryFa": "صفحه موضوعی GitHub برای کشف مخزن‌های حوزه فین‌تک.",
     "useCaseFa": "برای پیدا کردن پروژه‌های پرداخت، وام‌دهی، بانکداری دیجیتال و زیرساخت مالی."
+  },
+  {
+    "id": "project-101",
+    "number": 101,
+    "name": "Apache Fineract",
+    "repo": "apache/fineract",
+    "url": "https://github.com/apache/fineract",
+    "categories": [
+      "commercial-retail-banking",
+      "core-banking",
+      "financial-inclusion",
+      "developer-resources"
+    ],
+    "summary": "An Apache-licensed open-source core banking platform with APIs and product capabilities for financial institutions, microfinance and digital financial services.",
+    "useCase": "Study customer, savings, loan, accounting and API workflows; build a controlled sandbox to understand how core banking products are represented and serviced.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم متن‌باز بانکداری متمرکز تحت مجوز آپاچی با API و قابلیت‌های سپرده، تسهیلات و خدمات مالی.",
+    "useCaseFa": "برای مطالعه چرخه مشتری، سپرده، وام، حسابداری و API و ساخت محیط آزمایشی بانکداری متمرکز استفاده شود."
+  },
+  {
+    "id": "project-102",
+    "number": 102,
+    "name": "Mifos X Web App",
+    "repo": "openMF/web-app",
+    "url": "https://github.com/openMF/web-app",
+    "categories": [
+      "commercial-retail-banking",
+      "digital-banking",
+      "core-banking",
+      "financial-inclusion"
+    ],
+    "summary": "The current Mifos X staff-facing web application, built on Apache Fineract and used to manage clients, savings, loans and operational workflows.",
+    "useCase": "Explore how bank and microfinance staff interact with a core banking platform, including customer servicing, loan operations and role-based workflows.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "رابط وب کارکنان Mifos X بر پایه Apache Fineract برای مدیریت مشتری، پس‌انداز، وام و عملیات.",
+    "useCaseFa": "برای بررسی محیط کاری کارکنان، خدمت‌رسانی به مشتری و گردش کار تسهیلات در یک پلتفرم بانکداری متمرکز."
+  },
+  {
+    "id": "project-103",
+    "number": 103,
+    "name": "Mifos Mobile Banking App",
+    "repo": "openMF/mifos-mobile",
+    "url": "https://github.com/openMF/mifos-mobile",
+    "categories": [
+      "commercial-retail-banking",
+      "digital-banking",
+      "financial-inclusion"
+    ],
+    "summary": "An open-source customer mobile banking application in the Mifos ecosystem, designed to connect end users with financial services backed by the Fineract platform.",
+    "useCase": "Study customer-facing mobile journeys for account access, balances, transactions and financial-service self-service; verify feature availability against the current release.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "اپلیکیشن موبایل بانکداری مشتری در اکوسیستم Mifos برای دسترسی کاربران به خدمات مالی مبتنی بر Fineract.",
+    "useCaseFa": "برای مطالعه تجربه موبایلی مشتری در مشاهده حساب، مانده، تراکنش و خدمات خودکار مالی."
+  },
+  {
+    "id": "project-104",
+    "number": 104,
+    "name": "Open Bank Project API",
+    "repo": "OpenBankProject/OBP-API",
+    "url": "https://github.com/OpenBankProject/OBP-API",
+    "categories": [
+      "commercial-retail-banking",
+      "open-banking",
+      "developer-resources",
+      "digital-banking"
+    ],
+    "summary": "An open-source REST API platform for banks covering accounts, transactions, payments, counterparties, entitlements and open-banking integration patterns.",
+    "useCase": "Prototype bank-as-a-platform concepts and study API consent, permissions, account-data access and third-party integration. Review AGPLv3 and commercial licensing before deployment.",
+    "status": "listed",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "پلتفرم REST API متن‌باز برای حساب، تراکنش، پرداخت، مجوزها و یکپارچه‌سازی بانکداری باز.",
+    "useCaseFa": "برای نمونه‌سازی بانک به‌عنوان پلتفرم و مطالعه رضایت، مجوز دسترسی و اتصال سرویس‌های ثالث؛ پیش از استقرار مجوز AGPLv3 یا تجاری بررسی شود."
+  },
+  {
+    "id": "project-105",
+    "number": 105,
+    "name": "Mifos Community App (Deprecated)",
+    "repo": "openMF/community-app",
+    "url": "https://github.com/openMF/community-app",
+    "categories": [
+      "commercial-retail-banking",
+      "digital-banking",
+      "core-banking",
+      "financial-inclusion"
+    ],
+    "summary": "The former Mifos X web application, now archived and deprecated upstream in favour of the maintained Mifos X Web App.",
+    "useCase": "Use only as a historical codebase or migration reference. New implementations should evaluate the current Mifos X Web App instead.",
+    "status": "archived",
+    "preview": true,
+    "kind": "repository",
+    "summaryFa": "نسخه قدیمی رابط وب Mifos X که در مخزن بالادستی آرشیو و با نسخه جدید جایگزین شده است.",
+    "useCaseFa": "فقط برای مطالعه تاریخی یا مهاجرت کد استفاده شود؛ برای پیاده‌سازی جدید نسخه جاری Mifos X Web App بررسی شود."
   }
 ]
