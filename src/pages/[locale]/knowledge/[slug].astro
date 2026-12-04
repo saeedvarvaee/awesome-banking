@@ -470,6 +470,52 @@ const accessLabels = {
             <div class="domain-card-grid">{guide.marketDataSources.map((item) => <article><h4>{item.source}</h4><p><strong>Coverage</strong> · {item.coverage}</p><p><strong>Research use</strong> · {item.use}</p><small><strong>Limitations</strong> · {item.limitations}</small></article>)}</div>
           </section>
         ) : null}
+        {guide.paymentRails?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">01 / PAYMENT RAILS</p>
+            <h3>Payment rails, clearing and settlement models</h3>
+            <p class="domain-intro">A rail is not merely a channel or user interface. Compare the underlying obligation, settlement asset, participation model, operating window and point of finality. A QR code, wallet or API may initiate a payment but does not, by itself, determine how funds settle.</p>
+            <div class="domain-card-grid">{guide.paymentRails.map((item) => <article><h4>{item.rail}</h4><p><strong>Use cases</strong> · {item.useCase}</p><p><strong>Clearing and settlement</strong> · {item.clearingAndSettlement}</p><p><strong>Access and timing</strong> · {item.accessAndTiming}</p><small><strong>Principal risks</strong> · {item.principalRisks}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.paymentLifecycle?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">02 / END-TO-END LIFECYCLE</p>
+            <h3>From payment instruction to final settlement and redress</h3>
+            <p class="domain-intro">The same payment may be accepted by a front end, authorised by an issuer, cleared by a scheme, settled by an FMI and posted by a bank at different times. Each transition needs a defined state, owner, control and audit record.</p>
+            <div class="domain-card-grid">{guide.paymentLifecycle.map((item) => <article><h4>{item.stage}</h4><p><strong>Mechanics</strong> · {item.mechanics}</p><p><strong>Controls</strong> · {item.controls}</p><small><strong>Evidence and records</strong> · {item.evidence}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.paymentBusinessModels?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">03 / INDUSTRY ECONOMICS</p>
+            <h3>Payment business models, revenue pools and cost structure</h3>
+            <p class="domain-intro">Transaction value is not revenue. Separate gross payment volume, gross fees, pass-through interchange and scheme costs, net revenue, contribution margin and fixed platform costs. The economic owner and the party bearing fraud or settlement risk may be different.</p>
+            <div class="domain-card-grid">{guide.paymentBusinessModels.map((item) => <article><h4>{item.model}</h4><p><strong>Revenue model</strong> · {item.revenue}</p><p><strong>Cost drivers</strong> · {item.costDrivers}</p><small><strong>Strategic and balance-sheet risks</strong> · {item.strategicRisk}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.paymentEconomics?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">04 / PAYMENT ANALYTICS</p>
+            <h3>Unit economics, service quality and risk metrics</h3>
+            <div class="domain-card-grid">{guide.paymentEconomics.map((item) => <article><h4>{item.metric}</h4><p class="metric-formula">{item.formula}</p><small>{item.interpretation}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.paymentIranInfrastructure?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">05 / IRAN PAYMENT INFRASTRUCTURE</p>
+            <h3>Iran’s national payment rails and institutional architecture</h3>
+            <p class="domain-intro">The following is a functional map, not a live operational timetable. Current transaction ceilings, fees, cut-off times, settlement cycles and participant eligibility must be checked against the latest Central Bank of Iran circulars and operator notices. Do not infer settlement finality from a customer-facing success message.</p>
+            <div class="domain-card-grid">{guide.paymentIranInfrastructure.map((item) => <article><h4>{item.system}</h4><p><strong>Function</strong> · {item.function}</p><p><strong>Infrastructure layer</strong> · {item.layer}</p><small><strong>Analytical distinction</strong> · {item.analysis}</small></article>)}</div>
+          </section>
+        ) : null}
+        {guide.paymentCountryModels?.length ? (
+          <section class="domain-library">
+            <p class="section-kicker">06 / INTERNATIONAL COMPARISON</p>
+            <h3>How major jurisdictions organise payment infrastructure</h3>
+            <div class="domain-card-grid">{guide.paymentCountryModels.map((item) => <article><h4>{item.jurisdiction}</h4><p><strong>System architecture</strong> · {item.architecture}</p><p><strong>Authorities</strong> · {item.mainAuthorities}</p><p><strong>Legal and scheme framework</strong> · {item.keyFrameworks}</p><p><strong>Supervisory focus</strong> · {item.supervisoryFocus}</p><small><strong>Scope caveat</strong> · {item.caveat}</small></article>)}</div>
+          </section>
+        ) : null}
         {guide.learningSequence?.length ? (
           <section class="learning-sequence" aria-labelledby="learning-sequence-title">
             <p class="section-kicker">04 / STUDY PLAN</p>
