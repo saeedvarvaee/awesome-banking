@@ -1,6 +1,6 @@
 [← Previous: Banking Careers and Professional Development](32-careers.md) · [Next: Glossaries and Reference Libraries →](34-glossaries.md)
 
-# 33. Global Banking Systems, Regulation and Country Directory
+## 33. Global Banking Systems, Regulation and Country Directory
 
 A country-by-country reference to central banks, banking supervisors, financial regulators, core banking legislation, deposit-protection arrangements, financial-intelligence authorities and regional banking systems.
 
