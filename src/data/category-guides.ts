@@ -1416,14 +1416,6 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       { title: 'AI governance assessment', task: 'Select a fraud, onboarding, support or credit model and document lineage, validation, bias, human escalation, drift and vendor concentration.', source: 'EBA Innovation Trends 2026', url: 'https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security' }
     ]
   },
-  fintech: {
-    operatingFocus: 'Analyse technology-led financial services by identifying the regulated activity, customer proposition, legal entity, distribution channel, underlying bank or payment provider and source of economic value. Distinguish software vendors, payment firms, lenders, e-money issuers, brokerages and licensed banks.',
-    metrics: ['Active and funded customers', 'Customer acquisition cost and payback', 'Net revenue and gross margin', 'Contribution margin by cohort', 'Payment volume and net take rate', 'Loan originations and credit losses', 'Net revenue retention and recurring revenue', 'Fraud losses and customer complaints'],
-    controlPoints: ['Map regulatory permissions and legal responsibility', 'Assess bank, processor and cloud dependencies', 'Govern consent, privacy and data portability', 'Validate automated credit and fraud models', 'Test partner oversight, reconciliation and exit plans'],
-    formula: 'CAC payback = fully loaded customer acquisition cost ÷ monthly contribution margin per acquired customer.',
-    illustrativeExample: 'Illustrative only: CAC of €120 and monthly cohort contribution of €20 imply six months of simple payback. Gross revenue is not contribution margin.',
-    analystQuestions: ['Which part of the financial value chain is being unbundled?', 'Who legally holds customer funds?', 'What prevents incumbents from replicating the proposition?', 'Does unit economics remain viable after fraud, compliance and partner costs?']
-  },
   'open-banking': {
     operatingFocus: 'Follow the consent lifecycle and data flow between customer, account-servicing institution, third-party provider and API gateway. Evaluate standards, authentication and revocation as an end-to-end system.',
     metrics: ['API availability and latency', 'Consent grant, renewal and revocation rates', 'Successful account-information and payment-initiation calls', 'Third-party incident and fraud rates'],
