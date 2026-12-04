@@ -1508,6 +1508,38 @@ const summaries: Record<string, ResourceSummary> = {
     'hi': "ईरान के कार्ड इलेक्ट्रॉनिक भुगतान नेटवर्क और मर्चेंट एक्वायरिंग पारिस्थितिकी का आधिकारिक पोर्टल।",
     'fr': "Portail officiel du réseau électronique de paiement par carte et de l’écosystème d’acquisition en Iran.",
   },
+  'the-pay-off-book': {
+    'fa': "کتابی درباره زیرساخت پرداخت، انتقال‌های فرامرزی، مدل‌های درآمدی، تقلب، فناوری، رقابت و تنظیم‌گری.",
+    'ar': "كتاب عن بنية المدفوعات والتحويلات العابرة للحدود ونماذج الأعمال والاحتيال والتكنولوجيا والمنافسة والتنظيم.",
+    'zh-cn': "关于支付基础设施、跨境转账、商业模式、欺诈、技术、竞争和监管的著作。",
+    'es': "Libro sobre infraestructura de pagos, transferencias transfronterizas, modelos de negocio, fraude, tecnología, competencia y regulación.",
+    'hi': "भुगतान अवसंरचना, सीमा-पार हस्तांतरण, व्यवसाय मॉडल, धोखाधड़ी, तकनीक, प्रतिस्पर्धा और विनियमन पर पुस्तक।",
+    'fr': "Ouvrage consacré aux infrastructures de paiement, aux transferts transfrontaliers, aux modèles économiques, à la fraude, à la technologie, à la concurrence et à la réglementation.",
+  },
+  'paying-with-plastic-book': {
+    'fa': "تحلیل اقتصاد شبکه‌های کارتی به‌عنوان بازارهای دوسویه، کارمزد تبادل، قیمت‌گذاری، رقابت و حاکمیت شبکه.",
+    'ar': "تحليل اقتصاد شبكات البطاقات بوصفها أسواقاً ثنائية الجانب، ورسوم التبادل والتسعير والمنافسة وحوكمة الشبكات.",
+    'zh-cn': "将银行卡网络作为双边市场，分析交换费、定价、竞争和网络治理的著作。",
+    'es': "Análisis de las redes de tarjetas como mercados de dos lados, con intercambio, precios, competencia y gobernanza de redes.",
+    'hi': "कार्ड नेटवर्क को द्विपक्षीय बाजार के रूप में देखते हुए इंटरचेंज, मूल्य निर्धारण, प्रतिस्पर्धा और नेटवर्क शासन का विश्लेषण।",
+    'fr': "Analyse des réseaux de cartes comme marchés bifaces, couvrant l’interchange, la tarification, la concurrence et la gouvernance des réseaux.",
+  },
+  'fednow-how-it-works-video': {
+    'fa': "ویدئوی رسمی فدرال رزرو برای نمایش جریان پرداخت آنی FedNow و نقش بانک‌های مشارکت‌کننده.",
+    'ar': "فيديو رسمي للاحتياطي الفيدرالي يوضح تدفق مدفوعات FedNow الفورية ودور البنوك المشاركة.",
+    'zh-cn': "美联储官方视频，演示 FedNow 即时支付流程及参与银行的角色。",
+    'es': "Vídeo oficial de la Reserva Federal que muestra el flujo de pagos instantáneos de FedNow y el papel de los bancos participantes.",
+    'hi': "फेडरल रिज़र्व का आधिकारिक वीडियो, जो FedNow त्वरित भुगतान प्रवाह और भागीदार बैंकों की भूमिका दिखाता है।",
+    'fr': "Vidéo officielle de la Réserve fédérale présentant le flux de paiement instantané FedNow et le rôle des banques participantes.",
+  },
+  'paymentsfirst-learning': {
+    'fa': "دوره‌ها و ویدئوهای تخصصی درباره FedNow، پرداخت سریع و پیام‌های ISO 20022؛ برخی دوره‌ها پولی و نیازمند ثبت‌نام‌اند.",
+    'ar': "دورات ومقاطع تدريبية متخصصة حول FedNow والمدفوعات السريعة ورسائل ISO 20022؛ بعض الدورات مدفوعة وتتطلب التسجيل.",
+    'zh-cn': "关于 FedNow、快速支付和 ISO 20022 报文的专业课程与视频，部分课程需付费注册。",
+    'es': "Cursos y vídeos especializados sobre FedNow, pagos rápidos y mensajes ISO 20022; algunos cursos son de pago y requieren inscripción.",
+    'hi': "FedNow, तेज़ भुगतान और ISO 20022 संदेशों पर विशेषज्ञ पाठ्यक्रम और वीडियो; कुछ पाठ्यक्रम सशुल्क हैं और पंजीकरण आवश्यक है।",
+    'fr': "Cours et vidéos spécialisés sur FedNow, les paiements rapides et les messages ISO 20022 ; certains cours sont payants et nécessitent une inscription.",
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
