@@ -868,6 +868,38 @@ const summaries: Record<string, ResourceSummary> = {
     "hi": "रिटेल और बिजनेस बैंकिंग में ग्राहक डिजिटल अनुभव मंच; यह मुख्य लेजर या कोर सिस्टम का विकल्प नहीं है।",
     "fr": "Plateforme commerciale d’engagement et d’expérience numérique pour la banque de détail et les entreprises, distincte du grand livre central.",
   },
+  'aba-banking-basics-suite': {
+    "fa": "مجموعه ۱۲ دوره‌ای انجمن بانکداران آمریکا درباره محصولات بانکی، سپرده، تسهیلات، پرداخت، رابطه با مشتری و بانکداری کسب‌وکار.",
+    "ar": "مجموعة من 12 دورة من جمعية المصرفيين الأمريكية حول المنتجات والودائع والتمويل والمدفوعات والعلاقات مع العملاء.",
+    "zh-cn": "美国银行家协会的12门课程，介绍银行产品、存款、贷款、支付、客户关系和企业银行业务。",
+    "es": "Suite de 12 cursos de la ABA sobre productos bancarios, depósitos, préstamos, pagos, relaciones y banca empresarial.",
+    "hi": "बैंक उत्पादों, जमा, ऋण, भुगतान, ग्राहक संबंध और व्यवसाय बैंकिंग पर ABA के 12 पाठ्यक्रम।",
+    "fr": "Ensemble de 12 cours de l’ABA sur les produits bancaires, dépôts, prêts, paiements, relations clients et banque des entreprises.",
+  },
+  'aba-banking-fundamentals': {
+    "fa": "مجموعه آموزش آنلاین و هدایت‌شده درباره صنعت بانکداری، خطوط کسب‌وکار بانک و ایجاد رابطه با مشتری.",
+    "ar": "سلسلة تعليمية إلكترونية بإشراف مدرّب حول الصناعة المصرفية وخطوط الأعمال وبناء علاقات العملاء.",
+    "zh-cn": "由教师指导的在线课程系列，涵盖银行业、银行业务线和客户关系建设。",
+    "es": "Serie formativa en línea con instructor sobre la industria bancaria, líneas de negocio y relaciones con clientes.",
+    "hi": "बैंकिंग उद्योग, बैंक की व्यावसायिक इकाइयों और ग्राहक संबंध निर्माण पर प्रशिक्षक-निर्देशित ऑनलाइन पाठ्यक्रम।",
+    "fr": "Série de cours en ligne encadrés sur le secteur bancaire, les métiers de la banque et la relation client.",
+  },
+  'aba-commercial-lending-certificate': {
+    "fa": "گواهی حرفه‌ای درباره تحلیل صورت‌های مالی بنگاه، ارزیابی وام‌گیرنده، تنظیم پرونده اعتباری، جریان نقد املاک تجاری و ساختاردهی تسهیلات.",
+    "ar": "شهادة مهنية في تحليل القوائم المالية للشركات وتقييم المقترض وكتابة ملفات الائتمان وهيكلة التمويل التجاري.",
+    "zh-cn": "商业贷款专业证书，涵盖企业财务报表分析、借款人评估、商业信贷报告和贷款结构设计。",
+    "es": "Certificado profesional en análisis financiero empresarial, evaluación de prestatarios, informes de crédito y estructuración de préstamos.",
+    "hi": "व्यावसायिक ऋण प्रमाणपत्र: कंपनी वित्तीय विवरण विश्लेषण, उधारकर्ता मूल्यांकन, क्रेडिट लेखन और ऋण संरचना।",
+    "fr": "Certificat professionnel en analyse des états financiers d’entreprise, évaluation des emprunteurs, dossiers de crédit et structuration des prêts.",
+  },
+  'cfpb-your-money-your-goals': {
+    "fa": "مجموعه ابزار و کاربرگ برای آموزش پس‌انداز، بودجه جریان نقد، بدهی، گزارش اعتباری، انتخاب محصولات مالی و حفاظت از مصرف‌کننده.",
+    "ar": "مجموعة أدوات وأوراق عمل للتثقيف حول الادخار والتدفق النقدي والديون والتقارير الائتمانية واختيار المنتجات المالية.",
+    "zh-cn": "关于储蓄、现金流预算、债务、信用报告、金融产品选择和消费者保护的教育工具包。",
+    "es": "Kit de herramientas y hojas de trabajo sobre ahorro, flujo de caja, deuda, informes crediticios, productos financieros y protección al consumidor.",
+    "hi": "बचत, नकदी प्रवाह, ऋण, क्रेडिट रिपोर्ट, वित्तीय उत्पाद चयन और उपभोक्ता संरक्षण के लिए प्रशिक्षण टूलकिट।",
+    "fr": "Boîte à outils et fiches sur l’épargne, les flux de trésorerie, l’endettement, les rapports de crédit et la protection des consommateurs.",
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
