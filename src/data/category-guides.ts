@@ -71,7 +71,6 @@ export interface CategoryGuide {
   fintechInnovation?: { theme: string; applications: string; constraints: string; readiness: string }[];
   fintechResearch?: { source: string; coverage: string; use: string; limitation: string }[];
   blockchainSections?: { title: string; description: string; items: { name: string; description: string; url: string }[] }[];
-  blockchainSections?: { title: string; description: string; items: { name: string; description: string; url: string }[] }[];
 }
 
 export const categoryGuides: Record<string, CategoryGuide> = {
