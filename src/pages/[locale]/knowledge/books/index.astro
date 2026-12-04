@@ -29,7 +29,7 @@ function parseCatalogue(source: string): CatalogueGroup[] {
   const heading = line.match(/^## (\d{2}\. .+)$/);
   if (heading) { current = { title: heading[1], books: [] }; groups.push(current); continue; }
   if (!current) continue;
-  const bullet = line.match(/^- \\*\\*\\[([^\\]]+)\\]\\(([^)]+)\\)\\*\\* — (.+)$/);
+  const bullet = line.match(/^- \\*\\*\\[(.+?)\\]\\(([^)]+)\\)\\*\\* — (.+)$/);
   if (bullet) {
    const key = bullet[1].trim().toLocaleLowerCase();
    if (!seen.has(key)) {
