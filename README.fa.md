@@ -5,7 +5,7 @@
 
 **نقشه‌ای گزینش‌شده، ساختاریافته و چندزبانه از اکوسیستم بانکداری و نظام مالی جهان**
 
-[وب‌سایت فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مرکز دانش](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/) · [کتابخانه منابع](https://saeedvarvaee.github.io/awesome-banking/fa/resources/) · [مخزن GitHub](https://github.com/saeedvarvaee/awesome-banking)
+[وب‌سایت فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مرکز دانش](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/) · [کتابخانه منابع](https://saeedvarvaee.github.io/awesome-banking/fa/resources/) · [راهنمای بانکداری باز و مالی باز](docs/OPEN_BANKING_OPEN_FINANCE.md) · [مخزن GitHub](https://github.com/saeedvarvaee/awesome-banking)
 
 **زبان‌ها:** [English](README.md) · فارسی · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
