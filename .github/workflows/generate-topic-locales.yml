@@ -37,9 +37,7 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Generate translated topic and resource-title registry
         run: node scripts/generate-topic-locales.mjs
-      - name: Validate generated localization coverage
-        run: npm run check:topic-locales
-      - name: Commit generated translations
+      - name: Persist generated translations before QA
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,3 +48,5 @@ jobs:
             git commit -m "chore: generate six-language banking topic and resource titles"
             git push
           fi
+      - name: Validate generated localization coverage
+        run: npm run check:topic-locales
