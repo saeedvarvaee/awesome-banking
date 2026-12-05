@@ -46,6 +46,9 @@ jobs:
       - name: Validate editorial governance and public update logs
         run: npm run check:governance
 
+      - name: Validate comparison tools and standards guides
+        run: npm run check:comparison
+
       - name: Run Astro type checks
         run: npm run check
 
@@ -73,7 +76,7 @@ jobs:
         run: npm run verify:projects
 
       - name: Validate maintenance scripts
-        run: node --check scripts/check-data.mjs && node --check scripts/check-institution-directories.mjs && node --check scripts/check-readme-parity.mjs && node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs && node --check scripts/check-domain-docs.mjs && node --check scripts/check-catalogues.mjs && node --check scripts/check-governance.mjs
+        run: node --check scripts/check-data.mjs && node --check scripts/check-institution-directories.mjs && node --check scripts/check-readme-parity.mjs && node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs && node --check scripts/check-domain-docs.mjs && node --check scripts/check-catalogues.mjs && node --check scripts/check-comparison-guides.mjs && node --check scripts/check-governance.mjs
 
       - name: Validate routes, metadata, and internal links
         run: npm run test:site
