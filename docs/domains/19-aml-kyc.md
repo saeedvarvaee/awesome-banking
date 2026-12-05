@@ -1,3 +1,9 @@
+<!-- GOOGLE_TRANSLATE:START -->
+> **Read this page in:** [English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md) · [فارسی](https://translate.google.com/translate?sl=auto&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md) · [العربية](https://translate.google.com/translate?sl=auto&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md) · [简体中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md) · [Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md) · [हिन्दी](https://translate.google.com/translate?sl=auto&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md) · [Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F19-aml-kyc.md)
+> 
+> *Machine translation by Google Translate. The English source remains authoritative.*
+<!-- GOOGLE_TRANSLATE:END -->
+
 [← Previous: Blockchain, Digital Assets and Tokenization](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/18-blockchain-tokenization.md) · [Next: Cybersecurity and Operational Resilience →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md)
 
 ## 19. AML, KYC and Financial Crime
