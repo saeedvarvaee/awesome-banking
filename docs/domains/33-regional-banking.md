@@ -633,6 +633,28 @@ The following sources extend the directory beyond central-bank and supervisor ho
 - [Central Bank of The Bahamas — supervised financial institutions](https://www.centralbankbahamas.com/bank-supervision/supervised-financial-institutions) — regularly published dated lists; select the latest snapshot and confirm the licence class.
 - [Eastern Caribbean Central Bank — licensed financial institutions under the Banking Act 2015](https://www.eccb-centralbank.org/viewPDF/documents/2024-07-30-13-55-38-Register-of-Financial-Institutions-Licensed-Under-the-Banking-Act.pdf) — a regional register covering ECCU jurisdictions. The linked PDF is dated 30 July 2024 and must be treated as a historical snapshot until a newer edition is confirmed.
 
+#### Additional Europe and EEA registers
+
+- [Central Bank of Ireland — Register of Authorised Firms](https://registers.centralbank.ie/) — firms authorised by the Central Bank of Ireland or, where applicable, the Single Supervisory Mechanism. EEA passporting can mean that the home-state authority remains relevant.
+- [Finansinspektionen — Swedish Company Register](https://www.fi.se/en/vara-register/company-register/index) — authorised firms and registered financial institutions. The authority states that updates may appear with a delay of up to two days; formal legal names may differ from consumer-facing brands.
+- [Bank of England Prudential Regulation Authority — regulated firms](https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate) — downloadable CSV lists of banks, building societies, credit unions, insurers and designated investment firms. Bank, building-society, credit-union and insurer lists are updated monthly; the PRA describes them as a guide.
+- [De Nederlandsche Bank — Public Register](https://www.dnb.nl/en/public-register/) — searchable register of authorised financial-service providers, including banks, insurers, payment and e-money institutions, trust offices and other supervised classes. DNB also describes an API for direct access to current public-register data.
+
+#### Additional Asia-Pacific registers
+
+- [Reserve Bank of India — Scheduled Commercial Banks](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3657) — public-sector, private-sector, small-finance and payments-bank classes. This is a category-specific list, not a complete register of all RBI-regulated institutions.
+- [Financial Services Agency of Japan — Licensed (Registered) Financial Institutions](https://www.fsa.go.jp/en/regulated/licensed/index.html) — separate downloadable PDF and Excel lists for banks, regional banks, credit associations, trust companies, money lenders, payment providers and other regulated businesses. Check the as-of date on each file; dates differ by category.
+- [Bank Negara Malaysia — Financial Service Providers Directory](https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/) — searchable directory covering conventional and Islamic banks, digital banks, investment banks, insurers, takaful operators, e-money issuers, payment providers and development financial institutions.
+- [Bank of Thailand — Financial Institutions and Non-Bank Providers](https://www.bot.or.th/en/fi-list.html) — searchable bank and non-bank listing with licence categories and institution status. The result set includes closed institutions, so filter and verify status before treating an entry as currently active.
+
+#### Additional North American registers
+
+- [Office of the Superintendent of Financial Institutions — Who We Regulate](https://www.osfi-bsif.gc.ca/en/data-forms/open-government-osfi-financial-data/working-open-government-data) — public directory of federally regulated financial institutions. OSFI states that the directory is updated on the first day of each month. It is not a census of provincially regulated firms.
+  
+#### Additional African registers
+
+- [Bank of Ghana — Register of Licensed Institutions](https://www.bog.gov.gh/supervision-regulation/registered-institutions/) — official institution-class directories for banks, savings and loans companies, finance houses, leasing companies, mortgage finance, remittance companies and representative offices. The landing page does not state a fixed refresh schedule or a public API.
+
 ### How to interpret an institution register
 
 - Verify the legal entity name, licence number, legal form, status and permitted activities. A group brand may represent several separately authorised entities.
