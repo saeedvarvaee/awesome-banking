@@ -10,6 +10,8 @@
 
 A global directory of financial, banking, economic, market, company, research and alternative datasets, together with APIs, discovery platforms and analytical tools. Data sources are classified by origin and access model. Official statistics, regulatory filings, exchange feeds, licensed terminals and community datasets are not interchangeable.
 
+**Structured series catalogue:** [Browse the seven-language dataset catalogue](https://saeedvarvaee.github.io/awesome-banking/en/datasets/) · [Metadata contract, verified identifiers and API notes](../DATASET_METADATA_CATALOG.md) · [Machine-readable registry](../../src/data/datasets.json). The catalogue records coverage, observation frequency, units, dataset and series identifiers, release cadence, API authentication, formats, methodology and known limitations. It distinguishes exact series keys from dimension-dependent dataset topics.
+
 ### 26.1 Official macroeconomic and financial statistics
 
 - [IMF Data](https://data.imf.org/) — IFS, BOP/IIP, government finance, monetary statistics, COFER, WEO and other international datasets.
