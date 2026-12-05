@@ -39,6 +39,7 @@ for (const item of projects) {
   if (!spdx.has(item.license)) failures.push(item.id + ': unrecognized or unverified SPDX identifier ' + item.license);
   if (!/^https:\/\/github\.com\//.test(item.url)) failures.push(item.id + ': repository URL is not GitHub HTTPS');
   if (!/^\d{4}-\d{2}-\d{2}T/.test(item.lastPush)) failures.push(item.id + ': invalid lastPush timestamp');
+  if (item.releaseDate && (item.releaseDate.length !== 10 || Number.isNaN(Date.parse(item.releaseDate)))) failures.push(item.id + ': invalid releaseDate');
   if (item.release && (!item.releaseDate || !item.releaseUrl)) failures.push(item.id + ': release tag requires date and URL');
   if (!item.release && (item.releaseDate || item.releaseUrl)) failures.push(item.id + ': null release must not have partial release metadata');
 }
