@@ -1,0 +1,39 @@
+[
+  {
+    "version": "Unreleased",
+    "date": null,
+    "kind": "unreleased",
+    "title": {
+      "en": "Editorial governance and transparent update records",
+      "fa": "حاکمیت تحریریه و سوابق شفاف تغییرات",
+      "ar": "حوكمة التحرير وسجلات التحديث الشفافة",
+      "zh-cn": "编辑治理与透明更新记录",
+      "es": "Gobernanza editorial y registros transparentes de cambios",
+      "hi": "संपादकीय शासन और पारदर्शी अद्यतन अभिलेख",
+      "fr": "Gouvernance éditoriale et historique transparent des mises à jour"
+    },
+    "summary": {
+      "en": "Introduces a documented monthly and quarterly editorial cycle, contributor intake and pull-request review standards, a scheduled monthly review issue, localized governance and updates pages, a structured release-note view, and a dataset update log. This entry remains Unreleased until the changes are merged into the default branch.",
+      "fa": "چرخه ماهانه و فصلی بازبینی تحریریه، معیارهای پذیرش مشارکت و بررسی درخواست ادغام، issue ماهانه خودکار، صفحه‌های هفت‌زبانه حاکمیت و تغییرات، نمای ساختاریافته گزارش انتشار و دفتر تغییرات داده را اضافه می‌کند. این یادداشت تا زمان ادغام تغییرات در شاخه اصلی در وضعیت منتشرنشده باقی می‌ماند.",
+      "ar": "يضيف دورة تحرير شهرية وربع سنوية موثقة، ومعايير استقبال المساهمات ومراجعة طلبات السحب، وتذكرة مراجعة شهرية مجدولة، وصفحات الحوكمة والتحديثات بسبع لغات، وسجل إصدارات منظمًا، وسجل تغييرات مجموعات البيانات. تبقى هذه الملاحظة غير منشورة حتى دمج التغييرات في الفرع الافتراضي.",
+      "zh-cn": "新增有文档记录的月度与季度编辑审查周期、贡献接收和拉取请求审查标准、定期月度审查议题、七种语言的治理与更新页面、结构化发布说明视图以及数据集更新日志。在更改合并到默认分支之前，此条目保持未发布状态。",
+      "es": "Añade un ciclo editorial mensual y trimestral documentado, criterios de recepción de contribuciones y revisión de pull requests, una incidencia mensual programada, páginas de gobernanza y actualizaciones en siete idiomas, una vista estructurada de notas de versión y un registro de cambios de conjuntos de datos. Esta entrada seguirá como no publicada hasta que los cambios se integren en la rama predeterminada.",
+      "hi": "दस्तावेज़ित मासिक और त्रैमासिक संपादकीय समीक्षा चक्र, योगदान प्राप्ति और पुल रिक्वेस्ट समीक्षा मानदंड, निर्धारित मासिक समीक्षा इश्यू, सात भाषाओं में शासन और अपडेट पृष्ठ, संरचित रिलीज़ नोट दृश्य तथा डेटासेट परिवर्तन लॉग जोड़े जाते हैं। डिफ़ॉल्ट शाखा में परिवर्तन मर्ज होने तक यह प्रविष्टि अप्रकाशित रहेगी।",
+      "fr": "Ajoute un cycle éditorial mensuel et trimestriel documenté, des critères de réception des contributions et de revue des pull requests, une issue mensuelle planifiée, des pages de gouvernance et de mises à jour en sept langues, une vue structurée des notes de version et un journal des modifications des jeux de données. Cette entrée reste non publiée jusqu’à l’intégration des changements dans la branche par défaut."
+    },
+    "categories": [
+      "Added",
+      "Changed"
+    ],
+    "links": [
+      {
+        "label": "Editorial governance policy",
+        "url": "https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/EDITORIAL_GOVERNANCE.md"
+      },
+      {
+        "label": "Dataset update log policy",
+        "url": "https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATASET_UPDATE_LOG.md"
+      }
+    ]
+  }
+]

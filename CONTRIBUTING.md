@@ -175,3 +175,14 @@ Thank you for helping build Awesome Banking.
 - Preserve the original language of publication titles, software names, author names, SPDX identifiers and release tags. Translate interface text and controlled taxonomy labels, not bibliographic identity fields.
 - Run `npm run check:catalogues`, `npm run check` and `npm run build` before submitting changes. Review all seven localized routes, including Persian and Arabic RTL layouts.
 - Read [Research Publication Index methodology](docs/RESEARCH_PUBLICATION_INDEX.md) and [Software Comparison Catalogue methodology](docs/SOFTWARE_COMPARISON_CATALOG.md).
+
+
+## Editorial review and publication records
+
+All contributions follow the [Editorial Review and Contributor Governance policy](docs/EDITORIAL_GOVERNANCE.md). New issues and pull requests are triaged for relevance, completeness, duplication and risk. Pull requests must provide first-party evidence, state affected records and categories, disclose relevant conflicts, and complete the applicable automated checks. Maintainers review source authority, accuracy, licensing, access conditions, scope, limitations and localization. Authors must not approve their own pull requests. Material data, legal, security, licensing or methodology changes should receive an independent specialist review when a qualified reviewer is available; any inability to obtain that review must be disclosed.
+
+The operational targets are initial triage within seven calendar days and a substantive first review within fourteen days. These are targets, not guaranteed service levels. The monthly scheduled review workflow creates a tracking issue, but a scheduled run is not itself evidence of a completed human review.
+
+Material product changes are recorded in [CHANGELOG.md](CHANGELOG.md) and the structured release registry. Dataset catalogue changes are recorded in [docs/DATASET_UPDATE_LOG.md](docs/DATASET_UPDATE_LOG.md) and src/data/dataset-update-log.json. Never describe a catalogue metadata check as a refresh of provider observations. Preserve unknown values and publisher limitations.
+
+See the public [editorial governance page](https://saeedvarvaee.github.io/awesome-banking/en/governance/) and [release/data updates page](https://saeedvarvaee.github.io/awesome-banking/en/updates/).

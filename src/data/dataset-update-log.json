@@ -1,0 +1,65 @@
+[
+  {
+    "id": "dataset-catalogue-baseline-2026-12-05",
+    "date": "2026-12-05",
+    "retrievedAt": "2026-12-05",
+    "provider": "Multiple official publishers",
+    "dataset": "Awesome Banking verified dataset catalogue baseline",
+    "scope": "catalogue-baseline",
+    "changeType": "initial-baseline",
+    "identifiers": [
+      "BIS:Q.US.0.A.0.2.6.0",
+      "ECB:EXR.D.USD.EUR.SP00.A",
+      "World Bank:NY.GDP.MKTP.CD",
+      "FRED:DGS10",
+      "IMF:FSIC (dataset-level, partial)",
+      "FDIC:BankFind Suite (dataset-level, partial)"
+    ],
+    "summary": {
+      "en": "Initial public baseline of the catalogue: four series-level examples have publisher-backed identifiers, units and observation frequencies. IMF Financial Soundness Indicators and FDIC BankFind Suite remain explicitly partial at dataset/API level. This entry records catalogue metadata only; no provider observations were downloaded, changed or recalculated.",
+      "fa": "ثبت خط مبنای عمومی فهرست داده: چهار نمونه در سطح سری دارای شناسه، واحد و تناوب مشاهده مستند به ناشر هستند. شاخص‌های سلامت مالی IMF و FDIC BankFind Suite همچنان در سطح مجموعه‌داده یا API ناقص علامت‌گذاری شده‌اند. این رکورد فقط فراداده فهرست را ثبت می‌کند و هیچ مشاهده‌ای از ناشر دریافت، تغییر یا محاسبه مجدد نشده است.",
+      "ar": "تسجيل خط الأساس العام الأول للفهرس: أربعة أمثلة على مستوى السلسلة لها معرّفات ووحدات وتواتر رصد موثقة من الناشر. تظل مؤشرات السلامة المالية لصندوق النقد الدولي وFDIC BankFind Suite جزئية على مستوى مجموعة البيانات أو واجهة API. يسجل هذا الإدخال البيانات الوصفية للفهرس فقط؛ ولم تُنزّل أي مشاهدات من الناشر أو تُعدّل أو يُعاد حسابها.",
+      "zh-cn": "首次记录目录公开基线：四个序列级示例具有发布机构支持的标识符、单位和观测频率。IMF 金融稳健性指标和 FDIC BankFind Suite 仍仅为数据集/API 级部分记录。本条仅记录目录元数据；未下载、修改或重新计算任何发布机构的观测值。",
+      "es": "Se registra la línea de base pública inicial del catálogo: cuatro ejemplos a nivel de serie cuentan con identificadores, unidades y frecuencias de observación respaldados por sus editores. Los Indicadores de Solidez Financiera del FMI y FDIC BankFind Suite siguen siendo registros parciales a nivel de conjunto de datos/API. Esta entrada documenta solo metadatos del catálogo; no se descargaron, modificaron ni recalcularon observaciones de los proveedores.",
+      "hi": "कैटलॉग की प्रारंभिक सार्वजनिक आधार-स्थिति दर्ज की गई है: चार श्रृंखला-स्तरीय उदाहरणों के पहचानकर्ता, इकाइयाँ और अवलोकन आवृत्तियाँ प्रकाशक-स्रोतों से समर्थित हैं। IMF Financial Soundness Indicators और FDIC BankFind Suite अभी डेटासेट/API स्तर पर आंशिक हैं। यह प्रविष्टि केवल कैटलॉग मेटाडेटा दर्ज करती है; किसी प्रदाता के अवलोकन डाउनलोड, परिवर्तित या पुनर्गणित नहीं किए गए।",
+      "fr": "Établissement de la première référence publique du catalogue : quatre exemples au niveau des séries disposent d’identifiants, d’unités et de fréquences d’observation confirmés par les éditeurs. Les indicateurs de solidité financière du FMI et FDIC BankFind Suite restent partiels au niveau du jeu de données ou de l’API. Cette entrée documente uniquement les métadonnées du catalogue ; aucune observation du fournisseur n’a été téléchargée, modifiée ou recalculée."
+    },
+    "evidenceUrls": [
+      "https://data.bis.org/topics/CPP/BIS%2CWS_CPP%2C1.0/Q.US.0.A.0.2.6.0",
+      "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
+      "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "https://fred.stlouisfed.org/series/DGS10",
+      "https://data.imf.org/en/datasets/IMF.STA%3AFSIC",
+      "https://api.fdic.gov/banks/docs/"
+    ],
+    "methodologyUrl": "https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATASET_METADATA_CATALOG.md",
+    "verification": {
+      "en": "Publisher-backed metadata snapshot documented in the dataset catalogue on 2026-12-05; dataset-level IMF and FDIC records remain partial.",
+      "fa": "تصویر فراداده بر پایه صفحات ناشران در تاریخ ۲۰۲۶-۱۲-۰۵ در فهرست داده ثبت شده است. رکوردهای IMF و FDIC همچنان در سطح مجموعه‌داده ناقص‌اند.",
+      "ar": "تم توثيق لقطة البيانات الوصفية المستندة إلى صفحات الناشرين في فهرس البيانات بتاريخ 2026-12-05؛ ولا تزال سجلات صندوق النقد الدولي وFDIC جزئية على مستوى مجموعة البيانات.",
+      "zh-cn": "目录记录了截至2026-12-05、以发布方页面为依据的元数据快照；IMF 和 FDIC 记录仍为数据集级部分记录。",
+      "es": "La instantánea de metadatos respaldada por los editores quedó documentada en el catálogo el 2026-12-05; los registros del FMI y FDIC siguen siendo parciales a nivel de conjunto de datos.",
+      "hi": "प्रकाशक-स्रोतों पर आधारित मेटाडेटा स्नैपशॉट 2026-12-05 को कैटलॉग में दर्ज किया गया; IMF और FDIC रिकॉर्ड अभी डेटासेट स्तर पर आंशिक हैं।",
+      "fr": "Un instantané de métadonnées confirmé par les éditeurs a été documenté dans le catalogue le 2026-12-05 ; les entrées du FMI et de la FDIC restent partielles au niveau du jeu de données."
+    },
+    "analyticalImpact": {
+      "en": "No observation values were changed. This entry makes the current catalogue coverage and its limits auditable.",
+      "fa": "هیچ مقدار مشاهده‌ای تغییر نکرده است. این رکورد پوشش فعلی فهرست و محدودیت‌های آن را قابل بررسی می‌کند.",
+      "ar": "لم تتغير أي قيم رصدية. يجعل هذا الإدخال نطاق تغطية الفهرس الحالي وحدوده قابلاً للتدقيق.",
+      "zh-cn": "未更改任何观测值。本条使当前目录的覆盖范围及其限制可供审计。",
+      "es": "No se modificó ningún valor observado. Esta entrada permite auditar la cobertura actual del catálogo y sus límites.",
+      "hi": "किसी भी अवलोकन मान में बदलाव नहीं किया गया। यह प्रविष्टि कैटलॉग के मौजूदा कवरेज और सीमाओं का ऑडिट संभव बनाती है।",
+      "fr": "Aucune valeur observée n’a été modifiée. Cette entrée rend vérifiables la couverture actuelle du catalogue et ses limites."
+    },
+    "limitations": {
+      "en": "Not a provider-wide inventory; no bulk data retrieval, harmonisation, recalculation or independent reproduction is claimed.",
+      "fa": "این رکورد موجودی کامل ناشران نیست و ادعایی درباره دریافت انبوه داده، همسان‌سازی، محاسبه مجدد یا بازتولید مستقل ندارد.",
+      "ar": "ليس هذا جرداً شاملاً لمصادر البيانات؛ ولا يوجد ادعاء بتنزيل جماعي للبيانات أو توحيدها أو إعادة حسابها أو إعادة إنتاجها بشكل مستقل.",
+      "zh-cn": "这不是覆盖所有发布方的完整清单；不声称进行了批量数据获取、协调统一、重新计算或独立复现。",
+      "es": "No es un inventario exhaustivo de proveedores; no se afirma haber descargado datos en bloque, armonizado, recalculado ni reproducido resultados de forma independiente.",
+      "hi": "यह सभी प्रदाताओं की संपूर्ण सूची नहीं है; बड़े पैमाने पर डेटा प्राप्ति, सामंजस्य, पुनर्गणना या स्वतंत्र पुनरुत्पादन का दावा नहीं किया गया है।",
+      "fr": "Il ne s’agit pas d’un inventaire exhaustif des fournisseurs ; aucun téléchargement massif, harmonisation, recalcul ou reproduction indépendante n’est revendiqué."
+    },
+    "observationsChanged": false
+  }
+]

@@ -1,97 +1,40 @@
+## Summary
 
-# Pull Request
+Describe what changes and why they are needed.
 
-## 1. Description
+## Scope and evidence
 
-Provide a clear summary of the changes introduced by this pull request.
+- [ ] I checked for an existing issue, duplicate record or equivalent page.
+- [ ] I linked the original publisher, regulator, institution or upstream repository.
+- [ ] I have not invented identifiers, dates, metrics, licences, release records or review outcomes.
+- [ ] I described relevant jurisdiction, coverage, access, version and known limitations.
+- [ ] I disclosed any relevant professional, financial, institutional or commercial conflict.
 
-Explain the purpose of the changes and the problem they address.
+## Type of contribution
 
-## 2. Type of Contribution
+- [ ] Editorial/resource curation
+- [ ] Dataset or research metadata
+- [ ] Software or technical documentation
+- [ ] Code, build or infrastructure
+- [ ] Translation/localization
+- [ ] Governance or policy
 
-Select all applicable categories:
+## Validation
 
-- [ ] New banking or financial resource
-- [ ] Research paper, report, or academic publication
-- [ ] Regulatory or institutional reference
-- [ ] Open-source software or technical tool
-- [ ] Dataset or financial API
-- [ ] Documentation improvement
-- [ ] Factual correction or resource update
-- [ ] Translation or localization
-- [ ] Repository infrastructure or automation
-- [ ] Bug fix
-- [ ] Other
+- [ ] Relevant automated checks pass.
+- [ ] I ran the applicable data/catalogue checks and production build.
+- [ ] I checked affected routes and internal links.
+- [ ] I reviewed all affected locale strings; Persian/Arabic RTL where applicable.
+- [ ] I checked that the README, website and supporting documentation agree.
 
-## 3. Changes Made
+## Reviewer notes
 
-List the main changes included in this pull request.
+**Records/files affected:**
 
-- 
-- 
-- 
+**First-party evidence:**
 
-## 4. Resource Quality and Verification
+**Uncertainties or limitations:**
 
-For resource-related contributions, confirm the following:
+**Follow-up work:**
 
-- [ ] The resource is relevant to the scope of Awesome Banking.
-- [ ] The link points to the original or official source whenever available.
-- [ ] The resource is not already listed in the repository.
-- [ ] The description is accurate, concise, and objective.
-- [ ] The publisher, author, or responsible organization is identified.
-- [ ] Access conditions and licensing information have not been misrepresented.
-- [ ] The resource has been checked for relevance and current availability.
-
-For non-resource contributions, mark this section as not applicable.
-
-## 5. Sources and References
-
-Provide supporting sources, official documentation, or evidence where relevant.
-
-- 
-- 
-
-## 6. Documentation and Formatting
-
-- [ ] Markdown formatting follows the project's conventions.
-- [ ] Links and internal references have been checked.
-- [ ] Changes are placed in the appropriate file and category.
-- [ ] No unrelated files or changes are included.
-- [ ] Documentation has been updated where necessary.
-
-## 7. Translation Checklist
-
-For translation-related contributions:
-
-- [ ] The translation preserves the meaning of the original English content.
-- [ ] Financial and regulatory terminology is appropriate for the target language.
-- [ ] Names of institutions, standards, and legal frameworks are accurate.
-- [ ] The translated content is consistent with the source version.
-
-Not applicable:
-
-- [ ] This pull request does not contain translation changes.
-
-## 8. Conflicts of Interest
-
-Disclose any relevant financial, professional, institutional, or commercial relationship that could reasonably influence this contribution.
-
-If none, write:
-
-No relevant conflicts of interest.
-
-## 9. Final Confirmation
-
-- [ ] I have read and followed CONTRIBUTING.md.
-- [ ] I agree to follow CODE_OF_CONDUCT.md.
-- [ ] I have not knowingly included unauthorized, misleading, or improperly attributed material.
-- [ ] I understand that maintainers may request revisions before accepting this pull request.
-
-## 10. Additional Notes
-
-Add any relevant context for reviewers.
-
----
-
-Thank you for contributing to Awesome Banking.
+Authors must not approve their own pull requests. Maintainers decide whether specialist second review is required for material data, legal, security, licensing or methodology changes.

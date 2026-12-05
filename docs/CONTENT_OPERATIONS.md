@@ -75,10 +75,17 @@ The workflow writes timestamped summaries to the GitHub Actions run summary and 
 
 ## Editorial cadence
 
-- Weekly: automated link-health report.
-- Monthly: review high-priority institutional, regulatory, data and software sources.
-- Quarterly: review category scope, taxonomy, source coverage and localization quality.
-- On every material change: run the data validator, production build and internal-link validator.
+The operational review cycle, roles, triage decisions, evidence standards and recordkeeping requirements are defined in [EDITORIAL_GOVERNANCE.md](EDITORIAL_GOVERNANCE.md).
+
+- Weekly: automated link-health report plus human triage of new issues, pull requests and confirmed alerts.
+- Monthly: a scheduled GitHub Actions workflow opens one editorial review issue on the first day of the month. A maintainer reviews priority institutional, regulatory, research, dataset and software sources, records the reviewer and evidence, and tracks deferred actions. The workflow is a prompt, not proof that the review occurred.
+- Quarterly: review all 35 category scopes, source coverage, duplicate risk, material claims, dataset metadata, software maintenance signals and seven-locale translation/route quality.
+- Annually: review governance policies, permissions, reviewer capacity and this calendar.
+- On every material dataset change: update the structured [dataset update log](../src/data/dataset-update-log.json) and [policy/history](DATASET_UPDATE_LOG.md) in the same pull request.
+- On every material product or editorial release: update [CHANGELOG.md](../CHANGELOG.md) and the structured release-note registry. Keep entries under Unreleased until a version is actually tagged.
+- On every material code or data change: run the relevant validators, Astro checks, production build, route checks and internal-link checks.
+
+Review outcomes must distinguish verified, corrected, replaced, removed, deferred and not checked. Do not backdate reviews or treat automation as human verification.
 
 ## Quality gates
 

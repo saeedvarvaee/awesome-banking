@@ -1,0 +1,74 @@
+name: Monthly editorial review
+
+on:
+  schedule:
+    - cron: '0 8 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monthly-editorial-review
+  cancel-in-progress: false
+
+jobs:
+  open-review:
+    name: Open the monthly editorial review issue
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Create a review issue if one is not already open
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          MONTH="$(date -u +'%Y-%m')"
+          TITLE="Monthly editorial review — ${MONTH}"
+          EXISTING="$(gh issue list --repo "$GH_REPO" --state open --search "$TITLE in:title" --json title --jq '.[].title')"
+          if printf '%s\n' "$EXISTING" | grep -Fqx "$TITLE"; then
+            echo "An open monthly review issue already exists: $TITLE"
+            exit 0
+          fi
+          BODY="$(mktemp)"
+          cat > "$BODY" <<'EOF'
+          ## Monthly editorial review
+
+          This issue is a scheduled prompt, not evidence that a review has already occurred. A maintainer must complete the checklist, record evidence and close the issue only after writing a summary.
+
+          ### Intake and outstanding work
+          - [ ] Triage new and stale issues and pull requests.
+          - [ ] Review unresolved review comments and deferred editorial actions.
+          - [ ] Record owners or next actions for material findings.
+
+          ### Priority source checks
+          - [ ] Central banks, regulators and official institution registers.
+          - [ ] Research publications and publisher metadata.
+          - [ ] Dataset identifiers, units, coverage, frequency, release cadence and API documentation.
+          - [ ] Software repository licence, activity, releases and stated scope.
+          - [ ] Confirmed broken links and source changes.
+
+          ### Editorial and localization quality
+          - [ ] Review material claims, duplicate records and access/licence notes.
+          - [ ] Check any changed translations and Persian/Arabic RTL presentation.
+          - [ ] Separate automated link reachability from human editorial verification.
+
+          ### Record the outcome
+          - [ ] List reviewed IDs/files and review date.
+          - [ ] Record each result as verified, corrected, replaced, removed, deferred or not checked.
+          - [ ] Link first-party evidence and follow-up issues.
+          - [ ] State capacity limits and work not completed.
+          - [ ] Add dataset changes to src/data/dataset-update-log.json and docs/DATASET_UPDATE_LOG.md.
+          - [ ] Add material product/editorial changes to CHANGELOG.md and src/data/release-notes.json.
+
+          **Review summary:**
+
+          **Reviewer:**
+
+          **Evidence and follow-up:**
+          EOF
+          gh issue create --repo "$GH_REPO" --title "$TITLE" --body-file "$BODY"
+          rm -f "$BODY"

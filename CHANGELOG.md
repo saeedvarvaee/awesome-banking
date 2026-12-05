@@ -14,22 +14,27 @@ Dates use the ISO 8601 format: `YYYY-MM-DD`.
 Changes made after the latest release are recorded here until they are assigned to a version.
 
 ### Added
-- 
+- Added a recurring editorial governance calendar with weekly triage, monthly scheduled review issues, quarterly coverage review and annual policy review.
+- Added localized editorial governance and public release/data update pages for all seven supported locales.
+- Added structured release-note and dataset-update registries with publisher evidence and explicit scope/limitations.
+- Added a monthly GitHub Actions workflow that opens a review issue without claiming that a human review has already occurred.
+- Added a contributor pull-request template and a dedicated governance validation script.
 
 ### Changed
-- 
+- Expanded contributor guidance, editorial operations and roadmap status to document the operational review and publication process.
+- Added site route and sitemap validation for governance and update pages.
 
 ### Deprecated
-- 
+- None.
 
 ### Removed
-- 
+- None.
 
 ### Fixed
-- 
+- None recorded for this entry.
 
 ### Security
-- 
+- No security change is claimed for this entry.
 
 ---
 

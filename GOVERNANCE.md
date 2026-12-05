@@ -178,3 +178,12 @@ The current version published in the official repository is the authoritative go
 **Project:** Awesome Banking  
 **Repository:** https://github.com/saeedvarvaee/awesome-banking  
 **Governance Model:** Maintainer-led
+
+
+## 12. Recurring Editorial Review and Contributor Process
+
+The project follows the documented [Editorial Review and Contributor Governance policy](docs/EDITORIAL_GOVERNANCE.md). The operating cycle includes weekly contribution triage, monthly source review, quarterly domain and localization review, event-driven dataset verification and an annual governance review. A scheduled GitHub Actions workflow opens a monthly review issue; the issue is only closed after a maintainer records the actual scope, outcome, evidence and outstanding work.
+
+Contributions are reviewed against relevance, source authority, accuracy, licensing, scope, access conditions, duplication, data integrity and localization requirements. Authors do not approve their own pull requests. Material data, legal, security, licensing or methodology changes should receive a second independent subject-matter review when a qualified reviewer is available. If no such reviewer is available, the limitation must be disclosed. Automated checks do not constitute editorial approval.
+
+The public [governance page](https://saeedvarvaee.github.io/awesome-banking/en/governance/) and [release/data update page](https://saeedvarvaee.github.io/awesome-banking/en/updates/) expose the process and its records.
