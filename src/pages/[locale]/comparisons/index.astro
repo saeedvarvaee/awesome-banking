@@ -392,7 +392,8 @@ if (root) {
           track.className = 'comparison-bar-track';
           const fill = document.createElement('span');
           fill.className = 'comparison-bar-fill';
-          fill.style.width = Math.max(1, Math.abs(Number(item.value)) / max * 100) + '%';\n          if (Number(item.value) < 0) fill.style.background = '#d97757';
+          fill.style.width = Math.max(1, Math.abs(Number(item.value)) / max * 100) + '%';
+          if (Number(item.value) < 0) fill.style.background = '#d97757';
           track.appendChild(fill);
           const val = document.createElement('strong');
           val.textContent = meta.format === 'currency'
