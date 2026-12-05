@@ -260,30 +260,34 @@ const cadenceLabels = {
 </BaseLayout>
 
 <script>
-const root = document.querySelector('[data-comparison-app]');
+const root = document.querySelector<HTMLElement>('[data-comparison-app]');
 if (root) {
   const locale = root.dataset.locale || 'en';
-  const labels = JSON.parse(root.dataset.copy || '{}');
-  const registers = JSON.parse(root.dataset.registers || '[]');
-  const get = (id) => document.getElementById(id);
-  const setStatus = (id, message, kind) => {
+  const labels: Record<string, string> = JSON.parse(root.dataset.copy || '{}');
+  const registers: Array<Record<string, any>> = JSON.parse(root.dataset.registers || '[]');
+  function get<T extends HTMLElement = HTMLElement>(id: string): T {
+    const node = document.getElementById(id);
+    if (!node) throw new Error('Missing comparison control: ' + id);
+    return node as T;
+  }
+  const setStatus = (id: string, message: string, kind = 'idle') => {
     const node = get(id);
     if (!node) return;
     node.textContent = message;
     node.dataset.state = kind || 'idle';
   };
-  const apiJson = async (url) => {
+  const apiJson = async (url: string): Promise<any> => {
     const response = await fetch(url, { headers: { Accept: 'application/json' } });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return response.json();
   };
-  const appendCell = (row, value, tag) => {
-    const cell = document.createElement(tag || 'td');
+  const appendCell = (row: HTMLTableRowElement, value: unknown, tag: 'td' | 'th' = 'td') => {
+    const cell = document.createElement(tag) as HTMLTableCellElement;
     cell.textContent = value === null || value === undefined || value === '' ? '—' : String(value);
     row.appendChild(cell);
     return cell;
   };
-  const numberFormat = (value, options) => {
+  const numberFormat = (value: unknown, options: Intl.NumberFormatOptions = { maximumFractionDigits: 2 }) => {
     const n = Number(value);
     if (!Number.isFinite(n)) return '—';
     return new Intl.NumberFormat(locale === 'zh-cn' ? 'zh-CN' : locale, options || { maximumFractionDigits: 2 }).format(n);
@@ -296,11 +300,11 @@ if (root) {
     { id: 'FB.CBK.BRCH.P5', unit: 'Branches per 100,000 adults', frequency: 'Annual; availability varies', format: 'number' },
     { id: 'FX.OWN.TOTL.ZS', unit: 'Percent of population aged 15+', frequency: 'Periodic Global Findex survey', format: 'percent' }
   ];
-  const countrySelect = get('country-select');
-  const countryRun = get('country-run');
-  const countryIndicator = get('country-indicator');
-  const countryYear = get('country-year');
-  let countries = [];
+  const countrySelect = get<HTMLSelectElement>('country-select');
+  const countryRun = get<HTMLButtonElement>('country-run');
+  const countryIndicator = get<HTMLSelectElement>('country-indicator');
+  const countryYear = get<HTMLInputElement>('country-year');
+  let countries: Array<{ code: string; name: string }> = [];
   let countryLoadFailed = false;
 
   const loadCountries = async () => {
@@ -420,17 +424,17 @@ if (root) {
       else if (available.length < results.length) setStatus('country-status', labels.countryPartial, 'partial');
       else setStatus('country-status', results.length + ' · ' + year + ' · ' + indicator, 'success');
     } catch (error) {
-      setStatus('country-status', labels.countryError + ' ' + (error?.message || ''), 'error');
+      setStatus('country-status', labels.countryError + ' ' + (error instanceof Error ? error.message : String(error)), 'error');
     } finally {
       countryRun.disabled = false;
     }
   });
 
-  const bankSearchButton = get('bank-search-run');
-  const bankQuery = get('bank-search');
-  const bankResults = get('bank-results');
-  const bankCompareButton = get('bank-compare-run');
-  const selectedBanks = new Map();
+  const bankSearchButton = get<HTMLButtonElement>('bank-search-run');
+  const bankQuery = get<HTMLInputElement>('bank-search');
+  const bankResults = get<HTMLElement>('bank-results');
+  const bankCompareButton = get<HTMLButtonElement>('bank-compare-run');
+  const selectedBanks = new Map<string, Record<string, any>>();
   const selectedBankList = () => Array.from(selectedBanks.values());
   const renderBankSelection = () => {
     bankCompareButton.disabled = selectedBanks.size < 2 || selectedBanks.size > 4;
@@ -522,7 +526,7 @@ if (root) {
       thead.appendChild(headRow);
       table.appendChild(thead);
       const tbody = document.createElement('tbody');
-      const fields = [
+      const fields: Array<[string, string, boolean]> = [
         ['REPDTE', labels.reportingDate, false],
         ['ASSET', labels.assets, true],
         ['LIAB', labels.liabilities, true],
@@ -554,8 +558,8 @@ if (root) {
     }
   });
 
-  const registerSelect = get('register-select');
-  const registerOutput = get('register-output');
+  const registerSelect = get<HTMLSelectElement>('register-select');
+  const registerOutput = get<HTMLElement>('register-output');
   const renderRegisterComparison = () => {
     const ids = Array.from(registerSelect.selectedOptions).map((option) => option.value);
     registerOutput.replaceChildren();
@@ -577,7 +581,7 @@ if (root) {
     thead.appendChild(head);
     table.appendChild(thead);
     const tbody = document.createElement('tbody');
-    const properties = [
+    const properties: Array<[string, string, (entry: Record<string, any>) => string]> = [
       ['authority', labels.authority, (entry) => entry.authority],
       ['region', labels.region, (entry) => entry.region],
       ['jurisdiction', labels.jurisdiction, (entry) => entry.jurisdictions.join(', ')],
