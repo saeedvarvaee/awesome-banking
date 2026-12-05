@@ -14,7 +14,7 @@ A global directory of financial, banking, economic, market, company, research an
 
 Use the [seven-language country and institution comparison workspace](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) to compare a common World Bank indicator for a selected set of economies and a single observation year. The same page includes an FDIC-insured US bank balance-sheet comparison and a separate comparison of official institution-register sources.
 
-- [Comparison methodology and field definitions](../COUNTRY_INSTITUTION_COMPARISONS.md)
+- [Comparison methodology and field definitions](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/COUNTRY_INSTITUTION_COMPARISONS.md)
 - [World Bank Indicators API v2 documentation](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation)
 - [FDIC BankFind Suite API documentation](https://api.fdic.gov/banks/docs/)
 
