@@ -175,25 +175,7 @@ const indicators = [
   { id: 'FB.CBK.BRCH.P5', label: 'Commercial bank branches (per 100,000 adults)', unit: 'Branches per 100,000 adults', frequency: 'Annual; availability varies' },
   { id: 'FX.OWN.TOTL.ZS', label: 'Account ownership (% ages 15+)', unit: 'Percent of population aged 15+', frequency: 'Periodic Global Findex survey' }
 ];
-const regionLabels = {
-  global: 'Global', europe: 'Europe / EEA', 'north-america': 'North America',
-  'asia-pacific': 'Asia-Pacific', 'middle-east': 'Middle East', africa: 'Africa',
-  'latin-america-caribbean': 'Latin America and Caribbean'
-};
-const registerTypeLabels = {
-  'licensed-entity-register': 'Licensed-entity register',
-  'supervised-entity-list': 'Supervised-entity list',
-  'authority-directory': 'Authority directory',
-  'systemic-classification': 'Systemic classification'
-};
-const accessLabels = {
-  'public-api': 'Public API', download: 'Download', 'web-register': 'Web register',
-  'static-publication': 'Static publication', 'not-documented': 'Not documented'
-};
-const cadenceLabels = {
-  daily: 'Daily', weekly: 'Weekly', monthly: 'Monthly', quarterly: 'Quarterly',
-  annual: 'Annual', irregular: 'Irregular', 'not-stated': 'Not stated'
-};
+
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
   <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language} />
@@ -571,7 +553,7 @@ if (root) {
       setStatus('register-status', labels.registerLimit, 'error');
       return;
     }
-    const selected = ids.map((id) => registers.find((entry) => entry.id === id)).filter(Boolean);
+    const selected = ids.map((id) => registers.find((entry) => entry.id === id)).filter((entry): entry is Record<string, any> => Boolean(entry));
     const table = document.createElement('table');
     table.className = 'comparison-table';
     const thead = document.createElement('thead');
