@@ -141,7 +141,11 @@ Descriptions should be factual and should not exaggerate a product's capabilitie
 
 Do not submit pirated books, copyrighted course downloads, unauthorized datasets, leaked documents, or resources that violate access restrictions.
 
-### 8. Independence
+### 8. Provenance and evidence
+
+Where first-party evidence is available, structured resource records identify the source origin, the evidence basis and a direct evidence URL. These fields explain why a source is classified in a particular way; they are not a quality score, endorsement, certification, or guarantee that every statement on the destination is accurate. Missing provenance means the evidence has not yet been recorded, not that the source is necessarily unreliable.
+
+### 9. Independence
 
 Listing a company, product, service, or institution does not imply endorsement, partnership, certification, or investment recommendation.
 
@@ -205,7 +209,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 - [x] Implement automated external-link monitoring with retry and conservative false-positive handling.
 - [x] Implement optional source review-date and lifecycle fields in the resource model.
-- [ ] Add structured editorial provenance to resource records. **In progress:** the first 13 records now include source-origin classification, evidence basis and a first-party evidence URL.
+- [ ] Expand structured editorial provenance across resource records. **In progress:** the registry supports source-origin classification, evidence basis and a first-party evidence URL; the resource library displays these fields and can filter records by provenance status. Coverage expansion and review history remain in progress.
 - [ ] Expand institution-level directories by jurisdiction and region.
 - [ ] Extend the three existing subject-based homepage routes into structured learning paths for banking students and professional roles.
 - [ ] Add dataset metadata: coverage, frequency, units, series identifiers, update cadence and API access.

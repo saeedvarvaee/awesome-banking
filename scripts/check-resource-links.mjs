@@ -4,8 +4,46 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = await readFile(path.join(root, 'src/data/knowledge.ts'), 'utf8');
-const entries = [...source.matchAll(/\{ id: '([^']+)', title: '([^']+)', publisher: '([^']+)', url: '([^']+)'/g)]
-  .map((match) => ({ id: match[1], title: match[2], publisher: match[3], url: match[4] }));
+const ts = (await import('typescript')).default;
+const ast = ts.createSourceFile('knowledge.ts', source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+if (ast.parseDiagnostics.length) throw new Error('Could not parse knowledge.ts for resource-link monitoring.');
+
+function getProperty(object, name) {
+  if (!object || !ts.isObjectLiteralExpression(object)) return undefined;
+  return object.properties.find((property) =>
+    ts.isPropertyAssignment(property) &&
+    (ts.isIdentifier(property.name) || ts.isStringLiteral(property.name)) &&
+    property.name.text === name
+  )?.initializer;
+}
+function getString(node) {
+  return node && (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) ? node.text : undefined;
+}
+let resourceArray;
+for (const statement of ast.statements) {
+  if (!ts.isVariableStatement(statement)) continue;
+  for (const declaration of statement.declarationList.declarations) {
+    if (ts.isIdentifier(declaration.name) && declaration.name.text === 'resources' && declaration.initializer && ts.isArrayLiteralExpression(declaration.initializer)) {
+      resourceArray = declaration.initializer;
+    }
+  }
+}
+if (!resourceArray) throw new Error('Could not locate the canonical resources array in knowledge.ts.');
+
+const entries = resourceArray.elements.flatMap((element) => {
+  if (!ts.isObjectLiteralExpression(element)) return [];
+  const id = getString(getProperty(element, 'id'));
+  const title = getString(getProperty(element, 'title'));
+  const publisher = getString(getProperty(element, 'publisher'));
+  const url = getString(getProperty(element, 'url'));
+  if (!id || !title || !publisher || !url) return [];
+  const resource = { id, title, publisher, url, linkType: 'resource' };
+  const provenance = getProperty(element, 'provenance');
+  const evidenceUrl = getString(getProperty(provenance, 'evidenceUrl'));
+  return evidenceUrl
+    ? [resource, { id: id + '::provenance-evidence', title: title + ' — first-party evidence', publisher, url: evidenceUrl, linkType: 'provenance-evidence' }]
+    : [resource];
+});
 const unique = [...new Map(entries.map((entry) => [entry.id, entry])).values()];
 const queue = [...unique];
 const results = [];
@@ -65,7 +103,7 @@ const summary = { checkedAt: report.checkedAt, total: report.total, summary: rep
 console.log(JSON.stringify(summary, null, 2));
 if (process.env.GITHUB_STEP_SUMMARY) {
   const lines = [
-    '## Curated resource link health',
+    '## Curated resource and provenance-evidence link health',
     '',
     '- Checked at: ' + report.checkedAt,
     '- Total URLs: ' + report.total,
@@ -75,7 +113,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Inconclusive: ' + report.summary.inconclusive,
     '- Other responses requiring review: ' + report.summary.review,
     '',
-    'HTTP reachability is not an editorial review of source authority, content or freshness.',
+    'HTTP reachability is not an editorial review of source authority, content or freshness. Provenance evidence links are checked for reachability separately from the resource destination.',
   ];
   await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }

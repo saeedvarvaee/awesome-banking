@@ -138,6 +138,14 @@ for (const resource of resources) {
       if (!sourceKinds.includes(provenance.sourceKind)) failures.push('Invalid provenance sourceKind for ' + resource.id);
       if (!evidenceBases.includes(provenance.basis)) failures.push('Invalid provenance basis for ' + resource.id);
       if (typeof provenance.evidenceUrl !== 'string' || !/^https:\/\//.test(provenance.evidenceUrl)) failures.push('Provenance evidenceUrl must use HTTPS for ' + resource.id);
+      else {
+        try {
+          const evidence = new URL(provenance.evidenceUrl);
+          if (evidence.protocol !== 'https:' || !evidence.hostname || evidence.username || evidence.password) failures.push('Invalid first-party evidence URL for ' + resource.id);
+        } catch {
+          failures.push('Malformed provenance evidenceUrl for ' + resource.id);
+        }
+      }
     }
   }
   if (resource.license !== undefined && !resource.license.trim()) failures.push('Blank license metadata for ' + resource.id);
@@ -149,4 +157,5 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources and six localized summaries per resource; metadata types, dates, URLs and taxonomy references checked.');
+const provenanceCount = resources.filter((resource) => resource.provenance !== undefined).length;
+console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' provenance records and six localized summaries per resource; metadata types, dates, URLs and taxonomy references checked.');
