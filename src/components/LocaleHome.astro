@@ -23,6 +23,16 @@ const {
 const base = import.meta.env.BASE_URL;
 const featuredIds = ['banking-fundamentals','central-banking','commercial-retail-banking','regulation-supervision','risk-management','treasury-alm','payments-infrastructure','digital-banking','fintech','ai-banking','banking-data-analytics','blockchain-tokenization','trade-finance'];
 const featuredCategories = featuredIds.map((id) => categories.find((category) => category.id === id)).filter((category) => category !== undefined);
+const provenanceCount = resources.filter((resource) => resource.provenance !== undefined).length;
+const provenanceCopy = {
+  en: { kicker: 'SOURCE TRANSPARENCY', title: 'Know where each source comes from', body: 'Selected resource records disclose their institutional origin, the type of first-party evidence used for classification and a direct evidence page. Provenance documents traceability, not endorsement or a guarantee of every claim.', origin: 'Origin classification', basis: 'Evidence basis', url: 'First-party evidence', link: 'Explore documented sources' },
+  fa: { kicker: 'شفافیت منابع', title: 'منشأ هر منبع را بشناسید', body: 'برای بخشی از رکوردهای کتابخانه، نوع منشأ نهادی، مبنای شواهد اولیه و پیوند مستقیم به مدرک رسمی ثبت شده است. این اطلاعات امکان ردیابی منبع را فراهم می‌کند و به معنای تأیید یا تضمین همه ادعاهای آن نیست.', origin: 'طبقه‌بندی منشأ', basis: 'مبنای شواهد', url: 'مدرک دست‌اول', link: 'مشاهده منابع مستند' },
+  ar: { kicker: 'شفافية المصادر', title: 'تعرّف على أصل كل مصدر', body: 'تكشف بعض سجلات الموارد عن المنشأ المؤسسي ونوع الدليل الأولي المستخدم ورابط مباشر إلى صفحة الدليل. توثيق المنشأ يعزز إمكانية التتبع ولا يعني المصادقة أو ضمان كل ادعاء.', origin: 'تصنيف المنشأ', basis: 'أساس الدليل', url: 'دليل من المصدر', link: 'استكشف المصادر الموثقة' },
+  'zh-cn': { kicker: '来源透明度', title: '了解每个来源的出处', body: '部分资源记录披露机构来源、用于分类的第一方证据类型，以及直接证据页面。来源信息用于追溯，并不代表认可或保证来源中的所有主张。', origin: '来源分类', basis: '证据依据', url: '第一方证据', link: '查看已记录来源' },
+  es: { kicker: 'TRANSPARENCIA DE FUENTES', title: 'Conozca el origen de cada fuente', body: 'Algunos registros identifican el origen institucional, el tipo de evidencia de primera parte utilizado y un enlace directo a esa evidencia. La procedencia permite rastrear la fuente; no implica respaldo ni garantiza todas sus afirmaciones.', origin: 'Clasificación de origen', basis: 'Base de evidencia', url: 'Evidencia de primera parte', link: 'Explorar fuentes documentadas' },
+  hi: { kicker: 'स्रोत पारदर्शिता', title: 'हर स्रोत का मूल जानें', body: 'कुछ संसाधन रिकॉर्ड संस्थागत मूल, वर्गीकरण के लिए उपयोग किए गए प्रथम-पक्ष साक्ष्य का प्रकार और सीधे साक्ष्य पृष्ठ का लिंक दिखाते हैं। स्रोत की उत्पत्ति दर्ज करना समर्थन या हर दावे की गारंटी नहीं है।', origin: 'मूल का वर्गीकरण', basis: 'साक्ष्य का आधार', url: 'प्रथम-पक्ष साक्ष्य', link: 'दर्ज स्रोत देखें' },
+  fr: { kicker: 'TRANSPARENCE DES SOURCES', title: 'Connaître l’origine de chaque source', body: 'Certains enregistrements précisent l’origine institutionnelle, le type de preuve de première partie utilisé et un lien direct vers cette preuve. La provenance assure la traçabilité, sans constituer une approbation ni garantir chaque affirmation.', origin: 'Classification de l’origine', basis: 'Base probante', url: 'Preuve de première partie', link: 'Explorer les sources documentées' },
+}[locale] ?? { kicker: 'SOURCE TRANSPARENCY', title: 'Know where each source comes from', body: 'Selected resource records disclose institutional origin, first-party evidence type and a direct evidence page. Provenance supports traceability, not endorsement.', origin: 'Origin classification', basis: 'Evidence basis', url: 'First-party evidence', link: 'Explore documented sources' };
 const roadmapCopy = {
   en: { kicker: '06 / DEVELOPMENT', title: 'A transparent plan for what comes next', body: 'See what is already delivered, what is being built now and which capabilities are planned for later. The roadmap separates working features from proposals.', link: 'Explore the development roadmap' },
   fa: { kicker: '۰۶ / توسعه پروژه', title: 'مسیر روشن توسعه در ادامه راه', body: 'ببینید چه قابلیت‌هایی آماده شده‌اند، چه بخش‌هایی در حال توسعه‌اند و چه برنامه‌هایی برای مراحل بعدی داریم. نقشه راه، امکانات موجود را از پیشنهادهای آینده جدا می‌کند.', link: 'مشاهده نقشه راه توسعه' },
@@ -121,6 +131,18 @@ const roadmapCopy = {
         <img src="https://covers.openlibrary.org/b/isbn/9780802144652-M.jpg" alt="The House of Morgan book cover" loading="lazy" />
         <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" alt="The House of Rothschild book cover" loading="lazy" />
         <img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" alt="Lords of Finance book cover" loading="lazy" />
+      </div>
+    </section>
+    <section class="provenance-showcase" aria-labelledby="provenance-heading">
+      <div class="provenance-showcase-copy">
+        <p class="section-overline">{provenanceCopy.kicker}</p>
+        <h2 id="provenance-heading">{provenanceCopy.title}</h2>
+        <p>{provenanceCopy.body}</p>
+        <a href={base + locale + '/resources/'}>{provenanceCopy.link}<span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="provenance-metrics" aria-label={provenanceCopy.kicker}>
+        <div><strong>{provenanceCount}</strong><span>{locale === 'fa' ? 'رکورد دارای فراداده منشأ' : locale === 'ar' ? 'سجل ببيانات المنشأ' : locale === 'zh-cn' ? '条含来源元数据的记录' : locale === 'es' ? 'registros con procedencia' : locale === 'hi' ? 'उत्पत्ति मेटाडेटा वाले रिकॉर्ड' : locale === 'fr' ? 'entrées avec provenance' : 'records with provenance'}</span></div>
+        <div><strong>03</strong><span>{provenanceCopy.origin} · {provenanceCopy.basis} · {provenanceCopy.url}</span></div>
       </div>
     </section>
     <section class="library-cta">
