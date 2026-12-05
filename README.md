@@ -263,6 +263,7 @@ awesome-banking/
 ├── public/
 │   └── favicon.svg
 ├── scripts/
+│   ├── check-catalogues.mjs
 │   ├── check-data.mjs
 │   ├── check-open-source-projects.mjs
 │   ├── sync-open-source-projects.mjs
