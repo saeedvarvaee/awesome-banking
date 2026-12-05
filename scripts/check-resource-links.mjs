@@ -4,46 +4,112 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = await readFile(path.join(root, 'src/data/knowledge.ts'), 'utf8');
-const ts = (await import('typescript')).default;
-const ast = ts.createSourceFile('knowledge.ts', source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
-if (ast.parseDiagnostics.length) throw new Error('Could not parse knowledge.ts for resource-link monitoring.');
+// Read the TypeScript literal registry without importing TypeScript. This
+// workflow runs before dependency installation, so the parser stays Node-only.
+const resourcesMarker = source.indexOf('export const resources');
+const arrayOpen = source.indexOf('[', source.indexOf('=', resourcesMarker));
+if (resourcesMarker < 0 || arrayOpen < 0) {
+  throw new Error('Could not locate the canonical resources array in knowledge.ts.');
+}
 
-function getProperty(object, name) {
-  if (!object || !ts.isObjectLiteralExpression(object)) return undefined;
-  return object.properties.find((property) =>
-    ts.isPropertyAssignment(property) &&
-    (ts.isIdentifier(property.name) || ts.isStringLiteral(property.name)) &&
-    property.name.text === name
-  )?.initializer;
-}
-function getString(node) {
-  return node && (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) ? node.text : undefined;
-}
-let resourceArray;
-for (const statement of ast.statements) {
-  if (!ts.isVariableStatement(statement)) continue;
-  for (const declaration of statement.declarationList.declarations) {
-    if (ts.isIdentifier(declaration.name) && declaration.name.text === 'resources' && declaration.initializer && ts.isArrayLiteralExpression(declaration.initializer)) {
-      resourceArray = declaration.initializer;
+const resourceObjects = [];
+let objectDepth = 0;
+let nestedArrayDepth = 0;
+let quote = null;
+let escaped = false;
+let lineComment = false;
+let blockComment = false;
+let objectStart = -1;
+
+for (let index = arrayOpen + 1; index < source.length; index += 1) {
+  const character = source[index];
+  const next = source[index + 1];
+
+  if (lineComment) {
+    if (character.charCodeAt(0) === 10) lineComment = false;
+    continue;
+  }
+  if (blockComment) {
+    if (character === '*' && next === '/') {
+      blockComment = false;
+      index += 1;
+    }
+    continue;
+  }
+  if (quote) {
+    if (escaped) {
+      escaped = false;
+      continue;
+    }
+    if (character === '\\') {
+      escaped = true;
+      continue;
+    }
+    if (character === quote) quote = null;
+    continue;
+  }
+  if (character === '/' && next === '/') {
+    lineComment = true;
+    index += 1;
+    continue;
+  }
+  if (character === '/' && next === '*') {
+    blockComment = true;
+    index += 1;
+    continue;
+  }
+  if (character === "'" || character === '"' || character.charCodeAt(0) === 96) {
+    quote = character;
+    continue;
+  }
+  if (character === '[') {
+    nestedArrayDepth += 1;
+    continue;
+  }
+  if (character === ']') {
+    if (nestedArrayDepth === 0 && objectDepth === 0) break;
+    nestedArrayDepth -= 1;
+    continue;
+  }
+  if (character === '{') {
+    if (objectDepth === 0) objectStart = index;
+    objectDepth += 1;
+    continue;
+  }
+  if (character === '}') {
+    objectDepth -= 1;
+    if (objectDepth === 0 && objectStart >= 0) {
+      resourceObjects.push(source.slice(objectStart, index + 1));
+      objectStart = -1;
     }
   }
 }
-if (!resourceArray) throw new Error('Could not locate the canonical resources array in knowledge.ts.');
 
-const entries = resourceArray.elements.flatMap((element) => {
-  if (!ts.isObjectLiteralExpression(element)) return [];
-  const id = getString(getProperty(element, 'id'));
-  const title = getString(getProperty(element, 'title'));
-  const publisher = getString(getProperty(element, 'publisher'));
-  const url = getString(getProperty(element, 'url'));
-  if (!id || !title || !publisher || !url) return [];
+function readField(objectSource, name) {
+  const pattern = new RegExp('(?:\\b' + name + '\\b|"' + name + '")\\s*:\\s*(?:\\x27((?:\\\\.|[^\\x27\\\\])*)\\x27|"((?:\\\\.|[^"\\\\])*)")');
+  const match = objectSource.match(pattern);
+  return match?.[1] ?? match?.[2];
+}
+
+const entries = resourceObjects.map((objectSource) => {
+  const id = readField(objectSource, 'id');
+  const title = readField(objectSource, 'title');
+  const publisher = readField(objectSource, 'publisher');
+  const url = readField(objectSource, 'url');
+  if (!id || !title || !publisher || !url) {
+    throw new Error('A resource registry record is missing id, title, publisher or URL.');
+  }
+
+  const evidenceUrl = readField(objectSource, 'evidenceUrl');
+  if (evidenceUrl && (!readField(objectSource, 'sourceKind') || !readField(objectSource, 'basis'))) {
+    throw new Error('A provenance evidence URL is missing sourceKind or basis for ' + id);
+  }
+
   const resource = { id, title, publisher, url, linkType: 'resource' };
-  const provenance = getProperty(element, 'provenance');
-  const evidenceUrl = getString(getProperty(provenance, 'evidenceUrl'));
   return evidenceUrl
     ? [resource, { id: id + '::provenance-evidence', title: title + ' — first-party evidence', publisher, url: evidenceUrl, linkType: 'provenance-evidence' }]
     : [resource];
-});
+}).flat();
 const unique = [...new Map(entries.map((entry) => [entry.id, entry])).values()];
 const queue = [...unique];
 const results = [];
