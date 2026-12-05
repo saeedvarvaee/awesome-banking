@@ -538,6 +538,8 @@ country:
 
 ## Institution-level official registers by jurisdiction and region
 
+Browse the [structured institution-register directory](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) for region filters, jurisdiction coverage, register classes, source dates and scope limitations. The page is a curated discovery index and does not replace the authority's own register.
+
 The country framework above identifies the competent public bodies. For institution-level due diligence, use the relevant regulator's live register rather than relying on a bank's marketing website, a general directory or a regional authority's member list. A register may distinguish legal entities, branches, agents, payment institutions, electronic-money issuers and inactive or withdrawn permissions.
 
 ### Global and cross-border reference points
