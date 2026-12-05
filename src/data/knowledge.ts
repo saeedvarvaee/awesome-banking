@@ -459,6 +459,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'open-source-project', basis: 'official-repository', evidenceUrl: 'https://github.com/blnkfinance/blnk' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'oracle-financial-services',
@@ -474,6 +476,8 @@ export const resources: BankingResource[] = [
     difficulty: 'reference',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.oracle.com/financial-services/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'infosys-finacle',
@@ -489,6 +493,8 @@ export const resources: BankingResource[] = [
     difficulty: 'reference',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.edgeverve.com/finacle/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'thought-machine-vault',
@@ -504,6 +510,8 @@ export const resources: BankingResource[] = [
     difficulty: 'reference',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.thoughtmachine.net/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'mambu-core',
@@ -519,6 +527,8 @@ export const resources: BankingResource[] = [
     difficulty: 'reference',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://mambu.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'aci-worldwide',
@@ -534,6 +544,8 @@ export const resources: BankingResource[] = [
     difficulty: 'reference',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.aciworldwide.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'nice-actimize',
@@ -549,6 +561,8 @@ export const resources: BankingResource[] = [
     difficulty: 'reference',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.niceactimize.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'dora-regulation',
@@ -565,6 +579,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'stable',
     provenance: { sourceKind: 'regulator', basis: 'official-site', evidenceUrl: 'https://eur-lex.europa.eu/eli/reg/2022/2554/oj' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'bcbs-239',
@@ -580,6 +596,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'stable',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://www.bis.org/publ/bcbs239.htm' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'kubernetes-docs',
@@ -595,6 +613,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://kubernetes.io/docs/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'postgresql-docs',
@@ -610,6 +630,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.postgresql.org/docs/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'opentelemetry',
@@ -625,6 +647,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'open-source-project', basis: 'official-repository', evidenceUrl: 'https://github.com/open-telemetry' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'owasp-asvs',
@@ -640,6 +664,8 @@ export const resources: BankingResource[] = [
     difficulty: 'advanced',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://owasp.org/www-project-application-security-verification-standard/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'finextra',
@@ -655,6 +681,8 @@ export const resources: BankingResource[] = [
     difficulty: 'introductory',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'research-institution', basis: 'official-site', evidenceUrl: 'https://www.finextra.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {"id":"kaggle-financial-datasets","title":"Kaggle Datasets","publisher":"Kaggle","url":"https://www.kaggle.com/datasets","type":"data","description":"Community datasets, notebooks and competitions for financial-data exploration and machine-learning prototyping. Verify uploader, provenance, license, collection date and leakage.","categories":["financial-datasets","ai-banking","banking-research"],"language":"en","access":"mixed","lastVerified":"2026-12-04","jurisdiction":["Global"],"audience":["researchers","analysts","developers"],"difficulty":"intermediate","maintenanceStatus":"active","provenance":{"sourceKind":"open-source-project","basis":"official-site","evidenceUrl":"https://www.kaggle.com/datasets"}, "provenanceReviewHistory":[{"date":"2026-12-05","action":"metadata-rechecked","note":"Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination."}]},
 {"id":"huggingface-finance-datasets","title":"Hugging Face Datasets","publisher":"Hugging Face","url":"https://huggingface.co/datasets","type":"data","description":"Versioned ML datasets and dataset cards, including financial-language and tabular corpora.","categories":["financial-datasets","ai-banking"],"language":"en","access":"mixed","lastVerified":"2026-12-04","jurisdiction":["Global"],"audience":["researchers","analysts","developers"],"difficulty":"intermediate","maintenanceStatus":"active","provenance":{"sourceKind":"open-source-project","basis":"official-site","evidenceUrl":"https://huggingface.co/datasets"}, "provenanceReviewHistory":[{"date":"2026-12-05","action":"metadata-rechecked","note":"Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination."}]},
@@ -722,6 +750,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://spec.openapis.org/oas/latest.html' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'json-schema',
@@ -737,6 +767,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://json-schema.org/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'asyncapi',
@@ -752,6 +784,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://www.asyncapi.com/docs' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'oauth-security-bcp',
@@ -767,6 +801,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://www.rfc-editor.org/rfc/rfc9700' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'openid-connect',
@@ -782,6 +818,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://openid.net/developers/how-connect-works/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'fapi-2',
@@ -797,6 +835,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://openid.net/specs/fapi-security-profile-2_0.html' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'owasp-api-top10',
@@ -812,6 +852,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://owasp.org/www-project-api-security/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'uk-open-banking-standards',
@@ -827,6 +869,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://standards.openbanking.org.uk/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'berlin-group-openfinance',
@@ -842,6 +886,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'standards-body', basis: 'official-standard-page', evidenceUrl: 'https://berlin-group.org/standard/open-finance/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'visa-developer',
@@ -857,6 +903,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://developer.visa.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'mastercard-developer',
@@ -872,6 +920,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://developer.mastercard.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'stripe-api',
@@ -887,6 +937,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://docs.stripe.com/api' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'adyen-developer',
@@ -902,6 +954,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://developer.adyen.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'paypal-developer',
@@ -917,6 +971,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://developer.paypal.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'tink-docs',
@@ -932,6 +988,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://docs.tink.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'yapily-docs',
@@ -947,6 +1005,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://docs.yapily.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'gocardless-bankdata',
@@ -962,6 +1022,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://docs.gocardless.com/docs/bank-account-data' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'swift-developer',
@@ -977,6 +1039,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://developer.swift.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'openfigi-api',
@@ -992,6 +1056,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.openfigi.com/api' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'gleif-api',
@@ -1007,6 +1073,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://www.gleif.org/en/lei-data/gleif-api' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'sec-edgar-api',
@@ -1022,6 +1090,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://www.sec.gov/edgar/sec-api-documentation' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'fred-api',
@@ -1037,6 +1107,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://fred.stlouisfed.org/docs/api/fred/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'postman',
@@ -1052,6 +1124,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.postman.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'insomnia',
@@ -1067,6 +1141,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://insomnia.rest/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'bruno',
@@ -1082,6 +1158,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.usebruno.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'swagger-editor',
@@ -1097,6 +1175,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://editor.swagger.io/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'redocly',
@@ -1112,6 +1192,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://redocly.com/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'wiremock',
@@ -1127,6 +1209,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://wiremock.org/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'pact-contract-testing',
@@ -1142,6 +1226,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://pact.io/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'schemathesis',
@@ -1157,6 +1243,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://schemathesis.readthedocs.io/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'openapi-generator',
@@ -1172,6 +1260,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://openapi-generator.tech/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'backstage',
@@ -1187,6 +1277,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://backstage.io/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'httpie',
@@ -1202,6 +1294,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://httpie.io/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'k6',
@@ -1217,6 +1311,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://grafana.com/docs/k6/latest/' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 {
     id: 'nager-date',
@@ -1232,6 +1328,8 @@ export const resources: BankingResource[] = [
     difficulty: 'intermediate',
     maintenanceStatus: 'active',
     provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://date.nager.at/Api' }
+  ,
+    provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-rechecked', note: 'Existing provenance fields retained; this entry records a metadata review only, not a fresh verification of the full content, legal status or external destination.' }]
   },
 { id: 'media-bis-official-youtube-channel', title: 'BIS — Official YouTube Channel', publisher: 'Bank for International Settlements', url: 'https://www.youtube.com/@bisbribiz', type: 'institution', description: 'Central-bank cooperation, monetary and financial stability, payment systems, CBDCs, tokenisation and research events.', categories: ['media'], language: 'en', access: 'open', imageUrl: 'https://www.google.com/s2/favicons?domain=youtube.com&sz=128', provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.youtube.com/@bisbribiz' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.' }] },
 { id: 'media-imf-official-youtube-channel', title: 'IMF — Official YouTube Channel', publisher: 'International Monetary Fund', url: 'https://www.youtube.com/@imf', type: 'institution', description: 'Global economic outlooks, country surveillance, debt, inflation, financial stability and policy briefings.', categories: ['media'], language: 'en', access: 'open', imageUrl: 'https://www.google.com/s2/favicons?domain=youtube.com&sz=128', provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.youtube.com/@imf' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.' }] },
