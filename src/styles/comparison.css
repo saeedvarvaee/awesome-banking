@@ -86,3 +86,14 @@
  .api-guides-workflow ol{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.comparison-bar-fill{transition:none}}
+
+/* Homepage entry points for new research and engineering capabilities */
+.compare-tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.compare-tool-card{padding:1.35rem;border:1px solid rgba(151,177,210,.32);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(240,246,253,.88));box-shadow:0 14px 34px rgba(20,42,72,.07)}
+.compare-tool-card .card-index{color:#8b6c34;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.08em}
+.compare-tool-card h3{margin:.8rem 0 .55rem;color:#14243a;font-size:1.18rem;line-height:1.4}
+.compare-tool-card p{margin:0;color:#526176;font-size:.88rem;line-height:1.8}
+.compare-tool-card a{display:inline-flex;margin-top:1rem;color:#245ca6;font-size:.82rem;font-weight:750;text-decoration:none}
+.compare-tool-card a:hover{text-decoration:underline;text-underline-offset:.2em}
+.primary-nav{flex-wrap:wrap;gap:clamp(.55rem,1.6vw,1.35rem)}
+@media(max-width:700px){.primary-nav{flex-wrap:wrap;gap:.45rem .9rem}.compare-tools-grid{grid-template-columns:1fr}}
