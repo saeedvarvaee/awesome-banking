@@ -147,7 +147,7 @@ for (const resource of resources) {
       if (!sourceKinds.includes(provenance.sourceKind)) failures.push('Invalid provenance sourceKind for ' + resource.id);
       if (!evidenceBases.includes(provenance.basis)) failures.push('Invalid provenance basis for ' + resource.id);
       const claimScopes = ['publisher-identity', 'institutional-role', 'regulatory-authority', 'standard-setting-authority', 'official-data-publication', 'professional-association-identity', 'repository-ownership'];
-      if (provenance.claimScope !== undefined && !claimScopes.includes(provenance.claimScope)) failures.push('Invalid provenance claimScope for ' + resource.id);
+      if (!claimScopes.includes(provenance.claimScope)) failures.push('Missing or invalid provenance claimScope for ' + resource.id);
       if (typeof provenance.evidenceUrl !== 'string' || !/^https:\/\//.test(provenance.evidenceUrl)) failures.push('Provenance evidenceUrl must use HTTPS for ' + resource.id);
       else {
         try {
@@ -159,6 +159,7 @@ for (const resource of resources) {
       }
     }
   }
+  if (resource.provenance === undefined && !resource.provenanceReviewHistory?.some((entry) => entry.action === 'needs-primary-source')) failures.push('Missing provenance must have an explicit primary-source follow-up for ' + resource.id);
   if (resource.license !== undefined && !resource.license.trim()) failures.push('Blank license metadata for ' + resource.id);
   for (const field of ['jurisdiction', 'audience']) if (resource[field] !== undefined && (!Array.isArray(resource[field]) || resource[field].some((value) => typeof value !== 'string' || !value.trim()))) failures.push('Invalid ' + field + ' metadata for ' + resource.id);
 }
@@ -170,7 +171,8 @@ if (failures.length) {
 }
 const provenanceCount = resources.filter((resource) => resource.provenance !== undefined).length;
 const missingProvenanceCount = resources.length - provenanceCount;
+const claimScopeCount = resources.filter((resource) => resource.provenance?.claimScope !== undefined).length;
 const historyCount = resources.filter((resource) => Array.isArray(resource.provenanceReviewHistory) && resource.provenanceReviewHistory.length > 0).length;
 const reviewEventCount = resources.reduce((total, resource) => total + (resource.provenanceReviewHistory?.length ?? 0), 0);
 const primarySourcePendingCount = resources.filter((resource) => resource.provenanceReviewHistory?.some((entry) => entry.action === 'needs-primary-source')).length;
-console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' structured provenance records, ' + missingProvenanceCount + ' records without first-party provenance, ' + historyCount + ' records with review history, ' + reviewEventCount + ' review events and ' + primarySourcePendingCount + ' records flagged for primary-source follow-up; metadata types, review scopes, outcomes, dates, URLs and taxonomy references checked.');
+console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' structured provenance records, ' + claimScopeCount + ' records with required claim scope, ' + missingProvenanceCount + ' records without first-party provenance, ' + historyCount + ' records with review history, ' + reviewEventCount + ' review events and ' + primarySourcePendingCount + ' records flagged for primary-source follow-up; metadata types, review scopes, outcomes, dates, URLs and taxonomy references checked.');
