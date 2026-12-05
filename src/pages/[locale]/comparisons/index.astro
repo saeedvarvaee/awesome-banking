@@ -468,7 +468,7 @@ if (root) {
           renderBankSelection();
         });
         const text = document.createElement('span');
-        text.textContent = bank.NAME + ' · ' + (bank.CITY || '') + (bank.STALP ? ', ' + bank.STALP : '') + ' · FDIC CERT ' + bank.CERT;
+        text.textContent = bank.NAME + ' · ' + (bank.CITY || '') + (bank.STALP ? ', ' + bank.STALP : '') + ' · FDIC CERT ' + bank.CERT + ' · ACTIVE ' + (bank.ACTIVE ?? 'not reported');
         row.append(checkbox, text);
         bankResults.appendChild(row);
       });
@@ -509,7 +509,7 @@ if (root) {
       const thead = document.createElement('thead');
       const headRow = document.createElement('tr');
       appendCell(headRow, labels.metric, 'th');
-      rows.forEach((item) => appendCell(headRow, item.bank.NAME, 'th'));
+      rows.forEach((item) => appendCell(headRow, item.bank.NAME + ' · ACTIVE ' + (item.bank.ACTIVE ?? 'not reported'), 'th'));
       thead.appendChild(headRow);
       table.appendChild(thead);
       const tbody = document.createElement('tbody');
