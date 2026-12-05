@@ -1,0 +1,53 @@
+import { readFile } from 'node:fs/promises';
+
+const publications = JSON.parse(await readFile(new URL('../src/data/research-publications.json', import.meta.url), 'utf8'));
+const projects = JSON.parse(await readFile(new URL('../src/data/software-comparison.json', import.meta.url), 'utf8'));
+const failures = [];
+const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const doiPattern = /^10\.\d{4,9}\/[-._;()/:A-Z0-9]+$/i;
+const spdx = new Set(['Apache-2.0','MIT','AGPL-3.0','GPL-3.0-only','GPL-3.0-or-later','MPL-2.0','BSD-2-Clause','BSD-3-Clause','EPL-2.0','CDDL-1.0','LGPL-3.0-only','ISC']);
+const ids = new Set();
+const dois = new Set();
+for (const item of publications) {
+  if (!item.id || ids.has(item.id)) failures.push('Publication ID missing or duplicated: ' + item.id);
+  ids.add(item.id);
+  for (const field of ['title','authors','year','date','type','venue','publisher','subject','summary','url','metadataUrl','access']) {
+    if (item[field] === undefined || item[field] === null || item[field] === '') failures.push(item.id + ': missing required field ' + field);
+  }
+  if (!Array.isArray(item.authors) || item.authors.length === 0 || item.authors.some((author) => !author || /authors listed/i.test(author))) failures.push(item.id + ': author list is not complete');
+  if (item.doi) {
+    if (!doiPattern.test(item.doi)) failures.push(item.id + ': malformed DOI ' + item.doi);
+    if (dois.has(item.doi.toLowerCase())) failures.push('Duplicate DOI: ' + item.doi);
+    dois.add(item.doi.toLowerCase());
+    if (!item.url.includes(item.doi) && !item.metadataUrl.includes(item.doi)) failures.push(item.id + ': DOI not represented in publisher or metadata URL');
+  } else if (!item.identifier) failures.push(item.id + ': DOI-less publication requires an institutional identifier');
+  for (const field of ['url','metadataUrl']) if (!/^https:\/\//.test(item[field])) failures.push(item.id + ': invalid ' + field);
+}
+const projectIds = new Set();
+const repos = new Set();
+for (const item of projects) {
+  if (!item.id || projectIds.has(item.id)) failures.push('Software ID missing or duplicated: ' + item.id);
+  projectIds.add(item.id);
+  if (!item.repo || repos.has(item.repo)) failures.push('Software repository missing or duplicated: ' + item.repo);
+  repos.add(item.repo);
+  for (const field of ['name','repo','url','license','language','role','deployment','lastPush','scope','caveat']) {
+    if (!item[field]) failures.push(item.id + ': missing required field ' + field);
+  }
+  if (!spdx.has(item.license)) failures.push(item.id + ': unrecognized or unverified SPDX identifier ' + item.license);
+  if (!/^https:\/\/github\.com\//.test(item.url)) failures.push(item.id + ': repository URL is not GitHub HTTPS');
+  if (!/^\d{4}-\d{2}-\d{2}T/.test(item.lastPush)) failures.push(item.id + ': invalid lastPush timestamp');
+  if (item.release && (!item.releaseDate || !item.releaseUrl)) failures.push(item.id + ': release tag requires date and URL');
+  if (!item.release && (item.releaseDate || item.releaseUrl)) failures.push(item.id + ': null release must not have partial release metadata');
+}
+for (const locale of locales) {
+  const page = await readFile(new URL('../src/pages/[locale]/' + (locale === 'en' ? 'software' : 'software') + '/index.astro', import.meta.url).catch(() => null);
+  if (!page) failures.push('Missing software route source for locale ' + locale);
+}
+if (publications.length < 10) failures.push('Research index unexpectedly contains fewer than 10 records.');
+if (projects.length < 10) failures.push('Software comparison unexpectedly contains fewer than 10 records.');
+if (failures.length) {
+  console.error('Catalogue validation failed:');
+  for (const failure of failures) console.error('- ' + failure);
+  process.exit(1);
+}
+console.log('Catalogue validation passed: ' + publications.length + ' publications (' + dois.size + ' unique DOI records), ' + projects.length + ' software repositories, ' + locales.length + ' supported locales.');
