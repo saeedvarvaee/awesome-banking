@@ -196,7 +196,7 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     lastChecked: '2026-12-05'
   },
   {
-    id: 'cbu ae-register'.replace(' ', '-'),
+    id: 'cbuae-register',
     region: 'middle-east',
     jurisdictions: ['United Arab Emirates'],
     authority: 'Central Bank of the United Arab Emirates',
