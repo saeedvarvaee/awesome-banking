@@ -25,7 +25,7 @@ const sources=[
 ---
 <BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} dir={locale==='fa'||locale==='ar'?'rtl':'ltr'} title={copy.title+' | Awesome Banking'} description={copy.intro}>
 <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language}/>
-<main class="data-page"><header><a href={'/'+locale+'/'}>{copy.home}</a><p class="eyebrow">AWESOME BANKING / DATA RESEARCH</p><h1>{copy.title}</h1><p>{copy.intro}</p></header>
+<main class="data-page"><header><a href={import.meta.env.BASE_URL + locale + '/'}>{copy.home}</a><p class="eyebrow">AWESOME BANKING / DATA RESEARCH</p><h1>{copy.title}</h1><p>{copy.intro}</p></header>
 <div class="data-note">{copy.note}</div>
 {sources.map((s)=><article class="dataset"><h2><a href={s.url} target="_blank" rel="noopener noreferrer">{s.name} ↗</a></h2><p>{s.detail}</p><dl>{fields.map((field,i)=><div><dt>{field}</dt><dd>{[s.name,s.coverage,s.frequency,s.unit,s.identifier,s.cadence,s.api][i]}</dd></div>)}</dl></article>)}
 <footer><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATASET_METADATA_CATALOG.md" target="_blank" rel="noopener noreferrer">Full metadata contract and catalogue ↗</a></footer></main>
