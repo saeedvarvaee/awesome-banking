@@ -21,7 +21,7 @@ const copy = {
     countryName: 'Economy', value: 'Observed value', indicatorCode: 'Series code', unit: 'Unit', frequency: 'Frequency', source: 'Source', selected: 'Selected economies',
     bankTitle: 'US insured-bank comparison', bankIntro: 'Search FDIC-insured institutions, select up to four banks and compare their latest available quarterly balance-sheet records. This view is limited to US FDIC-insured institutions.',
     bankSearch: 'Search bank name', search: 'Search FDIC banks', searchLoading: 'Searching FDIC records…', searchHint: 'Enter at least two characters. Search results are returned by the FDIC public API.',
-    bankResults: 'Matching institutions', bankNoResults: 'No institutions matched this search.', add: 'Select for comparison', compareBanks: 'Compare selected banks', bankLoading: 'Retrieving FDIC financial records…',
+    bankResults: 'Matching institutions', bankNoResults: 'No institutions matched this search.', bankFinancialNoData: 'No financial records were returned for the selected banks.', bankPartialData: 'Some banks have no latest record or report on different dates. Compare with caution.', add: 'Select for comparison', compareBanks: 'Compare selected banks', bankLoading: 'Retrieving FDIC financial records…',
     bankEmpty: 'Search for institutions and select at least two banks.', bankLimit: 'Select no more than four banks.', bankError: 'The FDIC API could not be reached. Check your connection and try again.',
     metric: 'Financial item', reportingDate: 'Reporting date', assets: 'Total assets', liabilities: 'Total liabilities', deposits: 'Total deposits', equity: 'Total equity capital',
     bankUnit: 'USD thousands, as reported', bankNote: 'Financial values are taken from FDIC quarterly financial records. Reporting dates are shown for each institution. If dates differ, do not treat the columns as a same-period peer comparison. Field definitions and Call Report instructions control interpretation.',
@@ -43,7 +43,7 @@ const copy = {
     countryName: 'کشور یا اقتصاد', value: 'مقدار مشاهده‌شده', indicatorCode: 'کد سری', unit: 'واحد', frequency: 'تناوب انتشار', source: 'منبع', selected: 'اقتصادهای انتخاب‌شده',
     bankTitle: 'مقایسه بانک‌های بیمه‌شده آمریکا', bankIntro: 'بانک‌های تحت پوشش FDIC را جست‌وجو کنید، حداکثر چهار بانک برگزینید و آخرین رکورد فصلی ترازنامه آن‌ها را مقایسه کنید. این بخش فقط بانک‌های بیمه‌شده در ایالات متحده را پوشش می‌دهد.',
     bankSearch: 'جست‌وجوی نام بانک', search: 'جست‌وجو در بانک‌های FDIC', searchLoading: 'جست‌وجوی رکوردهای FDIC…', searchHint: 'حداقل دو نویسه وارد کنید. نتایج از API عمومی FDIC دریافت می‌شوند.',
-    bankResults: 'نهادهای منطبق', bankNoResults: 'نهادی با این نام پیدا نشد.', add: 'انتخاب برای مقایسه', compareBanks: 'مقایسه بانک‌های انتخاب‌شده', bankLoading: 'دریافت داده‌های مالی FDIC…',
+    bankResults: 'نهادهای منطبق', bankNoResults: 'نهادی با این نام پیدا نشد.', bankFinancialNoData: 'برای بانک‌های انتخاب‌شده رکورد مالی دریافت نشد.', bankPartialData: 'برای بعضی بانک‌ها رکوردی موجود نیست یا تاریخ گزارش‌ها متفاوت است. با احتیاط مقایسه کنید.', add: 'انتخاب برای مقایسه', compareBanks: 'مقایسه بانک‌های انتخاب‌شده', bankLoading: 'دریافت داده‌های مالی FDIC…',
     bankEmpty: 'نهادها را جست‌وجو و دست‌کم دو بانک انتخاب کنید.', bankLimit: 'حداکثر چهار بانک انتخاب کنید.', bankError: 'دسترسی به API اداره بیمه سپرده‌های آمریکا ممکن نشد. اتصال را بررسی کنید.',
     metric: 'قلم مالی', reportingDate: 'تاریخ گزارش', assets: 'کل دارایی‌ها', liabilities: 'کل بدهی‌ها', deposits: 'کل سپرده‌ها', equity: 'کل سرمایه', 
     bankUnit: 'هزار دلار آمریکا، مطابق گزارش ناشر', bankNote: 'مقادیر مالی از رکوردهای فصلی FDIC دریافت می‌شوند. تاریخ گزارش هر نهاد جداگانه نمایش داده می‌شود. اگر تاریخ‌ها متفاوت باشند، ستون‌ها را مقایسه هم‌دوره تلقی نکنید. تعریف متغیرها و دستورالعمل گزارش‌دهی مبنای تفسیر است.',
@@ -65,7 +65,7 @@ const copy = {
     countryName: 'الاقتصاد', value: 'القيمة المرصودة', indicatorCode: 'رمز السلسلة', unit: 'الوحدة', frequency: 'التواتر', source: 'المصدر', selected: 'الاقتصادات المحددة',
     bankTitle: 'مقارنة البنوك الأمريكية المؤمّنة', bankIntro: 'ابحث عن المؤسسات المؤمّنة لدى FDIC، واختر حتى أربعة بنوك وقارن أحدث سجلاتها الفصلية للميزانية. يقتصر هذا العرض على المؤسسات الأمريكية المؤمّنة لدى FDIC.',
     bankSearch: 'ابحث باسم البنك', search: 'ابحث في بنوك FDIC', searchLoading: 'جارٍ البحث في سجلات FDIC…', searchHint: 'أدخل حرفين على الأقل. تُسترجع النتائج من واجهة FDIC العامة.',
-    bankResults: 'المؤسسات المطابقة', bankNoResults: 'لم يتم العثور على مؤسسات مطابقة لهذا البحث.', add: 'اختر للمقارنة', compareBanks: 'قارن البنوك المحددة', bankLoading: 'جارٍ استرجاع البيانات المالية من FDIC…',
+    bankResults: 'المؤسسات المطابقة', bankNoResults: 'لم يتم العثور على مؤسسات مطابقة لهذا البحث.', bankFinancialNoData: 'لم تُرجع البنوك المحددة أي سجلات مالية.', bankPartialData: 'بعض البنوك بلا سجل حديث أو لها تواريخ تقارير مختلفة. قارن بحذر.', add: 'اختر للمقارنة', compareBanks: 'قارن البنوك المحددة', bankLoading: 'جارٍ استرجاع البيانات المالية من FDIC…',
     bankEmpty: 'ابحث عن المؤسسات واختر بنكين على الأقل.', bankLimit: 'اختر أربعة بنوك كحد أقصى.', bankError: 'تعذر الوصول إلى واجهة FDIC. تحقق من الاتصال وحاول مجدداً.',
     metric: 'البند المالي', reportingDate: 'تاريخ التقرير', assets: 'إجمالي الأصول', liabilities: 'إجمالي الالتزامات', deposits: 'إجمالي الودائع', equity: 'إجمالي رأس المال',
     bankUnit: 'آلاف الدولارات الأمريكية وفق تقرير الناشر', bankNote: 'تُسترجع القيم المالية من السجلات الفصلية لـ FDIC. يُعرض تاريخ التقرير لكل مؤسسة. إذا اختلفت التواريخ فلا تعتبر الأعمدة مقارنة بين فترات متماثلة. تُعد تعريفات الحقول وتعليمات التقارير المرجع للتفسير.',
@@ -87,7 +87,7 @@ const copy = {
     countryName: '经济体', value: '观测值', indicatorCode: '序列代码', unit: '单位', frequency: '频率', source: '来源', selected: '已选经济体',
     bankTitle: '美国受保存款机构比较', bankIntro: '搜索 FDIC 受保存款机构，最多选择四家银行，并比较其最新季度资产负债表记录。本视图仅覆盖美国 FDIC 受保存款机构。',
     bankSearch: '搜索银行名称', search: '搜索 FDIC 银行', searchLoading: '正在搜索 FDIC 记录…', searchHint: '至少输入两个字符。搜索结果来自 FDIC 公共 API。',
-    bankResults: '匹配机构', bankNoResults: '没有找到符合条件的机构。', add: '选择比较对象', compareBanks: '比较所选银行', bankLoading: '正在获取 FDIC 财务记录…',
+    bankResults: '匹配机构', bankNoResults: '没有找到符合条件的机构。', bankFinancialNoData: '所选银行没有返回财务记录。', bankPartialData: '部分银行没有最新记录或报告日期不同，请谨慎比较。', add: '选择比较对象', compareBanks: '比较所选银行', bankLoading: '正在获取 FDIC 财务记录…',
     bankEmpty: '请搜索机构并至少选择两家银行。', bankLimit: '最多选择四家银行。', bankError: '无法访问 FDIC API。请检查网络后重试。',
     metric: '财务项目', reportingDate: '报告日期', assets: '总资产', liabilities: '总负债', deposits: '总存款', equity: '总权益资本',
     bankUnit: '按发布机构报告，以千美元计', bankNote: '财务数值来自 FDIC 季度财务记录。每家机构分别显示报告日期。若日期不同，不应将各列视为同期同业比较。字段定义和 Call Report 指引决定数据解释。',
@@ -109,7 +109,7 @@ const copy = {
     countryName: 'Economía', value: 'Valor observado', indicatorCode: 'Código de serie', unit: 'Unidad', frequency: 'Frecuencia', source: 'Fuente', selected: 'Economías seleccionadas',
     bankTitle: 'Comparación de bancos asegurados de EE. UU.', bankIntro: 'Busque instituciones aseguradas por la FDIC, seleccione hasta cuatro bancos y compare sus registros trimestrales de balance más recientes. Esta vista se limita a instituciones aseguradas de Estados Unidos.',
     bankSearch: 'Buscar nombre del banco', search: 'Buscar bancos FDIC', searchLoading: 'Buscando registros de FDIC…', searchHint: 'Introduzca al menos dos caracteres. Los resultados proceden de la API pública de FDIC.',
-    bankResults: 'Instituciones coincidentes', bankNoResults: 'No se encontraron instituciones para esta búsqueda.', add: 'Seleccionar para comparar', compareBanks: 'Comparar bancos seleccionados', bankLoading: 'Recuperando datos financieros de FDIC…',
+    bankResults: 'Instituciones coincidentes', bankNoResults: 'No se encontraron instituciones para esta búsqueda.', bankFinancialNoData: 'No se devolvieron registros financieros para los bancos seleccionados.', bankPartialData: 'Algunos bancos no tienen un registro reciente o presentan fechas distintas. Compare con cautela.', add: 'Seleccionar para comparar', compareBanks: 'Comparar bancos seleccionados', bankLoading: 'Recuperando datos financieros de FDIC…',
     bankEmpty: 'Busque instituciones y seleccione al menos dos bancos.', bankLimit: 'Seleccione cuatro bancos como máximo.', bankError: 'No se pudo acceder a la API de FDIC. Compruebe la conexión e inténtelo de nuevo.',
     metric: 'Partida financiera', reportingDate: 'Fecha del informe', assets: 'Activos totales', liabilities: 'Pasivos totales', deposits: 'Depósitos totales', equity: 'Capital total',
     bankUnit: 'Miles de USD, según el informe del editor', bankNote: 'Los valores proceden de los registros financieros trimestrales de FDIC. Se muestra la fecha de informe de cada institución. Si las fechas difieren, no trate las columnas como una comparación entre pares del mismo período. Las definiciones de campos y las instrucciones Call Report rigen la interpretación.',
@@ -131,7 +131,7 @@ const copy = {
     countryName: 'अर्थव्यवस्था', value: 'अवलोकित मान', indicatorCode: 'श्रृंखला कोड', unit: 'इकाई', frequency: 'आवृत्ति', source: 'स्रोत', selected: 'चुनी गई अर्थव्यवस्थाएँ',
     bankTitle: 'अमेरिकी बीमित बैंकों की तुलना', bankIntro: 'FDIC बीमित संस्थानों को खोजें, अधिकतम चार बैंक चुनें और उनके नवीनतम त्रैमासिक बैलेंस-शीट रिकॉर्ड की तुलना करें। यह दृश्य केवल अमेरिका के FDIC बीमित संस्थानों तक सीमित है।',
     bankSearch: 'बैंक का नाम खोजें', search: 'FDIC बैंक खोजें', searchLoading: 'FDIC रिकॉर्ड खोजे जा रहे हैं…', searchHint: 'कम से कम दो अक्षर दर्ज करें। परिणाम FDIC सार्वजनिक API से आते हैं।',
-    bankResults: 'मेल खाते संस्थान', bankNoResults: 'इस खोज से कोई संस्थान नहीं मिला।', add: 'तुलना के लिए चुनें', compareBanks: 'चुने गए बैंकों की तुलना करें', bankLoading: 'FDIC वित्तीय रिकॉर्ड प्राप्त हो रहे हैं…',
+    bankResults: 'मेल खाते संस्थान', bankNoResults: 'इस खोज से कोई संस्थान नहीं मिला।', bankFinancialNoData: 'चुने गए बैंकों के लिए कोई वित्तीय रिकॉर्ड नहीं मिला।', bankPartialData: 'कुछ बैंकों का नवीनतम रिकॉर्ड उपलब्ध नहीं है या रिपोर्ट तिथियाँ अलग हैं। सावधानी से तुलना करें।', add: 'तुलना के लिए चुनें', compareBanks: 'चुने गए बैंकों की तुलना करें', bankLoading: 'FDIC वित्तीय रिकॉर्ड प्राप्त हो रहे हैं…',
     bankEmpty: 'संस्थान खोजें और कम से कम दो बैंक चुनें।', bankLimit: 'अधिकतम चार बैंक चुनें।', bankError: 'FDIC API तक पहुँचा नहीं जा सका। कनेक्शन जाँचकर फिर प्रयास करें।',
     metric: 'वित्तीय मद', reportingDate: 'रिपोर्ट तिथि', assets: 'कुल परिसंपत्तियाँ', liabilities: 'कुल देनदारियाँ', deposits: 'कुल जमा', equity: 'कुल इक्विटी पूँजी',
     bankUnit: 'प्रकाशक के अनुसार हजार अमेरिकी डॉलर', bankNote: 'वित्तीय मान FDIC के त्रैमासिक रिकॉर्ड से लिए जाते हैं। प्रत्येक संस्थान की रिपोर्ट तिथि अलग दिखाई जाती है। तिथियाँ अलग हों तो स्तंभों को समान अवधि की तुलना न मानें। फ़ील्ड परिभाषाएँ और Call Report निर्देश ही व्याख्या का आधार हैं।',
@@ -153,7 +153,7 @@ const copy = {
     countryName: 'Économie', value: 'Valeur observée', indicatorCode: 'Code de série', unit: 'Unité', frequency: 'Fréquence', source: 'Source', selected: 'Économies sélectionnées',
     bankTitle: 'Comparaison des banques assurées aux États-Unis', bankIntro: 'Recherchez les institutions assurées par la FDIC, sélectionnez jusqu’à quatre banques et comparez leurs derniers bilans trimestriels disponibles. Cette vue est limitée aux institutions américaines assurées par la FDIC.',
     bankSearch: 'Rechercher le nom de la banque', search: 'Rechercher des banques FDIC', searchLoading: 'Recherche dans les données FDIC…', searchHint: 'Saisissez au moins deux caractères. Les résultats proviennent de l’API publique de la FDIC.',
-    bankResults: 'Institutions correspondantes', bankNoResults: 'Aucune institution ne correspond à cette recherche.', add: 'Sélectionner pour comparer', compareBanks: 'Comparer les banques sélectionnées', bankLoading: 'Récupération des données financières FDIC…',
+    bankResults: 'Institutions correspondantes', bankNoResults: 'Aucune institution ne correspond à cette recherche.', bankFinancialNoData: 'Aucune donnée financière n’a été renvoyée pour les banques sélectionnées.', bankPartialData: 'Certaines banques n’ont pas de dernier enregistrement ou ont des dates différentes. Comparez avec prudence.', add: 'Sélectionner pour comparer', compareBanks: 'Comparer les banques sélectionnées', bankLoading: 'Récupération des données financières FDIC…',
     bankEmpty: 'Recherchez des institutions et sélectionnez au moins deux banques.', bankLimit: 'Sélectionnez quatre banques au maximum.', bankError: 'Impossible d’accéder à l’API FDIC. Vérifiez la connexion et réessayez.',
     metric: 'Poste financier', reportingDate: 'Date de déclaration', assets: 'Total des actifs', liabilities: 'Total des passifs', deposits: 'Total des dépôts', equity: 'Total des capitaux propres',
     bankUnit: 'Milliers de dollars US, selon la déclaration de l’éditeur', bankNote: 'Les valeurs proviennent des données financières trimestrielles de la FDIC. La date de déclaration est affichée pour chaque institution. Si les dates diffèrent, ne considérez pas les colonnes comme une comparaison entre pairs sur une même période. Les définitions des champs et les instructions Call Report régissent l’interprétation.',
@@ -537,7 +537,10 @@ if (root) {
       output.appendChild(table);
       const dates = rows.map((item) => item.record?.REPDTE).filter(Boolean).map(String);
       const uniqueDates = new Set(dates);
-      setStatus('bank-status', uniqueDates.size > 1 ? labels.bankNote : rows.length + ' · ' + (dates[0] || '—'), uniqueDates.size > 1 ? 'partial' : 'success');
+      const missingRecords = rows.filter((item) => !item.record).length;
+      if (missingRecords === rows.length) setStatus('bank-status', labels.bankFinancialNoData, 'empty');
+      else if (missingRecords > 0 || uniqueDates.size > 1) setStatus('bank-status', labels.bankPartialData + ' ' + (uniqueDates.size > 1 ? labels.bankNote : ''), 'partial');
+      else setStatus('bank-status', rows.length + ' · ' + (dates[0] || '—'), 'success');
     } catch (error) {
       setStatus('bank-status', labels.bankError + ' ' + (error instanceof Error ? error.message : String(error)), 'error');
     } finally {
