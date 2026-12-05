@@ -18,7 +18,7 @@ const copy = {
     countryTitle: 'Country indicator comparison', countryIntro: 'Select two to eight economies, one documented World Bank indicator and a single observation year. The comparison uses the same indicator and year for every selected economy.',
     countries: 'Economies', countriesLoading: 'Loading country list from the World Bank…', indicator: 'Indicator', year: 'Observation year', load: 'Compare countries', loading: 'Loading official observations…',
     countryEmpty: 'Choose at least two economies and run the comparison.', countryError: 'The World Bank API could not be reached. Check your connection and try again.', countryNoData: 'The publisher returned no observation for this indicator, year and economy selection.',
-    countryName: 'Economy', value: 'Observed value', indicatorCode: 'Series code', unit: 'Unit', source: 'Source', selected: 'Selected economies',
+    countryName: 'Economy', value: 'Observed value', indicatorCode: 'Series code', unit: 'Unit', frequency: 'Frequency', source: 'Source', selected: 'Selected economies',
     bankTitle: 'US insured-bank comparison', bankIntro: 'Search FDIC-insured institutions, select up to four banks and compare their latest available quarterly balance-sheet records. This view is limited to US FDIC-insured institutions.',
     bankSearch: 'Search bank name', search: 'Search FDIC banks', searchLoading: 'Searching FDIC records…', searchHint: 'Enter at least two characters. Search results are returned by the FDIC public API.',
     bankResults: 'Matching institutions', bankNoResults: 'No institutions matched this search.', add: 'Select for comparison', compareBanks: 'Compare selected banks', bankLoading: 'Retrieving FDIC financial records…',
@@ -40,7 +40,7 @@ const copy = {
     countryTitle: 'مقایسه شاخص‌های کشورها', countryIntro: 'دو تا هشت اقتصاد، یک شاخص مستند بانک جهانی و یک سال مشاهده انتخاب کنید. برای همه کشورها از همان شاخص و همان سال استفاده می‌شود.',
     countries: 'اقتصادها', countriesLoading: 'دریافت فهرست کشورها از بانک جهانی…', indicator: 'شاخص', year: 'سال مشاهده', load: 'مقایسه کشورها', loading: 'دریافت داده‌های رسمی…',
     countryEmpty: 'حداقل دو اقتصاد انتخاب و مقایسه را اجرا کنید.', countryError: 'دسترسی به API بانک جهانی ممکن نشد. اتصال را بررسی و دوباره تلاش کنید.', countryNoData: 'ناشر برای این شاخص، سال و مجموعه کشورها مشاهده‌ای برنگرداند.',
-    countryName: 'کشور یا اقتصاد', value: 'مقدار مشاهده‌شده', indicatorCode: 'کد سری', unit: 'واحد', source: 'منبع', selected: 'اقتصادهای انتخاب‌شده',
+    countryName: 'کشور یا اقتصاد', value: 'مقدار مشاهده‌شده', indicatorCode: 'کد سری', unit: 'واحد', frequency: 'تناوب انتشار', source: 'منبع', selected: 'اقتصادهای انتخاب‌شده',
     bankTitle: 'مقایسه بانک‌های بیمه‌شده آمریکا', bankIntro: 'بانک‌های تحت پوشش FDIC را جست‌وجو کنید، حداکثر چهار بانک برگزینید و آخرین رکورد فصلی ترازنامه آن‌ها را مقایسه کنید. این بخش فقط بانک‌های بیمه‌شده در ایالات متحده را پوشش می‌دهد.',
     bankSearch: 'جست‌وجوی نام بانک', search: 'جست‌وجو در بانک‌های FDIC', searchLoading: 'جست‌وجوی رکوردهای FDIC…', searchHint: 'حداقل دو نویسه وارد کنید. نتایج از API عمومی FDIC دریافت می‌شوند.',
     bankResults: 'نهادهای منطبق', bankNoResults: 'نهادی با این نام پیدا نشد.', add: 'انتخاب برای مقایسه', compareBanks: 'مقایسه بانک‌های انتخاب‌شده', bankLoading: 'دریافت داده‌های مالی FDIC…',
@@ -62,7 +62,7 @@ const copy = {
     countryTitle: 'مقارنة مؤشرات البلدان', countryIntro: 'اختر اقتصادين إلى ثمانية اقتصادات ومؤشراً موثقاً من البنك الدولي وسنة رصد واحدة. يُستخدم المؤشر والسنة نفسيهما لجميع الاقتصادات.',
     countries: 'الاقتصادات', countriesLoading: 'جارٍ تحميل قائمة البلدان من البنك الدولي…', indicator: 'المؤشر', year: 'سنة الرصد', load: 'قارن البلدان', loading: 'جارٍ تحميل المشاهدات الرسمية…',
     countryEmpty: 'اختر اقتصادين على الأقل ثم نفّذ المقارنة.', countryError: 'تعذر الوصول إلى واجهة البنك الدولي. تحقق من الاتصال وحاول مجدداً.', countryNoData: 'لم يُرجع الناشر مشاهدة لهذا المؤشر والسنة والاختيار.',
-    countryName: 'الاقتصاد', value: 'القيمة المرصودة', indicatorCode: 'رمز السلسلة', unit: 'الوحدة', source: 'المصدر', selected: 'الاقتصادات المحددة',
+    countryName: 'الاقتصاد', value: 'القيمة المرصودة', indicatorCode: 'رمز السلسلة', unit: 'الوحدة', frequency: 'التواتر', source: 'المصدر', selected: 'الاقتصادات المحددة',
     bankTitle: 'مقارنة البنوك الأمريكية المؤمّنة', bankIntro: 'ابحث عن المؤسسات المؤمّنة لدى FDIC، واختر حتى أربعة بنوك وقارن أحدث سجلاتها الفصلية للميزانية. يقتصر هذا العرض على المؤسسات الأمريكية المؤمّنة لدى FDIC.',
     bankSearch: 'ابحث باسم البنك', search: 'ابحث في بنوك FDIC', searchLoading: 'جارٍ البحث في سجلات FDIC…', searchHint: 'أدخل حرفين على الأقل. تُسترجع النتائج من واجهة FDIC العامة.',
     bankResults: 'المؤسسات المطابقة', bankNoResults: 'لم يتم العثور على مؤسسات مطابقة لهذا البحث.', add: 'اختر للمقارنة', compareBanks: 'قارن البنوك المحددة', bankLoading: 'جارٍ استرجاع البيانات المالية من FDIC…',
@@ -84,7 +84,7 @@ const copy = {
     countryTitle: '国家指标比较', countryIntro: '选择 2 至 8 个经济体、一个有文档依据的世界银行指标和同一个观测年份。所有经济体使用相同指标和年份。',
     countries: '经济体', countriesLoading: '正在从世界银行加载国家列表…', indicator: '指标', year: '观测年份', load: '比较国家', loading: '正在加载官方观测值…',
     countryEmpty: '至少选择两个经济体后再运行比较。', countryError: '无法访问世界银行 API。请检查网络后重试。', countryNoData: '发布机构未返回该指标、年份和经济体组合的观测值。',
-    countryName: '经济体', value: '观测值', indicatorCode: '序列代码', unit: '单位', source: '来源', selected: '已选经济体',
+    countryName: '经济体', value: '观测值', indicatorCode: '序列代码', unit: '单位', frequency: '频率', source: '来源', selected: '已选经济体',
     bankTitle: '美国受保存款机构比较', bankIntro: '搜索 FDIC 受保存款机构，最多选择四家银行，并比较其最新季度资产负债表记录。本视图仅覆盖美国 FDIC 受保存款机构。',
     bankSearch: '搜索银行名称', search: '搜索 FDIC 银行', searchLoading: '正在搜索 FDIC 记录…', searchHint: '至少输入两个字符。搜索结果来自 FDIC 公共 API。',
     bankResults: '匹配机构', bankNoResults: '没有找到符合条件的机构。', add: '选择比较对象', compareBanks: '比较所选银行', bankLoading: '正在获取 FDIC 财务记录…',
@@ -106,7 +106,7 @@ const copy = {
     countryTitle: 'Comparación de indicadores nacionales', countryIntro: 'Seleccione entre dos y ocho economías, un indicador documentado del Banco Mundial y un único año de observación. Todas las economías utilizan el mismo indicador y año.',
     countries: 'Economías', countriesLoading: 'Cargando la lista de países del Banco Mundial…', indicator: 'Indicador', year: 'Año de observación', load: 'Comparar países', loading: 'Cargando observaciones oficiales…',
     countryEmpty: 'Seleccione al menos dos economías y ejecute la comparación.', countryError: 'No se pudo acceder a la API del Banco Mundial. Compruebe la conexión e inténtelo de nuevo.', countryNoData: 'El editor no devolvió observaciones para el indicador, año y selección elegidos.',
-    countryName: 'Economía', value: 'Valor observado', indicatorCode: 'Código de serie', unit: 'Unidad', source: 'Fuente', selected: 'Economías seleccionadas',
+    countryName: 'Economía', value: 'Valor observado', indicatorCode: 'Código de serie', unit: 'Unidad', frequency: 'Frecuencia', source: 'Fuente', selected: 'Economías seleccionadas',
     bankTitle: 'Comparación de bancos asegurados de EE. UU.', bankIntro: 'Busque instituciones aseguradas por la FDIC, seleccione hasta cuatro bancos y compare sus registros trimestrales de balance más recientes. Esta vista se limita a instituciones aseguradas de Estados Unidos.',
     bankSearch: 'Buscar nombre del banco', search: 'Buscar bancos FDIC', searchLoading: 'Buscando registros de FDIC…', searchHint: 'Introduzca al menos dos caracteres. Los resultados proceden de la API pública de FDIC.',
     bankResults: 'Instituciones coincidentes', bankNoResults: 'No se encontraron instituciones para esta búsqueda.', add: 'Seleccionar para comparar', compareBanks: 'Comparar bancos seleccionados', bankLoading: 'Recuperando datos financieros de FDIC…',
@@ -128,7 +128,7 @@ const copy = {
     countryTitle: 'देश संकेतक तुलना', countryIntro: 'दो से आठ अर्थव्यवस्थाएँ, विश्व बैंक का एक दस्तावेज़ित संकेतक और एक ही अवलोकन वर्ष चुनें। सभी अर्थव्यवस्थाओं के लिए वही संकेतक और वर्ष उपयोग होगा।',
     countries: 'अर्थव्यवस्थाएँ', countriesLoading: 'विश्व बैंक से देश सूची लोड हो रही है…', indicator: 'संकेतक', year: 'अवलोकन वर्ष', load: 'देशों की तुलना करें', loading: 'आधिकारिक अवलोकन लोड हो रहे हैं…',
     countryEmpty: 'कम से कम दो अर्थव्यवस्थाएँ चुनकर तुलना चलाएँ।', countryError: 'विश्व बैंक API तक पहुँचा नहीं जा सका। कनेक्शन जाँचकर फिर प्रयास करें।', countryNoData: 'प्रकाशक ने इस संकेतक, वर्ष और चयन के लिए कोई अवलोकन नहीं लौटाया।',
-    countryName: 'अर्थव्यवस्था', value: 'अवलोकित मान', indicatorCode: 'श्रृंखला कोड', unit: 'इकाई', source: 'स्रोत', selected: 'चुनी गई अर्थव्यवस्थाएँ',
+    countryName: 'अर्थव्यवस्था', value: 'अवलोकित मान', indicatorCode: 'श्रृंखला कोड', unit: 'इकाई', frequency: 'आवृत्ति', source: 'स्रोत', selected: 'चुनी गई अर्थव्यवस्थाएँ',
     bankTitle: 'अमेरिकी बीमित बैंकों की तुलना', bankIntro: 'FDIC बीमित संस्थानों को खोजें, अधिकतम चार बैंक चुनें और उनके नवीनतम त्रैमासिक बैलेंस-शीट रिकॉर्ड की तुलना करें। यह दृश्य केवल अमेरिका के FDIC बीमित संस्थानों तक सीमित है।',
     bankSearch: 'बैंक का नाम खोजें', search: 'FDIC बैंक खोजें', searchLoading: 'FDIC रिकॉर्ड खोजे जा रहे हैं…', searchHint: 'कम से कम दो अक्षर दर्ज करें। परिणाम FDIC सार्वजनिक API से आते हैं।',
     bankResults: 'मेल खाते संस्थान', bankNoResults: 'इस खोज से कोई संस्थान नहीं मिला।', add: 'तुलना के लिए चुनें', compareBanks: 'चुने गए बैंकों की तुलना करें', bankLoading: 'FDIC वित्तीय रिकॉर्ड प्राप्त हो रहे हैं…',
@@ -150,7 +150,7 @@ const copy = {
     countryTitle: 'Comparaison des indicateurs nationaux', countryIntro: 'Sélectionnez de deux à huit économies, un indicateur documenté de la Banque mondiale et une seule année d’observation. Le même indicateur et la même année sont utilisés pour toutes les économies.',
     countries: 'Économies', countriesLoading: 'Chargement de la liste des pays de la Banque mondiale…', indicator: 'Indicateur', year: 'Année d’observation', load: 'Comparer les pays', loading: 'Chargement des observations officielles…',
     countryEmpty: 'Sélectionnez au moins deux économies puis lancez la comparaison.', countryError: 'Impossible d’accéder à l’API de la Banque mondiale. Vérifiez la connexion et réessayez.', countryNoData: 'L’éditeur n’a renvoyé aucune observation pour cet indicateur, cette année et cette sélection.',
-    countryName: 'Économie', value: 'Valeur observée', indicatorCode: 'Code de série', unit: 'Unité', source: 'Source', selected: 'Économies sélectionnées',
+    countryName: 'Économie', value: 'Valeur observée', indicatorCode: 'Code de série', unit: 'Unité', frequency: 'Fréquence', source: 'Source', selected: 'Économies sélectionnées',
     bankTitle: 'Comparaison des banques assurées aux États-Unis', bankIntro: 'Recherchez les institutions assurées par la FDIC, sélectionnez jusqu’à quatre banques et comparez leurs derniers bilans trimestriels disponibles. Cette vue est limitée aux institutions américaines assurées par la FDIC.',
     bankSearch: 'Rechercher le nom de la banque', search: 'Rechercher des banques FDIC', searchLoading: 'Recherche dans les données FDIC…', searchHint: 'Saisissez au moins deux caractères. Les résultats proviennent de l’API publique de la FDIC.',
     bankResults: 'Institutions correspondantes', bankNoResults: 'Aucune institution ne correspond à cette recherche.', add: 'Sélectionner pour comparer', compareBanks: 'Comparer les banques sélectionnées', bankLoading: 'Récupération des données financières FDIC…',
@@ -330,7 +330,7 @@ if (root) {
   };
   countryIndicator.addEventListener('change', () => {
     const selected = countryIndicator.selectedOptions[0];
-    get('indicator-meta').textContent = countryIndicator.value + ' · ' + (selected?.dataset.unit || '');
+    get('indicator-meta').textContent = countryIndicator.value + ' · ' + (selected?.dataset.unit || '') + ' · ' + (selected?.dataset.frequency || '');
   });
   countryRun.addEventListener('click', async () => {
     const selectedCodes = Array.from(countrySelect.selectedOptions).map((option) => option.value);
