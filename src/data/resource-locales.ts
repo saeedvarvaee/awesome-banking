@@ -1,4 +1,7 @@
 import type { BankingResource } from './knowledge';
+import topicLocales from './topic-locales.generated.json';
+type GeneratedResourceTitleRegistry = { resourceTitles?: Record<string, Record<string, string>> };
+const generatedResourceTitles = topicLocales as GeneratedResourceTitleRegistry;
 
 type ResourceSummary = Record<string, string>;
 const summaries: Record<string, ResourceSummary> = {
@@ -5408,4 +5411,10 @@ export function localizedResourceDescription(resource: BankingResource, locale: 
 
 export function hasLocalizedResourceDescription(resource: BankingResource, locale: string): boolean {
   return locale === 'en' || Boolean(summaries[resource.id]?.[locale]);
+}
+
+
+/** Returns a translated display title while preserving the official source title in the UI. */
+export function localizedResourceTitle(resource: BankingResource, locale: string): string {
+  return generatedResourceTitles.resourceTitles?.[locale]?.[resource.id] ?? resource.title;
 }

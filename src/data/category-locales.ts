@@ -1,4 +1,5 @@
 import type { BankingCategory } from './knowledge';
+import topicLocales from './topic-locales.generated.json';
 
 const ids = [
   'banking-fundamentals','central-banking','commercial-retail-banking','corporate-investment-banking','islamic-banking',
@@ -302,18 +303,24 @@ const content: Record<string, LocaleContent> = {
   },
 };
 
+type TopicLocaleEntry = { title: string; description: string; topics: string[] };
+type TopicLocaleRegistry = { schemaVersion: number; locales: Record<string, Record<string, TopicLocaleEntry>> };
+
 export function localizedCategoryTitle(category: BankingCategory, locale: string): string {
   const index = ids.indexOf(category.id as (typeof ids)[number]);
-  return index >= 0 ? content[locale]?.titles[index] ?? category.title : category.title;
+  const generated = (topicLocales as TopicLocaleRegistry).locales[locale]?.[category.id]?.title;
+  return index >= 0 ? content[locale]?.titles[index] ?? generated ?? category.title : category.title;
 }
 
 export function localizedCategoryDescription(category: BankingCategory, locale: string): string {
   const index = ids.indexOf(category.id as (typeof ids)[number]);
-  return index >= 0 ? content[locale]?.descriptions[index] ?? category.description : category.description;
+  const generated = (topicLocales as TopicLocaleRegistry).locales[locale]?.[category.id]?.description;
+  return index >= 0 ? content[locale]?.descriptions[index] ?? generated ?? category.description : category.description;
 }
 
-export function localizedCategoryTopics(category: BankingCategory, _locale: string): string[] {
-  return category.topics;
+export function localizedCategoryTopics(category: BankingCategory, locale: string): string[] {
+  const translated = (topicLocales as TopicLocaleRegistry).locales[locale]?.[category.id]?.topics;
+  return Array.isArray(translated) && translated.length === category.topics.length ? translated : category.topics;
 }
 
 export function hasLocalizedCategoryContent(locale: string): boolean {

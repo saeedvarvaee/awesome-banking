@@ -5,8 +5,8 @@ import DomainNavigation from '../../../components/DomainNavigation.astro';
 import glossaryMarkdown from '../../../../docs/domains/34-glossaries.md?raw';
 import { categories, resources } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
-import { localizedCategoryTitle, localizedCategoryDescription } from '../../../data/category-locales';
-import { localizedResourceDescription, hasLocalizedResourceDescription } from '../../../data/resource-locales';
+import { localizedCategoryTitle, localizedCategoryDescription, localizedCategoryTopics } from '../../../data/category-locales';
+import { localizedResourceDescription, hasLocalizedResourceDescription, localizedResourceTitle } from '../../../data/resource-locales';
 import { categoryGuides } from '../../../data/category-guides';
 import openSourceProjects from '../../../data/open-source-projects.json';
 import { monetaryInstitutions, supervisoryAuthorities } from '../../../data/monetary-institutions';
@@ -25,6 +25,7 @@ export function getStaticPaths() {
 const { category } = Astro.props;
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
+const localizedTopics = localizedCategoryTopics(category, locale);
 const base = import.meta.env.BASE_URL;
 const pageTranslationUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&u=${encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/' + locale + '/knowledge/' + category.id + '/')}`;
 const pageTranslationLabel = ({ en: 'Translate full page', fa: 'ترجمه خودکار کامل صفحه', ar: 'ترجمة الصفحة بالكامل', 'zh-cn': '自动翻译整个页面', es: 'Traducir toda la página', hi: 'पूरे पृष्ठ का अनुवाद करें', fr: 'Traduire toute la page' } as Record<string, string>)[locale] ?? 'Translate full page';
@@ -61,7 +62,7 @@ const terminologyRows = (() => {
       if (definition.length > 55) add(heading[1], definition, 'Domain reference');
     }
   }
-  if (rows.length < 4) for (const topic of category.topics) {
+  if (rows.length < 4) for (const topic of localizedTopics) {
     const parts = topic.split(/\s*[:—–]\s*|,\s*(?=[A-Z])/);
     add(parts[0] ?? topic, parts.length > 1 ? parts.slice(1).join(', ') : 'Core concept in ' + category.title + '. The domain reference covers its institutional context, operating mechanics, risks and practical application.', 'Core topic');
   }
@@ -454,7 +455,7 @@ const accessLabels = {
   ) : null}
 
     <section class="category-body">
-      <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{category.topics.map((topic) => <li>{topic}</li>)}</ul>{termNote ? <p class="term-note">{termNote}</p> : null}</div>
+      <div class="category-topics"><p class="section-kicker">01 / SCOPE</p><h2>{copy.topics}</h2><ul>{localizedTopics.map((topic, index) => <li><span>{topic}</span>{topic !== category.topics[index] ? <small class="canonical-topic" lang="en">{category.topics[index]}</small> : null}</li>)}</ul>{termNote ? <p class="term-note">{termNote}</p> : null}</div>
       <div class="category-resources">
         <p class="section-kicker">02 / LIBRARY</p><h2>{resourceUi.resources}</h2>
         <p class="resource-library-intro">{resourceUi.resourcesIntro}</p>
@@ -467,7 +468,7 @@ const accessLabels = {
             <div class="resource-card-heading">
               {resource.imageUrl ? <img class="resource-card-image" src={resource.imageUrl} alt="" loading="lazy" /> : null}
               <div><div class="resource-card-top"><span>{resourceUi[resourceKind(resource)]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
-              <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3></div>
+              <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{localizedResourceTitle(resource, locale)}</a></h3>{localizedResourceTitle(resource, locale) !== resource.title ? <small class="canonical-topic" lang="en">{resource.title}</small> : null}</div>
             </div>
             <p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
             <div class="resource-meta"><span>{copy.publisher}: {resource.publisher}</span><span>{copy.access}: {resource.access === 'open' ? accessLabels.open : accessLabels.mixed}</span><span>{copy.review}: {resource.lastEditorialReview ?? copy.notReviewed}</span></div>
@@ -1342,5 +1343,7 @@ const accessLabels = {
 @media(max-width:980px){.open-source-index{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.open-source-index,.open-source-metrics{grid-template-columns:1fr}:global(.open-source-markdown-content){padding:1rem}.open-source-metrics span{justify-content:flex-start}}
 
+
+.canonical-topic{display:block;margin:.15rem 0 .45rem;color:#778397;font-size:.78rem;line-height:1.45;font-weight:400;overflow-wrap:anywhere}
 </style>
 
