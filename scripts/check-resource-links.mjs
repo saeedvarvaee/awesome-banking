@@ -8,15 +8,19 @@ const source = await readFile(path.join(root, 'src/data/knowledge.ts'), 'utf8');
 // importing TypeScript: this scheduled monitor runs before dependency install.
 function readField(line, name) {
   const match = line.match(new RegExp('\\b' + name + ':\\s*(?:\\x27((?:\\\\.|[^\\x27\\\\])*)\\x27|"((?:\\\\.|[^"\\\\])*)")'));
-  return match ? (match[1] ?? match[2]).replace(/\\\\(['"\\\\])/g, '$1') : undefined;
+  return match ? (match[1] ?? match[2]) : undefined;
 }
 
-const entries = source.split(/\\r?\\n/).flatMap((line) => {
-  if (!/^\\s*\\{\\s*id:/.test(line)) return [];
+const resourcesMarker = source.indexOf('export const resources');
+if (resourcesMarker < 0) throw new Error('Could not locate the canonical resources array in knowledge.ts.');
+
+const entries = source.slice(resourcesMarker).split('\n').flatMap((line) => {
+  if (!line.trimStart().startsWith('{ id:')) return [];
   const id = readField(line, 'id');
   const title = readField(line, 'title');
   const publisher = readField(line, 'publisher');
   const url = readField(line, 'url');
+  // The six type-filter options share the id-only object shape; skip them.
   if (!id || !title || !publisher || !url) return [];
   const resource = { id, title, publisher, url, linkType: 'resource' };
   const evidenceUrl = readField(line, 'evidenceUrl');
