@@ -17,7 +17,7 @@ const t = ({
  fr:{title:'Index de recherche et de publications',intro:'Index traçable des travaux sur les banques, l’intermédiation financière, la liquidité, les politiques prudentielles et les technologies financières. Les métadonnées bibliographiques renvoient à l’éditeur ou à l’institution d’origine.',home:'Accueil',about:'À propos',language:'Langue',search:'Rechercher titre, auteur, DOI ou éditeur',subject:'Tous les domaines',all:'Tous les types de documents',year:'Année',authors:'Auteurs',publisher:'Éditeur',venue:'Revue / série',date:'Date de publication',type:'Type de document',doi:'Identifiant DOI',identifier:'Identifiant institutionnel',record:'Notice de l’éditeur',metadata:'Notice de métadonnées',summary:'Objet de la recherche',access:'Note d’accès',empty:'Aucune publication ne correspond aux filtres.',count:'Notices indexées',verified:'Métadonnées liées à l’éditeur',note:'Périmètre éditorial : cet index sélectionné facilite la découverte ; ce n’est ni une base de citations ni une garantie de qualité de l’évaluation par les pairs. Les titres et résumés restent dans la langue de publication. Vérifiez le DOI et les métadonnées avant toute citation formelle.',categories:{'bank-liquidity':'Liquidité bancaire et intermédiation','digital-banking':'Banque numérique et fintech','payments-cbdc':'Paiements, MNBC et finance transfrontalière','bank-capital-risk':'Capital bancaire, risque de crédit et réglementation','data-integrity':'Intégrité des données financières et blockchain'}}
 })[locale] as Record<string, any>;
 const subjects = [...new Set(publications.map((item) => item.subject))];
-const typeLabels = {
+const typeLabels = ({
  en: { 'Journal article':'Journal article','Systematic literature review':'Systematic literature review','Research article':'Research article','Meta-analysis':'Meta-analysis','BIS Working Paper':'BIS Working Paper' },
  fa: { 'Journal article':'مقاله علمی','Systematic literature review':'مرور نظام‌مند ادبیات','Research article':'مقاله پژوهشی','Meta-analysis':'فراتحلیل','BIS Working Paper':'مقاله کاری بانک تسویه‌های بین‌المللی' },
  ar: { 'Journal article':'مقالة علمية','Systematic literature review':'مراجعة منهجية للأدبيات','Research article':'بحث علمي','Meta-analysis':'تحليل تلوي','BIS Working Paper':'ورقة عمل لبنك التسويات الدولية' },
@@ -58,7 +58,7 @@ const typeLabels = {
     const type = document.querySelector<HTMLSelectElement>('#publication-type');
     const cards = [...document.querySelectorAll<HTMLElement>('[data-publication]')];
     const empty = document.querySelector<HTMLElement>('#publication-empty');
-    const normalize = (value) => value.normalize('NFKD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/\s+/g,' ').trim();
+    const normalize = (value: string) => value.normalize('NFKD').replace(/\p{M}/gu,'').toLocaleLowerCase().replace(/\s+/g,' ').trim();
     const apply = () => {
       const q = normalize(search?.value ?? '');
       let count = 0;
