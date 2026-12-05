@@ -1,6 +1,9 @@
 export type InstitutionDirectoryRegion = 'global' | 'europe' | 'north-america' | 'asia-pacific' | 'middle-east' | 'africa' | 'latin-america-caribbean';
 export type InstitutionRegisterType = 'licensed-entity-register' | 'supervised-entity-list' | 'authority-directory' | 'systemic-classification';
 
+export type RegisterUpdateCadence = 'daily' | 'weekly' | 'monthly' | 'quarterly' | 'annual' | 'irregular' | 'not-stated';
+export type RegisterApiAccess = 'public-api' | 'download' | 'web-register' | 'static-publication' | 'not-documented';
+
 export interface InstitutionDirectoryEntry {
   id: string;
   region: InstitutionDirectoryRegion;
@@ -14,6 +17,12 @@ export interface InstitutionDirectoryEntry {
   limitations: string;
   lastChecked: string;
   sourceDate?: string;
+  /** Published or explicitly documented refresh cadence; never inferred from a page's crawl date. */
+  updateCadence: RegisterUpdateCadence;
+  /** How the public can access the register's underlying data. */
+  apiAccess: RegisterApiAccess;
+  /** Dedicated official API or data-download endpoint, when documented. */
+  apiUrl?: string;
 }
 
 /**
@@ -33,7 +42,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Central banks', 'Monetary authorities'],
     coverage: 'BIS member central banks and monetary authorities. The BIS states that membership comprises 63 institutions.',
     limitations: 'Membership is not a census of all central banks and is not a register of licensed commercial banks.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'fsb-gsib-list',
@@ -47,7 +58,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Annual G-SIB identification and historical lists, including jurisdiction and bucket information.',
     limitations: 'A systemic classification list, not a complete list of banks or a licence register. Use the relevant national supervisor for authorisation status.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-11-25'
+    sourceDate: '2026-11-25',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'eba-national-authorities',
@@ -60,7 +73,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banking supervisors', 'National competent authorities'],
     coverage: 'Competent authorities responsible for banking and financial supervision across the EBA framework.',
     limitations: 'Authority directory only. It does not list every institution authorised by each authority.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'eba-credit-institutions',
@@ -73,7 +88,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['CRD credit institutions', 'EEA branches', 'Non-EEA branches'],
     coverage: 'Credit institutions and specified branch categories across EU and EEA jurisdictions, based on information supplied by competent authorities.',
     limitations: 'The EBA states that national registers may be more detailed or current and retain legal significance. Verify authorisation with the national competent authority.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'eba-payment-institutions',
@@ -86,7 +103,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Payment institutions', 'Electronic-money institutions', 'Related agents where included'],
     coverage: 'Central register of payment and electronic-money institutions authorised or registered in EU and EEA countries.',
     limitations: 'Data is supplied by national competent authorities. A register entry and the scope of each permission must be checked against the national source.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'ecb-supervised-banks',
@@ -100,7 +119,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Banks under direct ECB supervision and less significant institutions under indirect ECB supervision.',
     limitations: 'The list is based on significance decisions and a stated cut-off date. It is not a list of every financial firm or every EU/EEA credit institution.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-09-01'
+    sourceDate: '2026-09-01',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'czech-cnb-jerrs',
@@ -113,7 +134,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banks', 'Regulated financial institutions', 'Registered market participants'],
     coverage: 'Searchable records of supervised, regulated and registered financial-market participants in the Czech Republic.',
     limitations: 'The database includes multiple financial-sector classes, not only banks. Check the selected activity, permission and effective date.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'fdic-bankfind',
@@ -126,7 +149,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Current FDIC-insured institutions', 'Former FDIC-insured institutions', 'Branches'],
     coverage: 'Searches current and former FDIC-insured banking institutions by name, certificate number, website and location, with historical data and API/bulk-data access.',
     limitations: 'FDIC insurance status is not a complete register of every US financial institution. Check charter and primary federal or state regulator as relevant.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'occ-institution-lists',
@@ -140,7 +165,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'OCC-chartered and supervised institution lists, with downloadable state/city and name-sorted files.',
     limitations: 'Does not cover all state-chartered banks, credit unions or institutions supervised by other federal agencies.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-10-31'
+    sourceDate: '2026-10-31',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'ffiec-national-information-center',
@@ -153,7 +180,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Commercial banks', 'Bank holding companies', 'Credit unions', 'Savings associations', 'Foreign banking organisations and other financial entities'],
     coverage: 'Institution profiles, identifiers, institution types and historical attributes across multiple US financial-sector classes.',
     limitations: 'The population includes non-bank and holding-company categories. Filter by institution type and active status before using results as a bank population.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'apra-adi-register',
@@ -167,7 +196,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Institutions authorised by APRA to operate as authorised deposit-taking institutions under the Banking Act 1959.',
     limitations: 'An ADI register is not a list of every financial services licensee. Distinguish ADIs from payment providers and other regulated entities.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-10-15'
+    sourceDate: '2026-10-15',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'mas-financial-institutions-directory',
@@ -180,7 +211,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banks', 'Merchant banks', 'Payment institutions', 'Capital-markets firms', 'Insurers and other MAS-regulated entities'],
     coverage: 'Searchable directory by institution, sector, licence type and regulated activity. Banking categories distinguish local, full, qualifying full, wholesale and merchant banks.',
     limitations: 'One institution may hold multiple licences, so licence counts are not institution counts. Confirm the exact activity and status.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'hkma-authorised-institutions',
@@ -193,7 +226,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Licensed banks', 'Restricted licence banks', 'Deposit-taking companies', 'Local representative offices'],
     coverage: 'HKMA register of authorised institutions and local representative offices under the Hong Kong banking framework.',
     limitations: 'Representative offices are not equivalent to deposit-taking authorised institutions. Check the exact class of authorisation.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'cbuae-register',
@@ -206,7 +241,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['National banks', 'Foreign bank branches', 'Wholesale banks', 'Finance companies', 'Money changers and other licensed entities'],
     coverage: 'CBUAE licensing page provides a searchable register and downloadable register material for institutions licensed by the federal central bank.',
     limitations: 'DIFC and ADGM firms are subject to separate financial-services regulators. Confirm licence category and head-office jurisdiction.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'south-africa-registered-banks',
@@ -219,7 +256,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Registered banks', 'Mutual banks', 'Branches of foreign banks', 'Co-operative banks', 'Representative offices'],
     coverage: 'Official Prudential Authority list of registered banks and representative offices, with institution classes separated by legal status.',
     limitations: 'The authority notes that the list reflects the latest information available to it and may differ from institution disclosures where legal name changes have not yet been completed.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'egypt-cbe-banking-affairs',
@@ -232,7 +271,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banks', 'Branches of foreign banks'],
     coverage: 'Describes the CBE Banking Affairs function and its statutory responsibility for licensing banks and registering entities conducting banking business.',
     limitations: 'This is an authority and licensing-function page, not a public searchable register of institution names. Obtain the current registered-entity list directly from CBE before using it as a population.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'cbk-kenya-bank-directory',
@@ -246,7 +287,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Official CBK directory with institution names, contacts, licence dates and other identifying details.',
     limitations: 'A dated PDF rather than a continuously searchable live register. Check for a newer CBK directory before relying on an entry.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-07'
+    sourceDate: '2026-07',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'central-bank-oman-licensed-banks',
@@ -259,7 +302,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Local banks', 'Foreign bank branches', 'Specialised banks', 'Islamic banks and windows'],
     coverage: 'Official CBO list of banks operating in Oman, including domestic, foreign, specialised and Islamic banking categories.',
     limitations: 'The page is focused on banks and does not constitute a complete register of every non-bank financial institution supervised by CBO. Confirm current authorisation and branch status directly.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'central-bank-bahamas-supervised-list',
@@ -273,7 +318,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Official dated lists of supervised financial institutions, with regularly published weekly snapshots.',
     limitations: 'Select the latest dated list and confirm the licence class. The page may contain several historical snapshots.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-12-04'
+    sourceDate: '2026-12-04',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'bcra-financial-entities',
@@ -287,7 +334,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Searchable institution profiles with bank code, tax identifier, contact details, group association, governance, financial statements and other submitted information.',
     limitations: 'The cited pages report data updated to August 2026. Record the page-specific update date when extracting institution-level data.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-08'
+    sourceDate: '2026-08',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'bcb-institutions-in-operation',
@@ -300,7 +349,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Authorised financial institutions'],
     coverage: 'Open-data catalogue for the most up-to-date information on financial institutions authorised to operate in Brazil, sourced from BCB registration systems.',
     limitations: 'The catalogue links to data resources and documentation. Use the dataset resource and its own update metadata, not this landing page alone, for extraction.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'cnbv-supervised-entities',
@@ -313,7 +364,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banks', 'Financial-sector entities supervised by CNBV'],
     coverage: 'Search tool for operating entities supervised by CNBV, including legal name, financial-sector segment and responsible supervisory area.',
     limitations: 'CNBV notes that the register covers entities currently operating under its supervision. Some non-bank categories may be supervised by other authorities.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'sfc-colombia-supervised-entities',
@@ -327,7 +380,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Official list with downloadable spreadsheet and PDF formats and a link to open data.',
     limitations: 'The page is broader than banking. Filter by institution class and use the latest file published by the authority.',
     lastChecked: '2026-12-05',
-    sourceDate: '2026-11-25'
+    sourceDate: '2026-11-25',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'cmf-chile-banks',
@@ -340,7 +395,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banks', 'Financial institutions', 'Registered entities'],
     coverage: 'CMF banking and financial institution portal with supervised, registered, reporting and online consultation sections.',
     limitations: 'Use the relevant sub-section for the exact legal and supervisory status. The general portal includes more than bank authorisations.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'superbancos-ecuador-catastro',
@@ -353,7 +410,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Domestic private banks', 'Foreign private banks', 'Public banks', 'Other controlled financial institutions'],
     coverage: 'Public catalogue of financial entities authorised by the Superintendencia de Bancos, with detailed institution-level consultation.',
     limitations: 'The wider catalogue includes non-bank entities. Select the institution type and confirm the current authorisation status.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'sbs-peru-authorised-deposit-takers',
@@ -366,7 +425,9 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banks', 'Finance companies', 'Municipal savings and credit banks', 'Rural savings and credit banks'],
     coverage: 'SBS list of financial entities authorised to accept deposits, organised by institution class.',
     limitations: 'The page is specific to deposit-taking authorisation. It is not a full list of all entities supervised by SBS.',
-    lastChecked: '2026-12-05'
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   },
   {
     id: 'eccb-licensed-financial-institutions',
@@ -380,6 +441,160 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     coverage: 'Published register listing licensed financial institutions and branch information across ECCU member jurisdictions.',
     limitations: 'The linked PDF is dated 30 July 2024. Treat it as a dated snapshot and confirm current licence status with ECCB before operational use.',
     lastChecked: '2026-12-05',
-    sourceDate: '2024-07-30'
+    sourceDate: '2024-07-30',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
   }
+  ,{
+    id: 'rbi-scheduled-commercial-banks',
+    region: 'asia-pacific',
+    jurisdictions: ['India'],
+    authority: 'Reserve Bank of India',
+    title: 'List of Scheduled Commercial Banks',
+    url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=3657',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Public sector banks', 'Private sector banks', 'Small finance banks', 'Payments banks', 'Foreign banks'],
+    coverage: 'RBI-published list of scheduled commercial banks grouped by institutional class.',
+    limitations: 'The list is a category-specific reference and should not be treated as a complete directory of every RBI-regulated financial institution or a substitute for checking current licence conditions.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'irregular',
+    apiAccess: 'web-register'
+  },
+  {
+    id: 'bog-registered-institutions',
+    region: 'africa',
+    jurisdictions: ['Ghana'],
+    authority: 'Bank of Ghana',
+    title: 'Register of Licensed Institutions',
+    url: 'https://www.bog.gov.gh/supervision-regulation/registered-institutions/',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Banks', 'Savings and loans companies', 'Finance houses', 'Leasing companies', 'Mortgage finance institutions', 'Remittance companies', 'Representative offices'],
+    coverage: 'Bank of Ghana provides institution-class directories and identifies these pages as comprehensive databases of licensed entities in the respective classes.',
+    limitations: 'The directory is divided into institution classes and does not provide a documented machine-readable API or a stated publication schedule on the landing page.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
+  },
+  {
+    id: 'bnm-financial-sector-participants',
+    region: 'asia-pacific',
+    jurisdictions: ['Malaysia'],
+    authority: 'Bank Negara Malaysia',
+    title: 'Financial Sector Participants Directory',
+    url: 'https://www.bnm.gov.my/directories/financial-service-providers-fsp-directory/',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Conventional banks', 'Islamic banks', 'Digital banks', 'Investment banks', 'Insurers', 'Takaful operators', 'E-money issuers', 'Payment providers', 'Development financial institutions'],
+    coverage: 'Searchable directory classifying financial-sector participants by licence, approval or registration category.',
+    limitations: 'The directory includes non-bank and non-deposit-taking participants. Confirm the exact permission and legal entity in the source record; no public API or update schedule is asserted here.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
+  },
+  {
+    id: 'bot-financial-institutions-register',
+    region: 'asia-pacific',
+    jurisdictions: ['Thailand'],
+    authority: 'Bank of Thailand',
+    title: 'List of Financial Institutions and Non-Bank Providers',
+    url: 'https://www.bot.or.th/en/fi-list.html',
+    registerType: 'supervised-entity-list',
+    institutionTypes: ['Commercial banks', 'Specialised financial institutions', 'Non-bank lenders', 'Payment service providers', 'Other supervised financial providers'],
+    coverage: 'Searchable official listing with bank and non-bank filters, licence categories and institution status, including closed institutions.',
+    limitations: 'The listing covers a broad range of financial providers and includes closed entities. Check status and the specific licence category rather than interpreting every result as currently active.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
+  },
+  {
+    id: 'osfi-who-we-regulate',
+    region: 'north-america',
+    jurisdictions: ['Canada'],
+    authority: 'Office of the Superintendent of Financial Institutions',
+    title: 'Who We Regulate — federally regulated financial institutions',
+    url: 'https://www.osfi-bsif.gc.ca/en/data-forms/open-government-osfi-financial-data/working-open-government-data',
+    registerType: 'supervised-entity-list',
+    institutionTypes: ['Banks', 'Trust and loan companies', 'Insurance companies', 'Fraternal benefit societies', 'Federally regulated pension plans'],
+    coverage: 'Public listing of federally regulated financial institutions. OSFI states that the Who We Regulate dataset is updated on the first day of each month.',
+    limitations: 'This is a federal supervisory reference, not a complete list of provincial financial institutions or a financial reporting dataset. The page distinguishes the institution directory from monthly and quarterly financial datasets.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'monthly',
+    apiAccess: 'download'
+  },
+  {
+    id: 'central-bank-ireland-authorised-firms',
+    region: 'europe',
+    jurisdictions: ['Ireland'],
+    authority: 'Central Bank of Ireland',
+    title: 'Register of Authorised Firms',
+    url: 'https://registers.centralbank.ie/',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Banks', 'Credit institutions', 'Payment institutions', 'Electronic-money institutions', 'Other authorised financial firms'],
+    coverage: 'Official register for firms authorised by the Central Bank of Ireland or, where applicable, the Single Supervisory Mechanism to provide financial services in Ireland.',
+    limitations: 'EEA firms may provide services under home-state passporting arrangements. Check the home-state authority and exact permissions where relevant; no API or update cadence is claimed.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'web-register'
+  }
+
+  ,{
+    id: 'fsa-japan-licensed-financial-institutions',
+    region: 'asia-pacific',
+    jurisdictions: ['Japan'],
+    authority: 'Financial Services Agency of Japan',
+    title: 'List of Licensed (Registered) Financial Institutions',
+    url: 'https://www.fsa.go.jp/en/regulated/licensed/index.html',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['City banks', 'Regional banks', 'Trust banks', 'Credit associations', 'Credit cooperatives', 'Money lenders', 'Payment and e-money providers', 'Other licensed financial firms'],
+    coverage: 'Official index of institution-class lists with downloadable PDF and Excel files for banks and a broad range of other licensed or registered financial businesses.',
+    limitations: 'The index links separate files with different as-of dates and language availability. Check the date on the relevant file and use the Japanese-language source where the English page is incomplete.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'irregular',
+    apiAccess: 'download'
+  },
+  {
+    id: 'fi-sweden-company-register',
+    region: 'europe',
+    jurisdictions: ['Sweden'],
+    authority: 'Finansinspektionen',
+    title: 'Company Register',
+    url: 'https://www.fi.se/en/vara-register/company-register/index',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Authorised financial firms', 'Registered financial institutions', 'Deposit companies', 'Payment institutions and e-money-related entities'],
+    coverage: 'Searchable company register for firms and individuals authorised to offer financial services and financial institutions registered with Finansinspektionen.',
+    limitations: 'The authority says the register may be delayed by up to two days. Some individual and agent information is not displayed publicly; use formal entity names rather than trading brands.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'daily',
+    apiAccess: 'web-register'
+  },
+  {
+    id: 'boe-pra-regulated-firms',
+    region: 'europe',
+    jurisdictions: ['United Kingdom'],
+    authority: 'Bank of England — Prudential Regulation Authority',
+    title: 'PRA-regulated firms',
+    url: 'https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate',
+    registerType: 'supervised-entity-list',
+    institutionTypes: ['Banks', 'Building societies', 'Credit unions', 'Insurers', 'Designated investment firms'],
+    coverage: 'Downloadable CSV lists of firms prudentially regulated by the PRA, including bank legal names and LEIs where published. Bank, building-society, credit-union and insurer lists are updated monthly.',
+    limitations: 'The Bank of England describes the lists as a guide. They do not replace the FCA Financial Services Register or legal confirmation of the permissions held by an entity.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'monthly',
+    apiAccess: 'download'
+  },
+  {
+    id: 'dnb-public-register',
+    region: 'europe',
+    jurisdictions: ['Netherlands'],
+    authority: 'De Nederlandsche Bank',
+    title: 'Public Register of Authorised Financial Institutions',
+    url: 'https://www.dnb.nl/en/public-register/',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Banks', 'Insurers', 'Payment institutions', 'Electronic-money institutions', 'Trust offices', 'Pension funds', 'Exchange offices'],
+    coverage: 'Searchable official register of institutions authorised to provide financial services in the Netherlands. DNB states that its API provides a direct link to current public-register data.',
+    limitations: 'The public register includes institutions with different legal statuses, including authorised, registered or exempted entities. Verify the precise status, permission and legal entity; do not infer a licence from a name match alone.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'public-api'
+  }
+
 ];

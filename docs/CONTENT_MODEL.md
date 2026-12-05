@@ -177,7 +177,7 @@ src/
 ### 5.1 Canonical source files
 
 - `src/data/knowledge.ts` contains the canonical category and resource registries, including structured source provenance and review events.
-- `src/data/institution-directories.ts` contains the curated, region- and jurisdiction-indexed official institution-register directory. Its schema and source dates are validated by `scripts/check-institution-directories.mjs`.
+- `src/data/institution-directories.ts` contains the curated, region- and jurisdiction-indexed official institution-register directory. Its schema, jurisdiction coverage, source dates, published update cadence and data-access modes are validated by `scripts/check-institution-directories.mjs`.
 - `src/data/locales.ts` defines supported locale metadata and route-related configuration.
 - `src/data/category-locales.ts` contains localized category titles and descriptions.
 - `src/data/resource-locales.ts` contains localized resource summaries.
@@ -186,7 +186,7 @@ src/
 - The Books route (28) uses `src/content/bookshelf.md` and `src/content/bookshelf-resources.md` for its catalogue and supplementary resources, and links to the Domain 28 reference document.
 - Domain reference prose is currently maintained in English. The seven locale routes localize the surrounding interface and category metadata while identifying English source content explicitly.
 - `scripts/check-domain-docs.mjs` validates the 35-document sequence, category and locale ordering, all seven README indexes, and local links across Markdown files. `scripts/check-site.mjs` verifies that each locale/domain route includes its corresponding source reference and valid page metadata.
-- `scripts/check-data.mjs` validates resource-registry structure, provenance fields and review-event scopes/outcomes. `scripts/check-institution-directories.mjs` validates official register entries, regions, jurisdictions, source dates and HTTPS links. `npm run check` separately runs Astro and TypeScript diagnostics.
+- `scripts/check-data.mjs` validates resource-registry structure, provenance fields and review-event scopes/outcomes. `scripts/check-institution-directories.mjs` validates official register entries, regions, jurisdictions, source dates, update cadence, data-access modes and HTTPS links. `npm run check` separately runs Astro and TypeScript diagnostics.
 
 Do not edit generated files in `dist/`. Changes to canonical data belong in the source files above and must pass the repository validation workflow.
 
@@ -509,6 +509,36 @@ The relationship may have a role:
 - related-organization
 
 Where a resource has multiple institutions, each relationship should identify its role when that information is known. Do not assume the first institution is always the publisher.
+
+### 8.6 Institution-register directory metadata
+
+The public institution-register directory is a curated discovery layer, not a consolidated licensing database. Each source record MUST preserve the authority's own scope and must not imply that inclusion confirms an institution's current legal status.
+
+The implemented record contract in `src/data/institution-directories.ts` includes:
+
+| Field | Type | Requirement | Meaning |
+|---|---|---|---|
+| id | stable string | Required | Unique source-record identifier |
+| region | controlled enum | Required | One of the seven project regions |
+| jurisdictions | string array | Required | Countries, territories or supranational jurisdictions actually covered |
+| authority | string | Required | Publishing competent authority or official body |
+| title | string | Required | Official register or directory title |
+| url | HTTPS URL | Required | First-party source landing page or publication |
+| registerType | controlled enum | Required | Licence register, supervised list, authority directory or systemic classification |
+| institutionTypes | string array | Required | Institution classes included by the source |
+| coverage | string | Required | What the source actually lists or measures |
+| limitations | string | Required | Known exclusions, legal caveats, status caveats and snapshot constraints |
+| lastChecked | date | Required | Date the project editor checked the source page |
+| sourceDate | date or month | Conditional | As-of date of a downloadable or dated source snapshot |
+| updateCadence | controlled enum | Required | Published refresh cadence, or `not-stated` when the authority does not document one |
+| apiAccess | controlled enum | Required | Public API, downloadable data, searchable web register, static publication or undocumented access |
+| apiUrl | HTTPS URL | Optional | Dedicated official API or data-download endpoint, only when verified |
+
+The cadence vocabulary is daily, weekly, monthly, quarterly, annual, irregular, and not-stated. The data-access vocabulary distinguishes a documented public API from downloadable files, a searchable interface and static publications. Editors MUST NOT infer a cadence from the date a page was crawled or infer API access from the presence of a search form. When the authority does not document a cadence or API, use the explicit unknown value rather than guessing.
+
+The directory is organized into global, Europe, North America, Asia-Pacific, Middle East, Africa, and Latin America/Caribbean groups. A regional or supranational register must not be presented as a replacement for a national register unless the authority explicitly establishes that legal scope. A register may include closed, inactive, exempt or historical entities; the source's status vocabulary and cut-off date must be retained in the coverage or limitations text.
+
+The validation script checks stable unique IDs, controlled values, non-empty jurisdiction and institution classes, HTTPS source and API URLs, valid dates, required cadence and access metadata, and representation across all seven regions. The localized page displays the same scope, source date, last-checked date, cadence and access method in all seven supported languages.
 
 ## 9. Guide entity
 
