@@ -90,6 +90,7 @@ The CI job name used for branch protection is:
 After a successful deployment, verify the following URLs:
 
 - Production language selector: https://saeedvarvaee.github.io/awesome-banking/
+- Institution registers: https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/
 - English: https://saeedvarvaee.github.io/awesome-banking/en/
 - Persian: https://saeedvarvaee.github.io/awesome-banking/fa/
 - Arabic: https://saeedvarvaee.github.io/awesome-banking/ar/
@@ -141,7 +142,8 @@ Before treating a release as production-ready, confirm:
 
 - [ ] `package-lock.json` is committed and CI uses `npm ci`.
 - [ ] The latest CI run passes on the commit being released.
-- [ ] The localized output validation passes.
+- [ ] The localized output validation passes, including all seven institution-register routes.
+- [ ] The official institution directory validator passes.
 - [ ] GitHub Pages source is configured as **GitHub Actions**.
 - [ ] The latest Pages deployment job succeeds.
 - [ ] All five production routes respond successfully.
