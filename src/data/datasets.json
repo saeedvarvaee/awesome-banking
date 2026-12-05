@@ -406,6 +406,198 @@
         "central-banking",
         "banking-data-analytics"
       ]
+    },
+    {
+      "provider": "World Bank",
+      "providerShort": "World Bank",
+      "datasetIdentifier": "World Development Indicators (source 2)",
+      "apiAccess": "Public World Bank Indicators API; JSON or XML; no API key required for standard indicator requests.",
+      "apiProtocol": "HTTPS REST",
+      "apiAuthentication": "No API key required for standard requests",
+      "formats": [
+        "JSON",
+        "XML"
+      ],
+      "methodologyUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries",
+      "lastVerified": "2026-12-05",
+      "verification": "verified",
+      "categories": [
+        "financial-datasets",
+        "banking-data-analytics"
+      ],
+      "id": "world-bank-fsi-bank-capital-assets",
+      "title": "Bank capital to assets ratio (%) — FB.BNK.CAPA.ZS",
+      "localizedTitle": {
+        "fa": "نسبت سرمایه بانک به دارایی‌ها",
+        "ar": "نسبة رأس مال البنوك إلى الأصول",
+        "zh-cn": "银行资本与资产比率",
+        "es": "Ratio de capital bancario sobre activos",
+        "hi": "बैंक पूँजी-से-परिसंपत्ति अनुपात",
+        "fr": "Ratio fonds propres bancaires / actifs"
+      },
+      "description": "World Bank indicator sourced from the IMF Financial Soundness Indicators database. The ratio is a bank-system soundness measure; country coverage and reference years vary.",
+      "localizedDescription": {
+        "fa": "شاخص بانک جهانی با منشأ پایگاه شاخص‌های سلامت مالی صندوق بین‌المللی پول. این نسبت یکی از سنجه‌های سلامت نظام بانکی است و پوشش کشورها و سال‌های مرجع متفاوت است.",
+        "ar": "مؤشر للبنك الدولي مصدره قاعدة مؤشرات السلامة المالية لصندوق النقد الدولي. النسبة مقياس لسلامة النظام المصرفي ويختلف توفرها حسب البلد والسنة.",
+        "zh-cn": "世界银行指标，来源于 IMF 金融稳健性指标数据库。该比率衡量银行体系稳健性，各国覆盖和参考年份有所不同。",
+        "es": "Indicador del Banco Mundial procedente de los Indicadores de Solidez Financiera del FMI. Es una medida de solidez bancaria; la cobertura y los años varían por país.",
+        "hi": "विश्व बैंक संकेतक, जिसका स्रोत IMF वित्तीय सुदृढ़ता संकेतक डेटाबेस है। यह बैंकिंग प्रणाली की मजबूती का माप है; देश और संदर्भ वर्ष के अनुसार कवरेज बदलता है।",
+        "fr": "Indicateur de la Banque mondiale issu de la base des indicateurs de solidité financière du FMI. Il mesure la solidité bancaire ; la couverture et les années varient selon les pays."
+      },
+      "sourceUrl": "https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS",
+      "metadataUrl": "https://api.worldbank.org/v2/indicator/FB.BNK.CAPA.ZS?format=json",
+      "seriesIdentifier": "FB.BNK.CAPA.ZS",
+      "identifierNote": "Exact World Bank indicator code; the source dataset is the IMF Financial Soundness Indicators database.",
+      "coverage": "Countries with reported Financial Soundness Indicator observations; latest reference year varies by economy.",
+      "frequency": "Annual",
+      "unit": "Percent (%)",
+      "updateCadence": "Annual observations; release timing and revisions vary by source and economy. No single global release date is stated.",
+      "apiEndpoint": "https://api.worldbank.org/v2/country/all/indicator/FB.BNK.CAPA.ZS?format=json",
+      "limitations": "The indicator is sourced from IMF Financial Soundness Indicators. It is not a substitute for institution-level regulatory capital ratios or a bank's own regulatory filings."
+    },
+    {
+      "provider": "World Bank",
+      "providerShort": "World Bank",
+      "datasetIdentifier": "World Development Indicators (source 2)",
+      "apiAccess": "Public World Bank Indicators API; JSON or XML; no API key required for standard indicator requests.",
+      "apiProtocol": "HTTPS REST",
+      "apiAuthentication": "No API key required for standard requests",
+      "formats": [
+        "JSON",
+        "XML"
+      ],
+      "methodologyUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries",
+      "lastVerified": "2026-12-05",
+      "verification": "verified",
+      "categories": [
+        "financial-datasets",
+        "banking-data-analytics"
+      ],
+      "id": "world-bank-fsi-npl-ratio",
+      "title": "Bank nonperforming loans to total gross loans (%) — FB.AST.NPER.ZS",
+      "localizedTitle": {
+        "fa": "نسبت تسهیلات غیرجاری به کل تسهیلات ناخالص بانک‌ها",
+        "ar": "القروض المتعثرة للبنوك كنسبة من إجمالي القروض",
+        "zh-cn": "银行不良贷款占贷款总额比率",
+        "es": "Préstamos dudosos bancarios sobre préstamos brutos totales",
+        "hi": "कुल सकल ऋणों में बैंक गैर-निष्पादित ऋणों का अनुपात",
+        "fr": "Prêts non performants des banques / total des prêts bruts"
+      },
+      "description": "World Bank indicator sourced from the IMF Financial Soundness Indicators database. It measures nonperforming loans relative to total gross loans; definitions and coverage can vary across reporting jurisdictions.",
+      "localizedDescription": {
+        "fa": "شاخص بانک جهانی با منشأ پایگاه شاخص‌های سلامت مالی صندوق بین‌المللی پول. نسبت تسهیلات غیرجاری به کل تسهیلات ناخالص را می‌سنجد و تعریف‌ها و پوشش کشورها ممکن است متفاوت باشد.",
+        "ar": "مؤشر للبنك الدولي مصدره قاعدة مؤشرات السلامة المالية لصندوق النقد الدولي. يقيس القروض المتعثرة إلى إجمالي القروض، وقد تختلف التعريفات والتغطية بين البلدان.",
+        "zh-cn": "世界银行指标，来源于 IMF 金融稳健性指标数据库。衡量不良贷款占贷款总额的比例，各司法辖区的定义和覆盖可能不同。",
+        "es": "Indicador del Banco Mundial procedente de los Indicadores de Solidez Financiera del FMI. Mide los préstamos dudosos sobre el total bruto; las definiciones y la cobertura pueden variar.",
+        "hi": "विश्व बैंक संकेतक, जिसका स्रोत IMF वित्तीय सुदृढ़ता संकेतक डेटाबेस है। यह कुल सकल ऋणों में गैर-निष्पादित ऋणों का अनुपात मापता है; परिभाषाएँ और कवरेज अलग हो सकते हैं।",
+        "fr": "Indicateur de la Banque mondiale issu des indicateurs de solidité financière du FMI. Il mesure les prêts non performants rapportés au total brut ; définitions et couverture peuvent varier."
+      },
+      "sourceUrl": "https://data.worldbank.org/indicator/FB.AST.NPER.ZS",
+      "metadataUrl": "https://api.worldbank.org/v2/indicator/FB.AST.NPER.ZS?format=json",
+      "seriesIdentifier": "FB.AST.NPER.ZS",
+      "identifierNote": "Exact World Bank indicator code; the source dataset is the IMF Financial Soundness Indicators database.",
+      "coverage": "Countries with reported Financial Soundness Indicator observations; latest reference year varies by economy.",
+      "frequency": "Annual",
+      "unit": "Percent (%)",
+      "updateCadence": "Annual observations; release timing and revisions vary by source and economy. No single global release date is stated.",
+      "apiEndpoint": "https://api.worldbank.org/v2/country/all/indicator/FB.AST.NPER.ZS?format=json",
+      "limitations": "Cross-country comparisons require checking national definitions, consolidation scope, treatment of accrued interest and reporting breaks."
+    },
+    {
+      "provider": "World Bank",
+      "providerShort": "World Bank",
+      "datasetIdentifier": "World Development Indicators (source 2)",
+      "apiAccess": "Public World Bank Indicators API; JSON or XML; no API key required for standard indicator requests.",
+      "apiProtocol": "HTTPS REST",
+      "apiAuthentication": "No API key required for standard requests",
+      "formats": [
+        "JSON",
+        "XML"
+      ],
+      "methodologyUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries",
+      "lastVerified": "2026-12-05",
+      "verification": "verified",
+      "categories": [
+        "financial-datasets",
+        "banking-data-analytics"
+      ],
+      "id": "world-bank-wdi-domestic-credit-private-sector",
+      "title": "Domestic credit to private sector (% of GDP) — FS.AST.PRVT.GD.ZS",
+      "localizedTitle": {
+        "fa": "اعتبار داخلی به بخش خصوصی، درصدی از تولید ناخالص داخلی",
+        "ar": "الائتمان المحلي المقدم للقطاع الخاص كنسبة من الناتج المحلي الإجمالي",
+        "zh-cn": "私人部门国内信贷占 GDP 比重",
+        "es": "Crédito interno al sector privado (% del PIB)",
+        "hi": "निजी क्षेत्र को घरेलू ऋण (% GDP)",
+        "fr": "Crédit intérieur au secteur privé (% du PIB)"
+      },
+      "description": "World Development Indicators series combining national financial statistics and international sources including IMF International Financial Statistics. It measures domestic credit to the private sector as a share of GDP.",
+      "localizedDescription": {
+        "fa": "سری شاخص‌های توسعه جهانی با اتکا به آمار مالی ملی و منابع بین‌المللی از جمله آمار مالی بین‌المللی IMF. اعتبار داخلی اعطاشده به بخش خصوصی را نسبت به تولید ناخالص داخلی می‌سنجد.",
+        "ar": "سلسلة من مؤشرات التنمية العالمية تجمع الإحصاءات المالية الوطنية ومصادر دولية منها إحصاءات التمويل الدولية لصندوق النقد. تقيس الائتمان المحلي للقطاع الخاص كنسبة من الناتج المحلي الإجمالي.",
+        "zh-cn": "世界发展指标序列，结合国家金融统计及 IMF 国际金融统计等国际来源，衡量私人部门国内信贷占 GDP 的比重。",
+        "es": "Serie de Indicadores del Desarrollo Mundial que combina estadísticas financieras nacionales y fuentes internacionales, incluidas las IFS del FMI. Mide el crédito interno al sector privado como porcentaje del PIB.",
+        "hi": "विश्व विकास संकेतक श्रृंखला, जो राष्ट्रीय वित्तीय आँकड़ों और IMF International Financial Statistics सहित अंतरराष्ट्रीय स्रोतों को जोड़ती है। यह GDP के अनुपात में निजी क्षेत्र को घरेलू ऋण मापती है।",
+        "fr": "Série des Indicateurs du développement dans le monde combinant statistiques financières nationales et sources internationales, dont les IFS du FMI. Elle mesure le crédit intérieur au secteur privé en part du PIB."
+      },
+      "sourceUrl": "https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS",
+      "metadataUrl": "https://api.worldbank.org/v2/indicator/FS.AST.PRVT.GD.ZS?format=json",
+      "seriesIdentifier": "FS.AST.PRVT.GD.ZS",
+      "identifierNote": "Exact World Bank indicator code; source notes identify IMF IFS, World Bank WDI and OECD national accounts inputs.",
+      "coverage": "Countries and regional aggregates with reported observations; the portal currently shows 1960–2025, with gaps by economy.",
+      "frequency": "Annual",
+      "unit": "Percent of GDP (%)",
+      "updateCadence": "Annual observations; national-source publication schedules and revisions vary. No single global release date is stated.",
+      "apiEndpoint": "https://api.worldbank.org/v2/country/all/indicator/FS.AST.PRVT.GD.ZS?format=json",
+      "limitations": "The indicator combines credit from several financial subsectors. Do not interpret it as bank-only credit; use the bank-specific sub-indicator where that scope is required."
+    },
+    {
+      "provider": "World Bank",
+      "providerShort": "World Bank",
+      "datasetIdentifier": "IMF Financial Access Survey (via World Bank WDI)",
+      "apiAccess": "Public World Bank Indicators API; JSON or XML; no API key required for standard indicator requests.",
+      "apiProtocol": "HTTPS REST",
+      "apiAuthentication": "No API key required for standard requests",
+      "formats": [
+        "JSON",
+        "XML"
+      ],
+      "methodologyUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries",
+      "lastVerified": "2026-12-05",
+      "verification": "verified",
+      "categories": [
+        "financial-datasets",
+        "banking-data-analytics"
+      ],
+      "id": "world-bank-fas-commercial-bank-branches",
+      "title": "Commercial bank branches per 100,000 adults — FB.CBK.BRCH.P5",
+      "localizedTitle": {
+        "fa": "شعب بانک‌های تجاری به ازای هر ۱۰۰ هزار بزرگسال",
+        "ar": "فروع البنوك التجارية لكل 100 ألف بالغ",
+        "zh-cn": "每 10 万名成年人拥有的商业银行网点数",
+        "es": "Sucursales de bancos comerciales por cada 100.000 adultos",
+        "hi": "प्रति 100,000 वयस्कों पर वाणिज्यिक बैंक शाखाएँ",
+        "fr": "Agences de banques commerciales pour 100 000 adultes"
+      },
+      "description": "World Bank indicator sourced from the IMF Financial Access Survey. It measures physical commercial-bank branches per 100,000 adults; reporting coverage and years vary by jurisdiction.",
+      "localizedDescription": {
+        "fa": "شاخص بانک جهانی با منشأ پیمایش دسترسی مالی IMF. تعداد شعب فیزیکی بانک‌های تجاری به ازای هر ۱۰۰ هزار بزرگسال را می‌سنجد و پوشش و سال‌های گزارش‌دهی در کشورها متفاوت است.",
+        "ar": "مؤشر للبنك الدولي مصدره مسح الوصول المالي لصندوق النقد الدولي. يقيس فروع البنوك التجارية الفعلية لكل 100 ألف بالغ، وتختلف التغطية والسنوات حسب الولاية القضائية.",
+        "zh-cn": "世界银行指标，来源于 IMF 金融可得性调查。衡量每 10 万名成年人拥有的商业银行实体网点数，各司法辖区的报告范围和年份不同。",
+        "es": "Indicador del Banco Mundial procedente de la Encuesta de Acceso Financiero del FMI. Mide sucursales físicas por cada 100.000 adultos; la cobertura y los años varían.",
+        "hi": "विश्व बैंक संकेतक, जिसका स्रोत IMF Financial Access Survey है। प्रति 100,000 वयस्कों पर वाणिज्यिक बैंक की भौतिक शाखाएँ मापता है; रिपोर्टिंग कवरेज और वर्ष अलग-अलग हैं।",
+        "fr": "Indicateur de la Banque mondiale issu de l’enquête d’accès financier du FMI. Il mesure les agences physiques pour 100 000 adultes ; couverture et années varient selon les juridictions."
+      },
+      "sourceUrl": "https://data.worldbank.org/indicator/FB.CBK.BRCH.P5",
+      "metadataUrl": "https://api.worldbank.org/v2/indicator/FB.CBK.BRCH.P5?format=json",
+      "seriesIdentifier": "FB.CBK.BRCH.P5",
+      "identifierNote": "Exact World Bank indicator code; the source dataset is the IMF Financial Access Survey.",
+      "coverage": "Countries reporting to the IMF Financial Access Survey; World aggregate currently displays 2004–2024 and national coverage varies.",
+      "frequency": "Annual",
+      "unit": "Number of branches per 100,000 adults",
+      "updateCadence": "Annual observations; FAS release timing varies and the latest reference year differs by country.",
+      "apiEndpoint": "https://api.worldbank.org/v2/country/all/indicator/FB.CBK.BRCH.P5?format=json",
+      "limitations": "The measure captures physical branches, not ATMs, agents, digital accounts or total service access. It should not be used alone as a measure of financial inclusion."
     }
   ]
 }
