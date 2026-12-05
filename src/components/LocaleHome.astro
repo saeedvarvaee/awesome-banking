@@ -43,6 +43,16 @@ const roadmapCopy = {
   hi: { kicker: '06 / विकास', title: 'आगे की योजना स्पष्ट रूप से', body: 'देखें कि क्या उपलब्ध है, क्या विकसित हो रहा है और आगे क्या प्रस्तावित है। रोडमैप मौजूदा सुविधाओं और भविष्य की योजनाओं में अंतर करता है।', link: 'विकास रोडमैप देखें' },
   fr: { kicker: '06 / DÉVELOPPEMENT', title: 'Un plan transparent pour la suite', body: 'Découvrez ce qui est déjà livré, ce qui est en cours de développement et les fonctionnalités prévues. La feuille de route distingue les fonctions disponibles des propositions futures.', link: 'Consulter la feuille de route' },
 }[locale] ?? { kicker: '06 / DEVELOPMENT', title: 'A transparent plan for what comes next', body: 'See what is already delivered, what is being built now and which capabilities are planned for later.', link: 'Explore the development roadmap' };
+const researchToolsCopy = {
+  en: { kicker: '07 / RESEARCH TOOLS', title: 'Compare financial systems. Implement with standards.', intro: 'Explore public country indicators, institution-level bank records and official register coverage. Then use versioned implementation guides for the APIs and standards behind financial infrastructure.', compare: 'Country & institution comparisons', compareText: 'Compare World Bank indicators, FDIC-insured bank balance sheets and official institution-register sources.', compareLink: 'Open comparison workspace', guides: 'API & standards implementation guides', guidesText: 'Versioned references and practical engineering steps for OpenAPI, SDMX, OAuth, FAPI and ISO 20022.', guidesLink: 'Explore implementation guides' },
+  fa: { kicker: '۰۷ / ابزارهای پژوهش', title: 'مقایسه نظام‌های مالی و پیاده‌سازی بر پایه استانداردها', intro: 'شاخص‌های عمومی کشورها، داده‌های ترازنامه بانک‌ها و پوشش فهرست‌های رسمی نهادها را مقایسه کنید. سپس از راهنماهای نسخه‌محور API و استانداردهای زیرساخت مالی استفاده کنید.', compare: 'مقایسه کشورها و نهادها', compareText: 'مقایسه شاخص‌های بانک جهانی، ترازنامه بانک‌های بیمه‌شده FDIC و فهرست‌های رسمی نهادها.', compareLink: 'ورود به محیط مقایسه', guides: 'راهنمای پیاده‌سازی API و استانداردها', guidesText: 'مراجع نسخه‌دار و مراحل مهندسی OpenAPI، SDMX، OAuth، FAPI و ISO 20022.', guidesLink: 'مشاهده راهنماهای پیاده‌سازی' },
+  ar: { kicker: '07 / أدوات البحث', title: 'قارن الأنظمة المالية ونفّذ وفق المعايير', intro: 'قارن مؤشرات البلدان العامة وبيانات ميزانيات البنوك وتغطية السجلات الرسمية، ثم استخدم أدلة التنفيذ ذات الإصدارات المحددة لواجهات ومعايير البنية المالية.', compare: 'مقارنة البلدان والمؤسسات', compareText: 'مقارنة مؤشرات البنك الدولي وميزانيات البنوك الأمريكية المؤمّنة وسجلات المؤسسات الرسمية.', compareLink: 'افتح مساحة المقارنة', guides: 'أدلة تنفيذ API والمعايير', guidesText: 'مراجع محددة الإصدار وخطوات عملية لـ OpenAPI وSDMX وOAuth وFAPI وISO 20022.', guidesLink: 'استكشف أدلة التنفيذ' },
+  'zh-cn': { kicker: '07 / 研究工具', title: '比较金融体系，依据标准实施', intro: '比较公开国家指标、银行资产负债表记录和官方机构名录覆盖范围，并使用带版本的 API 与金融基础设施标准实施指南。', compare: '国家与机构比较', compareText: '比较世界银行指标、FDIC 受保存款机构资产负债表和官方机构名录来源。', compareLink: '打开比较工作区', guides: 'API 与标准实施指南', guidesText: 'OpenAPI、SDMX、OAuth、FAPI 和 ISO 20022 的版本化参考与工程步骤。', guidesLink: '查看实施指南' },
+  es: { kicker: '07 / HERRAMIENTAS DE INVESTIGACIÓN', title: 'Compare sistemas financieros e implemente con estándares', intro: 'Compare indicadores públicos de países, balances de bancos y cobertura de registros oficiales. Después consulte guías versionadas de API y estándares de infraestructura financiera.', compare: 'Comparación de países e instituciones', compareText: 'Compare indicadores del Banco Mundial, balances de bancos asegurados por FDIC y registros institucionales oficiales.', compareLink: 'Abrir espacio de comparación', guides: 'Guías de implementación de API y estándares', guidesText: 'Referencias versionadas y pasos prácticos para OpenAPI, SDMX, OAuth, FAPI e ISO 20022.', guidesLink: 'Consultar guías de implementación' },
+  hi: { kicker: '07 / शोध उपकरण', title: 'वित्तीय प्रणालियों की तुलना करें और मानकों के अनुसार लागू करें', intro: 'सार्वजनिक देश संकेतकों, बैंक बैलेंस शीट रिकॉर्ड और आधिकारिक संस्थागत रजिस्टर कवरेज की तुलना करें। फिर संस्करण-आधारित API और वित्तीय अवसंरचना मानक मार्गदर्शिकाएँ देखें।', compare: 'देश और संस्थान तुलना', compareText: 'विश्व बैंक संकेतक, FDIC बीमित बैंकों की बैलेंस शीट और आधिकारिक संस्थागत रजिस्टर स्रोतों की तुलना करें।', compareLink: 'तुलना कार्यक्षेत्र खोलें', guides: 'API और मानक कार्यान्वयन मार्गदर्शिकाएँ', guidesText: 'OpenAPI, SDMX, OAuth, FAPI और ISO 20022 के संस्करणयुक्त संदर्भ और व्यावहारिक चरण।', guidesLink: 'कार्यान्वयन मार्गदर्शिकाएँ देखें' },
+  fr: { kicker: '07 / OUTILS DE RECHERCHE', title: 'Comparer les systèmes financiers et mettre en œuvre les normes', intro: 'Comparez les indicateurs publics des pays, les bilans bancaires et la couverture des registres officiels. Consultez ensuite les guides versionnés des API et des normes d’infrastructure financière.', compare: 'Comparaison des pays et institutions', compareText: 'Comparez les indicateurs de la Banque mondiale, les bilans des banques assurées par la FDIC et les registres institutionnels officiels.', compareLink: 'Ouvrir l’espace de comparaison', guides: 'Guides de mise en œuvre des API et des normes', guidesText: 'Références versionnées et étapes pratiques pour OpenAPI, SDMX, OAuth, FAPI et ISO 20022.', guidesLink: 'Consulter les guides de mise en œuvre' }
+}[locale] ?? { kicker: '07 / RESEARCH TOOLS', title: 'Compare financial systems. Implement with standards.', intro: 'Explore public country indicators, institution-level bank records and official register coverage.', compare: 'Country & institution comparisons', compareText: 'Compare World Bank indicators, FDIC bank records and official registers.', compareLink: 'Open comparison workspace', guides: 'API & standards implementation guides', guidesText: 'Versioned references for OpenAPI, SDMX, OAuth, FAPI and ISO 20022.', guidesLink: 'Explore implementation guides' };
+
 ---
 <BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description}>
   <SiteHeader locale={locale} homeLabel={homeLabel} aboutLabel={aboutLabel} languageLabel={languageLabel} />
@@ -70,6 +80,29 @@ const roadmapCopy = {
       <div><strong>{resources.length}</strong><span>{resourceLabel}</span></div>
       <div><strong>{String(locales.length).padStart(2, '0')}</strong><span>LANGUAGES</span></div>
       <div><strong>01</strong><span>CONNECTED KNOWLEDGE HUB</span></div>
+    </section>
+
+    <section class="home-section compare-tools-v2" aria-labelledby="compare-tools-heading">
+      <div class="section-aside"><span>{researchToolsCopy.kicker}</span><span class="aside-rule"></span><span>DATA / ENGINEERING</span></div>
+      <div class="section-main">
+        <p class="section-overline">{researchToolsCopy.kicker}</p>
+        <h2 id="compare-tools-heading">{researchToolsCopy.title}</h2>
+        <p class="section-lead">{researchToolsCopy.intro}</p>
+        <div class="compare-tools-grid">
+          <article class="compare-tool-card">
+            <span class="card-index">01 / COMPARATIVE DATA</span>
+            <h3>{researchToolsCopy.compare}</h3>
+            <p>{researchToolsCopy.compareText}</p>
+            <a href={base + locale + '/comparisons/'}>{researchToolsCopy.compareLink} <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="compare-tool-card">
+            <span class="card-index">02 / IMPLEMENTATION</span>
+            <h3>{researchToolsCopy.guides}</h3>
+            <p>{researchToolsCopy.guidesText}</p>
+            <a href={base + locale + '/api-guides/'}>{researchToolsCopy.guidesLink} <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
     </section>
 
     <section class="home-section about-v2" id="about">
