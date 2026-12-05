@@ -264,5 +264,166 @@
     "url": "https://www.bis.org/publications/working-paper-1394-ready-run-global-liquidity-stress-tests-banks-and-banking-systems",
     "metadataUrl": "https://www.bis.org/publications/working-paper-1394-ready-run-global-liquidity-stress-tests-banks-and-banking-systems",
     "access": "Open access; official BIS publication."
+  },
+  {
+    "id": "scenarios-future-banking",
+    "title": "Scenarios for Future Banking: Implications for Profitability, Liquidity and Solvency",
+    "authors": [
+      "Christian Schmieder",
+      "Renzo Corrias",
+      "Oliver Wünsch"
+    ],
+    "year": 2026,
+    "date": "2026-11-04",
+    "type": "BIS Working Paper",
+    "venue": "BIS Working Papers, No. 1391",
+    "publisher": "Bank for International Settlements",
+    "identifier": "BIS Working Paper 1391",
+    "subject": "digital-banking",
+    "summary": "Uses four scenarios and a classification of banks across more than 150 jurisdictions to examine how technology, regulation and consumer preferences may reshape banking profitability, liquidity, solvency and operational dependencies.",
+    "url": "https://www.bis.org/publications/scenarios-future-banking-implications-profitability-liquidity-and-solvency",
+    "metadataUrl": "https://www.bis.org/publications/scenarios-future-banking-implications-profitability-liquidity-and-solvency",
+    "access": "Open access; official BIS publication."
+  },
+  {
+    "id": "bank-liquidity-regulation-private-credit",
+    "title": "Bank Liquidity Regulation and the Growth of Private Credit",
+    "authors": [
+      "Sebastian Doerr",
+      "Gaston Gelos",
+      "Vesa Pursiainen"
+    ],
+    "year": 2026,
+    "date": "2026-10-20",
+    "type": "BIS Working Paper",
+    "venue": "BIS Working Papers, No. 1388",
+    "publisher": "Bank for International Settlements",
+    "identifier": "BIS Working Paper 1388",
+    "subject": "bank-liquidity",
+    "summary": "Examines whether the Liquidity Coverage Ratio shifted credit supply toward private-credit funds and finds a larger increase in private credit in US counties more exposed to LCR-constrained banks.",
+    "url": "https://www.bis.org/publications/bank-liquidity-regulation-and-growth-private-credit",
+    "metadataUrl": "https://www.bis.org/publications/bank-liquidity-regulation-and-growth-private-credit",
+    "access": "Open access; official BIS publication."
+  },
+  {
+    "id": "competing-rails-crossborder-payments",
+    "title": "Competing Rails for Cross-Border Payments: Banks, FinTechs, and Stablecoins",
+    "authors": [
+      "Wenxin Du",
+      "Catherine Huang",
+      "David Scharfstein"
+    ],
+    "year": 2026,
+    "date": "2026-10-19",
+    "type": "BIS Working Paper",
+    "venue": "BIS Working Papers, No. 1385",
+    "publisher": "Bank for International Settlements",
+    "identifier": "BIS Working Paper 1385",
+    "subject": "payments-cbdc",
+    "summary": "Compares the all-in costs of correspondent-bank wires, fintech money-transfer operators and stablecoin transfers, separating foreign-exchange markups from explicit fees.",
+    "url": "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins",
+    "metadataUrl": "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins",
+    "access": "Open access; official BIS publication."
+  },
+  {
+    "id": "cbdc-bank-intermediation",
+    "title": "Central Bank Digital Currency and Bank Intermediation: Medium of Exchange vs. Savings Vehicle",
+    "authors": [
+      "Remo Nyffenegger"
+    ],
+    "year": 2024,
+    "date": "2024-11-01",
+    "type": "Journal article",
+    "venue": "European Economic Review",
+    "publisher": "Elsevier",
+    "volume": "170",
+    "articleNumber": "104890",
+    "doi": "10.1016/j.euroecorev.2024.104890",
+    "subject": "payments-cbdc",
+    "summary": "Models how retail CBDC affects bank intermediation and distinguishes its effects when used as a payment medium from those when it competes with savings deposits.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0014292124002198",
+    "metadataUrl": "https://api.crossref.org/works/10.1016/j.euroecorev.2024.104890",
+    "access": "Publisher page; access may require subscription."
+  },
+  {
+    "id": "risk-taking-banks-skin-in-game",
+    "title": "Risk-Taking in Banks: Does Skin-in-the-Game Really Matter?",
+    "authors": [
+      "Fernando Moreira"
+    ],
+    "year": 2024,
+    "date": "2024-03-09",
+    "type": "Journal article",
+    "venue": "Journal of Banking Regulation",
+    "publisher": "Springer Nature",
+    "volume": "25",
+    "pages": "404–424",
+    "doi": "10.1057/s41261-024-00235-0",
+    "subject": "bank-capital-risk",
+    "summary": "Examines whether higher bank capital strengthens owners’ incentives to limit risk-taking, challenging the assumption that more capital automatically creates stronger risk discipline.",
+    "url": "https://link.springer.com/article/10.1057/s41261-024-00235-0",
+    "metadataUrl": "https://api.crossref.org/works/10.1057/s41261-024-00235-0",
+    "access": "Open access; publisher page."
+  },
+  {
+    "id": "bank-capital-lending-regulation-meta-analysis",
+    "title": "Bank Capital, Lending, and Regulation: A Meta-Analysis",
+    "authors": [
+      "Simona Malovaná"
+    ],
+    "year": 2023,
+    "date": "2023-04-29",
+    "type": "Meta-analysis",
+    "venue": "Journal of Economic Surveys",
+    "publisher": "Wiley",
+    "doi": "10.1111/joes.12560",
+    "subject": "bank-capital-risk",
+    "summary": "Synthesizes more than 1,600 estimates on the relationship between bank capital and lending, distinguishing the effects of capital ratios from changes in regulatory requirements.",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/joes.12560",
+    "metadataUrl": "https://api.crossref.org/works/10.1111/joes.12560",
+    "access": "Publisher page; access may require subscription."
+  },
+  {
+    "id": "verifiable-official-statistics-blockchain",
+    "title": "Verifiable Official Statistics: A Blockchain-Based Approach",
+    "authors": [
+      "Mario Rusev",
+      "Rafael Schmidt",
+      "Edward Lambe",
+      "Christian Schmieder",
+      "Glenn Philip Tice"
+    ],
+    "year": 2026,
+    "date": "2026-09-02",
+    "type": "BIS Working Paper",
+    "venue": "BIS Working Papers, No. 1374",
+    "publisher": "Bank for International Settlements",
+    "identifier": "BIS Working Paper 1374",
+    "subject": "data-integrity",
+    "summary": "Presents a proof of concept for cryptographically binding SDMX datasets to their issuing source using blockchain anchoring and verifiable publisher credentials.",
+    "url": "https://www.bis.org/publications/working-paper-1374-verifiable-official-statistics-blockchain-based-approach",
+    "metadataUrl": "https://www.bis.org/publications/working-paper-1374-verifiable-official-statistics-blockchain-based-approach",
+    "access": "Open access; official BIS publication."
+  },
+  {
+    "id": "interest-rates-credit-loss-rates",
+    "title": "How Do Interest Rate Levels Affect Credit Loss Rates? A Rule of Thumb Approach",
+    "authors": [
+      "Maximilian Fandl",
+      "Boris Fišera",
+      "Adam Geršl",
+      "Christian Schmieder"
+    ],
+    "year": 2026,
+    "date": "2026-05-12",
+    "type": "BIS Working Paper",
+    "venue": "BIS Working Papers, No. 1346",
+    "publisher": "Bank for International Settlements",
+    "identifier": "BIS Working Paper 1346",
+    "subject": "bank-capital-risk",
+    "summary": "Uses data across 113 economies and 3,350 banks to estimate how policy-rate changes pass through to realized loan losses, with state-dependent effects relevant to stress testing.",
+    "url": "https://www.bis.org/publications/working-paper-1346-how-do-interest-rate-levels-affect-credit-loss-rates-rule-thumb-approach",
+    "metadataUrl": "https://www.bis.org/publications/working-paper-1346-how-do-interest-rate-levels-affect-credit-loss-rates-rule-thumb-approach",
+    "access": "Open access; official BIS publication."
   }
 ]
