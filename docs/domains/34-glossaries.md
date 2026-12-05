@@ -1,3 +1,9 @@
+<!-- GOOGLE_TRANSLATE:START -->
+> **Read this page in:** [English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md) · [فارسی](https://translate.google.com/translate?sl=auto&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md) · [العربية](https://translate.google.com/translate?sl=auto&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md) · [简体中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md) · [Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md) · [हिन्दी](https://translate.google.com/translate?sl=auto&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md) · [Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F34-glossaries.md)
+> 
+> *Machine translation by Google Translate. The English source remains authoritative.*
+<!-- GOOGLE_TRANSLATE:END -->
+
 [← Previous: Banking in Different Regions](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Next: Open-Source Communities →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/35-open-source.md)
 
 ## 34. Glossaries and Reference Libraries
