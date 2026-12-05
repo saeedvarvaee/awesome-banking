@@ -220,7 +220,7 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 
 ### Longer-term product development
 
-- [x] Build a dedicated research and publication index with DOI, publisher, authorship, publication date, document type, subject taxonomy and publisher-record links. The first curated snapshot contains 12 records, including 10 DOI-linked publications and two official BIS working papers.
+- [x] Build a dedicated research and publication index with DOI, publisher, authorship, publication date, document type, subject taxonomy and publisher-record links. The first curated snapshot contains 20 records, including 13 DOI-linked publications and seven official BIS working papers.
 - [x] Build a seven-language software comparison catalogue with repository SPDX metadata, last-push signals, GitHub release records, architecture roles, deployment models and explicit component boundaries. The first verified snapshot contains 12 projects.
 - [ ] Add interactive country and institution comparison views using documented public datasets.
 - [ ] Add API and standards implementation guides with versioned references.
