@@ -26,6 +26,8 @@ requireText('src/pages/[locale]/comparisons/index.astro', [
   'FX.OWN.TOTL.ZS',
   'CERT,NAME,REPDTE,ASSET,LIAB,DEP,EQTOT',
   'ACTIVE',
+  'bankFinancialNoData',
+  'bankPartialData',
   'textContent',
   'aria-live',
   'data-registers'
