@@ -1,3 +1,9 @@
+<!-- GOOGLE_TRANSLATE:START -->
+> **Read this page in:** [English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md) · [فارسی](https://translate.google.com/translate?sl=auto&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md) · [العربية](https://translate.google.com/translate?sl=auto&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md) · [简体中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md) · [Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md) · [हिन्दी](https://translate.google.com/translate?sl=auto&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md) · [Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F09-treasury-alm.md)
+> 
+> *Machine translation by Google Translate. The English source remains authoritative.*
+<!-- GOOGLE_TRANSLATE:END -->
+
 [← Previous: Banking Risk Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md) · [Next: Financial Markets and Capital Markets →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/10-financial-markets.md)
 
 ## 09. Treasury, ALM and Liquidity Management
