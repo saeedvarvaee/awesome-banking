@@ -41,7 +41,7 @@ GDP in current US dollars is not PPP-adjusted and is not a measure of household 
 - Institution discovery: `GET https://api.fdic.gov/banks/institutions`.
 - Financial data: `GET https://api.fdic.gov/banks/financials`.
 
-The user searches by institution name. Results are identified by FDIC certificate number (`CERT`). For each selected institution, the tool retrieves the latest available financial record and requests only:
+The user searches by institution name. Results are identified by FDIC certificate number (`CERT`). The institution's `ACTIVE` flag is shown in search results and comparison headings so historical/inactive institutions are not silently presented as current operating banks. For each selected institution, the tool retrieves the latest available financial record and requests only:
 
 - `CERT`
 - `NAME`
