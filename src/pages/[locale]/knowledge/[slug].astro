@@ -469,7 +469,7 @@ const accessLabels = {
           <article class="resource-card" data-resource-card data-kind={resourceKind(resource)} data-title={resource.title.toLowerCase()} data-publisher={resource.publisher.toLowerCase()} data-search={(resource.title + ' ' + resource.publisher + ' ' + resource.description).toLowerCase()}>
             <div class="resource-card-heading">
               {resource.imageUrl ? <img class="resource-card-image" src={resource.imageUrl} alt="" loading="lazy" /> : null}
-              <div><div class="resource-card-top"><span>{typeLabels[resource.type]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
+              <div><div class="resource-card-top"><span>{resourceUi[resourceKind(resource)]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
               <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3></div>
             </div>
             <p>{localizedResourceDescription(resource, locale)}</p>{!hasLocalizedResourceDescription(resource, locale) && locale !== 'en' ? <small class="summary-language">English source summary</small> : null}
