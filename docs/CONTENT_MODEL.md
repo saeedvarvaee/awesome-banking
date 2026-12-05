@@ -181,6 +181,7 @@ src/
 - `src/data/locales.ts` defines supported locale metadata and route-related configuration.
 - `src/data/category-locales.ts` contains localized category titles and descriptions.
 - `src/data/resource-locales.ts` contains localized resource summaries.
+- `src/data/datasets.json` contains the versioned official dataset registry, including publisher identity, coverage, observation frequency, units, dataset and series identifiers, update cadence, API access, methodology, limitations and reviewed translations. `scripts/check-datasets.mjs` validates required metadata, URLs, locale fields and taxonomy references.
 - `src/data/category-guides.ts` contains the practical category guides. These guides are currently authored in English.
 - `docs/domains/01-35` contains the complete numbered domain reference documents. The website renders these source documents on their corresponding category routes: domains 01–27, 29–31 and 33 use an expandable Markdown reference; Careers (32), Glossaries (34) and Open Source (35) use dedicated structured renderers.
 - The Books route (28) uses `src/content/bookshelf.md` and `src/content/bookshelf-resources.md` for its catalogue and supplementary resources, and links to the Domain 28 reference document.
