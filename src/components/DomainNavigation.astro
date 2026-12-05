@@ -1,0 +1,65 @@
+---
+import { categories } from '../data/knowledge';
+import { localizedCategoryTitle } from '../data/category-locales';
+interface Props { locale: string; categoryId: string; }
+const { locale, categoryId } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const currentIndex = categories.findIndex((category) => category.id === categoryId);
+const currentCategory = categories[currentIndex];
+const previousCategory = currentIndex > 0 ? categories[currentIndex - 1] : undefined;
+const nextCategory = currentIndex >= 0 && currentIndex < categories.length - 1 ? categories[currentIndex + 1] : undefined;
+const copy: Record<string, { previous: string; next: string; jump: string; position: string; index: string }> = {
+ en:{previous:'Previous domain',next:'Next domain',jump:'Jump to a domain',position:'DOMAIN',index:'All 35 domains'},
+ fa:{previous:'حوزه قبلی',next:'حوزه بعدی',jump:'رفتن به یک حوزه',position:'حوزه',index:'فهرست هر ۳۵ حوزه'},
+ ar:{previous:'المجال السابق',next:'المجال التالي',jump:'انتقل إلى مجال',position:'المجال',index:'جميع المجالات الـ٣٥'},
+ 'zh-cn':{previous:'上一个领域',next:'下一个领域',jump:'跳转到领域',position:'领域',index:'全部 35 个领域'},
+ es:{previous:'Área anterior',next:'Área siguiente',jump:'Ir a un área',position:'ÁREA',index:'Los 35 dominios'},
+ hi:{previous:'पिछला क्षेत्र',next:'अगला क्षेत्र',jump:'किसी क्षेत्र पर जाएँ',position:'क्षेत्र',index:'सभी 35 क्षेत्र'},
+ fr:{previous:'Domaine précédent',next:'Domaine suivant',jump:'Accéder à un domaine',position:'DOMAINE',index:'Les 35 domaines'}
+};
+const labels=copy[locale]??copy.en;
+const domainUrl=(id:string)=>base+locale+'/knowledge/'+id+'/';
+const number=String(currentIndex+1).padStart(2,'0');
+---
+{currentCategory ? <>
+<nav class="domain-navigation" data-domain-navigation data-domain-index={currentIndex+1} data-domain-total={categories.length} aria-label={labels.index}>
+  <div class="domain-navigation-top">
+    <span class="domain-navigation-position">{labels.position} <strong>{number} / {String(categories.length).padStart(2,'0')}</strong></span>
+    <span class="domain-navigation-current">{localizedCategoryTitle(currentCategory,locale)}</span>
+    <a class="domain-navigation-index" href={base+locale+'/knowledge/'}>{labels.index} <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="domain-navigation-controls">
+    {previousCategory ? <a class="domain-navigation-step" data-domain-prev href={domainUrl(previousCategory.id)} aria-label={labels.previous}><span aria-hidden="true">←</span><span class="domain-navigation-step-label">{labels.previous}</span></a> : <span class="domain-navigation-step is-disabled" aria-disabled="true"><span aria-hidden="true">←</span><span class="domain-navigation-step-label">{labels.previous}</span></span>}
+    <label class="domain-navigation-select-wrap"><span class="sr-only">{labels.jump}</span><select data-domain-jump aria-label={labels.jump}>
+      <option value="" disabled>{labels.jump}</option>
+      {categories.map((category,index)=><option value={domainUrl(category.id)} selected={category.id===categoryId}>{String(index+1).padStart(2,'0')} · {localizedCategoryTitle(category,locale)}</option>)}
+    </select></label>
+    {nextCategory ? <a class="domain-navigation-step" data-domain-next href={domainUrl(nextCategory.id)} aria-label={labels.next}><span class="domain-navigation-step-label">{labels.next}</span><span aria-hidden="true">→</span></a> : <span class="domain-navigation-step is-disabled" aria-disabled="true"><span class="domain-navigation-step-label">{labels.next}</span><span aria-hidden="true">→</span></span>}
+  </div>
+  <div class="domain-navigation-progress" role="progressbar" aria-label={labels.index} aria-valuemin="1" aria-valuemax={categories.length} aria-valuenow={currentIndex+1}><span style={'width:'+((currentIndex+1)/categories.length*100)+'%'}></span></div>
+</nav>
+<div class="domain-navigation-spacer" aria-hidden="true"></div>
+</> : null}
+<script>
+document.querySelectorAll<HTMLSelectElement>('[data-domain-jump]').forEach((select)=>{
+ if(select.dataset.navigationReady==='true') return;
+ select.dataset.navigationReady='true';
+ select.addEventListener('change',()=>{if(select.value) window.location.assign(select.value);});
+});
+</script>
+<style>
+.domain-navigation{position:fixed;z-index:80;inset-inline-start:50%;bottom:max(1rem,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(960px,calc(100vw - 2rem));padding:.8rem 1rem .7rem;border:1px solid rgba(190,205,224,.72);border-radius:18px;background:rgba(250,252,255,.95);color:#14243a;box-shadow:0 16px 48px rgba(8,20,38,.2),inset 0 1px rgba(255,255,255,.95);backdrop-filter:blur(18px) saturate(145%);-webkit-backdrop-filter:blur(18px) saturate(145%);font-family:var(--font-sans,inherit)}
+.domain-navigation-top{display:flex;align-items:center;gap:1rem;min-width:0;margin-bottom:.65rem;font-size:.76rem}
+.domain-navigation-position{flex:0 0 auto;color:#64748b;font:700 .68rem var(--font-mono,monospace);letter-spacing:.04em}.domain-navigation-position strong{color:#a17a36}
+.domain-navigation-current{flex:1 1 auto;min-width:0;overflow:hidden;color:#263b58;font-weight:700;text-overflow:ellipsis;white-space:nowrap}
+.domain-navigation-index{flex:0 0 auto;color:#8b692f;font-weight:700;text-decoration:none}.domain-navigation-index:hover{color:#4b3718;text-decoration:underline}
+.domain-navigation-controls{display:grid;grid-template-columns:minmax(135px,1fr) minmax(220px,1.5fr) minmax(135px,1fr);align-items:stretch;gap:.65rem}
+.domain-navigation-step,.domain-navigation-select-wrap select{display:flex;min-width:0;min-height:43px;align-items:center;justify-content:center;gap:.55rem;padding:.55rem .8rem;border:1px solid #d8e1ed;border-radius:11px;background:linear-gradient(145deg,#fff,#f1f5fa);color:#29415f;font-size:.8rem;font-weight:700;text-decoration:none;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+.domain-navigation-step:hover{border-color:#c7a45e;background:#fffaf0;transform:translateY(-1px)}.domain-navigation-step span[aria-hidden]{color:#a17a36;font-size:1.05rem}
+.domain-navigation-step.is-disabled{opacity:.38;cursor:not-allowed}.domain-navigation-select-wrap{min-width:0}.domain-navigation-select-wrap select{width:100%;cursor:pointer;outline-offset:3px}
+.domain-navigation-progress{height:3px;overflow:hidden;margin-top:.65rem;border-radius:99px;background:#e4eaf2}.domain-navigation-progress span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#b28a43,#e4c47f);transition:width .25s ease}
+.domain-navigation a:focus-visible,.domain-navigation select:focus-visible{outline:3px solid #4b91df;outline-offset:3px}.domain-navigation-spacer{height:112px}
+@media(max-width:640px){.domain-navigation{inset-inline:0;bottom:0;transform:none;width:auto;padding:.6rem .65rem max(.65rem,env(safe-area-inset-bottom));border-inline:0;border-bottom:0;border-radius:16px 16px 0 0}.domain-navigation-top{gap:.5rem;margin-bottom:.5rem;font-size:.7rem}.domain-navigation-position{font-size:.62rem}.domain-navigation-index{font-size:.68rem}.domain-navigation-controls{grid-template-columns:42px minmax(0,1fr) 42px;gap:.4rem}.domain-navigation-step{min-height:42px;padding:.45rem}.domain-navigation-step-label{display:none}.domain-navigation-select-wrap select{min-height:42px;padding:.45rem 1.8rem .45rem .6rem;font-size:.76rem}.domain-navigation-spacer{height:124px}}
+@media(max-width:360px){.domain-navigation-current{max-width:42%}.domain-navigation-index{max-width:34%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+@media(prefers-reduced-motion:reduce){.domain-navigation-step,.domain-navigation-progress span{transition:none}.domain-navigation-step:hover{transform:none}}
+</style>
