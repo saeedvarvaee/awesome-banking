@@ -870,7 +870,15 @@ The evidence URL may be the same as the resource URL when the official landing p
 
 Provenance is being populated incrementally. Missing provenance means that the editorial basis has not yet been recorded in the structured field; it does not automatically mean that the resource is unofficial or unreliable. Contributors MUST leave unknown values absent rather than guessing.
 
-The initial implementation validates the controlled values and HTTPS evidence URL and displays the provenance classification and evidence link in the resource library. The first rollout covers 13 selected institutional, regulatory, standards and data records. Broader coverage and a dated editorial review history remain future work.
+The current implementation validates controlled source-origin classifications, evidence bases, HTTPS evidence URLs and optional claim scopes. The resource library displays the classification and first-party evidence, filters by provenance state and source-origin class, and exposes the dated provenance metadata log. The registry also distinguishes a recorded source-origin classification from a record explicitly awaiting a primary source. Coverage remains incremental and the checker reports counts for documented provenance, missing provenance, records with review history, review events and primary-source follow-up. A metadata event is not a substantive review of the resource's content, legal status, current availability or licence.
+
+### 12.2.1 Review-event contract
+
+A provenance review event is an append-only editorial log entry. It records the date, action, scope, outcome and a concise note. Supported scopes distinguish source-origin classification, a missing primary-source gap, general resource metadata, destination-link checks, editorial-content review, jurisdiction, licence and translation. Supported outcomes distinguish recorded metadata, pending work, confirmation, correction, non-assessment and recheck.
+
+Use `metadata-added` only when source-origin metadata is entered. Use `metadata-rechecked` only when that metadata is checked again. Use `needs-primary-source` when the available evidence is secondary, incomplete or not sufficiently direct. Use `record-reviewed`, `link-checked`, `metadata-corrected` and `review-deferred` only for the scope stated in the event note.
+
+A provenance event MUST NOT be used as a substitute for `lastEditorialReview`. A successful HTTP response MUST NOT be treated as confirmation that an institution remains licensed. A first-party homepage MUST NOT be treated as evidence of a particular product approval, licence class, legal claim or current regulatory status unless the cited page actually supports that claim. Review events should be appended rather than silently overwritten so that the change history remains inspectable.
 
 ### 12.3 Canonical URL
 
