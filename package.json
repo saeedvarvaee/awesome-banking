@@ -15,6 +15,7 @@
     "test:site": "node scripts/check-site.mjs",
     "check:readmes": "node scripts/check-readme-parity.mjs",
     "test:data": "node scripts/check-data.mjs",
+    "test:institutions": "node scripts/check-institution-directories.mjs",
     "check:resource-links": "node scripts/check-resource-links.mjs",
     "sync:projects": "node scripts/sync-open-source-projects.mjs",
     "check:projects": "node scripts/sync-open-source-projects.mjs --check",
