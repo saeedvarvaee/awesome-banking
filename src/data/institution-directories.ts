@@ -536,4 +536,65 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     apiAccess: 'web-register'
   }
 
+  ,{
+    id: 'fsa-japan-licensed-financial-institutions',
+    region: 'asia-pacific',
+    jurisdictions: ['Japan'],
+    authority: 'Financial Services Agency of Japan',
+    title: 'List of Licensed (Registered) Financial Institutions',
+    url: 'https://www.fsa.go.jp/en/regulated/licensed/index.html',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['City banks', 'Regional banks', 'Trust banks', 'Credit associations', 'Credit cooperatives', 'Money lenders', 'Payment and e-money providers', 'Other licensed financial firms'],
+    coverage: 'Official index of institution-class lists with downloadable PDF and Excel files for banks and a broad range of other licensed or registered financial businesses.',
+    limitations: 'The index links separate files with different as-of dates and language availability. Check the date on the relevant file and use the Japanese-language source where the English page is incomplete.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'irregular',
+    apiAccess: 'download'
+  },
+  {
+    id: 'fi-sweden-company-register',
+    region: 'europe',
+    jurisdictions: ['Sweden'],
+    authority: 'Finansinspektionen',
+    title: 'Company Register',
+    url: 'https://www.fi.se/en/vara-register/company-register/index',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Authorised financial firms', 'Registered financial institutions', 'Deposit companies', 'Payment institutions and e-money-related entities'],
+    coverage: 'Searchable company register for firms and individuals authorised to offer financial services and financial institutions registered with Finansinspektionen.',
+    limitations: 'The authority says the register may be delayed by up to two days. Some individual and agent information is not displayed publicly; use formal entity names rather than trading brands.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'daily',
+    apiAccess: 'web-register'
+  },
+  {
+    id: 'boe-pra-regulated-firms',
+    region: 'europe',
+    jurisdictions: ['United Kingdom'],
+    authority: 'Bank of England — Prudential Regulation Authority',
+    title: 'PRA-regulated firms',
+    url: 'https://www.bankofengland.co.uk/prudential-regulation/authorisations/which-firms-does-the-pra-regulate',
+    registerType: 'supervised-entity-list',
+    institutionTypes: ['Banks', 'Building societies', 'Credit unions', 'Insurers', 'Designated investment firms'],
+    coverage: 'Downloadable CSV lists of firms prudentially regulated by the PRA, including bank legal names and LEIs where published. Bank, building-society, credit-union and insurer lists are updated monthly.',
+    limitations: 'The Bank of England describes the lists as a guide. They do not replace the FCA Financial Services Register or legal confirmation of the permissions held by an entity.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'monthly',
+    apiAccess: 'download'
+  },
+  {
+    id: 'dnb-public-register',
+    region: 'europe',
+    jurisdictions: ['Netherlands'],
+    authority: 'De Nederlandsche Bank',
+    title: 'Public Register of Authorised Financial Institutions',
+    url: 'https://www.dnb.nl/en/public-register/',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Banks', 'Insurers', 'Payment institutions', 'Electronic-money institutions', 'Trust offices', 'Pension funds', 'Exchange offices'],
+    coverage: 'Searchable official register of institutions authorised to provide financial services in the Netherlands. DNB states that its API provides a direct link to current public-register data.',
+    limitations: 'The public register includes institutions with different legal statuses, including authorised, registered or exempted entities. Verify the precise status, permission and legal entity; do not infer a licence from a name match alone.',
+    lastChecked: '2026-12-05',
+    updateCadence: 'not-stated',
+    apiAccess: 'public-api'
+  }
+
 ];
