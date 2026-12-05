@@ -222,8 +222,8 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 
 - [x] Build a dedicated research and publication index with DOI, publisher, authorship, publication date, document type, subject taxonomy and publisher-record links. The first curated snapshot contains 20 records, including 13 DOI-linked publications and seven official BIS working papers.
 - [x] Build a seven-language software comparison catalogue with repository SPDX metadata, last-push signals, GitHub release records, architecture roles, deployment models and explicit component boundaries. The first verified snapshot contains 12 projects.
-- [ ] Add interactive country and institution comparison views using documented public datasets.
-- [ ] Add API and standards implementation guides with versioned references.
+- [x] Add interactive country and institution comparison views using documented public datasets.
+- [x] Add API and standards implementation guides with versioned references.
 - [x] Establish a recurring editorial review cycle and contributor review process. **Delivered:** monthly scheduled review issues, weekly triage, quarterly coverage reviews, contributor intake and PR review standards, evidence requirements, reviewer responsibilities and conflict-of-interest controls. See [editorial governance](docs/EDITORIAL_GOVERNANCE.md) and the [seven-language governance page](https://saeedvarvaee.github.io/awesome-banking/en/governance/).
 - [x] Publish transparent release notes and dataset update logs. **Delivered:** a Keep a Changelog release history, structured localized release notes, and a dated dataset update log that distinguishes catalogue metadata changes from provider observation revisions. See [CHANGELOG.md](CHANGELOG.md), [dataset update log](docs/DATASET_UPDATE_LOG.md) and the [public updates page](https://saeedvarvaee.github.io/awesome-banking/en/updates/).
 
