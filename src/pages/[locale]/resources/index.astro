@@ -7,6 +7,8 @@ import { localizedCategoryTitle } from '../../../data/category-locales';
 import { localizedResourceDescription, hasLocalizedResourceDescription } from '../../../data/resource-locales';
 export function getStaticPaths() { return locales.map((locale) => ({ params: { locale: locale.code } })); }
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const pageTranslationUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&u=${encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/' + locale + '/resources/')}`;
+const pageTranslationLabel = ({ en: 'Translate full page', fa: 'ترجمه خودکار کامل صفحه', ar: 'ترجمة الصفحة بالكامل', 'zh-cn': '自动翻译整个页面', es: 'Traducir toda la página', hi: 'पूरे पृष्ठ का अनुवाद करें', fr: 'Traduire toute la page' } as Record<string, string>)[locale] ?? 'Translate full page';
 const rtl = locale === 'fa' || locale === 'ar';
 const typeParam = Astro.url.searchParams.get('type') ?? '';
 const publisherParam = Astro.url.searchParams.get('publisher') ?? '';
@@ -91,7 +93,7 @@ const copy = {
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
   <main id="main-content" class="library-page">
-    <section class="library-hero"><p class="eyebrow">RESOURCE DIRECTORY / VERSION 1</p><h1>{copy.title}</h1><p>{copy.intro}</p><div class="library-total"><strong>{resources.length}</strong><span>{locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated records'}</span></div></section>
+    <section class="library-hero"><p class="eyebrow">RESOURCE DIRECTORY / VERSION 1</p><h1>{copy.title}</h1><p>{copy.intro}</p><div class="library-total"><strong>{resources.length}</strong><span>{locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated records'}</span></div>{locale !== 'en' ? <a class="library-translate" href={pageTranslationUrl} target="_blank" rel="noopener noreferrer">{pageTranslationLabel} ↗</a> : null}</section>
     <section class="library-content">
       <div class="library-controls">
         <label><span class="sr-only">{copy.search}</span><input id="resource-search" type="search" placeholder={copy.search} autocomplete="off" /></label>
