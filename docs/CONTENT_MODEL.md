@@ -1767,3 +1767,12 @@ The `BankingResource` interface now supports optional `lastVerified`, `jurisdict
 These fields are deliberately optional. Contributors must not populate them from assumptions or from a resource's mere public availability. In particular, a publicly reachable page is not evidence of an open-source license, and an HTTP response is not evidence that a software project is actively maintained.
 
 See [EDITORIAL_METADATA_AND_PARITY.md](EDITORIAL_METADATA_AND_PARITY.md) for field definitions, controlled values, review workflow and current localization boundaries.
+
+
+## 34. Research publication and software comparison registries
+
+The research index is maintained in `src/data/research-publications.json`. Records use a stable local ID, canonical title, authors, publication date, document type, venue, publisher, DOI or institutional identifier, subject classification, publisher URL, metadata URL, access note and a concise editorial summary. DOI is optional because some institutional working papers are identified by an official series number instead. A missing DOI must never be fabricated.
+
+The software comparison snapshot is maintained in `src/data/software-comparison.json`. Records include the upstream repository, SPDX license identifier as returned by GitHub repository metadata, primary language, architecture role, deployment model, last-push timestamp, latest GitHub Release where returned, release date, repository URL, functional scope and architecture caveat. A null release field means that the GitHub Releases endpoint returned no release record at the review time; it does not mean the project has no tagged versions. The license field is not a legal conclusion about every file, dependency, model or hosted edition.
+
+Both catalogues are rendered from a single canonical data source across all seven interface locales. Proper publication titles, repository names, SPDX identifiers and release tags remain unchanged. Interface controls, taxonomy labels, caveats and editorial notes are localized. Automated validation checks record identity, DOI syntax and uniqueness, URLs, required metadata, SPDX values, timestamps, route coverage and locale coverage.
