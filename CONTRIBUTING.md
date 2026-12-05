@@ -167,3 +167,11 @@ Resources should be selected based on relevance, quality, credibility, and usefu
 For questions, suggestions, or collaboration opportunities, please open a GitHub Issue or submit a Pull Request.
 
 Thank you for helping build Awesome Banking.
+
+## Research and software catalogue records
+
+- Add research records only with publisher- or institution-verified title, author order, publication date, document type, publisher and DOI or stable institutional series identifier. Never invent a DOI or infer open-access status from a working link.
+- Add software comparison records only after checking the upstream repository metadata. Record the SPDX identifier returned by GitHub, the repository push timestamp, and the latest GitHub Release response separately. A missing Release response must remain null rather than being inferred from a tag.
+- Preserve the original language of publication titles, software names, author names, SPDX identifiers and release tags. Translate interface text and controlled taxonomy labels, not bibliographic identity fields.
+- Run `npm run check:catalogues`, `npm run check` and `npm run build` before submitting changes. Review all seven localized routes, including Persian and Arabic RTL layouts.
+- Read [Research Publication Index methodology](docs/RESEARCH_PUBLICATION_INDEX.md) and [Software Comparison Catalogue methodology](docs/SOFTWARE_COMPARISON_CATALOG.md).
