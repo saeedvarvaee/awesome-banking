@@ -535,6 +535,66 @@ country:
 - [ECB national banking supervisors](https://www.bankingsupervision.europa.eu/about/organisation/national-supervisors/html/index.en.html)
 - [European Commission — financial services legislation](https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/overview-financial-services-legislation_en)
 
+
+## Institution-level official registers by jurisdiction and region
+
+The country framework above identifies the competent public bodies. For institution-level due diligence, use the relevant regulator's live register rather than relying on a bank's marketing website, a general directory or a regional authority's member list. A register may distinguish legal entities, branches, agents, payment institutions, electronic-money issuers and inactive or withdrawn permissions.
+
+### Global and cross-border reference points
+
+- [BIS member central banks](https://www.bis.org/about/organisation/members) — central-bank membership and institutional links; not a complete register of every jurisdiction.
+- [Basel Committee membership](https://www.bis.org/bcbs/membership.htm) — supervisory authorities represented in the Basel Committee; membership is not universal.
+- [Financial Stability Board members](https://www.fsb.org/about/organisation-and-governance/) — public authorities and international bodies participating in the FSB.
+- [IADI members](https://www.iadi.org/en/about-iadi/members/) — deposit-insurance organisations and related public safety-net bodies.
+
+### Europe and European Economic Area
+
+- [EBA credit institution register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers-and-other-list-institutions/credit-institutions-register) — EU/EEA credit institutions, EEA branches and non-EEA branches. The EBA states that national competent authorities supply the data and that national registers remain the legally authoritative source.
+- [EBA payment and electronic-money register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register) — payment and e-money institutions, with data supplied by national competent authorities.
+- [EBA national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities) — supervisory authority directory.
+- [ECB national banking supervisors](https://www.bankingsupervision.europa.eu/about/organisation/national-supervisors/html/index.en.html) — national authorities participating in the Single Supervisory Mechanism.
+- [ESMA registers and databases](https://www.esma.europa.eu/publications-and-data/databases-and-registers) — securities-market registers; not a substitute for bank authorisation registers.
+
+### United States
+
+- [FDIC BankFind Suite](https://banks.data.fdic.gov/bankfind-suite/bankfind.html) — current and former FDIC-insured institutions, branches and historical information.
+- [OCC financial institution lists](https://occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/index-financial-institution-lists.html) — national banks, federal branches and agencies, trust banks and federal savings associations.
+- [FFIEC National Information Center](https://www.ffiec.gov/NPW/) — institution profiles and historical attributes across multiple U.S. financial institution types.
+- [NCUA Credit Union Locator](https://mapping.ncua.gov/) — federally insured credit unions and related institution information.
+
+### Asia-Pacific
+
+- [APRA register of authorised deposit-taking institutions](https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions) — Australian ADIs and authorised banking entities.
+- [Reserve Bank of India — lists of banks](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3657) — official banking lists; confirm the latest RBI publication.
+- [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid) — MAS-regulated financial institutions and their regulated activities.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — authorised institutions and local representative offices.
+- [Japan Financial Services Agency](https://www.fsa.go.jp/en/) — supervisory information and registers for regulated financial businesses.
+
+### Middle East and Africa
+
+- [Central Bank of the UAE](https://www.centralbank.ae/en/licensing/) — federal licensing and supervisory perimeter; DIFC and ADGM firms have separate regulators.
+- [Dubai Financial Services Authority public register](https://www.dfsa.ae/public-register) — firms and individuals authorised in the DIFC.
+- [ADGM FSRA public registers](https://www.adgm.com/public-registers) — firms and individuals authorised in Abu Dhabi Global Market.
+- [Saudi Central Bank](https://www.sama.gov.sa/en-US/Pages/default.aspx) — licensed bank and finance-company information.
+- [South African Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) — prudentially regulated banks and financial institutions; conduct regulation is separately assigned to the FSCA.
+- [Central Bank of Kenya](https://www.centralbank.go.ke/) — directory and supervision information for banks and payment service providers.
+
+### Americas and Caribbean
+
+- [FDIC BankFind](https://banks.data.fdic.gov/bankfind-suite/bankfind.html) and [FFIEC NIC](https://www.ffiec.gov/NPW/) — U.S. institution-level information.
+- [OSFI regulated financial institutions](https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions) — federally regulated Canadian institutions.
+- [Banco Central do Brasil — financial institutions](https://www.bcb.gov.br/en/financialstability/financialinstitutions) — institution information and regulatory perimeter.
+- [Mexico CNBV](https://www.gob.mx/cnbv) — banking and securities supervisory information; use the current official institution registers.
+
+### How to interpret an institution register
+
+- Verify the legal entity name, licence number, legal form, status and permitted activities. A group brand may represent several separately authorised entities.
+- Distinguish a bank from a branch, representative office, payment institution, e-money issuer, credit union, finance company and securities firm.
+- Record home and host supervisors for cross-border branches. A passporting notification is not a second domestic banking licence.
+- Confirm deposit-protection membership separately. A banking licence does not by itself prove that every product or legal entity is covered by deposit insurance.
+- Record the date checked and the exact register or downloadable dataset used. Search-engine snippets and third-party directories are discovery aids, not proof of authorisation.
+- Where an official register is unavailable, inaccessible or incomplete, mark the jurisdiction as requiring manual verification instead of inferring a licence from the institution's website.
+
 ---
 
 [← Previous: Banking Careers and Professional Development](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md) · [Next: Glossaries and Reference Libraries →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/34-glossaries.md)
