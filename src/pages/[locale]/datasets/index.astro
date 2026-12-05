@@ -11,6 +11,7 @@ export function getStaticPaths() {
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
 const datasets = datasetRegistry.datasets;
+type DatasetRecord = (typeof datasets)[number];
 const copy = {
   en: { title: 'Banking Dataset Catalogue', kicker: 'OFFICIAL DATA / SERIES METADATA', intro: 'A source-traceable catalogue of official banking, financial and macroeconomic datasets. Series identifiers, units, coverage, frequency, release cadence and API access are recorded separately.', home: 'Home', about: 'About', language: 'Language', search: 'Search datasets, series IDs or providers', provider: 'Provider', allProviders: 'All providers', frequency: 'Observation frequency', allFrequencies: 'All frequencies', coverage: 'Coverage', unit: 'Unit and scale', identifier: 'Dataset / series identifier', cadence: 'Release and update cadence', api: 'API access', authentication: 'Authentication', formats: 'Formats', methodology: 'Methodology and data structure', source: 'Official source', limitations: 'Scope and limitations', lastVerified: 'Metadata checked', verified: 'Source metadata checked', seriesKey: 'Exact series key', dimensionKey: 'Dimension-dependent key', noSeries: 'No single series key applies to this entire dataset. Use the provider structure and copy the key for the selected series.', noResults: 'No datasets match these filters.', total: 'datasets catalogued', note: 'Observation frequency is not the same as release cadence. Unknown values remain explicit. An identifier is only labelled exact when it is published by the provider.', openApi: 'Open API documentation', openSource: 'Open official data page', status: 'Editorial verification', filters: 'Filter catalogue', all: 'All' },
   fa: { title: 'فهرست مجموعه‌داده‌های بانکی', kicker: 'داده رسمی / فراداده سری‌های آماری', intro: 'فهرستی مستند و قابل ردیابی از داده‌های رسمی بانکداری، مالی و اقتصاد کلان. شناسه سری، واحد، پوشش، تناوب مشاهده، چرخه انتشار و دسترسی API جداگانه ثبت شده‌اند.', home: 'خانه', about: 'درباره پروژه', language: 'زبان', search: 'جست‌وجوی مجموعه‌داده، شناسه سری یا نهاد منتشرکننده', provider: 'نهاد منتشرکننده', allProviders: 'همه نهادها', frequency: 'تناوب مشاهده', allFrequencies: 'همه تناوب‌ها', coverage: 'دامنه پوشش', unit: 'واحد و مقیاس', identifier: 'شناسه مجموعه‌داده / سری', cadence: 'چرخه انتشار و به‌روزرسانی', api: 'دسترسی API', authentication: 'احراز هویت', formats: 'قالب‌ها', methodology: 'روش‌شناسی و ساختار داده', source: 'منبع رسمی', limitations: 'محدودیت‌ها و دامنه استفاده', lastVerified: 'تاریخ بررسی فراداده', verified: 'فراداده منبع بررسی شده', seriesKey: 'شناسه دقیق سری', dimensionKey: 'شناسه وابسته به ابعاد', noSeries: 'برای کل این مجموعه‌داده یک شناسه سری واحد وجود ندارد. ساختار رسمی را بررسی و کلید همان سری انتخاب‌شده را عیناً ثبت کنید.', noResults: 'مجموعه‌داده‌ای با این فیلترها پیدا نشد.', total: 'مجموعه‌داده ثبت شده', note: 'تناوب مشاهده با زمان انتشار یکسان نیست. مقدار نامشخص باید صریحاً نامشخص بماند. شناسه فقط زمانی دقیق محسوب می‌شود که ناشر آن را منتشر کرده باشد.', openApi: 'مشاهده مستندات API', openSource: 'مشاهده منبع رسمی', status: 'وضعیت بررسی تحریریه', filters: 'فیلتر فهرست', all: 'همه' },
@@ -50,13 +51,13 @@ const cadenceTranslations: Record<string, Record<string, string>> = {
   monthly: { fa: 'ماهانه؛ تاریخ انتشار بعدی در صفحه FRED نمایش داده می‌شود و داده ممکن است بازنگری شود', ar: 'شهرياً؛ يعرض FRED موعد الإصدار التالي وقد تُراجع البيانات', 'zh-cn': '每月更新；FRED 页面显示下次发布日期，数据可能修订', es: 'Mensual; FRED muestra la próxima fecha y los datos pueden revisarse', hi: 'मासिक; FRED पृष्ठ अगली रिलीज़ तिथि दिखाता है और डेटा संशोधित हो सकता है', fr: 'Mensuelle ; FRED indique la prochaine date et les données peuvent être révisées' },
   annual: { fa: 'مشاهدات سالانه؛ زمان انتشار و بازنگری بر اساس منبع و کشور متفاوت است', ar: 'مشاهدات سنوية؛ يختلف توقيت الإصدار والمراجعة حسب المصدر والبلد', 'zh-cn': '年度观测；发布时间和修订因来源及经济体而异', es: 'Observaciones anuales; publicación y revisiones varían según fuente y economía', hi: 'वार्षिक अवलोकन; प्रकाशन और संशोधन स्रोत तथा अर्थव्यवस्था के अनुसार बदलते हैं', fr: 'Observations annuelles ; diffusion et révisions variables selon la source et l’économie' }
 };
-const localizedCoverage = (record) => locale === 'en' ? record.coverage : coverageTranslations[record.id]?.[locale] ?? record.coverage;
-const localizedUnit = (record) => {
+const localizedCoverage = (record: DatasetRecord): string => locale === 'en' ? record.coverage : coverageTranslations[record.id]?.[locale] ?? record.coverage;
+const localizedUnit = (record: DatasetRecord): string => {
   if (locale === 'en') return record.unit;
   const key = record.id.startsWith('bis-') ? 'bisUsd' : record.id === 'fred-dgs10' || record.id === 'fred-fedfunds' ? 'percent' : record.id === 'ecb-exr-usd-eur-daily' || record.id === 'fred-dexuseu' ? 'usdEur' : record.id === 'world-bank-wdi-gdp-current-usd' ? 'currentUsd' : 'annualPercent';
   return unitTranslations[key]?.[locale] ?? record.unit;
 };
-const localizedCadence = (record) => {
+const localizedCadence = (record: DatasetRecord): string => {
   if (locale === 'en') return record.updateCadence;
   const key = record.id.startsWith('bis-') ? 'bis' : record.id === 'fred-fedfunds' ? 'monthly' : record.id.startsWith('fred-') ? 'daily' : 'annual';
   return cadenceTranslations[key]?.[locale] ?? record.updateCadence;
@@ -67,12 +68,12 @@ const apiLabels: Record<string, Record<string, string>> = {
   fred: { fa: 'API REST با کلید ثبت‌شده FRED', ar: 'واجهة REST تتطلب مفتاح FRED مسجلاً', 'zh-cn': 'REST API，需要注册的 FRED 密钥', es: 'API REST con clave FRED registrada', hi: 'REST API के लिए पंजीकृत FRED कुंजी आवश्यक', fr: 'API REST avec une clé FRED enregistrée' },
   worldbank: { fa: 'API عمومی شاخص‌های بانک جهانی، بدون کلید', ar: 'واجهة مؤشرات البنك الدولي العامة دون مفتاح', 'zh-cn': '世界银行公共指标 API，无需密钥', es: 'API pública de indicadores del Banco Mundial, sin clave', hi: 'विश्व बैंक सार्वजनिक संकेतक API, कुंजी आवश्यक नहीं', fr: 'API publique des indicateurs de la Banque mondiale, sans clé' }
 };
-const localFrequency = (value) => {
+const localFrequency = (value: string): string => {
   const key = value.toLowerCase().startsWith('daily') ? 'daily' : value.toLowerCase().startsWith('monthly') ? 'monthly' : value.toLowerCase().startsWith('quarterly') ? 'quarterly' : value.toLowerCase().startsWith('annual') ? 'annual' : '';
   return key && locale !== 'en' ? frequencyLabels[key]?.[locale] ?? value : value;
 };
-const localizedApi = (record) => locale === 'en' ? record.apiAccess : apiLabels[record.providerShort === 'BIS' ? 'bis' : record.providerShort === 'ECB' ? 'ecb' : record.providerShort === 'FRED' ? 'fred' : 'worldbank']?.[locale] ?? record.apiAccess;
-const frequencyKey = (value) => value.toLowerCase().startsWith('daily') ? 'daily' : value.toLowerCase().startsWith('monthly') ? 'monthly' : value.toLowerCase().startsWith('quarterly') ? 'quarterly' : value.toLowerCase().startsWith('annual') ? 'annual' : 'other';
+const localizedApi = (record: DatasetRecord): string => locale === 'en' ? record.apiAccess : apiLabels[record.providerShort === 'BIS' ? 'bis' : record.providerShort === 'ECB' ? 'ecb' : record.providerShort === 'FRED' ? 'fred' : 'worldbank']?.[locale] ?? record.apiAccess;
+const frequencyKey = (value: string): string => value.toLowerCase().startsWith('daily') ? 'daily' : value.toLowerCase().startsWith('monthly') ? 'monthly' : value.toLowerCase().startsWith('quarterly') ? 'quarterly' : value.toLowerCase().startsWith('annual') ? 'annual' : 'other';
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
   <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language} />
