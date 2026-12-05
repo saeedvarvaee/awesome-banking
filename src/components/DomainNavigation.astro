@@ -38,7 +38,6 @@ const number=String(currentIndex+1).padStart(2,'0');
   </div>
   <div class="domain-navigation-progress" role="progressbar" aria-label={labels.index} aria-valuemin="1" aria-valuemax={categories.length} aria-valuenow={currentIndex+1}><span style={'width:'+((currentIndex+1)/categories.length*100)+'%'}></span></div>
 </nav>
-<div class="domain-navigation-spacer" aria-hidden="true"></div>
 </> : null}
 <script>
 document.querySelectorAll<HTMLSelectElement>('[data-domain-jump]').forEach((select)=>{
@@ -58,8 +57,10 @@ document.querySelectorAll<HTMLSelectElement>('[data-domain-jump]').forEach((sele
 .domain-navigation-step:hover{border-color:#c7a45e;background:#fffaf0;transform:translateY(-1px)}.domain-navigation-step span[aria-hidden]{color:#a17a36;font-size:1.05rem}
 .domain-navigation-step.is-disabled{opacity:.38;cursor:not-allowed}.domain-navigation-select-wrap{min-width:0}.domain-navigation-select-wrap select{width:100%;cursor:pointer;outline-offset:3px}
 .domain-navigation-progress{height:3px;overflow:hidden;margin-top:.65rem;border-radius:99px;background:#e4eaf2}.domain-navigation-progress span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#b28a43,#e4c47f);transition:width .25s ease}
-.domain-navigation a:focus-visible,.domain-navigation select:focus-visible{outline:3px solid #4b91df;outline-offset:3px}.domain-navigation-spacer{height:112px}
-@media(max-width:640px){.domain-navigation{inset-inline:0;bottom:0;transform:none;width:auto;padding:.6rem .65rem max(.65rem,env(safe-area-inset-bottom));border-inline:0;border-bottom:0;border-radius:16px 16px 0 0}.domain-navigation-top{gap:.5rem;margin-bottom:.5rem;font-size:.7rem}.domain-navigation-position{font-size:.62rem}.domain-navigation-index{font-size:.68rem}.domain-navigation-controls{grid-template-columns:42px minmax(0,1fr) 42px;gap:.4rem}.domain-navigation-step{min-height:42px;padding:.45rem}.domain-navigation-step-label{display:none}.domain-navigation-select-wrap select{min-height:42px;padding:.45rem 1.8rem .45rem .6rem;font-size:.76rem}.domain-navigation-spacer{height:124px}}
+.domain-navigation a:focus-visible,.domain-navigation select:focus-visible{outline:3px solid #4b91df;outline-offset:3px} :global(body){padding-bottom:140px}
+@media(max-width:640px){.domain-navigation{inset-inline:0;bottom:0;transform:none;width:auto;padding:.6rem .65rem max(.65rem,env(safe-area-inset-bottom));border-inline:0;border-bottom:0;border-radius:16px 16px 0 0}.domain-navigation-top{gap:.5rem;margin-bottom:.5rem;font-size:.7rem}.domain-navigation-position{font-size:.62rem}.domain-navigation-index{font-size:.68rem}.domain-navigation-controls{grid-template-columns:42px minmax(0,1fr) 42px;gap:.4rem}.domain-navigation-step{min-height:42px;padding:.45rem}.domain-navigation-step-label{display:none}.domain-navigation-select-wrap select{min-height:42px;padding:.45rem 1.8rem .45rem .6rem;font-size:.76rem}}
+@media(max-width:640px){:global(body){padding-bottom:150px}}
+[dir=rtl] .domain-navigation-step span[aria-hidden]{transform:scaleX(-1)}
 @media(max-width:360px){.domain-navigation-current{max-width:42%}.domain-navigation-index{max-width:34%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){.domain-navigation-step,.domain-navigation-progress span{transition:none}.domain-navigation-step:hover{transform:none}}
 </style>
