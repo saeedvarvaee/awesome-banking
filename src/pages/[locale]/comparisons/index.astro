@@ -439,12 +439,12 @@ if (root) {
         format: 'json'
       });
       const payload = await apiJson('https://api.fdic.gov/banks/institutions?' + params.toString());
-      const records = Array.isArray(payload.data) ? payload.data.map((item) => item.data || item).filter((item) => item.CERT && item.NAME) : [];
+      const records = Array.isArray(payload.data) ? payload.data.map((item: any) => item.data || item).filter((item: any) => item.CERT && item.NAME) : [];
       if (!records.length) {
         setStatus('bank-status', labels.bankNoResults, 'empty');
         return;
       }
-      records.forEach((bank) => {
+      records.forEach((bank: Record<string, any>) => {
         const row = document.createElement('label');
         row.className = 'bank-result';
         const checkbox = document.createElement('input');
@@ -470,7 +470,7 @@ if (root) {
       setStatus('bank-status', records.length + ' · ' + labels.bankResults, 'success');
       renderBankSelection();
     } catch (error) {
-      setStatus('bank-status', labels.bankError + ' ' + (error?.message || ''), 'error');
+      setStatus('bank-status', labels.bankError + ' ' + (error instanceof Error ? error.message : String(error)), 'error');
     } finally {
       bankSearchButton.disabled = false;
     }
@@ -534,7 +534,7 @@ if (root) {
       const uniqueDates = new Set(dates);
       setStatus('bank-status', uniqueDates.size > 1 ? labels.bankNote : rows.length + ' · ' + (dates[0] || '—'), uniqueDates.size > 1 ? 'partial' : 'success');
     } catch (error) {
-      setStatus('bank-status', labels.bankError + ' ' + (error?.message || ''), 'error');
+      setStatus('bank-status', labels.bankError + ' ' + (error instanceof Error ? error.message : String(error)), 'error');
     } finally {
       renderBankSelection();
     }
