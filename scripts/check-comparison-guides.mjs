@@ -73,7 +73,7 @@ requireText('src/styles/comparison.css', [
 ]);
 requireText('docs/domains/26-financial-datasets.md', [
   'country and institution comparison workspace',
-  '../COUNTRY_INSTITUTION_COMPARISONS.md'
+  'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/COUNTRY_INSTITUTION_COMPARISONS.md'
 ]);
 requireText('docs/domains/27-developer-resources.md', [
   'API and standards guide',
