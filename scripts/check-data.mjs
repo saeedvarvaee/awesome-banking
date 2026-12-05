@@ -147,7 +147,7 @@ for (const resource of resources) {
       if (!sourceKinds.includes(provenance.sourceKind)) failures.push('Invalid provenance sourceKind for ' + resource.id);
       if (!evidenceBases.includes(provenance.basis)) failures.push('Invalid provenance basis for ' + resource.id);
       const claimScopes = ['publisher-identity', 'institutional-role', 'regulatory-authority', 'standard-setting-authority', 'official-data-publication', 'professional-association-identity', 'repository-ownership'];
-      if (provenance.claimScope !== undefined && !claimScopes.includes(provenance.claimScope)) failures.push('Invalid provenance claimScope for ' + resource.id);
+      if (!claimScopes.includes(provenance.claimScope)) failures.push('Missing or invalid provenance claimScope for ' + resource.id);
       if (typeof provenance.evidenceUrl !== 'string' || !/^https:\/\//.test(provenance.evidenceUrl)) failures.push('Provenance evidenceUrl must use HTTPS for ' + resource.id);
       else {
         try {
