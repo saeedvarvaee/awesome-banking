@@ -58,6 +58,28 @@ if (categoryIds.some((id) => !id) || new Set(categoryIds).size !== categoryIds.l
 }
 for (const locale of locales) for (const id of categoryIds) requiredPages.push(locale + '/knowledge/' + id + '/index.html');
 
+let checkedDomainNavigationPages = 0;
+for (const locale of locales) {
+  for (const [index, id] of categoryIds.entries()) {
+    const pagePath = path.join(distRoot, locale, 'knowledge', id, 'index.html');
+    if (!(await exists(pagePath))) continue;
+    const html = await readFile(pagePath, 'utf8');
+    const nav = html.match(/<nav\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
+    if (!nav) failures.push('Domain navigation is missing on ' + locale + '/knowledge/' + id + '/.');
+    else {
+      const current = Number(nav.match(/data-domain-index="(\d+)"/)?.[1] ?? 0);
+      const total = Number(nav.match(/data-domain-total="(\d+)"/)?.[1] ?? 0);
+      if (current !== index + 1 || total !== categoryIds.length) failures.push('Incorrect domain navigation position on ' + locale + '/knowledge/' + id + '/.');
+      const select = html.match(/<select\b[^>]*data-domain-jump[^>]*>([\s\S]*?)<\/select>/i)?.[1] ?? '';
+      if ((select.match(/<option\b/g) ?? []).length !== categoryIds.length + 1) failures.push('Domain selector on ' + locale + '/knowledge/' + id + '/ does not list all 35 domains.');
+      if (index > 0 && !html.includes('data-domain-prev href="' + basePath + '/' + locale + '/knowledge/' + categoryIds[index - 1] + '/"')) failures.push('Incorrect or missing previous-domain link on ' + locale + '/knowledge/' + id + '/.');
+      if (index < categoryIds.length - 1 && !html.includes('data-domain-next href="' + basePath + '/' + locale + '/knowledge/' + categoryIds[index + 1] + '/"')) failures.push('Incorrect or missing next-domain link on ' + locale + '/knowledge/' + id + '/.');
+      if (index === 0 && html.includes('data-domain-prev')) failures.push('First domain must not expose a previous-domain link.');
+      if (index === categoryIds.length - 1 && html.includes('data-domain-next')) failures.push('Last domain must not expose a next-domain link.');
+    }
+    checkedDomainNavigationPages += 1;
+  }
+}
 let checkedDomainSourcePages = 0;
 for (const locale of locales) {
   for (const [index, id] of categoryIds.entries()) {
@@ -197,4 +219,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
+console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
