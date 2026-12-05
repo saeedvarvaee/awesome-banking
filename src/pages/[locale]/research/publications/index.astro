@@ -17,6 +17,16 @@ const t = {
  fr:{title:'Index de recherche et de publications',intro:'Index traçable des travaux sur les banques, l’intermédiation financière, la liquidité, les politiques prudentielles et les technologies financières. Les métadonnées bibliographiques renvoient à l’éditeur ou à l’institution d’origine.',home:'Accueil',about:'À propos',language:'Langue',search:'Rechercher titre, auteur, DOI ou éditeur',subject:'Tous les domaines',all:'Tous les types de documents',year:'Année',authors:'Auteurs',publisher:'Éditeur',venue:'Revue / série',date:'Date de publication',type:'Type de document',doi:'Identifiant DOI',identifier:'Identifiant institutionnel',record:'Notice de l’éditeur',metadata:'Notice de métadonnées',summary:'Objet de la recherche',access:'Note d’accès',empty:'Aucune publication ne correspond aux filtres.',count:'Notices indexées',verified:'Métadonnées liées à l’éditeur',note:'Périmètre éditorial : cet index sélectionné facilite la découverte ; ce n’est ni une base de citations ni une garantie de qualité de l’évaluation par les pairs. Les titres et résumés restent dans la langue de publication. Vérifiez le DOI et les métadonnées avant toute citation formelle.',categories:{'bank-liquidity':'Liquidité bancaire et intermédiation','digital-banking':'Banque numérique et fintech'}}
 }[locale];
 const subjects = [...new Set(publications.map((item) => item.subject))];
+const typeLabels = {
+ en: { 'Journal article':'Journal article','Systematic literature review':'Systematic literature review','Research article':'Research article','BIS Working Paper':'BIS Working Paper' },
+ fa: { 'Journal article':'مقاله علمی','Systematic literature review':'مرور نظام‌مند ادبیات','Research article':'مقاله پژوهشی','BIS Working Paper':'مقاله کاری بانک تسویه‌های بین‌المللی' },
+ ar: { 'Journal article':'مقالة علمية','Systematic literature review':'مراجعة منهجية للأدبيات','Research article':'بحث علمي','BIS Working Paper':'ورقة عمل لبنك التسويات الدولية' },
+ 'zh-cn': { 'Journal article':'期刊论文','Systematic literature review':'系统性文献综述','Research article':'研究论文','BIS Working Paper':'国际清算银行工作论文' },
+ es: { 'Journal article':'Artículo de revista','Systematic literature review':'Revisión sistemática de literatura','Research article':'Artículo de investigación','BIS Working Paper':'Documento de trabajo del BPI' },
+ hi: { 'Journal article':'शोध पत्रिका लेख','Systematic literature review':'व्यवस्थित साहित्य समीक्षा','Research article':'शोध लेख','BIS Working Paper':'बीआईएस कार्यपत्र' },
+ fr: { 'Journal article':'Article de revue','Systematic literature review':'Revue systématique de la littérature','Research article':'Article de recherche','BIS Working Paper':'Document de travail de la BRI' }
+}[locale];
+
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
   <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language} />
@@ -25,14 +35,14 @@ const subjects = [...new Set(publications.map((item) => item.subject))];
     <section class="catalogue-controls" aria-label={t.title}>
       <label><span>{t.search}</span><input id="publication-search" type="search" placeholder={t.search} /></label>
       <label><span>{t.subject}</span><select id="publication-subject"><option value="">{t.subject}</option>{subjects.map((subject) => <option value={subject}>{t.categories[subject]}</option>)}</select></label>
-      <label><span>{t.all}</span><select id="publication-type"><option value="">{t.all}</option>{[...new Set(publications.map((item) => item.type))].map((type) => <option value={type}>{type}</option>)}</select></label>
+      <label><span>{t.all}</span><select id="publication-type"><option value="">{t.all}</option>{[...new Set(publications.map((item) => item.type))].map((type) => <option value={type}>{typeLabels[type]}</option>)}</select></label>
     </section>
     <section class="publication-grid" aria-live="polite">
       {publications.map((item) => <article class="publication-card" data-publication data-subject={item.subject} data-type={item.type} data-search={[item.title,item.authors.join(' '),item.doi ?? '',item.publisher,item.venue,item.summary,item.identifier ?? ''].join(' ')}>
         <div class="publication-top"><span>{t.categories[item.subject]}</span><span>{item.year}</span></div>
         <h2>{item.title}</h2><p class="publication-authors">{item.authors.join(' · ')}</p>
         <p class="publication-summary">{item.summary}</p>
-        <dl><div><dt>{t.publisher}</dt><dd>{item.publisher}</dd></div><div><dt>{t.venue}</dt><dd>{item.venue}</dd></div><div><dt>{t.date}</dt><dd>{item.date}</dd></div><div><dt>{t.type}</dt><dd>{item.type}</dd></div></dl>
+        <dl><div><dt>{t.publisher}</dt><dd>{item.publisher}</dd></div><div><dt>{t.venue}</dt><dd>{item.venue}</dd></div><div><dt>{t.date}</dt><dd>{item.date}</dd></div><div><dt>{t.type}</dt><dd>{typeLabels[item.type]}</dd></div></dl>
         {item.doi ? <p class="doi-line"><strong>{t.doi}</strong> <a href={'https://doi.org/' + item.doi} target="_blank" rel="noopener noreferrer">{item.doi}</a></p> : <p class="doi-line"><strong>{t.identifier}</strong> {item.identifier}</p>}
         <p class="access-note">{item.access}</p>
         <div class="catalogue-links"><a href={item.url} target="_blank" rel="noopener noreferrer">{t.record} ↗</a><a href={item.metadataUrl} target="_blank" rel="noopener noreferrer">{t.metadata} ↗</a></div>
