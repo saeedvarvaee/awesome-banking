@@ -438,7 +438,7 @@ if (root) {
     bankResults.replaceChildren();
     try {
       const params = new URLSearchParams({
-        search: 'NAME:"' + query.replace(/["\\]/g, ' ').replace(/\\s+/g, ' ').trim() + '"',
+        search: 'NAME:"' + query.replace(/["\\]/g, ' ').replace(/\s+/g, ' ').trim() + '"',
         fields: 'NAME,CERT,STALP,CITY,ACTIVE',
         limit: '20',
         format: 'json'
