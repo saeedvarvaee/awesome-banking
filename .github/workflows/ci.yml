@@ -64,6 +64,9 @@ jobs:
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
+      - name: Validate complete seven-language localization coverage
+        run: npm run check:topic-locales
+
       - name: Validate official institution register directory
         run: npm run test:institutions
 
