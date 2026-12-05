@@ -55,6 +55,11 @@ for (const locale of expectedLocales) {
     });
   }
 }
+for (const locale of expectedLocales) {
+  const titles = localeData.resourceTitles?.[locale];
+  if (!titles || Object.keys(titles).length !== resources.length) failures.push('Missing/incomplete resource title registry for ' + locale);
+  for (const resource of resources) if (typeof titles?.[resource.id] !== 'string' || !titles[resource.id].trim()) failures.push('Missing localized resource title: ' + resource.id + '/' + locale);
+}
 if (translatedTopicCount !== totalTopics * expectedLocales.length) failures.push('Expected ' + totalTopics * expectedLocales.length + ' topic translations; found ' + translatedTopicCount);
 const ast = ts.createSourceFile(resourceLocalePath.pathname, resourceLocaleSource, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
 let summaries;
@@ -71,4 +76,4 @@ if (failures.length) {
   for (const failure of failures.slice(0, 100)) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Localization QA passed: ' + categories.length + ' categories, ' + totalTopics + ' source topics, ' + translatedTopicCount + ' localized topic entries, and six localized summaries for each of ' + resources.length + ' resources. Official bibliographic titles and publisher identities remain canonical.');
+console.log('Localization QA passed: ' + categories.length + ' categories, ' + totalTopics + ' source topics, ' + translatedTopicCount + ' localized topic entries, six localized titles and summaries for each of ' + resources.length + ' resources. Publisher identities remain canonical.');
