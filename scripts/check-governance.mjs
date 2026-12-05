@@ -7,6 +7,9 @@ const datasetLog = JSON.parse(await readFile(new URL('../src/data/dataset-update
 const governancePage = await readFile(new URL('../src/pages/[locale]/governance/index.astro', import.meta.url), 'utf8');
 const updatesPage = await readFile(new URL('../src/pages/[locale]/updates/index.astro', import.meta.url), 'utf8');
 const roadmap = await readFile(new URL('../src/pages/[locale]/roadmap/index.astro', import.meta.url), 'utf8');
+const editorialPolicy = await readFile(new URL('../docs/EDITORIAL_GOVERNANCE.md', import.meta.url), 'utf8');
+const datasetPolicy = await readFile(new URL('../docs/DATASET_UPDATE_LOG.md', import.meta.url), 'utf8');
+const prTemplate = await readFile(new URL('../.github/PULL_REQUEST_TEMPLATE.md', import.meta.url), 'utf8');
 const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
 const changelog = await readFile(new URL('../CHANGELOG.md', import.meta.url), 'utf8');
 const editorialWorkflow = await readFile(new URL('../.github/workflows/editorial-review.yml', import.meta.url), 'utf8');
@@ -35,7 +38,11 @@ for (const entry of datasetLog) {
 }
 if (!/schedule:[\s\S]*cron:/.test(editorialWorkflow) || !editorialWorkflow.includes('workflow_dispatch') || !editorialWorkflow.includes('issues: write')) failures.push('Monthly editorial workflow must have a schedule, manual dispatch and issue-write permission.');
 if (!readme.includes('[x] Establish a recurring editorial review cycle and contributor review process.') || !readme.includes('[x] Publish transparent release notes and dataset update logs.')) failures.push('README roadmap checkboxes are not marked complete.');
-if (!changelog.includes('## [Unreleased]') || !changelog.includes('Editorial governance')) failures.push('CHANGELOG.md is missing the governance release-note entry.');
+if (!changelog.includes('## [Unreleased]') || !changelog.toLowerCase().includes('editorial governance')) failures.push('CHANGELOG.md is missing the governance release-note entry.');
+if (!roadmap.includes("title: 'Editorial review and contributor process'") || !roadmap.includes("title: 'Release notes and dataset update logs'") || (roadmap.match(/title: 'Editorial review and contributor process'[\\s\\S]{0,500}status: 'done'/) === null) || (roadmap.match(/title: 'Release notes and dataset update logs'[\\s\\S]{0,500}status: 'done'/) === null)) failures.push('Roadmap does not mark both governance deliverables as done.');
+if (!editorialPolicy.includes('## 4. Pull-request review sequence') || !editorialPolicy.includes('Authors must not approve their own pull requests.')) failures.push('Editorial governance policy is missing core review controls.');
+if (!datasetPolicy.includes('## Initial baseline — 2026-12-05') || !datasetPolicy.includes('observations')) failures.push('Dataset update policy is missing its dated baseline or observation-change boundary.');
+if (!prTemplate.includes('Authors must not approve their own pull requests.') || !prTemplate.includes('First-party evidence:')) failures.push('Pull request template is missing reviewer controls or evidence fields.');
 for (const [name, source] of [['governance', governancePage], ['updates', updatesPage]]) if (!source.includes('SiteHeader') || !source.includes('BaseLayout')) failures.push(name + ': route is missing the shared site layout.');
 if (failures.length) {
   console.error('Governance validation failed:');
