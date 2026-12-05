@@ -72,8 +72,8 @@ for (const locale of locales) {
       if (current !== index + 1 || total !== categoryIds.length) failures.push('Incorrect domain navigation position on ' + locale + '/knowledge/' + id + '/.');
       const select = html.match(/<select\\b[^>]*data-domain-jump[^>]*>([\\s\\S]*?)<\\/select>/i)?.[1] ?? '';
       if ((select.match(/<option\\b/g) ?? []).length !== categoryIds.length + 1) failures.push('Domain selector on ' + locale + '/knowledge/' + id + '/ does not list all 35 domains.');
-      if (index > 0 && !html.includes('data-domain-prev')) failures.push('Missing previous-domain link on ' + locale + '/knowledge/' + id + '/.');
-      if (index < categoryIds.length - 1 && !html.includes('data-domain-next')) failures.push('Missing next-domain link on ' + locale + '/knowledge/' + id + '/.');
+      if (index > 0 && !html.includes('href="' + basePath + '/' + locale + '/knowledge/' + categoryIds[index - 1] + '/" data-domain-prev')) failures.push('Incorrect or missing previous-domain link on ' + locale + '/knowledge/' + id + '/.');
+      if (index < categoryIds.length - 1 && !html.includes('data-domain-next href="' + basePath + '/' + locale + '/knowledge/' + categoryIds[index + 1] + '/"')) failures.push('Incorrect or missing next-domain link on ' + locale + '/knowledge/' + id + '/.');
       if (index === 0 && html.includes('data-domain-prev')) failures.push('First domain must not expose a previous-domain link.');
       if (index === categoryIds.length - 1 && html.includes('data-domain-next')) failures.push('Last domain must not expose a next-domain link.');
     }
