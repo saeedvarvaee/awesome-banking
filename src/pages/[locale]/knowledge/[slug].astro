@@ -94,8 +94,8 @@ const relatedProjects = openSourceProjects.filter((project) => project.categorie
 const categoryNumber = String(categories.findIndex((item) => item.id === category.id) + 1).padStart(2, '0');
 
 const domainMarkdownModules = import.meta.glob('../../../../docs/domains/*.md', { eager: true });
-const domainMarkdownRawPath = `../../../../docs/domains/${categoryNumber}-${category.id}.md`;
-const domainMarkdownModule = domainMarkdownModules[domainMarkdownRawPath] as { Content?: any } | undefined;
+const domainMarkdownPath = `../../../../docs/domains/${categoryNumber}-${category.id}.md`;
+const domainMarkdownModule = domainMarkdownModules[domainMarkdownPath] as { Content?: any } | undefined;
 const DomainMarkdownContent = domainMarkdownModule?.Content;
 const hasSourceDomainDocument = Boolean(DomainMarkdownContent) && !['careers', 'glossaries', 'open-source'].includes(category.id);
 const sourceReferenceCopy = {
@@ -351,15 +351,6 @@ const copy = {
   hi: { back: 'सभी ज्ञान क्षेत्र', topics: 'मुख्य विषय', resources: 'चयनित संसाधन', formula: 'उपयोगी सूत्र या माप', example: 'हल किया गया उदाहरण (केवल समझाने हेतु)', dataNote: 'सभी संख्यात्मक मान केवल उदाहरण हैं, प्रकाशित वास्तविक आँकड़े नहीं। वास्तविक विश्लेषण के लिए इस पृष्ठ पर दिए आधिकारिक स्रोतों और डेटासेट का उपयोग करें।', empty: 'इस क्षेत्र के लिए अभी कोई समीक्षित संसाधन निर्धारित नहीं है। भविष्य में संपादकीय समीक्षा के बाद जोड़े जाएँगे।', type: 'संसाधन का प्रकार', publisher: 'प्रकाशक', access: 'पहुँच', open: 'मूल स्रोत खोलें', review: 'संपादकीय समीक्षा', notReviewed: 'दर्ज नहीं', note: 'संसाधन विवरण संपादकीय सारांश हैं। आधिकारिक और नवीनतम जानकारी के लिए प्रकाशक देखें।' },
   fr: { back: 'Tous les domaines de connaissance', topics: 'Sujets clés', resources: 'Ressources sélectionnées', formula: 'Formule ou mesure utile', example: 'Exemple chiffré (illustratif)', dataNote: 'Toutes les valeurs numériques sont illustratives et ne sont pas des observations publiées. Pour une analyse réelle, utilisez les sources et jeux de données officiels listés sur cette page.', empty: 'Aucune ressource vérifiée n’est encore associée à ce domaine. Des ajouts seront effectués lors de prochaines révisions éditoriales.', type: 'Type de ressource', publisher: 'Éditeur', access: 'Accès', open: 'Consulter la source originale', review: 'Revue éditoriale', notReviewed: 'Non renseignée', note: 'Les descriptions sont des résumés éditoriaux. Consultez l’éditeur pour obtenir des informations officielles et à jour.' },
 }[locale] ?? { back: 'All knowledge areas', topics: 'Key topics', resources: 'Selected resources', empty: 'No reviewed resource has been assigned to this field yet.', type: 'Resource type', publisher: 'Publisher', access: 'Access', open: 'Open original source', note: 'Consult the publisher for authoritative information.' };
-const typeLabels = {
-  en: { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' },
-  fa: { institution: 'نهاد', standard: 'استاندارد', research: 'پژوهش', data: 'داده', tool: 'ابزار و نرم‌افزار', learning: 'آموزش' },
-  ar: { institution: 'مؤسسة', standard: 'معيار', research: 'بحث', data: 'بيانات', tool: 'أداة وبرمجيات', learning: 'تعلم' },
-  'zh-cn': { institution: '机构', standard: '标准', research: '研究', data: '数据', tool: '工具与软件', learning: '学习' },
-  es: { institution: 'Institución', standard: 'Norma', research: 'Investigación', data: 'Datos', tool: 'Herramienta / software', learning: 'Aprendizaje' },
-  hi: { institution: 'संस्थान', standard: 'मानक', research: 'शोध', data: 'डेटा', tool: 'उपकरण / सॉफ्टवेयर', learning: 'शिक्षण' },
-  fr: { institution: 'Institution', standard: 'Norme', research: 'Recherche', data: 'Données', tool: 'Outil / logiciel', learning: 'Formation' },
-}[locale] ?? { institution: 'Institution', standard: 'Standard', research: 'Research', data: 'Data', tool: 'Tool / software', learning: 'Learning' };
 const resourceLanguageLabels = {
   en: { multilingual: 'Multilingual', english: 'English' },
   fa: { multilingual: 'چندزبانه', english: 'انگلیسی' },
