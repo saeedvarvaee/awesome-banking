@@ -39,9 +39,12 @@ for (const item of projects) {
   if (item.release && (!item.releaseDate || !item.releaseUrl)) failures.push(item.id + ': release tag requires date and URL');
   if (!item.release && (item.releaseDate || item.releaseUrl)) failures.push(item.id + ': null release must not have partial release metadata');
 }
-for (const locale of locales) {
-  const page = await readFile(new URL('../src/pages/[locale]/' + (locale === 'en' ? 'software' : 'software') + '/index.astro', import.meta.url).catch(() => null);
-  if (!page) failures.push('Missing software route source for locale ' + locale);
+const localeRegistry = await readFile(new URL('../src/data/locales.ts', import.meta.url), 'utf8');
+for (const locale of locales) if (!localeRegistry.includes("code: '" + locale + "'")) failures.push('Locale registry is missing ' + locale);
+const publicationPage = await readFile(new URL('../src/pages/[locale]/research/publications/index.astro', import.meta.url), 'utf8');
+const softwarePage = await readFile(new URL('../src/pages/[locale]/software/index.astro', import.meta.url), 'utf8');
+for (const [name, source] of [['publication', publicationPage], ['software', softwarePage]]) {
+  if (!source.includes('getStaticPaths') || !source.includes('locales.map')) failures.push(name + ': route does not generate from the canonical seven-locale registry');
 }
 if (publications.length < 10) failures.push('Research index unexpectedly contains fewer than 10 records.');
 if (projects.length < 10) failures.push('Software comparison unexpectedly contains fewer than 10 records.');
