@@ -5,6 +5,7 @@ const projects = JSON.parse(await readFile(new URL('../src/data/software-compari
 const failures = [];
 const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
 const doiPattern = /^10\.\d{4,9}\/[-._;()/:A-Z0-9]+$/i;
+const allowedSubjects = new Set(['bank-liquidity','digital-banking','payments-cbdc','bank-capital-risk','data-integrity']);
 const spdx = new Set(['Apache-2.0','MIT','AGPL-3.0','GPL-3.0-only','GPL-3.0-or-later','MPL-2.0','BSD-2-Clause','BSD-3-Clause','EPL-2.0','CDDL-1.0','LGPL-3.0-only','ISC']);
 const ids = new Set();
 const dois = new Set();
@@ -15,6 +16,8 @@ for (const item of publications) {
     if (item[field] === undefined || item[field] === null || item[field] === '') failures.push(item.id + ': missing required field ' + field);
   }
   if (!Array.isArray(item.authors) || item.authors.length === 0 || item.authors.some((author) => !author || /authors listed/i.test(author))) failures.push(item.id + ': author list is not complete');
+  if (!allowedSubjects.has(item.subject)) failures.push(item.id + ': unknown subject taxonomy ' + item.subject);
+  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(item.date)) failures.push(item.id + ': invalid publication date ' + item.date);
   if (item.doi) {
     if (!doiPattern.test(item.doi)) failures.push(item.id + ': malformed DOI ' + item.doi);
     if (dois.has(item.doi.toLowerCase())) failures.push('Duplicate DOI: ' + item.doi);
@@ -45,9 +48,12 @@ const publicationPage = await readFile(new URL('../src/pages/[locale]/research/p
 const softwarePage = await readFile(new URL('../src/pages/[locale]/software/index.astro', import.meta.url), 'utf8');
 for (const [name, source] of [['publication', publicationPage], ['software', softwarePage]]) {
   if (!source.includes('getStaticPaths') || !source.includes('locales.map')) failures.push(name + ': route does not generate from the canonical seven-locale registry');
+  for (const locale of locales) if (!source.includes(locale + ':') && !source.includes("'" + locale + "':")) failures.push(name + ': missing localized interface dictionary for ' + locale);
 }
-if (publications.length < 10) failures.push('Research index unexpectedly contains fewer than 10 records.');
-if (projects.length < 10) failures.push('Software comparison unexpectedly contains fewer than 10 records.');
+for (const subject of allowedSubjects) if (!publicationPage.includes("'" + subject + "':")) failures.push('Publication page is missing localized subject label ' + subject);
+if (publications.length < 20) failures.push('Research index unexpectedly contains fewer than 20 records.');
+if (dois.size < 13) failures.push('Research index unexpectedly contains fewer than 13 DOI records.');
+if (projects.length < 12) failures.push('Software comparison unexpectedly contains fewer than 12 records.');
 if (failures.length) {
   console.error('Catalogue validation failed:');
   for (const failure of failures) console.error('- ' + failure);
