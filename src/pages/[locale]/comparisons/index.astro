@@ -263,7 +263,8 @@ if (root) {
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return response.json();
   };
-  const pretty = (value: unknown) => String(value ?? '—').replaceAll('-', ' ').replace(/\\b[a-z]/g, (letter) => letter.toUpperCase());\n  const appendCell = (row: HTMLTableRowElement, value: unknown, tag: 'td' | 'th' = 'td') => {
+  const pretty = (value: unknown) => String(value ?? '—').replaceAll('-', ' ').replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
+  const appendCell = (row: HTMLTableRowElement, value: unknown, tag: 'td' | 'th' = 'td') => {
     const cell = document.createElement(tag) as HTMLTableCellElement;
     cell.textContent = value === null || value === undefined || value === '' ? '—' : String(value);
     row.appendChild(cell);
@@ -569,9 +570,11 @@ if (root) {
       ['jurisdiction', labels.jurisdiction, (entry) => entry.jurisdictions.join(', ')],
       ['registerType', labels.registerType, (entry) => pretty(entry.registerType)],
       ['institutionTypes', labels.institutionTypes, (entry) => entry.institutionTypes.join(', ')],
-      ['coverage', labels.coverage, (entry) => entry.coverage],\n      ['limitations', labels.limitations, (entry) => entry.limitations],
+      ['coverage', labels.coverage, (entry) => entry.coverage],
+      ['limitations', labels.limitations, (entry) => entry.limitations],
       ['apiAccess', labels.access, (entry) => pretty(entry.apiAccess)],
-      ['updateCadence', labels.cadence, (entry) => pretty(entry.updateCadence)],\n      ['sourceDate', labels.sourceDate, (entry) => entry.sourceDate || '—'],
+      ['updateCadence', labels.cadence, (entry) => pretty(entry.updateCadence)],
+      ['sourceDate', labels.sourceDate, (entry) => entry.sourceDate || '—'],
       ['lastChecked', labels.checked, (entry) => entry.lastChecked]
     ];
     properties.forEach((property) => {
