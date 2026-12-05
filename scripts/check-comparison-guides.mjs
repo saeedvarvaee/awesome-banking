@@ -23,7 +23,7 @@ requireText('src/pages/[locale]/comparisons/index.astro', [
   'FS.AST.PRVT.GD.ZS',
   'FB.CBK.BRCH.P5',
   'FX.OWN.TOTL.ZS',
-  'CERT,NAME,REPDTE,ASSET,LIAB,DEP,EQTOT',
+  'CERT,NAME,REPDTE,ASSET,LIAB,DEP,EQTOT',\n  'ACTIVE',
   'textContent',
   'aria-live',
   'data-registers'
