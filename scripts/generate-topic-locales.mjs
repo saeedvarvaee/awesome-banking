@@ -3,10 +3,13 @@ import ts from 'typescript';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
 const outputPath = new URL('../src/data/topic-locales.generated.json', import.meta.url);
-const source = await readFile(sourcePath, 'utf8');
 const localeTargets = { fa: 'fa', ar: 'ar', 'zh-cn': 'zh-CN', es: 'es', hi: 'hi', fr: 'fr' };
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-function propertyName(name) { return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null; }
+const marker = (index) => '@@@' + String(index).padStart(4, '0') + '@@@';
+
+function propertyName(name) {
+  return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null;
+}
 function readStaticValue(node) {
   if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
   if (ts.isArrayLiteralExpression(node)) return node.elements.map(readStaticValue);
@@ -25,54 +28,102 @@ function readArray(name) {
   if (ast.parseDiagnostics.length) throw new Error('knowledge.ts contains TypeScript syntax errors.');
   let found;
   const visit = (node) => {
-    if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer && ts.isArrayLiteralExpression(node.initializer)) found = readStaticValue(node.initializer);
+    if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer && ts.isArrayLiteralExpression(node.initializer)) {
+      found = readStaticValue(node.initializer);
+    }
     ts.forEachChild(node, visit);
   };
   visit(ast);
   if (!Array.isArray(found)) throw new Error('Cannot read canonical ' + name + ' array.');
   return found;
 }
-const categories = readArray('categories');
-if (categories.length !== 35) throw new Error('Expected 35 categories, found ' + categories.length);
-const totalTopics = categories.reduce((sum, item) => sum + item.topics.length, 0);
-const marker = (index) => '@@@' + String(index).padStart(4, '0') + '@@@';
 async function translate(text, target) {
   const url = new URL('https://translate.googleapis.com/translate_a/single');
-  url.searchParams.set('client', 'gtx'); url.searchParams.set('sl', 'en');
-  url.searchParams.set('tl', target); url.searchParams.set('dt', 't'); url.searchParams.set('q', text);
+  url.searchParams.set('client', 'gtx');
+  url.searchParams.set('sl', 'en');
+  url.searchParams.set('tl', target);
+  url.searchParams.set('dt', 't');
+  url.searchParams.set('q', text);
   let lastError;
-  for (let attempt = 0; attempt < 6; attempt++) {
+  for (let attempt = 0; attempt < 5; attempt++) {
     try {
-      const response = await fetch(url, { headers: { 'User-Agent': 'AwesomeBanking-localization-generator/1.0' } });
+      const response = await fetch(url, {
+        headers: { 'User-Agent': 'AwesomeBanking-localization-generator/2.0' },
+        signal: AbortSignal.timeout(30000),
+      });
       if (!response.ok) throw new Error('Translation endpoint returned HTTP ' + response.status);
       const payload = await response.json();
-      const translated = Array.isArray(payload?.[0]) ? payload[0].map((part) => part?.[0] ?? '').join('') : '';
+      const translated = Array.isArray(payload?.[0])
+        ? payload[0].map((part) => part?.[0] ?? '').join('')
+        : '';
       if (!translated.trim()) throw new Error('Translation endpoint returned an empty result.');
       return translated;
     } catch (error) {
       lastError = error;
-      await pause(Math.min(15000, 800 * (2 ** attempt)));
+      if (attempt < 4) await pause(Math.min(12000, 1000 * (2 ** attempt)));
     }
   }
   throw lastError ?? new Error('Translation failed.');
 }
-async function translateBatch(values, target) {
-  const sourceText = values.map((value, index) => value + ' ' + marker(index)).join(' ');
+async function translateBatch(values, target, context) {
+  const input = values.map((value, index) => value + ' ' + marker(index)).join('\n');
   try {
-    const translated = await translate(sourceText, target);
-    const pieces = translated.split(/@@@\d{4}@@@/);
-    const candidates = pieces.slice(0, -1).map((part) => part.trim());
-    if (pieces.length === values.length + 1 && candidates.length === values.length && candidates.every((part) => part.length > 0)) return candidates;
-    console.warn('Batch markers changed by translation service; using phrase-level fallback.');
+    const translated = await translate(input, target);
+    const matches = [...translated.matchAll(/@@@(\d{4})@@@/g)];
+    if (matches.length === values.length && matches.every((match, index) => Number(match[1]) === index)) {
+      const output = [];
+      let cursor = 0;
+      for (const match of matches) {
+        const part = translated.slice(cursor, match.index).trim().replace(/^[\s,;:|]+|[\s,;:|]+$/g, '');
+        output.push(part);
+        cursor = match.index + match[0].length;
+      }
+      if (output.every((value) => value.length > 0)) return output;
+    }
+    console.warn('Batch markers were altered for ' + context + '; switching to bounded phrase fallback.');
   } catch (error) {
-    console.warn('Batch translation fallback:', error.message);
+    console.warn('Batch request failed for ' + context + ': ' + error.message + '; switching to bounded phrase fallback.');
   }
+
+  const output = new Array(values.length);
+  let next = 0;
+  const workers = Array.from({ length: Math.min(3, values.length) }, async () => {
+    while (next < values.length) {
+      const index = next++;
+      output[index] = await translate(values[index], target);
+      if (!output[index]?.trim()) throw new Error('Empty fallback translation for ' + context + '/' + index);
+      await pause(120);
+    }
+  });
+  await Promise.all(workers);
+  return output;
+}
+async function translateValues(values, target, context, batchSize = 10) {
   const output = [];
-  for (const value of values) {
-    output.push(await translate(value, target));
-    await pause(120);
+  for (let start = 0; start < values.length; start += batchSize) {
+    const batch = values.slice(start, start + batchSize);
+    const translated = await translateBatch(batch, target, context + ' batch ' + (Math.floor(start / batchSize) + 1));
+    if (translated.length !== batch.length || translated.some((value) => typeof value !== 'string' || !value.trim())) {
+      throw new Error('Incomplete translation response for ' + context);
+    }
+    output.push(...translated);
+    await pause(100);
   }
   return output;
+}
+
+const categories = readArray('categories');
+const resources = readArray('resources');
+if (categories.length !== 35) throw new Error('Expected 35 categories, found ' + categories.length);
+if (resources.length === 0) throw new Error('Canonical resource registry is empty.');
+if (new Set(resources.map((resource) => resource.id)).size !== resources.length) throw new Error('Canonical resource IDs are not unique.');
+const totalTopics = categories.reduce((sum, item) => sum + item.topics.length, 0);
+const localeKeys = Object.keys(localeTargets);
+let existing = {};
+try {
+  existing = JSON.parse(await readFile(outputPath, 'utf8'));
+} catch {
+  // A missing or malformed generated file is rebuilt from the canonical registry.
 }
 const result = {
   schemaVersion: 1,
@@ -80,29 +131,52 @@ const result = {
   reviewStatus: 'pending-native-speaker-review',
   sourceCategoryCount: categories.length,
   sourceTopicCount: totalTopics,
-  locales: {},
+  sourceResourceCount: resources.length,
+  locales: existing.locales && typeof existing.locales === 'object' ? existing.locales : {},
+  resourceTitles: existing.resourceTitles && typeof existing.resourceTitles === 'object' ? existing.resourceTitles : {},
 };
 for (const [locale, target] of Object.entries(localeTargets)) {
-  console.log('Translating ' + totalTopics + ' topics for ' + locale + '...');
-  const localized = {};
+  const existingCategories = result.locales[locale] ?? {};
+  const existingTitles = result.resourceTitles[locale] ?? {};
+  const categoryComplete = categories.every((category) => {
+    const item = existingCategories[category.id];
+    return item?.title?.trim() && item?.description?.trim()
+      && Array.isArray(item.topics) && item.topics.length === category.topics.length
+      && item.topics.every((topic) => typeof topic === 'string' && topic.trim());
+  });
+  const titlesComplete = resources.every((resource) => typeof existingTitles[resource.id] === 'string' && existingTitles[resource.id].trim());
+  if (categoryComplete && titlesComplete) {
+    console.log('Skipping complete locale ' + locale + ' (validated existing output).');
+    continue;
+  }
+
+  const localized = { ...existingCategories };
   for (const category of categories) {
+    const previous = localized[category.id];
+    if (previous?.title?.trim() && previous?.description?.trim()
+      && Array.isArray(previous.topics) && previous.topics.length === category.topics.length
+      && previous.topics.every((topic) => typeof topic === 'string' && topic.trim())) continue;
     const values = [category.title, category.description, ...category.topics];
-    const translated = await translateBatch(values, target);
-    if (translated.length !== values.length || translated.some((value) => !value || !value.trim())) {
-      throw new Error('Incomplete translation for ' + locale + '/' + category.id);
-    }
+    const translated = await translateValues(values, target, locale + '/' + category.id, 10);
     localized[category.id] = { title: translated[0], description: translated[1], topics: translated.slice(2) };
-    await pause(180);
+    result.locales[locale] = localized;
+    await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
+    console.log('Saved category ' + locale + '/' + category.id + ' (' + category.topics.length + ' topics).');
+  }
+
+  const titles = { ...existingTitles };
+  const missingResources = resources.filter((resource) => !(typeof titles[resource.id] === 'string' && titles[resource.id].trim()));
+  for (let start = 0; start < missingResources.length; start += 10) {
+    const batch = missingResources.slice(start, start + 10);
+    const translated = await translateValues(batch.map((resource) => resource.title), target, locale + '/resource-titles', 10);
+    batch.forEach((resource, index) => { titles[resource.id] = translated[index]; });
+    result.resourceTitles[locale] = titles;
+    await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
+    console.log('Saved ' + Math.min(start + batch.length, missingResources.length) + '/' + missingResources.length + ' resource titles for ' + locale + '.');
   }
   result.locales[locale] = localized;
-  console.log('Completed ' + locale + ': ' + Object.values(localized).reduce((sum, item) => sum + item.topics.length, 0) + ' topics.');
+  result.resourceTitles[locale] = titles;
+  await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
+  console.log('Completed locale ' + locale + ': ' + totalTopics + ' topics and ' + resources.length + ' resource titles.');
 }
-for (const locale of Object.keys(localeTargets)) {
-  const entries = result.locales[locale];
-  if (Object.keys(entries).length !== categories.length) throw new Error('Category coverage mismatch for ' + locale);
-  for (const category of categories) if (entries[category.id]?.topics?.length !== category.topics.length) {
-    throw new Error('Topic count mismatch for ' + locale + '/' + category.id);
-  }
-}
-await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
-console.log('Wrote ' + totalTopics * Object.keys(localeTargets).length + ' localized topic strings across six locales.');
+console.log('Generated registry: ' + categories.length + ' categories, ' + totalTopics + ' source topics, ' + resources.length + ' resources, and ' + localeKeys.length + ' non-English locales.');

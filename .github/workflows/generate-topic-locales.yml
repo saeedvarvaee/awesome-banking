@@ -13,19 +13,20 @@ on:
 permissions:
   contents: write
 
+# Each run is independent. A previous slow translation run must not block a corrected generator.
 concurrency:
-  group: topic-localization-${{ github.ref }}
+  group: topic-localization-${{ github.ref }}-${{ github.run_id }}
   cancel-in-progress: false
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - name: Check out source branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          ref: ${{ github.ref_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -34,8 +35,10 @@ jobs:
           cache: npm
       - name: Install exact dependencies
         run: npm ci --no-audit --no-fund
-      - name: Generate translated topic registry
+      - name: Generate translated topic and resource-title registry
         run: node scripts/generate-topic-locales.mjs
+      - name: Validate generated localization coverage
+        run: npm run check:topic-locales
       - name: Commit generated translations
         run: |
           git config user.name "github-actions[bot]"
@@ -44,6 +47,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Generated translations are already current."
           else
-            git commit -m "chore: generate six-language banking topic translations"
+            git commit -m "chore: generate six-language banking topic and resource titles"
             git push
           fi
