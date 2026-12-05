@@ -13,7 +13,7 @@ export interface ResourceProvenance {
   /** First-party page used as provenance evidence; not an endorsement. */
   evidenceUrl: string;
   /** The narrow claim supported by the evidence URL; this is not a quality rating. */
-  claimScope?: 'publisher-identity' | 'institutional-role' | 'regulatory-authority' | 'standard-setting-authority' | 'official-data-publication' | 'professional-association-identity' | 'repository-ownership';
+  claimScope: 'publisher-identity' | 'institutional-role' | 'regulatory-authority' | 'standard-setting-authority' | 'official-data-publication' | 'professional-association-identity' | 'repository-ownership';
 }
 
 export interface ResourceProvenanceReview {
