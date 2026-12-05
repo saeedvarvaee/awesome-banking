@@ -124,12 +124,12 @@ const frequencyKey = (value) => value.toLowerCase().startsWith('daily') ? 'daily
   </main>
 </BaseLayout>
 <script>
-  const search = document.querySelector('#dataset-search');
-  const provider = document.querySelector('#dataset-provider');
-  const frequency = document.querySelector('#dataset-frequency');
-  const cards = [...document.querySelectorAll('[data-dataset-card]')];
+  const search = document.querySelector<HTMLInputElement>('#dataset-search');
+  const provider = document.querySelector<HTMLSelectElement>('#dataset-provider');
+  const frequency = document.querySelector<HTMLSelectElement>('#dataset-frequency');
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-dataset-card]')];
   const count = document.querySelector('#dataset-count');
-  const empty = document.querySelector('#dataset-empty');
+  const empty = document.querySelector<HTMLParagraphElement>('#dataset-empty');
   const applyFilters = () => {
     const term = search?.value.trim().toLowerCase() ?? '';
     const selectedProvider = provider?.value ?? '';
