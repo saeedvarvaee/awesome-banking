@@ -20,7 +20,7 @@
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/)
 
 </div>
 
@@ -209,8 +209,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 
 - [x] Implement automated external-link monitoring with retry and conservative false-positive handling.
 - [x] Implement optional source review-date and lifecycle fields in the resource model.
-- [ ] Expand structured editorial provenance across resource records. **In progress:** the registry supports source-origin classification, evidence basis and a first-party evidence URL; the resource library displays these fields and can filter records by provenance status. Coverage expansion and review history remain in progress.
-- [ ] Expand institution-level directories by jurisdiction and region.
+- [ ] Expand structured editorial provenance across resource records. **In progress:** the registry now records source-origin class, evidence basis, first-party evidence URL and a narrow claim scope. Review events carry a date, action, scope and outcome; the resource library exposes the event notes and filters by provenance state and origin class. Additional first-party evidence was recorded for official platform publishers. Records still awaiting a primary legal source remain explicitly flagged; provenance metadata is not a substitute for substantive content, licence or link review.
+- [ ] Expand institution-level directories by jurisdiction and region. **In progress:** a seven-locale institution-register route and a structured directory of 27 official sources now covers global reference points, Europe/EEA, North America, Asia-Pacific, the Middle East, Africa and Latin America/Caribbean. The catalogue distinguishes licence registers, supervised-entity lists, authority directories and systemic classifications, and preserves dated snapshots and scope limitations. It is a curated discovery index, not a complete global census.
 - [x] Extend the existing homepage learning routes into structured student and professional curricula. **Delivered:** localized homepage links, student pathways, nine professional role tracks, prerequisites, learning outcomes and applied exercises in [docs/LEARNING_PATHS.md](docs/LEARNING_PATHS.md).
 - [ ] Add dataset metadata: coverage, frequency, units, series identifiers, update cadence and API access. **In progress:** a metadata contract, official-source catalogue and localized dataset route are live in the source tree; exact series-level identifiers, units and release schedules must still be verified and populated per dataset.
 - [x] Expand specialist coverage of treasury, ALM, bank resolution, deposit insurance, trade finance and Islamic finance. **Delivered:** [specialist banking guide](docs/SPECIALIST_BANKING_COVERAGE.md) and localized site route with operating concepts, applied deliverables and primary institutional references.

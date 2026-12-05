@@ -4,7 +4,7 @@ import { locales } from '../data/locales';
 
 const site = 'https://saeedvarvaee.github.io';
 const base = site + '/awesome-banking';
-const localeRoutes = ['', 'knowledge/', 'resources/', 'research/'];
+const localeRoutes = ['', 'knowledge/', 'resources/', 'research/', 'learning-paths/', 'datasets/', 'specialist-banking/', 'institution-registers/'];
 const urls = [
   base + '/',
   ...locales.flatMap((locale) => localeRoutes.map((route) => base + '/' + locale.code + '/' + route)),

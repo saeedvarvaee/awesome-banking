@@ -538,6 +538,8 @@ country:
 
 ## Institution-level official registers by jurisdiction and region
 
+Browse the [structured institution-register directory](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) for region filters, jurisdiction coverage, register classes, source dates and scope limitations. The page is a curated discovery index and does not replace the authority's own register.
+
 The country framework above identifies the competent public bodies. For institution-level due diligence, use the relevant regulator's live register rather than relying on a bank's marketing website, a general directory or a regional authority's member list. A register may distinguish legal entities, branches, agents, payment institutions, electronic-money issuers and inactive or withdrawn permissions.
 
 ### Global and cross-border reference points
@@ -585,6 +587,51 @@ The country framework above identifies the competent public bodies. For institut
 - [OSFI regulated financial institutions](https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions) — federally regulated Canadian institutions.
 - [Banco Central do Brasil — financial institutions](https://www.bcb.gov.br/en/financialstability/financialinstitutions) — institution information and regulatory perimeter.
 - [Mexico CNBV](https://www.gob.mx/cnbv) — banking and securities supervisory information; use the current official institution registers.
+
+### Additional official institution-level registers by jurisdiction
+
+The following sources extend the directory beyond central-bank and supervisor homepages. Each link points to an official authority or an official regional body. The record type and scope matter: some sources are live searchable registers, others are periodic downloadable lists, and some are authority directories rather than institution registers.
+
+#### Europe and the European Economic Area
+
+- [Czech National Bank — JERRS regulated and registered entities](https://jerrs.cnb.cz/apljerrsdad/JERRS.WEB07.INTRO_PAGE?p_lang=en) — searchable records of regulated, supervised and registered financial-market participants in Czechia. Filter by the relevant activity and authorisation.
+- [EBA — national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities) — directory of competent supervisory authorities. It is an authority directory, not an institution-level licence list.
+- [ECB — list of supervised banks](https://www.bankingsupervision.europa.eu/framework/supervised-banks/html/index.en.html) — significant institutions directly supervised by the ECB and less significant institutions under indirect supervision. Observe the publication cut-off date.
+
+#### North America
+
+- [FDIC — BankFind Suite](https://banks.data.fdic.gov/bankfind-suite/bankfind.html) — current and former FDIC-insured institutions, branches, history, reports and data access. FDIC insurance is not a complete census of every US financial institution.
+- [OCC — financial institution lists](https://www.occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/index-financial-institution-lists.html) — national banks, federal savings associations, trust banks and federal branches/agencies. Other charter types have different primary regulators.
+- [FFIEC — National Information Center](https://www.ffiec.gov/npw/) — profiles and historical attributes across multiple US institution classes. Filter out holding companies and non-bank entities when constructing a bank population.
+
+#### Asia-Pacific
+
+- [APRA — authorised deposit-taking institutions](https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions) — Australian-owned ADIs, foreign subsidiary banks and foreign bank branches. The published page is dated; check its current update date.
+- [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid/institution) — searchable directory by institution, sector, licence type and regulated activity. A single institution may hold multiple licences, so licence counts are not institution counts.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
+
+#### Middle East
+
+- [Central Bank of Oman — licensed banks](https://cbo.gov.om/pages/licensedbanks.aspx) — official list covering local, foreign, specialised and Islamic banks/windows. It is not a full register of non-bank financial institutions.
+- [Central Bank of the UAE — licensing and register](https://centralbank.ae/en/licensing/) — searchable federal register and downloadable register material for licensed financial institutions. DIFC and ADGM firms have separate regulators and registers.
+
+#### Africa
+
+- [South African Reserve Bank / Prudential Authority — registered banks and representative offices](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/sa-registered-banks-and-representative-offices) — distinguishes registered banks, mutual banks, foreign branches, co-operative banks and representative offices. The authority notes that the list reflects the latest information available to it.
+- [Central Bank of Egypt — Banking Affairs](https://www.cbe.org.eg/en/financial-stability/licensing/banking-affairs) — official description of the bank-licensing and registration function. This is an authority page, not a public name-by-name register.
+- [Central Bank of Kenya — directory of licensed commercial banks, mortgage finance institutions and authorised non-operating bank holding companies](https://www.centralbank.go.ke/wp-content/uploads/2026/07/Directory-of-Licenced-Commercial-Banks-Mortgage-Finance-Institutions-and-Authorised-Non-Operating-Bank-Holding-Companies.pdf) — official dated directory published in July 2026. Treat it as a dated snapshot and check for a newer edition before use.
+
+#### Latin America and the Caribbean
+
+- [Banco Central de la República Argentina — financial entities](https://www.bcra.gob.ar/entidades-financieras/) — searchable profiles and institution information; the pages surfaced during this review report information updated to August 2026.
+- [Banco Central do Brasil — institutions operating in Brazil dataset](https://dadosabertos.bcb.gov.br/dataset/relacao-de-instituicoes-em-funcionamento-no-pais) — official open-data catalogue for authorised financial institutions. Use the dataset resource and its own update metadata for extraction.
+- [Comisión Nacional Bancaria y de Valores — Padrón de Entidades Supervisadas](https://www.cnbv.gob.mx/Paginas/InfoPES.aspx) — search tool for operating entities supervised by CNBV. Some non-bank activities fall under other authorities.
+- [Superintendencia Financiera de Colombia — general list of supervised entities](https://www.superfinanciera.gov.co/publicaciones/61694/industrias-supervisadasentidades-vigiladas-por-la-superintendencia-financiera-de-colombialista-general-de-entidades-vigiladas-por-la-superintendencia-financiera-de-colombia-61694/) — downloadable spreadsheet/PDF and open-data references; filter by institution class.
+- [Comisión para el Mercado Financiero — banks and financial institutions in Chile](https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-29279.html) — supervised and registered entities, reporting and online consultation sections.
+- [Superintendencia de Bancos de Ecuador — public register](https://www.superbancos.gob.ec/bancos/catastro-publico/) — authorised domestic, foreign and public banks plus other controlled financial institutions.
+- [Superintendencia de Banca, Seguros y AFP de Perú — entities authorised to accept deposits](https://www.sbs.gob.pe/app/pp/empresasweb/Paginas/EmpCaptarDep.aspx) — deposit-taking entities grouped by institution class; not a full list of all entities supervised by SBS.
+- [Central Bank of The Bahamas — supervised financial institutions](https://www.centralbankbahamas.com/bank-supervision/supervised-financial-institutions) — regularly published dated lists; select the latest snapshot and confirm the licence class.
+- [Eastern Caribbean Central Bank — licensed financial institutions under the Banking Act 2015](https://www.eccb-centralbank.org/viewPDF/documents/2024-07-30-13-55-38-Register-of-Financial-Institutions-Licensed-Under-the-Banking-Act.pdf) — a regional register covering ECCU jurisdictions. The linked PDF is dated 30 July 2024 and must be treated as a historical snapshot until a newer edition is confirmed.
 
 ### How to interpret an institution register
 

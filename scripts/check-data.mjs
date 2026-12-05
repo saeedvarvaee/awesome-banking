@@ -132,8 +132,11 @@ for (const resource of resources) {
   if (!Array.isArray(resource.provenanceReviewHistory) || resource.provenanceReviewHistory.length === 0) failures.push('Missing provenance review history for ' + resource.id);
   for (const entry of resource.provenanceReviewHistory ?? []) {
     if (!isValidIsoDate(entry.date)) failures.push('Invalid provenance review-history date for ' + resource.id);
-    if (!['metadata-added', 'metadata-rechecked', 'needs-primary-source'].includes(entry.action)) failures.push('Invalid provenance review-history action for ' + resource.id);
+    if (!['metadata-added', 'metadata-rechecked', 'needs-primary-source', 'record-reviewed', 'link-checked', 'metadata-corrected', 'review-deferred'].includes(entry.action)) failures.push('Invalid provenance review-history action for ' + resource.id);
     if (typeof entry.note !== 'string' || entry.note.trim().length < 20) failures.push('Missing provenance review-history note for ' + resource.id);
+    if (!['source-origin', 'primary-source-gap', 'resource-metadata', 'destination-link', 'editorial-content', 'jurisdiction', 'licence', 'translation'].includes(entry.scope)) failures.push('Invalid or missing provenance review-history scope for ' + resource.id);
+    if (!['recorded', 'pending', 'confirmed', 'corrected', 'not-assessed', 'rechecked'].includes(entry.outcome)) failures.push('Invalid or missing provenance review-history outcome for ' + resource.id);
+    if (entry.action === 'needs-primary-source' && (entry.scope !== 'primary-source-gap' || entry.outcome !== 'pending')) failures.push('Primary-source gap must be explicitly marked pending for ' + resource.id);
   }
   if (resource.provenance !== undefined) {
     const provenance = resource.provenance;
@@ -143,6 +146,8 @@ for (const resource of resources) {
     else {
       if (!sourceKinds.includes(provenance.sourceKind)) failures.push('Invalid provenance sourceKind for ' + resource.id);
       if (!evidenceBases.includes(provenance.basis)) failures.push('Invalid provenance basis for ' + resource.id);
+      const claimScopes = ['publisher-identity', 'institutional-role', 'regulatory-authority', 'standard-setting-authority', 'official-data-publication', 'professional-association-identity', 'repository-ownership'];
+      if (provenance.claimScope !== undefined && !claimScopes.includes(provenance.claimScope)) failures.push('Invalid provenance claimScope for ' + resource.id);
       if (typeof provenance.evidenceUrl !== 'string' || !/^https:\/\//.test(provenance.evidenceUrl)) failures.push('Provenance evidenceUrl must use HTTPS for ' + resource.id);
       else {
         try {
@@ -164,5 +169,8 @@ if (failures.length) {
   process.exit(1);
 }
 const provenanceCount = resources.filter((resource) => resource.provenance !== undefined).length;
+const missingProvenanceCount = resources.length - provenanceCount;
 const historyCount = resources.filter((resource) => Array.isArray(resource.provenanceReviewHistory) && resource.provenanceReviewHistory.length > 0).length;
-console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' provenance records, ' + historyCount + ' review-history records and six localized summaries per resource; metadata types, dates, URLs and taxonomy references checked.');
+const reviewEventCount = resources.reduce((total, resource) => total + (resource.provenanceReviewHistory?.length ?? 0), 0);
+const primarySourcePendingCount = resources.filter((resource) => resource.provenanceReviewHistory?.some((entry) => entry.action === 'needs-primary-source')).length;
+console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' structured provenance records, ' + missingProvenanceCount + ' records without first-party provenance, ' + historyCount + ' records with review history, ' + reviewEventCount + ' review events and ' + primarySourcePendingCount + ' records flagged for primary-source follow-up; metadata types, review scopes, outcomes, dates, URLs and taxonomy references checked.');

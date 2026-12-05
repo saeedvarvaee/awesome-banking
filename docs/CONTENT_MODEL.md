@@ -176,7 +176,8 @@ src/
 
 ### 5.1 Canonical source files
 
-- `src/data/knowledge.ts` contains the canonical category and resource registries.
+- `src/data/knowledge.ts` contains the canonical category and resource registries, including structured source provenance and review events.
+- `src/data/institution-directories.ts` contains the curated, region- and jurisdiction-indexed official institution-register directory. Its schema and source dates are validated by `scripts/check-institution-directories.mjs`.
 - `src/data/locales.ts` defines supported locale metadata and route-related configuration.
 - `src/data/category-locales.ts` contains localized category titles and descriptions.
 - `src/data/resource-locales.ts` contains localized resource summaries.
@@ -185,7 +186,7 @@ src/
 - The Books route (28) uses `src/content/bookshelf.md` and `src/content/bookshelf-resources.md` for its catalogue and supplementary resources, and links to the Domain 28 reference document.
 - Domain reference prose is currently maintained in English. The seven locale routes localize the surrounding interface and category metadata while identifying English source content explicitly.
 - `scripts/check-domain-docs.mjs` validates the 35-document sequence, category and locale ordering, all seven README indexes, and local links across Markdown files. `scripts/check-site.mjs` verifies that each locale/domain route includes its corresponding source reference and valid page metadata.
-- `scripts/check-data.mjs` validates registry structure and cross-file coverage. `npm run check` separately runs Astro and TypeScript diagnostics.
+- `scripts/check-data.mjs` validates resource-registry structure, provenance fields and review-event scopes/outcomes. `scripts/check-institution-directories.mjs` validates official register entries, regions, jurisdictions, source dates and HTTPS links. `npm run check` separately runs Astro and TypeScript diagnostics.
 
 Do not edit generated files in `dist/`. Changes to canonical data belong in the source files above and must pass the repository validation workflow.
 
@@ -865,12 +866,21 @@ The object contains:
 - `sourceKind`: a controlled classification such as official institution, regulator, standards body, official data portal, professional association, open-source project, publisher or research institution.
 - `basis`: the type of first-party evidence used, such as an official site, official documentation, official standards page, official data portal or official repository.
 - `evidenceUrl`: an HTTPS first-party page that supports the source-origin classification.
+- `claimScope`: the narrow claim the evidence supports, such as publisher identity, institutional role, regulatory authority, standard-setting authority, official data publication, professional-association identity or repository ownership. This prevents a homepage link from being treated as evidence for unrelated claims.
 
 The evidence URL may be the same as the resource URL when the official landing page itself is the evidence. Do not use a search result, aggregator, badge, logo, or third-party description as first-party provenance evidence. Do not infer a license, endorsement, technical quality, regulatory approval or current maintenance status from this field.
 
 Provenance is being populated incrementally. Missing provenance means that the editorial basis has not yet been recorded in the structured field; it does not automatically mean that the resource is unofficial or unreliable. Contributors MUST leave unknown values absent rather than guessing.
 
-The initial implementation validates the controlled values and HTTPS evidence URL and displays the provenance classification and evidence link in the resource library. The first rollout covers 13 selected institutional, regulatory, standards and data records. Broader coverage and a dated editorial review history remain future work.
+The current implementation validates controlled source-origin classifications, evidence bases, HTTPS evidence URLs and optional claim scopes. The resource library displays the classification and first-party evidence, filters by provenance state and source-origin class, and exposes the dated provenance metadata log. The registry also distinguishes a recorded source-origin classification from a record explicitly awaiting a primary source. Coverage remains incremental and the checker reports counts for documented provenance, missing provenance, records with review history, review events and primary-source follow-up. A metadata event is not a substantive review of the resource's content, legal status, current availability or licence.
+
+### 12.2.1 Review-event contract
+
+A provenance review event is an append-only editorial log entry. It records the date, action, scope, outcome and a concise note. Supported scopes distinguish source-origin classification, a missing primary-source gap, general resource metadata, destination-link checks, editorial-content review, jurisdiction, licence and translation. Supported outcomes distinguish recorded metadata, pending work, confirmation, correction, non-assessment and recheck.
+
+Use `metadata-added` only when source-origin metadata is entered. Use `metadata-rechecked` only when that metadata is checked again. Use `needs-primary-source` when the available evidence is secondary, incomplete or not sufficiently direct. Use `record-reviewed`, `link-checked`, `metadata-corrected` and `review-deferred` only for the scope stated in the event note.
+
+A provenance event MUST NOT be used as a substitute for `lastEditorialReview`. A successful HTTP response MUST NOT be treated as confirmation that an institution remains licensed. A first-party homepage MUST NOT be treated as evidence of a particular product approval, licence class, legal claim or current regulatory status unless the cited page actually supports that claim. Review events should be appended rather than silently overwritten so that the change history remains inspectable.
 
 ### 12.3 Canonical URL
 
