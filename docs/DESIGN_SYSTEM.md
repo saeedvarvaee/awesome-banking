@@ -70,3 +70,28 @@ No external stock image, 3D scene, animation or book-cover asset should be copie
 - Avoid full-screen WebGL backgrounds and always-running animation.
 - Lazy-load non-critical imagery.
 - No essential content may depend on JavaScript.
+
+## Shared page-family treatment
+
+The shared stylesheet now applies the same visual language to the existing static page families:
+
+- Knowledge Hub and individual knowledge-domain pages.
+- Resource Library and Research & Data.
+- Dataset directory and institutional registers.
+- Learning paths and specialist banking.
+- Roadmap.
+- Bookshelf and book catalogue.
+
+Page-family treatments include ambient navy hero surfaces, restrained cyan/blue/violet lighting, translucent control panels, consistent card surfaces, focus and hover states, responsive grids, readable tables and reduced-motion fallbacks.
+
+## Bookshelf interaction and localization
+
+The bookshelf route includes localized search, sort and subject filters, locale-specific display labels for all 25 subject groups, result counts, empty-state feedback and copyright guidance. The original catalogue headings and Markdown content remain unchanged as the source of truth. Non-English routes expose an optional Google Translate link for the long English bibliography; this is clearly a machine-translation convenience rather than native translation.
+
+## Implementation constraints
+
+- No paid animation, image, 3D or translation service is required.
+- The hero globe and social identity marks use CSS and inline SVG.
+- Existing remote cover sources are retained; missing cover responses degrade to a designed placeholder.
+- Avoid introducing a full-screen WebGL scene or mandatory client-side runtime for decorative effects.
+- Keep content surfaces readable and use glass selectively for navigation, controls and elevated cards.
