@@ -82,7 +82,7 @@ The repository is organized into 35 independent knowledge guides. The full text 
 
 - [English website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Persian website](https://saeedvarvaee.github.io/awesome-banking/fa/) · [Arabic website](https://saeedvarvaee.github.io/awesome-banking/ar/)
 - [简体中文网站](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [Sitio en español](https://saeedvarvaee.github.io/awesome-banking/es/) · [हिन्दी वेबसाइट](https://saeedvarvaee.github.io/awesome-banking/hi/) · [Site français](https://saeedvarvaee.github.io/awesome-banking/fr/)
-- [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Resource library](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research and data](https://saeedvarvaee.github.io/awesome-banking/en/research/)
+- [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Resource library](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research and data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Learning paths](https://saeedvarvaee.github.io/awesome-banking/en/learning-paths/) · [Dataset catalogue](https://saeedvarvaee.github.io/awesome-banking/en/datasets/) · [Specialist banking](https://saeedvarvaee.github.io/awesome-banking/en/specialist-banking/)
 - [Open-source project catalogue](https://github.com/saeedvarvaee/awesome-banking/tree/main/src/data) · [Contributing guide](CONTRIBUTING.md) · [Report an issue](https://github.com/saeedvarvaee/awesome-banking/issues)
 
 ## Language editions
