@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+export function getStaticPaths(){return locales.map((locale)=>({params:{locale:locale.code}}));}
+const locale=Astro.params.locale??'en';
+const copy={
+en:{title:'Specialist Banking Practice',intro:'Advanced reference areas connecting technical banking knowledge to real operating responsibilities.',home:'Home',about:'About',language:'Language',open:'Open the full specialist guide'},
+fa:{title:'حوزه‌های تخصصی بانکداری',intro:'مرجع پیشرفته‌ای که دانش فنی بانکداری را به مسئولیت‌های واقعی در عملیات و مدیریت بانک پیوند می‌دهد.',home:'خانه',about:'درباره پروژه',language:'زبان',open:'مطالعه راهنمای تخصصی کامل'},
+ar:{title:'المجالات المصرفية المتخصصة',intro:'مرجع متقدم يربط المعرفة المصرفية الفنية بالمسؤوليات التشغيلية الفعلية.',home:'الرئيسية',about:'عن المشروع',language:'اللغة',open:'افتح الدليل المتخصص الكامل'},
+'zh-cn':{title:'银行专业领域',intro:'将银行专业知识与实际运营职责相连接的进阶参考资料。',home:'首页',about:'关于项目',language:'语言',open:'查看完整专业指南'},
+es:{title:'Práctica bancaria especializada',intro:'Referencias avanzadas que conectan el conocimiento técnico bancario con responsabilidades operativas reales.',home:'Inicio',about:'Acerca del proyecto',language:'Idioma',open:'Abrir la guía especializada'},
+hi:{title:'विशेषज्ञ बैंकिंग अभ्यास',intro:'उन्नत संदर्भ जो बैंकिंग तकनीकी ज्ञान को वास्तविक परिचालन जिम्मेदारियों से जोड़ते हैं।',home:'मुखपृष्ठ',about:'परियोजना के बारे में',language:'भाषा',open:'पूरा विशेषज्ञ मार्गदर्शक खोलें'},
+fr:{title:'Pratique bancaire spécialisée',intro:'Des références avancées reliant les connaissances bancaires techniques aux responsabilités opérationnelles réelles.',home:'Accueil',about:'À propos',language:'Langue',open:'Ouvrir le guide spécialisé complet'}
+}[locale]??{title:'Specialist Banking Practice',intro:'Advanced banking references.',home:'Home',about:'About',language:'Language',open:'Open guide'};
+const topics=[
+['Treasury, ALM and liquidity','Liquidity gap, LCR/NSFR, intraday funding, deposit behaviour, collateral, FTP, IRRBB, EVE/NII sensitivity and ALCO governance.','https://www.bis.org/bcbs/basel3.htm'],
+['Bank recovery and resolution','Recovery versus resolution, critical functions, resolvability, bail-in, bridge institutions, transfer tools, creditor hierarchy and cross-border coordination.','https://www.fsb.org/2014/10/r_141015/'],
+['Deposit insurance','Coverage eligibility, limits, depositor aggregation, payout, funding, risk-based premiums, subrogation and depositor protection.','https://www.iadi.org/en/core-principles-and-guidance/core-principles/'],
+['Trade finance','Documentary credits, collections, guarantees, UCP 600, URC 522, URDG 758, supply-chain finance, correspondent banking and TBML.','https://iccwbo.org/commission/banking-commission/'],
+['Islamic banking and finance','Murabaha, Ijara, Salam, Istisna, Musharaka, Mudaraba, sukuk, liquidity, Shariah governance and jurisdictional standards.','https://aaoifi.com/'],
+['Islamic financial services standards','Prudential standards, capital adequacy, liquidity, governance and supervisory guidance for Islamic financial institutions.','https://www.ifsb.org/']
+];
+---
+<BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} dir={locale==='fa'||locale==='ar'?'rtl':'ltr'} title={copy.title+' | Awesome Banking'} description={copy.intro}>
+<SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language}/>
+<main class="specialist-page"><header><a href={'/'+locale+'/'}>{copy.home}</a><p class="eyebrow">AWESOME BANKING / SPECIALIST KNOWLEDGE</p><h1>{copy.title}</h1><p>{copy.intro}</p></header><section>{topics.map((topic)=><article><h2>{topic[0]}</h2><p>{topic[1]}</p><a href={topic[2]} target="_blank" rel="noopener noreferrer">Primary institutional reference ↗</a></article>)}</section><footer><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/SPECIALIST_BANKING_COVERAGE.md" target="_blank" rel="noopener noreferrer">{copy.open} ↗</a></footer></main>
+</BaseLayout>
+<style>
+.specialist-page{min-height:100vh;background:#f5f7f9;color:#101827;padding-bottom:4rem}.specialist-page>header{padding:5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f5f7fa}.specialist-page header>a{color:#d6b36a;text-decoration:none}.eyebrow{margin-top:3rem;color:#d6b36a;font:.7rem var(--font-mono);letter-spacing:.15em}.specialist-page h1{font-size:clamp(2.5rem,6vw,5rem);margin:.5rem 0}.specialist-page header>p:last-child{max-width:800px;color:#c1cad7;line-height:1.9}.specialist-page section{max-width:1100px;margin:2rem auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1rem}.specialist-page article{padding:1.5rem;background:white;border:1px solid #e2e7ed}.specialist-page article h2{font-size:1.15rem}.specialist-page article p{color:#657184;line-height:1.8;font-size:.9rem}.specialist-page article a,.specialist-page footer a{color:#795c25;font-weight:650;text-decoration:none}.specialist-page footer{max-width:1100px;margin:2rem auto;padding:1.5rem;background:white}
+</style>
