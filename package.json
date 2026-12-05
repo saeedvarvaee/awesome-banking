@@ -20,7 +20,8 @@
     "sync:projects": "node scripts/sync-open-source-projects.mjs",
     "check:projects": "node scripts/sync-open-source-projects.mjs --check",
     "verify:projects": "node scripts/check-open-source-projects.mjs",
-    "check:domains": "node scripts/check-domain-docs.mjs"
+    "check:domains": "node scripts/check-domain-docs.mjs",
+    "test:datasets": "node scripts/check-datasets.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
