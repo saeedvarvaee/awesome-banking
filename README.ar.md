@@ -94,6 +94,12 @@ Awesome Banking مشروع معرفي مفتوح ومستقل يهدف إلى ت
 
 يرجى تقديم عنوان المصدر وناشره ورابطه الأصلي ونوعه ولغته وشروط الوصول والمجال المرتبط به.
 
+## فهرس الأبحاث ومقارنة البرمجيات
+
+- [فهرس الأبحاث والمنشورات](https://saeedvarvaee.github.io/awesome-banking/ar/research/publications/) · DOI والناشر والمؤلفون وتاريخ النشر ونوع الوثيقة.
+- [مقارنة البرمجيات المصرفية](https://saeedvarvaee.github.io/awesome-banking/ar/software/) · ترخيص SPDX ونشاط المستودع والإصدارات والدور المعماري ونموذج النشر.
+- [منهجية فهرس الأبحاث](docs/RESEARCH_PUBLICATION_INDEX.md) · [منهجية مقارنة البرمجيات](docs/SOFTWARE_COMPARISON_CATALOG.md)
+
 ## الترخيص
 
 يُنشر المشروع وفق الترخيص المحدد في ملف [LICENSE](LICENSE). وتبقى حقوق المواد الخارجية لأصحابها وناشريها الأصليين.
