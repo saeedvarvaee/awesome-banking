@@ -33,9 +33,33 @@
       "https://api.fdic.gov/banks/docs/"
     ],
     "methodologyUrl": "https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATASET_METADATA_CATALOG.md",
-    "verification": "Publisher-backed metadata snapshot documented in the dataset catalogue on 2026-12-05; dataset-level IMF and FDIC records remain partial.",
-    "analyticalImpact": "No observation values were changed. This entry makes the current catalogue coverage and its limits auditable.",
-    "limitations": "Not a provider-wide inventory; no bulk data retrieval, harmonisation, recalculation or independent reproduction is claimed.",
+    "verification": {
+      "en": "Publisher-backed metadata snapshot documented in the dataset catalogue on 2026-12-05; dataset-level IMF and FDIC records remain partial.",
+      "fa": "تصویر فراداده بر پایه صفحات ناشران در تاریخ ۲۰۲۶-۱۲-۰۵ در فهرست داده ثبت شده است. رکوردهای IMF و FDIC همچنان در سطح مجموعه‌داده ناقص‌اند.",
+      "ar": "تم توثيق لقطة البيانات الوصفية المستندة إلى صفحات الناشرين في فهرس البيانات بتاريخ 2026-12-05؛ ولا تزال سجلات صندوق النقد الدولي وFDIC جزئية على مستوى مجموعة البيانات.",
+      "zh-cn": "目录记录了截至2026-12-05、以发布方页面为依据的元数据快照；IMF 和 FDIC 记录仍为数据集级部分记录。",
+      "es": "La instantánea de metadatos respaldada por los editores quedó documentada en el catálogo el 2026-12-05; los registros del FMI y FDIC siguen siendo parciales a nivel de conjunto de datos.",
+      "hi": "प्रकाशक-स्रोतों पर आधारित मेटाडेटा स्नैपशॉट 2026-12-05 को कैटलॉग में दर्ज किया गया; IMF और FDIC रिकॉर्ड अभी डेटासेट स्तर पर आंशिक हैं।",
+      "fr": "Un instantané de métadonnées confirmé par les éditeurs a été documenté dans le catalogue le 2026-12-05 ; les entrées du FMI et de la FDIC restent partielles au niveau du jeu de données."
+    },
+    "analyticalImpact": {
+      "en": "No observation values were changed. This entry makes the current catalogue coverage and its limits auditable.",
+      "fa": "هیچ مقدار مشاهده‌ای تغییر نکرده است. این رکورد پوشش فعلی فهرست و محدودیت‌های آن را قابل بررسی می‌کند.",
+      "ar": "لم تتغير أي قيم رصدية. يجعل هذا الإدخال نطاق تغطية الفهرس الحالي وحدوده قابلاً للتدقيق.",
+      "zh-cn": "未更改任何观测值。本条使当前目录的覆盖范围及其限制可供审计。",
+      "es": "No se modificó ningún valor observado. Esta entrada permite auditar la cobertura actual del catálogo y sus límites.",
+      "hi": "किसी भी अवलोकन मान में बदलाव नहीं किया गया। यह प्रविष्टि कैटलॉग के मौजूदा कवरेज और सीमाओं का ऑडिट संभव बनाती है।",
+      "fr": "Aucune valeur observée n’a été modifiée. Cette entrée rend vérifiables la couverture actuelle du catalogue et ses limites."
+    },
+    "limitations": {
+      "en": "Not a provider-wide inventory; no bulk data retrieval, harmonisation, recalculation or independent reproduction is claimed.",
+      "fa": "این رکورد موجودی کامل ناشران نیست و ادعایی درباره دریافت انبوه داده، همسان‌سازی، محاسبه مجدد یا بازتولید مستقل ندارد.",
+      "ar": "ليس هذا جرداً شاملاً لمصادر البيانات؛ ولا يوجد ادعاء بتنزيل جماعي للبيانات أو توحيدها أو إعادة حسابها أو إعادة إنتاجها بشكل مستقل.",
+      "zh-cn": "这不是覆盖所有发布方的完整清单；不声称进行了批量数据获取、协调统一、重新计算或独立复现。",
+      "es": "No es un inventario exhaustivo de proveedores; no se afirma haber descargado datos en bloque, armonizado, recalculado ni reproducido resultados de forma independiente.",
+      "hi": "यह सभी प्रदाताओं की संपूर्ण सूची नहीं है; बड़े पैमाने पर डेटा प्राप्ति, सामंजस्य, पुनर्गणना या स्वतंत्र पुनरुत्पादन का दावा नहीं किया गया है।",
+      "fr": "Il ne s’agit pas d’un inventaire exhaustif des fournisseurs ; aucun téléchargement massif, harmonisation, recalcul ou reproduction indépendante n’est revendiqué."
+    },
     "observationsChanged": false
   }
 ]
