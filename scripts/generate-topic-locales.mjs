@@ -35,7 +35,7 @@ function readArray(name) {
 const categories = readArray('categories');
 if (categories.length !== 35) throw new Error('Expected 35 categories, found ' + categories.length);
 const totalTopics = categories.reduce((sum, item) => sum + item.topics.length, 0);
-const marker = (index) => 'ZXQBANKING' + String(index).padStart(4, '0') + 'QXZ';
+const marker = (index) => '@@@' + String(index).padStart(4, '0') + '@@@';
 async function translate(text, target) {
   const url = new URL('https://translate.googleapis.com/translate_a/single');
   url.searchParams.set('client', 'gtx'); url.searchParams.set('sl', 'en');
@@ -60,8 +60,9 @@ async function translateBatch(values, target) {
   const sourceText = values.map((value, index) => value + ' ' + marker(index)).join(' ');
   try {
     const translated = await translate(sourceText, target);
-    const pieces = translated.split(/ZXQBANKING\d{4}QXZ/i);
-    if (pieces.length === values.length + 1) return pieces.slice(0, -1).map((part) => part.trim());
+    const pieces = translated.split(/@@@\d{4}@@@/);
+    const candidates = pieces.slice(0, -1).map((part) => part.trim());
+    if (pieces.length === values.length + 1 && candidates.length === values.length && candidates.every((part) => part.length > 0)) return candidates;
     console.warn('Batch markers changed by translation service; using phrase-level fallback.');
   } catch (error) {
     console.warn('Batch translation fallback:', error.message);
