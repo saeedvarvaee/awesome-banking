@@ -326,6 +326,7 @@ const openSourceData = (() => {
 
 const showMonetaryDirectory = category.id === 'central-banking';
 const monetaryRegions = ['Africa', 'Asia-Pacific', 'Europe', 'Middle East', 'Americas', 'Caribbean', 'Regional'] as const;
+const supervisoryRegions = ['Africa', 'Asia-Pacific', 'Europe', 'Middle East', 'Americas', 'Caribbean', 'Regional'] as const;
 const relatedCategoryIds = [...new Set(related.flatMap((resource) => resource.categories))]
   .filter((id) => id !== category.id)
   .map((id) => ({ id, score: related.filter((resource) => resource.categories.includes(id)).length }))
@@ -1003,14 +1004,14 @@ const accessLabels = {
             <p class="section-kicker">07 / GLOBAL INSTITUTION DIRECTORY</p>
             <h3 id="monetary-directory-title">Central banks and monetary authorities</h3>
             <p class="directory-intro">A curated directory of official institutional websites. It includes national central banks, regional central banks and selected monetary authorities. It is not an exhaustive legal register. The BIS membership list covers 63 members; additional jurisdictions and regional institutions are included here. Always confirm the current mandate and jurisdiction on the institution’s own website.</p>
-            <div class="directory-source-links"><a href="https://www.bis.org/about/organisation/members" target="_blank" rel="noopener noreferrer">BIS member list ↗</a><a href="https://www.boj.or.jp/en/about/link/cb.htm" target="_blank" rel="noopener noreferrer">Bank of Japan directory ↗</a></div>
+            <div class="directory-source-links"><a href="https://www.bis.org/about/organisation/members" target="_blank" rel="noopener noreferrer">BIS member list ↗</a><a href="https://www.boj.or.jp/en/about/link/cb.htm" target="_blank" rel="noopener noreferrer">Bank of Japan directory ↗</a><a href="https://www.eba.europa.eu/risk-and-data-analysis/data/registers-and-other-list-institutions/credit-institutions-register" target="_blank" rel="noopener noreferrer">EBA credit institution register ↗</a><a href="https://www.eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register" target="_blank" rel="noopener noreferrer">EBA payment and e-money register ↗</a><a href="https://banks.data.fdic.gov/bankfind-suite/bankfind.html" target="_blank" rel="noopener noreferrer">FDIC BankFind ↗</a><a href="https://occ.treas.gov/topics/charters-and-licensing/financial-institution-lists/index-financial-institution-lists.html" target="_blank" rel="noopener noreferrer">OCC institution lists ↗</a><a href="https://www.ffiec.gov/NPW/" target="_blank" rel="noopener noreferrer">FFIEC National Information Center ↗</a><a href="https://www.iadi.org/en/about-iadi/members/" target="_blank" rel="noopener noreferrer">IADI deposit insurer members ↗</a></div>
             <div class="directory-groups">
               {monetaryRegions.map((region) => {
                 const entries = monetaryInstitutions.filter((item) => item.region === region);
                 return entries.length ? <section class="directory-region"><h4>{region} <span>{entries.length}</span></h4><div class="directory-grid">{entries.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction} · {item.type.replaceAll('-', ' ')}</small>{item.note ? <p>{item.note}</p> : null}</article>)}</div></section> : null;
               })}
             </div>
-            <section class="supervisory-directory"><h4>Separate supervisory and deposit-insurance authorities</h4><p>These bodies should not be mislabelled as central banks. Some central banks also supervise banks, while other jurisdictions assign supervision or deposit insurance to separate agencies.</p><div class="directory-grid">{supervisoryAuthorities.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction}</small><p>{item.role}</p></article>)}</div></section>
+            <section class="supervisory-directory"><h4>Supervisory, conduct, deposit-insurance and resolution authorities</h4><p>These bodies are grouped by jurisdiction and region. A central bank, prudential supervisor, conduct regulator, deposit insurer and resolution authority may be separate institutions. This is a discovery directory, not a legal register of licensed banks.</p>{supervisoryRegions.map((region) => { const entries = supervisoryAuthorities.filter((item) => item.region === region); return entries.length ? <section class="directory-region"><h4>{region} <span>{entries.length}</span></h4><div class="directory-grid">{entries.map((item) => <article><a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a><small>{item.jurisdiction}</small><p>{item.role}</p></article>)}</div></section> : null; })}</section>
           </section>
         ) : null}
         {guide.sustainableSections?.length ? (
