@@ -4,30 +4,112 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = await readFile(path.join(root, 'src/data/knowledge.ts'), 'utf8');
-// Parse the resource registry's one-record-per-line literal format without
-// importing TypeScript: this scheduled monitor runs before dependency install.
-function readField(line, name) {
-  const match = line.match(new RegExp('\\b' + name + ':\\s*(?:\\x27((?:\\\\.|[^\\x27\\\\])*)\\x27|"((?:\\\\.|[^"\\\\])*)")'));
-  return match ? (match[1] ?? match[2]) : undefined;
+// Read the TypeScript literal registry without importing TypeScript. This
+// workflow runs before dependency installation, so the parser stays Node-only.
+const resourcesMarker = source.indexOf('export const resources');
+const arrayOpen = source.indexOf('[', source.indexOf('=', resourcesMarker));
+if (resourcesMarker < 0 || arrayOpen < 0) {
+  throw new Error('Could not locate the canonical resources array in knowledge.ts.');
 }
 
-const resourcesMarker = source.indexOf('export const resources');
-if (resourcesMarker < 0) throw new Error('Could not locate the canonical resources array in knowledge.ts.');
+const resourceObjects = [];
+let objectDepth = 0;
+let nestedArrayDepth = 0;
+let quote = null;
+let escaped = false;
+let lineComment = false;
+let blockComment = false;
+let objectStart = -1;
 
-const entries = source.slice(resourcesMarker).split('\n').flatMap((line) => {
-  if (!line.trimStart().startsWith('{ id:')) return [];
-  const id = readField(line, 'id');
-  const title = readField(line, 'title');
-  const publisher = readField(line, 'publisher');
-  const url = readField(line, 'url');
-  // The six type-filter options share the id-only object shape; skip them.
-  if (!id || !title || !publisher || !url) return [];
+for (let index = arrayOpen + 1; index < source.length; index += 1) {
+  const character = source[index];
+  const next = source[index + 1];
+
+  if (lineComment) {
+    if (character.charCodeAt(0) === 10) lineComment = false;
+    continue;
+  }
+  if (blockComment) {
+    if (character === '*' && next === '/') {
+      blockComment = false;
+      index += 1;
+    }
+    continue;
+  }
+  if (quote) {
+    if (escaped) {
+      escaped = false;
+      continue;
+    }
+    if (character === '\\') {
+      escaped = true;
+      continue;
+    }
+    if (character === quote) quote = null;
+    continue;
+  }
+  if (character === '/' && next === '/') {
+    lineComment = true;
+    index += 1;
+    continue;
+  }
+  if (character === '/' && next === '*') {
+    blockComment = true;
+    index += 1;
+    continue;
+  }
+  if (character === "'" || character === '"' || character.charCodeAt(0) === 96) {
+    quote = character;
+    continue;
+  }
+  if (character === '[') {
+    nestedArrayDepth += 1;
+    continue;
+  }
+  if (character === ']') {
+    if (nestedArrayDepth === 0 && objectDepth === 0) break;
+    nestedArrayDepth -= 1;
+    continue;
+  }
+  if (character === '{') {
+    if (objectDepth === 0) objectStart = index;
+    objectDepth += 1;
+    continue;
+  }
+  if (character === '}') {
+    objectDepth -= 1;
+    if (objectDepth === 0 && objectStart >= 0) {
+      resourceObjects.push(source.slice(objectStart, index + 1));
+      objectStart = -1;
+    }
+  }
+}
+
+function readField(objectSource, name) {
+  const pattern = new RegExp('(?:\\b' + name + '\\b|"' + name + '")\\s*:\\s*(?:\\x27((?:\\\\.|[^\\x27\\\\])*)\\x27|"((?:\\\\.|[^"\\\\])*)")');
+  const match = objectSource.match(pattern);
+  return match?.[1] ?? match?.[2];
+}
+
+const entries = resourceObjects.map((objectSource) => {
+  const id = readField(objectSource, 'id');
+  const title = readField(objectSource, 'title');
+  const publisher = readField(objectSource, 'publisher');
+  const url = readField(objectSource, 'url');
+  if (!id || !title || !publisher || !url) {
+    throw new Error('A resource registry record is missing id, title, publisher or URL.');
+  }
+
+  const evidenceUrl = readField(objectSource, 'evidenceUrl');
+  if (evidenceUrl && (!readField(objectSource, 'sourceKind') || !readField(objectSource, 'basis'))) {
+    throw new Error('A provenance evidence URL is missing sourceKind or basis for ' + id);
+  }
+
   const resource = { id, title, publisher, url, linkType: 'resource' };
-  const evidenceUrl = readField(line, 'evidenceUrl');
   return evidenceUrl
     ? [resource, { id: id + '::provenance-evidence', title: title + ' — first-party evidence', publisher, url: evidenceUrl, linkType: 'provenance-evidence' }]
     : [resource];
-});
+}).flat();
 const unique = [...new Map(entries.map((entry) => [entry.id, entry])).values()];
 const queue = [...unique];
 const results = [];
