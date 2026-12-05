@@ -612,10 +612,13 @@ The following sources extend the directory beyond central-bank and supervisor ho
 
 #### Middle East
 
+- [Central Bank of Oman — licensed banks](https://cbo.gov.om/pages/licensedbanks.aspx) — official list covering local, foreign, specialised and Islamic banks/windows. It is not a full register of non-bank financial institutions.
 - [Central Bank of the UAE — licensing and register](https://centralbank.ae/en/licensing/) — searchable federal register and downloadable register material for licensed financial institutions. DIFC and ADGM firms have separate regulators and registers.
 
 #### Africa
 
+- [South African Reserve Bank / Prudential Authority — registered banks and representative offices](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/sa-registered-banks-and-representative-offices) — distinguishes registered banks, mutual banks, foreign branches, co-operative banks and representative offices. The authority notes that the list reflects the latest information available to it.
+- [Central Bank of Egypt — Banking Affairs](https://www.cbe.org.eg/en/financial-stability/licensing/banking-affairs) — official description of the bank-licensing and registration function. This is an authority page, not a public name-by-name register.
 - [Central Bank of Kenya — directory of licensed commercial banks, mortgage finance institutions and authorised non-operating bank holding companies](https://www.centralbank.go.ke/wp-content/uploads/2026/07/Directory-of-Licenced-Commercial-Banks-Mortgage-Finance-Institutions-and-Authorised-Non-Operating-Bank-Holding-Companies.pdf) — official dated directory published in July 2026. Treat it as a dated snapshot and check for a newer edition before use.
 
 #### Latin America and the Caribbean
