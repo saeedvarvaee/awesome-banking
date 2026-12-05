@@ -17,7 +17,7 @@ for (const item of publications) {
   }
   if (!Array.isArray(item.authors) || item.authors.length === 0 || item.authors.some((author) => !author || /authors listed/i.test(author))) failures.push(item.id + ': author list is not complete');
   if (!allowedSubjects.has(item.subject)) failures.push(item.id + ': unknown subject taxonomy ' + item.subject);
-  if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(item.date)) failures.push(item.id + ': invalid publication date ' + item.date);
+  if (item.date.length !== 10 || Number.isNaN(Date.parse(item.date))) failures.push(item.id + ': invalid publication date ' + item.date);
   if (item.doi) {
     if (!doiPattern.test(item.doi)) failures.push(item.id + ': malformed DOI ' + item.doi);
     if (dois.has(item.doi.toLowerCase())) failures.push('Duplicate DOI: ' + item.doi);
