@@ -21,7 +21,8 @@
     "check:projects": "node scripts/sync-open-source-projects.mjs --check",
     "verify:projects": "node scripts/check-open-source-projects.mjs",
     "check:domains": "node scripts/check-domain-docs.mjs",
-    "check:catalogues": "node scripts/check-catalogues.mjs"
+    "check:catalogues": "node scripts/check-catalogues.mjs",
+    "check:comparison": "node scripts/check-comparison-guides.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
