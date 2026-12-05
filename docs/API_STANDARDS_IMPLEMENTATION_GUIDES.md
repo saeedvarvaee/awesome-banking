@@ -62,7 +62,7 @@ The information model, REST API and transmission formats are versioned independe
 
 - **BIS:** [SDMX REST API v2](https://stats.bis.org/api-doc/v2/). Published specification 2.1.0, a subset of the official SDMX REST API 2.1. BIS data queries return SDMX 2.1 data. The BIS subset does not implement every optional SDMX resource.
 - **IMF:** [IMF Data APIs](https://data.imf.org/en/Resource-Pages/IMF-API). The IMF documents SDMX 2.1 and SDMX 3.0 APIs. Access and available collections depend on the portal and dataset.
-- **OECD:** [OECD data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html). SDMX-based API guidance updated 22 October 2026. Follow the Data Explorer query builder and each dataset's own structure.
+- **OECD:** [OECD data via API](https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html), updated 22 October 2026. The current [SDMX REST API v2.0.0](https://sdmx.oecd.org/public/swagger/index.html?urls.primaryName=v2) is published as OAS 3.0 and implements SDMX 3.0. Follow the Data Explorer query builder and each dataset's own structure.
 
 ## 4. OAuth 2.0, browser applications and FAPI
 
