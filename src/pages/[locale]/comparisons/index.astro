@@ -166,7 +166,7 @@ const copy = {
     translate: 'La traduction automatique facilite la lecture ; les définitions originales de l’éditeur prévalent.'
   }
 };
-const t = copy[locale] ?? copy.en;
+const t = copy[locale as keyof typeof copy] ?? copy.en;
 const indicators = [
   { id: 'NY.GDP.MKTP.CD', label: 'GDP (current US$)', unit: 'Current US dollars', frequency: 'Annual' },
   { id: 'NY.GDP.MKTP.KD.ZG', label: 'GDP growth (annual %)', unit: 'Percent', frequency: 'Annual' },
@@ -289,12 +289,12 @@ if (root) {
     return new Intl.NumberFormat(locale === 'zh-cn' ? 'zh-CN' : locale, options || { maximumFractionDigits: 2 }).format(n);
   };
   const indicators = [
-    { id: 'NY.GDP.MKTP.CD', unit: 'Current US dollars', format: 'currency' },
-    { id: 'NY.GDP.MKTP.KD.ZG', unit: 'Percent', format: 'percent' },
-    { id: 'FP.CPI.TOTL.ZG', unit: 'Percent', format: 'percent' },
-    { id: 'FS.AST.PRVT.GD.ZS', unit: 'Percent of GDP', format: 'percent' },
-    { id: 'FB.CBK.BRCH.P5', unit: 'Branches per 100,000 adults', format: 'number' },
-    { id: 'FX.OWN.TOTL.ZS', unit: 'Percent of population aged 15+', format: 'percent' }
+    { id: 'NY.GDP.MKTP.CD', unit: 'Current US dollars', frequency: 'Annual', format: 'currency' },
+    { id: 'NY.GDP.MKTP.KD.ZG', unit: 'Percent', frequency: 'Annual', format: 'percent' },
+    { id: 'FP.CPI.TOTL.ZG', unit: 'Percent', frequency: 'Annual', format: 'percent' },
+    { id: 'FS.AST.PRVT.GD.ZS', unit: 'Percent of GDP', frequency: 'Annual', format: 'percent' },
+    { id: 'FB.CBK.BRCH.P5', unit: 'Branches per 100,000 adults', frequency: 'Annual; availability varies', format: 'number' },
+    { id: 'FX.OWN.TOTL.ZS', unit: 'Percent of population aged 15+', frequency: 'Periodic Global Findex survey', format: 'percent' }
   ];
   const countrySelect = get('country-select');
   const countryRun = get('country-run');
@@ -357,7 +357,7 @@ if (root) {
       table.className = 'comparison-table';
       const thead = document.createElement('thead');
       const headRow = document.createElement('tr');
-      [labels.countryName, labels.value, labels.indicatorCode, labels.unit].forEach((item) => appendCell(headRow, item, 'th'));
+      [labels.countryName, labels.value, labels.indicatorCode, labels.unit, labels.frequency || 'Frequency'].forEach((item) => appendCell(headRow, item, 'th'));
       thead.appendChild(headRow);
       table.appendChild(thead);
       const tbody = document.createElement('tbody');
@@ -372,7 +372,7 @@ if (root) {
         }
         appendCell(row, value);
         appendCell(row, indicator);
-        appendCell(row, meta.unit);
+        appendCell(row, meta.unit);\n        appendCell(row, meta.frequency);
         tbody.appendChild(row);
       });
       table.appendChild(tbody);
