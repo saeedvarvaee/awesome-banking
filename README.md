@@ -20,7 +20,7 @@
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) · [Editorial Governance](https://saeedvarvaee.github.io/awesome-banking/en/governance/) · [Release & Data Updates](https://saeedvarvaee.github.io/awesome-banking/en/updates/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Country & Institution Comparisons](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [API & Standards Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) · [Editorial Governance](https://saeedvarvaee.github.io/awesome-banking/en/governance/) · [Release & Data Updates](https://saeedvarvaee.github.io/awesome-banking/en/updates/)
 
 </div>
 
@@ -222,8 +222,8 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 
 - [x] Build a dedicated research and publication index with DOI, publisher, authorship, publication date, document type, subject taxonomy and publisher-record links. The first curated snapshot contains 20 records, including 13 DOI-linked publications and seven official BIS working papers.
 - [x] Build a seven-language software comparison catalogue with repository SPDX metadata, last-push signals, GitHub release records, architecture roles, deployment models and explicit component boundaries. The first verified snapshot contains 12 projects.
-- [ ] Add interactive country and institution comparison views using documented public datasets.
-- [ ] Add API and standards implementation guides with versioned references.
+- [x] Add interactive country and institution comparison views using documented public datasets.
+- [x] Add API and standards implementation guides with versioned references.
 - [x] Establish a recurring editorial review cycle and contributor review process. **Delivered:** monthly scheduled review issues, weekly triage, quarterly coverage reviews, contributor intake and PR review standards, evidence requirements, reviewer responsibilities and conflict-of-interest controls. See [editorial governance](docs/EDITORIAL_GOVERNANCE.md) and the [seven-language governance page](https://saeedvarvaee.github.io/awesome-banking/en/governance/).
 - [x] Publish transparent release notes and dataset update logs. **Delivered:** a Keep a Changelog release history, structured localized release notes, and a dated dataset update log that distinguishes catalogue metadata changes from provider observation revisions. See [CHANGELOG.md](CHANGELOG.md), [dataset update log](docs/DATASET_UPDATE_LOG.md) and the [public updates page](https://saeedvarvaee.github.io/awesome-banking/en/updates/).
 
@@ -233,6 +233,8 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 - [Research & Publication Index](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/) · DOI, publisher, authorship, publication dates, document types and subject filters.
 - [Banking Software Comparison](https://saeedvarvaee.github.io/awesome-banking/en/software/) · SPDX license metadata, repository activity, release records, deployment models and architecture roles.
 - [Research index methodology](docs/RESEARCH_PUBLICATION_INDEX.md) · [Software comparison methodology](docs/SOFTWARE_COMPARISON_CATALOG.md)
+- [Country & Institution Comparison Workspace](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [Comparison methodology](docs/COUNTRY_INSTITUTION_COMPARISONS.md)
+- [API & Standards Implementation Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Versioned standards and API guide](docs/API_STANDARDS_IMPLEMENTATION_GUIDES.md)
 
 The two catalogues are generated from versioned structured records in `src/data/`. Their seven localized routes share one canonical data source. Bibliographic titles remain in their publication language; interface controls and taxonomy labels are localized. Software license identifiers and activity signals are snapshots, not legal or production-readiness certifications.
 
