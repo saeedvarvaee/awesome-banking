@@ -12,6 +12,17 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 
 **Full technical handbook:** [Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DEVELOPER_RESOURCES_APIS.md) — API architecture, banking domains, standards, provider portals, test tools, SDKs, data APIs, security, reliability, governance, Iran-specific integration boundaries and practical labs.
 
+### Versioned API and standards implementation guides
+
+The [seven-language API and standards guide](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) provides versioned references and implementation workflows for OpenAPI, SDMX, OAuth 2.0 security, FAPI 2.0, ISO 20022 and public financial-data APIs.
+
+- [Complete implementation guide and primary-source register](../API_STANDARDS_IMPLEMENTATION_GUIDES.md)
+- [ISO 20022 and Web APIs implementation best practices](https://www.iso20022.org/iso-20022-whitepapers)
+- [Official SDMX technical documentation and version matrix](https://docs.sdmx.org/latest/)
+- [OpenAPI specification version index](https://spec.openapis.org/oas/)
+
+The guide records specification versions separately from provider runtime API versions. Always verify the current provider profile, authentication requirements, data rights and jurisdictional rules before production integration.
+
 ### Banking and Open Finance API Standards
 - [UK Open Banking Standards](https://standards.openbanking.org.uk/) — Read/Write APIs, Open Data, Directory and security profiles.
 - [Berlin Group openFinance](https://berlin-group.org/standard/open-finance/) — Open finance API framework and implementation artefacts.
