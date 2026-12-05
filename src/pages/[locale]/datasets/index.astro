@@ -97,8 +97,8 @@ const frequencyKey = (value: string): string => value.toLowerCase().startsWith('
         {datasets.map((record) => (
           <article class="dataset-card" data-dataset-card data-provider={record.providerShort} data-frequency={frequencyKey(record.frequency)} data-search={(record.title + ' ' + record.provider + ' ' + record.datasetIdentifier + ' ' + (record.seriesIdentifier ?? '') + ' ' + record.description + ' ' + record.coverage).toLowerCase()}>
             <div class="card-topline"><span class="provider-tag">{record.providerShort}</span><span class="verification-state">{t.verified}</span></div>
-            <h2>{record.localizedTitle?.[locale] ?? record.title}</h2>
-            <p class="dataset-description">{record.localizedDescription?.[locale] ?? record.description}</p>
+            <h2>{locale === 'en' ? record.title : record.localizedTitle?.[locale] ?? record.title}</h2>
+            <p class="dataset-description">{locale === 'en' ? record.description : record.localizedDescription?.[locale] ?? record.description}</p>
             <dl class="metadata-grid">
               <div><dt>{t.provider}</dt><dd>{record.provider}</dd></div>
               <div><dt>{t.identifier}</dt><dd><code>{record.datasetIdentifier}</code>{record.seriesIdentifier ? <><br/><span class="exact-key">{t.seriesKey}: <code>{record.seriesIdentifier}</code></span></> : <span class="dimension-note">{t.dimensionKey}</span>}</dd></div>
