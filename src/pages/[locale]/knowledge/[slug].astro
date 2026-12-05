@@ -27,8 +27,8 @@ const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
 const related = resources.filter((resource) => resource.categories.includes(category.id));
 const domainMarkdownRawModules = import.meta.glob('../../../../docs/domains/*.md', { eager: true, query: '?raw', import: 'default' });
-const domainMarkdownPath = `../../../../docs/domains/${String(categories.findIndex((item) => item.id === category.id) + 1).padStart(2, '0')}-${category.id}.md`;
-const domainMarkdownRaw = domainMarkdownRawModules[domainMarkdownPath] as string | undefined;
+const domainMarkdownRawPath = `../../../../docs/domains/${String(categories.findIndex((item) => item.id === category.id) + 1).padStart(2, '0')}-${category.id}.md`;
+const domainMarkdownRaw = domainMarkdownRawModules[domainMarkdownRawPath] as string | undefined;
 const terminologyRows = (() => {
   const rows: { term: string; definition: string; source: string }[] = [];
   const seen = new Set<string>();
@@ -92,8 +92,8 @@ const relatedProjects = openSourceProjects.filter((project) => project.categorie
 const categoryNumber = String(categories.findIndex((item) => item.id === category.id) + 1).padStart(2, '0');
 
 const domainMarkdownModules = import.meta.glob('../../../../docs/domains/*.md', { eager: true });
-const domainMarkdownPath = `../../../../docs/domains/${categoryNumber}-${category.id}.md`;
-const domainMarkdownModule = domainMarkdownModules[domainMarkdownPath] as { Content?: any } | undefined;
+const domainMarkdownRawPath = `../../../../docs/domains/${categoryNumber}-${category.id}.md`;
+const domainMarkdownModule = domainMarkdownModules[domainMarkdownRawPath] as { Content?: any } | undefined;
 const DomainMarkdownContent = domainMarkdownModule?.Content;
 const hasSourceDomainDocument = Boolean(DomainMarkdownContent) && !['careers', 'glossaries', 'open-source'].includes(category.id);
 const sourceReferenceCopy = {
