@@ -220,12 +220,21 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 
 ### Longer-term product development
 
-- [ ] Build a dedicated research and publication index with DOI and publisher metadata.
-- [ ] Build a software comparison catalogue with verified licenses, release activity and architecture roles.
+- [x] Build a dedicated research and publication index with DOI, publisher, authorship, publication date, document type, subject taxonomy and publisher-record links. The first curated snapshot contains 20 records, including 13 DOI-linked publications and seven official BIS working papers.
+- [x] Build a seven-language software comparison catalogue with repository SPDX metadata, last-push signals, GitHub release records, architecture roles, deployment models and explicit component boundaries. The first verified snapshot contains 12 projects.
 - [ ] Add interactive country and institution comparison views using documented public datasets.
 - [ ] Add API and standards implementation guides with versioned references.
 - [ ] Establish a recurring editorial review cycle and contributor review process.
 - [ ] Publish transparent release notes and dataset update logs.
+
+
+## Research and software catalogues
+
+- [Research & Publication Index](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/) · DOI, publisher, authorship, publication dates, document types and subject filters.
+- [Banking Software Comparison](https://saeedvarvaee.github.io/awesome-banking/en/software/) · SPDX license metadata, repository activity, release records, deployment models and architecture roles.
+- [Research index methodology](docs/RESEARCH_PUBLICATION_INDEX.md) · [Software comparison methodology](docs/SOFTWARE_COMPARISON_CATALOG.md)
+
+The two catalogues are generated from versioned structured records in `src/data/`. Their seven localized routes share one canonical data source. Bibliographic titles remain in their publication language; interface controls and taxonomy labels are localized. Software license identifiers and activity signals are snapshots, not legal or production-readiness certifications.
 
 ---
 
@@ -242,6 +251,8 @@ awesome-banking/
 ├── docs/
 │   ├── INTERNATIONAL_BENCHMARK.md
 │   ├── DATA_AND_RESEARCH_SOURCES.md
+│   ├── RESEARCH_PUBLICATION_INDEX.md
+│   ├── SOFTWARE_COMPARISON_CATALOG.md
 │   ├── OPEN_SOURCE_BANKING_STACK.md
 │   ├── OPEN_SOURCE_PROJECT_CATALOG.md
 │   ├── CONTENT_MODEL.md
@@ -252,6 +263,7 @@ awesome-banking/
 ├── public/
 │   └── favicon.svg
 ├── scripts/
+│   ├── check-catalogues.mjs
 │   ├── check-data.mjs
 │   ├── check-open-source-projects.mjs
 │   ├── sync-open-source-projects.mjs
@@ -260,6 +272,8 @@ awesome-banking/
 │   ├── components/
 │   ├── data/
 │   │   ├── knowledge.ts
+│   │   ├── research-publications.json
+│   │   ├── software-comparison.json
 │   │   ├── open-source-projects.json
 │   │   ├── category-locales.ts
 │   │   └── locales.ts

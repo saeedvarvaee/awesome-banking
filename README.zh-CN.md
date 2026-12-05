@@ -94,6 +94,12 @@ Awesome Banking 是一个独立的开放知识项目，旨在系统整理银行�
 
 建议提交时包含准确标题、发布机构、原始链接、资源类型、语言、访问条件及相关领域。
 
+## 研究索引与软件比较
+
+- [研究与出版物索引](https://saeedvarvaee.github.io/awesome-banking/zh-cn/research/publications/) · DOI、出版商、作者、发布日期和文献类型。
+- [银行软件比较目录](https://saeedvarvaee.github.io/awesome-banking/zh-cn/software/) · SPDX 许可证、仓库活动、版本发布、架构角色和部署模式。
+- [研究索引方法](docs/RESEARCH_PUBLICATION_INDEX.md) · [软件比较方法](docs/SOFTWARE_COMPARISON_CATALOG.md)
+
 ## 许可证
 
 本项目依据 [LICENSE](LICENSE) 文件所列许可证发布。外部资料的版权仍归原始权利人及发布机构所有。

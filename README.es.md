@@ -94,6 +94,12 @@ Puede proponer recursos, corregir enlaces, informar de errores y mejorar las tra
 
 Incluya el título exacto, editor, enlace original, tipo de recurso, idioma, condiciones de acceso y área temática.
 
+## Índice de investigación y comparación de software
+
+- [Índice de investigación y publicaciones](https://saeedvarvaee.github.io/awesome-banking/es/research/publications/) · DOI, editorial, autores, fecha y tipo de documento.
+- [Comparador de software bancario](https://saeedvarvaee.github.io/awesome-banking/es/software/) · Licencia SPDX, actividad del repositorio, versiones, función arquitectónica y despliegue.
+- [Método del índice de investigación](docs/RESEARCH_PUBLICATION_INDEX.md) · [Método de comparación de software](docs/SOFTWARE_COMPARISON_CATALOG.md)
+
 ## Licencia
 
 El proyecto se distribuye bajo la licencia indicada en [LICENSE](LICENSE). Los derechos de los materiales externos pertenecen a sus respectivos titulares y editores.

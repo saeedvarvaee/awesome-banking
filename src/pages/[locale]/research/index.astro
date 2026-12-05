@@ -19,6 +19,16 @@ const copy = {
   fr: { title: 'Espace recherche et données', intro: 'Un point de départ pratique pour la recherche bancaire, les jeux de données officiels, les normes et les infrastructures financières.', home: 'Accueil', about: 'À propos', language: 'Langue', docs: 'Guides de recherche du projet', data: 'Portails officiels de données', standards: 'Normes et supervision', projects: 'Infrastructure open source', open: 'Ouvrir la source', note: 'Avant d’utiliser un jeu de données ou un logiciel, consultez les métadonnées, la méthodologie, la licence et la date de publication de la source originale.' },
 }[locale] ?? { title: 'Research & Data Desk', intro: 'Banking research and data references.', home: 'Home', about: 'About', language: 'Language', docs: 'Project guides', data: 'Official data portals', standards: 'Standards', projects: 'Open-source projects', open: 'Open source', note: 'Check the original source before use.' };
 
+const catalogueLinks = {
+ en: { publications: 'Research & Publication Index', publicationsDetail: 'Explore DOI-linked journal articles and institutional working papers with publisher, authorship, date and document-type metadata.', software: 'Banking Software Comparison', softwareDetail: 'Compare repository license identifiers, release activity, architecture roles and deployment models.', open: 'Open catalogue' },
+ fa: { publications: 'نمایه پژوهش‌ها و انتشارات', publicationsDetail: 'مقاله‌های دارای DOI و پژوهش‌های نهادی را همراه با ناشر، نویسندگان، تاریخ و نوع سند جست‌وجو کنید.', software: 'مقایسه نرم‌افزارهای بانکی', softwareDetail: 'شناسه مجوز مخزن، فعالیت انتشار، نقش معماری و مدل استقرار را مقایسه کنید.', open: 'ورود به فهرست' },
+ ar: { publications: 'فهرس الأبحاث والمنشورات', publicationsDetail: 'اكتشف المقالات المرتبطة بمعرّفات DOI وأوراق المؤسسات مع بيانات الناشر والمؤلفين والتاريخ ونوع الوثيقة.', software: 'مقارنة البرمجيات المصرفية', softwareDetail: 'قارن تراخيص المستودعات ونشاط الإصدارات والأدوار المعمارية ونماذج النشر.', open: 'فتح الفهرس' },
+ 'zh-cn': { publications: '研究与出版物索引', publicationsDetail: '检索带 DOI 的期刊文章和机构工作论文，并查看出版商、作者、日期和文献类型。', software: '银行软件比较目录', softwareDetail: '比较仓库许可证、版本活动、架构角色和部署模式。', open: '打开目录' },
+ es: { publications: 'Índice de investigación y publicaciones', publicationsDetail: 'Consulte artículos con DOI y documentos institucionales con editorial, autores, fecha y tipo documental.', software: 'Comparador de software bancario', softwareDetail: 'Compare licencias de repositorios, actividad de versiones, funciones arquitectónicas y despliegue.', open: 'Abrir catálogo' },
+ hi: { publications: 'शोध और प्रकाशन सूचकांक', publicationsDetail: 'DOI वाले जर्नल लेख और संस्थागत शोध-पत्र प्रकाशक, लेखक, तिथि और दस्तावेज़ प्रकार सहित खोजें।', software: 'बैंकिंग सॉफ्टवेयर तुलना', softwareDetail: 'रिपॉज़िटरी लाइसेंस, रिलीज़ गतिविधि, आर्किटेक्चर भूमिकाएँ और तैनाती मॉडल की तुलना करें।', open: 'सूची खोलें' },
+ fr: { publications: 'Index de recherche et de publications', publicationsDetail: 'Explorez les articles avec DOI et les documents institutionnels avec éditeur, auteurs, date et type.', software: 'Comparateur de logiciels bancaires', softwareDetail: 'Comparez les licences des dépôts, l’activité des versions, les rôles architecturaux et les déploiements.', open: 'Ouvrir le catalogue' }
+}[locale];
+
 const groups = [
   { title: copy.docs, items: [
     { name: 'International benchmark', detail: 'How the project compares with specialist directories, institutional data portals and financial infrastructure projects.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/INTERNATIONAL_BENCHMARK.md' },
@@ -68,6 +78,14 @@ const groups = [
       <h1>{copy.title}</h1>
       <p>{copy.intro}</p>
     </section>
+    <section class="research-feature-grid" aria-label="Specialist research catalogues">
+      <a class="research-feature" href={import.meta.env.BASE_URL + locale + '/research/publications/'}>
+        <span>01 / PUBLICATIONS</span><h2>{catalogueLinks.publications}</h2><p>{catalogueLinks.publicationsDetail}</p><strong>{catalogueLinks.open} ↗</strong>
+      </a>
+      <a class="research-feature" href={import.meta.env.BASE_URL + locale + '/software/'}>
+        <span>02 / SOFTWARE</span><h2>{catalogueLinks.software}</h2><p>{catalogueLinks.softwareDetail}</p><strong>{catalogueLinks.open} ↗</strong>
+      </a>
+    </section>
     <section class="library-content">
       {groups.map((group) => (
         <div class="resource-group">
@@ -107,3 +125,7 @@ const groups = [
     </section>
   </main>
 </BaseLayout>
+<style>
+.research-feature-grid{max-width:1180px;margin:2rem auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.research-feature{display:block;padding:1.5rem;background:#fff;border:1px solid #e1e6ed;color:#17263a;text-decoration:none;transition:border-color .2s,transform .2s}.research-feature:hover{border-color:#c9a96b;transform:translateY(-2px)}.research-feature>span{color:#98753b;font:.68rem var(--font-mono);letter-spacing:.13em}.research-feature h2{margin:.8rem 0 .45rem;font-size:1.25rem}.research-feature p{color:#687487;font-size:.84rem;line-height:1.8}.research-feature strong{display:inline-block;margin-top:.7rem;color:#795c25;font-size:.75rem}
+@media(max-width:850px){.research-feature-grid{margin-inline:var(--page-gutter);grid-template-columns:1fr}}
+</style>

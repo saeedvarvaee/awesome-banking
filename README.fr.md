@@ -94,6 +94,12 @@ Vous pouvez proposer une ressource, corriger un lien, signaler un problème ou a
 
 Merci d’indiquer le titre exact, l’éditeur, le lien d’origine, le type de ressource, la langue, les conditions d’accès et le domaine concerné.
 
+## Index de recherche et comparaison logicielle
+
+- [Index de recherche et de publications](https://saeedvarvaee.github.io/awesome-banking/fr/research/publications/) · DOI, éditeur, auteurs, date et type de document.
+- [Comparateur de logiciels bancaires](https://saeedvarvaee.github.io/awesome-banking/fr/software/) · Licence SPDX, activité du dépôt, versions, rôle architectural et déploiement.
+- [Méthode de l’index de recherche](docs/RESEARCH_PUBLICATION_INDEX.md) · [Méthode de comparaison logicielle](docs/SOFTWARE_COMPARISON_CATALOG.md)
+
 ## Licence
 
 Le projet est publié sous la licence indiquée dans [LICENSE](LICENSE). Les droits des ressources externes restent la propriété de leurs titulaires et éditeurs respectifs.
