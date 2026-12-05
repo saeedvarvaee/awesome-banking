@@ -12,6 +12,10 @@ A global research directory for banking, monetary economics, financial instituti
 
 **Full research handbook:** [Banking Research and Publications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_RESEARCH_PUBLICATIONS.md)
 
+### Research & Publication Index
+
+Use the [dedicated research and publication index](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/) for DOI-linked records, publisher metadata, authorship, publication date, document type and subject filters. The canonical records are maintained in `src/data/research-publications.json`; see [the metadata and editorial method](../RESEARCH_PUBLICATION_INDEX.md). DOI presence does not imply open access or peer-review status; each record states its document type and access note.
+
 ### International Research Institutions
 
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — central-bank cooperation, banking research, monetary and financial stability.
