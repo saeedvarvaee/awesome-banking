@@ -89,7 +89,7 @@ limitations:
 
 ## Implemented structured catalogue
 
-The production registry is `src/data/datasets.json`. Its schema is versioned and validated by `scripts/check-datasets.mjs` as part of CI. The current snapshot contains eight curated dataset or series records:
+The production registry is `src/data/datasets.json`. Its schema is versioned and validated by `scripts/check-datasets.mjs` as part of CI. The current snapshot contains twelve curated dataset or series records:
 
 | Provider | Dataset / series | Identifier | Frequency | Unit | Release cadence |
 |---|---|---|---|---|---|
@@ -101,6 +101,10 @@ The production registry is `src/data/datasets.json`. Its schema is versioned and
 | FRED / Federal Reserve | USD/EUR spot exchange rate | `DEXUSEU` | Daily | USD per EUR, NSA | Daily business days |
 | World Bank | GDP, current US dollars | `NY.GDP.MKTP.CD` | Annual | Current US$; API unit attribute is empty | Annual observations; release varies |
 | World Bank | Consumer-price inflation | `FP.CPI.TOTL.ZG` | Annual | Annual percent change | Annual observations; release varies |
+| World Bank / IMF FSI | Bank capital to assets ratio | `FB.BNK.CAPA.ZS` | Annual | Percent | Annual observations; release varies |
+| World Bank / IMF FSI | Bank nonperforming loans to gross loans | `FB.AST.NPER.ZS` | Annual | Percent | Annual observations; release varies |
+| World Bank WDI | Domestic credit to private sector | `FS.AST.PRVT.GD.ZS` | Annual | Percent of GDP | Annual observations; release varies |
+| World Bank / IMF FAS | Commercial bank branches per 100,000 adults | `FB.CBK.BRCH.P5` | Annual | Branches per 100,000 adults | Annual observations; release varies |
 
 ### Identifier and unit discipline
 
@@ -136,6 +140,10 @@ Each record MUST include provider, dataset identity, publisher URL, metadata URL
 - FRED observations API: https://fred.stlouisfed.org/docs/api/fred/series_observations.html
 - World Bank GDP indicator: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
 - World Bank inflation indicator: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+- World Bank / IMF FSI bank capital ratio: https://data.worldbank.org/indicator/FB.BNK.CAPA.ZS
+- World Bank / IMF FSI nonperforming-loan ratio: https://data.worldbank.org/indicator/FB.AST.NPER.ZS
+- World Bank domestic credit to private sector: https://data.worldbank.org/indicator/FS.AST.PRVT.GD.ZS
+- World Bank / IMF Financial Access Survey bank branches: https://data.worldbank.org/indicator/FB.CBK.BRCH.P5
 - World Bank Indicator API metadata: https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries
 
 The localized static catalogue is published at `/[locale]/datasets/`. It exposes provider and frequency filters, source links, exact identifiers where available, authentication notes, formats, metadata caveats and source methodology. The registry is a curated discovery catalogue; it does not mirror observations or promise live data freshness.
