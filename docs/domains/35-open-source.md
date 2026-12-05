@@ -8,7 +8,7 @@
 
 ## Banking Software Comparison Catalogue
 
-The [seven-language software comparison catalogue](https://saeedvarvaee.github.io/awesome-banking/en/software/) provides a curated, source-linked comparison of repository license identifiers, recent push activity, available GitHub release records, architecture roles, deployment models and component boundaries. Canonical comparison records are stored in `src/data/software-comparison.json`. Read the [verification and comparison methodology](../SOFTWARE_COMPARISON_CATALOG.md). Repository metadata is a discovery signal, not a legal review or production certification.
+The [seven-language software comparison catalogue](https://saeedvarvaee.github.io/awesome-banking/en/software/) provides a curated, source-linked comparison of repository license identifiers, recent push activity, available GitHub release records, architecture roles, deployment models and component boundaries. Canonical comparison records are stored in `src/data/software-comparison.json`. Read the [verification and comparison methodology](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/SOFTWARE_COMPARISON_CATALOG.md). Repository metadata is a discovery signal, not a legal review or production certification.
 
 ## 35. Open-Source Banking, Financial Software and Developer Communities
 
