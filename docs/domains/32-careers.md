@@ -1,3 +1,5 @@
+[← Previous: Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) · [Next: Banking in Different Regions →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
+
 ## 32. Banking Careers and Professional Development
 
 A practical guide to career paths, role requirements, professional skills and evidence of competence across banks, financial institutions and financial technology companies.
