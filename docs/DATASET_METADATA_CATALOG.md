@@ -85,3 +85,57 @@ limitations:
 6. Record revisions, breaks, rebasing and methodology changes.
 7. Follow attribution, reuse and licensing terms.
 8. Keep retrieval, publication and verification dates separate.
+
+
+## Implemented structured catalogue
+
+The production registry is `src/data/datasets.json`. Its schema is versioned and validated by `scripts/check-datasets.mjs` as part of CI. The current snapshot contains eight curated dataset or series records:
+
+| Provider | Dataset / series | Identifier | Frequency | Unit | Release cadence |
+|---|---|---|---|---|---|
+| BIS | Locational banking statistics | Topic `LBS`; series key is dimension-dependent | Quarterly | USD; verify series scale | Quarterly, calendar-based |
+| BIS | Consolidated banking statistics | Topic `CBS`; series key is dimension-dependent | Quarterly | USD; verify series scale | Quarterly, calendar-based |
+| ECB | USD/EUR spot reference rate | `EXR.D.USD.EUR.SP00.A` | Daily | USD per EUR; see unit caveat in registry | Daily publication days |
+| FRED / Federal Reserve | 10-year Treasury constant-maturity yield | `DGS10` | Daily | Percent, NSA | Daily business days |
+| FRED / Federal Reserve | Effective federal funds rate | `FEDFUNDS` | Monthly | Percent, NSA | Monthly |
+| FRED / Federal Reserve | USD/EUR spot exchange rate | `DEXUSEU` | Daily | USD per EUR, NSA | Daily business days |
+| World Bank | GDP, current US dollars | `NY.GDP.MKTP.CD` | Annual | Current US$; API unit attribute is empty | Annual observations; release varies |
+| World Bank | Consumer-price inflation | `FP.CPI.TOTL.ZG` | Annual | Annual percent change | Annual observations; release varies |
+
+### Identifier and unit discipline
+
+- BIS `LBS` and `CBS` are topic identifiers, not universal time-series keys. A valid series key requires the selected dimensions from the publisher's DSD. The registry therefore stores a null `seriesIdentifier` and a mandatory explanation rather than inventing a key.
+- ECB's exact key is copied from the ECB Data Portal. The series dimensions describe USD against EUR, while the portal's displayed unit metadata has shown a base-period attribute (`99Q1=100`). The registry flags this as partial verification and preserves the caveat instead of silently asserting a clean unit field.
+- The World Bank GDP indicator title states current US dollars, while the sample Indicator API response returns an empty `unit` field. The registry preserves both facts and flags the metadata discrepancy.
+- FRED series identifiers, observation frequency and units are copied from their series pages. FRED API observation requests require a registered API key.
+- World Bank indicator codes are exact publisher identifiers. Standard Indicators API requests support JSON and XML without an API key.
+
+### Required registry contract
+
+Each record MUST include provider, dataset identity, publisher URL, metadata URL, geographic and population coverage, observation frequency, unit and scale, dataset identifier, exact series identifier or an explicit dimension-dependent explanation, update cadence, API protocol, endpoint, authentication, supported formats, methodology URL, limitations, last verification date and translations for all six non-English locales. The following distinctions are mandatory:
+
+1. Observation frequency is not release cadence.
+2. Dataset/topic identifiers are not necessarily series identifiers.
+3. An empty publisher unit field must not be silently filled from a title without preserving the discrepancy.
+4. Coverage is series- and period-specific; do not imply complete country coverage.
+5. API access must describe authentication and supported formats.
+6. Retrieval date, publisher release date and editorial verification date are separate concepts.
+7. A partial verification status is preferable to a fabricated value.
+
+### Official technical references
+
+- BIS LBS scope, quarterly frequency, USD units and reporting-country aggregation: https://data.bis.org/topics/LBS and https://data.bis.org/faq
+- BIS CBS scope and quarterly metadata: https://data.bis.org/topics/CBS
+- BIS SDMX REST API v2 documentation: https://stats.bis.org/api-doc/v2/
+- BIS LBS data structure definition: https://www.bis.org/pages/statistics/lbs-data-structure-definition.pdf
+- ECB exact USD/EUR series key: https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A
+- ECB SDMX API: https://data.ecb.europa.eu/help/api/overview
+- FRED DGS10: https://fred.stlouisfed.org/series/DGS10
+- FRED FEDFUNDS: https://fred.stlouisfed.org/series/FEDFUNDS
+- FRED DEXUSEU: https://fred.stlouisfed.org/series/DEXUSEU
+- FRED observations API: https://fred.stlouisfed.org/docs/api/fred/series_observations.html
+- World Bank GDP indicator: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+- World Bank inflation indicator: https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+- World Bank Indicator API metadata: https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries
+
+The localized static catalogue is published at `/[locale]/datasets/`. It exposes provider and frequency filters, source links, exact identifiers where available, authentication notes, formats, metadata caveats and source methodology. The registry is a curated discovery catalogue; it does not mirror observations or promise live data freshness.
