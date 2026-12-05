@@ -4,8 +4,14 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const source = await readFile(path.join(root, 'src/data/knowledge.ts'), 'utf8');
-const entries = [...source.matchAll(/\{ id: '([^']+)', title: '([^']+)', publisher: '([^']+)', url: '([^']+)'/g)]
-  .map((match) => ({ id: match[1], title: match[2], publisher: match[3], url: match[4] }));
+const entries = [...source.matchAll(/\{ id: '([^']+)', title: '([^']+)', publisher: '([^']+)', url: '([^']+)'([\s\S]*?)\}/g)]
+  .flatMap((match) => {
+    const resource = { id: match[1], title: match[2], publisher: match[3], url: match[4], linkType: 'resource' };
+    const evidenceUrl = match[5].match(/evidenceUrl:\s*'([^']+)'/)?.[1];
+    return evidenceUrl
+      ? [resource, { id: match[1] + '::provenance-evidence', title: match[2] + ' — first-party evidence', publisher: match[3], url: evidenceUrl, linkType: 'provenance-evidence' }]
+      : [resource];
+  });
 const unique = [...new Map(entries.map((entry) => [entry.id, entry])).values()];
 const queue = [...unique];
 const results = [];
@@ -65,7 +71,7 @@ const summary = { checkedAt: report.checkedAt, total: report.total, summary: rep
 console.log(JSON.stringify(summary, null, 2));
 if (process.env.GITHUB_STEP_SUMMARY) {
   const lines = [
-    '## Curated resource link health',
+    '## Curated resource and provenance-evidence link health',
     '',
     '- Checked at: ' + report.checkedAt,
     '- Total URLs: ' + report.total,
@@ -75,7 +81,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Inconclusive: ' + report.summary.inconclusive,
     '- Other responses requiring review: ' + report.summary.review,
     '',
-    'HTTP reachability is not an editorial review of source authority, content or freshness.',
+    'HTTP reachability is not an editorial review of source authority, content or freshness. Provenance evidence links are checked for reachability separately from the resource destination.',
   ];
   await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }
