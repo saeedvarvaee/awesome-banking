@@ -16,6 +16,7 @@ requireText('src/pages/[locale]/comparisons/index.astro', [
   "https://api.worldbank.org/v2/country?format=json&per_page=400",
   "https://api.worldbank.org/v2/country/",
   "https://api.fdic.gov/banks/institutions?",
+  'NAME:"',
   "https://api.fdic.gov/banks/financials?",
   'NY.GDP.MKTP.CD',
   'NY.GDP.MKTP.KD.ZG',
