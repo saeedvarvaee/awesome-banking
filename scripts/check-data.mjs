@@ -129,6 +129,12 @@ for (const resource of resources) {
   if (resource.canonicalUrl && !/^https:\/\//.test(resource.canonicalUrl)) failures.push('canonicalUrl must use HTTPS: ' + resource.id);
   if (resource.difficulty && !['introductory', 'intermediate', 'advanced', 'reference'].includes(resource.difficulty)) failures.push('Invalid difficulty for ' + resource.id);
   if (resource.maintenanceStatus && !['active', 'stable', 'limited', 'archived', 'unknown'].includes(resource.maintenanceStatus)) failures.push('Invalid maintenanceStatus for ' + resource.id);
+  if (!Array.isArray(resource.provenanceReviewHistory) || resource.provenanceReviewHistory.length === 0) failures.push('Missing provenance review history for ' + resource.id);
+  for (const entry of resource.provenanceReviewHistory ?? []) {
+    if (!isValidIsoDate(entry.date)) failures.push('Invalid provenance review-history date for ' + resource.id);
+    if (!['metadata-added', 'metadata-rechecked', 'needs-primary-source'].includes(entry.action)) failures.push('Invalid provenance review-history action for ' + resource.id);
+    if (typeof entry.note !== 'string' || entry.note.trim().length < 20) failures.push('Missing provenance review-history note for ' + resource.id);
+  }
   if (resource.provenance !== undefined) {
     const provenance = resource.provenance;
     const sourceKinds = ['official-institution', 'regulator', 'standards-body', 'official-data', 'professional-association', 'open-source-project', 'publisher', 'research-institution'];
@@ -158,4 +164,5 @@ if (failures.length) {
   process.exit(1);
 }
 const provenanceCount = resources.filter((resource) => resource.provenance !== undefined).length;
-console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' provenance records and six localized summaries per resource; metadata types, dates, URLs and taxonomy references checked.');
+const historyCount = resources.filter((resource) => Array.isArray(resource.provenanceReviewHistory) && resource.provenanceReviewHistory.length > 0).length;
+console.log('Resource registry validation passed: ' + categoryIds.length + ' canonical categories, ' + resources.length + ' resources, ' + provenanceCount + ' provenance records, ' + historyCount + ' review-history records and six localized summaries per resource; metadata types, dates, URLs and taxonomy references checked.');
