@@ -16,7 +16,7 @@ Reference: [ISO 20022 and Web APIs: Implementation Best Practices, 10 June 2025]
 
 ### Versioned references
 
-- [OpenAPI Specification 3.2.1](https://spec.openapis.org/oas/), the latest version listed by the official OpenAPI specification index at the review date.
+- [OpenAPI Specification 3.2.1](https://spec.openapis.org/oas/v3.2.1.html), published 10 September 2026. The [official version index](https://spec.openapis.org/oas/) lists 3.2.1 as the latest version at the review date.
 - [OpenAPI Specification 3.1.1](https://spec.openapis.org/oas/v3.1.1.html), a fixed version still encountered in provider contracts and tooling.
 - [JSON Schema Draft 2020-12](https://json-schema.org/draft/2020-12).
 - [AsyncAPI](https://www.asyncapi.com/), for event-driven interfaces. Pin the exact version used by each contract.
