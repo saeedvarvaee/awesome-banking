@@ -8,7 +8,7 @@ export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
 }
 
-const locale = Astro.params.locale ?? 'en';
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
 const datasets = datasetRegistry.datasets;
 const copy = {
@@ -21,13 +21,47 @@ const copy = {
   fr: { title: 'Catalogue de jeux de données bancaires', kicker: 'DONNÉES OFFICIELLES / MÉTADONNÉES DES SÉRIES', intro: 'Catalogue traçable de jeux de données officiels bancaires, financiers et macroéconomiques. Identifiants, unités, couverture, fréquence des observations, calendrier de diffusion et accès API sont enregistrés séparément.', home: 'Accueil', about: 'À propos', language: 'Langue', search: 'Rechercher un jeu de données, un identifiant ou un fournisseur', provider: 'Organisme fournisseur', allProviders: 'Tous les organismes', frequency: 'Fréquence des observations', allFrequencies: 'Toutes les fréquences', coverage: 'Couverture', unit: 'Unité et échelle', identifier: 'Identifiant du jeu / de la série', cadence: 'Calendrier de diffusion et de mise à jour', api: 'Accès API', authentication: 'Authentification', formats: 'Formats', methodology: 'Méthodologie et structure des données', source: 'Source officielle', limitations: 'Périmètre et limites', lastVerified: 'Date de vérification des métadonnées', verified: 'Métadonnées de la source vérifiées', seriesKey: 'Identifiant exact de la série', dimensionKey: 'Identifiant dépendant des dimensions', noSeries: 'Aucune clé de série unique ne s’applique à l’ensemble du jeu. Consultez la structure du fournisseur et copiez la clé de la série choisie.', noResults: 'Aucun jeu de données ne correspond à ces filtres.', total: 'jeux de données catalogués', note: 'La fréquence des observations ne correspond pas au calendrier de diffusion. Les valeurs inconnues restent explicitement inconnues. Un identifiant n’est qualifié d’exact que s’il est publié par la source.', openApi: 'Ouvrir la documentation API', openSource: 'Ouvrir la page officielle des données', status: 'État de vérification éditoriale', filters: 'Filtrer le catalogue', all: 'Tous' }
 };
 const t = copy[locale] ?? copy.en;
-const frequencyLabels = {
+const frequencyLabels: Record<string, Record<string, string>> = {
   daily: { fa: 'روزانه', ar: 'يومي', 'zh-cn': '每日', es: 'Diaria', hi: 'दैनिक', fr: 'Quotidienne' },
   monthly: { fa: 'ماهانه', ar: 'شهري', 'zh-cn': '每月', es: 'Mensual', hi: 'मासिक', fr: 'Mensuelle' },
   quarterly: { fa: 'فصلی', ar: 'ربع سنوي', 'zh-cn': '每季度', es: 'Trimestral', hi: 'त्रैमासिक', fr: 'Trimestrielle' },
   annual: { fa: 'سالانه', ar: 'سنوي', 'zh-cn': '每年', es: 'Anual', hi: 'वार्षिक', fr: 'Annuelle' }
 };
-const apiLabels = {
+const coverageTranslations: Record<string, Record<string, string>> = {
+  'bis-locational-banking-statistics': { fa: 'کشورهای گزارش‌دهنده و طرف‌های مقابل در بیش از ۲۰۰ حوزه قضایی؛ داده‌های تجمیعی در سطح کشور', ar: 'البلدان المبلغة والأطراف المقابلة في أكثر من 200 ولاية قضائية؛ بيانات مجمعة على مستوى البلدان', 'zh-cn': '报告国及 200 多个司法辖区的交易对手；国家层面的汇总数据', es: 'Países declarantes y contrapartes en más de 200 jurisdicciones; datos agregados por país', hi: '200 से अधिक क्षेत्राधिकारों के रिपोर्टिंग देश और प्रतिपक्ष; देश-स्तरीय समेकित आँकड़े', fr: 'Pays déclarants et contreparties dans plus de 200 juridictions ; données agrégées par pays' },
+  'bis-consolidated-banking-statistics': { fa: 'گروه‌های بانکی بین‌المللی و طرف‌های مقابل در چارچوب آمار تلفیقی BIS؛ پوشش کشور و دوره به سری بستگی دارد', ar: 'المجموعات المصرفية الدولية والأطراف المقابلة ضمن إطار إحصاءات BIS الموحدة؛ تختلف التغطية حسب السلسلة', 'zh-cn': 'BIS 合并银行统计框架内的国际银行集团及交易对手；国家和期间覆盖因序列而异', es: 'Grupos bancarios internacionales y contrapartes del marco consolidado del BIS; cobertura variable por serie', hi: 'BIS समेकित बैंकिंग ढाँचे के अंतरराष्ट्रीय बैंकिंग समूह और प्रतिपक्ष; कवरेज श्रृंखला के अनुसार बदलता है', fr: 'Groupes bancaires internationaux et contreparties du cadre consolidé de la BRI ; couverture variable selon la série' },
+  'ecb-exr-usd-eur-daily': { fa: 'نرخ مرجع نقدی دلار آمریکا در برابر یورو؛ تاریخچه در صفحه سری منتشر می‌شود', ar: 'سعر الصرف المرجعي الفوري للدولار الأمريكي مقابل اليورو؛ السجل التاريخي في صفحة السلسلة', 'zh-cn': '美元兑欧元参考即期汇率；历史区间见序列页面', es: 'Tipo de referencia al contado USD/EUR; el historial figura en la página de la serie', hi: 'USD/EUR संदर्भ स्पॉट दर; ऐतिहासिक अवधि श्रृंखला पृष्ठ पर उपलब्ध है', fr: 'Taux de référence au comptant USD/EUR ; historique disponible sur la page de la série' },
+  'fred-dgs10': { fa: 'بازار اوراق خزانه‌داری آمریکا؛ بازده با سررسید ثابت ۱۰ ساله', ar: 'سوق سندات الخزانة الأمريكية؛ عائد الاستحقاق الثابت لعشر سنوات', 'zh-cn': '美国国债市场；10 年期固定期限收益率', es: 'Mercado de bonos del Tesoro de EE. UU.; rendimiento a vencimiento constante de 10 años', hi: 'अमेरिकी ट्रेजरी बाजार; 10-वर्षीय स्थिर परिपक्वता प्रतिफल', fr: 'Marché des titres du Trésor américain ; rendement à échéance constante de 10 ans' },
+  'fred-fedfunds': { fa: 'ایالات متحده؛ نرخ مؤثر بازار وجوه فدرال', ar: 'الولايات المتحدة؛ سعر سوق الأموال الفيدرالية الفعلي', 'zh-cn': '美国；联邦基金市场有效利率', es: 'Estados Unidos; tipo efectivo del mercado de fondos federales', hi: 'संयुक्त राज्य; फेडरल फंड्स बाजार की प्रभावी दर', fr: 'États-Unis ; taux effectif du marché des fonds fédéraux' },
+  'fred-dexuseu': { fa: 'نرخ خرید ظهرگاهی نیویورک، دلار آمریکا به ازای هر یورو', ar: 'سعر الشراء عند الظهر في نيويورك، دولار أمريكي لكل يورو', 'zh-cn': '纽约中午买入价，每欧元对应美元', es: 'Tipo comprador al mediodía en Nueva York, dólares por euro', hi: 'न्यूयॉर्क दोपहर खरीद दर, प्रति यूरो अमेरिकी डॉलर', fr: 'Cours acheteur de midi à New York, dollars par euro' },
+  'world-bank-wdi-gdp-current-usd': { fa: 'کشورها، قلمروها و مناطق دارای داده؛ شروع و پایان دوره برای هر اقتصاد متفاوت است', ar: 'البلدان والأقاليم والتجمعات الإقليمية التي تتوفر لها بيانات؛ تختلف الفترات حسب الاقتصاد', 'zh-cn': '有报告数据的国家、地区及区域汇总；各经济体的起止年份不同', es: 'Países, territorios y agregados regionales con datos; el periodo varía por economía', hi: 'डेटा वाले देश, क्षेत्र और क्षेत्रीय समूह; प्रत्येक अर्थव्यवस्था की अवधि अलग है', fr: 'Pays, territoires et agrégats régionaux disposant de données ; période variable selon l’économie' },
+  'world-bank-wdi-inflation': { fa: 'کشورها و مناطق دارای مشاهدات گزارش‌شده؛ دسترس‌پذیری و سال آغازین متفاوت است', ar: 'البلدان والمناطق ذات المشاهدات المبلّغ عنها؛ يختلف التوفر وسنة البداية', 'zh-cn': '有报告观测值的国家和地区；数据可用性及起始年份各不相同', es: 'Países y regiones con observaciones; disponibilidad y año inicial variables', hi: 'रिपोर्ट किए गए अवलोकनों वाले देश और क्षेत्र; उपलब्धता और प्रारंभ वर्ष अलग-अलग', fr: 'Pays et régions disposant d’observations ; disponibilité et année de début variables' }
+};
+const unitTranslations: Record<string, Record<string, string>> = {
+  bisUsd: { fa: 'دلار آمریکا؛ واحد و مقیاس هر سری باید جداگانه بررسی شود', ar: 'الدولار الأمريكي؛ يجب التحقق من وحدة ومقياس كل سلسلة', 'zh-cn': '美元；须逐条核验序列单位与尺度', es: 'Dólares estadounidenses; comprobar unidad y escala de cada serie', hi: 'अमेरिकी डॉलर; प्रत्येक श्रृंखला की इकाई और पैमाना अलग से जाँचें', fr: 'Dollars américains ; vérifier l’unité et l’échelle de chaque série' },
+  percent: { fa: 'درصد، بدون تعدیل فصلی', ar: 'نسبة مئوية، دون تعديل موسمي', 'zh-cn': '百分比，未经季节调整', es: 'Porcentaje, sin ajuste estacional', hi: 'प्रतिशत, मौसमी समायोजन के बिना', fr: 'Pourcentage, non désaisonnalisé' },
+  usdEur: { fa: 'دلار آمریکا به ازای هر یورو؛ نرخ نقدی و بدون تعدیل فصلی', ar: 'دولار أمريكي لكل يورو؛ سعر فوري دون تعديل موسمي', 'zh-cn': '每欧元对应美元；即期汇率，未经季节调整', es: 'Dólares por euro; tipo al contado, sin ajuste estacional', hi: 'प्रति यूरो अमेरिकी डॉलर; स्पॉट दर, मौसमी समायोजन के बिना', fr: 'Dollars par euro ; taux au comptant, non désaisonnalisé' },
+  currentUsd: { fa: 'دلار جاری آمریکا؛ فیلد واحد در API بانک جهانی خالی گزارش شده است', ar: 'دولارات أمريكية جارية؛ حقل الوحدة في واجهة البنك الدولي فارغ', 'zh-cn': '现价美元；世界银行 API 的单位字段为空', es: 'Dólares estadounidenses corrientes; el campo de unidad de la API está vacío', hi: 'वर्तमान अमेरिकी डॉलर; विश्व बैंक API का इकाई फ़ील्ड खाली है', fr: 'Dollars américains courants ; le champ unité de l’API est vide' },
+  annualPercent: { fa: 'تغییر سالانه بر حسب درصد', ar: 'التغير السنوي بالنسبة المئوية', 'zh-cn': '年度百分比变化', es: 'Variación porcentual anual', hi: 'वार्षिक प्रतिशत परिवर्तन', fr: 'Variation annuelle en pourcentage' }
+};
+const cadenceTranslations: Record<string, Record<string, string>> = {
+  bis: { fa: 'انتشار فصلی؛ تاریخ هدف در تقویم انتشار BIS اعلام می‌شود', ar: 'إصدار ربع سنوي؛ تُعلن المواعيد المستهدفة في تقويم إصدارات BIS', 'zh-cn': '按季度发布；目标日期见 BIS 发布日历', es: 'Publicación trimestral; fechas objetivo en el calendario del BIS', hi: 'त्रैमासिक प्रकाशन; लक्षित तिथियाँ BIS कैलेंडर में', fr: 'Publication trimestrielle ; dates cibles dans le calendrier de la BRI' },
+  daily: { fa: 'در روزهای کاری؛ زمان انتشار را از صفحه سری بررسی کنید و احتمال بازنگری را در نظر بگیرید', ar: 'في أيام العمل؛ راجع صفحة السلسلة لموعد النشر مع مراعاة المراجعات', 'zh-cn': '工作日更新；具体发布时间见序列页面，并注意可能修订', es: 'Días hábiles; consulte la página de la serie y tenga en cuenta posibles revisiones', hi: 'कार्यदिवसों में; प्रकाशन समय श्रृंखला पृष्ठ पर देखें और संशोधनों की संभावना रखें', fr: 'Jours ouvrés ; consulter la page de la série et tenir compte des révisions possibles' },
+  monthly: { fa: 'ماهانه؛ تاریخ انتشار بعدی در صفحه FRED نمایش داده می‌شود و داده ممکن است بازنگری شود', ar: 'شهرياً؛ يعرض FRED موعد الإصدار التالي وقد تُراجع البيانات', 'zh-cn': '每月更新；FRED 页面显示下次发布日期，数据可能修订', es: 'Mensual; FRED muestra la próxima fecha y los datos pueden revisarse', hi: 'मासिक; FRED पृष्ठ अगली रिलीज़ तिथि दिखाता है और डेटा संशोधित हो सकता है', fr: 'Mensuelle ; FRED indique la prochaine date et les données peuvent être révisées' },
+  annual: { fa: 'مشاهدات سالانه؛ زمان انتشار و بازنگری بر اساس منبع و کشور متفاوت است', ar: 'مشاهدات سنوية؛ يختلف توقيت الإصدار والمراجعة حسب المصدر والبلد', 'zh-cn': '年度观测；发布时间和修订因来源及经济体而异', es: 'Observaciones anuales; publicación y revisiones varían según fuente y economía', hi: 'वार्षिक अवलोकन; प्रकाशन और संशोधन स्रोत तथा अर्थव्यवस्था के अनुसार बदलते हैं', fr: 'Observations annuelles ; diffusion et révisions variables selon la source et l’économie' }
+};
+const localizedCoverage = (record) => locale === 'en' ? record.coverage : coverageTranslations[record.id]?.[locale] ?? record.coverage;
+const localizedUnit = (record) => {
+  if (locale === 'en') return record.unit;
+  const key = record.id.startsWith('bis-') ? 'bisUsd' : record.id === 'fred-dgs10' || record.id === 'fred-fedfunds' ? 'percent' : record.id === 'ecb-exr-usd-eur-daily' || record.id === 'fred-dexuseu' ? 'usdEur' : record.id === 'world-bank-wdi-gdp-current-usd' ? 'currentUsd' : 'annualPercent';
+  return unitTranslations[key]?.[locale] ?? record.unit;
+};
+const localizedCadence = (record) => {
+  if (locale === 'en') return record.updateCadence;
+  const key = record.id.startsWith('bis-') ? 'bis' : record.id === 'fred-fedfunds' ? 'monthly' : record.id.startsWith('fred-') ? 'daily' : 'annual';
+  return cadenceTranslations[key]?.[locale] ?? record.updateCadence;
+};
+const apiLabels: Record<string, Record<string, string>> = {
   bis: { fa: 'API عمومی SDMX نسخه ۲.۱ و دریافت گروهی CSV و SDMX', ar: 'واجهة SDMX عامة الإصدار 2.1 وتنزيلات CSV وSDMX مجمعة', 'zh-cn': '公共 SDMX 2.1 API，并支持批量下载 CSV 与 SDMX', es: 'API SDMX pública 2.1 y descargas masivas CSV y SDMX', hi: 'सार्वजनिक SDMX 2.1 API तथा CSV और SDMX के थोक डाउनलोड', fr: 'API SDMX publique 2.1 et téléchargements groupés CSV et SDMX' },
   ecb: { fa: 'API عمومی SDMX ۲.۱، بدون نیاز به کلید API', ar: 'واجهة SDMX 2.1 عامة دون الحاجة إلى مفتاح API', 'zh-cn': '公共 SDMX 2.1 API，无需 API 密钥', es: 'API SDMX 2.1 pública, sin clave API', hi: 'सार्वजनिक SDMX 2.1 API, API कुंजी आवश्यक नहीं', fr: 'API SDMX 2.1 publique, sans clé API' },
   fred: { fa: 'API REST با کلید ثبت‌شده FRED', ar: 'واجهة REST تتطلب مفتاح FRED مسجلاً', 'zh-cn': 'REST API，需要注册的 FRED 密钥', es: 'API REST con clave FRED registrada', hi: 'REST API के लिए पंजीकृत FRED कुंजी आवश्यक', fr: 'API REST avec une clé FRED enregistrée' },
@@ -67,10 +101,10 @@ const frequencyKey = (value) => value.toLowerCase().startsWith('daily') ? 'daily
             <dl class="metadata-grid">
               <div><dt>{t.provider}</dt><dd>{record.provider}</dd></div>
               <div><dt>{t.identifier}</dt><dd><code>{record.datasetIdentifier}</code>{record.seriesIdentifier ? <><br/><span class="exact-key">{t.seriesKey}: <code>{record.seriesIdentifier}</code></span></> : <span class="dimension-note">{t.dimensionKey}</span>}</dd></div>
-              <div><dt>{t.coverage}</dt><dd>{record.coverage}</dd></div>
+              <div><dt>{t.coverage}</dt><dd>{localizedCoverage(record)}</dd></div>
               <div><dt>{t.frequency}</dt><dd>{localFrequency(record.frequency)}</dd></div>
-              <div><dt>{t.unit}</dt><dd>{record.unit}</dd></div>
-              <div><dt>{t.cadence}</dt><dd>{record.updateCadence}</dd></div>
+              <div><dt>{t.unit}</dt><dd>{localizedUnit(record)}</dd></div>
+              <div><dt>{t.cadence}</dt><dd>{localizedCadence(record)}</dd></div>
               <div class="wide-field"><dt>{t.api}</dt><dd>{localizedApi(record)}<br/><code class="endpoint">{record.apiEndpoint}</code><span class="auth-note">{t.authentication}: {record.apiAuthentication}</span></dd></div>
               <div><dt>{t.formats}</dt><dd>{record.formats.join(' · ')}</dd></div>
               <div><dt>{t.status}</dt><dd>{record.verification} · {record.lastVerified}</dd></div>
