@@ -377,3 +377,85 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 @media (prefers-reduced-motion: reduce) {
   .book-card, .dataset, .directory-card, .learning-grid > article, .book-card .cover-link img { transition: none; }
 }
+
+
+/* Cross-route editorial and discovery system */
+:root{
+ --ab-ink:#132238;
+ --ab-muted:#64748b;
+ --ab-line:rgba(143,163,190,.28);
+ --ab-surface:rgba(255,255,255,.9);
+ --ab-shadow:0 14px 36px rgba(18,39,68,.075);
+ --ab-radius:20px;
+}
+:is(.knowledge-hero,.category-hero,.library-hero,.data-hero,.directory-hero,.roadmap-hero){
+ position:relative;isolation:isolate;overflow:hidden;
+ background:
+  radial-gradient(ellipse at 82% 18%,rgba(70,157,255,.23),transparent 30%),
+  radial-gradient(ellipse at 12% 90%,rgba(166,139,250,.16),transparent 34%),
+  linear-gradient(125deg,#070c17,#111d30 62%,#1a2c46);
+ color:#f5f7fb;
+}
+:is(.knowledge-hero,.category-hero,.library-hero,.data-hero,.directory-hero,.roadmap-hero):after{
+ content:"";position:absolute;z-index:-1;inset:auto -6rem -12rem auto;width:26rem;aspect-ratio:1;border:1px solid rgba(140,193,255,.18);border-radius:50%;
+ box-shadow:0 0 0 2.5rem rgba(140,193,255,.025),0 0 0 5rem rgba(140,193,255,.018),inset 0 0 4rem rgba(87,155,255,.08);pointer-events:none
+}
+:is(.knowledge-hero,.category-hero,.library-hero,.data-hero,.directory-hero,.roadmap-hero) .eyebrow,
+:is(.knowledge-hero,.category-hero,.library-hero,.data-hero,.directory-hero,.roadmap-hero) .section-kicker{color:#e4c783}
+:is(.knowledge-content,.library-content,.directory-content,.catalogue-section,.books-featured,.books-catalog){position:relative}
+:is(.knowledge-toolbar,.library-controls,.directory-controls,.book-library-controls){
+ border:1px solid rgba(150,171,199,.3);border-radius:18px;
+ background:linear-gradient(145deg,rgba(255,255,255,.93),rgba(240,246,253,.8));
+ box-shadow:0 12px 32px rgba(20,42,72,.065),inset 0 1px #fff;
+ backdrop-filter:blur(16px) saturate(140%);
+}
+:is(.knowledge-search,.library-controls input,.library-controls select,.directory-controls input,.directory-controls select,.directory-controls button){
+ min-height:46px;border-radius:12px;border:1px solid #dce5f0;background:rgba(255,255,255,.92);color:#17243a
+}
+:is(.knowledge-card,.resource-card,.dataset,.directory-card,.roadmap-item,.learning-grid>article,.glossary-resource-card){
+ border:1px solid var(--ab-line);border-radius:17px;
+ background:linear-gradient(150deg,rgba(255,255,255,.97),rgba(243,248,254,.86));
+ box-shadow:0 10px 28px rgba(20,42,72,.055),inset 0 1px #fff;
+ transition:transform .23s ease,border-color .23s ease,box-shadow .23s ease;
+}
+:is(.knowledge-card,.resource-card,.dataset,.directory-card,.learning-grid>article,.glossary-resource-card):hover{
+ border-color:rgba(87,155,255,.48);box-shadow:0 19px 42px rgba(30,66,112,.12);transform:translateY(-3px)
+}
+:is(.resource-filter,.directory-controls button,.knowledge-card-link,.text-link,.translate-link,.library-translate){
+ transition:background-color .2s ease,border-color .2s ease,color .2s ease
+}
+:is(.resource-filter,.directory-controls button){
+ border-radius:999px;border:1px solid #d8e1ed;background:rgba(255,255,255,.88);color:#42516a
+}
+:is(.resource-filter.is-active,.directory-controls button[aria-pressed="true"]){
+ border-color:rgba(65,132,230,.55);background:linear-gradient(120deg,rgba(87,155,255,.16),rgba(66,216,232,.12));color:#163d73
+}
+:is(.knowledge-empty,.directory-empty){
+ padding:2rem;border:1px dashed #b8c8dc;border-radius:17px;background:rgba(255,255,255,.75);color:#53647b;text-align:center
+}
+:is(.terminology-table-shell,.careers-table-wrap){overflow-x:auto;border:1px solid #dce4ef;border-radius:16px;background:rgba(255,255,255,.92);box-shadow:var(--ab-shadow)}
+:is(.terminology-table,.careers-table){width:100%;border-collapse:collapse}
+:is(.terminology-table,.careers-table) th{background:#edf3fa;color:#233b5b}
+:is(.terminology-table,.careers-table) td,:is(.terminology-table,.careers-table) th{padding:.8rem;border-bottom:1px solid #e3eaf2;text-align:start;vertical-align:top}
+:is(.glossary-section,.field-guide,.careers-guide-intro,.glossary-guide,.open-source-guide){scroll-margin-top:6rem}
+:is(.glossary-section-heading,.roadmap-group-heading){border-bottom:1px solid var(--ab-line)}
+:is(.data-note,.directory-warning,.roadmap-note,.terminology-note){border-radius:14px}
+:is(.dataset-links,.resource-categories,.access-links){display:flex;flex-wrap:wrap;gap:.5rem}
+:is(.dataset-links a,.resource-categories a){border:1px solid rgba(87,155,255,.2);border-radius:999px;padding:.35rem .65rem;background:rgba(87,155,255,.06);color:#315f9b}
+:is(.roadmap-legend,.roadmap-updated,.checked-date){color:#64748b}
+:is(.roadmap-item,.resource-card,.dataset,.directory-card){overflow-wrap:anywhere}
+:is(.knowledge-card,.resource-card,.dataset,.directory-card,.book-card,.learning-grid>article) :is(a:focus-visible,button:focus-visible){outline-offset:4px}
+@media(max-width:760px){
+ :is(.knowledge-hero,.category-hero,.library-hero,.data-hero,.directory-hero,.roadmap-hero){padding-inline:1.15rem}
+ :is(.knowledge-grid,.dataset-grid,.directory-grid,.learning-grid){grid-template-columns:repeat(2,minmax(0,1fr))}
+ :is(.knowledge-toolbar,.library-controls,.directory-controls){padding:.8rem}
+}
+@media(max-width:520px){
+ :is(.knowledge-grid,.dataset-grid,.directory-grid,.learning-grid){grid-template-columns:1fr}
+ :is(.knowledge-hero,.category-hero,.library-hero,.data-hero,.directory-hero,.roadmap-hero){padding-block:3.5rem}
+ :is(.terminology-table,.careers-table){min-width:620px}
+}
+@media(prefers-reduced-motion:reduce){
+ :is(.knowledge-card,.resource-card,.dataset,.directory-card,.roadmap-item,.learning-grid>article,.glossary-resource-card){transition:none}
+ :is(.knowledge-card,.resource-card,.dataset,.directory-card,.learning-grid>article):hover{transform:none}
+}
