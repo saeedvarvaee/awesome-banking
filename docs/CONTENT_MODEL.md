@@ -865,6 +865,7 @@ The object contains:
 - `sourceKind`: a controlled classification such as official institution, regulator, standards body, official data portal, professional association, open-source project, publisher or research institution.
 - `basis`: the type of first-party evidence used, such as an official site, official documentation, official standards page, official data portal or official repository.
 - `evidenceUrl`: an HTTPS first-party page that supports the source-origin classification.
+- `claimScope`: the narrow claim the evidence supports, such as publisher identity, institutional role, regulatory authority, standard-setting authority, official data publication, professional-association identity or repository ownership. This prevents a homepage link from being treated as evidence for unrelated claims.
 
 The evidence URL may be the same as the resource URL when the official landing page itself is the evidence. Do not use a search result, aggregator, badge, logo, or third-party description as first-party provenance evidence. Do not infer a license, endorsement, technical quality, regulatory approval or current maintenance status from this field.
 
