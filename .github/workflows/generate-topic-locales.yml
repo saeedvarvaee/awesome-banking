@@ -15,8 +15,8 @@ permissions:
 
 # Each run is independent. A previous slow translation run must not block a corrected generator.
 concurrency:
-  group: topic-localization-${{ github.ref }}-${{ github.run_id }}
-  cancel-in-progress: false
+  group: topic-localization-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   generate:

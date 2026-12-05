@@ -88,12 +88,15 @@ async function translateBatch(values, target, context) {
 
   const output = new Array(values.length);
   let next = 0;
-  const workers = Array.from({ length: Math.min(3, values.length) }, async () => {
+  let completed = 0;
+  const workers = Array.from({ length: Math.min(10, values.length) }, async () => {
     while (next < values.length) {
       const index = next++;
       output[index] = await translate(values[index], target);
       if (!output[index]?.trim()) throw new Error('Empty fallback translation for ' + context + '/' + index);
-      await pause(120);
+      completed++;
+      if (completed % 10 === 0 || completed === values.length) console.log('Translated ' + completed + '/' + values.length + ' phrases for ' + context + '.');
+      await pause(80);
     }
   });
   await Promise.all(workers);
