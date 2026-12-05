@@ -1,0 +1,603 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+import { institutionDirectories } from '../../../data/institution-directories';
+
+export function getStaticPaths() {
+  return locales.map((item) => ({ params: { locale: item.code } }));
+}
+
+const locale = Astro.params.locale ?? 'en';
+const rtl = locale === 'fa' || locale === 'ar';
+const copy = {
+  en: {
+    title: 'Country & Institution Comparisons',
+    intro: 'Explore comparable country indicators from the World Bank and compare US insured-bank balance-sheet snapshots from the FDIC. Every result retains its source, identifier, unit and observation period.',
+    home: 'Home', about: 'About', language: 'Language',
+    countryTitle: 'Country indicator comparison', countryIntro: 'Select two to eight economies, one documented World Bank indicator and a single observation year. The comparison uses the same indicator and year for every selected economy.',
+    countries: 'Economies', countriesLoading: 'Loading country list from the World Bank…', indicator: 'Indicator', year: 'Observation year', load: 'Compare countries', loading: 'Loading official observations…',
+    countryEmpty: 'Choose at least two economies and run the comparison.', countryError: 'The World Bank API could not be reached. Check your connection and try again.', countryNoData: 'The publisher returned no observation for this indicator, year and economy selection.',
+    countryName: 'Economy', value: 'Observed value', indicatorCode: 'Series code', unit: 'Unit', source: 'Source', selected: 'Selected economies',
+    bankTitle: 'US insured-bank comparison', bankIntro: 'Search FDIC-insured institutions, select up to four banks and compare their latest available quarterly balance-sheet records. This view is limited to US FDIC-insured institutions.',
+    bankSearch: 'Search bank name', search: 'Search FDIC banks', searchLoading: 'Searching FDIC records…', searchHint: 'Enter at least two characters. Search results are returned by the FDIC public API.',
+    bankResults: 'Matching institutions', add: 'Select for comparison', compareBanks: 'Compare selected banks', bankLoading: 'Retrieving FDIC financial records…',
+    bankEmpty: 'Search for institutions and select at least two banks.', bankError: 'The FDIC API could not be reached. Check your connection and try again.',
+    metric: 'Financial item', reportingDate: 'Reporting date', assets: 'Total assets', liabilities: 'Total liabilities', deposits: 'Total deposits', equity: 'Total equity capital',
+    bankUnit: 'USD thousands, as reported', bankNote: 'Financial values are taken from FDIC quarterly financial records. Reporting dates are shown for each institution. If dates differ, do not treat the columns as a same-period peer comparison. Field definitions and Call Report instructions control interpretation.',
+    registersTitle: 'Compare official institution registers', registersIntro: 'Compare the coverage and access characteristics of official supervisory and institution-register sources. This is a comparison of source directories, not a determination of an institution’s licence or current legal status.',
+    registerSelect: 'Choose up to three registers', authority: 'Publishing authority', region: 'Region', jurisdiction: 'Jurisdiction', registerType: 'Register type', institutionTypes: 'Institution classes', coverage: 'Documented coverage', access: 'Data access', cadence: 'Published update cadence', checked: 'Source checked', official: 'Official source',
+    registerEmpty: 'Select at least two registers to compare.', registerLimit: 'Select no more than three registers.',
+    noteTitle: 'Comparability and data limitations',
+    note: 'Country observations are retrieved directly from the World Bank Indicators API v2 at the time of use. Missing observations are not estimated or filled. Country indicators may differ in methodology, coverage and revision policy. The FDIC view covers US insured institutions only. Official register directories are discovery sources, not consolidated licensing databases. None of these comparisons is investment, legal or supervisory advice.',
+    worldBank: 'World Bank API documentation', fdic: 'FDIC API documentation', registerDirectory: 'Institution register directory',
+    translate: 'Automatic translation is a convenience; original publisher definitions take precedence.'
+  },
+  fa: {
+    title: 'مقایسه کشورها و نهادهای مالی',
+    intro: 'شاخص‌های قابل مقایسه کشورها را از بانک جهانی بررسی کنید و صورت وضعیت مالی بانک‌های بیمه‌شده آمریکا را بر پایه داده‌های FDIC مقایسه کنید. هر نتیجه همراه با منبع، شناسه، واحد و دوره مشاهده نمایش داده می‌شود.',
+    home: 'خانه', about: 'درباره پروژه', language: 'زبان',
+    countryTitle: 'مقایسه شاخص‌های کشورها', countryIntro: 'دو تا هشت اقتصاد، یک شاخص مستند بانک جهانی و یک سال مشاهده انتخاب کنید. برای همه کشورها از همان شاخص و همان سال استفاده می‌شود.',
+    countries: 'اقتصادها', countriesLoading: 'دریافت فهرست کشورها از بانک جهانی…', indicator: 'شاخص', year: 'سال مشاهده', load: 'مقایسه کشورها', loading: 'دریافت داده‌های رسمی…',
+    countryEmpty: 'حداقل دو اقتصاد انتخاب و مقایسه را اجرا کنید.', countryError: 'دسترسی به API بانک جهانی ممکن نشد. اتصال را بررسی و دوباره تلاش کنید.', countryNoData: 'ناشر برای این شاخص، سال و مجموعه کشورها مشاهده‌ای برنگرداند.',
+    countryName: 'کشور یا اقتصاد', value: 'مقدار مشاهده‌شده', indicatorCode: 'کد سری', unit: 'واحد', source: 'منبع', selected: 'اقتصادهای انتخاب‌شده',
+    bankTitle: 'مقایسه بانک‌های بیمه‌شده آمریکا', bankIntro: 'بانک‌های تحت پوشش FDIC را جست‌وجو کنید، حداکثر چهار بانک برگزینید و آخرین رکورد فصلی ترازنامه آن‌ها را مقایسه کنید. این بخش فقط بانک‌های بیمه‌شده در ایالات متحده را پوشش می‌دهد.',
+    bankSearch: 'جست‌وجوی نام بانک', search: 'جست‌وجو در بانک‌های FDIC', searchLoading: 'جست‌وجوی رکوردهای FDIC…', searchHint: 'حداقل دو نویسه وارد کنید. نتایج از API عمومی FDIC دریافت می‌شوند.',
+    bankResults: 'نهادهای منطبق', add: 'انتخاب برای مقایسه', compareBanks: 'مقایسه بانک‌های انتخاب‌شده', bankLoading: 'دریافت داده‌های مالی FDIC…',
+    bankEmpty: 'نهادها را جست‌وجو و دست‌کم دو بانک انتخاب کنید.', bankError: 'دسترسی به API اداره بیمه سپرده‌های آمریکا ممکن نشد. اتصال را بررسی کنید.',
+    metric: 'قلم مالی', reportingDate: 'تاریخ گزارش', assets: 'کل دارایی‌ها', liabilities: 'کل بدهی‌ها', deposits: 'کل سپرده‌ها', equity: 'کل سرمایه', 
+    bankUnit: 'هزار دلار آمریکا، مطابق گزارش ناشر', bankNote: 'مقادیر مالی از رکوردهای فصلی FDIC دریافت می‌شوند. تاریخ گزارش هر نهاد جداگانه نمایش داده می‌شود. اگر تاریخ‌ها متفاوت باشند، ستون‌ها را مقایسه هم‌دوره تلقی نکنید. تعریف متغیرها و دستورالعمل گزارش‌دهی مبنای تفسیر است.',
+    registersTitle: 'مقایسه فهرست‌های رسمی نهادهای مالی', registersIntro: 'دامنه پوشش و شیوه دسترسی فهرست‌های رسمی نهادهای ناظر و پایگاه‌های ثبت مؤسسات را مقایسه کنید. این مقایسه درباره مشخصات منابع است، نه تأیید مجوز یا وضعیت حقوقی فعلی یک مؤسسه.',
+    registerSelect: 'حداکثر سه فهرست انتخاب کنید', authority: 'نهاد منتشرکننده', region: 'منطقه', jurisdiction: 'حوزه قضایی', registerType: 'نوع فهرست', institutionTypes: 'طبقه مؤسسات', coverage: 'دامنه پوشش مستند', access: 'روش دسترسی به داده', cadence: 'تناوب به‌روزرسانی اعلام‌شده', checked: 'تاریخ بررسی منبع', official: 'منبع رسمی',
+    registerEmpty: 'برای مقایسه حداقل دو فهرست انتخاب کنید.', registerLimit: 'بیش از سه فهرست انتخاب نکنید.',
+    noteTitle: 'محدودیت‌ها و قابلیت مقایسه',
+    note: 'مشاهدات کشورها هنگام استفاده مستقیماً از API نسخه ۲ شاخص‌های بانک جهانی دریافت می‌شوند. داده‌های مفقود تخمین زده یا جایگزین نمی‌شوند. روش‌شناسی، پوشش و سیاست بازنگری شاخص‌ها ممکن است متفاوت باشد. بخش FDIC فقط مؤسسات بیمه‌شده آمریکا را پوشش می‌دهد. فهرست‌های رسمی ابزار کشف منبع‌اند و پایگاه یکپارچه مجوزها نیستند. این مقایسه‌ها توصیه سرمایه‌گذاری، حقوقی یا نظارتی نیستند.',
+    worldBank: 'مستندات API بانک جهانی', fdic: 'مستندات API اداره FDIC', registerDirectory: 'فهرست نهادهای ثبت و نظارت',
+    translate: 'ترجمه خودکار صرفاً برای سهولت است و تعریف اصلی ناشر اولویت دارد.'
+  },
+  ar: {
+    title: 'مقارنة البلدان والمؤسسات المالية',
+    intro: 'استكشف مؤشرات البلدان من البنك الدولي وقارن لقطات الميزانيات للبنوك الأمريكية المؤمّنة وفق بيانات FDIC. يحتفظ كل ناتج بالمصدر والمعرّف والوحدة وفترة الرصد.',
+    home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة',
+    countryTitle: 'مقارنة مؤشرات البلدان', countryIntro: 'اختر اقتصادين إلى ثمانية اقتصادات ومؤشراً موثقاً من البنك الدولي وسنة رصد واحدة. يُستخدم المؤشر والسنة نفسيهما لجميع الاقتصادات.',
+    countries: 'الاقتصادات', countriesLoading: 'جارٍ تحميل قائمة البلدان من البنك الدولي…', indicator: 'المؤشر', year: 'سنة الرصد', load: 'قارن البلدان', loading: 'جارٍ تحميل المشاهدات الرسمية…',
+    countryEmpty: 'اختر اقتصادين على الأقل ثم نفّذ المقارنة.', countryError: 'تعذر الوصول إلى واجهة البنك الدولي. تحقق من الاتصال وحاول مجدداً.', countryNoData: 'لم يُرجع الناشر مشاهدة لهذا المؤشر والسنة والاختيار.',
+    countryName: 'الاقتصاد', value: 'القيمة المرصودة', indicatorCode: 'رمز السلسلة', unit: 'الوحدة', source: 'المصدر', selected: 'الاقتصادات المحددة',
+    bankTitle: 'مقارنة البنوك الأمريكية المؤمّنة', bankIntro: 'ابحث عن المؤسسات المؤمّنة لدى FDIC، واختر حتى أربعة بنوك وقارن أحدث سجلاتها الفصلية للميزانية. يقتصر هذا العرض على المؤسسات الأمريكية المؤمّنة لدى FDIC.',
+    bankSearch: 'ابحث باسم البنك', search: 'ابحث في بنوك FDIC', searchLoading: 'جارٍ البحث في سجلات FDIC…', searchHint: 'أدخل حرفين على الأقل. تُسترجع النتائج من واجهة FDIC العامة.',
+    bankResults: 'المؤسسات المطابقة', add: 'اختر للمقارنة', compareBanks: 'قارن البنوك المحددة', bankLoading: 'جارٍ استرجاع البيانات المالية من FDIC…',
+    bankEmpty: 'ابحث عن المؤسسات واختر بنكين على الأقل.', bankError: 'تعذر الوصول إلى واجهة FDIC. تحقق من الاتصال وحاول مجدداً.',
+    metric: 'البند المالي', reportingDate: 'تاريخ التقرير', assets: 'إجمالي الأصول', liabilities: 'إجمالي الالتزامات', deposits: 'إجمالي الودائع', equity: 'إجمالي رأس المال',
+    bankUnit: 'آلاف الدولارات الأمريكية وفق تقرير الناشر', bankNote: 'تُسترجع القيم المالية من السجلات الفصلية لـ FDIC. يُعرض تاريخ التقرير لكل مؤسسة. إذا اختلفت التواريخ فلا تعتبر الأعمدة مقارنة بين فترات متماثلة. تُعد تعريفات الحقول وتعليمات التقارير المرجع للتفسير.',
+    registersTitle: 'مقارنة السجلات الرسمية للمؤسسات', registersIntro: 'قارن نطاق التغطية وطرق الوصول إلى سجلات الجهات الرقابية والمؤسسات الرسمية. هذه مقارنة لخصائص مصادر البيانات وليست حكماً على ترخيص مؤسسة أو وضعها القانوني الحالي.',
+    registerSelect: 'اختر حتى ثلاثة سجلات', authority: 'الجهة الناشرة', region: 'المنطقة', jurisdiction: 'الولاية القضائية', registerType: 'نوع السجل', institutionTypes: 'فئات المؤسسات', coverage: 'التغطية الموثقة', access: 'الوصول إلى البيانات', cadence: 'دورية التحديث المعلنة', checked: 'تاريخ التحقق', official: 'المصدر الرسمي',
+    registerEmpty: 'اختر سجلين على الأقل للمقارنة.', registerLimit: 'لا تختر أكثر من ثلاثة سجلات.',
+    noteTitle: 'قابلية المقارنة والقيود',
+    note: 'تُسترجع مشاهدات البلدان مباشرة من واجهة مؤشرات البنك الدولي v2 عند الاستخدام. لا تُقدّر القيم المفقودة ولا تُملأ. قد تختلف منهجيات المؤشرات وتغطيتها وسياسات مراجعتها. يقتصر عرض FDIC على المؤسسات الأمريكية المؤمّنة. أدلة السجلات الرسمية مصادر للاكتشاف وليست قاعدة موحدة للتراخيص. لا تمثل هذه المقارنات نصيحة استثمارية أو قانونية أو رقابية.',
+    worldBank: 'وثائق API البنك الدولي', fdic: 'وثائق API FDIC', registerDirectory: 'دليل سجلات المؤسسات',
+    translate: 'الترجمة الآلية للتيسير فقط؛ وتظل تعريفات الناشر الأصلية هي المرجع.'
+  },
+  'zh-cn': {
+    title: '国家与金融机构比较',
+    intro: '使用世界银行公开指标比较经济体，并依据 FDIC 数据比较美国受保存款机构的资产负债表快照。每项结果均保留来源、标识符、单位和观测期。',
+    home: '首页', about: '关于项目', language: '语言',
+    countryTitle: '国家指标比较', countryIntro: '选择 2 至 8 个经济体、一个有文档依据的世界银行指标和同一个观测年份。所有经济体使用相同指标和年份。',
+    countries: '经济体', countriesLoading: '正在从世界银行加载国家列表…', indicator: '指标', year: '观测年份', load: '比较国家', loading: '正在加载官方观测值…',
+    countryEmpty: '至少选择两个经济体后再运行比较。', countryError: '无法访问世界银行 API。请检查网络后重试。', countryNoData: '发布机构未返回该指标、年份和经济体组合的观测值。',
+    countryName: '经济体', value: '观测值', indicatorCode: '序列代码', unit: '单位', source: '来源', selected: '已选经济体',
+    bankTitle: '美国受保存款机构比较', bankIntro: '搜索 FDIC 受保存款机构，最多选择四家银行，并比较其最新季度资产负债表记录。本视图仅覆盖美国 FDIC 受保存款机构。',
+    bankSearch: '搜索银行名称', search: '搜索 FDIC 银行', searchLoading: '正在搜索 FDIC 记录…', searchHint: '至少输入两个字符。搜索结果来自 FDIC 公共 API。',
+    bankResults: '匹配机构', add: '选择比较对象', compareBanks: '比较所选银行', bankLoading: '正在获取 FDIC 财务记录…',
+    bankEmpty: '请搜索机构并至少选择两家银行。', bankError: '无法访问 FDIC API。请检查网络后重试。',
+    metric: '财务项目', reportingDate: '报告日期', assets: '总资产', liabilities: '总负债', deposits: '总存款', equity: '总权益资本',
+    bankUnit: '按发布机构报告，以千美元计', bankNote: '财务数值来自 FDIC 季度财务记录。每家机构分别显示报告日期。若日期不同，不应将各列视为同期同业比较。字段定义和 Call Report 指引决定数据解释。',
+    registersTitle: '官方机构名录比较', registersIntro: '比较官方监管机构和金融机构名录的覆盖范围与数据访问方式。这是对数据来源目录的比较，不代表对某机构许可或当前法律状态的认定。',
+    registerSelect: '最多选择三个名录', authority: '发布机构', region: '地区', jurisdiction: '司法辖区', registerType: '名录类型', institutionTypes: '机构类别', coverage: '已记录的覆盖范围', access: '数据访问', cadence: '公布的更新频率', checked: '来源核验日期', official: '官方来源',
+    registerEmpty: '至少选择两个名录进行比较。', registerLimit: '最多选择三个名录。',
+    noteTitle: '可比性与数据限制',
+    note: '国家观测值在使用时直接从世界银行指标 API v2 获取。缺失值不会被估算或填补。指标的方法、覆盖范围和修订政策可能不同。FDIC 视图仅覆盖美国受保存款机构。官方名录是发现来源，并非统一许可数据库。这些比较不构成投资、法律或监管建议。',
+    worldBank: '世界银行 API 文档', fdic: 'FDIC API 文档', registerDirectory: '机构名录目录',
+    translate: '自动翻译仅供阅读便利；技术解释以发布机构原始定义为准。'
+  },
+  es: {
+    title: 'Comparación de países e instituciones',
+    intro: 'Explore indicadores comparables de países del Banco Mundial y compare balances de bancos estadounidenses asegurados mediante datos de la FDIC. Cada resultado conserva su fuente, identificador, unidad y período de observación.',
+    home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma',
+    countryTitle: 'Comparación de indicadores nacionales', countryIntro: 'Seleccione entre dos y ocho economías, un indicador documentado del Banco Mundial y un único año de observación. Todas las economías utilizan el mismo indicador y año.',
+    countries: 'Economías', countriesLoading: 'Cargando la lista de países del Banco Mundial…', indicator: 'Indicador', year: 'Año de observación', load: 'Comparar países', loading: 'Cargando observaciones oficiales…',
+    countryEmpty: 'Seleccione al menos dos economías y ejecute la comparación.', countryError: 'No se pudo acceder a la API del Banco Mundial. Compruebe la conexión e inténtelo de nuevo.', countryNoData: 'El editor no devolvió observaciones para el indicador, año y selección elegidos.',
+    countryName: 'Economía', value: 'Valor observado', indicatorCode: 'Código de serie', unit: 'Unidad', source: 'Fuente', selected: 'Economías seleccionadas',
+    bankTitle: 'Comparación de bancos asegurados de EE. UU.', bankIntro: 'Busque instituciones aseguradas por la FDIC, seleccione hasta cuatro bancos y compare sus registros trimestrales de balance más recientes. Esta vista se limita a instituciones aseguradas de Estados Unidos.',
+    bankSearch: 'Buscar nombre del banco', search: 'Buscar bancos FDIC', searchLoading: 'Buscando registros de FDIC…', searchHint: 'Introduzca al menos dos caracteres. Los resultados proceden de la API pública de FDIC.',
+    bankResults: 'Instituciones coincidentes', add: 'Seleccionar para comparar', compareBanks: 'Comparar bancos seleccionados', bankLoading: 'Recuperando datos financieros de FDIC…',
+    bankEmpty: 'Busque instituciones y seleccione al menos dos bancos.', bankError: 'No se pudo acceder a la API de FDIC. Compruebe la conexión e inténtelo de nuevo.',
+    metric: 'Partida financiera', reportingDate: 'Fecha del informe', assets: 'Activos totales', liabilities: 'Pasivos totales', deposits: 'Depósitos totales', equity: 'Capital total',
+    bankUnit: 'Miles de USD, según el informe del editor', bankNote: 'Los valores proceden de los registros financieros trimestrales de FDIC. Se muestra la fecha de informe de cada institución. Si las fechas difieren, no trate las columnas como una comparación entre pares del mismo período. Las definiciones de campos y las instrucciones Call Report rigen la interpretación.',
+    registersTitle: 'Comparación de registros oficiales de instituciones', registersIntro: 'Compare la cobertura y el acceso de los registros oficiales de supervisores e instituciones. Esta vista compara directorios de fuentes, no determina licencias ni el estado jurídico actual de una entidad.',
+    registerSelect: 'Seleccione hasta tres registros', authority: 'Autoridad editora', region: 'Región', jurisdiction: 'Jurisdicción', registerType: 'Tipo de registro', institutionTypes: 'Clases de instituciones', coverage: 'Cobertura documentada', access: 'Acceso a datos', cadence: 'Frecuencia de actualización publicada', checked: 'Fuente comprobada', official: 'Fuente oficial',
+    registerEmpty: 'Seleccione al menos dos registros para comparar.', registerLimit: 'Seleccione como máximo tres registros.',
+    noteTitle: 'Comparabilidad y limitaciones',
+    note: 'Las observaciones nacionales se obtienen directamente de la API de indicadores v2 del Banco Mundial al utilizar la página. Los datos ausentes no se estiman ni se imputan. La metodología, cobertura y política de revisiones pueden variar. La vista FDIC cubre únicamente instituciones estadounidenses aseguradas. Los directorios oficiales son fuentes de descubrimiento, no bases consolidadas de licencias. Estas comparaciones no constituyen asesoramiento de inversión, jurídico ni supervisor.',
+    worldBank: 'Documentación API del Banco Mundial', fdic: 'Documentación API de FDIC', registerDirectory: 'Directorio de registros institucionales',
+    translate: 'La traducción automática es una ayuda; prevalecen las definiciones originales del editor.'
+  },
+  hi: {
+    title: 'देश और वित्तीय संस्थान तुलना',
+    intro: 'विश्व बैंक के सार्वजनिक संकेतकों से देशों की तुलना करें और FDIC डेटा के आधार पर अमेरिका के बीमित बैंकों की बैलेंस-शीट तुलना देखें। हर परिणाम में स्रोत, पहचानकर्ता, इकाई और अवलोकन अवधि शामिल है।',
+    home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा',
+    countryTitle: 'देश संकेतक तुलना', countryIntro: 'दो से आठ अर्थव्यवस्थाएँ, विश्व बैंक का एक दस्तावेज़ित संकेतक और एक ही अवलोकन वर्ष चुनें। सभी अर्थव्यवस्थाओं के लिए वही संकेतक और वर्ष उपयोग होगा।',
+    countries: 'अर्थव्यवस्थाएँ', countriesLoading: 'विश्व बैंक से देश सूची लोड हो रही है…', indicator: 'संकेतक', year: 'अवलोकन वर्ष', load: 'देशों की तुलना करें', loading: 'आधिकारिक अवलोकन लोड हो रहे हैं…',
+    countryEmpty: 'कम से कम दो अर्थव्यवस्थाएँ चुनकर तुलना चलाएँ।', countryError: 'विश्व बैंक API तक पहुँचा नहीं जा सका। कनेक्शन जाँचकर फिर प्रयास करें।', countryNoData: 'प्रकाशक ने इस संकेतक, वर्ष और चयन के लिए कोई अवलोकन नहीं लौटाया।',
+    countryName: 'अर्थव्यवस्था', value: 'अवलोकित मान', indicatorCode: 'श्रृंखला कोड', unit: 'इकाई', source: 'स्रोत', selected: 'चुनी गई अर्थव्यवस्थाएँ',
+    bankTitle: 'अमेरिकी बीमित बैंकों की तुलना', bankIntro: 'FDIC बीमित संस्थानों को खोजें, अधिकतम चार बैंक चुनें और उनके नवीनतम त्रैमासिक बैलेंस-शीट रिकॉर्ड की तुलना करें। यह दृश्य केवल अमेरिका के FDIC बीमित संस्थानों तक सीमित है।',
+    bankSearch: 'बैंक का नाम खोजें', search: 'FDIC बैंक खोजें', searchLoading: 'FDIC रिकॉर्ड खोजे जा रहे हैं…', searchHint: 'कम से कम दो अक्षर दर्ज करें। परिणाम FDIC सार्वजनिक API से आते हैं।',
+    bankResults: 'मेल खाते संस्थान', add: 'तुलना के लिए चुनें', compareBanks: 'चुने गए बैंकों की तुलना करें', bankLoading: 'FDIC वित्तीय रिकॉर्ड प्राप्त हो रहे हैं…',
+    bankEmpty: 'संस्थान खोजें और कम से कम दो बैंक चुनें।', bankError: 'FDIC API तक पहुँचा नहीं जा सका। कनेक्शन जाँचकर फिर प्रयास करें।',
+    metric: 'वित्तीय मद', reportingDate: 'रिपोर्ट तिथि', assets: 'कुल परिसंपत्तियाँ', liabilities: 'कुल देनदारियाँ', deposits: 'कुल जमा', equity: 'कुल इक्विटी पूँजी',
+    bankUnit: 'प्रकाशक के अनुसार हजार अमेरिकी डॉलर', bankNote: 'वित्तीय मान FDIC के त्रैमासिक रिकॉर्ड से लिए जाते हैं। प्रत्येक संस्थान की रिपोर्ट तिथि अलग दिखाई जाती है। तिथियाँ अलग हों तो स्तंभों को समान अवधि की तुलना न मानें। फ़ील्ड परिभाषाएँ और Call Report निर्देश ही व्याख्या का आधार हैं।',
+    registersTitle: 'आधिकारिक संस्थागत रजिस्टरों की तुलना', registersIntro: 'आधिकारिक पर्यवेक्षी और संस्थागत रजिस्टर स्रोतों के कवरेज तथा डेटा पहुँच की तुलना करें। यह स्रोत निर्देशिकाओं की तुलना है, किसी संस्था के लाइसेंस या वर्तमान कानूनी स्थिति का निर्धारण नहीं।',
+    registerSelect: 'अधिकतम तीन रजिस्टर चुनें', authority: 'प्रकाशक प्राधिकरण', region: 'क्षेत्र', jurisdiction: 'क्षेत्राधिकार', registerType: 'रजिस्टर प्रकार', institutionTypes: 'संस्था वर्ग', coverage: 'दस्तावेज़ित कवरेज', access: 'डेटा पहुँच', cadence: 'प्रकाशित अद्यतन आवृत्ति', checked: 'स्रोत जाँच तिथि', official: 'आधिकारिक स्रोत',
+    registerEmpty: 'तुलना के लिए कम से कम दो रजिस्टर चुनें।', registerLimit: 'तीन से अधिक रजिस्टर न चुनें।',
+    noteTitle: 'तुलनीयता और डेटा सीमाएँ',
+    note: 'देश के अवलोकन उपयोग के समय सीधे विश्व बैंक Indicators API v2 से लिए जाते हैं। अनुपलब्ध मानों का अनुमान या प्रतिस्थापन नहीं किया जाता। संकेतकों की पद्धति, कवरेज और संशोधन नीति अलग हो सकती है। FDIC दृश्य केवल अमेरिका के बीमित संस्थानों को कवर करता है। आधिकारिक रजिस्टर खोज स्रोत हैं, एकीकृत लाइसेंस डेटाबेस नहीं। ये तुलनाएँ निवेश, कानूनी या पर्यवेक्षी सलाह नहीं हैं।',
+    worldBank: 'विश्व बैंक API दस्तावेज़', fdic: 'FDIC API दस्तावेज़', registerDirectory: 'संस्थागत रजिस्टर निर्देशिका',
+    translate: 'स्वचालित अनुवाद सुविधा के लिए है; मूल प्रकाशक परिभाषाएँ ही प्राथमिक हैं।'
+  },
+  fr: {
+    title: 'Comparaison des pays et des institutions',
+    intro: 'Explorez les indicateurs comparables des pays de la Banque mondiale et comparez les bilans des banques américaines assurées à partir des données FDIC. Chaque résultat conserve sa source, son identifiant, son unité et sa période d’observation.',
+    home: 'Accueil', about: 'À propos', language: 'Langue',
+    countryTitle: 'Comparaison des indicateurs nationaux', countryIntro: 'Sélectionnez de deux à huit économies, un indicateur documenté de la Banque mondiale et une seule année d’observation. Le même indicateur et la même année sont utilisés pour toutes les économies.',
+    countries: 'Économies', countriesLoading: 'Chargement de la liste des pays de la Banque mondiale…', indicator: 'Indicateur', year: 'Année d’observation', load: 'Comparer les pays', loading: 'Chargement des observations officielles…',
+    countryEmpty: 'Sélectionnez au moins deux économies puis lancez la comparaison.', countryError: 'Impossible d’accéder à l’API de la Banque mondiale. Vérifiez la connexion et réessayez.', countryNoData: 'L’éditeur n’a renvoyé aucune observation pour cet indicateur, cette année et cette sélection.',
+    countryName: 'Économie', value: 'Valeur observée', indicatorCode: 'Code de série', unit: 'Unité', source: 'Source', selected: 'Économies sélectionnées',
+    bankTitle: 'Comparaison des banques assurées aux États-Unis', bankIntro: 'Recherchez les institutions assurées par la FDIC, sélectionnez jusqu’à quatre banques et comparez leurs derniers bilans trimestriels disponibles. Cette vue est limitée aux institutions américaines assurées par la FDIC.',
+    bankSearch: 'Rechercher le nom de la banque', search: 'Rechercher des banques FDIC', searchLoading: 'Recherche dans les données FDIC…', searchHint: 'Saisissez au moins deux caractères. Les résultats proviennent de l’API publique de la FDIC.',
+    bankResults: 'Institutions correspondantes', add: 'Sélectionner pour comparer', compareBanks: 'Comparer les banques sélectionnées', bankLoading: 'Récupération des données financières FDIC…',
+    bankEmpty: 'Recherchez des institutions et sélectionnez au moins deux banques.', bankError: 'Impossible d’accéder à l’API FDIC. Vérifiez la connexion et réessayez.',
+    metric: 'Poste financier', reportingDate: 'Date de déclaration', assets: 'Total des actifs', liabilities: 'Total des passifs', deposits: 'Total des dépôts', equity: 'Total des capitaux propres',
+    bankUnit: 'Milliers de dollars US, selon la déclaration de l’éditeur', bankNote: 'Les valeurs proviennent des données financières trimestrielles de la FDIC. La date de déclaration est affichée pour chaque institution. Si les dates diffèrent, ne considérez pas les colonnes comme une comparaison entre pairs sur une même période. Les définitions des champs et les instructions Call Report régissent l’interprétation.',
+    registersTitle: 'Comparaison des registres institutionnels officiels', registersIntro: 'Comparez la couverture et les modalités d’accès des registres officiels des superviseurs et des institutions. Cette vue compare des répertoires de sources et ne détermine ni l’agrément ni le statut juridique actuel d’une entité.',
+    registerSelect: 'Sélectionnez jusqu’à trois registres', authority: 'Autorité éditrice', region: 'Région', jurisdiction: 'Juridiction', registerType: 'Type de registre', institutionTypes: 'Catégories d’institutions', coverage: 'Couverture documentée', access: 'Accès aux données', cadence: 'Fréquence de mise à jour publiée', checked: 'Source vérifiée le', official: 'Source officielle',
+    registerEmpty: 'Sélectionnez au moins deux registres à comparer.', registerLimit: 'Sélectionnez trois registres au maximum.',
+    noteTitle: 'Comparabilité et limites des données',
+    note: 'Les observations nationales sont récupérées directement depuis l’API des indicateurs v2 de la Banque mondiale au moment de l’utilisation. Les valeurs manquantes ne sont ni estimées ni imputées. Les méthodes, couvertures et politiques de révision peuvent différer. La vue FDIC ne couvre que les institutions américaines assurées. Les registres officiels sont des sources de découverte et non des bases consolidées d’agréments. Ces comparaisons ne constituent pas un conseil en investissement, juridique ou prudentiel.',
+    worldBank: 'Documentation API de la Banque mondiale', fdic: 'Documentation API FDIC', registerDirectory: 'Répertoire des registres institutionnels',
+    translate: 'La traduction automatique facilite la lecture ; les définitions originales de l’éditeur prévalent.'
+  }
+};
+const t = copy[locale] ?? copy.en;
+const indicators = [
+  { id: 'NY.GDP.MKTP.CD', label: 'GDP (current US$)', unit: 'Current US dollars', frequency: 'Annual' },
+  { id: 'NY.GDP.MKTP.KD.ZG', label: 'GDP growth (annual %)', unit: 'Percent', frequency: 'Annual' },
+  { id: 'FP.CPI.TOTL.ZG', label: 'Inflation, consumer prices (annual %)', unit: 'Percent', frequency: 'Annual' },
+  { id: 'FS.AST.PRVT.GD.ZS', label: 'Domestic credit to private sector by banks (% of GDP)', unit: 'Percent of GDP', frequency: 'Annual' },
+  { id: 'FB.CBK.BRCH.P5', label: 'Commercial bank branches (per 100,000 adults)', unit: 'Branches per 100,000 adults', frequency: 'Annual; availability varies' },
+  { id: 'FX.OWN.TOTL.ZS', label: 'Account ownership (% ages 15+)', unit: 'Percent of population aged 15+', frequency: 'Periodic Global Findex survey' }
+];
+const regionLabels = {
+  global: 'Global', europe: 'Europe / EEA', 'north-america': 'North America',
+  'asia-pacific': 'Asia-Pacific', 'middle-east': 'Middle East', africa: 'Africa',
+  'latin-america-caribbean': 'Latin America and Caribbean'
+};
+const registerTypeLabels = {
+  'licensed-entity-register': 'Licensed-entity register',
+  'supervised-entity-list': 'Supervised-entity list',
+  'authority-directory': 'Authority directory',
+  'systemic-classification': 'Systemic classification'
+};
+const accessLabels = {
+  'public-api': 'Public API', download: 'Download', 'web-register': 'Web register',
+  'static-publication': 'Static publication', 'not-documented': 'Not documented'
+};
+const cadenceLabels = {
+  daily: 'Daily', weekly: 'Weekly', monthly: 'Monthly', quarterly: 'Quarterly',
+  annual: 'Annual', irregular: 'Irregular', 'not-stated': 'Not stated'
+};
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
+  <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language} />
+  <main id="main-content" class="comparison-page" data-comparison-app data-locale={locale} data-copy={JSON.stringify(t)} data-registers={JSON.stringify(institutionDirectories)}>
+    <section class="comparison-hero">
+      <div class="comparison-container">
+        <p class="eyebrow">GLOBAL FINANCIAL INTELLIGENCE / COMPARATIVE DATA</p>
+        <h1>{t.title}</h1>
+        <p>{t.intro}</p>
+        <div class="comparison-source-chips">
+          <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation" target="_blank" rel="noopener noreferrer">{t.worldBank} ↗</a>
+          <a href="https://api.fdic.gov/banks/docs/" target="_blank" rel="noopener noreferrer">{t.fdic} ↗</a>
+          <a href={import.meta.env.BASE_URL + locale + '/institution-registers/'}>{t.registerDirectory} ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison-section" aria-labelledby="country-compare-title">
+      <div class="comparison-container">
+        <div class="comparison-section-heading"><p class="section-kicker">01 / COUNTRY DATA</p><h2 id="country-compare-title">{t.countryTitle}</h2><p>{t.countryIntro}</p></div>
+        <div class="comparison-controls">
+          <label><span>{t.countries}</span><select id="country-select" multiple size="8" aria-describedby="country-help"><option>{t.countriesLoading}</option></select><small id="country-help">{t.selected} · 2–8</small></label>
+          <label><span>{t.indicator}</span><select id="country-indicator">{indicators.map((item) => <option value={item.id} data-unit={item.unit} data-frequency={item.frequency}>{item.label}</option>)}</select><small id="indicator-meta">{indicators[0].id} · {indicators[0].unit}</small></label>
+          <label><span>{t.year}</span><input id="country-year" type="number" min="1960" max="2026" value="2023" inputmode="numeric" /></label>
+          <button id="country-run" type="button">{t.load}</button>
+        </div>
+        <p class="comparison-status" id="country-status" role="status" aria-live="polite">{t.countryEmpty}</p>
+        <div id="country-output" class="comparison-output" aria-live="polite"></div>
+        <p class="comparison-footnote">{t.translate}</p>
+      </div>
+    </section>
+
+    <section class="comparison-section comparison-section-alt" aria-labelledby="bank-compare-title">
+      <div class="comparison-container">
+        <div class="comparison-section-heading"><p class="section-kicker">02 / INSTITUTION DATA</p><h2 id="bank-compare-title">{t.bankTitle}</h2><p>{t.bankIntro}</p></div>
+        <div class="comparison-search-row">
+          <label class="comparison-search-field"><span>{t.bankSearch}</span><input id="bank-search" type="search" autocomplete="off" placeholder={t.bankSearch} /></label>
+          <button id="bank-search-run" type="button">{t.search}</button>
+        </div>
+        <p class="comparison-help">{t.searchHint}</p>
+        <p class="comparison-status" id="bank-status" role="status" aria-live="polite">{t.bankEmpty}</p>
+        <div id="bank-results" class="bank-search-results"></div>
+        <button id="bank-compare-run" class="comparison-action" type="button" disabled>{t.compareBanks}</button>
+        <div id="bank-output" class="comparison-output" aria-live="polite"></div>
+        <p class="comparison-footnote">{t.bankUnit}. {t.bankNote}</p>
+      </div>
+    </section>
+
+    <section class="comparison-section" aria-labelledby="register-compare-title">
+      <div class="comparison-container">
+        <div class="comparison-section-heading"><p class="section-kicker">03 / GLOBAL INSTITUTIONAL SOURCES</p><h2 id="register-compare-title">{t.registersTitle}</h2><p>{t.registersIntro}</p></div>
+        <label class="register-select-field"><span>{t.registerSelect}</span><select id="register-select" multiple size="8">
+          {institutionDirectories.map((entry, index) => <option value={entry.id} selected={index < 2}>{entry.authority} — {entry.title}</option>)}
+        </select></label>
+        <p class="comparison-status" id="register-status" role="status" aria-live="polite">{t.registerEmpty}</p>
+        <div id="register-output" class="comparison-output"></div>
+      </div>
+    </section>
+
+    <section class="comparison-notice">
+      <div class="comparison-container"><h2>{t.noteTitle}</h2><p>{t.note}</p></div>
+    </section>
+  </main>
+</BaseLayout>
+
+<script>
+const root = document.querySelector('[data-comparison-app]');
+if (root) {
+  const locale = root.dataset.locale || 'en';
+  const labels = JSON.parse(root.dataset.copy || '{}');
+  const registers = JSON.parse(root.dataset.registers || '[]');
+  const get = (id) => document.getElementById(id);
+  const setStatus = (id, message, kind) => {
+    const node = get(id);
+    if (!node) return;
+    node.textContent = message;
+    node.dataset.state = kind || 'idle';
+  };
+  const apiJson = async (url) => {
+    const response = await fetch(url, { headers: { Accept: 'application/json' } });
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    return response.json();
+  };
+  const appendCell = (row, value, tag) => {
+    const cell = document.createElement(tag || 'td');
+    cell.textContent = value === null || value === undefined || value === '' ? '—' : String(value);
+    row.appendChild(cell);
+    return cell;
+  };
+  const numberFormat = (value, options) => {
+    const n = Number(value);
+    if (!Number.isFinite(n)) return '—';
+    return new Intl.NumberFormat(locale === 'zh-cn' ? 'zh-CN' : locale, options || { maximumFractionDigits: 2 }).format(n);
+  };
+  const indicators = [
+    { id: 'NY.GDP.MKTP.CD', unit: 'Current US dollars', format: 'currency' },
+    { id: 'NY.GDP.MKTP.KD.ZG', unit: 'Percent', format: 'percent' },
+    { id: 'FP.CPI.TOTL.ZG', unit: 'Percent', format: 'percent' },
+    { id: 'FS.AST.PRVT.GD.ZS', unit: 'Percent of GDP', format: 'percent' },
+    { id: 'FB.CBK.BRCH.P5', unit: 'Branches per 100,000 adults', format: 'number' },
+    { id: 'FX.OWN.TOTL.ZS', unit: 'Percent of population aged 15+', format: 'percent' }
+  ];
+  const countrySelect = get('country-select');
+  const countryRun = get('country-run');
+  const countryIndicator = get('country-indicator');
+  const countryYear = get('country-year');
+  let countries = [];
+  let countryLoadFailed = false;
+
+  const loadCountries = async () => {
+    try {
+      const payload = await apiJson('https://api.worldbank.org/v2/country?format=json&per_page=400');
+      if (!Array.isArray(payload) || !Array.isArray(payload[1])) throw new Error('Unexpected country response');
+      countries = payload[1].filter((item) => item.iso2Code && item.region && item.region.id !== 'NA')
+        .map((item) => ({ code: item.id, name: item.name }))
+        .sort((a, b) => a.name.localeCompare(b.name));
+      countrySelect.replaceChildren();
+      countries.forEach((country) => {
+        const option = document.createElement('option');
+        option.value = country.code;
+        option.textContent = country.name + ' (' + country.code + ')';
+        if (['USA', 'GBR', 'DEU', 'IND'].includes(country.code)) option.selected = true;
+        countrySelect.appendChild(option);
+      });
+      if (!countries.length) throw new Error('No country records');
+    } catch (error) {
+      countryLoadFailed = true;
+      countrySelect.replaceChildren();
+      const option = document.createElement('option');
+      option.textContent = labels.countryError;
+      countrySelect.appendChild(option);
+      setStatus('country-status', labels.countryError, 'error');
+    }
+  };
+  countryIndicator.addEventListener('change', () => {
+    const selected = countryIndicator.selectedOptions[0];
+    get('indicator-meta').textContent = countryIndicator.value + ' · ' + (selected?.dataset.unit || '');
+  });
+  countryRun.addEventListener('click', async () => {
+    const selectedCodes = Array.from(countrySelect.selectedOptions).map((option) => option.value);
+    const year = Number(countryYear.value);
+    if (countryLoadFailed || selectedCodes.length < 2 || selectedCodes.length > 8 || !Number.isInteger(year) || year < 1960 || year > 2026) {
+      setStatus('country-status', labels.countryEmpty, 'error');
+      return;
+    }
+    countryRun.disabled = true;
+    setStatus('country-status', labels.loading, 'loading');
+    get('country-output').replaceChildren();
+    const indicator = countryIndicator.value;
+    const meta = indicators.find((item) => item.id === indicator) || indicators[0];
+    try {
+      const results = await Promise.all(selectedCodes.map(async (code) => {
+        const url = 'https://api.worldbank.org/v2/country/' + encodeURIComponent(code) + '/indicator/' + encodeURIComponent(indicator) + '?date=' + year + '&format=json&per_page=100';
+        const payload = await apiJson(url);
+        const record = Array.isArray(payload) && Array.isArray(payload[1]) ? payload[1].find((item) => String(item.date) === String(year)) : null;
+        const country = countries.find((item) => item.code === code);
+        return { code, name: country?.name || code, value: record?.value ?? null, year: record?.date || year };
+      }));
+      const output = get('country-output');
+      const table = document.createElement('table');
+      table.className = 'comparison-table';
+      const thead = document.createElement('thead');
+      const headRow = document.createElement('tr');
+      [labels.countryName, labels.value, labels.indicatorCode, labels.unit].forEach((item) => appendCell(headRow, item, 'th'));
+      thead.appendChild(headRow);
+      table.appendChild(thead);
+      const tbody = document.createElement('tbody');
+      results.forEach((item) => {
+        const row = document.createElement('tr');
+        appendCell(row, item.name, 'th');
+        let value = '—';
+        if (item.value !== null) {
+          value = meta.format === 'currency'
+            ? numberFormat(item.value, { notation: 'compact', maximumFractionDigits: 2 })
+            : numberFormat(item.value, { maximumFractionDigits: 2 });
+        }
+        appendCell(row, value);
+        appendCell(row, indicator);
+        appendCell(row, meta.unit);
+        tbody.appendChild(row);
+      });
+      table.appendChild(tbody);
+      output.appendChild(table);
+      const available = results.filter((item) => item.value !== null && Number.isFinite(Number(item.value)));
+      if (available.length) {
+        const chart = document.createElement('div');
+        chart.className = 'comparison-bars';
+        const max = Math.max(...available.map((item) => Math.abs(Number(item.value)))) || 1;
+        available.forEach((item) => {
+          const line = document.createElement('div');
+          line.className = 'comparison-bar-row';
+          const name = document.createElement('span');
+          name.className = 'comparison-bar-name';
+          name.textContent = item.name;
+          const track = document.createElement('div');
+          track.className = 'comparison-bar-track';
+          const fill = document.createElement('span');
+          fill.className = 'comparison-bar-fill';
+          fill.style.width = Math.max(1, Math.abs(Number(item.value)) / max * 100) + '%';
+          track.appendChild(fill);
+          const val = document.createElement('strong');
+          val.textContent = meta.format === 'currency'
+            ? numberFormat(item.value, { notation: 'compact', maximumFractionDigits: 2 })
+            : numberFormat(item.value, { maximumFractionDigits: 2 });
+          line.append(name, track, val);
+          chart.appendChild(line);
+        });
+        output.appendChild(chart);
+      }
+      if (!available.length) setStatus('country-status', labels.countryNoData, 'empty');
+      else if (available.length < results.length) setStatus('country-status', labels.countryNoData, 'partial');
+      else setStatus('country-status', results.length + ' · ' + year + ' · ' + indicator, 'success');
+    } catch (error) {
+      setStatus('country-status', labels.countryError + ' ' + (error?.message || ''), 'error');
+    } finally {
+      countryRun.disabled = false;
+    }
+  });
+
+  const bankSearchButton = get('bank-search-run');
+  const bankQuery = get('bank-search');
+  const bankResults = get('bank-results');
+  const bankCompareButton = get('bank-compare-run');
+  const selectedBanks = new Map();
+  const selectedBankList = () => Array.from(selectedBanks.values());
+  const renderBankSelection = () => {
+    bankCompareButton.disabled = selectedBanks.size < 2 || selectedBanks.size > 4;
+    bankCompareButton.textContent = labels.compareBanks + ' (' + selectedBanks.size + '/4)';
+  };
+  bankSearchButton.addEventListener('click', async () => {
+    const query = bankQuery.value.trim();
+    if (query.length < 2) {
+      setStatus('bank-status', labels.searchHint, 'error');
+      return;
+    }
+    bankSearchButton.disabled = true;
+    setStatus('bank-status', labels.searchLoading, 'loading');
+    bankResults.replaceChildren();
+    try {
+      const params = new URLSearchParams({
+        search: 'NAME: ' + query,
+        fields: 'NAME,CERT,STALP,CITY,ACTIVE',
+        limit: '20',
+        format: 'json'
+      });
+      const payload = await apiJson('https://api.fdic.gov/banks/institutions?' + params.toString());
+      const records = Array.isArray(payload.data) ? payload.data.map((item) => item.data || item).filter((item) => item.CERT && item.NAME) : [];
+      if (!records.length) {
+        setStatus('bank-status', labels.countryNoData, 'empty');
+        return;
+      }
+      records.forEach((bank) => {
+        const row = document.createElement('label');
+        row.className = 'bank-result';
+        const checkbox = document.createElement('input');
+        checkbox.type = 'checkbox';
+        checkbox.checked = selectedBanks.has(String(bank.CERT));
+        checkbox.addEventListener('change', () => {
+          const key = String(bank.CERT);
+          if (checkbox.checked) {
+            if (selectedBanks.size >= 4) {
+              checkbox.checked = false;
+              setStatus('bank-status', labels.registerLimit, 'error');
+              return;
+            }
+            selectedBanks.set(key, bank);
+          } else selectedBanks.delete(key);
+          renderBankSelection();
+        });
+        const text = document.createElement('span');
+        text.textContent = bank.NAME + ' · ' + (bank.CITY || '') + (bank.STALP ? ', ' + bank.STALP : '') + ' · FDIC CERT ' + bank.CERT;
+        row.append(checkbox, text);
+        bankResults.appendChild(row);
+      });
+      setStatus('bank-status', records.length + ' · ' + labels.bankResults, 'success');
+      renderBankSelection();
+    } catch (error) {
+      setStatus('bank-status', labels.bankError + ' ' + (error?.message || ''), 'error');
+    } finally {
+      bankSearchButton.disabled = false;
+    }
+  });
+  bankCompareButton.addEventListener('click', async () => {
+    const banks = selectedBankList();
+    if (banks.length < 2 || banks.length > 4) {
+      setStatus('bank-status', labels.bankEmpty, 'error');
+      return;
+    }
+    bankCompareButton.disabled = true;
+    setStatus('bank-status', labels.bankLoading, 'loading');
+    get('bank-output').replaceChildren();
+    try {
+      const rows = await Promise.all(banks.map(async (bank) => {
+        const params = new URLSearchParams({
+          filters: 'CERT:' + bank.CERT,
+          fields: 'CERT,NAME,REPDTE,ASSET,LIAB,DEP,EQTOT',
+          sort_by: 'REPDTE',
+          sort_order: 'DESC',
+          limit: '1',
+          format: 'json'
+        });
+        const payload = await apiJson('https://api.fdic.gov/banks/financials?' + params.toString());
+        const record = Array.isArray(payload.data) && payload.data.length ? (payload.data[0].data || payload.data[0]) : null;
+        return { bank, record };
+      }));
+      const output = get('bank-output');
+      const table = document.createElement('table');
+      table.className = 'comparison-table';
+      const thead = document.createElement('thead');
+      const headRow = document.createElement('tr');
+      appendCell(headRow, labels.metric, 'th');
+      rows.forEach((item) => appendCell(headRow, item.bank.NAME, 'th'));
+      thead.appendChild(headRow);
+      table.appendChild(thead);
+      const tbody = document.createElement('tbody');
+      const fields = [
+        ['REPDTE', labels.reportingDate, false],
+        ['ASSET', labels.assets, true],
+        ['LIAB', labels.liabilities, true],
+        ['DEP', labels.deposits, true],
+        ['EQTOT', labels.equity, true]
+      ];
+      fields.forEach(([field, label, numeric]) => {
+        const row = document.createElement('tr');
+        appendCell(row, label, 'th');
+        rows.forEach((item) => {
+          let value = item.record?.[field] ?? null;
+          if (field === 'REPDTE' && value) {
+            const s = String(value);
+            value = s.length === 8 ? s.slice(0,4) + '-' + s.slice(4,6) + '-' + s.slice(6,8) : s;
+          } else if (numeric && value !== null) value = numberFormat(value, { maximumFractionDigits: 0 });
+          appendCell(row, value);
+        });
+        tbody.appendChild(row);
+      });
+      table.appendChild(tbody);
+      output.appendChild(table);
+      const dates = rows.map((item) => item.record?.REPDTE).filter(Boolean).map(String);
+      const uniqueDates = new Set(dates);
+      setStatus('bank-status', uniqueDates.size > 1 ? labels.bankNote : rows.length + ' · ' + (dates[0] || '—'), uniqueDates.size > 1 ? 'partial' : 'success');
+    } catch (error) {
+      setStatus('bank-status', labels.bankError + ' ' + (error?.message || ''), 'error');
+    } finally {
+      renderBankSelection();
+    }
+  });
+
+  const registerSelect = get('register-select');
+  const registerOutput = get('register-output');
+  const renderRegisterComparison = () => {
+    const ids = Array.from(registerSelect.selectedOptions).map((option) => option.value);
+    registerOutput.replaceChildren();
+    if (ids.length < 2) {
+      setStatus('register-status', labels.registerEmpty, 'idle');
+      return;
+    }
+    if (ids.length > 3) {
+      setStatus('register-status', labels.registerLimit, 'error');
+      return;
+    }
+    const selected = ids.map((id) => registers.find((entry) => entry.id === id)).filter(Boolean);
+    const table = document.createElement('table');
+    table.className = 'comparison-table';
+    const thead = document.createElement('thead');
+    const head = document.createElement('tr');
+    appendCell(head, labels.metric, 'th');
+    selected.forEach((entry) => appendCell(head, entry.title, 'th'));
+    thead.appendChild(head);
+    table.appendChild(thead);
+    const tbody = document.createElement('tbody');
+    const properties = [
+      ['authority', labels.authority, (entry) => entry.authority],
+      ['region', labels.region, (entry) => entry.region],
+      ['jurisdiction', labels.jurisdiction, (entry) => entry.jurisdictions.join(', ')],
+      ['registerType', labels.registerType, (entry) => entry.registerType],
+      ['institutionTypes', labels.institutionTypes, (entry) => entry.institutionTypes.join(', ')],
+      ['coverage', labels.coverage, (entry) => entry.coverage],
+      ['apiAccess', labels.access, (entry) => entry.apiAccess],
+      ['updateCadence', labels.cadence, (entry) => entry.updateCadence],
+      ['lastChecked', labels.checked, (entry) => entry.lastChecked]
+    ];
+    properties.forEach((property) => {
+      const row = document.createElement('tr');
+      appendCell(row, property[1], 'th');
+      selected.forEach((entry) => appendCell(row, property[2](entry)));
+      tbody.appendChild(row);
+    });
+    table.appendChild(tbody);
+    registerOutput.appendChild(table);
+    const links = document.createElement('div');
+    links.className = 'comparison-source-chips';
+    selected.forEach((entry) => {
+      const anchor = document.createElement('a');
+      anchor.href = entry.url;
+      anchor.target = '_blank';
+      anchor.rel = 'noopener noreferrer';
+      anchor.textContent = entry.authority + ' · ' + labels.official + ' ↗';
+      links.appendChild(anchor);
+    });
+    registerOutput.appendChild(links);
+    setStatus('register-status', selected.length + ' · ' + labels.registersTitle, 'success');
+  };
+  registerSelect.addEventListener('change', renderRegisterComparison);
+  renderRegisterComparison();
+  loadCountries();
+}
+</script>
