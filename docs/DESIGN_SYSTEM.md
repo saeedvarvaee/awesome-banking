@@ -95,3 +95,5 @@ The bookshelf route includes localized search, sort and subject filters, locale-
 - Existing remote cover sources are retained; missing cover responses degrade to a designed placeholder.
 - Avoid introducing a full-screen WebGL scene or mandatory client-side runtime for decorative effects.
 - Keep content surfaces readable and use glass selectively for navigation, controls and elevated cards.
+
+WhatsApp username links use the official `wa.me/YourUsername` format. WhatsApp states that username availability is rolling out gradually, so the public link depends on the account having an active username. See the [WhatsApp Help Center](https://faq.whatsapp.com/1561101675623754/).
