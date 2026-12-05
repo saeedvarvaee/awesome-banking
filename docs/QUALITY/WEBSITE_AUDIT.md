@@ -47,3 +47,11 @@ The current execution environment could read and write repository files through 
 ## Not claimed
 
 No Lighthouse score, browser test, production deployment, full seven-language content audit or full route crawl is claimed by this document. Those require executed test evidence.
+
+## Redesign implementation update
+
+The shared navigation now preserves the current route suffix when changing locale. The shared stylesheet now applies a consistent premium glass and responsive treatment to the main existing page families: knowledge, resources, research, datasets, institutional registers, learning paths, specialist banking, roadmap and books.
+
+The dedicated bookshelf route has a separate implementation audit in `docs/QUALITY/BOOKSHELF_AUDIT.md`.
+
+This is a partial implementation update, not a declaration that all page templates have been individually redesigned or that the full site has passed browser QA. Route-by-route visual review, seven-locale content review, responsive screenshot comparison, production build and Lighthouse remain outstanding.
