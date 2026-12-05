@@ -62,6 +62,7 @@ for (const locale of locales) {
     const terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
     if (terminologyRows < 4) failures.push('Domain ' + number + ' has fewer than four terminology rows on ' + locale + '/knowledge/' + id + '.');
     if (id !== 'books' && !html.includes('data-resource-filter=')) failures.push('Domain ' + number + ' is missing working resource filters on ' + locale + '/knowledge/' + id + '/.');
+    if (id === 'books' && !html.includes('data-book-filter=')) failures.push('Domain ' + number + ' is missing book subject filters on ' + locale + '/knowledge/' + id + '/.');
     checkedDomainSourcePages += 1;
   }
 }
