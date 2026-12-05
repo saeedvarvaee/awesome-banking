@@ -2,6 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import ts from 'typescript';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
+const source = await readFile(sourcePath, 'utf8');
 const outputPath = new URL('../src/data/topic-locales.generated.json', import.meta.url);
 const localeTargets = { fa: 'fa', ar: 'ar', 'zh-cn': 'zh-CN', es: 'es', hi: 'hi', fr: 'fr' };
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
