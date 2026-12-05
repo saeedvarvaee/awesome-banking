@@ -127,6 +127,23 @@ const bookUI = {
     const bookSort = document.querySelector<HTMLSelectElement>('[data-book-sort]');
     const bookCount = document.querySelector<HTMLElement>('[data-book-count]');
     const emptyState = document.querySelector<HTMLElement>('[data-book-empty]');
+    const coverImages = Array.from(document.querySelectorAll<HTMLImageElement>('.book-card .cover-link img'));
+    coverImages.forEach((image) => {
+      const showFallback = () => {
+        const cover = image.closest<HTMLElement>('.cover-link');
+        if (!cover || cover.dataset.fallbackShown === 'true') return;
+        cover.dataset.fallbackShown = 'true';
+        image.hidden = true;
+        cover.classList.add('cover-placeholder');
+        const label = document.createElement('span');
+        label.className = 'cover-fallback-label';
+        label.textContent = 'COVER';
+        label.setAttribute('aria-hidden', 'true');
+        cover.append(label);
+      };
+      image.addEventListener('error', showFallback, { once: true });
+      if (image.complete && image.naturalWidth === 0) showFallback();
+    });
     let activeBookFilter = 'all';
     const refreshBooks = () => {
       const query = (bookSearch?.value ?? '').normalize('NFKD').toLocaleLowerCase().trim();
@@ -178,7 +195,7 @@ const bookUI = {
 .cover-link:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.3),transparent 38%,rgba(35,63,101,.05));pointer-events:none}
 .cover-link img{position:relative;z-index:1;max-width:78%;height:230px;object-fit:contain;filter:drop-shadow(0 13px 15px rgba(10,25,45,.2));}
 .cover-placeholder{min-height:270px;background:radial-gradient(circle at 50% 28%,rgba(87,155,255,.14),transparent 55%),linear-gradient(145deg,#eaf1fa,#dce6f3)}
-.cover-placeholder span{display:grid;place-items:center;width:104px;aspect-ratio:3/4;border:1px solid rgba(70,102,145,.24);border-radius:5px;background:linear-gradient(145deg,#172943,#304d70);box-shadow:0 16px 30px rgba(14,32,56,.2);color:#e8d39e;font-size:.72rem;letter-spacing:.18em}
+.cover-placeholder span,.cover-fallback-label{display:grid;place-items:center;width:104px;aspect-ratio:3/4;border:1px solid rgba(70,102,145,.24);border-radius:5px;background:linear-gradient(145deg,#172943,#304d70);box-shadow:0 16px 30px rgba(14,32,56,.2);color:#e8d39e;font-size:.72rem;letter-spacing:.18em}
 .book-meta{padding:1.15rem}
 .book-meta>span{color:#5479a8;font-size:.65rem;font-weight:700;letter-spacing:.07em}
 .book-meta h3{font-size:1rem;line-height:1.5}
