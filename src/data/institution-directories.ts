@@ -209,6 +209,32 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     lastChecked: '2026-12-05'
   },
   {
+    id: 'south-africa-registered-banks',
+    region: 'africa',
+    jurisdictions: ['South Africa'],
+    authority: 'South African Reserve Bank — Prudential Authority',
+    title: 'Registered banks and representative offices',
+    url: 'https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/sa-registered-banks-and-representative-offices',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Registered banks', 'Mutual banks', 'Branches of foreign banks', 'Co-operative banks', 'Representative offices'],
+    coverage: 'Official Prudential Authority list of registered banks and representative offices, with institution classes separated by legal status.',
+    limitations: 'The authority notes that the list reflects the latest information available to it and may differ from institution disclosures where legal name changes have not yet been completed.',
+    lastChecked: '2026-12-05'
+  },
+  {
+    id: 'egypt-cbe-banking-affairs',
+    region: 'africa',
+    jurisdictions: ['Egypt'],
+    authority: 'Central Bank of Egypt',
+    title: 'Banking Affairs — licensing and registration authority',
+    url: 'https://www.cbe.org.eg/en/financial-stability/licensing/banking-affairs',
+    registerType: 'authority-directory',
+    institutionTypes: ['Banks', 'Branches of foreign banks'],
+    coverage: 'Describes the CBE Banking Affairs function and its statutory responsibility for licensing banks and registering entities conducting banking business.',
+    limitations: 'This is an authority and licensing-function page, not a public searchable register of institution names. Obtain the current registered-entity list directly from CBE before using it as a population.',
+    lastChecked: '2026-12-05'
+  },
+  {
     id: 'cbk-kenya-bank-directory',
     region: 'africa',
     jurisdictions: ['Kenya'],
@@ -221,6 +247,19 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     limitations: 'A dated PDF rather than a continuously searchable live register. Check for a newer CBK directory before relying on an entry.',
     lastChecked: '2026-12-05',
     sourceDate: '2026-07'
+  },
+  {
+    id: 'central-bank-oman-licensed-banks',
+    region: 'middle-east',
+    jurisdictions: ['Oman'],
+    authority: 'Central Bank of Oman',
+    title: 'Licensed banks',
+    url: 'https://cbo.gov.om/pages/licensedbanks.aspx',
+    registerType: 'licensed-entity-register',
+    institutionTypes: ['Local banks', 'Foreign bank branches', 'Specialised banks', 'Islamic banks and windows'],
+    coverage: 'Official CBO list of banks operating in Oman, including domestic, foreign, specialised and Islamic banking categories.',
+    limitations: 'The page is focused on banks and does not constitute a complete register of every non-bank financial institution supervised by CBO. Confirm current authorisation and branch status directly.',
+    lastChecked: '2026-12-05'
   },
   {
     id: 'central-bank-bahamas-supervised-list',
