@@ -3,7 +3,7 @@
 **Canonical data:** `src/data/research-publications.json`  
 **Website routes:** `/{locale}/research/publications/` for en, fa, ar, zh-cn, es and hi, fr  
 **Snapshot reviewed:** 5 December 2026  
-**Initial curated records:** 12 (10 DOI-linked journal articles and 2 official BIS working papers)
+**Initial curated records:** 20 (13 DOI-linked journal articles and 7 official BIS working papers)
 
 ## Purpose
 
@@ -21,7 +21,7 @@ Each record contains:
 - `venue`, `publisher`, and optional volume, issue, pages or article number.
 - `doi`: DOI where the publisher or authoritative record provides one. It is optional for institutional publications with a stable series identifier.
 - `identifier`: official series identifier when DOI is not available.
-- `subject`: controlled taxonomy used by localized filters.
+- `subject`: controlled taxonomy used by localized filters: bank liquidity, digital banking, payments/CBDC, bank capital/credit risk, and data integrity/blockchain.
 - `summary`: concise editorial description, not a substitute for the abstract.
 - `url`: publisher or originating institution record.
 - `metadataUrl`: Crossref metadata endpoint for DOI records, or the official institutional record for series publications.
@@ -46,10 +46,10 @@ The search is static and runs in the browser. No external API request is needed 
 
 ## Known limitations
 
-- The initial 12 records are a curated seed set, not an exhaustive banking bibliography.
+- The initial 20 records are a curated seed set, not an exhaustive banking bibliography.
 - Citation counts, impact factors and journal quartiles are intentionally not shown. They require separate source, date and methodology controls.
 - Metadata can change after the snapshot. Recheck the publisher record before citing.
-- Two BIS working papers are identified by their official BIS working-paper numbers because a DOI was not established in the verified record used for this snapshot.
+- Seven BIS working papers are identified by their official BIS working-paper numbers because a DOI was not established in the verified record used for this snapshot.
 - Titles and summaries remain in the publication language. The interface itself is localized into seven languages.
 
 ## Adding and reviewing records
