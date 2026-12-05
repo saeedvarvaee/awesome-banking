@@ -211,10 +211,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 - [x] Implement optional source review-date and lifecycle fields in the resource model.
 - [ ] Expand structured editorial provenance across resource records. **In progress:** the registry supports source-origin classification, evidence basis and a first-party evidence URL; the resource library displays these fields and can filter records by provenance status. Coverage expansion and review history remain in progress.
 - [ ] Expand institution-level directories by jurisdiction and region.
-- [ ] Extend the three existing subject-based homepage routes into structured learning paths for banking students and professional roles.
-- [ ] Add dataset metadata: coverage, frequency, units, series identifiers, update cadence and API access.
-- [ ] Expand specialist coverage of treasury, ALM, bank resolution, deposit insurance, trade finance and Islamic finance.
-- [ ] Complete localization of category descriptions, topic names and resource metadata across all seven languages. Category descriptions and resource summaries already have a localized baseline.
+- [x] Extend the existing homepage learning routes into structured student and professional curricula. **Delivered:** localized homepage links, student pathways, nine professional role tracks, prerequisites, learning outcomes and applied exercises in [docs/LEARNING_PATHS.md](docs/LEARNING_PATHS.md).
+- [ ] Add dataset metadata: coverage, frequency, units, series identifiers, update cadence and API access. **In progress:** a metadata contract, official-source catalogue and localized dataset route are live in the source tree; exact series-level identifiers, units and release schedules must still be verified and populated per dataset.
+- [x] Expand specialist coverage of treasury, ALM, bank resolution, deposit insurance, trade finance and Islamic finance. **Delivered:** [specialist banking guide](docs/SPECIALIST_BANKING_COVERAGE.md) and localized site route with operating concepts, applied deliverables and primary institutional references.
+- [ ] Complete localization of category descriptions, topic names and resource metadata across all seven languages. **In progress:** category descriptions and resource summaries have a baseline; the new routes localize their interface, while full topic-name and per-resource metadata translation remains outstanding.
 
 The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) shows delivery status and distinguishes implemented foundations from work still in progress.
 
