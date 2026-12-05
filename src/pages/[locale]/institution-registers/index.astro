@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+import { institutionDirectories } from '../../../data/institution-directories';
+export function getStaticPaths() { return locales.map((locale) => ({ params: { locale: locale.code } })); }
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const copy = {
+  en: { title: 'Institution Registers by Jurisdiction', intro: 'A curated index of official banking and financial-institution registers, supervisory lists and authority directories, organised by region and jurisdiction.', home: 'Home', about: 'About', language: 'Language', search: 'Search authority, jurisdiction or institution class', allRegions: 'All regions', allTypes: 'All register types', region: 'Region', type: 'Register type', authority: 'Competent authority', jurisdictions: 'Jurisdiction', scope: 'Institution classes', coverage: 'What the source covers', limits: 'Scope and limitations', checked: 'Source checked', sourceDate: 'Source publication date', open: 'Open official register', note: 'This is a discovery index, not a consolidated licensing database. A record here does not certify that a named institution is authorised today. Confirm legal entity, licence class, status, permitted activities and date directly with the competent authority. Regional and supranational registers may not replace national registers.', count: 'official source entries', noResults: 'No entries match these filters.' },
+  fa: { title: 'فهرست نهادهای مالی به تفکیک حوزه قضایی', intro: 'فهرستی گزینش‌شده از پایگاه‌های رسمی بانک‌ها و مؤسسات مالی، فهرست‌های نظارتی و راهنماهای نهادهای صلاحیت‌دار، دسته‌بندی‌شده بر اساس منطقه و حوزه قضایی.', home: 'خانه', about: 'درباره پروژه', language: 'زبان', search: 'جست‌وجوی نهاد ناظر، حوزه قضایی یا نوع مؤسسه', allRegions: 'همه مناطق', allTypes: 'همه انواع فهرست', region: 'منطقه', type: 'نوع فهرست', authority: 'نهاد صلاحیت‌دار', jurisdictions: 'حوزه قضایی', scope: 'انواع مؤسسات', coverage: 'دامنه پوشش منبع', limits: 'محدودیت‌ها و دامنه اعتبار', checked: 'تاریخ بررسی منبع', sourceDate: 'تاریخ انتشار منبع', open: 'مشاهده پایگاه رسمی', note: 'این صفحه ابزار کشف منابع است، نه پایگاه یکپارچه مجوزها. وجود یک رکورد در این فهرست به معنای تأیید مجوز فعلی یک مؤسسه نیست. نام شخصیت حقوقی، نوع مجوز، وضعیت، فعالیت‌های مجاز و تاریخ اعتبار را مستقیماً از نهاد صلاحیت‌دار بررسی کنید. پایگاه‌های منطقه‌ای و فراملی لزوماً جایگزین ثبت‌های ملی نیستند.', count: 'منبع رسمی', noResults: 'موردی با این فیلترها پیدا نشد.' },
+  ar: { title: 'سجلات المؤسسات حسب الولاية القضائية', intro: 'فهرس مختار للسجلات الرسمية للبنوك والمؤسسات المالية والقوائم الرقابية وأدلة السلطات المختصة، مصنف حسب المنطقة والولاية القضائية.', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', search: 'ابحث عن الجهة أو الولاية أو نوع المؤسسة', allRegions: 'كل المناطق', allTypes: 'كل أنواع السجلات', region: 'المنطقة', type: 'نوع السجل', authority: 'السلطة المختصة', jurisdictions: 'الولاية القضائية', scope: 'أنواع المؤسسات', coverage: 'نطاق التغطية', limits: 'النطاق والقيود', checked: 'تاريخ التحقق من المصدر', sourceDate: 'تاريخ نشر المصدر', open: 'افتح السجل الرسمي', note: 'هذا فهرس للاكتشاف وليس قاعدة موحدة للتراخيص. وجود سجل هنا لا يؤكد أن مؤسسة معينة مرخصة حالياً. تحقق مباشرة من السلطة المختصة من الاسم القانوني ونوع الترخيص والحالة والأنشطة المسموح بها والتاريخ. وقد لا تحل السجلات الإقليمية أو فوق الوطنية محل السجلات الوطنية.', count: 'مصادر رسمية', noResults: 'لا توجد نتائج مطابقة لهذه المرشحات.' },
+  'zh-cn': { title: '按司法辖区分类的金融机构名录', intro: '按地区和司法辖区整理的官方银行及金融机构登记册、监管名单和主管机构目录精选索引。', home: '首页', about: '关于项目', language: '语言', search: '搜索监管机构、司法辖区或机构类别', allRegions: '所有地区', allTypes: '所有名录类型', region: '地区', type: '名录类型', authority: '主管机构', jurisdictions: '司法辖区', scope: '机构类别', coverage: '来源覆盖范围', limits: '范围与限制', checked: '来源核验日期', sourceDate: '来源发布日期', open: '打开官方名录', note: '本页是发现索引，并非统一许可数据库。列出某条记录不代表某机构当前已获授权。请直接向主管机构核实法人名称、许可类别、状态、获准业务和日期。区域或超国家名录不一定取代国家级登记册。', count: '条官方来源', noResults: '没有符合筛选条件的记录。' },
+  es: { title: 'Registros de instituciones por jurisdicción', intro: 'Índice seleccionado de registros oficiales de bancos e instituciones financieras, listas supervisoras y directorios de autoridades, organizado por región y jurisdicción.', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma', search: 'Buscar autoridad, jurisdicción o clase de institución', allRegions: 'Todas las regiones', allTypes: 'Todos los tipos', region: 'Región', type: 'Tipo de registro', authority: 'Autoridad competente', jurisdictions: 'Jurisdicción', scope: 'Clases de instituciones', coverage: 'Cobertura de la fuente', limits: 'Alcance y limitaciones', checked: 'Fuente comprobada', sourceDate: 'Fecha de publicación', open: 'Abrir registro oficial', note: 'Este índice facilita el descubrimiento; no es una base consolidada de licencias. La inclusión no certifica que una entidad esté autorizada actualmente. Confirme directamente con la autoridad competente la entidad jurídica, clase de licencia, estado, actividades permitidas y fecha. Los registros regionales o supranacionales no siempre sustituyen a los nacionales.', count: 'fuentes oficiales', noResults: 'Ninguna entrada coincide con estos filtros.' },
+  hi: { title: 'क्षेत्राधिकार के अनुसार संस्थागत रजिस्टर', intro: 'क्षेत्र और क्षेत्राधिकार के अनुसार व्यवस्थित आधिकारिक बैंक एवं वित्तीय संस्था रजिस्टर, पर्यवेक्षी सूचियों और प्राधिकरण निर्देशिकाओं का चयनित सूचकांक।', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', search: 'प्राधिकरण, क्षेत्राधिकार या संस्था प्रकार खोजें', allRegions: 'सभी क्षेत्र', allTypes: 'सभी रजिस्टर प्रकार', region: 'क्षेत्र', type: 'रजिस्टर प्रकार', authority: 'सक्षम प्राधिकरण', jurisdictions: 'क्षेत्राधिकार', scope: 'संस्था वर्ग', coverage: 'स्रोत कवरेज', limits: 'सीमा और प्रतिबंध', checked: 'स्रोत जाँच तिथि', sourceDate: 'स्रोत प्रकाशन तिथि', open: 'आधिकारिक रजिस्टर खोलें', note: 'यह खोज-सूचकांक है, एकीकृत लाइसेंस डेटाबेस नहीं। किसी रिकॉर्ड का यहाँ होना वर्तमान प्राधिकरण की पुष्टि नहीं करता। कानूनी इकाई, लाइसेंस वर्ग, स्थिति, अनुमत गतिविधियों और तिथि की पुष्टि सीधे सक्षम प्राधिकरण से करें। क्षेत्रीय या अतिराष्ट्रीय रजिस्टर राष्ट्रीय रजिस्टर का विकल्प नहीं भी हो सकते हैं।', count: 'आधिकारिक स्रोत', noResults: 'इन फ़िल्टरों से कोई प्रविष्टि नहीं मिली।' },
+  fr: { title: 'Registres des institutions par juridiction', intro: 'Sélection de registres officiels de banques et d’institutions financières, de listes de supervision et d’annuaires des autorités, classés par région et juridiction.', home: 'Accueil', about: 'À propos', language: 'Langue', search: 'Rechercher une autorité, une juridiction ou une catégorie', allRegions: 'Toutes les régions', allTypes: 'Tous les types', region: 'Région', type: 'Type de registre', authority: 'Autorité compétente', jurisdictions: 'Juridiction', scope: 'Catégories d’institutions', coverage: 'Couverture de la source', limits: 'Portée et limites', checked: 'Source vérifiée le', sourceDate: 'Date de publication', open: 'Ouvrir le registre officiel', note: 'Cet index facilite la recherche et ne constitue pas une base consolidée des agréments. La présence d’une entrée ne certifie pas qu’une institution est actuellement autorisée. Vérifiez directement auprès de l’autorité compétente l’entité juridique, la catégorie d’agrément, le statut, les activités autorisées et la date. Les registres régionaux ou supranationaux ne remplacent pas nécessairement les registres nationaux.', count: 'sources officielles', noResults: 'Aucune entrée ne correspond à ces filtres.' }
+}[locale];
+const regions = {
+  global: { en: 'Global', fa: 'جهانی', ar: 'عالمي', 'zh-cn': '全球', es: 'Global', hi: 'वैश्विक', fr: 'Mondial' },
+  europe: { en: 'Europe and EEA', fa: 'اروپا و منطقه اقتصادی اروپا', ar: 'أوروبا والمنطقة الاقتصادية الأوروبية', 'zh-cn': '欧洲及欧洲经济区', es: 'Europa y EEE', hi: 'यूरोप और ईईए', fr: 'Europe et EEE' },
+  'north-america': { en: 'North America', fa: 'آمریکای شمالی', ar: 'أمريكا الشمالية', 'zh-cn': '北美', es: 'América del Norte', hi: 'उत्तरी अमेरिका', fr: 'Amérique du Nord' },
+  'asia-pacific': { en: 'Asia-Pacific', fa: 'آسیا و اقیانوسیه', ar: 'آسيا والمحيط الهادئ', 'zh-cn': '亚太地区', es: 'Asia-Pacífico', hi: 'एशिया-प्रशांत', fr: 'Asie-Pacifique' },
+  'middle-east': { en: 'Middle East', fa: 'خاورمیانه', ar: 'الشرق الأوسط', 'zh-cn': '中东', es: 'Oriente Medio', hi: 'मध्य पूर्व', fr: 'Moyen-Orient' },
+  africa: { en: 'Africa', fa: 'آفریقا', ar: 'أفريقيا', 'zh-cn': '非洲', es: 'África', hi: 'अफ्रीका', fr: 'Afrique' },
+  'latin-america-caribbean': { en: 'Latin America and Caribbean', fa: 'آمریکای لاتین و کارائیب', ar: 'أمريكا اللاتينية والكاريبي', 'zh-cn': '拉丁美洲和加勒比', es: 'América Latina y el Caribe', hi: 'लैटिन अमेरिका और कैरेबियन', fr: 'Amérique latine et Caraïbes' }
+};
+const registerTypes = {
+  'licensed-entity-register': { en: 'Authorisation / licence register', fa: 'ثبت مجوز و نهادهای دارای پروانه', ar: 'سجل التراخيص والجهات المرخصة', 'zh-cn': '许可机构登记册', es: 'Registro de entidades autorizadas', hi: 'लाइसेंस प्राप्त संस्थाओं का रजिस्टर', fr: 'Registre des entités agréées' },
+  'supervised-entity-list': { en: 'Supervised institution list', fa: 'فهرست مؤسسات تحت نظارت', ar: 'قائمة المؤسسات الخاضعة للرقابة', 'zh-cn': '受监管机构名单', es: 'Lista de entidades supervisadas', hi: 'पर्यवेक्षित संस्थाओं की सूची', fr: 'Liste des entités supervisées' },
+  'authority-directory': { en: 'Authority directory', fa: 'راهنمای نهادهای ناظر', ar: 'دليل السلطات الرقابية', 'zh-cn': '监管机构目录', es: 'Directorio de autoridades', hi: 'प्राधिकरण निर्देशिका', fr: 'Annuaire des autorités' },
+  'systemic-classification': { en: 'Systemic classification', fa: 'طبقه‌بندی اهمیت سیستمی', ar: 'تصنيف الأهمية النظامية', 'zh-cn': '系统重要性分类', es: 'Clasificación sistémica', hi: 'प्रणालीगत वर्गीकरण', fr: 'Classification systémique' }
+};
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main class="institution-directory-page">
+    <header class="directory-hero">
+      <a href={import.meta.env.BASE_URL + locale + '/'}>{copy.home}</a>
+      <p class="eyebrow">AWESOME BANKING / OFFICIAL REGISTERS</p>
+      <h1>{copy.title}</h1>
+      <p>{copy.intro}</p>
+      <div class="directory-total"><strong>{institutionDirectories.length}</strong><span>{copy.count}</span></div>
+    </header>
+    <section class="directory-content">
+      <div class="directory-warning"><strong>Scope note</strong><p>{copy.note}</p></div>
+      <div class="directory-controls">
+        <label><span class="sr-only">{copy.search}</span><input id="directory-search" type="search" placeholder={copy.search} autocomplete="off" /></label>
+        <label><span class="sr-only">{copy.region}</span><select id="directory-region"><option value="">{copy.allRegions}</option>{Object.entries(regions).map(([id, labels]) => <option value={id}>{labels[locale]}</option>)}</select></label>
+        <label><span class="sr-only">{copy.type}</span><select id="directory-type"><option value="">{copy.allTypes}</option>{Object.entries(registerTypes).map(([id, labels]) => <option value={id}>{labels[locale]}</option>)}</select></label>
+      </div>
+      <div class="directory-grid" id="directory-grid">
+        {institutionDirectories.map((entry) => (
+          <article class="directory-card" data-region={entry.region} data-kind={entry.registerType} data-search={(entry.title + ' ' + entry.authority + ' ' + entry.jurisdictions.join(' ') + ' ' + entry.institutionTypes.join(' ') + ' ' + entry.coverage).toLocaleLowerCase()}>
+            <div class="directory-card-top"><span>{regions[entry.region][locale]}</span><span>{registerTypes[entry.registerType][locale]}</span></div>
+            <h2>{entry.title}</h2>
+            <p class="directory-authority">{copy.authority}: <strong>{entry.authority}</strong></p>
+            <p><strong>{copy.jurisdictions}:</strong> {entry.jurisdictions.join(', ')}</p>
+            <p><strong>{copy.scope}:</strong> {entry.institutionTypes.join(', ')}</p>
+            <p><strong>{copy.coverage}:</strong> {entry.coverage}</p>
+            <p class="directory-limit"><strong>{copy.limits}:</strong> {entry.limitations}</p>
+            <div class="directory-dates"><span>{copy.checked}: {entry.lastChecked}</span>{entry.sourceDate ? <span>{copy.sourceDate}: {entry.sourceDate}</span> : null}</div>
+            <a href={entry.url} target="_blank" rel="noopener noreferrer">{copy.open} ↗</a>
+          </article>
+        ))}
+      </div>
+      <p class="directory-empty" id="directory-empty" hidden>{copy.noResults}</p>
+    </section>
+  </main>
+</BaseLayout>
+<script>
+  const search = document.querySelector<HTMLInputElement>('#directory-search');
+  const region = document.querySelector<HTMLSelectElement>('#directory-region');
+  const type = document.querySelector<HTMLSelectElement>('#directory-type');
+  const cards = [...document.querySelectorAll<HTMLElement>('.directory-card')];
+  const empty = document.querySelector<HTMLElement>('#directory-empty');
+  const normalize = (value: string) => value.normalize('NFKD').replace(/\p{M}/gu, '').toLocaleLowerCase().replace(/\s+/g, ' ').trim();
+  const apply = () => {
+    const query = normalize(search?.value ?? '');
+    let visible = 0;
+    for (const card of cards) {
+      const match = (!region?.value || card.dataset.region === region.value) && (!type?.value || card.dataset.kind === type.value) && normalize(card.dataset.search ?? '').includes(query);
+      card.hidden = !match;
+      if (match) visible += 1;
+    }
+    if (empty) empty.hidden = visible > 0;
+  };
+  search?.addEventListener('input', apply);
+  region?.addEventListener('change', apply);
+  type?.addEventListener('change', apply);
+  apply();
+</script>
+<style>
+.institution-directory-page{min-height:100vh;background:#f4f6f9;color:#111c2c;padding-bottom:4rem}
+.directory-hero{padding:4.5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f5f7fa}
+.directory-hero>a{color:#d6b36a;text-decoration:none}
+.eyebrow{margin-top:2.5rem;color:#d6b36a;font:.7rem var(--font-mono);letter-spacing:.15em}
+.directory-hero h1{max-width:950px;margin:.5rem 0 1rem;font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.05}
+.directory-hero>p:not(.eyebrow){max-width:850px;color:#c1cad7;line-height:1.9}
+.directory-total{display:flex;align-items:baseline;gap:.8rem;margin-top:1.7rem;color:#d6b36a}
+.directory-total strong{font:500 2.4rem var(--font-mono)}
+.directory-content{max-width:1180px;margin:0 auto;padding:2rem 1.25rem}
+.directory-warning{padding:1.2rem 1.4rem;border-inline-start:3px solid #c9a96b;background:#fff;color:#5d6879;line-height:1.8}
+.directory-warning strong{color:#18263a}
+.directory-warning p{margin:.35rem 0 0}
+.directory-controls{display:grid;grid-template-columns:minmax(220px,2fr) repeat(2,minmax(170px,1fr));gap:.8rem;margin:1.5rem 0}
+.directory-controls input,.directory-controls select{width:100%;min-height:48px;padding:.7rem .85rem;border:1px solid #dce2e9;background:#fff;color:#18263a;font:inherit}
+.directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1rem}
+.directory-card{padding:1.35rem;background:#fff;border:1px solid #e0e5ec;display:flex;flex-direction:column;align-items:flex-start}
+.directory-card[hidden]{display:none}
+.directory-card-top{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.7rem}
+.directory-card-top span{padding:.3rem .5rem;background:#f1f3f6;color:#677386;font-size:.68rem}
+.directory-card h2{margin:.2rem 0 .65rem;font-size:1.15rem;line-height:1.45}
+.directory-card p{margin:.35rem 0;color:#586579;font-size:.83rem;line-height:1.7}
+.directory-card p strong{color:#26364b}
+.directory-card .directory-authority{color:#9a783e}
+.directory-card .directory-limit{padding-top:.6rem;border-top:1px solid #e6eaf0}
+.directory-dates{display:flex;flex-wrap:wrap;gap:.4rem .8rem;margin-top:auto;padding-top:1rem;color:#8a94a3;font-size:.7rem}
+.directory-card>a{display:inline-block;margin-top:1rem;color:#80602b;font-size:.83rem;font-weight:700;text-decoration:none}
+.directory-card>a:hover{text-decoration:underline}
+.directory-empty{padding:2rem;text-align:center;color:#687487}
+@media(max-width:720px){.directory-controls{grid-template-columns:1fr}.directory-grid{grid-template-columns:1fr}}
+</style>
