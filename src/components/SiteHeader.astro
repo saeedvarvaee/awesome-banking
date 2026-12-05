@@ -10,6 +10,9 @@ interface Props {
 
 const { locale, homeLabel, aboutLabel, languageLabel } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const localePrefix = base + locale + '/';
+const currentPath = Astro.url.pathname;
+const routeSuffix = currentPath.startsWith(localePrefix) ? currentPath.slice(localePrefix.length) : '';
 const knowledgeLabel = locale === 'fa' ? 'مرکز دانش' : locale === 'ar' ? 'مركز المعرفة' : locale === 'zh-cn' ? '知识中心' : locale === 'es' ? 'Centro de conocimiento' : locale === 'hi' ? 'ज्ञान केंद्र' : locale === 'fr' ? 'Centre de connaissances' : 'Knowledge Hub';
 const resourcesLabel = locale === 'fa' ? 'منابع' : locale === 'ar' ? 'المصادر' : locale === 'zh-cn' ? '资源' : locale === 'es' ? 'Recursos' : locale === 'hi' ? 'संसाधन' : locale === 'fr' ? 'Ressources' : 'Resources';
 const researchLabel = locale === 'fa' ? 'پژوهش و داده' : locale === 'ar' ? 'البحث والبيانات' : locale === 'zh-cn' ? '研究与数据' : locale === 'es' ? 'Investigación y datos' : locale === 'hi' ? 'शोध और डेटा' : locale === 'fr' ? 'Recherche et données' : 'Research & Data';
@@ -33,7 +36,7 @@ const roadmapLabel = locale === 'fa' ? 'نقشه راه' : locale === 'ar' ? 'خ
       <summary aria-label={languageLabel}>{languageLabel}</summary>
       <ul>
         {locales.map((item) => (
-          <li><a href={base + item.code + '/'} lang={item.code} hreflang={item.code}>{item.nativeLabel}</a></li>
+          <li><a href={base + item.code + '/' + routeSuffix} lang={item.code} hreflang={item.code}>{item.nativeLabel}</a></li>
         ))}
       </ul>
     </details>

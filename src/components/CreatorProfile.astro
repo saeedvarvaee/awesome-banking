@@ -1,0 +1,115 @@
+---
+interface Props { locale: string }
+const { locale } = Astro.props;
+const copy = {
+  en: { eyebrow: 'PROJECT CREATOR', title: 'Built and curated by', role: 'Banking Management · University of Tehran', summary: 'Saeed works at the intersection of banking, financial systems and emerging technology. His interests include FinTech, financial innovation, AI in finance, blockchain and real-world asset tokenization. He is the founder of Finovaan and the creator of Awesome Banking, an open multilingual knowledge project.', linkedin: 'LinkedIn profile', linkedinNote: 'Professional profile and career updates', email: 'Email', instagram: 'Instagram', whatsapp: 'WhatsApp', github: 'GitHub', connect: 'Connect with Saeed', copy: 'Copy link', copied: 'Link copied', profileLabel: 'PROFILE PREVIEW', expertise: 'Focus areas', areas: ['Banking & financial systems', 'FinTech & digital finance', 'AI in financial services', 'Blockchain & RWA tokenization'], emailLabel: 'Direct email', handle: 'Username' },
+  fa: { eyebrow: 'سازنده پروژه', title: 'طراحی و گردآوری توسط', role: 'مدیریت امور بانکی · دانشگاه تهران', summary: 'سعید در نقطه تلاقی بانکداری، نظام‌های مالی و فناوری‌های نوظهور فعالیت و مطالعه می‌کند. حوزه‌های مورد علاقه او فین‌تک، نوآوری مالی، کاربرد هوش مصنوعی در امور مالی، بلاکچین و توکنیزه‌سازی دارایی‌های واقعی است. او بنیان‌گذار فینووان و سازنده پروژه دانش باز و چندزبانه Awesome Banking است.', linkedin: 'پروفایل لینکدین', linkedinNote: 'پروفایل حرفه‌ای و به‌روزرسانی‌های کاری', email: 'ایمیل', instagram: 'اینستاگرام', whatsapp: 'واتساپ', github: 'گیت‌هاب', connect: 'ارتباط با سعید', copy: 'کپی پیوند', copied: 'پیوند کپی شد', profileLabel: 'پیش‌نمایش پروفایل', expertise: 'حوزه‌های تمرکز', areas: ['بانکداری و نظام‌های مالی', 'فین‌تک و مالی دیجیتال', 'هوش مصنوعی در خدمات مالی', 'بلاکچین و توکنیزه‌سازی دارایی واقعی'], emailLabel: 'ایمیل مستقیم', handle: 'شناسه' },
+  ar: { eyebrow: 'منشئ المشروع', title: 'إعداد وتنسيق', role: 'إدارة الأعمال المصرفية · جامعة طهران', summary: 'يعمل سعيد عند تقاطع الخدمات المصرفية والأنظمة المالية والتقنيات الناشئة. تشمل اهتماماته التكنولوجيا المالية والابتكار المالي والذكاء الاصطناعي في التمويل والبلوك تشين وترميز الأصول الواقعية. وهو مؤسس Finovaan ومنشئ مشروع المعرفة المفتوحة متعدد اللغات Awesome Banking.', linkedin: 'ملف LinkedIn', linkedinNote: 'الملف المهني والتحديثات الوظيفية', email: 'البريد الإلكتروني', instagram: 'Instagram', whatsapp: 'WhatsApp', github: 'GitHub', connect: 'تواصل مع سعيد', copy: 'نسخ الرابط', copied: 'تم نسخ الرابط', profileLabel: 'معاينة الملف الشخصي', expertise: 'مجالات التركيز', areas: ['الخدمات والأنظمة المالية', 'التكنولوجيا المالية والتمويل الرقمي', 'الذكاء الاصطناعي في الخدمات المالية', 'البلوك تشين وترميز الأصول الواقعية'], emailLabel: 'البريد المباشر', handle: 'المعرّف' },
+  'zh-cn': { eyebrow: '项目创建者', title: '创建与策划者', role: '银行管理 · 德黑兰大学', summary: 'Saeed 专注于银行业、金融体系与新兴技术的交叉领域，关注金融科技、金融创新、金融领域的人工智能、区块链及现实世界资产代币化。他是 Finovaan 的创始人，也是开放式多语言知识项目 Awesome Banking 的创建者。', linkedin: 'LinkedIn 个人主页', linkedinNote: '职业资料与动态', email: '电子邮件', instagram: 'Instagram', whatsapp: 'WhatsApp', github: 'GitHub', connect: '联系 Saeed', copy: '复制链接', copied: '链接已复制', profileLabel: '个人资料预览', expertise: '关注领域', areas: ['银行业与金融体系', '金融科技与数字金融', '金融服务人工智能', '区块链与现实资产代币化'], emailLabel: '直接邮件', handle: '用户名' },
+  es: { eyebrow: 'CREADOR DEL PROYECTO', title: 'Creado y seleccionado por', role: 'Gestión Bancaria · Universidad de Teherán', summary: 'Saeed trabaja en la intersección de la banca, los sistemas financieros y las tecnologías emergentes. Sus intereses incluyen FinTech, innovación financiera, IA aplicada a las finanzas, blockchain y tokenización de activos del mundo real. Es fundador de Finovaan y creador de Awesome Banking, un proyecto de conocimiento abierto y multilingüe.', linkedin: 'Perfil de LinkedIn', linkedinNote: 'Perfil profesional y novedades', email: 'Correo electrónico', instagram: 'Instagram', whatsapp: 'WhatsApp', github: 'GitHub', connect: 'Contactar con Saeed', copy: 'Copiar enlace', copied: 'Enlace copiado', profileLabel: 'VISTA PREVIA DEL PERFIL', expertise: 'Áreas de interés', areas: ['Banca y sistemas financieros', 'FinTech y finanzas digitales', 'IA en servicios financieros', 'Blockchain y tokenización de activos reales'], emailLabel: 'Correo directo', handle: 'Usuario' },
+  hi: { eyebrow: 'परियोजना निर्माता', title: 'निर्माण और संकलन', role: 'बैंकिंग प्रबंधन · तेहरान विश्वविद्यालय', summary: 'Saeed बैंकिंग, वित्तीय प्रणालियों और उभरती प्रौद्योगिकियों के संगम पर काम और अध्ययन करते हैं। उनकी रुचियों में FinTech, वित्तीय नवाचार, वित्त में AI, ब्लॉकचेन और वास्तविक दुनिया की परिसंपत्तियों का टोकनीकरण शामिल है। वे Finovaan के संस्थापक और खुले बहुभाषी ज्ञान प्रोजेक्ट Awesome Banking के निर्माता हैं।', linkedin: 'LinkedIn प्रोफ़ाइल', linkedinNote: 'पेशेवर प्रोफ़ाइल और करियर अपडेट', email: 'ईमेल', instagram: 'Instagram', whatsapp: 'WhatsApp', github: 'GitHub', connect: 'Saeed से संपर्क करें', copy: 'लिंक कॉपी करें', copied: 'लिंक कॉपी हो गया', profileLabel: 'प्रोफ़ाइल पूर्वावलोकन', expertise: 'मुख्य क्षेत्र', areas: ['बैंकिंग और वित्तीय प्रणालियाँ', 'FinTech और डिजिटल वित्त', 'वित्तीय सेवाओं में AI', 'ब्लॉकचेन और RWA टोकनीकरण'], emailLabel: 'सीधा ईमेल', handle: 'यूज़रनेम' },
+  fr: { eyebrow: 'CRÉATEUR DU PROJET', title: 'Créé et sélectionné par', role: 'Gestion bancaire · Université de Téhéran', summary: 'Saeed s’intéresse à l’intersection entre la banque, les systèmes financiers et les technologies émergentes. Ses domaines d’intérêt comprennent la FinTech, l’innovation financière, l’IA appliquée à la finance, la blockchain et la tokenisation des actifs du monde réel. Il est fondateur de Finovaan et créateur d’Awesome Banking, un projet de connaissances ouvert et multilingue.', linkedin: 'Profil LinkedIn', linkedinNote: 'Profil professionnel et actualités', email: 'E-mail', instagram: 'Instagram', whatsapp: 'WhatsApp', github: 'GitHub', connect: 'Contacter Saeed', copy: 'Copier le lien', copied: 'Lien copié', profileLabel: 'APERÇU DU PROFIL', expertise: 'Domaines de recherche', areas: ['Banque et systèmes financiers', 'FinTech et finance numérique', 'IA dans les services financiers', 'Blockchain et tokenisation des actifs réels'], emailLabel: 'E-mail direct', handle: 'Identifiant' },
+};
+const t = copy[locale as keyof typeof copy] ?? copy.en;
+const links = [
+  { key: 'linkedin', label: t.linkedin, value: 'linkedin.com/in/saeedvarvaee', href: 'https://www.linkedin.com/in/saeedvarvaee/', icon: 'linkedin' },
+  { key: 'github', label: t.github, value: 'github.com/saeedvarvaee', href: 'https://github.com/saeedvarvaee', icon: 'github' },
+  { key: 'instagram', label: t.instagram, value: '@seed_varvaee', href: 'https://www.instagram.com/seed_varvaee/', icon: 'instagram' },
+  { key: 'whatsapp', label: t.whatsapp, value: '@Saeedvarvaee', href: 'https://wa.me/Saeedvarvaee', icon: 'whatsapp' },
+  { key: 'email', label: t.email, value: 'saeedvarvaee@gmail.com', href: 'mailto:saeedvarvaee@gmail.com', icon: 'email' },
+];
+---
+<section class="creator-section" aria-labelledby="creator-heading">
+  <div class="creator-shell">
+    <div class="creator-intro">
+      <p class="creator-eyebrow"><span></span>{t.eyebrow}</p>
+      <h2 id="creator-heading">{t.title}</h2>
+      <p class="creator-name">Saeed Varvaee</p>
+      <p class="creator-role">{t.role}</p>
+      <p class="creator-summary">{t.summary}</p>
+      <div class="creator-focus">
+        <span>{t.expertise}</span>
+        <div>{t.areas.map((area) => <span>{area}</span>)}</div>
+      </div>
+    </div>
+    <aside class="creator-profile-card" aria-label={t.profileLabel}>
+      <div class="creator-card-top"><span class="creator-live-dot"></span><span>{t.profileLabel}</span><span class="creator-card-index">AB / 001</span></div>
+      <div class="creator-avatar-wrap">
+        <div class="creator-avatar-orbit orbit-a"></div><div class="creator-avatar-orbit orbit-b"></div>
+        <img class="creator-avatar" src="https://avatars.githubusercontent.com/u/191474048?v=4" alt="Saeed Varvaee profile portrait" loading="lazy" />
+        <span class="creator-avatar-glow"></span>
+      </div>
+      <h3>Saeed Varvaee</h3>
+      <p>{t.role}</p>
+      <a class="creator-linkedin-preview" href="https://www.linkedin.com/in/saeedvarvaee/" target="_blank" rel="me noopener noreferrer">
+        <span class="creator-linkedin-mark">in</span>
+        <span><strong>{t.linkedin}</strong><small>{t.linkedinNote}</small></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <div class="creator-social-grid">
+        {links.map((link) => (
+          <div class="creator-social-item">
+            <a class:list={['creator-social-link', 'social-' + link.icon]} href={link.href} target={link.icon === 'email' ? undefined : '_blank'} rel="me noopener noreferrer" aria-label={link.label}>
+              {link.icon === 'linkedin' && <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.2a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.4 9h3.7v11.6H3.4V9Zm5.9 0h3.5v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.8 0 4.5 2.5 4.5 5.7v6.2h-3.7v-5.5c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9v5.6H9.3V9Z"/></svg>}
+              {link.icon === 'github' && <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.6-1.3-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.8 2.2 3.4 1.7.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1 .8 2v3c0 .3.2.6.8.5A11.1 11.1 0 0 0 12 .9Z"/></svg>}
+              {link.icon === 'instagram' && <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 2.5h9.6a4.7 4.7 0 0 1 4.7 4.7v9.6a4.7 4.7 0 0 1-4.7 4.7H7.2a4.7 4.7 0 0 1-4.7-4.7V7.2a4.7 4.7 0 0 1 4.7-4.7Zm0 1.9a2.8 2.8 0 0 0-2.8 2.8v9.6a2.8 2.8 0 0 0 2.8 2.8h9.6a2.8 2.8 0 0 0 2.8-2.8V7.2a2.8 2.8 0 0 0-2.8-2.8H7.2Zm4.8 3.1a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm0 1.9a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2Zm4.7-3.1a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2Z"/></svg>}
+              {link.icon === 'whatsapp' && <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.1a9.7 9.7 0 0 0-8.3 14.7L2.4 22l5.3-1.4A9.8 9.8 0 1 0 12 2.1Zm0 17.7a7.9 7.9 0 0 1-4-1.1l-.3-.2-3.1.8.8-3-.2-.3A7.9 7.9 0 1 1 12 19.8Zm4.3-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.5l.4-.4.2-.4c.1-.2 0-.3 0-.5l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1 2.5c.1.2 1.8 2.8 4.3 3.8.6.3 1.1.4 1.5.5.6.2 1.2.1 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .2-1.1-.1-.1-.3-.2-.5-.3Z"/></svg>}
+              {link.icon === 'email' && <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18A1.5 1.5 0 0 1 22.5 7v10a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 17V7A1.5 1.5 0 0 1 3 5.5Zm9 7.1 8.2-5.2H3.8l8.2 5.2Zm-9 4h18V9.6l-8.2 5.2a1.5 1.5 0 0 1-1.6 0L3 9.6v7Z"/></svg>}
+            </a>
+            <div class="creator-social-copy"><strong>{link.label}</strong><a href={link.href} target={link.icon === 'email' ? undefined : '_blank'} rel="me noopener noreferrer">{link.value}</a></div>
+            <button class="creator-copy" type="button" data-copy={link.href} aria-label={t.copy + ': ' + link.value} title={t.copy}>⧉</button>
+          </div>
+        ))}
+      </div>
+      <p class="creator-copy-status" aria-live="polite"></p>
+    </aside>
+  </div>
+</section>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.creator-copy').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const value = button.dataset.copy;
+      if (!value) return;
+      try {
+        await navigator.clipboard.writeText(value);
+        const status = button.closest('.creator-profile-card')?.querySelector('.creator-copy-status');
+        if (status) status.textContent = button.getAttribute('title') === 'Copy link' ? 'Link copied' : 'Copied';
+      } catch {
+        const status = button.closest('.creator-profile-card')?.querySelector('.creator-copy-status');
+        if (status) status.textContent = 'Select and copy the visible link';
+      }
+    });
+  });
+</script>
+<style>
+.creator-section{position:relative;isolation:isolate;overflow:hidden;padding:clamp(4rem,8vw,7rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:radial-gradient(ellipse at 12% 18%,rgba(62,131,255,.2),transparent 36%),radial-gradient(ellipse at 92% 80%,rgba(159,112,255,.16),transparent 34%),linear-gradient(135deg,#070c17,#101b2c 60%,#15243a);color:#f5f7fb}
+.creator-section:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,transparent,#000 20%,#000 85%,transparent)}
+.creator-shell{width:100%;max-width:1160px;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.creator-eyebrow{display:flex;align-items:center;gap:.7rem;color:#d9bd7a;font:600 .7rem var(--font-mono);letter-spacing:.16em;text-transform:uppercase}.creator-eyebrow span{width:26px;height:1px;background:#d9bd7a}
+.creator-intro h2{max-width:650px;margin:1.2rem 0 .4rem;color:#f5f7fb;font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.06;letter-spacing:-.05em}
+.creator-name{margin:0;color:#fff;font-size:clamp(2rem,4vw,3.2rem);font-weight:750;letter-spacing:-.045em}
+.creator-role{margin:.65rem 0 1.2rem;color:#9eb8dc;font-size:.95rem}
+.creator-summary{max-width:650px;color:#b8c5d8;font-size:1rem;line-height:1.95}
+.creator-focus{margin-top:2rem}.creator-focus>span{display:block;margin-bottom:.8rem;color:#e3c985;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.creator-focus>div{display:flex;flex-wrap:wrap;gap:.55rem}.creator-focus>div span{padding:.5rem .7rem;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.055);color:#dbe5f3;font-size:.75rem;backdrop-filter:blur(14px)}
+.creator-profile-card{position:relative;padding:1.35rem;border:1px solid rgba(255,255,255,.2);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.045) 48%,rgba(105,145,205,.08));box-shadow:0 32px 90px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.28);backdrop-filter:blur(28px) saturate(155%);transform:perspective(1200px) rotateY(-3deg);transition:transform .35s ease,border-color .35s ease}
+.creator-profile-card:hover{transform:perspective(1200px) rotateY(0) translateY(-4px);border-color:rgba(221,195,132,.48)}
+.creator-card-top{display:flex;align-items:center;gap:.55rem;color:#9eafc5;font:600 .62rem var(--font-mono);letter-spacing:.12em}.creator-card-index{margin-inline-start:auto;color:#d6bd82}
+.creator-live-dot{width:7px;height:7px;border-radius:50%;background:#63d6a5;box-shadow:0 0 12px #63d6a5}
+.creator-avatar-wrap{position:relative;width:138px;height:138px;margin:2rem auto 1.1rem;display:grid;place-items:center}
+.creator-avatar{position:relative;z-index:2;width:104px;height:104px;object-fit:cover;border:3px solid rgba(255,255,255,.8);border-radius:50%;box-shadow:0 12px 35px rgba(0,0,0,.4)}
+.creator-avatar-orbit{position:absolute;border:1px solid rgba(118,179,255,.5);border-radius:50%;transform:rotateX(65deg) rotateZ(-20deg)}.orbit-a{inset:5px}.orbit-b{inset:18px;border-color:rgba(220,190,126,.55);transform:rotateX(65deg) rotateZ(35deg)}.creator-avatar-glow{position:absolute;inset:28px;border-radius:50%;background:#579bff;filter:blur(32px);opacity:.45}
+.creator-profile-card>h3{text-align:center;margin:.2rem 0;color:#fff;font-size:1.4rem}.creator-profile-card>p:not(.creator-copy-status){text-align:center;margin:.2rem 0 1.2rem;color:#aab8ca;font-size:.76rem}
+.creator-linkedin-preview{display:flex;align-items:center;gap:.8rem;padding:.85rem;border:1px solid rgba(255,255,255,.15);border-radius:15px;background:rgba(255,255,255,.07);color:#f5f7fb;text-decoration:none}
+.creator-linkedin-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#0a66c2;color:white;font-size:1.2rem;font-weight:800}.creator-linkedin-preview>span:nth-child(2){display:grid;gap:.15rem}.creator-linkedin-preview strong{font-size:.8rem}.creator-linkedin-preview small{color:#aab8ca;font-size:.68rem}.creator-linkedin-preview>span:last-child{margin-inline-start:auto;color:#d9bd7a}
+.creator-social-grid{display:grid;gap:.55rem;margin-top:.85rem}
+.creator-social-item{display:grid;grid-template-columns:42px minmax(0,1fr) 34px;align-items:center;gap:.7rem;padding:.58rem;border:1px solid rgba(255,255,255,.11);border-radius:14px;background:rgba(7,13,24,.24)}
+.creator-social-link{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.28),0 10px 20px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.42);transform:translateY(-2px);transition:transform .2s ease,filter .2s ease}
+.creator-social-link:hover{transform:translateY(-4px);filter:brightness(1.13)}.creator-social-link svg{width:21px;height:21px;fill:currentColor}
+.social-linkedin{background:linear-gradient(145deg,#1685e8,#07549c)}.social-github{background:linear-gradient(145deg,#4c596b,#161c27)}.social-instagram{background:linear-gradient(145deg,#f9a23c,#dd347b 55%,#6b42bd)}.social-whatsapp{background:linear-gradient(145deg,#35df87,#087b53)}.social-email{background:linear-gradient(145deg,#ff776e,#b93648)}
+.creator-social-copy{display:grid;gap:.12rem;min-width:0}.creator-social-copy strong{color:#e8eef8;font-size:.72rem}.creator-social-copy a{overflow-wrap:anywhere;color:#aebdd1;font-size:.69rem;text-decoration:none}.creator-social-copy a:hover{color:#fff;text-decoration:underline}
+.creator-copy{width:32px;height:32px;border:1px solid rgba(255,255,255,.16);border-radius:9px;background:rgba(255,255,255,.06);color:#d8e2f0;cursor:pointer;font-size:1rem}.creator-copy:hover{background:rgba(255,255,255,.15)}
+.creator-copy-status{min-height:1.1rem;margin:.5rem 0 0!important;text-align:end!important;color:#79ddb0!important;font-size:.68rem!important}
+@media(max-width:850px){.creator-shell{grid-template-columns:1fr}.creator-profile-card{max-width:560px;width:100%;margin-inline:auto;transform:none}}
+@media(max-width:560px){.creator-section{padding-inline:1.1rem}.creator-profile-card{padding:1rem;border-radius:22px}.creator-social-item{grid-template-columns:38px minmax(0,1fr) 32px}.creator-social-link{width:36px;height:36px}.creator-social-copy a{font-size:.65rem}}
+@media(prefers-reduced-motion:reduce){.creator-profile-card,.creator-social-link{transition:none;transform:none}}
+</style>
