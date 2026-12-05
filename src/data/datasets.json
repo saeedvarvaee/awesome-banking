@@ -37,13 +37,22 @@
       "apiEndpoint": "https://stats.bis.org/api-doc/v2/",
       "apiProtocol": "SDMX 2.1 REST",
       "apiAuthentication": "No API key specified in public documentation",
-      "formats": ["SDMX-ML", "CSV", "SDMX 2.1 Compact", "SDMX 2.1 Generic"],
+      "formats": [
+        "SDMX-ML",
+        "CSV",
+        "SDMX 2.1 Compact",
+        "SDMX 2.1 Generic"
+      ],
       "methodologyUrl": "https://www.bis.org/pages/statistics/lbs-data-structure-definition.pdf",
       "releaseCalendarUrl": "https://www.bis.org/statistics/full_bis_selected_stats.htm",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "BIS reporting is generally country-level. Do not present LBS as a public bank-by-bank exposure database.",
-      "categories": ["banking-data-analytics", "financial-datasets", "financial-markets"]
+      "categories": [
+        "banking-data-analytics",
+        "financial-datasets",
+        "financial-markets"
+      ]
     },
     {
       "id": "bis-consolidated-banking-statistics",
@@ -80,13 +89,22 @@
       "apiEndpoint": "https://stats.bis.org/api-doc/v2/",
       "apiProtocol": "SDMX 2.1 REST",
       "apiAuthentication": "No API key specified in public documentation",
-      "formats": ["SDMX-ML", "CSV", "SDMX 2.1 Compact", "SDMX 2.1 Generic"],
+      "formats": [
+        "SDMX-ML",
+        "CSV",
+        "SDMX 2.1 Compact",
+        "SDMX 2.1 Generic"
+      ],
       "methodologyUrl": "https://www.bis.org/statistics/consstats.htm",
       "releaseCalendarUrl": "https://www.bis.org/statistics/full_bis_selected_stats.htm",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "Consolidated banking statistics describe group-level consolidated positions and should not be confused with locational statistics or bank-level public filings.",
-      "categories": ["banking-data-analytics", "financial-datasets", "risk-management"]
+      "categories": [
+        "banking-data-analytics",
+        "financial-datasets",
+        "risk-management"
+      ]
     },
     {
       "id": "ecb-exr-usd-eur-daily",
@@ -117,18 +135,26 @@
       "identifierNote": "Exact ECB series key copied from the ECB Data Portal. Dimensions: D / USD / EUR / SP00 / A.",
       "coverage": "USD against EUR; ECB reference-rate series. Historical start and end dates are maintained on the series page.",
       "frequency": "Daily (D)",
-      "unit": "Exchange-rate quote: US dollars per euro; retain the ECB series metadata attributes when exporting.",
+      "unit": "ECB page lists base-period attribute 99Q1=100; series dimensions identify USD/EUR spot average. Confirm the unit attribute before numerical reuse.",
       "updateCadence": "Daily on publication days; the series page exposes its own last-updated timestamp. Do not infer a release time from the frequency.",
       "apiAccess": "Public ECB SDMX 2.1 REST API; no API key is specified for public data retrieval.",
       "apiEndpoint": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata",
       "apiProtocol": "SDMX 2.1 REST",
       "apiAuthentication": "No API key specified in public documentation",
-      "formats": ["CSV", "SDMX-ML", "JSON-stat"],
+      "formats": [
+        "CSV",
+        "SDMX-ML",
+        "JSON-stat"
+      ],
       "methodologyUrl": "https://data.ecb.europa.eu/help/api/overview",
       "lastVerified": "2026-12-05",
-      "verification": "verified",
+      "verification": "partial",
       "limitations": "This is a reference-rate series, not an executable customer quote or a guaranteed transaction rate.",
-      "categories": ["financial-datasets", "financial-markets", "treasury-alm"]
+      "categories": [
+        "financial-datasets",
+        "financial-markets",
+        "treasury-alm"
+      ]
     },
     {
       "id": "fred-dgs10",
@@ -165,12 +191,21 @@
       "apiEndpoint": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&api_key=YOUR_API_KEY&file_type=json",
       "apiProtocol": "HTTPS REST",
       "apiAuthentication": "Registered FRED API key required",
-      "formats": ["JSON", "XML", "XLSX", "CSV"],
+      "formats": [
+        "JSON",
+        "XML",
+        "XLSX",
+        "CSV"
+      ],
       "methodologyUrl": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "FRED is a redistributor; the Board of Governors is the originating source. Do not treat this yield as a zero-coupon spot rate.",
-      "categories": ["financial-datasets", "financial-markets", "treasury-alm"]
+      "categories": [
+        "financial-datasets",
+        "financial-markets",
+        "treasury-alm"
+      ]
     },
     {
       "id": "fred-fedfunds",
@@ -207,12 +242,21 @@
       "apiEndpoint": "https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&api_key=YOUR_API_KEY&file_type=json",
       "apiProtocol": "HTTPS REST",
       "apiAuthentication": "Registered FRED API key required",
-      "formats": ["JSON", "XML", "XLSX", "CSV"],
+      "formats": [
+        "JSON",
+        "XML",
+        "XLSX",
+        "CSV"
+      ],
       "methodologyUrl": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "Monthly values are averages of daily figures, not month-end observations.",
-      "categories": ["central-banking", "financial-datasets", "financial-markets"]
+      "categories": [
+        "central-banking",
+        "financial-datasets",
+        "financial-markets"
+      ]
     },
     {
       "id": "fred-dexuseu",
@@ -249,12 +293,21 @@
       "apiEndpoint": "https://api.stlouisfed.org/fred/series/observations?series_id=DEXUSEU&api_key=YOUR_API_KEY&file_type=json",
       "apiProtocol": "HTTPS REST",
       "apiAuthentication": "Registered FRED API key required",
-      "formats": ["JSON", "XML", "XLSX", "CSV"],
+      "formats": [
+        "JSON",
+        "XML",
+        "XLSX",
+        "CSV"
+      ],
       "methodologyUrl": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "This is a reference observation and not a tradable quote or executable FX price.",
-      "categories": ["financial-datasets", "financial-markets", "treasury-alm"]
+      "categories": [
+        "financial-datasets",
+        "financial-markets",
+        "treasury-alm"
+      ]
     },
     {
       "id": "world-bank-wdi-gdp-current-usd",
@@ -291,12 +344,19 @@
       "apiEndpoint": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json",
       "apiProtocol": "HTTPS REST",
       "apiAuthentication": "No API key required for standard requests",
-      "formats": ["JSON", "XML"],
+      "formats": [
+        "JSON",
+        "XML"
+      ],
       "methodologyUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries",
       "lastVerified": "2026-12-05",
-      "verification": "verified",
+      "verification": "partial",
       "limitations": "The indicator API unit attribute may be empty even though the indicator title specifies current US dollars. Do not silently overwrite publisher metadata.",
-      "categories": ["financial-datasets", "banking-data-analytics", "financial-inclusion"]
+      "categories": [
+        "financial-datasets",
+        "banking-data-analytics",
+        "financial-inclusion"
+      ]
     },
     {
       "id": "world-bank-wdi-inflation",
@@ -333,12 +393,19 @@
       "apiEndpoint": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json",
       "apiProtocol": "HTTPS REST",
       "apiAuthentication": "No API key required for standard requests",
-      "formats": ["JSON", "XML"],
+      "formats": [
+        "JSON",
+        "XML"
+      ],
       "methodologyUrl": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "The publisher identifies IMF IFS as the source. Country coverage is not uniform and the indicator should not be treated as a bank-specific price series.",
-      "categories": ["financial-datasets", "central-banking", "banking-data-analytics"]
+      "categories": [
+        "financial-datasets",
+        "central-banking",
+        "banking-data-analytics"
+      ]
     }
   ]
 }
