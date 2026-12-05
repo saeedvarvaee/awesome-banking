@@ -1,0 +1,41 @@
+[
+  {
+    "id": "dataset-catalogue-baseline-2026-12-05",
+    "date": "2026-12-05",
+    "retrievedAt": "2026-12-05",
+    "provider": "Multiple official publishers",
+    "dataset": "Awesome Banking verified dataset catalogue baseline",
+    "scope": "catalogue-baseline",
+    "changeType": "initial-baseline",
+    "identifiers": [
+      "BIS:Q.US.0.A.0.2.6.0",
+      "ECB:EXR.D.USD.EUR.SP00.A",
+      "World Bank:NY.GDP.MKTP.CD",
+      "FRED:DGS10",
+      "IMF:FSIC (dataset-level, partial)",
+      "FDIC:BankFind Suite (dataset-level, partial)"
+    ],
+    "summary": {
+      "en": "Initial public baseline of the catalogue: four series-level examples have publisher-backed identifiers, units and observation frequencies. IMF Financial Soundness Indicators and FDIC BankFind Suite remain explicitly partial at dataset/API level. This entry records catalogue metadata only; no provider observations were downloaded, changed or recalculated.",
+      "fa": "ثبت خط مبنای عمومی فهرست داده: چهار نمونه در سطح سری دارای شناسه، واحد و تناوب مشاهده مستند به ناشر هستند. شاخص‌های سلامت مالی IMF و FDIC BankFind Suite همچنان در سطح مجموعه‌داده یا API ناقص علامت‌گذاری شده‌اند. این رکورد فقط فراداده فهرست را ثبت می‌کند و هیچ مشاهده‌ای از ناشر دریافت، تغییر یا محاسبه مجدد نشده است.",
+      "ar": "تسجيل خط الأساس العام الأول للفهرس: أربعة أمثلة على مستوى السلسلة لها معرّفات ووحدات وتواتر رصد موثقة من الناشر. تظل مؤشرات السلامة المالية لصندوق النقد الدولي وFDIC BankFind Suite جزئية على مستوى مجموعة البيانات أو واجهة API. يسجل هذا الإدخال البيانات الوصفية للفهرس فقط؛ ولم تُنزّل أي مشاهدات من الناشر أو تُعدّل أو يُعاد حسابها.",
+      "zh-cn": "首次记录目录公开基线：四个序列级示例具有发布机构支持的标识符、单位和观测频率。IMF 金融稳健性指标和 FDIC BankFind Suite 仍仅为数据集/API 级部分记录。本条仅记录目录元数据；未下载、修改或重新计算任何发布机构的观测值。",
+      "es": "Se registra la línea de base pública inicial del catálogo: cuatro ejemplos a nivel de serie cuentan con identificadores, unidades y frecuencias de observación respaldados por sus editores. Los Indicadores de Solidez Financiera del FMI y FDIC BankFind Suite siguen siendo registros parciales a nivel de conjunto de datos/API. Esta entrada documenta solo metadatos del catálogo; no se descargaron, modificaron ni recalcularon observaciones de los proveedores.",
+      "hi": "कैटलॉग की प्रारंभिक सार्वजनिक आधार-स्थिति दर्ज की गई है: चार श्रृंखला-स्तरीय उदाहरणों के पहचानकर्ता, इकाइयाँ और अवलोकन आवृत्तियाँ प्रकाशक-स्रोतों से समर्थित हैं। IMF Financial Soundness Indicators और FDIC BankFind Suite अभी डेटासेट/API स्तर पर आंशिक हैं। यह प्रविष्टि केवल कैटलॉग मेटाडेटा दर्ज करती है; किसी प्रदाता के अवलोकन डाउनलोड, परिवर्तित या पुनर्गणित नहीं किए गए।",
+      "fr": "Établissement de la première référence publique du catalogue : quatre exemples au niveau des séries disposent d’identifiants, d’unités et de fréquences d’observation confirmés par les éditeurs. Les indicateurs de solidité financière du FMI et FDIC BankFind Suite restent partiels au niveau du jeu de données ou de l’API. Cette entrée documente uniquement les métadonnées du catalogue ; aucune observation du fournisseur n’a été téléchargée, modifiée ou recalculée."
+    },
+    "evidenceUrls": [
+      "https://data.bis.org/topics/CPP/BIS%2CWS_CPP%2C1.0/Q.US.0.A.0.2.6.0",
+      "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
+      "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "https://fred.stlouisfed.org/series/DGS10",
+      "https://data.imf.org/en/datasets/IMF.STA%3AFSIC",
+      "https://api.fdic.gov/banks/docs/"
+    ],
+    "methodologyUrl": "https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATASET_METADATA_CATALOG.md",
+    "verification": "Publisher-backed metadata snapshot documented in the dataset catalogue on 2026-12-05; dataset-level IMF and FDIC records remain partial.",
+    "analyticalImpact": "No observation values were changed. This entry makes the current catalogue coverage and its limits auditable.",
+    "limitations": "Not a provider-wide inventory; no bulk data retrieval, harmonisation, recalculation or independent reproduction is claimed.",
+    "observationsChanged": false
+  }
+]
