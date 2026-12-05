@@ -72,6 +72,7 @@ const resourceKind = (resource: (typeof resources)[number]) => {
 };
 const resourceKindCounts = {
   book: related.filter((item) => resourceKind(item) === 'book').length,
+  website: related.filter((item) => resourceKind(item) === 'website').length,
   course: related.filter((item) => resourceKind(item) === 'course').length,
   institution: related.filter((item) => resourceKind(item) === 'institution').length,
   standard: related.filter((item) => resourceKind(item) === 'standard').length,
@@ -460,7 +461,7 @@ const accessLabels = {
         <p class="section-kicker">02 / LIBRARY</p><h2>{resourceUi.resources}</h2>
         <p class="resource-library-intro">{resourceUi.resourcesIntro}</p>
         <div class="resource-library-controls"><label class="resource-search"><span class="sr-only">{resourceUi.search}</span><input type="search" data-resource-search placeholder={resourceUi.search} autocomplete="off" /></label><label class="resource-sort-label"><span>{resourceUi.sort}</span><select data-resource-sort aria-label={resourceUi.sort}><option value="title-asc">{resourceUi.titleAsc}</option><option value="title-desc">{resourceUi.titleDesc}</option><option value="publisher-asc">{resourceUi.publisherAsc}</option><option value="kind-asc">{resourceUi.kindAsc}</option></select></label></div>
-        <div class="resource-filter-list" role="group" aria-label={resourceUi.resources}>{(['all','book','course','website','institution','standard','research','data','tool'] as const).filter((kind) => kind === 'all' || (kind === 'website' ? related.length > 0 : resourceKindCounts[kind] > 0)).map((kind) => <button type="button" class:list={['resource-filter', kind === 'all' ? 'is-active' : '']} data-resource-filter={kind} aria-pressed={kind === 'all' ? 'true' : 'false'}><span>{resourceUi[kind]}</span><small>{kind === 'all' || kind === 'website' ? related.length : resourceKindCounts[kind]}</small></button>)}</div>
+        <div class="resource-filter-list" role="group" aria-label={resourceUi.resources}>{(['all','book','course','website','institution','standard','research','data','tool'] as const).filter((kind) => kind === 'all' || resourceKindCounts[kind] > 0).map((kind) => <button type="button" class:list={['resource-filter', kind === 'all' ? 'is-active' : '']} data-resource-filter={kind} aria-pressed={kind === 'all' ? 'true' : 'false'}><span>{resourceUi[kind]}</span><small>{kind === 'all' ? related.length : resourceKindCounts[kind]}</small></button>)}</div>
         <p class="resource-result-count" data-resource-count data-label={resourceUi.results} aria-live="polite">{related.length} {resourceUi.results}</p>
         <div class="resource-card-list" data-resource-list>
         {related.length ? related.map((resource) => (
@@ -516,7 +517,7 @@ const accessLabels = {
     const refreshResources = () => {
       const query = normalize(resourceSearch?.value ?? '');
       const visible = resourceCards.filter((card) => {
-        const matchesKind = activeKind === 'all' || activeKind === 'website' || card.dataset.kind === activeKind;
+        const matchesKind = activeKind === 'all' || card.dataset.kind === activeKind;
         const matchesQuery = normalize(card.dataset.search ?? '').includes(query);
         card.hidden = !(matchesKind && matchesQuery);
         return !card.hidden;
