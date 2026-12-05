@@ -287,15 +287,16 @@ if (root) {
   const countryRun = get<HTMLButtonElement>('country-run');
   const countryIndicator = get<HTMLSelectElement>('country-indicator');
   const countryYear = get<HTMLInputElement>('country-year');
-  let countries: Array<{ code: string; name: string }> = [];
+  let countries: Array<{ code: string; name: string; iso2: string }> = [];
   let countryLoadFailed = false;
 
   const loadCountries = async () => {
     try {
       const payload = await apiJson('https://api.worldbank.org/v2/country?format=json&per_page=400');
       if (!Array.isArray(payload) || !Array.isArray(payload[1])) throw new Error('Unexpected country response');
+      const displayNames = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames([locale === 'zh-cn' ? 'zh-CN' : locale], { type: 'region' }) : null;
       countries = payload[1].filter((item) => item.iso2Code && item.region && item.region.id !== 'NA')
-        .map((item) => ({ code: item.id, name: item.name }))
+        .map((item) => ({ code: item.id, name: displayNames?.of(item.iso2Code) || item.name, iso2: item.iso2Code }))
         .sort((a, b) => a.name.localeCompare(b.name));
       countrySelect.replaceChildren();
       countries.forEach((country) => {
@@ -317,6 +318,8 @@ if (root) {
   };
   countryIndicator.addEventListener('change', () => {
     const selected = countryIndicator.selectedOptions[0];
+    if (countryIndicator.value === 'FX.OWN.TOTL.ZS') countryYear.value = '2021';
+    else if (countryYear.value === '2021') countryYear.value = '2023';
     get('indicator-meta').textContent = countryIndicator.value + ' · ' + (selected?.dataset.unit || '') + ' · ' + (selected?.dataset.frequency || '');
   });
   countryRun.addEventListener('click', async () => {
