@@ -4,7 +4,6 @@
 
 <!-- AUTO-TRANSLATION:END -->
 
-[← Previous: Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md) · [Next: Online Courses and Certifications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md)
 
 ## 28. Books, Biographies and Financial History
 
@@ -346,7 +345,7 @@ Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesom
 
 ---
 
-[← Previous: Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md) · [Next: Online Courses and Certifications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md)
+
 
 #### 25. Commercial and retail banking management
 
@@ -447,3 +446,5 @@ Suggest additions through [GitHub Issues](https://github.com/saeedvarvaee/awesom
 | <img src="https://covers.openlibrary.org/b/isbn/9780199918119-M.jpg" alt="Cover of Cybersecurity and Cyberwar: What Everyone Needs to Know" width="84" /> | **[Cybersecurity and Cyberwar: What Everyone Needs to Know](https://global.oup.com/academic/)**<br/>P. W. Singer and Allan Friedman | Cyber threats, institutions, incentives and the strategic dimensions of cybersecurity. ISBN: 9780199918119. |
 | <img src="https://covers.openlibrary.org/b/isbn/9781119442134-M.jpg" alt="Cover of The Cybersecurity Playbook: How Every Leader and Employee Can Contribute to a Culture of Security" width="84" /> | **[The Cybersecurity Playbook: How Every Leader and Employee Can Contribute to a Culture of Security](https://www.wiley.com/en-us/the-cybersecurity-playbook-how-every-leader-and-employee-can-contribute-to-a-culture-of-security-p-9781119442134)**<br/>Allison Cerra | Security culture, organisational accountability and practical cyber-risk governance. ISBN: 9781119442134. |
 | <img src="https://covers.openlibrary.org/b/isbn/9781718502147-M.jpg" alt="Cover of The Art of Cyberwarfare: An Investigator's Guide to Espionage, Ransomware, and Organized Cybercrime" width="84" /> | **[The Art of Cyberwarfare: An Investigator's Guide to Espionage, Ransomware, and Organized Cybercrime](https://nostarch.com/)**<br/>Jon DiMaggio | Cybercrime operations, threat actors and incident investigation. ISBN: 9781718502147. |
+
+[← Previous: Developer Resources and APIs](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/27-developer-resources.md) · [Next: Online Courses and Certifications →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md)
