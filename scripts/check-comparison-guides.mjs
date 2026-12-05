@@ -77,7 +77,7 @@ requireText('docs/domains/26-financial-datasets.md', [
 ]);
 requireText('docs/domains/27-developer-resources.md', [
   'API and standards guide',
-  '../API_STANDARDS_IMPLEMENTATION_GUIDES.md'
+  'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/API_STANDARDS_IMPLEMENTATION_GUIDES.md'
 ]);
 
 if (checks.length) {
