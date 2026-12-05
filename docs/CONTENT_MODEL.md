@@ -176,7 +176,8 @@ src/
 
 ### 5.1 Canonical source files
 
-- `src/data/knowledge.ts` contains the canonical category and resource registries.
+- `src/data/knowledge.ts` contains the canonical category and resource registries, including structured source provenance and review events.
+- `src/data/institution-directories.ts` contains the curated, region- and jurisdiction-indexed official institution-register directory. Its schema and source dates are validated by `scripts/check-institution-directories.mjs`.
 - `src/data/locales.ts` defines supported locale metadata and route-related configuration.
 - `src/data/category-locales.ts` contains localized category titles and descriptions.
 - `src/data/resource-locales.ts` contains localized resource summaries.
@@ -185,7 +186,7 @@ src/
 - The Books route (28) uses `src/content/bookshelf.md` and `src/content/bookshelf-resources.md` for its catalogue and supplementary resources, and links to the Domain 28 reference document.
 - Domain reference prose is currently maintained in English. The seven locale routes localize the surrounding interface and category metadata while identifying English source content explicitly.
 - `scripts/check-domain-docs.mjs` validates the 35-document sequence, category and locale ordering, all seven README indexes, and local links across Markdown files. `scripts/check-site.mjs` verifies that each locale/domain route includes its corresponding source reference and valid page metadata.
-- `scripts/check-data.mjs` validates registry structure and cross-file coverage. `npm run check` separately runs Astro and TypeScript diagnostics.
+- `scripts/check-data.mjs` validates resource-registry structure, provenance fields and review-event scopes/outcomes. `scripts/check-institution-directories.mjs` validates official register entries, regions, jurisdictions, source dates and HTTPS links. `npm run check` separately runs Astro and TypeScript diagnostics.
 
 Do not edit generated files in `dist/`. Changes to canonical data belong in the source files above and must pass the repository validation workflow.
 
