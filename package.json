@@ -14,7 +14,7 @@
     "check": "astro check",
     "test:site": "node scripts/check-site.mjs",
     "check:readmes": "node scripts/check-readme-parity.mjs",
-    "test:data": "node scripts/check-data.mjs",
+    "test:data": "node scripts/check-data.mjs && npm run check:topic-locales",
     "test:institutions": "node scripts/check-institution-directories.mjs",
     "check:resource-links": "node scripts/check-resource-links.mjs",
     "sync:projects": "node scripts/sync-open-source-projects.mjs",
@@ -23,7 +23,9 @@
     "check:domains": "node scripts/check-domain-docs.mjs",
     "check:catalogues": "node scripts/check-catalogues.mjs",
     "check:governance": "node scripts/check-governance.mjs",
-    "check:comparison": "node scripts/check-comparison-guides.mjs"
+    "check:comparison": "node scripts/check-comparison-guides.mjs",
+    "check:topic-locales": "node scripts/check-topic-locales.mjs",
+    "generate:topic-locales": "node scripts/generate-topic-locales.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
