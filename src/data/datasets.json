@@ -26,7 +26,7 @@
       },
       "sourceUrl": "https://data.bis.org/topics/LBS",
       "metadataUrl": "https://data.bis.org/topics/LBS",
-      "datasetIdentifier": "BIS topic: LBS; DSD: BIS_LBS",
+      "datasetIdentifier": "BIS topic: LBS",
       "seriesIdentifier": null,
       "identifierNote": "There is no single series key for the whole topic. Each SDMX key is a dimension combination defined by the BIS_LBS data structure. Copy the full key from the selected series rather than constructing one.",
       "coverage": "Reporting countries and counterparties in more than 200 jurisdictions; country-level aggregates. Exact reporting-country and time coverage vary by series.",
@@ -44,7 +44,7 @@
         "SDMX 2.1 Generic"
       ],
       "methodologyUrl": "https://www.bis.org/pages/statistics/lbs-data-structure-definition.pdf",
-      "releaseCalendarUrl": "https://www.bis.org/statistics/full_bis_selected_stats.htm",
+      "releaseCalendarUrl": "https://data.bis.org/release-calendar?filter=categoryId%3DLBS",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "BIS reporting is generally country-level. Do not present LBS as a public bank-by-bank exposure database.",
@@ -96,7 +96,7 @@
         "SDMX 2.1 Generic"
       ],
       "methodologyUrl": "https://www.bis.org/statistics/consstats.htm",
-      "releaseCalendarUrl": "https://www.bis.org/statistics/full_bis_selected_stats.htm",
+      "releaseCalendarUrl": "https://data.bis.org/release-calendar?filter=categoryId%3DCBS",
       "lastVerified": "2026-12-05",
       "verification": "verified",
       "limitations": "Consolidated banking statistics describe group-level consolidated positions and should not be confused with locational statistics or bank-level public filings.",
