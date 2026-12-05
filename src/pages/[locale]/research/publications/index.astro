@@ -25,7 +25,7 @@ const typeLabels = ({
  es: { 'Journal article':'Artículo de revista','Systematic literature review':'Revisión sistemática de literatura','Research article':'Artículo de investigación','Meta-analysis':'Metaanálisis','BIS Working Paper':'Documento de trabajo del BPI' },
  hi: { 'Journal article':'शोध पत्रिका लेख','Systematic literature review':'व्यवस्थित साहित्य समीक्षा','Research article':'शोध लेख','Meta-analysis':'मेटा-विश्लेषण','BIS Working Paper':'बीआईएस कार्यपत्र' },
  fr: { 'Journal article':'Article de revue','Systematic literature review':'Revue systématique de la littérature','Research article':'Article de recherche','Meta-analysis':'Méta-analyse','BIS Working Paper':'Document de travail de la BRI' }
-}[locale];
+})[locale] as Record<string, string>;
 
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
