@@ -193,8 +193,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-
-<a id="project-062"></a>
 <details>
 <summary><strong>#062 · Hummingbot</strong> — An open-source framework for automated market making and algorithmic trading across supported venues.</summary>
 
@@ -209,8 +207,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-063"></a>
 <details>
 <summary><strong>#063 · CCXT</strong> — A unified API library for connecting to cryptocurrency exchanges and retrieving market data or placing orders.</summary>
 
@@ -225,8 +221,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-064"></a>
 <details>
 <summary><strong>#064 · Freqtrade</strong> — An open-source crypto-trading bot with backtesting, strategy evaluation and dry-run capabilities.</summary>
 
@@ -241,8 +235,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-078"></a>
 <details>
 <summary><strong>#078 · QuantConnect LEAN</strong> — An open algorithmic-trading engine supporting research, backtesting and live trading workflows.</summary>
 
@@ -257,8 +249,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-079"></a>
 <details>
 <summary><strong>#079 · Backtrader</strong> — A Python framework for strategy development and historical backtesting.</summary>
 
@@ -273,8 +263,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-080"></a>
 <details>
 <summary><strong>#080 · NautilusTrader</strong> — A high-performance trading engine designed for multi-asset research and deployment workflows.</summary>
 
@@ -289,8 +277,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-081"></a>
 <details>
 <summary><strong>#081 · Jesse</strong> — A framework for developing, backtesting and optimising algorithmic trading strategies, particularly in crypto markets.</summary>
 
@@ -305,8 +291,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-082"></a>
 <details>
 <summary><strong>#082 · VectorBT (quant research cross-reference)</strong> — A cross-reference to vectorbt for the quantitative-finance research workflow; the canonical project entry is listed in the treasury and portfolio section.</summary>
 
@@ -321,8 +305,6 @@ Start with market participants and legal claims, then learn instrument cash flow
 **Editorial status:** Cross-reference to a canonical entry
 
 </details>
-
-<a id="project-095"></a>
 <details>
 <summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
 
