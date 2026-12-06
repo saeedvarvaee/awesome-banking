@@ -5,6 +5,8 @@ const root = process.cwd();
 const dist = path.join(root, 'dist');
 const reportDir = path.join(root, 'reports');
 const sitemapPath = path.join(dist, 'sitemap.xml');
+const packageManifest = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'));
+const packageLock = JSON.parse(await readFile(path.join(root, 'package-lock.json'), 'utf8'));
 const sitemap = await readFile(sitemapPath, 'utf8');
 const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 if (locations.length === 0 || new Set(locations).size !== locations.length) {
@@ -37,7 +39,7 @@ if (missing.length) {
   throw new Error('Release evidence blocked: ' + missing.length + ' sitemap URL(s) do not map to generated pages: ' + missing.slice(0, 10).join(', '));
 }
 const evidence = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   status: 'passed',
   generatedAt: new Date().toISOString(),
   repository: process.env.GITHUB_REPOSITORY ?? 'saeedvarvaee/awesome-banking',
@@ -50,6 +52,13 @@ const evidence = {
   workflowRunUrl: process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY && process.env.GITHUB_RUN_ID
     ? process.env.GITHUB_SERVER_URL + '/' + process.env.GITHUB_REPOSITORY + '/actions/runs/' + process.env.GITHUB_RUN_ID
     : null,
+  runtime: {
+    nodeVersion: process.version,
+    packageManager: process.env.npm_config_user_agent?.split(' ')[0] ?? 'npm',
+    packageLockVersion: packageLock.lockfileVersion,
+    productionDependencyCount: Object.keys(packageManifest.dependencies ?? {}).length,
+    developmentDependencyCount: Object.keys(packageManifest.devDependencies ?? {}).length,
+  },
   build: {
     htmlDocuments: htmlFiles.length,
     sitemapUrls: locations.length,
@@ -57,6 +66,8 @@ const evidence = {
     sitemapTargetsResolved: locations.length - missing.length,
   },
   qualityGate: {
+    unitTests: 'passed',
+    immutableActionReferences: 'passed',
     bookshelfCatalogueIntegrity: 'passed',
     astroTypeCheck: 'passed',
     productionBuild: 'passed',
