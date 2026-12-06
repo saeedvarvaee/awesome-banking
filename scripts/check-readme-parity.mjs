@@ -28,12 +28,12 @@ const domains = [
 const failures = [];
 const expectedTargets = editions.map(({ file }) => file);
 const semanticSections = {
-  en: ['About the project','Knowledge map: 35 domains','Resource library','Selection principles','Contributing','Research index and software comparison','License'],
-  fa: ['درباره پروژه','نقشه دانش','کتابخانه منابع','اصول انتخاب','چگونه مشارکت کنیم','شاخص پژوهش','مجوز'],
-  ar: ['نبذة عن المشروع','خريطة المعرفة','مكتبة الموارد','مبادئ الاختيار','المساهمة','فهرس الأبحاث','الترخيص'],
-  zh: ['项目简介','知识地图','资源库','遴选原则','参与贡献','研究索引','许可证'],
+  en: ['Explore the ecosystem','The 35 knowledge domains','Main project resources','CURATION METHODOLOGY','CONTRIBUTING','Research and software catalogues','LICENSE'],
+  fa: ['درباره پروژه','نقشه دانش','کتابخانه منابع','روش گزینش','مشارکت','نمایه پژوهش','مجوز'],
+  ar: ['نبذة عن المشروع','خريطة المعرفة','مكتبة المصادر','إرشادات اختيار المصادر','المساهمة','فهرس الأبحاث','الترخيص'],
+  zh: ['项目简介','知识地图','资源库','资源筛选原则','如何参与','研究索引','许可证'],
   es: ['Acerca del proyecto','Mapa de conocimiento','Biblioteca de recursos','Criterios de selección','Cómo contribuir','Índice de investigación','Licencia'],
-  hi: ['परियोजना के बारे में','ज्ञान मानचित्र','संसाधन पुस्तकालय','चयन के सिद्धांत','योगदान','अनुसंधान सूचकांक','लाइसेंस'],
+  hi: ['परियोजना के बारे में','ज्ञान मानचित्र','संसाधन पुस्तकालय','चयन के सिद्धांत','योगदान कैसे करें','शोध सूचकांक','लाइसेंस'],
   fr: ['À propos du projet','Cartographie des connaissances','Bibliothèque de ressources','Principes de sélection','Contribuer','Index de recherche','Licence'],
 };
 
