@@ -1,6 +1,6 @@
 ## 21. Book cover and bibliographic discovery
 
-Cover images are visual identifiers retrieved from Open Library's cover service using ISBNs where available. Availability and edition matching are not guaranteed. Cover display does not grant a license to reproduce the book.
+Cover images are resolved at build time from ISBN-keyed publisher and library sources, Google Books, and Open Library. A Python/Pillow pipeline validates image bytes and dimensions, rejects repeated generic placeholders, and stores verified images locally for stable page rendering. When no public edition-matched cover can be verified, the catalogue uses original, title-specific artwork clearly labelled as not being the publisher's cover. Cover display does not grant a license to reproduce the book, and reuse rights remain subject to each source's terms.
 
 - [Open Library](https://openlibrary.org/) — catalogue and lending availability where supported.
 - [Google Books](https://books.google.com/) — bibliographic records and publisher-provided previews.
