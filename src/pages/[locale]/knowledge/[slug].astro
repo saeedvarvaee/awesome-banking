@@ -487,7 +487,7 @@ const accessLabels = {
         <h2 id="project-library-title">{projectCopy.title}</h2>
         <p class="project-library-intro">{projectCopy.intro}</p>
         {relatedProjects.length ? <div class="project-grid">{relatedProjects.map((project) => (
-          <article class="project-card" id={'project-card-' + project.id}>
+          <article class="project-card" id={project.id}>
             {project.preview && project.repo ? <a class="project-preview" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={projectCopy.preview + ': ' + project.name}><img src={'https://opengraph.githubassets.com/1/' + project.repo} alt={projectCopy.preview + ': ' + project.name} loading="lazy" /></a> : <div class="project-preview project-preview-empty"><span>{project.kind === 'directory' ? 'DISCOVERY INDEX' : 'LINK UNDER REVIEW'}</span></div>}
             <div class="project-card-content">
               <div class="project-card-meta"><span>#{String(project.number).padStart(3, '0')}</span><span>{projectStatusLabel(project.status)}</span></div>
