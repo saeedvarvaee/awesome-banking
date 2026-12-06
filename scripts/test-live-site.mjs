@@ -63,6 +63,7 @@ const totals = {
   mobileLayoutChecks: 0,
   desktopLayoutChecks: 0,
   axeScans: 0,
+  labelNameScans: 0,
   keyboardSkipLinkChecks: 0,
   languageSwitchChecks: 0,
   screenshots: 0,
@@ -171,6 +172,14 @@ async function checkPage(url) {
       } else {
         warn(url, 'axe ' + violation.impact + ' violation: ' + violation.id + ' — ' + violation.help);
       }
+    }
+
+    const labelNameAudit = await new AxeBuilder({ page })
+      .withRules(['label-content-name-mismatch'])
+      .analyze();
+    totals.labelNameScans += 1;
+    for (const violation of labelNameAudit.violations) {
+      fail(url, 'axe label-content-name-mismatch: ' + violation.help);
     }
 
     const route = relativeRoute(url);
