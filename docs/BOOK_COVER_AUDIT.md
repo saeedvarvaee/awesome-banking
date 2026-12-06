@@ -24,11 +24,18 @@ The two files contain the same 376 illustrated rows in the same order. The book 
 | Unique ISBN-13 identifiers | 283 |
 | ISBN-13 identifiers repeated across entries | 16 |
 | ISBN-13 checksum failures | 0 |
+| Section 04 catalogue entries | 50 |
+| Section 04 unique titles | 50 |
+| Section 04 unique ISBN-13 identifiers | 50 |
 | Rows with missing title, author, publisher/access link, or cover URL | 0 |
 
 Repeated titles and ISBNs are not automatically treated as duplicate records. The same work can legitimately appear in multiple subject sections, and edition-specific records can have distinct ISBNs and cover URLs. The quality check therefore preserves cross-listing while detecting malformed ISBNs and disagreements between an ISBN in the bibliographic note and an ISBN-keyed cover URL.
 
 Seventy-four catalogue rows do not currently expose an ISBN-13 in either the bibliographic note or an ISBN-keyed cover URL. They remain valid catalogue entries, but their bibliographic metadata is less complete and should be enriched from publisher or library catalogue evidence before an ISBN is added.
+
+## Focused validation of Section 04
+
+The **Bank executives, founders and financial leadership biographies** collection contains 50 entries, 50 unique titles and 50 unique ISBN-13 identifiers. All 50 ISBN check digits pass validation, and each row has a title link, author, publisher/access destination and ISBN-keyed cover URL. This is a subset of the 376-row catalogue, not an additional 50 rows.
 
 ## Corrections made in this audit
 

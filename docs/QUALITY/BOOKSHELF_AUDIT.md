@@ -27,6 +27,10 @@ The route is statically generated for all seven configured locales: English, Per
 - Subject headings and book records remain in their original editorial language. The localized interface does not claim that every bibliographic title, author or note has been natively translated.
 - Cross-listing across subject sections is preserved. Repeated ISBNs are reported for editorial review, not blindly deleted.
 
+## Section 04 completion
+
+The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 376-row catalogue total.
+
 ## Route capabilities
 
 The page provides:
