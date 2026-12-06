@@ -283,6 +283,7 @@ for (const filePath of htmlFiles) {
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
+  const isNotFound = relative === '404.html';
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
   const ogTitle = metaContent(html, 'og:title', 'property');
   const ogDescription = metaContent(html, 'og:description', 'property');
@@ -293,16 +294,17 @@ for (const filePath of htmlFiles) {
   const alternates = [...html.matchAll(/<link\b[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*>/gi)].map((match) => match[1]);
   const jsonLd = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
   if (!description) failures.push('Missing meta description in ' + relative);
-  if (!canonical) failures.push('Missing canonical URL in ' + relative);
-  if (!ogTitle || !ogDescription || !ogUrl) failures.push('Incomplete Open Graph metadata in ' + relative);
+  if (!isNotFound && !canonical) failures.push('Missing canonical URL in ' + relative);
+  if (isNotFound && !/\bname="robots"[^>]*content="noindex, nofollow"/i.test(html)) failures.push('404 page must be explicitly excluded from indexing in ' + relative);
+  if (!ogTitle || !ogDescription || (!isNotFound && !ogUrl)) failures.push('Incomplete Open Graph metadata in ' + relative);
   if (twitterCard !== 'summary_large_image' || !ogImage || !twitterImage || ogImage !== twitterImage) failures.push('Missing or inconsistent large social preview metadata in ' + relative);
   if (ogImage && !ogImage.endsWith('/awesome-banking/social-preview.png')) failures.push('Unexpected social preview URL in ' + relative);
-  if (!alternates.includes('x-default') || locales.some((locale) => !alternates.includes(locale === 'zh-cn' ? 'zh-CN' : locale))) failures.push('Incomplete hreflang alternates in ' + relative);
+  if (!isNotFound && (!alternates.includes('x-default') || locales.some((locale) => !alternates.includes(locale === 'zh-cn' ? 'zh-CN' : locale)))) failures.push('Incomplete hreflang alternates in ' + relative);
   if (jsonLd.length !== 1) failures.push('Expected one JSON-LD graph in ' + relative);
   else {
     try {
       const parsed = JSON.parse(jsonLd[0][1]);
-      if (parsed['@context'] !== 'https://schema.org' || !Array.isArray(parsed['@graph']) || !parsed['@graph'].some((item) => item['@type'] === 'WebSite') || !parsed['@graph'].some((item) => item['@type'] === 'WebPage')) failures.push('Invalid WebSite/WebPage JSON-LD graph in ' + relative);
+      if (parsed['@context'] !== 'https://schema.org' || !Array.isArray(parsed['@graph']) || !parsed['@graph'].some((item) => item['@type'] === 'WebSite') || (!isNotFound && !parsed['@graph'].some((item) => item['@type'] === 'WebPage')) || (isNotFound && parsed['@graph'].some((item) => item['@type'] === 'WebPage'))) failures.push('Invalid WebSite/WebPage JSON-LD graph in ' + relative);
     } catch { failures.push('Malformed JSON-LD in ' + relative); }
   }
   checkedSeoDocuments += 1;
