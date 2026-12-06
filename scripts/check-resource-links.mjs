@@ -36,12 +36,13 @@ function field(object, name) {
   return m?.[1] ?? m?.[2] ?? null;
 }
 const entries = [];
-for (const object of extractObjects(knowledge, 'export const resources')) {
-  const id = field(object, 'id'), title = field(object, 'title'), url = field(object, 'url');
-  if (!id || !title || !url) throw new Error('Malformed knowledge resource record.');
-  entries.push({ id, title, url, catalogue: 'knowledge-resources', linkType: 'resource' });
-  const evidence = field(object, 'evidenceUrl');
-  if (evidence) entries.push({ id: id + '::provenance', title: title + ' — provenance evidence', url: evidence, catalogue: 'knowledge-resources', linkType: 'provenance-evidence' });
+let knowledgeIndex = 0;
+for (const match of knowledge.matchAll(/\\burl:\\s*(['"])(https?:\\/\\/[^'"]+)\\1/g)) {
+  entries.push({ id: 'knowledge-resource-' + (++knowledgeIndex), title: 'Knowledge resource ' + knowledgeIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'resource' });
+}
+let evidenceIndex = 0;
+for (const match of knowledge.matchAll(/\\bevidenceUrl:\\s*(['"])(https?:\\/\\/[^'"]+)\\1/g)) {
+  entries.push({ id: 'provenance-evidence-' + (++evidenceIndex), title: 'Provenance evidence ' + evidenceIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'provenance-evidence' });
 }
 for (const item of publications) {
   entries.push({ id: item.id + '::publisher', title: item.title, url: item.url, catalogue: 'research-publications', linkType: 'publication' });
