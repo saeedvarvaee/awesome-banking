@@ -468,7 +468,7 @@ const accessLabels = {
         {related.length ? related.map((resource) => (
           <article class="resource-card" data-resource-card data-kind={resourceKind(resource)} data-title={resource.title.toLowerCase()} data-publisher={resource.publisher.toLowerCase()} data-search={(resource.title + ' ' + resource.publisher + ' ' + resource.description).toLowerCase()}>
             <div class="resource-card-heading">
-              {resource.imageUrl ? <img class="resource-card-image" src={resource.imageUrl} alt="" loading="lazy" /> : null}
+              {resource.imageUrl ? <img class="resource-card-image" src={resource.imageUrl} width="96" height="64" alt="" loading="lazy" /> : null}
               <div><div class="resource-card-top"><span>{resourceUi[resourceKind(resource)]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
               <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{localizedResourceTitle(resource, locale)}</a></h3>{localizedResourceTitle(resource, locale) !== resource.title ? <small class="canonical-topic" lang="en">{resource.title}</small> : null}</div>
             </div>
@@ -490,12 +490,12 @@ const accessLabels = {
         <p class="project-library-intro">{projectCopy.intro}</p>
         {relatedProjects.length ? <div class="project-grid">{relatedProjects.map((project) => (
           <article class="project-card" id={project.categories[0] === category.id ? 'project-card-' + project.id : project.id}>
-            {project.preview && project.repo ? <a class="project-preview" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={projectCopy.preview + ': ' + project.name}><img src={'https://opengraph.githubassets.com/1/' + project.repo} alt={projectCopy.preview + ': ' + project.name} loading="lazy" /></a> : <div class="project-preview project-preview-empty"><span>{project.kind === 'directory' ? 'DISCOVERY INDEX' : 'LINK UNDER REVIEW'}</span></div>}
+            {project.preview && project.repo ? <a class="project-preview" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={projectCopy.preview + ': ' + project.name}><img src={'https://opengraph.githubassets.com/1/' + project.repo} width="320" height="180" alt={projectCopy.preview + ': ' + project.name} loading="lazy" /></a> : <div class="project-preview project-preview-empty"><span>{project.kind === 'directory' ? 'DISCOVERY INDEX' : 'LINK UNDER REVIEW'}</span></div>}
             <div class="project-card-content">
               <div class="project-card-meta"><span>#{String(project.number).padStart(3, '0')}</span><span>{projectStatusLabel(project.status)}</span></div>
               <h3><a href={project.url} target="_blank" rel="noopener noreferrer">{project.name}</a></h3>
               <p>{localizedProjectSummary(project)}</p>
-              {project.repo ? <div class="project-badges"><img src={'https://img.shields.io/github/stars/' + project.repo + '?style=flat-square&label=stars'} alt="GitHub stars" loading="lazy" /><img src={'https://img.shields.io/github/last-commit/' + project.repo + '?style=flat-square&label=last%20commit'} alt="Last commit" loading="lazy" /><img src={'https://img.shields.io/github/license/' + project.repo + '?style=flat-square'} alt="Repository license" loading="lazy" /></div> : null}
+              {project.repo ? <div class="project-badges"><img src={'https://img.shields.io/github/stars/' + project.repo + '?style=flat-square&label=stars'} width="120" height="20" alt="GitHub stars" loading="lazy" /><img src={'https://img.shields.io/github/last-commit/' + project.repo + '?style=flat-square&label=last%20commit'} width="120" height="20" alt="Last commit" loading="lazy" /><img src={'https://img.shields.io/github/license/' + project.repo + '?style=flat-square'} width="120" height="20" alt="Repository license" loading="lazy" /></div> : null}
               <div class="project-use"><strong>{projectCopy.use}</strong><p>{localizedProjectUseCase(project)}</p></div>
               <a class="project-link" href={project.url} target="_blank" rel="noopener noreferrer">{projectCopy.repository} ↗</a>
             </div>

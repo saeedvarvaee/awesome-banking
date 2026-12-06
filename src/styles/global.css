@@ -492,3 +492,10 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .catalog-source .google-translate-link { display:inline-flex; align-items:center; min-height:28px; padding-block:.25rem; }
 .careers-table-wrap { max-width:100%; overflow-x:auto; }
 .careers-table-wrap:focus-visible { outline:3px solid var(--color-link); outline-offset:3px; }
+
+/* Contrast fixes confirmed by the full 372-route axe scan. */
+.scope-v2 > .section-main > .section-overline,
+.scope-item-v2 > span,
+.governance-page article > span,
+a[href^="#glossary-"] > span { color:#76551f !important; }
+.project-library-inner > .section-kicker { color:#b8c2d1 !important; }
