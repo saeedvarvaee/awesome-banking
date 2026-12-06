@@ -101,6 +101,16 @@ def image_extension(data: bytes, content_type: str) -> str | None:
     return None
 
 
+def higher_resolution_url(url: str) -> str:
+    """Prefer larger cover variants without changing the underlying book record."""
+    upgraded = re.sub(r"(/b/id/\\d+)-M(\\.jpg)", r"\\1-L\\2", url)
+    if upgraded != url and "default=" not in upgraded:
+        upgraded += "?default=false"
+    if "books.google.com/books/content" in upgraded:
+        upgraded = re.sub(r"([?&]zoom=)1(?:&|$)", r"\\g<1>3&", upgraded).rstrip("&")
+    return upgraded
+
+
 def clean_isbn(url: str) -> str | None:
     match = re.search(r"/isbn/(97[89]\d{10})", url)
     return match.group(1) if match else None
@@ -167,7 +177,7 @@ def google_books_cover(record: dict[str, str], isbn: str | None) -> tuple[str, s
         links = info.get("imageLinks") or {}
         image_url = links.get("thumbnail") or links.get("smallThumbnail")
         if image_url:
-            image_url = image_url.replace("http://", "https://")
+            image_url = higher_resolution_url(image_url.replace("http://", "https://"))
             image_url = re.sub(r"&edge=curl", "", image_url)
             return image_url, "Google Books"
     return None
@@ -297,15 +307,19 @@ def main() -> int:
         # Prefer a manually verified publisher/retailer cover for known ISBNs.
         if not args.offline and isbn in CURATED_OVERRIDES:
             override_url, override_source = CURATED_OVERRIDES[isbn]
+            override_url = higher_resolution_url(override_url)
             override_data = request_bytes(override_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
             if override_data and image_extension(*override_data):
                 resolved = (override_url, override_source)
 
         # For entries without an ISBN in the source URL, test their curated image first.
         if not args.offline and not isbn and not resolved:
-            current = request_bytes(record["image_url"], "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
-            if current and image_extension(*current):
-                resolved = (record["image_url"], "Existing curated cover URL")
+            candidate_urls = list(dict.fromkeys([higher_resolution_url(record["image_url"]), record["image_url"]]))
+            for candidate_url in candidate_urls:
+                current = request_bytes(candidate_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
+                if current and image_extension(*current):
+                    resolved = (candidate_url, "Existing curated cover URL")
+                    break
 
         if not args.offline and not resolved:
             resolved = google_books_cover(record, isbn)
