@@ -2,15 +2,6 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { locales } from '../data/locales';
 
-const copy = {
-  en: { title: 'Page not found', code: '404', intro: 'The page you requested does not exist or may have moved.', home: 'Return to the homepage', knowledge: 'Explore the Knowledge Hub', language: 'Choose a language' },
-  fa: { title: 'صفحه پیدا نشد', code: '۴۰۴', intro: 'صفحه درخواستی وجود ندارد یا ممکن است جابه‌جا شده باشد.', home: 'بازگشت به صفحه اصلی', knowledge: 'ورود به مرکز دانش', language: 'انتخاب زبان' },
-  ar: { title: 'الصفحة غير موجودة', code: '404', intro: 'الصفحة المطلوبة غير موجودة أو ربما نُقلت إلى عنوان آخر.', home: 'العودة إلى الصفحة الرئيسية', knowledge: 'استكشف مركز المعرفة', language: 'اختر اللغة' },
-  'zh-cn': { title: '页面未找到', code: '404', intro: '您访问的页面不存在，或可能已移动。', home: '返回首页', knowledge: '浏览知识中心', language: '选择语言' },
-  es: { title: 'Página no encontrada', code: '404', intro: 'La página solicitada no existe o puede haberse trasladado.', home: 'Volver al inicio', knowledge: 'Explorar el centro de conocimiento', language: 'Elegir idioma' },
-  hi: { title: 'पृष्ठ नहीं मिला', code: '404', intro: 'आपका अनुरोधित पृष्ठ मौजूद नहीं है या स्थानांतरित हो गया है।', home: 'मुखपृष्ठ पर लौटें', knowledge: 'ज्ञान केंद्र देखें', language: 'भाषा चुनें' },
-  fr: { title: 'Page introuvable', code: '404', intro: 'La page demandée n’existe pas ou a peut-être été déplacée.', home: 'Retour à l’accueil', knowledge: 'Explorer le centre de connaissances', language: 'Choisir une langue' },
-};
 const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout lang="en" title="404 — Page not found | Awesome Banking" description="The requested Awesome Banking page could not be found.">
