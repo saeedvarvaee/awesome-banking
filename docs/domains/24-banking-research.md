@@ -136,7 +136,7 @@ Profiles and portraits should be verified through the linked university or insti
 - [Michael Woodford](https://www.columbia.edu/~mw2230/) — monetary theory and central banking.
 - [Lars E. O. Svensson](https://larseosvensson.se/) — inflation targeting and monetary policy.
 - [Markus K. Brunnermeier](https://markus.scholar.princeton.edu/) — financial crises and systemic risk.
-- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-gorton) — banking panics and shadow banking.
+- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-b-gorton) — banking panics and shadow banking.
 - [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-g-rajan) — banking and financial development.
 - [Douglas W. Arner](https://www.law.hku.hk/faculty/douglas-w-arner/) — FinTech and financial regulation.
 - [Ross P. Buckley](https://www.unsw.edu.au/staff/ross-buckley) — digital finance and regulation.
