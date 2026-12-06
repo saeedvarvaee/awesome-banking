@@ -66,15 +66,31 @@ def parse_row(line: str, index: int) -> dict:
 
 
 def fetch_bytes(url: str, accept: str = "image/avif,image/webp,image/png,image/jpeg,image/*,*/*;q=0.8") -> tuple[bytes, str]:
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-        content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
-        payload = response.read(MAX_BYTES + 1)
-        if len(payload) > MAX_BYTES:
-            raise ValueError("response exceeded 8 MiB safety limit")
-        if response.status != 200:
-            raise ValueError(f"HTTP {response.status}")
-        return payload, content_type
+    last_error = None
+    for attempt in range(4):
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": accept})
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
+                payload = response.read(MAX_BYTES + 1)
+                if len(payload) > MAX_BYTES:
+                    raise ValueError("response exceeded 8 MiB safety limit")
+                if response.status != 200:
+                    raise ValueError(f"HTTP {response.status}")
+                return payload, content_type
+        except urllib.error.HTTPError as error:
+            last_error = error
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 3:
+                raise
+            retry_after = error.headers.get("Retry-After")
+            delay = min(float(retry_after), 12.0) if retry_after and retry_after.isdigit() else 1.5 * (2 ** attempt)
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError) as error:
+            last_error = error
+            if attempt == 3:
+                raise
+            time.sleep(1.0 * (2 ** attempt))
+    raise RuntimeError(f"request failed after retries: {last_error}")
 
 
 def inspect_image(url: str) -> dict:
@@ -118,6 +134,31 @@ def google_books_candidates(book: dict) -> list[str]:
     return [url for _, url in sorted(candidates, reverse=True)]
 
 
+def open_library_candidates(book: dict) -> list[str]:
+    params = {
+        "title": book["title"],
+        "author": book["author"],
+        "limit": "10",
+        "fields": "title,author_name,cover_i,isbn,edition_key",
+    }
+    endpoint = "https://openlibrary.org/search.json?" + urllib.parse.urlencode(params)
+    payload, _ = fetch_bytes(endpoint, "application/json")
+    data = json.loads(payload.decode("utf-8"))
+    wanted = re.sub(r"[^a-z0-9]+", " ", book["title"].lower()).strip()
+    candidates = []
+    for item in data.get("docs", []):
+        found = re.sub(r"[^a-z0-9]+", " ", item.get("title", "").lower()).strip()
+        similarity = difflib.SequenceMatcher(None, wanted, found).ratio()
+        if similarity < 0.62 or not item.get("cover_i"):
+            continue
+        if book.get("isbn13") and item.get("isbn") and book["isbn13"] not in item["isbn"]:
+            # Do not reject a strong title match solely for an alternate edition,
+            # but rank the exact ISBN above other editions.
+            similarity -= 0.08
+        candidates.append((similarity, f"https://covers.openlibrary.org/b/id/{item['cover_i']}-L.jpg?default=false"))
+    return [url for _, url in sorted(candidates, reverse=True)]
+
+
 def verify_book(book: dict) -> dict:
     result = {**book, "verified_url": None, "image": None, "provider": None, "status": "missing", "errors": []}
     source_is_valid = False
@@ -132,23 +173,28 @@ def verify_book(book: dict) -> dict:
     # Cross-check every title against Google Books, not only broken URLs. When a
     # matching bibliographic result has a valid cover, prefer that title-aware
     # image over an ISBN endpoint that might resolve to the wrong edition.
-    try:
-        candidates = google_books_candidates(book)
-    except Exception as error:
-        candidates = []
-        result["errors"].append(f"Google Books lookup: {type(error).__name__}: {error}")
-    for candidate in candidates:
+    providers = (
+        ("Open Library search", open_library_candidates, "verified-open-library-match" if source_is_valid else "verified-open-library-fallback", "openlibrary.org"),
+        ("Google Books", google_books_candidates, "verified-google-books-match" if source_is_valid else "verified-google-books-fallback", "books.google.com"),
+    )
+    for provider_name, discover, status, provider_domain in providers:
         try:
-            image = inspect_image(candidate)
-            result.update({
-                "verified_url": candidate,
-                "image": image,
-                "provider": "books.google.com",
-                "status": "verified-google-books-match" if source_is_valid else "verified-google-books-fallback",
-            })
-            return result
+            candidates = discover(book)
         except Exception as error:
-            result["errors"].append(f"candidate: {type(error).__name__}: {error}")
+            candidates = []
+            result["errors"].append(f"{provider_name} lookup: {type(error).__name__}: {error}")
+        for candidate in candidates:
+            try:
+                image = inspect_image(candidate)
+                result.update({
+                    "verified_url": candidate,
+                    "image": image,
+                    "provider": provider_domain,
+                    "status": status,
+                })
+                return result
+            except Exception as error:
+                result["errors"].append(f"{provider_name} candidate: {type(error).__name__}: {error}")
     return result
 
 
@@ -185,7 +231,7 @@ def main() -> int:
     books = [parse_row(line, i + 1) for i, line in enumerate(section_rows(SOURCE.read_text(encoding="utf-8")))]
     if len(books) != 50:
         raise RuntimeError(f"Expected exactly 50 books in Section 01, found {len(books)}.")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         results = list(pool.map(verify_book, books))
     results.sort(key=lambda item: item["index"])
     verified = sum(bool(item["verified_url"]) for item in results)
