@@ -8,13 +8,13 @@
 The repository currently has automated controls for selected resource IDs, metadata formats, DOI syntax and configured DOI metadata lookups, ISBN-13 checksum structure, book catalogue mirror parity, duplicate identifiers, provenance coverage, review-date freshness, configured external URLs, software repository health and institutional-register dates.
 
 The exact implementation is visible in:
-- \`scripts/check-catalogue-quality.mjs\`
-- \`scripts/check-resource-links.mjs\`
-- \`scripts/check-open-source-projects.mjs\`
-- \`scripts/check-repository-health.mjs\`
-- \`scripts/check-bookshelf.mjs\`
-- \`docs/QUALITY/SOURCE_QUALITY_STAGE3.md\`
-- \`.github/workflows/quality-gate.yml\`
+- `scripts/check-catalogue-quality.mjs`
+- `scripts/check-resource-links.mjs`
+- `scripts/check-open-source-projects.mjs`
+- `scripts/check-repository-health.mjs`
+- `scripts/check-bookshelf.mjs`
+- `docs/QUALITY/SOURCE_QUALITY_STAGE3.md`
+- `.github/workflows/quality-gate.yml`
 
 ## 2. What automated checks establish
 
@@ -44,4 +44,4 @@ Use verified, redirected, restricted, authentication-required, paywalled, tempor
 
 ## 5. Pending human review
 
-Prioritise the three records without provenance, the 337 knowledge records without a \`lastVerified\` date, all 20 research records for article-level metadata/status, the 418-row bookshelf for edition and rights review, and all high-impact regulatory and dataset entries. These are counts of missing fields or review scope, not claims that those records are false.
+Prioritise the three records without provenance, the 337 knowledge records without a `lastVerified` date, all 20 research records for article-level metadata/status, the 418-row bookshelf for edition and rights review, and all high-impact regulatory and dataset entries. These are counts of missing fields or review scope, not claims that those records are false.
