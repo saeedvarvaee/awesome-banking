@@ -218,7 +218,7 @@ def placeholder_svg(record: dict[str, str], output: Path, index: int) -> None:
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="title desc">
 <title id="title">{html.escape(record["title"])}</title>
 <desc id="desc">Original Awesome Banking catalogue artwork. This is not the publisher's book cover.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{background}"/><stop offset="1" stop-color="#080e19"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="{accent}" stroke-opacity=".13"/></pattern></defs>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{background}"/><stop offset="1" stop-color="#080e19"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="{accent}" stroke-opacity=".13"/></pattern></defs><style>.title{fill:#f4efe5;font-family:Georgia,serif;font-size:30px;font-weight:700}.author{fill:#f4efe5;fill-opacity:.88;font-family:Arial,sans-serif;font-size:17px}</style>
 <rect width="480" height="720" fill="url(#bg)"/><rect width="480" height="720" fill="url(#grid)"/>
 <rect x="28" y="28" width="424" height="664" rx="3" fill="none" stroke="{accent}" stroke-opacity=".8" stroke-width="2"/>
 <path d="M54 90H426" stroke="{accent}" stroke-width="4"/><text x="54" y="70" fill="{accent}" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">AWESOME BANKING</text>
