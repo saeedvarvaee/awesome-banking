@@ -2,7 +2,7 @@
 
 **Status:** Implemented editorial policy; record-level research coverage remains incomplete  
 **Reference date:** 2026-12-07  
-**Canonical source model:** \`src/data/knowledge.ts\`, \`src/data/research-publications.json\`, \`src/data/open-source-projects.json\`, \`src/data/software-comparison.json\`, and \`src/content/bookshelf.md\`
+**Canonical source model:** `src/data/knowledge.ts`, `src/data/research-publications.json`, `src/data/open-source-projects.json`, `src/data/software-comparison.json`, and `src/content/bookshelf.md`
 
 ## 1. Purpose and scope
 
@@ -72,7 +72,7 @@ Never backdate a review. Never infer that a scheduled job performed a human cont
 
 ## 7. Known implementation boundary
 
-The current model in \`src/data/knowledge.ts\` supports source-origin provenance, an evidence URL, claim scope, a last-verified date and provenance review history. Those fields do not yet provide a complete bibliographic, legal, regulatory, dataset or software record for every resource.
+The current model in `src/data/knowledge.ts` supports source-origin provenance, an evidence URL, claim scope, a last-verified date and provenance review history. Those fields do not yet provide a complete bibliographic, legal, regulatory, dataset or software record for every resource.
 
 The existing catalogue quality check validates selected identifiers and metadata patterns. It does not independently establish the scientific validity of all descriptions, peer-review status, legal applicability, licensing rights or the visual match of every book cover.
 
