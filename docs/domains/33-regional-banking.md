@@ -237,7 +237,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 ## 6. South-East Asia
 
 - Brunei — [BDCB](https://www.bdcb.gov.bn/); BDCB Order 2010; Banking Order 2006; Islamic Banking Order 2008.
-- Cambodia — [National Bank](https://www.nbc.gov.kh/english/); Law on the National Bank; Law on Banking and Financial Institutions; Law on Negotiable Instruments and Payment Transactions.
+- Cambodia — National Bank (official website was not reachable during link verification on 2026-12-07); Law on the National Bank; Law on Banking and Financial Institutions; Law on Negotiable Instruments and Payment Transactions.
 - Indonesia — [Bank Indonesia](https://www.bi.go.id/en/) / [OJK](https://www.ojk.go.id/en/) / [LPS](https://lps.go.id/); Bank Indonesia Law; Banking Law 7/1992 as amended; OJK Law 21/2011; Financial Sector Development and Strengthening Law 4/2023; Deposit Insurance Law.
 - Laos — [Bank of the Lao PDR](https://www.bol.gov.la/en); Law on the Bank of the Lao PDR; Law on Commercial Banks; payment-system legislation.
 - Malaysia — [Bank Negara Malaysia](https://www.bnm.gov.my/) / [Securities Commission](https://www.sc.com.my/) / [PIDM](https://www.pidm.gov.my/); Central Bank of Malaysia Act 2009; Financial Services Act 2013; Islamic Financial Services Act 2013; Development Financial Institutions Act 2002; Money Services Business Act 2011.
@@ -569,7 +569,7 @@ The country framework above identifies the competent public bodies. For institut
 - [APRA register of authorised deposit-taking institutions](https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions) — Australian ADIs and authorised banking entities.
 - [Reserve Bank of India — lists of banks](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3657) — official banking lists; confirm the latest RBI publication.
 - [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid) — MAS-regulated financial institutions and their regulated activities.
-- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — authorised institutions and local representative offices.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros) — authorised institutions and local representative offices.
 - [Japan Financial Services Agency](https://www.fsa.go.jp/en/) — supervisory information and registers for regulated financial businesses.
 
 ### Middle East and Africa
@@ -608,7 +608,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 
 - [APRA — authorised deposit-taking institutions](https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions) — Australian-owned ADIs, foreign subsidiary banks and foreign bank branches. The published page is dated; check its current update date.
 - [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid/institution) — searchable directory by institution, sector, licence type and regulated activity. A single institution may hold multiple licences, so licence counts are not institution counts.
-- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
 
 #### Middle East
 
