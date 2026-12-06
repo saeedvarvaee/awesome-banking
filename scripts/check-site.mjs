@@ -40,6 +40,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/roadmap/index.html'),
   ...locales.map((locale) => locale + '/software/index.html'),
   ...locales.map((locale) => locale + '/learning-paths/index.html'),
+  ...locales.map((locale) => locale + '/localization-review/index.html'),
   ...locales.map((locale) => locale + '/datasets/index.html'),
   ...locales.map((locale) => locale + '/specialist-banking/index.html'),
   ...locales.map((locale) => locale + '/institution-registers/index.html'),
@@ -174,7 +175,7 @@ if (await exists(sitemapPath)) {
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const localizedRoutePaths = [
     '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
-    'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'research/',
+    'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
     'research/publications/', 'resources/', 'roadmap/', 'software/',
     'specialist-banking/', 'updates/',
   ];
