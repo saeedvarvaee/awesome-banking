@@ -48,7 +48,7 @@ Open source is a licensing and development model. It is not a certification of s
 
 - [Apache Fineract](https://github.com/apache/fineract) — API-first core banking for accounts, deposits, loans and financial-service operations.
 - [Fineract Documentation](https://fineract.apache.org/docs/stable/) — architecture, APIs and implementation guidance.
-- [Apache Fineract CN](https://github.com/apache/fineract) — microservice-oriented architecture; verify lifecycle and compatibility separately from the main Fineract project.
+- [Apache Fineract CN (legacy project)](https://github.com/apache/fineract) — the former Fineract CN repository no longer resolves. The linked Apache Fineract project is a separate, current codebase, not a drop-in continuation.
 - [Mifos Initiative](https://mifos.org/) — digital financial services, financial inclusion and implementation community.
 - [Mifos GitHub](https://github.com/openMF) — core banking, mobile and financial-inclusion repositories.
 - [Mifos Documentation](https://mifos.org/resources/docs/) — implementation and operational guidance.
