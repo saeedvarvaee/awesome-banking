@@ -91,7 +91,7 @@ These entries are cross-references to the maintained [open-source project catalo
 - [G20/OECD High-Level Principles on Financial Consumer Protection](https://www.oecd.org/finance/financial-consumer-protection.htm) — policy principles for fair treatment, disclosure, conduct and redress.
 - [FATF Guidance on AML/CFT Measures and Financial Inclusion](https://www.fatf-gafi.org/) — risk-based controls and proportionate customer due diligence; consult the current official edition.
 - [World Bank — Payment Aspects of Financial Inclusion (PAFI)](https://www.worldbank.org/en/topic/financialinclusion) — payment-system design and inclusion policy.
-- [CPMI](https://www.bis.org/cpmi/) — payment and market-infrastructure standards and policy analysis.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payment and market-infrastructure standards and policy analysis.
 - [Basel Committee](https://www.bis.org/bcbs/) — prudential standards relevant to banks serving underserved segments.
 - [IFC Performance Standards](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards) — environmental and social risk management for relevant IFC-financed activities.
 - [UN Principles for Responsible Digital Payments](https://www.betterthancash.org/) — responsible digitisation and consumer outcomes.
