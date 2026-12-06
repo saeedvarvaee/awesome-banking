@@ -99,5 +99,5 @@ This audit does not claim that all 357 unique remote cover URLs were fetched suc
 - No catalogue entries were deleted.
 - The 418 canonical catalogue rows remain intact, apart from the documented bibliographic corrections.
 - The Domain 28 mirror remains row-for-row synchronized at 418 illustrated entries.
-- The eight featured titles remain separate from the 376-entry grouped catalogue.
+- The eight featured titles remain separate from the 418-entry grouped catalogue.
 - Existing publisher and library access links were retained except for the three corrected ISBN-specific record URLs and the corrected Lords of Finance edition link.
