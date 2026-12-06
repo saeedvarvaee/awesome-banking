@@ -79,7 +79,7 @@ function coverForBook(book: CatalogueBook, groupTitle: string): string {
 function coverAltForBook(book: CatalogueBook, groupTitle: string): string {
  const resolved = resolvedBookCovers[book.title];
  if (resolved?.kind === 'publisher-cover') return 'Cover of ' + book.title;
- if (resolved?.kind === 'generated-placeholder') return 'Original Awesome Banking illustration for ' + book.title + ', not the publisher cover';
+ if (resolved?.kind === 'generated-placeholder' || book.cover?.startsWith('../../public/')) return 'Original Awesome Banking illustration for ' + book.title + ', not the publisher cover';
  return book.cover ? 'Cover of ' + book.title : 'Illustrative category cover for ' + localizedBookGroup(groupTitle);
 }
 const catalogueBookCount = books.length + catalogueGroups.reduce((sum: number, group: CatalogueGroup) => sum + group.books.length, 0);
