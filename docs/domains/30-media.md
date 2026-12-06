@@ -41,7 +41,7 @@ A curated international media directory for banking, central banking, financial 
 ### Banking and Financial Industry Media
 
 - [The Banker](https://www.thebanker.com/) — International banking, bank rankings, financial institutions, regulation, technology and executive interviews.
-- [Finextra](https://www.finextra.com/) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
+- [Finextra official website](https://www.finextra.com/) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
 - [FinTech Futures](https://www.fintechfutures.com/) — Banking transformation, fintech business models, payments, lending, digital identity and financial infrastructure.
 - [Tearsheet](https://tearsheet.co/) — Digital banking, embedded finance, payments, fintech business models and financial-services product strategy.
 - [American Banker](https://www.americanbanker.com/) — US banking, bank regulation, community banks, payments, technology and executive developments.
@@ -72,7 +72,7 @@ A curated international media directory for banking, central banking, financial 
 ### FinTech and Digital Banking
 
 - [Breaking Banks](https://breakingbanks.com/) — Interviews and discussions on banking disruption, fintech founders, digital banking, regulation and the future of financial services.
-- [Finovate — Video Library](https://finovate.com/) — Fintech product demonstrations, startup interviews, banking innovation and financial-services technology.
+- [Finovate official website](https://finovate.com/) — Fintech product demonstrations, startup interviews, banking innovation and financial-services technology.
 - [Fintech Insider by 11:FS](https://www.11fs.com/) — Industry discussions on digital banking, payments, financial infrastructure, fintech strategy and market developments. Check the publisher for current show availability and format.
 - [Fintech Takes](https://fintechtakes.com/) — Analysis of fintech business models, banking partnerships, embedded finance, regulation and product economics.
 - [Fintech Brainfood](https://fintechbrainfood.com/) — Curated fintech analysis, market maps, business models and financial-services technology.
@@ -100,7 +100,7 @@ A curated international media directory for banking, central banking, financial 
 ### Blockchain and Digital Assets
 
 - [Ethereum Foundation — YouTube](https://www.youtube.com/@EthereumFoundation) — Ethereum protocol research, developer education, ecosystem updates and decentralised infrastructure.
-- [Hyperledger Foundation — YouTube](https://www.hyperledger.org/) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
+- [Hyperledger Foundation official website](https://www.hyperledger.org/) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
 - [Chainlink — YouTube](https://www.youtube.com/@chainlink) — Blockchain oracles, interoperability, tokenised assets, proof of reserves and institutional digital-asset infrastructure. Treat project-originated material as vendor content.
 - [R3](https://www.r3.com/) — Enterprise distributed-ledger technology, regulated digital assets and institutional financial infrastructure.
 - [BIS Innovation Hub](https://www.bis.org/about/bisih/) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
