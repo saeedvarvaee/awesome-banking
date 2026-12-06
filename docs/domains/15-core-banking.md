@@ -99,9 +99,9 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 <details>
 <summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
 
-<p><a href="https://github.com/adorsys/ledgers"><img src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
+<p><a href="https://github.com/adorsys/ledgers"><img height="336" src="https://opengraph.githubassets.com/1/adorsys/ledgers" alt="GitHub repository preview for Adorsys Ledgers" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/adorsys/ledgers?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/ledgers?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/ledgers?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/adorsys/ledgers?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/adorsys/ledgers?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/adorsys/ledgers?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [adorsys/ledgers](https://github.com/adorsys/ledgers)
 
@@ -115,9 +115,9 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 <details>
 <summary><strong>#039 · Apache Fineract</strong> — An Apache-licensed core-banking platform for customer, account, deposit, loan and servicing workflows.</summary>
 
-<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
+<p><a href="https://github.com/apache/fineract"><img height="336" src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
@@ -131,9 +131,9 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 <details>
 <summary><strong>#040 · Mifos X</strong> — A digital financial-services stack and implementation ecosystem built around Fineract.</summary>
 
-<p><a href="https://github.com/openMF/mifos-x"><img src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
+<p><a href="https://github.com/openMF/mifos-x"><img height="336" src="https://opengraph.githubassets.com/1/openMF/mifos-x" alt="GitHub repository preview for Mifos X" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/openMF/mifos-x?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/mifos-x?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/mifos-x?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/openMF/mifos-x?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/openMF/mifos-x?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/openMF/mifos-x?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [openMF/mifos-x](https://github.com/openMF/mifos-x)
 
@@ -147,9 +147,9 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 <details>
 <summary><strong>#041 · Apache Fineract Backoffice UI</strong> — An Angular back-office interface for the Apache Fineract core-banking platform.</summary>
 
-<p><a href="https://github.com/apache/fineract-backoffice-ui"><img src="https://opengraph.githubassets.com/1/apache/fineract-backoffice-ui" alt="GitHub repository preview for Apache Fineract Backoffice UI" width="640" /></a></p>
+<p><a href="https://github.com/apache/fineract-backoffice-ui"><img height="336" src="https://opengraph.githubassets.com/1/apache/fineract-backoffice-ui" alt="GitHub repository preview for Apache Fineract Backoffice UI" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/apache/fineract-backoffice-ui?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract-backoffice-ui?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract-backoffice-ui?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/apache/fineract-backoffice-ui?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/apache/fineract-backoffice-ui?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/apache/fineract-backoffice-ui?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [apache/fineract-backoffice-ui](https://github.com/apache/fineract-backoffice-ui)
 
@@ -175,9 +175,9 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 <details>
 <summary><strong>#045 · TigerBeetle</strong> — A high-performance database designed specifically for financial transaction recording and correctness.</summary>
 
-<p><a href="https://github.com/tigerbeetle/tigerbeetle"><img src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
+<p><a href="https://github.com/tigerbeetle/tigerbeetle"><img height="336" src="https://opengraph.githubassets.com/1/tigerbeetle/tigerbeetle" alt="GitHub repository preview for TigerBeetle" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/tigerbeetle/tigerbeetle?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/tigerbeetle/tigerbeetle?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/tigerbeetle/tigerbeetle?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/tigerbeetle/tigerbeetle?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
 
@@ -191,9 +191,9 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 <details>
 <summary><strong>#046 · FinAegis Core Banking Prototype</strong> — A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.</summary>
 
-<p><a href="https://github.com/FinAegis/core-banking-prototype-laravel"><img src="https://opengraph.githubassets.com/1/FinAegis/core-banking-prototype-laravel" alt="GitHub repository preview for FinAegis Core Banking Prototype" width="640" /></a></p>
+<p><a href="https://github.com/FinAegis/core-banking-prototype-laravel"><img height="336" src="https://opengraph.githubassets.com/1/FinAegis/core-banking-prototype-laravel" alt="GitHub repository preview for FinAegis Core Banking Prototype" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/FinAegis/core-banking-prototype-laravel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/FinAegis/core-banking-prototype-laravel?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/FinAegis/core-banking-prototype-laravel?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/FinAegis/core-banking-prototype-laravel?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/FinAegis/core-banking-prototype-laravel?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [FinAegis/core-banking-prototype-laravel](https://github.com/FinAegis/core-banking-prototype-laravel)
 

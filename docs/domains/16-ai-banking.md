@@ -107,9 +107,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#001 · TradingAgents</strong> — A multi-agent framework that separates financial research into analyst roles such as fundamentals, sentiment, technical analysis and risk.</summary>
 
-<p><a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
+<p><a href="https://github.com/TauricResearch/TradingAgents"><img height="336" src="https://opengraph.githubassets.com/1/TauricResearch/TradingAgents" alt="GitHub repository preview for TradingAgents" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/TauricResearch/TradingAgents?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/TauricResearch/TradingAgents?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/TauricResearch/TradingAgents?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/TauricResearch/TradingAgents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
@@ -123,9 +123,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#002 · AI Hedge Fund</strong> — An educational multi-agent investment research and portfolio simulation project.</summary>
 
-<p><a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
+<p><a href="https://github.com/virattt/ai-hedge-fund"><img height="336" src="https://opengraph.githubassets.com/1/virattt/ai-hedge-fund" alt="GitHub repository preview for AI Hedge Fund" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/virattt/ai-hedge-fund?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/ai-hedge-fund?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/ai-hedge-fund?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/virattt/ai-hedge-fund?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/virattt/ai-hedge-fund?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/virattt/ai-hedge-fund?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund)
 
@@ -139,9 +139,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#003 · Vibe-Trading</strong> — A natural-language-oriented trading agent that helps translate investment ideas into strategy workflows.</summary>
 
-<p><a href="https://github.com/HKUDS/Vibe-Trading"><img src="https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading" alt="GitHub repository preview for Vibe-Trading" width="640" /></a></p>
+<p><a href="https://github.com/HKUDS/Vibe-Trading"><img height="336" src="https://opengraph.githubassets.com/1/HKUDS/Vibe-Trading" alt="GitHub repository preview for Vibe-Trading" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/HKUDS/Vibe-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/HKUDS/Vibe-Trading?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/HKUDS/Vibe-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/HKUDS/Vibe-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/HKUDS/Vibe-Trading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
@@ -155,9 +155,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#004 · Dexter</strong> — An autonomous agent for deep financial research and multi-step company analysis.</summary>
 
-<p><a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
+<p><a href="https://github.com/virattt/dexter"><img height="336" src="https://opengraph.githubassets.com/1/virattt/dexter" alt="GitHub repository preview for Dexter" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/virattt/dexter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/virattt/dexter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/virattt/dexter?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/virattt/dexter?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/virattt/dexter?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/virattt/dexter?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [virattt/dexter](https://github.com/virattt/dexter)
 
@@ -171,9 +171,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#005 · FinRobot</strong> — An AI-agent platform for financial analysis, equity research, valuation and investment workflows.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/FinRobot"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRobot" alt="GitHub repository preview for FinRobot" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRobot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRobot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRobot?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRobot?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRobot?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRobot?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)
 
@@ -187,9 +187,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#006 · Fincept Terminal</strong> — A desktop-oriented financial terminal combining market data, macroeconomic research and analytical tools.</summary>
 
-<p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
+<p><a href="https://github.com/Fincept-Corporation/FinceptTerminal"><img height="336" src="https://opengraph.githubassets.com/1/Fincept-Corporation/FinceptTerminal" alt="GitHub repository preview for Fincept Terminal" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Fincept-Corporation/FinceptTerminal?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Fincept-Corporation/FinceptTerminal?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/Fincept-Corporation/FinceptTerminal?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/Fincept-Corporation/FinceptTerminal?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/Fincept-Corporation/FinceptTerminal?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
 
@@ -203,9 +203,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#008 · FinGPT</strong> — Open financial language-model research covering financial sentiment, news and domain adaptation.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/FinGPT"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinGPT" alt="GitHub repository preview for FinGPT" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinGPT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinGPT?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinGPT?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/FinGPT?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)
 
@@ -219,9 +219,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#009 · FinRL</strong> — A research framework for financial reinforcement learning and portfolio or trading experiments.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL" alt="GitHub repository preview for FinRL" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL)
 
@@ -235,9 +235,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#010 · FinRL-Trading / FinRL-X</strong> — A modular AI-native quantitative-trading stack connecting data, strategy composition, backtesting and broker execution.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Trading"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Trading" alt="GitHub repository preview for FinRL-Trading / FinRL-X" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Trading?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Trading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)
 
@@ -251,9 +251,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#011 · FinRL-Meta</strong> — Dynamic datasets and market environments for training and evaluating financial reinforcement-learning agents.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/FinRL-Meta"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinRL-Meta" alt="GitHub repository preview for FinRL-Meta" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Meta?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinRL-Meta?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/FinRL-Meta?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta)
 
@@ -267,9 +267,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/FinNLP"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/FinNLP" alt="GitHub repository preview for FinNLP" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinNLP?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinNLP?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/FinNLP?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/FinNLP?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/FinNLP?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/FinNLP?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/FinNLP](https://github.com/AI4Finance-Foundation/FinNLP)
 
@@ -283,9 +283,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#013 · FinBERT</strong> — A BERT-based language model adapted to financial text and sentiment classification.</summary>
 
-<p><a href="https://github.com/ProsusAI/finBERT"><img src="https://opengraph.githubassets.com/1/ProsusAI/finBERT" alt="GitHub repository preview for FinBERT" width="640" /></a></p>
+<p><a href="https://github.com/ProsusAI/finBERT"><img height="336" src="https://opengraph.githubassets.com/1/ProsusAI/finBERT" alt="GitHub repository preview for FinBERT" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ProsusAI/finBERT?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ProsusAI/finBERT?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ProsusAI/finBERT?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ProsusAI/finBERT?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ProsusAI/finBERT?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ProsusAI/finBERT?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ProsusAI/finBERT](https://github.com/ProsusAI/finBERT)
 
@@ -299,9 +299,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#014 · ElegantRL</strong> — A lightweight deep reinforcement-learning library with algorithms that can be applied to financial decision problems.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/ElegantRL"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/ElegantRL" alt="GitHub repository preview for ElegantRL" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/ElegantRL"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/ElegantRL" alt="GitHub repository preview for ElegantRL" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/ElegantRL?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/ElegantRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/ElegantRL?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/ElegantRL?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/ElegantRL?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/ElegantRL?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL)
 
@@ -315,9 +315,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#015 · Agentic Trading Lab</strong> — A research environment for designing and evaluating LLM-based trading agents.</summary>
 
-<p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
+<p><a href="https://github.com/Open-Finance-Lab/AgenticTrading"><img height="336" src="https://opengraph.githubassets.com/1/Open-Finance-Lab/AgenticTrading" alt="GitHub repository preview for Agentic Trading Lab" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/Open-Finance-Lab/AgenticTrading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Open-Finance-Lab/AgenticTrading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Open-Finance-Lab/AgenticTrading?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/Open-Finance-Lab/AgenticTrading?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/Open-Finance-Lab/AgenticTrading?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/Open-Finance-Lab/AgenticTrading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [Open-Finance-Lab/AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading)
 
@@ -331,9 +331,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#018 · PyOD</strong> — A Python toolkit for detecting outliers and anomalous observations across many algorithms.</summary>
 
-<p><a href="https://github.com/yzhao062/pyod"><img src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
+<p><a href="https://github.com/yzhao062/pyod"><img height="336" src="https://opengraph.githubassets.com/1/yzhao062/pyod" alt="GitHub repository preview for PyOD" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/yzhao062/pyod?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/yzhao062/pyod?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/yzhao062/pyod?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/yzhao062/pyod?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/yzhao062/pyod?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/yzhao062/pyod?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [yzhao062/pyod](https://github.com/yzhao062/pyod)
 
@@ -347,9 +347,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#019 · XGBoost</strong> — A high-performance gradient-boosting library for classification and prediction.</summary>
 
-<p><a href="https://github.com/dmlc/xgboost"><img src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
+<p><a href="https://github.com/dmlc/xgboost"><img height="336" src="https://opengraph.githubassets.com/1/dmlc/xgboost" alt="GitHub repository preview for XGBoost" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dmlc/xgboost?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dmlc/xgboost?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/dmlc/xgboost?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/dmlc/xgboost?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [dmlc/xgboost](https://github.com/dmlc/xgboost)
 
@@ -363,9 +363,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#020 · LightGBM</strong> — A gradient-boosting framework designed for efficient learning on large structured datasets.</summary>
 
-<p><a href="https://github.com/microsoft/LightGBM"><img src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
+<p><a href="https://github.com/microsoft/LightGBM"><img height="336" src="https://opengraph.githubassets.com/1/microsoft/LightGBM" alt="GitHub repository preview for LightGBM" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/microsoft/LightGBM?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/LightGBM?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/LightGBM?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/microsoft/LightGBM?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/microsoft/LightGBM?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/microsoft/LightGBM?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [microsoft/LightGBM](https://github.com/microsoft/LightGBM)
 
@@ -379,9 +379,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#021 · SHAP</strong> — A model-explanation toolkit that attributes predictions to input features.</summary>
 
-<p><a href="https://github.com/shap/shap"><img src="https://opengraph.githubassets.com/1/shap/shap" alt="GitHub repository preview for SHAP" width="640" /></a></p>
+<p><a href="https://github.com/shap/shap"><img height="336" src="https://opengraph.githubassets.com/1/shap/shap" alt="GitHub repository preview for SHAP" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/shap/shap?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/shap/shap?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/shap/shap?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/shap/shap?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/shap/shap?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/shap/shap?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [shap/shap](https://github.com/shap/shap)
 
@@ -395,9 +395,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#022 · River</strong> — A library for online machine learning on continuously arriving data streams.</summary>
 
-<p><a href="https://github.com/online-ml/river"><img src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
+<p><a href="https://github.com/online-ml/river"><img height="336" src="https://opengraph.githubassets.com/1/online-ml/river" alt="GitHub repository preview for River" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/online-ml/river?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/online-ml/river?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/online-ml/river?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/online-ml/river?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/online-ml/river?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/online-ml/river?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [online-ml/river](https://github.com/online-ml/river)
 
@@ -411,9 +411,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#023 · Cleanlab</strong> — Tools for identifying label errors and quality problems in machine-learning datasets.</summary>
 
-<p><a href="https://github.com/cleanlab/cleanlab"><img src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
+<p><a href="https://github.com/cleanlab/cleanlab"><img height="336" src="https://opengraph.githubassets.com/1/cleanlab/cleanlab" alt="GitHub repository preview for Cleanlab" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/cleanlab/cleanlab?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/cleanlab/cleanlab?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/cleanlab/cleanlab?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/cleanlab/cleanlab?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/cleanlab/cleanlab?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/cleanlab/cleanlab?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [cleanlab/cleanlab](https://github.com/cleanlab/cleanlab)
 
@@ -427,9 +427,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#024 · MLflow</strong> — An open platform for tracking experiments, packaging models and managing machine-learning lifecycles.</summary>
 
-<p><a href="https://github.com/mlflow/mlflow"><img src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
+<p><a href="https://github.com/mlflow/mlflow"><img height="336" src="https://opengraph.githubassets.com/1/mlflow/mlflow" alt="GitHub repository preview for MLflow" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/mlflow/mlflow?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mlflow/mlflow?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mlflow/mlflow?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/mlflow/mlflow?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/mlflow/mlflow?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/mlflow/mlflow?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
@@ -443,9 +443,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#025 · Langfuse</strong> — Observability and evaluation infrastructure for LLM applications and AI agents.</summary>
 
-<p><a href="https://github.com/langfuse/langfuse"><img src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
+<p><a href="https://github.com/langfuse/langfuse"><img height="336" src="https://opengraph.githubassets.com/1/langfuse/langfuse" alt="GitHub repository preview for Langfuse" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/langfuse/langfuse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/langfuse/langfuse?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/langfuse/langfuse?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/langfuse/langfuse?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/langfuse/langfuse?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [langfuse/langfuse](https://github.com/langfuse/langfuse)
 
@@ -459,9 +459,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#094 · Awesome AI4Finance</strong> — A curated index of AI-for-finance repositories, research and learning resources.</summary>
 
-<p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
+<p><a href="https://github.com/AI4Finance-Foundation/Awesome_AI4Finance"><img height="336" src="https://opengraph.githubassets.com/1/AI4Finance-Foundation/Awesome_AI4Finance" alt="GitHub repository preview for Awesome AI4Finance" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/AI4Finance-Foundation/Awesome_AI4Finance?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [AI4Finance-Foundation/Awesome_AI4Finance](https://github.com/AI4Finance-Foundation/Awesome_AI4Finance)
 
@@ -475,9 +475,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
 
-<p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
+<p><a href="https://github.com/LLMQuant/awesome-trading-agents"><img height="336" src="https://opengraph.githubassets.com/1/LLMQuant/awesome-trading-agents" alt="GitHub repository preview for Awesome Trading Agents" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/LLMQuant/awesome-trading-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/LLMQuant/awesome-trading-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/LLMQuant/awesome-trading-agents?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/LLMQuant/awesome-trading-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/LLMQuant/awesome-trading-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/LLMQuant/awesome-trading-agents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)
 
@@ -491,9 +491,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
 
-<p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
+<p><a href="https://github.com/aowang-ai/awesome-finance-agents"><img height="336" src="https://opengraph.githubassets.com/1/aowang-ai/awesome-finance-agents" alt="GitHub repository preview for Awesome Finance Agents" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/aowang-ai/awesome-finance-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aowang-ai/awesome-finance-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aowang-ai/awesome-finance-agents?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/aowang-ai/awesome-finance-agents?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/aowang-ai/awesome-finance-agents?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/aowang-ai/awesome-finance-agents?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents)
 
@@ -507,9 +507,9 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <details>
 <summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
 
-<p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
+<p><a href="https://github.com/simonpierreboucher02/awesome-llm-finance"><img height="336" src="https://opengraph.githubassets.com/1/simonpierreboucher02/awesome-llm-finance" alt="GitHub repository preview for Awesome LLM Finance" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/simonpierreboucher02/awesome-llm-finance?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/simonpierreboucher02/awesome-llm-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/simonpierreboucher02/awesome-llm-finance?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [simonpierreboucher02/awesome-llm-finance](https://github.com/simonpierreboucher02/awesome-llm-finance)
 

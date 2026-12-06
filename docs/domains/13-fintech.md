@@ -75,9 +75,9 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
-- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
+- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://assets.kpmg.com/content/dam/kpmgsites/be/pdf/industries/BA-Pulse-of-Fintech-H1-2026-Report.pdf.coredownload.inline.pdf)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
 - [Finextra](https://www.finextra.com/) · [FinTech Futures](https://www.fintechfutures.com/) · [The Paypers](https://thepaypers.com/) · [American Banker](https://www.americanbanker.com/)
 - [SEC EDGAR](https://www.sec.gov/edgar/search/) · [Companies House](https://find-and-update.company-information.service.gov.uk/) · [BIS Statistics](https://www.bis.org/statistics/) · [World Bank Data](https://data.worldbank.org/)
@@ -104,9 +104,9 @@ A technology provider is not automatically a regulated financial institution. Ve
 <details>
 <summary><strong>#077 · Lago</strong> — Open-source billing and metering infrastructure for subscription and usage-based products.</summary>
 
-<p><a href="https://github.com/getlago/lago"><img src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
+<p><a href="https://github.com/getlago/lago"><img height="336" src="https://opengraph.githubassets.com/1/getlago/lago" alt="GitHub repository preview for Lago" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/getlago/lago?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/getlago/lago?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/getlago/lago?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/getlago/lago?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/getlago/lago?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/getlago/lago?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [getlago/lago](https://github.com/getlago/lago)
 
