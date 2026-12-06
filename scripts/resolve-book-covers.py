@@ -18,6 +18,7 @@ import hashlib
 import html
 import json
 import re
+import shutil
 import sys
 import time
 import urllib.error
@@ -55,7 +56,7 @@ CURATED_OVERRIDES = {
     "9789811276323": ("https://books.google.com/books/content?id=MCW5zwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
     "9789352605415": ("https://books.google.com/books/content?id=d1pHDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
     "9781909170117": ("https://books.google.com/books/content?id=awc4nQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
-    "9781912184019": ("https://covers4.booksamillion.com/covers/bam/1/91/218/401/191218401X_b.jpg", "Books-A-Million"),
+    "9781912184019": ("https://books.google.com/books/content?id=bDbVtAEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
     "9781118660195": ("https://www.worten.pt/i/e19522ce06a526e33b8ed7f5b04a702353181bd4", "Worten book listing"),
     "9783319548937": ("https://media.springernature.com/full/springer-static/cover-hires/book/978-3-319-54894-4", "Springer Nature"),
     "9783030428686": ("https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-42866-2", "Springer Nature"),
@@ -261,13 +262,16 @@ def main() -> int:
     if len(records) != 50:
         raise RuntimeError(f"Expected exactly 50 Section 01 books; found {len(records)}.")
 
+    if PUBLIC.exists():
+        shutil.rmtree(PUBLIC)
     PUBLIC.mkdir(parents=True, exist_ok=True)
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
 
     def resolve_one(item: tuple[int, dict[str, str]]) -> tuple[str, dict[str, Any], dict[str, Any]]:
         index, record = item
-        slug = re.sub(r"[^a-z0-9]+", "-", record["title"].lower()).strip("-")[:72]
+        slug_base = re.sub(r"[^a-z0-9]+", "-", record["title"].lower()).strip("-")[:60]
+        slug = f"{slug_base}-{hashlib.sha256(record['title'].encode('utf-8')).hexdigest()[:8]}"
         isbn = clean_isbn(record["image_url"])
         resolved: tuple[str, str] | None = None
 
