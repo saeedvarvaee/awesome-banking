@@ -75,7 +75,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
 - [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://assets.kpmg.com/content/dam/kpmgsites/be/pdf/industries/BA-Pulse-of-Fintech-H1-2026-Report.pdf.coredownload.inline.pdf)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)

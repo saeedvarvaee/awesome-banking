@@ -420,7 +420,7 @@ Islamic banking may be a dedicated system, a dual banking system or a set of lic
 
 For cross-border activity identify the home supervisor, host supervisor, consolidated supervisor, resolution authority, deposit-protection perimeter and booking entity.
 
-- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/committees/bcbs/publicationsd573.htm) — supervisory framework and assessment methodology.
+- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/bcbs/publ/d573.htm) — supervisory framework and assessment methodology.
 - [FSB Key Attributes of Effective Resolution Regimes](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/post-2008-financial-crisis-reforms/effective-resolution-regimes-and-policies/key-attributes-of-effective-resolution-regimes-for-financial-institutions/) — resolution regimes.
 - [FSB Global Systemically Important Banks](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/global-systemically-important-financial-institutions-g-sifis/) — G-SIB framework.
 - [BIS International Banking Statistics](https://www.bis.org/statistics/about_banking_stats.htm) — cross-border claims and liabilities.

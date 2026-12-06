@@ -6,7 +6,7 @@ This guide structures six specialist areas for advanced study and professional r
 **Operating model:** front office manages funding, investments, FX and hedging within mandate; middle office independently measures risk and limits; back office confirms, settles and reconciles; ALCO governs structural balance-sheet decisions.  
 **Core topics:** contractual and behavioural cash-flow ladders; liquidity gap and survival horizon; LCR, NSFR and HQLA; intraday liquidity; deposit beta and decay; funding concentration; collateral encumbrance; repo; nostro/vostro; FTP; IRRBB; EVE and NII sensitivity; basis risk; CSRBB; contingency funding and stress testing.  
 **Deliverables:** ALCO pack, liquidity dashboard, deposit segmentation, repricing gap, EVE/NII shock analysis, collateral inventory and contingency funding playbook.  
-**Primary sources:** [Basel liquidity standards](https://www.bis.org/bcbs/basel3.htm), [BCBS IRRBB standard](https://www.bis.org/committees/bcbs/publicationsd368.htm), [Basel Framework](https://www.bis.org/basel_framework/).
+**Primary sources:** [Basel liquidity standards](https://www.bis.org/bcbs/basel3.htm), [BCBS IRRBB standard](https://www.bis.org/bcbs/publ/d368.htm), [Basel Framework](https://www.bis.org/basel_framework/).
 
 ## Bank recovery and resolution
 Recovery is institution-led action to restore viability before non-viability. Resolution is action by a competent public authority when ordinary insolvency is unsuitable or threatens critical functions or financial stability.  

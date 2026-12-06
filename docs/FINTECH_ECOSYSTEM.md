@@ -353,7 +353,7 @@ A robust analysis identifies the control owner, evidence, escalation path, custo
 
 ### Global institutions and policy
 - [BIS FinTech](https://www.bis.org/topic/fintech.htm)
-- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm)
+- [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm)
 - [Financial Stability Board](https://www.fsb.org/)
 - [FATF](https://www.fatf-gafi.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech)
