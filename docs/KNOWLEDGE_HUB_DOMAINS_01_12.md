@@ -144,7 +144,7 @@ The following is a curated directory of official institutional websites, organis
 - [Monetary Theory and Policy, 4th edition](https://mitpress.mit.edu/9780262035811/monetary-theory-and-policy/) — Carl E. Walsh, MIT Press. Advanced graduate reference; mathematically demanding.
 - [Interest and Prices](https://press.princeton.edu/books/hardcover/9780691010496/interest-and-prices) — Michael Woodford, Princeton University Press. Foundational New Keynesian monetary-policy framework for graduate study.
 - [The Economics of Money, Banking, and Financial Markets, 13th edition](https://www.pearson.com/en-us/pearsonplus/p/9780136893929.html) — Frederic S. Mishkin, Pearson. Broad university-level introduction.
-- [The Economics of Central Banking](https://www.cambridge.org/core/books/economics-of-central-banking/) — Pierre L. Siklos, Cambridge University Press. Research-oriented institutional and policy analysis.
+- [The Economics of Central Banking](https://www.routledge.com/The-Economics-of-Central-Banking/Stracca/p/book/9781315099521) — Pierre L. Siklos, Cambridge University Press. Research-oriented institutional and policy analysis.
 
 ### Practical Research Exercises
 
@@ -1401,7 +1401,7 @@ A regulatory analysis should begin with the legal entity and the activity, not w
 **Other international standard setters**
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, crisis management and resolution.
 - [FATF Recommendations](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html) — AML/CFT and counter-proliferation-financing standards.
-- [International Association of Deposit Insurers](https://www.iadi.org/en/core-principles-and-guidance/) — deposit-insurance principles.
+- [International Association of Deposit Insurers](https://www.iadi.org/core-principles-and-guidance/) — deposit-insurance principles.
 - [International Monetary Fund](https://www.imf.org/) — Financial Sector Assessment Program, Financial Soundness Indicators and financial stability analysis.
 - [World Bank](https://www.worldbank.org/) — financial-sector development, crisis management and bank-resolution policy.
 - [IOSCO](https://www.iosco.org/) and [IAIS](https://www.iais.org/) — securities and insurance supervisory standards.
@@ -1694,7 +1694,7 @@ Automation should improve supervisory coverage, not turn an opaque model into an
 **Video and public lectures**
 - [BIS](https://www.youtube.com/@bisbribiz) — Basel standards, central banking and financial stability.
 - [Federal Reserve](https://www.youtube.com/@federalreserve) — US banking supervision, regulation and financial stability.
-- [European Central Bank](https://www.youtube.com/@EuropeanCentralBank) — SSM, banking supervision and regulatory briefings.
+- [European Central Bank](https://www.youtube.com/@ecbeuro) — SSM, banking supervision and regulatory briefings.
 - [IMF](https://www.youtube.com/@imf) — financial stability, macroprudential policy and country surveillance.
 - [OCC](https://www.occ.gov/) — official examination and policy materials alongside public briefings.
 
@@ -1986,7 +1986,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [Basel Consolidated Guidelines](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines)
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
-- [European Banking Authority — Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data)
+- [European Banking Authority — Risk Analysis and Data](https://www.eba.europa.eu/risk-and-data-analysis/risk-analysis)
 - [Federal Reserve — Supervision and Regulation](https://www.federalreserve.gov/supervisionreg.htm)
 - [OCC — Comptroller’s Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html)
 - [Financial Stability Board](https://www.fsb.org/)
@@ -2013,7 +2013,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [CFA Institute](https://www.cfainstitute.org/) for portfolio, investment and financial-risk learning.
 
 **Video and recorded material**
-- [GARP YouTube](https://www.youtube.com/@GARP_Risk) — risk-management discussions and FRM-related learning.
+- [GARP YouTube](https://www.youtube.com/@GARPvideo) — risk-management discussions and FRM-related learning.
 - [BIS YouTube](https://www.youtube.com/@BankforInternationalSettlements) — Basel, financial stability and supervisory research.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — financial stability and supervision.
 - [NIST Cybersecurity Framework resources](https://www.nist.gov/cyberframework) — cyber framework explainers and implementation material.
@@ -2277,7 +2277,7 @@ Check edition, publication date and jurisdiction. Books explain concepts; curren
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory learning, implementation papers and selected online material.
 - [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, central-bank operations and financial-system explainers.
 - [New York Fed Markets](https://www.newyorkfed.org/markets) — market operations, repo and monetary implementation material.
-- [ECB YouTube channel](https://www.youtube.com/user/europeancentralbank) — central-bank operations, monetary policy and financial-system explainers.
+- [ECB YouTube channel](https://www.youtube.com/@ecbeuro) — central-bank operations, monetary policy and financial-system explainers.
 - [Federal Reserve YouTube channel](https://www.youtube.com/user/federalreserve) — policy, payments and financial-system lectures.
 - [CFA Institute YouTube](https://www.youtube.com/user/CFAInstitute) — fixed income, derivatives and investment concepts.
 - [Association for Financial Professionals](https://www.afponline.org/) — treasury webinars and practitioner education.
@@ -3435,7 +3435,7 @@ A global professional reference to digital-only banks, challenger banks, fintech
 - [Mifos](https://mifos.org/) · [Mojaloop](https://mojaloop.io/) · [Open Bank Project](https://www.openbankproject.com/)
 - [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Alloy](https://docs.alloy.com/) · [Marqeta](https://www.marqeta.com/docs)
 - [FIDO Passkeys](https://fidoalliance.org/passkeys/) · [NIST CSF 2.0](https://www.nist.gov/cyberframework)
-- [OCC Charters](https://www.occ.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/eng/key-functions/banking/virtual-banks/)
+- [OCC Charters](https://www.occ.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20241108-2-EN)
 
 ### 12.9 Applied projects
 1. Map legal entities, licences, funds flow, ledger and deposit/safeguarding arrangements.
