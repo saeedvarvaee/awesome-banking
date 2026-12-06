@@ -45,6 +45,9 @@ const urls = [...sitemap.matchAll(/<loc>([\s\S]*?)<\/loc>/gi)]
 if (urls.length < 300) throw new Error('Unexpectedly small published sitemap: ' + urls.length + ' URLs');
 const uniqueUrls = [...new Set(urls)];
 if (uniqueUrls.length !== urls.length) throw new Error('Published sitemap contains duplicate <loc> URLs');
+const debugPaths = ['/en/', '/en/knowledge/', '/en/knowledge/banking-fundamentals/', '/en/knowledge/books/', '/en/datasets/', '/en/institution-registers/', '/fa/knowledge/books/', '/fa/knowledge/banking-fundamentals/'];
+const testUrls = process.env.QA_SAMPLE_ONLY === 'true' ? uniqueUrls.filter(url => debugPaths.some(suffix => new URL(url).pathname.endsWith(suffix))) : uniqueUrls;
+if (!testUrls.length) throw new Error('No URLs selected for browser QA');
 
 const browser = await chromium.launch({ headless: true });
 const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
@@ -55,6 +58,7 @@ const warnings = [];
 const axeCounts = new Map();
 const totals = {
   sitemapUrls: uniqueUrls.length,
+  selectedUrls: testUrls.length,
   pagesChecked: 0,
   mobileLayoutChecks: 0,
   desktopLayoutChecks: 0,
@@ -142,9 +146,13 @@ async function checkPage(url) {
       .analyze();
     totals.axeScans += 1;
     for (const violation of axe.violations) {
-      const current = axeCounts.get(violation.id) ?? { id: violation.id, impact: violation.impact, count: 0, pages: [] };
+      const current = axeCounts.get(violation.id) ?? { id: violation.id, impact: violation.impact, count: 0, pages: [], nodes: [] };
       current.count += 1;
       if (current.pages.length < 12) current.pages.push(url);
+      for (const node of violation.nodes) {
+        if (current.nodes.length >= 20) break;
+        current.nodes.push({ url, target: node.target, html: node.html, failureSummary: node.failureSummary });
+      }
       axeCounts.set(violation.id, current);
       if (violation.impact === 'critical') totals.axeCritical += 1;
       else if (violation.impact === 'serious') totals.axeSerious += 1;
@@ -222,12 +230,12 @@ async function checkPage(url) {
 const concurrency = 4;
 let cursor = 0;
 async function worker() {
-  while (cursor < uniqueUrls.length) {
+  while (cursor < testUrls.length) {
     const index = cursor++;
-    await checkPage(uniqueUrls[index]);
+    await checkPage(testUrls[index]);
   }
 }
-await Promise.all(Array.from({ length: Math.min(concurrency, uniqueUrls.length) }, worker));
+await Promise.all(Array.from({ length: Math.min(concurrency, testUrls.length) }, worker));
 await browser.close();
 
 const report = {
