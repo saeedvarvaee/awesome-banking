@@ -1,41 +1,41 @@
 # Initial Source Quality Audit
 
 **Audit date:** 2026-12-07  
-**Baseline:** \`main\` at the branch point used for \`research/source-quality-engine-2026-12-07\`  
+**Baseline:** `main` at the branch point used for `research/source-quality-engine-2026-12-07`  
 **Method:** Direct inspection of canonical source files and deterministic counts. This is an initial baseline, not a final scientific certification.
 
 ## 1. Inventory
 
 | Measure | Observed count | Canonical source |
 |---|---:|---|
-| Unique knowledge-resource IDs | 482 | \`src/data/knowledge.ts\` |
-| Resources with provenance object and first-party evidence URL | 479 | \`src/data/knowledge.ts\` |
-| Resources with provenance review history | 482 | \`src/data/knowledge.ts\` |
-| Resources with a \`lastVerified\` date | 145 | \`src/data/knowledge.ts\` |
-| Structured research publications | 20 | \`src/data/research-publications.json\` |
-| Research publications with DOI | 13 | \`src/data/research-publications.json\` |
-| Research publications with \`lastVerified\` field | 0 | \`src/data/research-publications.json\` |
-| Illustrated bookshelf rows | 418 | \`src/content/bookshelf.md\` |
-| Software comparison records | 12 | \`src/data/software-comparison.json\` |
-| Open-source discovery entries | 140 | \`src/data/open-source-projects.json\` |
-| Unique GitHub repositories in that catalogue | 132 | \`src/data/open-source-projects.json\` |
-| Institution-register records with \`lastChecked\` | 37 | \`src/data/institution-directories.ts\` |
+| Unique knowledge-resource IDs | 482 | `src/data/knowledge.ts` |
+| Resources with provenance object and first-party evidence URL | 479 | `src/data/knowledge.ts` |
+| Resources with provenance review history | 482 | `src/data/knowledge.ts` |
+| Resources with a `lastVerified` date | 145 | `src/data/knowledge.ts` |
+| Structured research publications | 20 | `src/data/research-publications.json` |
+| Research publications with DOI | 13 | `src/data/research-publications.json` |
+| Research publications with `lastVerified` field | 0 | `src/data/research-publications.json` |
+| Illustrated bookshelf rows | 418 | `src/content/bookshelf.md` |
+| Software comparison records | 12 | `src/data/software-comparison.json` |
+| Open-source discovery entries | 140 | `src/data/open-source-projects.json` |
+| Unique GitHub repositories in that catalogue | 132 | `src/data/open-source-projects.json` |
+| Institution-register records with `lastChecked` | 37 | `src/data/institution-directories.ts` |
 
 Counts are source-file counts, not counts of individually validated or scientifically reviewed records. Provenance review history records metadata actions; it does not mean the underlying content, licence, legal status or every description was reviewed.
 
 ## 2. Existing controls observed
 
-- \`scripts/check-catalogue-quality.mjs\` validates ISBN-13 checksum structure, selected book mirror parity, DOI syntax and DOI/URL consistency, duplicate DOI values, Crossref metadata for configured Crossref endpoints, selected software licence fields, register review dates and provenance coverage.
-- \`scripts/check-resource-links.mjs\` checks configured canonical resource and evidence destinations, with conservative treatment of 403, 429 and transient responses.
-- \`scripts/check-open-source-projects.mjs\` and \`scripts/sync-open-source-projects.mjs\` support repository catalogue validation and synchronization.
-- \`docs/QUALITY/SOURCE_QUALITY_STAGE3.md\` explicitly records the difference between automated checks and human review.
-- \`.github/workflows/quality-gate.yml\` runs the catalogue quality audit and uploads its JSON artifact.
+- `scripts/check-catalogue-quality.mjs` validates ISBN-13 checksum structure, selected book mirror parity, DOI syntax and DOI/URL consistency, duplicate DOI values, Crossref metadata for configured Crossref endpoints, selected software licence fields, register review dates and provenance coverage.
+- `scripts/check-resource-links.mjs` checks configured canonical resource and evidence destinations, with conservative treatment of 403, 429 and transient responses.
+- `scripts/check-open-source-projects.mjs` and `scripts/sync-open-source-projects.mjs` support repository catalogue validation and synchronization.
+- `docs/QUALITY/SOURCE_QUALITY_STAGE3.md` explicitly records the difference between automated checks and human review.
+- `.github/workflows/quality-gate.yml` runs the catalogue quality audit and uploads its JSON artifact.
 
 ## 3. Main deficiencies
 
 1. 3 of 482 knowledge resources do not have a provenance object/evidence URL.
-2. Only 145 of 482 knowledge resources carry a \`lastVerified\` date. The existence of review history is not equivalent to a current destination or content verification.
-3. None of the 20 structured research records carries a per-record \`lastVerified\` date. The catalogue does not currently establish peer-review status for every item.
+2. Only 145 of 482 knowledge resources carry a `lastVerified` date. The existence of review history is not equivalent to a current destination or content verification.
+3. None of the 20 structured research records carries a per-record `lastVerified` date. The catalogue does not currently establish peer-review status for every item.
 4. The research-publication catalogue is a small selection and should not be presented as comprehensive coverage of banking scholarship.
 5. The 418-row bookshelf requires record-level bibliographic, edition, access and image-rights review. The separate bookshelf audit documents that cover availability is not proof of edition match or republication permission.
 6. The 140-entry open-source catalogue has 132 unique repositories; catalogue-level licence and security assurance must not be inferred from repository visibility or activity.
