@@ -5527,15 +5527,6 @@ export function hasLocalizedResourceDescription(resource: BankingResource, local
 }
 
 
-export function localizedResourceDescription(resource: BankingResource, locale: string): string {
-  return summaries[resource.id]?.[locale] ?? resource.description;
-}
-
-export function hasLocalizedResourceDescription(resource: BankingResource, locale: string): boolean {
-  return locale === 'en' || Boolean(summaries[resource.id]?.[locale]);
-}
-
-
 /** Returns a translated display title while preserving the official source title in the UI. */
 export function localizedResourceTitle(resource: BankingResource, locale: string): string {
   return generatedResourceTitles.resourceTitles?.[locale]?.[resource.id] ?? resource.title;
