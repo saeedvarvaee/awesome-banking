@@ -55,14 +55,14 @@ if (localeData.sourceResourceCount !== resources.length) failures.push('Generate
 
 const expectedLocales = ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
 const scriptChecks = {
-  fa: /[\\u0600-\\u06FF]/,
-  ar: /[\\u0600-\\u06FF]/,
-  'zh-cn': /[\\u4E00-\\u9FFF]/,
-  hi: /[\\u0900-\\u097F]/,
+  fa: /[\u0600-\u06FF]/,
+  ar: /[\u0600-\u06FF]/,
+  'zh-cn': /[\u4E00-\u9FFF]/,
+  hi: /[\u0900-\u097F]/,
 };
 const languageStopwords = {
-  es: /\\b(el|la|los|las|de|del|que|para|con|una|uno|por|y|en|se)\\b/i,
-  fr: /\\b(le|la|les|des|du|de|pour|avec|une|un|et|dans|sur|par|qui)\\b/i,
+  es: /\b(el|la|los|las|de|del|que|para|con|una|uno|por|y|en|se)\b/i,
+  fr: /\b(le|la|les|des|du|de|pour|avec|une|un|et|dans|sur|par|qui)\b/i,
 };
 function hasLocaleSignal(locale, value) {
   if (scriptChecks[locale]) return scriptChecks[locale].test(value);
