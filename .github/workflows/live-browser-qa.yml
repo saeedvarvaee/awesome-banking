@@ -67,7 +67,6 @@ jobs:
       - name: Test every published sitemap page on mobile and desktop
         env:
           BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'push') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
-          QA_SAMPLE_ONLY: 'true'
         run: node scripts/test-live-site.mjs
 
       - name: Upload browser report and responsive screenshots
