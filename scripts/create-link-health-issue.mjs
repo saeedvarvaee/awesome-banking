@@ -27,18 +27,35 @@ const headers = {
 const title = '[Resource monitoring] Broken resource or documentation links detected';
 const lines = broken.map((item) => '- [' + item.title + '](' + item.url + ') — HTTP ' + item.status + ' (' + item.id + ')' + (item.sourceRefs?.length ? '\n  - Found in: ' + item.sourceRefs.slice(0, 8).join(', ') : ''));
 const runUrl = (process.env.GITHUB_SERVER_URL ?? 'https://github.com') + '/' + repository + '/actions/runs/' + process.env.GITHUB_RUN_ID;
-const body = [
+const bodyHeader = [
   'The scheduled link monitor found URLs returning HTTP 404 or 410 in the canonical resource registry or Markdown documentation, README files, books and data references.',
   '',
   'Checked at: ' + checkedAt,
   'Broken links: ' + broken.length + ' / ' + total,
   '',
-  ...lines,
+];
+const bodyFooter = [
   '',
   'Verify the publisher URL and update the resource registry. A failed automated check is a review signal, not permission to replace a source with an unverified mirror.',
   '',
+  'The complete machine-readable result is retained in the workflow artifact.',
   'Workflow run: ' + runUrl
-].join('\n');
+];
+const maximumBodyLength = 60000;
+const selectedLines = [];
+for (const line of lines) {
+  const candidate = [...bodyHeader, ...selectedLines, line, ...bodyFooter].join('\\n');
+  if (candidate.length > maximumBodyLength) break;
+  selectedLines.push(line);
+}
+const omitted = broken.length - selectedLines.length;
+const body = [
+  ...bodyHeader,
+  ...selectedLines,
+  ...(omitted > 0 ? ['', omitted + ' additional broken-link records omitted from this issue body. See the workflow artifact for the complete list.'] : []),
+  ...bodyFooter
+].join('\\n');
+if (body.length > maximumBodyLength) throw new Error('Truncated monitoring issue body still exceeds GitHub limit: ' + body.length);
 
 const response = await fetch(api + '/issues?state=open&per_page=100', { headers, signal: AbortSignal.timeout(20000) });
 if (!response.ok) throw new Error('Unable to list issues: HTTP ' + response.status + ' ' + await response.text());
