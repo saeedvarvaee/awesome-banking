@@ -35,11 +35,4 @@ jobs:
           uploadArtifacts: true
           temporaryPublicStorage: false
 
-      - name: Upload Lighthouse reports
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: awesome-banking-lighthouse-mobile-${{ github.run_id }}
-          path: reports/lighthouse/
-          if-no-files-found: warn
-          retention-days: 30
+
