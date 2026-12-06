@@ -465,3 +465,63 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .skip-link{min-height:44px;display:inline-flex;align-items:center}
 .brand{min-height:44px}
 .primary-nav a{display:inline-flex;min-height:44px;align-items:center}
+
+/* Reserve image geometry when a source cannot provide intrinsic dimensions.
+   The auto keyword preserves the natural ratio whenever it is available. */
+img:not([width][height]) { aspect-ratio: auto 16 / 9; }
+
+/* WCAG 2.2 AA contrast and keyboard-accessibility corrections for light panels. */
+.books-page .section-head > .eyebrow,
+.data-page .section-kicker,
+.comparison-section-alt .section-kicker,
+.governance-page .calendar article > span,
+.directory-card .directory-authority,
+.localization-page .localization-hero .eyebrow,
+.localization-page .locale-register article small,
+.research-feature > span,
+.roadmap-page .roadmap-index,
+.catalogue-page .publication-top,
+.catalogue-page .publication-card dt,
+.catalogue-page .software-heading,
+.catalogue-page .software-card dt,
+.category-page > .eyebrow,
+.knowledge-article .eyebrow,
+.record-meta > span { color:#795c25 !important; }
+
+.books-page .book-meta > span { color:#365e8d !important; font-size:.75rem !important; }
+.data-page .data-note > p,
+.data-page .checked-date,
+.data-page .dataset-name,
+.comparison-help,
+.comparison-footnote,
+.governance-page .lead,
+.directory-card-top > span,
+.directory-dates,
+.roadmap-page .roadmap-group-heading p,
+.catalogue-page .access-note,
+.catalogue-page .repo-name { color:#526174 !important; }
+
+.compare-tools-v2 .section-aside > span:first-child,
+#about .section-aside > span:first-child,
+.compare-tools-v2 .section-main > .section-overline { color:#795c25 !important; }
+.compare-tools-v2 .section-aside > span:last-child,
+#about .section-aside > span:last-child { color:#526174 !important; }
+
+.data-hero > a,
+.directory-hero > a,
+.governance-page .hero > a { text-decoration:underline !important; text-underline-offset:.18em; }
+
+.catalog-source > a,
+.google-translate-link { display:inline-flex; align-items:center; min-height:24px; padding-block:.25rem; }
+
+/* Final seven-locale contrast fixes found by the full-route axe report. */
+.project-library-inner .section-kicker { color:#cbd5e1 !important; }
+.books-catalog > .eyebrow,
+#about > .section-main > .section-overline,
+.featured-v2 > .section-aside > span:first-child,
+.scope-v2 > .section-aside > span:first-child,
+.section-heading-row > div > .section-overline,
+.featured-card > .card-index,
+.books-catalog article dl dt { color:#795c25 !important; }
+.featured-v2 > .section-aside > span:last-child { color:#526174 !important; }
+.books-catalog > p:nth-child(3) { color:#526174 !important; }

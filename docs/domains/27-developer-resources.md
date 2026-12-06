@@ -37,7 +37,7 @@ The guide records specification versions separately from provider runtime API ve
 
 ### Payment, Banking and Financial Data API Portals
 - [Stripe](https://docs.stripe.com/api) · [Adyen](https://developer.adyen.com/) · [PayPal](https://developer.paypal.com/) · [Checkout.com](https://www.checkout.com/docs)
-- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://developer.gocardless.com/bank-account-data/)
+- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://docs.gocardless.com/docs/bank-account-data)
 - [Visa Developer](https://developer.visa.com/) · [Mastercard Developers](https://developer.mastercard.com/) · [SWIFT Developer Portal](https://developer.swift.com/)
 - [Wise Platform](https://docs.wise.com/) · [Currencycloud](https://developer.currencycloud.com/) · [OpenFIGI](https://www.openfigi.com/api)
 - [GLEIF API](https://www.gleif.org/en/lei-data/gleif-api) · [SEC EDGAR APIs](https://www.sec.gov/edgar/sec-api-documentation) · [ECB Data Portal](https://data.ecb.europa.eu/) · [FRED API](https://fred.stlouisfed.org/docs/api/fred/)

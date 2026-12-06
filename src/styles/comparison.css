@@ -30,7 +30,7 @@
 .comparison-controls select,.comparison-controls input,.comparison-search-field input,.register-select-field select{width:100%;min-width:0;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#111827;padding:.7rem .8rem;font:inherit;font-size:.9rem}
 .comparison-controls select[multiple],.register-select-field select{min-height:190px}
 .comparison-controls select:focus-visible,.comparison-controls input:focus-visible,.comparison-search-field input:focus-visible,.register-select-field select:focus-visible{outline:3px solid rgba(53,106,230,.25);border-color:#356ae6}
-.comparison-controls small,.comparison-help{color:#64748b;font-size:.72rem;font-weight:450;line-height:1.6}
+.comparison-controls small,.comparison-help{color:#475569;color:#64748b;font-size:.72rem;font-weight:450;line-height:1.6}
 .comparison-controls button,.comparison-search-row button,.comparison-action{min-height:46px;padding:.7rem 1.1rem;border:1px solid #17375e;border-radius:11px;background:#10243d;color:#fff;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer}
 .comparison-controls button:hover,.comparison-search-row button:hover,.comparison-action:hover{background:#1b3e68}
 .comparison-controls button:disabled,.comparison-action:disabled{opacity:.45;cursor:not-allowed}
@@ -48,7 +48,7 @@
 .comparison-bar-track{height:12px;border-radius:99px;background:#e8eef6;overflow:hidden}
 .comparison-bar-fill{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#356ae6,#42b8c8)}
 .comparison-bar-row strong{color:#172b46;text-align:end;font-variant-numeric:tabular-nums}
-.comparison-footnote{margin-top:1rem;color:#64748b;font-size:.76rem;line-height:1.8}
+.comparison-footnote{margin-top:1rem;color:#475569;font-size:.76rem;line-height:1.8}
 .comparison-search-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.8rem}
 .comparison-search-field{max-width:620px}
 .bank-search-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin-top:1rem}

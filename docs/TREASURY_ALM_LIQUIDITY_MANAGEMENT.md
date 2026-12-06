@@ -407,7 +407,7 @@ Use synthetic or public data for learning. Do not upload confidential bank posit
 - [Basel Consolidated Guidelines — Liquidity](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10)
 - [Basel Framework — LCR](https://www.bis.org/basel_framework/standard/LCR.htm)
 - [Basel Framework — NSFR](https://www.bis.org/basel_framework/standard/NSF.htm)
-- [BCBS Monitoring Tools for Intraday Liquidity](https://www.bis.org/publications/bcbs248.htm)
+- [BCBS Monitoring Tools for Intraday Liquidity](https://www.bis.org/committees/bcbs/basel-framework/standard/lcr)
 - [Federal Reserve Interagency Funding and Liquidity Policy](https://www.federalreserve.gov/frrs/guidance/interagency-policy-statement-on-funding-and-liquidity-risk-management.htm)
 - [OCC Comptroller's Handbook — Liquidity](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/liquidity/index-liquidity.html)
 - [EBA IRRBB and CSRBB Guidelines](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/supervisory-review-and-evaluation-process-srep-0)
@@ -446,8 +446,8 @@ Use synthetic or public data for learning. Do not upload confidential bank posit
 
 ### Video and professional learning
 
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
-- [ECB video library](https://www.youtube.com/user/europeancentralbank)
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
+- [ECB video library](https://www.youtube.com/ecbeuro)
 - [Federal Reserve video library](https://www.youtube.com/user/federalreserve)
 - [CFA Institute](https://www.youtube.com/user/CFAInstitute)
 - [Association for Financial Professionals](https://www.afponline.org/)
