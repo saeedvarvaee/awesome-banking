@@ -48,7 +48,8 @@
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-016"></a>
+
+<a id="project-
 <details>
 <summary><strong>#016 · OpenSanctions</strong> — Open data and tooling for identifying sanctioned, politically exposed and otherwise high-risk people and entities.</summary>
 
@@ -63,7 +64,8 @@
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-031"></a>
+
+<a id="project-
 <details>
 <summary><strong>#031 · Moov Watchman</strong> — A watchlist and sanctions-screening service for AML, CTF, KYC and OFAC-related checks.</summary>
 
@@ -78,7 +80,8 @@
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-037"></a>
+
+<a id="project-
 <details>
 <summary><strong>#037 · Ballerine</strong> — An open-source workflow platform for onboarding, identity verification and business-risk operations.</summary>
 
@@ -93,7 +96,8 @@
 **Editorial status:** Archived
 
 </details>
-<a id="project-106"></a>
+
+<a id="project-
 <details>
 <summary><strong>#106 · yente</strong> — An entity-resolution and screening API designed to query OpenSanctions datasets and return ranked candidate matches.</summary>
 
@@ -108,7 +112,8 @@
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-107"></a>
+
+<a id="project-
 <details>
 <summary><strong>#107 · FollowTheMoney</strong> — A data model and tooling for representing people, companies, assets and relationships in structured investigative datasets.</summary>
 
@@ -123,7 +128,8 @@
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-108"></a>
+
+<a id="project-
 <details>
 <summary><strong>#108 · Aleph</strong> — An open-source platform for searching, linking and analysing large collections of documents and structured investigative data.</summary>
 
@@ -138,7 +144,8 @@
 **Editorial status:** Legacy reference; verify before adoption
 
 </details>
-<a id="project-109"></a>
+
+<a id="project-
 <details>
 <summary><strong>#109 · AML Platform (community project)</strong> — A community-built AML application combining sanctions screening, local watchlists, transaction monitoring, case management and analyst workflows.</summary>
 
