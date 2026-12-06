@@ -93,7 +93,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 - [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
-- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
+- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/what-we-do/industries/financial-services/pulse-of-fintech.html)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
 - [Finextra](https://www.finextra.com/) · [FinTech Futures](https://www.fintechfutures.com/) · [The Paypers](https://thepaypers.com/) · [American Banker](https://www.americanbanker.com/)
 - [SEC EDGAR](https://www.sec.gov/edgar/search/) · [Companies House](https://find-and-update.company-information.service.gov.uk/) · [BIS Statistics](https://www.bis.org/statistics/) · [World Bank Data](https://data.worldbank.org/)
@@ -3189,7 +3189,7 @@ A global directory of financial, banking, economic, market, company, research an
 - [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
 - [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
 - [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-and-data-analysis) — EU bank risk, transparency and supervisory datasets.
-- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-and-data-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-and-data-analysis/risk-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
 - [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
 - [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
 - [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
@@ -3406,7 +3406,7 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 
 ### Payment, Banking and Financial Data API Portals
 - [Stripe](https://docs.stripe.com/api) · [Adyen](https://developer.adyen.com/) · [PayPal](https://developer.paypal.com/) · [Checkout.com](https://www.checkout.com/docs)
-- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://developer.gocardless.com/bank-account-data/)
+- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://docs.gocardless.com/docs/bank-account-data)
 - [Visa Developer](https://developer.visa.com/) · [Mastercard Developers](https://developer.mastercard.com/) · [SWIFT Developer Portal](https://developer.swift.com/)
 - [Wise Platform](https://docs.wise.com/) · [Currencycloud](https://developer.currencycloud.com/) · [OpenFIGI](https://www.openfigi.com/api)
 - [GLEIF API](https://www.gleif.org/en/lei-data/gleif-api) · [SEC EDGAR APIs](https://www.sec.gov/edgar/sec-api-documentation) · [ECB Data Portal](https://data.ecb.europa.eu/) · [FRED API](https://fred.stlouisfed.org/docs/api/fred/)
