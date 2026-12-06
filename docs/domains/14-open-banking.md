@@ -175,7 +175,8 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-034"></a>
+
+<a id="project-
 <details>
 <summary><strong>#034 · Open Bank Project API</strong> — An open REST API platform for bank accounts, transactions, payments, counterparties and permissioned financial services.</summary>
 
@@ -190,7 +191,8 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-035"></a>
+
+<a id="project-
 <details>
 <summary><strong>#035 · Adorsys Open Banking Gateway</strong> — An API gateway implementation supporting open-banking connectivity and PSD2-oriented integration patterns.</summary>
 
@@ -205,7 +207,8 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-099"></a>
+
+<a id="project-
 <details>
 <summary><strong>#099 · Open Banking GitHub Topic</strong> — A live GitHub topic directory rather than a single software project.</summary>
 
