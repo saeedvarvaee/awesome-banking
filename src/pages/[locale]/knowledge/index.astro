@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { categories, resources, resourceTypes } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
-import { localizedCategoryTitle, localizedCategoryDescription } from '../../../data/category-locales';
+import { localizedCategoryTitle, localizedCategoryDescription, localizedCategoryTopics } from '../../../data/category-locales';
 
 export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
@@ -30,6 +30,15 @@ const booksCopy = {
   fr: { kicker: '03 / LIVRES ET HISTOIRE FINANCIÈRE', title: 'Bibliothèque bancaire spécialisée', text: 'Une collection consacrée à la banque, à l’histoire financière, aux dirigeants des banques centrales, aux dynasties financières, à l’économie politique, à la finance islamique, aux risques, à la réglementation et à la fintech.', link: 'Explorer les livres et biographies' }
 }[locale] ?? { kicker: '03 / BOOKS & FINANCIAL HISTORY', title: 'The banking bookshelf', text: 'A specialist reading collection across banking and finance.', link: 'Explore books and biographies' };
 const base = import.meta.env.BASE_URL;
+const editorialNotice = {
+ en:{title:'Localization editorial review',text:'Coverage checks confirm that localized entries exist. Native-speaker review of category copy, topic names, resource summaries and display titles is still pending.',link:'View review status'},
+ fa:{title:'بازبینی تحریریه ترجمه‌ها',text:'کنترل‌های پوشش، وجود داده‌های محلی‌سازی‌شده را تأیید می‌کنند. بازبینی ویراستار بومی برای توضیحات حوزه‌ها، نام موضوعات، خلاصه منابع و عنوان‌های نمایشی هنوز انجام نشده است.',link:'مشاهده وضعیت بازبینی'},
+ ar:{title:'المراجعة التحريرية للترجمات',text:'تؤكد اختبارات التغطية وجود المدخلات المترجمة. مراجعة المتحدثين الأصليين لأوصاف المجالات وأسماء الموضوعات وملخصات المصادر والعناوين المعروضة لا تزال معلّقة.',link:'عرض حالة المراجعة'},
+ 'zh-cn':{title:'本地化内容编辑审校',text:'覆盖率检查已确认各语言条目齐全。领域说明、主题名称、资源摘要和显示标题仍待母语审校。',link:'查看审校状态'},
+ es:{title:'Revisión editorial de la localización',text:'Las comprobaciones confirman que existen todas las entradas localizadas. La revisión nativa de descripciones, temas, resúmenes y títulos visibles sigue pendiente.',link:'Ver estado de revisión'},
+ hi:{title:'स्थानीयकृत सामग्री की संपादकीय समीक्षा',text:'कवरेज जाँच सभी स्थानीयकृत प्रविष्टियों की मौजूदगी की पुष्टि करती है। श्रेणी विवरण, विषय नाम, संसाधन सारांश और प्रदर्शित शीर्षकों की मूल-भाषी समीक्षा अभी बाकी है।',link:'समीक्षा स्थिति देखें'},
+ fr:{title:'Révision éditoriale des contenus localisés',text:'Les contrôles confirment la présence des entrées localisées. La révision native des descriptions, sujets, résumés et titres affichés reste à effectuer.',link:'Voir l’état de la révision'}
+}[locale];
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
@@ -46,6 +55,10 @@ const base = import.meta.env.BASE_URL;
         </div>
       </div>
     </section>
+    <section class="localization-editorial-notice" aria-labelledby="localization-review-title">
+      <div><p class="section-kicker">EDITORIAL QUALITY / 07 LOCALES</p><h2 id="localization-review-title">{editorialNotice.title}</h2><p>{editorialNotice.text}</p></div>
+      <a href={base + locale + '/localization-review/'}>{editorialNotice.link} ↗</a>
+    </section>
     <section class="knowledge-content">
       <div class="knowledge-toolbar">
         <div><p class="section-kicker">01 / DISCOVER</p><h2>{copy.all}</h2></div>
@@ -53,11 +66,11 @@ const base = import.meta.env.BASE_URL;
       </div>
       <div class="knowledge-grid" id="category-grid">
         {categories.map((category, index) => (
-          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + category.topics.join(' ')).toLowerCase()}>
+          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
             <span class="knowledge-card-index">{String(index + 1).padStart(2, '0')}</span>
             <h3>{localizedCategoryTitle(category, locale)}</h3>
             <p>{localizedCategoryDescription(category, locale)}</p>
-            <span class="knowledge-card-topics">{category.topics.slice(0, 3).join(' · ')}</span>
+            <span class="knowledge-card-topics">{localizedCategoryTopics(category, locale).slice(0, 3).join(' · ')}</span>
             <span class="knowledge-card-link">{copy.view} <span aria-hidden="true">↗</span></span>
           </a>
         ))}
@@ -109,6 +122,11 @@ const base = import.meta.env.BASE_URL;
     .knowledge-bookshelf-copy>a{display:inline-flex;gap:.6rem;margin-top:1rem;padding:.9rem 1.15rem;background:#d6b36a;color:#101827;text-decoration:none;font-weight:650}
     .knowledge-bookshelf-art{display:flex;align-items:center;justify-content:center;gap:.8rem;min-height:220px;padding:1.2rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
     .knowledge-bookshelf-art img{width:27%;max-height:190px;object-fit:contain;box-shadow:0 12px 26px rgba(0,0,0,.3)}
-    @media(max-width:760px){.knowledge-bookshelf{grid-template-columns:1fr;gap:1.5rem}.knowledge-bookshelf-art{min-height:180px}.knowledge-bookshelf-art img{max-height:150px}}
+    .localization-editorial-notice{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;margin:1.5rem auto 0;padding:1.2rem max(var(--page-gutter),calc((100% - var(--content-width))/2));border-block:1px solid #e7eaf0;background:#f7f8fa}
+    .localization-editorial-notice h2{margin:.25rem 0 .4rem;color:#172438;font-size:1.15rem}
+    .localization-editorial-notice p:not(.section-kicker){max-width:850px;margin:0;color:#596579;font-size:.88rem;line-height:1.75}
+    .localization-editorial-notice>a{flex:0 0 auto;color:#80612e;font-size:.82rem;font-weight:700;text-decoration:none}
+    .localization-editorial-notice>a:hover{text-decoration:underline}
+    @media(max-width:760px){.knowledge-bookshelf{grid-template-columns:1fr;gap:1.5rem}.knowledge-bookshelf-art{min-height:180px}.knowledge-bookshelf-art img{max-height:150px}.localization-editorial-notice{align-items:flex-start;flex-direction:column}}
   </style>
 </BaseLayout>
