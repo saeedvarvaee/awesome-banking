@@ -149,8 +149,8 @@ async function checkPage(url) {
       const current = axeCounts.get(violation.id) ?? { id: violation.id, impact: violation.impact, count: 0, pages: [], nodes: [] };
       current.count += 1;
       if (current.pages.length < 12) current.pages.push(url);
-      for (const node of violation.nodes) {
-        if (current.nodes.length >= 20) break;
+      for (const node of violation.nodes.slice(0, 5)) {
+        if (current.nodes.length >= 100) break;
         current.nodes.push({ url, target: node.target, html: node.html, failureSummary: node.failureSummary });
       }
       axeCounts.set(violation.id, current);
