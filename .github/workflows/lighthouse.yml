@@ -1,4 +1,4 @@
-name: Lighthouse performance audit
+name: Lighthouse pull-request audit
 
 on:
   pull_request:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: lighthouse-${{ github.workflow }}-${{ github.ref }}
+  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -26,15 +26,15 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
-      - name: Build static site
+      - name: Build pull-request version
         run: npm run build
-      - name: Run Lighthouse CI
-        run: npx --yes @lhci/cli@0.15.1 autorun
+      - name: Run Lighthouse against the pull-request build
+        run: npx --yes @lhci/cli@0.15.1 autorun --config=.lighthouserc-pr.json
       - name: Upload Lighthouse reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: lighthouse-reports
-          path: .lighthouseci/
+          name: lighthouse-pr-reports
+          path: reports/lighthouse-pr/
           if-no-files-found: warn
           retention-days: 14
