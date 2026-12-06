@@ -4,24 +4,24 @@ Audit date: 2026-12-06
 
 ## Scope and source of truth
 
-This audit covers the 376 illustrated catalogue rows in:
+This audit covers the 418 illustrated catalogue rows in:
 
 - `src/content/bookshelf.md` — canonical bookshelf source.
 - `docs/domains/28-books.md` — mirrored public domain document.
 
-The two files contain the same 376 illustrated rows in the same order. The book route also presents eight featured titles separately, so its current rendered catalogue consists of 376 grouped catalogue entries plus eight featured cards.
+The two files contain the same 418 illustrated rows in the same order. The book route also presents eight featured titles separately, so its current rendered catalogue consists of 418 grouped catalogue entries plus eight featured cards.
 
 ## Current measured coverage
 
 | Metric | Count |
 |---|---:|
-| Canonical catalogue entries | 376 |
-| Unique normalized book titles | 361 |
-| Unique title-author pairs | 362 |
-| Entries with a cover-image URL | 376 |
-| Unique cover-image URLs | 357 |
-| Entries with an identifiable ISBN-13 | 302 |
-| Unique ISBN-13 identifiers | 283 |
+| Canonical catalogue entries | 418 |
+| Unique normalized book titles | 403 |
+| Unique title-author pairs | 404 |
+| Entries with a cover-image URL | 418 |
+| Unique cover-image URLs | 399 |
+| Entries with an identifiable ISBN-13 | 344 |
+| Unique ISBN-13 identifiers | 325 |
 | ISBN-13 identifiers repeated across entries | 16 |
 | ISBN-13 checksum failures | 0 |
 | Section 04 catalogue entries | 50 |
@@ -32,6 +32,10 @@ The two files contain the same 376 illustrated rows in the same order. The book 
 Repeated titles and ISBNs are not automatically treated as duplicate records. The same work can legitimately appear in multiple subject sections, and edition-specific records can have distinct ISBNs and cover URLs. The quality check therefore preserves cross-listing while detecting malformed ISBNs and disagreements between an ISBN in the bibliographic note and an ISBN-keyed cover URL.
 
 Seventy-four catalogue rows do not currently expose an ISBN-13 in either the bibliographic note or an ISBN-keyed cover URL. They remain valid catalogue entries, but their bibliographic metadata is less complete and should be enriched from publisher or library catalogue evidence before an ISBN is added.
+
+## Focused validation of Section 01
+
+The **Banking fundamentals and bank management** collection contains exactly 50 entries and 50 distinct titles. The 42 additions each carry one checksum-valid ISBN-13 identifier, with no ISBN repeated among the additions. The list combines international textbooks and specialist handbooks with explicitly identified India-focused titles. Those jurisdiction-specific examples should not be read as universal regulatory guidance.
 
 ## Focused validation of Section 04
 
