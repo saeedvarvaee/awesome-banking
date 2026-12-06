@@ -77,7 +77,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 - [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
-- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
+- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services.html)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
 - [Finextra](https://www.finextra.com/) · [FinTech Futures](https://www.fintechfutures.com/) · [The Paypers](https://thepaypers.com/) · [American Banker](https://www.americanbanker.com/)
 - [SEC EDGAR](https://www.sec.gov/edgar/search/) · [Companies House](https://find-and-update.company-information.service.gov.uk/) · [BIS Statistics](https://www.bis.org/statistics/) · [World Bank Data](https://data.worldbank.org/)
