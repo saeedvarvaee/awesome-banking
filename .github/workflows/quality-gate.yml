@@ -78,6 +78,9 @@ jobs:
       - name: Validate domain documents and Markdown links
         run: npm run check:domains
 
+      - name: Verify all 113 confirmed broken external URLs were replaced
+        run: npm run check:resource-remediation
+
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
@@ -123,6 +126,7 @@ jobs:
           node --check scripts/check-accessibility.mjs &&
           node --check scripts/create-release-evidence.mjs &&
           node --check scripts/check-action-pins.mjs &&
+          node --check scripts/check-resource-remediation.mjs &&
           node --check scripts/lib/markdown-processing.mjs &&
           node --check scripts/lib/localization-processing.mjs
 

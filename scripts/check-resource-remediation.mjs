@@ -7,14 +7,14 @@ const staleUrls = Object.keys(manifest.replacements ?? {});
 if (manifest.confirmedBrokenUrlCount !== 113 || staleUrls.length !== 113) {
   throw new Error('Expected exactly 113 audited URL remediations; found ' + staleUrls.length);
 }
-const roots = ['README.md', 'docs', 'src/content'];
+const roots = ['.'];
 const files = [];
 async function walk(target) {
   const entries = await readdir(target, { withFileTypes: true });
   for (const entry of entries) {
     const full = path.join(target, entry.name);
-    if (entry.isDirectory()) await walk(full);
-    else if (entry.isFile() && /\\.md$/i.test(entry.name) && full !== manifestPath) files.push(full);
+    if (entry.isDirectory()) { if (!['.git', 'node_modules', 'dist', 'reports'].includes(entry.name)) await walk(full); }
+    else if (entry.isFile() && /\.md$/i.test(entry.name) && full !== manifestPath) files.push(full);
   }
 }
 for (const root of roots) {
