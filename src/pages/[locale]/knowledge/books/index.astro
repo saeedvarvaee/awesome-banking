@@ -26,7 +26,7 @@ const books = [
 
 type CatalogueBook = { title: string; href: string; cover?: string; author: string; note: string };
 type BookCoverManifest = { schemaVersion: number; covers: Record<string, { path: string; kind: 'publisher-cover' | 'generated-placeholder'; source?: string }> };
-const resolvedBookCovers = bookCoverManifest as BookCoverManifest;
+const resolvedBookCovers = bookCoverManifest as unknown as BookCoverManifest;
 type CatalogueGroup = { title: string; books: CatalogueBook[] };
 function parseCatalogue(source: string): CatalogueGroup[] {
  const groups: CatalogueGroup[] = [];
