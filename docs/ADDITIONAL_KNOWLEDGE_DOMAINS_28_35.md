@@ -421,7 +421,7 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 - [BIS](https://www.youtube.com/@bisbribiz)
 - [IMF](https://www.youtube.com/@imf)
-- [World Bank](https://www.youtube.com/@WorldBankGroupGroup)
+- [World Bank](https://www.youtube.com/@WorldBankGroup)
 - [Federal Reserve](https://www.youtube.com/@federalreserve)
 - [Federal Reserve Bank of St. Louis](https://www.youtube.com/@stlouisfed)
 - [European Central Bank](https://www.youtube.com/@ecbeuro)
