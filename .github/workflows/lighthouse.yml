@@ -28,6 +28,8 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
+      - name: Resolve and locally cache banking fundamentals book covers with Python
+        run: python scripts/resolve-book-covers.py
       - name: Build pull-request version
         run: npm run build -- --config astro.config.lighthouse.mjs
       - name: Run Lighthouse against the pull-request build
