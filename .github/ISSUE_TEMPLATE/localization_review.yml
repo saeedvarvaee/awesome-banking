@@ -1,0 +1,74 @@
+name: Localization review
+description: Record a native-speaker editorial review of a bounded localization batch.
+title: "[Localization review] "
+labels: ["localization", "editorial-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Automated coverage is not editorial approval. Claim only a bounded set of records you can review carefully. Do not mark a full locale approved based on a sample.
+  - type: dropdown
+    id: locale
+    attributes:
+      label: Target locale
+      options:
+        - Persian (fa)
+        - Arabic (ar)
+        - Simplified Chinese (zh-cn)
+        - Spanish (es)
+        - Hindi (hi)
+        - French (fr)
+    validations:
+      required: true
+  - type: input
+    id: reviewer
+    attributes:
+      label: Reviewer identity
+      description: GitHub handle and language-review context.
+      placeholder: "@username — native/fluent reviewer"
+    validations:
+      required: true
+  - type: textarea
+    id: competence
+    attributes:
+      label: Language competence and domain knowledge
+      description: State language proficiency and banking, finance, legal or technical familiarity.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Exact review scope
+      description: List category IDs, resource IDs or topic index ranges. Include the source commit.
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Editorial findings and corrections
+      description: Record semantic accuracy, terminology, regional usage, grammar, script, punctuation and discoverability.
+    validations:
+      required: true
+  - type: textarea
+    id: canonical
+    attributes:
+      label: Canonical-name and identifier checks
+      description: Confirm official titles, publishers, trademarks, DOI, standards identifiers and product/version names against primary sources.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and proposed changes
+      description: Link primary sources, proposed commit or pull request, and terminology decisions.
+    validations:
+      required: true
+  - type: checkboxes
+    id: attestation
+    attributes:
+      label: Reviewer declaration
+      options:
+        - label: I reviewed only the exact records listed above and do not claim that unreviewed records or the entire locale are approved.
+          required: true
+        - label: I checked translations against the English source and relevant primary publisher or standards sources.
+          required: true

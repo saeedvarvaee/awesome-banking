@@ -10,6 +10,15 @@ const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | '
 const pageTranslationUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&u=${encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/' + locale + '/resources/')}`;
 const pageTranslationLabel = ({ en: 'Translate full page', fa: 'ترجمه خودکار کامل صفحه', ar: 'ترجمة الصفحة بالكامل', 'zh-cn': '自动翻译整个页面', es: 'Traducir toda la página', hi: 'पूरे पृष्ठ का अनुवाद करें', fr: 'Traduire toute la page' } as Record<string, string>)[locale] ?? 'Translate full page';
 const rtl = locale === 'fa' || locale === 'ar';
+const localizationNotice = {
+ en:{title:'About translated resource metadata',text:'Localized display titles and summaries improve discovery, but they are not yet certified by native-language editors. The official title and publisher remain canonical.',link:'Review status'},
+ fa:{title:'درباره فراداده ترجمه‌شده منابع',text:'عنوان‌های نمایشی و خلاصه‌های ترجمه‌شده جست‌وجو را آسان‌تر می‌کنند، اما هنوز به تأیید ویراستاران بومی نرسیده‌اند. عنوان رسمی و نام ناشر مرجع باقی می‌مانند.',link:'وضعیت بازبینی'},
+ ar:{title:'حول البيانات الوصفية المترجمة',text:'تساعد العناوين والملخصات المترجمة في اكتشاف المصادر، لكنها لم تحصل بعد على اعتماد محررين ناطقين باللغة الأم. يظل العنوان الرسمي واسم الناشر مرجعاً.',link:'حالة المراجعة'},
+ 'zh-cn':{title:'关于已翻译的资源元数据',text:'本地化显示标题和摘要便于检索，但尚未经过母语编辑确认。官方原题和发布机构名称仍为权威信息。',link:'审校状态'},
+ es:{title:'Sobre los metadatos traducidos',text:'Los títulos y resúmenes localizados facilitan la búsqueda, pero aún no han sido validados por editores nativos. El título oficial y el editor siguen siendo la referencia.',link:'Estado de revisión'},
+ hi:{title:'अनूदित संसाधन मेटाडेटा के बारे में',text:'स्थानीयकृत प्रदर्शन शीर्षक और सारांश खोज में मदद करते हैं, लेकिन अभी मूल-भाषी संपादकों से प्रमाणित नहीं हैं। आधिकारिक शीर्षक और प्रकाशक का नाम प्रामाणिक रहेंगे।',link:'समीक्षा स्थिति'},
+ fr:{title:'À propos des métadonnées traduites',text:'Les titres et résumés localisés facilitent la recherche, mais n’ont pas encore été validés par des réviseurs natifs. Le titre officiel et le nom de l’éditeur restent la référence.',link:'État de la révision'}
+}[locale];
 const typeParam = Astro.url.searchParams.get('type') ?? '';
 const publisherParam = Astro.url.searchParams.get('publisher') ?? '';
 const accessParam = Astro.url.searchParams.get('access') ?? '';
@@ -94,6 +103,10 @@ const copy = {
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
   <main id="main-content" class="library-page">
     <section class="library-hero"><p class="eyebrow">RESOURCE DIRECTORY / VERSION 1</p><h1>{copy.title}</h1><p>{copy.intro}</p><div class="library-total"><strong>{resources.length}</strong><span>{locale === 'es' ? 'recursos seleccionados' : locale === 'hi' ? 'चयनित संसाधन' : locale === 'fr' ? 'ressources sélectionnées' : 'curated records'}</span></div>{locale !== 'en' ? <a class="library-translate" href={pageTranslationUrl} target="_blank" rel="noopener noreferrer">{pageTranslationLabel} ↗</a> : null}</section>
+    <section class="localization-editorial-notice" aria-label={localizationNotice.title}>
+      <div><strong>{localizationNotice.title}</strong><p>{localizationNotice.text}</p></div>
+      <a href={import.meta.env.BASE_URL + locale + '/localization-review/'}>{localizationNotice.link} ↗</a>
+    </section>
     <section class="library-content">
       <div class="library-controls">
         <label><span class="sr-only">{copy.search}</span><input id="resource-search" type="search" placeholder={copy.search} autocomplete="off" /></label>
@@ -169,4 +182,8 @@ const copy = {
 
 <style>.provenance-history{margin-top:.7rem;padding:.7rem .85rem;border:1px solid #e3e7ed;background:#fbfcfd;color:#5a6678;font-size:.74rem;line-height:1.65}.provenance-history summary{cursor:pointer;color:#344258;font-weight:700}.provenance-history ol{margin:.65rem 0 0;padding-inline-start:1.3rem}.provenance-history li{padding:.45rem 0;border-top:1px solid #e6eaf0}.provenance-history li strong,.provenance-history li span,.provenance-history li small{display:block}.provenance-history li span{margin:.2rem 0}.provenance-history li small{color:#8a94a3}.resource-provenance{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem 1rem;margin-top:.85rem;padding:.65rem .8rem;border-inline-start:2px solid #c9a96b;background:#f7f8fa;color:#596579;font-size:.74rem;line-height:1.6}.resource-provenance>span{max-width:100%}.resource-provenance strong{color:#28364a;font-weight:700}.resource-provenance a{color:#8b6a30;text-decoration:none;font-weight:650}.resource-provenance a:hover{text-decoration:underline} .library-translate{display:inline-flex;margin-top:1.2rem;padding:.65rem .9rem;border:1px solid rgba(214,179,106,.55);color:#e8d5a9;text-decoration:none;font-size:.78rem}.library-translate:hover{text-decoration:underline}
 .canonical-topic{display:block;margin:.15rem 0 .45rem;color:#778397;font-size:.78rem;line-height:1.45;font-weight:400;overflow-wrap:anywhere}
+.localization-editorial-notice{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;margin:1.25rem auto;padding:1rem max(var(--page-gutter),calc((100% - var(--content-width))/2));border-block:1px solid #e4e8ee;background:#f7f8fa;color:#243247}
+.localization-editorial-notice strong{font-size:.9rem}.localization-editorial-notice p{max-width:900px;margin:.35rem 0 0;color:#596579;font-size:.8rem;line-height:1.7}
+.localization-editorial-notice>a{flex:0 0 auto;color:#80612e;font-size:.8rem;font-weight:700;text-decoration:none}
+@media(max-width:680px){.localization-editorial-notice{align-items:flex-start;flex-direction:column}}
 </style>
