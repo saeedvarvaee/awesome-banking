@@ -27,12 +27,13 @@ Current main commit reviewed: `4de84c1cfa51529a99d58ac20cbbed09bf6032d8`
 | #190 | Careers directory | Older main | Treat as superseded by the consolidated #206 work unless comparison proves unique records or corrections remain. Preserve any unique content before closure. |
 | #184 | Earlier full-route browser accessibility QA | Older main | Compare against #242. Transfer unique tests or fixes; avoid maintaining duplicate overlapping browser workflows. |
 | #135 | Audit ledger / release evidence | Current main SHA at last observed update | Keep Draft. Update it only with evidence from completed runs and reviewed PR dispositions. Do not mark the audit complete while browser, native-language and bibliographic review remain open. |
+| #246 | Book metadata governance, PR reconciliation and ruleset target | Current main SHA | This governance tranche. Keep Draft until its own quality gate, CodeQL and citation validation pass; then request an independent review when available. |
 
-The observed open-PR snapshot contained eight PRs. This register is a point-in-time record, not a substitute for rechecking GitHub immediately before each action.
+The initial snapshot contained eight pre-existing open PRs. PR #246 was then opened from the exact current main SHA, bringing the observed open total to nine. This register is a point-in-time record, not a substitute for rechecking GitHub immediately before each action.
 
 ## Legacy PRs referenced by the audit
 
-The current #135 audit ledger records #21, #54, #90 and #122 as closed without merge, with their useful content superseded or consolidated elsewhere. Verify the closed state and compare their final diffs before any irreversible branch cleanup. Do not reopen or merge those stale heads by default.
+GitHub API state was checked for all four legacy PRs: #21 closed unmerged on 2026-12-06, #54 closed unmerged on 2026-12-06, #90 closed unmerged on 2026-12-06, and #122 closed unmerged on 2026-12-06. The #135 audit ledger records their useful content as superseded or consolidated elsewhere. Compare their final diffs before any irreversible branch cleanup. Do not reopen or merge those stale heads by default.
 
 ## Recommended execution order
 
