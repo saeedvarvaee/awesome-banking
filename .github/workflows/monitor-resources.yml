@@ -15,6 +15,7 @@ on:
       - 'src/data/monetary-institutions.ts'
       - 'src/content/bookshelf.md'
       - 'docs/domains/28-books.md'
+      - 'src/pages/[locale]/datasets/index.astro'
   push:
     branches:
       - main
@@ -31,6 +32,7 @@ on:
       - 'src/data/monetary-institutions.ts'
       - 'src/content/bookshelf.md'
       - 'docs/domains/28-books.md'
+      - 'src/pages/[locale]/datasets/index.astro'
   schedule:
     - cron: '17 6 * * 1'
   workflow_dispatch:
