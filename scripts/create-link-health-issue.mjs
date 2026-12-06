@@ -8,10 +8,10 @@ const reports = (await Promise.all([
   readReport('resource-link-health.json'),
   readReport('markdown-link-health.json'),
 ])).filter(Boolean);
-const broken = reports.flatMap(report => report.results.filter(item => item.outcome === 'broken').map(item => ({ ...item, reportCheckedAt: report.checkedAt })));
+const broken = reports.flatMap(report => report.results.filter(item => item.outcome === 'broken').map(item => ({ ...item, reportCheckedAt: checkedAt })));
 if (!broken.length) process.exit(0);
-const total = reports.reduce((sum, report) => sum + report.total, 0);
-const checkedAt = reports.map(report => report.checkedAt).sort().at(-1);
+const total = reports.reduce((sum, report) => sum + total, 0);
+const checkedAt = reports.map(report => checkedAt).sort().at(-1);
 
 const repository = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
@@ -25,13 +25,13 @@ const headers = {
   'Content-Type': 'application/json',
 };
 const title = '[Resource monitoring] Broken resource or documentation links detected';
-const lines = broken.map((item) => '- [' + item.title + '](' + item.url + ') — HTTP ' + item.status + ' (' + item.id + ')' + (item.sourceRefs?.length ? '\\n  - Found in: ' + item.sourceRefs.slice(0, 8).join(', ') : ''));
+const lines = broken.map((item) => '- [' + item.title + '](' + item.url + ') — HTTP ' + item.status + ' (' + item.id + ')' + (item.sourceRefs?.length ? '\n  - Found in: ' + item.sourceRefs.slice(0, 8).join(', ') : ''));
 const runUrl = (process.env.GITHUB_SERVER_URL ?? 'https://github.com') + '/' + repository + '/actions/runs/' + process.env.GITHUB_RUN_ID;
 const body = [
   'The scheduled link monitor found URLs returning HTTP 404 or 410 in the canonical resource registry or Markdown documentation, README files, books and data references.',
   '',
-  'Checked at: ' + report.checkedAt,
-  'Broken links: ' + broken.length + ' / ' + report.total,
+  'Checked at: ' + checkedAt,
+  'Broken links: ' + broken.length + ' / ' + total,
   '',
   ...lines,
   '',
