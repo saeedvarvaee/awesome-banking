@@ -20,7 +20,7 @@ const groups=[
 ---
 <BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} dir={locale==='fa'||locale==='ar'?'rtl':'ltr'} title={copy.title+' | Awesome Banking'} description={copy.intro}>
 <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language}/>
-<main class="learning-page"><header><a href={import.meta.env.BASE_URL + locale + '/'}>{copy.home}</a><p class="eyebrow">AWESOME BANKING / CURRICULUM</p><h1>{copy.title}</h1><p>{copy.intro}</p></header>
+<main id="main-content" class="learning-page"><header><a href={import.meta.env.BASE_URL + locale + '/'}>{copy.home}</a><p class="eyebrow">AWESOME BANKING / CURRICULUM</p><h1>{copy.title}</h1><p>{copy.intro}</p></header>
 {groups.map((group)=><section><h2>{group.title}</h2><div class="learning-grid">{group.items.map((item)=><article><h3>{item[0]}</h3><p>{item[1]}</p></article>)}</div></section>)}
 <aside><p>{copy.note}</p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/LEARNING_PATHS.md" target="_blank" rel="noopener noreferrer">{copy.open} ↗</a></aside></main>
 </BaseLayout>
