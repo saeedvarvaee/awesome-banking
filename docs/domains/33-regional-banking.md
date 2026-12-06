@@ -92,7 +92,7 @@ These bodies establish standards and comparative frameworks. Their standards do 
 - Markets and conduct: [SEC](https://www.sec.gov/), [CFPB](https://www.consumerfinance.gov/), [CFTC](https://www.cftc.gov/).
 - FIU: [FinCEN](https://www.fincen.gov/). Deposit insurer: [FDIC Deposit Insurance](https://www.fdic.gov/resources/deposit-insurance/).
 - Principal laws: Federal Reserve Act; National Bank Act; Federal Deposit Insurance Act; Bank Holding Company Act; Bank Secrecy Act; Dodd-Frank Act; Gramm-Leach-Bliley Act; Electronic Fund Transfer Act; Truth in Lending Act; Community Reinvestment Act; Federal Credit Union Act.
-- Official law: [US Code Title 12 — Banks and Banking](https://uscode.house.gov/browse/prelim@title12&edition=prelim), [eCFR Title 12](https://www.ecfr.gov/current/title-12), [Congress.gov](https://www.congress.gov/).
+- Official law: [US Code Title 12 — Banks and Banking](https://www.govinfo.gov/app/collection/uscode/2024/title12), [eCFR Title 12](https://www.ecfr.gov/current/title-12), [Congress.gov](https://www.congress.gov/).
 
 ### Canada
 
