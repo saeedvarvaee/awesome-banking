@@ -75,6 +75,36 @@ for (const record of records) {
   }
 }
 const count = (key) => records.filter((record) => Array.isArray(record[key]) ? record[key].length > 0 : Boolean(record[key])).length;
+
+let coverAudit = null;
+try {
+  coverAudit = JSON.parse(await readFile(path.join(root, 'reports/book-cover-audit.json'), 'utf8'));
+} catch {
+  failures.push('The build-time book cover audit report is missing or invalid.');
+}
+const coverRecords = Array.isArray(coverAudit?.records) ? coverAudit.records : [];
+const externalCoverRecords = coverRecords.filter((record) => record.kind === 'publisher-cover');
+const generatedArtworkRecords = coverRecords.filter((record) => record.kind === 'generated-placeholder');
+const coverSourceUrlCount = externalCoverRecords.filter((record) => Boolean(record.source_url)).length;
+const coverLocalAssetCount = coverRecords.filter((record) => Boolean(record.local_path)).length;
+const verifiedRightsCount = externalCoverRecords.filter((record) => record.rights_status === 'verified' || record.rightsStatus === 'verified').length;
+if (coverRecords.length !== 50) failures.push('The Section 01 cover audit must contain exactly 50 records.');
+if (coverLocalAssetCount !== coverRecords.length) failures.push('Every cover-audit record must resolve to a local asset.');
+if (externalCoverRecords.some((record) => !record.source)) failures.push('Every third-party cover record must retain a source label.');
+if (generatedArtworkRecords.some((record) => record.source !== 'Awesome Banking original artwork')) failures.push('Generated placeholders must be identified as original project artwork.');
+if (externalCoverRecords.length !== coverSourceUrlCount) warnings.push((externalCoverRecords.length - coverSourceUrlCount) + ' third-party cover records have no direct source URL.');
+if (externalCoverRecords.length > verifiedRightsCount) warnings.push((externalCoverRecords.length - verifiedRightsCount) + ' third-party cover images have no verified republication-rights record. A source URL is not a licence.');
+const coverAuditSummary = {
+  expectedBooks: coverAudit?.expectedBooks ?? 50,
+  processedBooks: coverRecords.length,
+  publisherCoverRecords: externalCoverRecords.length,
+  publisherCoverSourceUrls: coverSourceUrlCount,
+  generatedOriginalArtwork: generatedArtworkRecords.length,
+  localAssets: coverLocalAssetCount,
+  thirdPartyRightsVerified: verifiedRightsCount,
+  thirdPartyRightsUnverified: externalCoverRecords.length - verifiedRightsCount,
+  rightsNote: 'Third-party source attribution does not establish permission to redistribute cover artwork.'
+};
 const report = {
   schemaVersion: 1,
   auditedAt: today.toISOString(),
@@ -83,6 +113,7 @@ const report = {
     mirroredRows: mirrorRows.length,
     exactMirrorParity: failures.every((failure) => !failure.includes('do not match')),
   },
+  coverAudit: coverAuditSummary,
   coverage: {
     isbn: count('isbns'),
     publisher: count('publisher'),
@@ -125,6 +156,8 @@ const summary = [
   '- Access basis: ' + report.coverage.accessBasis + '/' + records.length,
   '- Explicit provenance source: ' + report.coverage.explicitProvenanceSource + '/' + records.length,
   '- Verification date: ' + report.coverage.verificationDate + '/' + records.length,
+  '- Section 01 cover audit: ' + report.coverAudit.processedBooks + '/50 local assets; ' + report.coverAudit.publisherCoverRecords + ' third-party covers; ' + report.coverAudit.generatedOriginalArtwork + ' original placeholders.',
+  '- Third-party cover rights verified: ' + report.coverAudit.thirdPartyRightsVerified + '/' + report.coverAudit.publisherCoverRecords,
   '',
   'Missing fields are reported, not silently inferred. This audit does not make legal determinations or verify remote URLs.',
   '',
