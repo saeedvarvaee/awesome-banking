@@ -531,7 +531,7 @@ country:
 - [FATF country pages](https://www.fatf-gafi.org/en/countries.html)
 - [IADI members](https://www.iadi.org/en/about-iadi/members/)
 - [FSB members](https://www.fsb.org/about/organisation-and-governance/)
-- [EBA national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities)
+- [EBA national competent authorities](https://www.eba.europa.eu/activities/supervisory-convergence/supervisory-disclosure/competent-authorities)
 - [ECB national banking supervisors](https://www.bankingsupervision.europa.eu/about/organisation/national-supervisors/html/index.en.html)
 - [European Commission — financial services legislation](https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/overview-financial-services-legislation_en)
 
@@ -553,7 +553,7 @@ The country framework above identifies the competent public bodies. For institut
 
 - [EBA credit institution register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers-and-other-list-institutions/credit-institutions-register) — EU/EEA credit institutions, EEA branches and non-EEA branches. The EBA states that national competent authorities supply the data and that national registers remain the legally authoritative source.
 - [EBA payment and electronic-money register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register) — payment and e-money institutions, with data supplied by national competent authorities.
-- [EBA national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities) — supervisory authority directory.
+- [EBA national competent authorities](https://www.eba.europa.eu/activities/supervisory-convergence/supervisory-disclosure/competent-authorities) — supervisory authority directory.
 - [ECB national banking supervisors](https://www.bankingsupervision.europa.eu/about/organisation/national-supervisors/html/index.en.html) — national authorities participating in the Single Supervisory Mechanism.
 - [ESMA registers and databases](https://www.esma.europa.eu/publications-and-data/databases-and-registers) — securities-market registers; not a substitute for bank authorisation registers.
 
@@ -595,7 +595,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 #### Europe and the European Economic Area
 
 - [Czech National Bank — JERRS regulated and registered entities](https://jerrs.cnb.cz/apljerrsdad/JERRS.WEB07.INTRO_PAGE?p_lang=en) — searchable records of regulated, supervised and registered financial-market participants in Czechia. Filter by the relevant activity and authorisation.
-- [EBA — national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities) — directory of competent supervisory authorities. It is an authority directory, not an institution-level licence list.
+- [EBA — national competent authorities](https://www.eba.europa.eu/activities/supervisory-convergence/supervisory-disclosure/competent-authorities) — directory of competent supervisory authorities. It is an authority directory, not an institution-level licence list.
 - [ECB — list of supervised banks](https://www.bankingsupervision.europa.eu/framework/supervised-banks/html/index.en.html) — significant institutions directly supervised by the ECB and less significant institutions under indirect supervision. Observe the publication cut-off date.
 
 #### North America
