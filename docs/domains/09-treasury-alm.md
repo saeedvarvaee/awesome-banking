@@ -225,6 +225,7 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
+<a id="project-065"></a>
 <details>
 <summary><strong>#065 · PyPortfolioOpt</strong> — A Python library for portfolio optimisation, including mean-variance and Black-Litterman approaches.</summary>
 
@@ -239,6 +240,7 @@ Use current legal texts and supervisory standards first, then central-bank and m
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
+<a id="project-066"></a>
 <details>
 <summary><strong>#066 · Riskfolio-Lib</strong> — A portfolio-optimisation library with risk measures such as CVaR and risk-parity methods.</summary>
 
@@ -253,6 +255,7 @@ Use current legal texts and supervisory standards first, then central-bank and m
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
+<a id="project-067"></a>
 <details>
 <summary><strong>#067 · skfolio</strong> — A scikit-learn-compatible library for portfolio optimisation and quantitative investment workflows.</summary>
 
@@ -267,6 +270,7 @@ Use current legal texts and supervisory standards first, then central-bank and m
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
+<a id="project-068"></a>
 <details>
 <summary><strong>#068 · QuantStats</strong> — A toolkit for analysing portfolio and strategy performance using return and risk statistics.</summary>
 
@@ -281,6 +285,7 @@ Use current legal texts and supervisory standards first, then central-bank and m
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
+<a id="project-069"></a>
 <details>
 <summary><strong>#069 · QuantLib</strong> — A quantitative-finance library for pricing, yield curves, fixed income, derivatives and risk calculations.</summary>
 
@@ -295,6 +300,7 @@ Use current legal texts and supervisory standards first, then central-bank and m
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
+<a id="project-072"></a>
 <details>
 <summary><strong>#072 · vectorbt</strong> — A vectorised quantitative-analysis and backtesting framework for testing many strategy configurations.</summary>
 
