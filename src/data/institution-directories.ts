@@ -73,7 +73,7 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Banking supervisors', 'National competent authorities'],
     coverage: 'Competent authorities responsible for banking and financial supervision across the EBA framework.',
     limitations: 'Authority directory only. It does not list every institution authorised by each authority.',
-    lastChecked: '2026-12-05',
+    lastChecked: '2026-12-06',
     updateCadence: 'not-stated',
     apiAccess: 'web-register'
   },
@@ -226,7 +226,7 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Licensed banks', 'Restricted licence banks', 'Deposit-taking companies', 'Local representative offices'],
     coverage: 'HKMA register of authorised institutions and local representative offices under the Hong Kong banking framework.',
     limitations: 'Representative offices are not equivalent to deposit-taking authorised institutions. Check the exact class of authorisation.',
-    lastChecked: '2026-12-05',
+    lastChecked: '2026-12-06',
     updateCadence: 'not-stated',
     apiAccess: 'web-register'
   },
@@ -286,7 +286,7 @@ export const institutionDirectories: InstitutionDirectoryEntry[] = [
     institutionTypes: ['Licensed commercial banks', 'Mortgage finance institutions', 'Authorised non-operating bank holding companies'],
     coverage: 'Official CBK directory with institution names, contacts, licence dates and other identifying details.',
     limitations: 'A dated PDF rather than a continuously searchable live register. Check for a newer CBK directory before relying on an entry.',
-    lastChecked: '2026-12-05',
+    lastChecked: '2026-12-06',
     sourceDate: '2026-07',
     updateCadence: 'not-stated',
     apiAccess: 'web-register'
