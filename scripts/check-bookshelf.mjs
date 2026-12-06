@@ -56,14 +56,12 @@ for (let index = 0; index < Math.min(canonicalRows.length, mirrorRows.length); i
   if (canonicalRows[index] !== mirrorRows[index]) failures.push('Canonical bookshelf and Domain 28 diverge at illustrated row ' + (index + 1) + '.');
 }
 
-const sourceLines = canonical.split('\\n');
-let activeSection = '';
-const section04Rows = [];
-for (const line of sourceLines) {
-  const heading = line.match(/^## (\\d{2}\\. .+)$/);
-  if (heading) activeSection = heading[1];
-  else if (activeSection.startsWith('04.') && line.startsWith('| <img src=')) section04Rows.push(line);
-}
+const section04Start = canonical.indexOf('## 04.');
+const section05Start = canonical.indexOf('## 05.', section04Start + 1);
+const section04Source = section04Start >= 0
+  ? canonical.slice(section04Start, section05Start >= 0 ? section05Start : undefined)
+  : '';
+const section04Rows = catalogueRows(section04Source);
 const section04Records = section04Rows.map(parseRow);
 if (section04Records.length !== 50) failures.push('Section 04 must contain exactly 50 catalogue entries; found ' + section04Records.length + '.');
 if (new Set(section04Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\\s+/g, ' '))).size !== 50) failures.push('Section 04 must contain 50 unique normalized book titles.');
