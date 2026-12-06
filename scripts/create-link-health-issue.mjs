@@ -8,10 +8,10 @@ const reports = (await Promise.all([
   readReport('resource-link-health.json'),
   readReport('markdown-link-health.json'),
 ])).filter(Boolean);
-const broken = reports.flatMap(report => report.results.filter(item => item.outcome === 'broken').map(item => ({ ...item, reportCheckedAt: checkedAt })));
+const broken = reports.flatMap(report => report.results.filter(item => item.outcome === 'broken').map(item => ({ ...item, reportCheckedAt: report.checkedAt })));
 if (!broken.length) process.exit(0);
-const total = reports.reduce((sum, report) => sum + total, 0);
-const checkedAt = reports.map(report => checkedAt).sort().at(-1);
+const total = reports.reduce((sum, report) => sum + report.total, 0);
+const checkedAt = reports.map(report => report.checkedAt).sort().at(-1);
 
 const repository = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
