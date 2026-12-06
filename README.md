@@ -47,7 +47,7 @@ The repository is organized into 35 independent knowledge guides. The full text 
 11. [Payments and Financial Infrastructure](docs/domains/11-payments-infrastructure.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/payments-infrastructure/)
 12. [Digital Banking and Neobanks](docs/domains/12-digital-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/digital-banking/)
 13. [FinTech Ecosystem](docs/domains/13-fintech.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/)
-14. [Open Banking and Open Finance](docs/domains/14-open-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-banking/)
+14. [Open Banking and Open Finance](docs/domains/14-open-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-banking/) · [Field guide](docs/OPEN_BANKING_OPEN_FINANCE.md)
 15. [Core Banking Systems](docs/domains/15-core-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/)
 16. [Artificial Intelligence in Banking](docs/domains/16-ai-banking.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/)
 17. [Banking Data and Analytics](docs/domains/17-banking-data-analytics.md) · [Knowledge page](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
