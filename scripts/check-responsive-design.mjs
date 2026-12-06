@@ -1,11 +1,12 @@
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
-const [globalCss, responsiveCss, header, navigation] = await Promise.all([
+const [globalCss, responsiveCss, header, navigation, layout] = await Promise.all([
   readFile(new URL('../src/styles/global.css', import.meta.url), 'utf8'),
   readFile(new URL('../src/styles/responsive.css', import.meta.url), 'utf8'),
   readFile(new URL('../src/components/SiteHeader.astro', import.meta.url), 'utf8'),
   readFile(new URL('../src/components/DomainNavigation.astro', import.meta.url), 'utf8'),
+  readFile(new URL('../src/layouts/BaseLayout.astro', import.meta.url), 'utf8'),
 ]);
 
 const requiredResponsiveRules = [
