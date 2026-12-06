@@ -1460,7 +1460,7 @@ export const categoryGuides: Record<string, CategoryGuide> = {
       { title: 'OpenID Financial-grade API', publisher: 'OpenID Foundation', format: 'Security standard', url: 'https://openid.net/wg/fapi/', description: 'Financial-grade authorization and API security profiles built on OAuth and OpenID Connect.', access: 'Open' },
       { title: 'Brazil Open Finance', publisher: 'Banco Central do Brasil', format: 'Regulatory ecosystem', url: 'https://www.bcb.gov.br/en/financialstability/openfinance', description: 'Regulator-led open-finance framework, participant rules and ecosystem information.', access: 'Open' },
       { title: 'Account Aggregator ecosystem', publisher: 'Sahamati', format: 'Ecosystem and implementation resources', url: 'https://sahamati.org.in/', description: 'India’s consent-based financial information sharing ecosystem and implementation resources.', access: 'Open' },
-      { title: 'Consumer Data Right', publisher: 'Australian Government', format: 'Data-rights framework', url: 'https://www.cdr.gov.au/', description: 'Australia's cross-sector consumer data portability framework, beginning with banking.', access: 'Open' }
+      { title: 'Consumer Data Right', publisher: 'Australian Government', format: 'Data-rights framework', url: 'https://www.cdr.gov.au/', description: 'Australia’s cross-sector consumer data portability framework, beginning with banking.', access: 'Open' }
     ],
     practicalExercises: [
       { title: 'Build a synthetic account aggregator', task: 'Create three mock bank providers and normalize accounts, balances and transactions. Preserve original source fields and record data lineage.', source: 'OpenAPI Specification', url: 'https://www.openapis.org/' },
