@@ -52,7 +52,7 @@ A regulatory analysis should begin with the legal entity and the activity, not w
 **Other international standard setters**
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, crisis management and resolution.
 - [FATF Recommendations](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html) — AML/CFT and counter-proliferation-financing standards.
-- [International Association of Deposit Insurers](https://www.iadi.org/en/core-principles-and-guidance/) — deposit-insurance principles.
+- [International Association of Deposit Insurers](https://www.iadi.org/what-we-do/policy/core-principles/) — deposit-insurance principles.
 - [International Monetary Fund](https://www.imf.org/) — Financial Sector Assessment Program, Financial Soundness Indicators and financial stability analysis.
 - [World Bank](https://www.worldbank.org/) — financial-sector development, crisis management and bank-resolution policy.
 - [IOSCO](https://www.iosco.org/) and [IAIS](https://www.iais.org/) — securities and insurance supervisory standards.

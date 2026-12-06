@@ -238,7 +238,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [Basel Consolidated Guidelines](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines)
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
-- [European Banking Authority — Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data)
+- [European Banking Authority — Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis)
 - [Federal Reserve — Supervision and Regulation](https://www.federalreserve.gov/supervisionreg.htm)
 - [OCC — Comptroller’s Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html)
 - [Financial Stability Board](https://www.fsb.org/)
@@ -265,8 +265,8 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [CFA Institute](https://www.cfainstitute.org/) for portfolio, investment and financial-risk learning.
 
 **Video and recorded material**
-- [GARP YouTube](https://www.youtube.com/@GARPvideovideo) — risk-management discussions and FRM-related learning.
-- [BIS YouTube](https://www.youtube.com/@bis_org) — Basel, financial stability and supervisory research.
+- [GARP YouTube](https://www.youtube.com/@GARPvideo) — risk-management discussions and FRM-related learning.
+- [BIS YouTube](https://www.bis.org/media/videos) — Basel, financial stability and supervisory research.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — financial stability and supervision.
 - [NIST Cybersecurity Framework resources](https://www.nist.gov/cyberframework) — cyber framework explainers and implementation material.
 - [NGFS publications and events](https://www.ngfs.net/) — climate risk, scenarios and supervisory work.
