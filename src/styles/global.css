@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "./tokens.css";
 @import "./comparison.css";
-@import "./responsive.css";
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: var(--color-warm); }
