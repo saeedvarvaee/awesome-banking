@@ -64,8 +64,8 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [FFIEC Call Reports](https://cdr.ffiec.gov/) — US bank regulatory reports and institution-level data.
 - [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
 - [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
-- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data) — EU bank risk, transparency and supervisory datasets.
-- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-analysis-and-data/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-and-data-analysis) — EU bank risk, transparency and supervisory datasets.
+- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-and-data-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
 - [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
 - [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
 - [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
@@ -82,10 +82,10 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) — structured XBRL-derived primary financial statement data, updated quarterly; reconcile with filings.
 - [US Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — public debt, Treasury securities, receipts, spending and cash.
 - [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — futures and options positioning.
-- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives/index-quarterly-report-on-bank-trading-and-derivatives.html) — US bank derivatives and trading activity.
+- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/) — US bank derivatives and trading activity.
 - [OpenFIGI](https://www.openfigi.com/) — instrument identifier mapping.
 - [GLEIF LEI API](https://www.gleif.org/en/lei-data/gleif-api) — global legal-entity identifiers and reference data.
-- [ESMA Data](https://www.esma.europa.eu/data) — EU securities, funds, derivatives and supervisory datasets.
+- [ESMA Data](https://www.esma.europa.eu/) — EU securities, funds, derivatives and supervisory datasets.
 - [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
 ### 26.4 Company financials, filings, ownership and private markets
