@@ -29,9 +29,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
       - name: Build pull-request version
-        env:
-          ASTRO_BASE_PATH: /
-        run: npm run build
+        run: npm run build -- --config astro.config.lighthouse.mjs
       - name: Run Lighthouse against the pull-request build
         run: npx --yes @lhci/cli@0.15.1 autorun --config=.lighthouserc-pr.json
       - name: Upload Lighthouse reports
