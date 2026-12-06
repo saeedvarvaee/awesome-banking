@@ -88,8 +88,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-
-<a id="project-017"></a>
 <details>
 <summary><strong>#017 · Microsoft Presidio</strong> — A framework for detecting and anonymising personal and sensitive information in text and data.</summary>
 
@@ -104,8 +102,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-089"></a>
 <details>
 <summary><strong>#089 · Keycloak</strong> — An open identity and access-management platform supporting authentication and authorisation workflows.</summary>
 
@@ -120,8 +116,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-110"></a>
 <details>
 <summary><strong>#110 · Wazuh</strong> — Open-source security monitoring platform for endpoint telemetry, log analysis, configuration assessment and security operations.</summary>
 
@@ -136,8 +130,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-111"></a>
 <details>
 <summary><strong>#111 · Security Onion</strong> — Integrated platform for network security monitoring, threat hunting and log analysis.</summary>
 
@@ -152,8 +144,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-112"></a>
 <details>
 <summary><strong>#112 · Zeek</strong> — Network security monitoring framework that produces rich protocol-aware telemetry.</summary>
 
@@ -168,8 +158,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-113"></a>
 <details>
 <summary><strong>#113 · Suricata</strong> — Open-source network IDS, IPS and network security monitoring engine.</summary>
 
@@ -184,8 +172,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-114"></a>
 <details>
 <summary><strong>#114 · Velociraptor</strong> — Endpoint visibility, digital forensics and incident-response collection platform.</summary>
 
@@ -200,8 +186,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-115"></a>
 <details>
 <summary><strong>#115 · MISP</strong> — Threat-intelligence sharing platform for structured indicators and collaborative analysis.</summary>
 
@@ -216,8 +200,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-116"></a>
 <details>
 <summary><strong>#116 · OpenCTI</strong> — Cyber threat-intelligence knowledge platform for connecting actors, campaigns, observables and reports.</summary>
 
@@ -232,8 +214,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-117"></a>
 <details>
 <summary><strong>#117 · Shuffle</strong> — Security workflow automation and SOAR platform.</summary>
 
@@ -248,8 +228,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-118"></a>
 <details>
 <summary><strong>#118 · MITRE CALDERA</strong> — Adversary-emulation platform for controlled security validation.</summary>
 
@@ -264,8 +242,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-119"></a>
 <details>
 <summary><strong>#119 · Atomic Red Team</strong> — Library of small, ATT&amp;CK-mapped tests for security-control validation.</summary>
 
@@ -280,8 +256,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-120"></a>
 <details>
 <summary><strong>#120 · OWASP ZAP</strong> — Open-source web application security testing proxy and scanner.</summary>
 
@@ -296,8 +270,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-121"></a>
 <details>
 <summary><strong>#121 · Trivy</strong> — Scanner for vulnerabilities, misconfigurations, secrets and software components.</summary>
 
@@ -312,8 +284,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-122"></a>
 <details>
 <summary><strong>#122 · Gitleaks</strong> — Secret-scanning tool for detecting exposed credentials in repositories and files.</summary>
 
@@ -328,8 +298,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-123"></a>
 <details>
 <summary><strong>#123 · Falco</strong> — Runtime threat-detection engine for hosts, containers and Kubernetes.</summary>
 
@@ -344,8 +312,6 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-124"></a>
 <details>
 <summary><strong>#124 · OpenSSF Scorecard</strong> — Automated security-health checks for open-source software repositories.</summary>
 
