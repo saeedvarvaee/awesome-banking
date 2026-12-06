@@ -16,28 +16,36 @@ confirmed 404/410, transient, inconclusive, or review.
 
 ## Required branch rules for `main`
 
-The GitHub integration available to this workflow can read repository content
-and workflow runs, but it does not have administration permission to read or
-change branch protection. The owner must configure the following in
-**Settings → Rules → Rulesets** (or **Settings → Branches**):
+### Observed repository state
 
-- Target branch: `main`.
-- Require a pull request before merging.
-- Require the `Quality gate / Quality gate` check from
-  `Repository quality gate`.
-- Require the citation validation workflow check.
-- Require branch to be up to date before merging, if the team accepts the
-  additional CI cost.
-- Block force pushes and branch deletion.
-- Do not allow bypass for routine contributors. Keep any administrator bypass
-  explicit and limited to emergency recovery.
-- Require conversation resolution.
-- Require linear history if the repository's merge policy is squash/rebase.
+The repository currently has an active ruleset named
+`main-branch-protection` targeting `refs/heads/main`. Its observed rules
+already require pull requests, block branch deletion and non-fast-forward
+updates, and require linear history. Its bypass actor list is empty.
 
-After saving the rule, verify it by inspecting the ruleset evaluation and by
-attempting a test PR with a deliberately failing check. A visible
-`protected: true` branch flag alone is not proof that required status checks
-are enforced.
+The ruleset is **not yet a complete quality gate**: its
+`required_status_checks` list is empty, the required approval count is zero,
+and required review-thread resolution is disabled. Therefore, a PR can satisfy
+the branch rules without passing the repository's automated quality checks.
+
+The connected GitHub integration can read this ruleset but does not expose a
+ruleset mutation action. The owner must edit
+**Settings → Rules → Rulesets → main-branch-protection** and:
+
+- Add `quality-gate / Quality gate` from the `Repository quality gate`
+  workflow as a required status check.
+- Add `Validate CITATION.cff` as a required status check.
+- Enable required review-thread resolution.
+- Keep the pull-request requirement, deletion protection, non-fast-forward
+  protection, linear-history requirement and empty bypass list.
+- Set one required approval only if an independent maintainer is available;
+  GitHub does not allow authors to approve their own PRs.
+- Enable strict up-to-date checks if the additional CI cost is acceptable.
+
+After saving the rule, inspect the ruleset evaluation and test it with a PR
+whose quality-gate check is deliberately failing. Confirm that GitHub blocks
+the merge. A ruleset marked `active` is not sufficient while its required
+status-check list remains empty.
 
 ## Deployment contract
 
