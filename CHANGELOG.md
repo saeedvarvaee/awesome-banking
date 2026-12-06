@@ -9,7 +9,7 @@ The project maintains a transparent record of its development, editorial decisio
 
 Dates use the ISO 8601 format: `YYYY-MM-DD`.
 
-## [Unreleased]
+## Unreleased
 
 Changes made after the latest release are recorded here until they are assigned to a version.
 
@@ -31,14 +31,16 @@ Changes made after the latest release are recorded here until they are assigned 
 - None.
 
 ### Fixed
-- None recorded for this entry.
+- Corrected three ISBN-13 metadata values against publisher and library catalogue records, and aligned the Lords of Finance cover identifier with its publisher-confirmed edition.
+- Corrected GitHub Pages base-path construction for local book-cover fallback assets and added generated-output validation for data-fallback-src.
+- Replaced stale bookshelf audit counts with measurements from the current 376-entry canonical catalogue.
 
 ### Security
 - No security change is claimed for this entry.
 
 ---
 
-## [0.1.0] - 2026-12-03
+## 0.1.0 — initial repository baseline (2026-12-03; no GitHub Release or tag published)
 
 ### Added
 - Created the Awesome Banking repository as an independent, open-source banking knowledge initiative.
@@ -124,7 +126,3 @@ Each release should provide a concise and accurate account of the changes introd
 
 Previous release records should not be rewritten merely to reflect later preferences. Corrections to historical entries should be made only when necessary to maintain factual accuracy.
 
----
-
-[Unreleased]: https://github.com/saeedvarvaee/awesome-banking/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/saeedvarvaee/awesome-banking/releases/tag/v0.1.0
