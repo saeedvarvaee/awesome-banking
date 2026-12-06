@@ -1,0 +1,45 @@
+name: Lighthouse mobile performance baseline
+
+on:
+  workflow_run:
+    workflows: ["Verify and deploy GitHub Pages"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '17 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-mobile-performance-${{ github.event.workflow_run.head_sha || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  lighthouse:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    name: Measure published mobile pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the exact deployed revision
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Run Lighthouse against all seven locales and representative content pages
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          configPath: .lighthouserc.json
+          uploadArtifacts: true
+          temporaryPublicStorage: false
+
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: awesome-banking-lighthouse-mobile-${{ github.run_id }}
+          path: reports/lighthouse/
+          if-no-files-found: warn
+          retention-days: 30
