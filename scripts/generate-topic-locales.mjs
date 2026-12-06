@@ -1,6 +1,8 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import ts from 'typescript';
 
+// Canonical resource titles and reviewed topic strings are reused from the generated registry when complete.
+
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
 const source = await readFile(sourcePath, 'utf8');
 const outputPath = new URL('../src/data/topic-locales.generated.json', import.meta.url);
