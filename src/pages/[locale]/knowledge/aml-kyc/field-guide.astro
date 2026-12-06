@@ -13,6 +13,7 @@ const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
 
 const copy: Record<Locale, {
+  eyebrow: string;
   title: string;
   description: string;
   home: string;
@@ -27,6 +28,7 @@ const copy: Record<Locale, {
   disclaimer: string;
 }> = {
   en: {
+    eyebrow: '19 / Financial Crime Controls',
     title: 'AML, KYC and Financial Crime: Professional Field Guide',
     description: 'A structured banking reference for customer due diligence, sanctions, transaction monitoring, financial investigations, virtual assets and compliance technology.',
     home: 'Home', about: 'About', language: 'Language',
@@ -50,6 +52,7 @@ const copy: Record<Locale, {
     disclaimer: 'Educational reference only. It is not legal advice or a substitute for supervisory instructions, institution-specific risk assessment or current official sanctions lists.',
   },
   fa: {
+    eyebrow: '۱۹ / کنترل جرایم مالی',
     title: 'راهنمای تخصصی مبارزه با پول‌شویی، احراز هویت و جرایم مالی',
     description: 'مرجع کاربردی بانکداری برای شناخت مشتری، شناسایی مالک ذی‌نفع، تحریم‌ها، پایش تراکنش‌ها، تحقیقات مالی، دارایی‌های مجازی و فناوری‌های تطبیق.',
     home: 'خانه', about: 'درباره پروژه', language: 'زبان',
@@ -73,6 +76,7 @@ const copy: Record<Locale, {
     disclaimer: 'این صفحه مرجع آموزشی است و جایگزین مشاوره حقوقی، دستورالعمل نهاد ناظر، ارزیابی ریسک مختص مؤسسه یا بررسی فهرست‌های رسمی و به‌روز تحریم‌ها نیست.',
   },
   ar: {
+    eyebrow: '١٩ / ضوابط الجرائم المالية',
     title: 'مكافحة غسل الأموال واعرف عميلك والجرائم المالية: دليل مهني',
     description: 'مرجع مصرفي للخدمات المصرفية بشأن العناية الواجبة بالعملاء والعقوبات ومراقبة المعاملات والتحقيقات المالية والأصول الافتراضية وتقنيات الامتثال.',
     home: 'الرئيسية', about: 'حول المشروع', language: 'اللغة',
@@ -96,6 +100,7 @@ const copy: Record<Locale, {
     disclaimer: 'هذا مرجع تعليمي فقط، ولا يُعد مشورة قانونية أو بديلاً عن تعليمات الجهات الرقابية أو تقييم المخاطر الخاص بالمؤسسة أو قوائم العقوبات الرسمية المحدثة.',
   },
   'zh-cn': {
+    eyebrow: '19 / 金融犯罪控制',
     title: '反洗钱、了解你的客户与金融犯罪专业指南',
     description: '面向银行业务的结构化参考资料，涵盖客户尽职调查、制裁、交易监控、金融调查、虚拟资产与合规技术。',
     home: '首页', about: '关于项目', language: '语言',
@@ -119,6 +124,7 @@ const copy: Record<Locale, {
     disclaimer: '本页面仅供教育参考，不构成法律意见，也不能替代监管指引、机构自身风险评估或最新官方制裁名单。',
   },
   es: {
+    eyebrow: '19 / Controles contra los delitos financieros',
     title: 'Prevención del blanqueo, KYC y delitos financieros: guía profesional',
     description: 'Referencia bancaria estructurada sobre diligencia debida del cliente, sanciones, monitorización de transacciones, investigaciones financieras, activos virtuales y tecnología de cumplimiento.',
     home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma',
@@ -142,6 +148,7 @@ const copy: Record<Locale, {
     disclaimer: 'Este material es exclusivamente educativo. No constituye asesoramiento jurídico ni sustituye las instrucciones supervisoras, la evaluación de riesgos de cada entidad o las listas oficiales de sanciones vigentes.',
   },
   hi: {
+    eyebrow: '19 / वित्तीय अपराध नियंत्रण',
     title: 'धन शोधन-रोधी, ग्राहक पहचान और वित्तीय अपराध: पेशेवर मार्गदर्शिका',
     description: 'ग्राहक समुचित जाँच, प्रतिबंध, लेन-देन निगरानी, वित्तीय जाँच, वर्चुअल परिसंपत्तियों और अनुपालन तकनीक पर केंद्रित बैंकिंग संदर्भ।',
     home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा',
@@ -165,6 +172,7 @@ const copy: Record<Locale, {
     disclaimer: 'यह सामग्री केवल शैक्षिक संदर्भ के लिए है। यह कानूनी सलाह, नियामक निर्देशों, संस्था-विशिष्ट जोखिम मूल्यांकन या वर्तमान आधिकारिक प्रतिबंध सूचियों का विकल्प नहीं है।',
   },
   fr: {
+    eyebrow: '19 / Contrôle de la criminalité financière',
     title: 'Lutte contre le blanchiment, KYC et criminalité financière : guide professionnel',
     description: 'Référence bancaire structurée sur la vigilance à l’égard des clients, les sanctions, la surveillance des transactions, les enquêtes financières, les actifs virtuels et les technologies de conformité.',
     home: 'Accueil', about: 'À propos du projet', language: 'Langue',
@@ -194,7 +202,7 @@ const page = copy[locale];
 <BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={page.title + ' | Awesome Banking'} description={page.description}>
   <SiteHeader locale={locale} homeLabel={page.home} aboutLabel={page.about} languageLabel={page.language} />
   <main id="main-content" class="category-page" style="max-width:1120px;margin:0 auto;padding:3rem 1.5rem 6rem">
-    <p class="eyebrow">19 / FINANCIAL CRIME CONTROLS</p>
+    <p class="eyebrow">{page.eyebrow}</p>
     <h1 style="font-size:clamp(2rem,5vw,4rem);line-height:1.12;max-width:900px">{page.title}</h1>
     <p style="font-size:1.15rem;line-height:1.8;max-width:850px">{page.description}</p>
     <p><a href={base + locale + '/knowledge/aml-kyc/'}>{page.back}</a></p>
