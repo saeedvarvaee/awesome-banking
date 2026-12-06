@@ -22,10 +22,10 @@ A curated international media directory for banking, central banking, financial 
 
 - [BIS — Official YouTube Channel](https://www.youtube.com/@bisbribiz) — Central-bank cooperation, monetary and financial stability, payment systems, CBDCs, tokenisation and research events.
 - [IMF — Official YouTube Channel](https://www.youtube.com/@imf) — Global economic outlooks, country surveillance, debt, inflation, financial stability and policy briefings.
-- [World Bank Group — Official Channel](https://www.youtube.com/@WorldBank) — Development economics, financial inclusion, infrastructure finance, poverty and financial-sector development.
+- [World Bank Group — Official Channel](https://www.youtube.com/@WorldBankGroup) — Development economics, financial inclusion, infrastructure finance, poverty and financial-sector development.
 - [Federal Reserve — Official Channel](https://www.youtube.com/@federalreserve) — FOMC press conferences, monetary-policy speeches, supervision, financial stability, payments and research conferences.
 - [St. Louis Fed — Official Channel](https://www.youtube.com/@stlouisfed) — Economic education, FRED data, inflation, GDP, labour markets, monetary economics and research presentations.
-- [European Central Bank — Official Channel](https://www.youtube.com/@EuropeanCentralBank) — Euro-area monetary policy, press conferences, banking supervision, payments and financial stability.
+- [European Central Bank — Official Channel](https://www.youtube.com/@ecbeuro) — Euro-area monetary policy, press conferences, banking supervision, payments and financial stability.
 - [Bank of England — Official Channel](https://www.youtube.com/@bankofengland) — Monetary Policy Report briefings, Financial Stability Reports, prudential supervision and payment innovation.
 - [OECD — Official Channel](https://www.youtube.com/@OECD) — Comparative economic policy, financial literacy, taxation, productivity, competition and country-level research.
 - [World Economic Forum — Official Channel](https://www.youtube.com/@wef) — Global economic and financial-system debates, technology and public-private initiatives.
@@ -34,14 +34,14 @@ A curated international media directory for banking, central banking, financial 
 
 ### Economic Research and Policy
 
-- [Peterson Institute for International Economics](https://www.youtube.com/@PIIEonline) — Research-led discussions on international trade, sanctions, exchange rates, sovereign debt and global capital flows.
+- [Peterson Institute for International Economics](https://www.youtube.com/@PetersonInstitute) — Research-led discussions on international trade, sanctions, exchange rates, sovereign debt and global capital flows.
 - [Brookings Institution](https://www.youtube.com/@BrookingsInstitution) — Economic policy, financial regulation, development, central banking and public-policy debates.
 - [Institute of International Finance](https://www.iif.com/) — Global banking, capital markets, sovereign risk, sustainable finance and financial-industry research.
 
 ### Banking and Financial Industry Media
 
 - [The Banker](https://www.thebanker.com/) — International banking, bank rankings, financial institutions, regulation, technology and executive interviews.
-- [Finextra](https://www.youtube.com/@Finextra) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
+- [Finextra](https://www.finextra.com/latest-videos) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
 - [FinTech Futures](https://www.fintechfutures.com/) — Banking transformation, fintech business models, payments, lending, digital identity and financial infrastructure.
 - [Tearsheet](https://tearsheet.co/) — Digital banking, embedded finance, payments, fintech business models and financial-services product strategy.
 - [American Banker](https://www.americanbanker.com/) — US banking, bank regulation, community banks, payments, technology and executive developments.
@@ -60,7 +60,7 @@ A curated international media directory for banking, central banking, financial 
 - [Unhedged — Financial Times](https://www.ft.com/unhedged) — Analysis of financial markets, asset prices, investor positioning and macroeconomic events from the FT markets team.
 - [FT News Briefing](https://www.ft.com/ft-news-briefing) — A concise daily briefing on major global business, economic and financial stories.
 - [Planet Money — NPR](https://www.npr.org/sections/money/) — Narrative economics explaining money, markets, incentives, institutions, business and public policy through reported stories.
-- [The Indicator from Planet Money — NPR](https://www.npr.org/sections/theindicator/) — Short episodes on economic data, labour markets, prices, business and current economic questions.
+- [The Indicator from Planet Money — NPR](https://theindicatorpodcast.com/) — Short episodes on economic data, labour markets, prices, business and current economic questions.
 - [Freakonomics Radio](https://freakonomics.com/series/freakonomics-radio/) — Incentives, behavioural economics, market design, institutions and unexpected economic mechanisms.
 - [EconTalk](https://www.econtalk.org/) — Long-form conversations with economists, historians and social scientists on economic theory, institutions and policy.
 - [Macro Musings](https://www.mercatus.org/macro-musings) — Monetary policy, central banking, financial regulation, money and macroeconomic research.
@@ -72,7 +72,7 @@ A curated international media directory for banking, central banking, financial 
 ### FinTech and Digital Banking
 
 - [Breaking Banks](https://breakingbanks.com/) — Interviews and discussions on banking disruption, fintech founders, digital banking, regulation and the future of financial services.
-- [Finovate — Video Library](https://www.youtube.com/@Finovate) — Fintech product demonstrations, startup interviews, banking innovation and financial-services technology.
+- [Finovate — Video Library](https://www.youtube.com/@FinovateTV) — Fintech product demonstrations, startup interviews, banking innovation and financial-services technology.
 - [Fintech Insider by 11:FS](https://www.11fs.com/) — Industry discussions on digital banking, payments, financial infrastructure, fintech strategy and market developments. Check the publisher for current show availability and format.
 - [Fintech Takes](https://fintechtakes.com/) — Analysis of fintech business models, banking partnerships, embedded finance, regulation and product economics.
 - [Fintech Brainfood](https://fintechbrainfood.com/) — Curated fintech analysis, market maps, business models and financial-services technology.
@@ -100,10 +100,10 @@ A curated international media directory for banking, central banking, financial 
 ### Blockchain and Digital Assets
 
 - [Ethereum Foundation — YouTube](https://www.youtube.com/@EthereumFoundation) — Ethereum protocol research, developer education, ecosystem updates and decentralised infrastructure.
-- [Hyperledger Foundation — YouTube](https://www.youtube.com/@Hyperledger) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
+- [Hyperledger Foundation — YouTube](https://www.youtube.com/watch?v=Ml0vvpAkgfk) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
 - [Chainlink — YouTube](https://www.youtube.com/@chainlink) — Blockchain oracles, interoperability, tokenised assets, proof of reserves and institutional digital-asset infrastructure. Treat project-originated material as vendor content.
 - [R3](https://www.r3.com/) — Enterprise distributed-ledger technology, regulated digital assets and institutional financial infrastructure.
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
 
 ### Risk Compliance and Audit
 
