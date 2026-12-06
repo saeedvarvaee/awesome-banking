@@ -46,7 +46,7 @@ Awesome Banking एक स्वतंत्र ओपन-नॉलेज पर
 11. [भुगतान और वित्तीय अवसंरचना](docs/domains/11-payments-infrastructure.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/payments-infrastructure/)
 12. [डिजिटल बैंकिंग और नियोबैंक](docs/domains/12-digital-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/digital-banking/)
 13. [फिनटेक पारिस्थितिकी तंत्र](docs/domains/13-fintech.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/fintech/)
-14. [ओपन बैंकिंग और ओपन फाइनेंस](docs/domains/14-open-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/open-banking/)
+14. [ओपन बैंकिंग और ओपन फाइनेंस](docs/domains/14-open-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/open-banking/) · [विस्तृत मार्गदर्शिका](docs/OPEN_BANKING_OPEN_FINANCE.md)
 15. [कोर बैंकिंग प्रणालियाँ](docs/domains/15-core-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/core-banking/)
 16. [बैंकिंग में कृत्रिम बुद्धिमत्ता](docs/domains/16-ai-banking.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/ai-banking/)
 17. [बैंकिंग डेटा और विश्लेषण](docs/domains/17-banking-data-analytics.md) · [वेब पृष्ठ](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/banking-data-analytics/)

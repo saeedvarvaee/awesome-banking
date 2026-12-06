@@ -8,6 +8,10 @@
 
 ## 14. Open Banking and Open Finance
 
+### Expanded field guide
+
+For a deeper treatment of global regulatory models, API architecture, consent, security, commercial models, implementation patterns and current legislative status, see the [Open Banking and Open Finance global field guide](../OPEN_BANKING_OPEN_FINANCE.md). The guide includes seven machine-translation links; the English source remains authoritative.
+
 ### Core Topics
 
 - Open Banking

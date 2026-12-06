@@ -52,7 +52,7 @@ Awesome Banking یک پروژه دانش‌باز و مستقل برای ساز�
 11. [پرداخت‌ها و زیرساخت مالی](docs/domains/11-payments-infrastructure.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/payments-infrastructure/)
 12. [بانکداری دیجیتال و نئوبانک‌ها](docs/domains/12-digital-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/digital-banking/)
 13. [زیست‌بوم فین‌تک](docs/domains/13-fintech.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/fintech/)
-14. [بانکداری باز و امور مالی باز](docs/domains/14-open-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/open-banking/)
+14. [بانکداری باز و امور مالی باز](docs/domains/14-open-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/open-banking/) · [راهنمای تفصیلی](docs/OPEN_BANKING_OPEN_FINANCE.md)
 15. [سامانه‌های بانکداری متمرکز](docs/domains/15-core-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/core-banking/)
 16. [هوش مصنوعی در بانکداری](docs/domains/16-ai-banking.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/ai-banking/)
 17. [داده و تحلیل‌گری بانکی](docs/domains/17-banking-data-analytics.md) · [صفحه وب](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/banking-data-analytics/)
