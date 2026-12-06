@@ -27,8 +27,8 @@ const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | '
 const rtl = locale === 'fa' || locale === 'ar';
 const localizedTopics = localizedCategoryTopics(category, locale);
 const base = import.meta.env.BASE_URL;
-const pageTranslationUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&u=${encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/' + locale + '/knowledge/' + category.id + '/')}`;
-const pageTranslationLabel = ({ en: 'Translate full page', fa: 'ترجمه خودکار کامل صفحه', ar: 'ترجمة الصفحة بالكامل', 'zh-cn': '自动翻译整个页面', es: 'Traducir toda la página', hi: 'पूरे पृष्ठ का अनुवाद करें', fr: 'Traduire toute la page' } as Record<string, string>)[locale] ?? 'Translate full page';
+const pageTranslationUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&u=${encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/en/knowledge/' + category.id + '/')}`;
+const pageTranslationLabel = ({ en: 'Translate English source content', fa: 'ترجمه ماشینی متن انگلیسی مرجع', ar: 'ترجمة آلية للمحتوى الإنجليزي الأصلي', 'zh-cn': '自动翻译英文原始内容', es: 'Traducción automática del contenido original en inglés', hi: 'अंग्रेज़ी मूल सामग्री का स्वचालित अनुवाद', fr: 'Traduction automatique du contenu source en anglais' } as Record<string, string>)[locale] ?? 'Translate English source content';
 const related = resources.filter((resource) => resource.categories.includes(category.id));
 const domainMarkdownRawModules = import.meta.glob('../../../../docs/domains/*.md', { eager: true, query: '?raw', import: 'default' });
 const domainMarkdownRawPath = `../../../../docs/domains/${String(categories.findIndex((item) => item.id === category.id) + 1).padStart(2, '0')}-${category.id}.md`;
