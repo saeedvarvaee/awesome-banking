@@ -9,6 +9,9 @@ export function getStaticPaths() { return locales.map((locale) => ({ params: { l
 const locale = Astro.params.locale ?? 'en';
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
+function localAsset(assetPath: string): string {
+ return `${base.replace(/\/+$/, '')}/${assetPath.replace(/^\/+/, '')}`;
+}
 const books = [
  { title: 'The Ascent of Money', author: 'Niall Ferguson', isbn: '9780143116172', href: 'https://www.penguinrandomhouse.com/books/302900/the-ascent-of-money-by-niall-ferguson/', topic: 'Financial history' },
  { title: 'The House of Morgan', author: 'Ron Chernow', isbn: '9780802144652', cover: 'https://shop.themorgan.org/cdn/shop/files/TheHouseofMorgan.jpg?v=1722304217', href: 'https://groveatlantic.com/book/the-house-of-morgan/', topic: 'Banking dynasties' },
@@ -59,11 +62,11 @@ function parseCatalogue(source: string): CatalogueGroup[] {
 }
 const catalogueGroups: CatalogueGroup[] = parseCatalogue(bookshelfSource);
 function fallbackCoverForGroup(groupTitle: string): string {
- if (groupTitle.startsWith('04.')) return `${base}/images/book-covers/financial-leaders.svg`;
- if (groupTitle.startsWith('05.')) return `${base}/images/book-covers/banking-dynasties.svg`;
- if (groupTitle.startsWith('06.')) return `${base}/images/book-covers/political-finance.svg`;
- if (groupTitle.startsWith('07.')) return `${base}/images/book-covers/jewish-economic-history.svg`;
- return `${base}/images/book-covers/awesome-banking-default.svg`;
+ if (groupTitle.startsWith('04.')) return localAsset('images/book-covers/financial-leaders.svg');
+ if (groupTitle.startsWith('05.')) return localAsset('images/book-covers/banking-dynasties.svg');
+ if (groupTitle.startsWith('06.')) return localAsset('images/book-covers/political-finance.svg');
+ if (groupTitle.startsWith('07.')) return localAsset('images/book-covers/jewish-economic-history.svg');
+ return localAsset('images/book-covers/awesome-banking-default.svg');
 }
 const catalogueBookCount = books.length + catalogueGroups.reduce((sum: number, group: CatalogueGroup) => sum + group.books.length, 0);
 const bookGroupLabels: Record<string, string[]> = {
@@ -130,7 +133,7 @@ const bookUI = {
       </div>
       <p class="resource-result-count" data-book-count data-count-label={bookUI.count} aria-live="polite">{catalogueBookCount} {bookUI.count}</p>
       <div class="book-empty-state" data-book-empty hidden><strong>{bookUI.emptyTitle}</strong><p>{bookUI.emptyText}</p></div>
-      <div class="book-grid">{books.map((book) => <article class="book-card" data-book-card data-book-category="featured" data-book-title={book.title.toLowerCase()} data-book-search={(book.title + " " + book.author + " " + book.topic).toLowerCase()}><a class="cover-link" href={book.href} target="_blank" rel="noopener noreferrer"><img src={book.cover ?? ('https://covers.openlibrary.org/b/isbn/' + book.isbn + '-L.jpg?default=false')} alt={'Cover of ' + book.title} data-fallback-src={`${base}/images/book-covers/awesome-banking-default.svg`} loading="eager"/></a><div class="book-meta"><span>{book.topic}</span><h3><a href={book.href} target="_blank" rel="noopener noreferrer">{book.title}</a></h3><p>{book.author}</p><a class="book-access" href={book.href} target="_blank" rel="noopener noreferrer">{bookUI.publisher} ↗</a></div></article>)}</div>
+      <div class="book-grid">{books.map((book) => <article class="book-card" data-book-card data-book-category="featured" data-book-title={book.title.toLowerCase()} data-book-search={(book.title + " " + book.author + " " + book.topic).toLowerCase()}><a class="cover-link" href={book.href} target="_blank" rel="noopener noreferrer"><img src={book.cover ?? ('https://covers.openlibrary.org/b/isbn/' + book.isbn + '-L.jpg?default=false')} alt={'Cover of ' + book.title} data-fallback-src={localAsset('images/book-covers/awesome-banking-default.svg')} loading="eager"/></a><div class="book-meta"><span>{book.topic}</span><h3><a href={book.href} target="_blank" rel="noopener noreferrer">{book.title}</a></h3><p>{book.author}</p><a class="book-access" href={book.href} target="_blank" rel="noopener noreferrer">{bookUI.publisher} ↗</a></div></article>)}</div>
       {catalogueGroups.map((group) => <div class="catalogue-group"><h3>{localizedBookGroup(group.title)}</h3><div class="book-grid">{group.books.map((book) => <article class="book-card" data-book-card data-book-category={group.title} data-book-title={book.title.toLowerCase()} data-book-search={(book.title + " " + book.author + " " + book.note + " " + group.title + " " + localizedBookGroup(group.title)).toLowerCase()}><a class="cover-link" href={book.href} target="_blank" rel="noopener noreferrer"><img src={book.cover ?? fallbackCoverForGroup(group.title)} alt={book.cover ? 'Cover of ' + book.title : 'Illustrative category cover for ' + localizedBookGroup(group.title)} data-fallback-src={fallbackCoverForGroup(group.title)} loading="lazy"/></a><div class="book-meta"><span>{localizedBookGroup(group.title)}</span><h3><a href={book.href} target="_blank" rel="noopener noreferrer">{book.title}</a></h3><p>{book.author}</p><p class="book-note">{book.note}</p><a class="book-access" href={book.href} target="_blank" rel="noopener noreferrer">{bookUI.publisher} ↗</a></div></article>)}</div></div>)}
     </section>
     <section class="books-catalog" id="complete-reading-list"><div class="catalog-heading"><p class="eyebrow">02 / REFERENCE DESK</p><h2>{copy.catalog}</h2><p>{copy.catalogText}</p></div><div class="bookshelf-markdown"><BookshelfResources /></div><p class="catalog-source"><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/28-books.md" target="_blank" rel="noopener noreferrer">{bookUI.source} ↗</a>{locale !== 'en' && <a class="google-translate-link" href={'https://translate.google.com/translate?sl=en&tl=' + (locale === 'zh-cn' ? 'zh-CN' : locale) + '&u=' + encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/')} target="_blank" rel="noopener noreferrer">{bookUI.translateCatalogue} ↗</a>}</p></section>
