@@ -1,7 +1,7 @@
 # Final Source Quality Audit — Research Governance Workstream
 
 **Audit date:** 2026-12-07  
-**Branch:** \`research/source-quality-engine-2026-12-07\`  
+**Branch:** `research/source-quality-engine-2026-12-07`  
 **Status:** Implementation delivered to an isolated branch; CI and production publication remain pending.
 
 ## 1. Executive result
@@ -40,9 +40,9 @@ The measured baseline is documented in [INITIAL_SOURCE_QUALITY_AUDIT.md](INITIAL
 
 ## 5. Automation
 
-Added \`scripts/check-research-governance.mjs\`, which checks the presence of the research documents, unique resource IDs, all 35 domain-tag counts, baseline report parity and the rule that an unsupported platform score must be withheld.
+Added `scripts/check-research-governance.mjs`, which checks the presence of the research documents, unique resource IDs, all 35 domain-tag counts, baseline report parity and the rule that an unsupported platform score must be withheld.
 
-Added \`.github/workflows/research-governance.yml\`, a separate pull-request and manual workflow. It uses pinned action SHAs and uploads a machine-readable audit artifact. It validates documentation/data parity; it does not fetch external websites or independently verify factual claims.
+Added `.github/workflows/research-governance.yml`, a separate pull-request and manual workflow. It uses pinned action SHAs and uploads a machine-readable audit artifact. It validates documentation/data parity; it does not fetch external websites or independently verify factual claims.
 
 ## 6. Test results
 
