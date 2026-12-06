@@ -1,42 +1,67 @@
 # Bookshelf Route Audit
 
-Date: 2026-12-05
+Date: 2026-12-06
 
 Route under review: `/{locale}/knowledge/books/`
 
 Implementation: `src/pages/[locale]/knowledge/books/index.astro`
 
-Shared dependencies: `src/components/SiteHeader.astro`, `src/layouts/BaseLayout.astro`, `src/content/bookshelf.md`, `src/content/bookshelf-resources.md`.
+Canonical catalogue source: `src/content/bookshelf.md`
+
+Domain reference: `docs/domains/28-books.md`
+
+Supplementary resources: `src/content/bookshelf-resources.md`
 
 ## Confirmed architecture
 
 - The route is generated for all seven configured locales.
 - Persian and Arabic use RTL document direction.
-- The page renders a featured bookshelf, grouped catalogue records, bibliographic reference material, legal open-access collections and copyright guidance.
-- Catalogue records are sourced from the existing Markdown bookshelf and are preserved.
-- The source catalogue and book cover audit were not replaced or deleted.
+- The page renders featured books, grouped catalogue records, bibliographic reference material, legal open-access collections and copyright guidance.
+- The route parses the shared Markdown bookshelf for grouped catalogue cards. Domain 28 remains the public GitHub reference.
+- Remote cover failures in the grouped book cards trigger a group-specific fallback cover.
 
-## Findings and changes on the redesign branch
+## Section 04 completion
 
-1. **Language switching discarded the current route.** The shared header previously linked every locale to its homepage. It now carries the current route suffix into the selected locale URL.
-2. **Book discovery controls were inconsistently localized.** Search labels, placeholders, sorting labels, filter labels, result counts, empty-state copy, publisher/library links and section labels now have locale-specific strings for English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French.
-3. **Subject group labels were English-only.** The 25 subject headings now have locale-specific display labels. Original source headings remain unchanged for data integrity and filtering.
-4. **No-results feedback was absent.** A localized empty state is shown when a search or filter returns no records.
-5. **Empty subject groups remained visible after filtering.** Groups without visible cards are now hidden during filtering.
-6. **Unavailable remote cover images could render as broken images.** Book-card cover images now fall back to a styled cover placeholder when the remote image fails.
-7. **The catalogue body is a shared English Markdown source.** Book titles and author names remain in their bibliographic language. An optional Google Translate link is provided on non-English routes for readers who want machine translation of the full English catalogue. This is a convenience link, not a claim that the source Markdown has been natively translated.
+The section **04. Bank executives, founders and financial leadership biographies** now contains 50 individual book records in both the website source and Domain 28 reference.
+
+Each record includes:
+- A specific publication format or edition label.
+- Publisher and publication year.
+- ISBN-13.
+- A title link to a publisher, author, library or ISBN-specific bibliographic record.
+- An ISBN-keyed Open Library cover URL, rather than a generic category image.
+
+Three entries from the earlier list with inadequate or mismatched bibliographic identification were replaced with identifiable works: *The Patriarch*, *Power Failure* and *Black Edge*.
+
+## Automated verification
+
+The following checks were performed against both canonical files after the update:
+
+- Exactly 50 section-04 rows in each file.
+- 50 unique titles and 50 unique ISBN-13 values.
+- All 50 ISBN-13 check digits pass validation.
+- All 50 rows contain a title link, a three-column table structure and an ISBN-keyed cover URL.
+- No generic section-04 SVG covers or broad Google Books search links remain.
+- Astro type checks and static production build passed.
+- Domain-document, Markdown-link, locale, route, metadata and internal-link checks passed.
+- The GitHub Pages production deployment workflow completed successfully after the merge.
+
+## External-image and visual-review boundary
+
+The cover URLs are resolved by ISBN through the Open Library Covers service. The repository stores the ISBN-keyed URLs, not 50 independent image binaries. Availability of a particular cover at the third-party host can change or be absent. The site has a fallback image for failed remote covers.
+
+A manual visual comparison of all 50 remote images against publisher cover scans, a screenshot review in a real browser, and a live availability test of every third-party cover URL were not performed. Passing ISBN checksum validation does not by itself prove that every ISBN-to-title association or every remote cover image is visually correct. Those checks remain a distinct final quality-control task.
+
+## Release evidence
+
+- Pull request: [#146](https://github.com/saeedvarvaee/awesome-banking/pull/146)
+- Merge commit: `96d876de64e003e65c9ac44545770264d530397c`
+- Pull-request build and validation: successful.
+- Main-branch build and validation: successful.
+- GitHub Pages deployment run: `47625034631`, successful.
 
 ## Preservation
 
-- No book records were deleted.
-- `src/content/bookshelf.md` remains the catalogue source.
-- `src/content/bookshelf-resources.md` remains the reference-resource source.
-- Existing publisher, library and institutional URLs remain intact.
-- Existing Open Library and publisher cover URLs remain intact.
-- The main production branch has not been changed by these commits.
-
-## Verification status
-
-Source-level checks confirmed that the locale dictionary, localized category helper, filter empty state, image fallback and route-preserving language links are present in the redesign branch.
-
-A production Astro build, automated browser test, visual screenshot comparison, live cover-host check and Lighthouse run have **not** been executed in this session. GitHub Actions has not reported a workflow run for the latest branch head. These checks remain required before merging or deployment.
+- The 50 section-04 records are synchronized between `src/content/bookshelf.md` and `docs/domains/28-books.md`.
+- `src/content/bookshelf-resources.md` remains the supplementary reference-resource source.
+- No generated `dist/` files were edited manually.
