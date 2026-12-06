@@ -108,6 +108,7 @@ jobs:
 
       - name: Validate maintenance scripts
         run: >-
+          python -m py_compile scripts/audit-banking-book-covers.py &&
           node --check scripts/check-responsive-design.mjs &&
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
