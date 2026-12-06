@@ -349,8 +349,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-
-<a id="project-026"></a>
 <details>
 <summary><strong>#026 · Hyperswitch</strong> — Open payment orchestration software for routing transactions across payment processors and managing payment operations.</summary>
 
@@ -365,8 +363,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-027"></a>
 <details>
 <summary><strong>#027 · Moov ACH</strong> — A Go library and service for creating, reading and validating ACH files used in US bank transfers.</summary>
 
@@ -381,8 +377,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-028"></a>
 <details>
 <summary><strong>#028 · Moov ISO 8583</strong> — A library for encoding and decoding ISO 8583 financial transaction messages.</summary>
 
@@ -397,8 +391,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-029"></a>
 <details>
 <summary><strong>#029 · Moov Fedwire ISO 20022</strong> — Tools and message structures for ISO 20022 payments in the US Fedwire context.</summary>
 
@@ -413,8 +405,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-030"></a>
 <details>
 <summary><strong>#030 · Moov ACH Gateway</strong> — A fault-tolerant gateway for automating ACH operations across distributed services.</summary>
 
@@ -429,8 +419,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-032"></a>
 <details>
 <summary><strong>#032 · Moov Image Cash Letter</strong> — A toolkit for processing US Check 21 Image Cash Letter files and related check-clearing workflows.</summary>
 
@@ -445,8 +433,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-033"></a>
 <details>
 <summary><strong>#033 · Stripe CLI</strong> — A command-line tool for developing and testing Stripe integrations, webhooks and payment events.</summary>
 
@@ -461,8 +447,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-038"></a>
 <details>
 <summary><strong>#038 · Mojaloop</strong> — Open-source infrastructure and specifications for interoperable real-time payment ecosystems.</summary>
 
@@ -477,8 +461,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-087"></a>
 <details>
 <summary><strong>#087 · Hyperledger Fabric (payments cross-reference)</strong> — A cross-reference to Hyperledger Fabric for permissioned payment and settlement-network research; the canonical entry is in the digital-assets section.</summary>
 
@@ -493,8 +475,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Editorial status:** Cross-reference to a canonical entry
 
 </details>
-
-<a id="project-091"></a>
 <details>
 <summary><strong>#091 · Moov Wire</strong> — A library for legacy US Fedwire message formats and wire-transfer workflows.</summary>
 
@@ -509,8 +489,6 @@ This guide is an educational and analytical reference, not a substitute for lega
 **Editorial status:** Archived
 
 </details>
-
-<a id="project-092"></a>
 <details>
 <summary><strong>#092 · Moov Wire20022</strong> — A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.</summary>
 
