@@ -28,7 +28,8 @@
     "generate:topic-locales": "node scripts/generate-topic-locales.mjs",
     "check:bookshelf": "node scripts/check-bookshelf.mjs",
     "check:category-locales": "node scripts/check-category-locales.mjs",
-    "check:catalogue-quality": "node scripts/check-catalogue-quality.mjs"
+    "check:catalogue-quality": "node scripts/check-catalogue-quality.mjs",
+    "check:responsive": "node scripts/check-responsive-design.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
