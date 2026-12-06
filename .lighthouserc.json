@@ -11,6 +11,7 @@
         "https://saeedvarvaee.github.io/awesome-banking/hi/",
         "https://saeedvarvaee.github.io/awesome-banking/fr/",
         "https://saeedvarvaee.github.io/awesome-banking/en/knowledge/books/",
+        "https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/books/",
         "https://saeedvarvaee.github.io/awesome-banking/en/knowledge/glossaries/",
         "https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-banking/",
         "https://saeedvarvaee.github.io/awesome-banking/en/search/",
@@ -30,39 +31,199 @@
       "preset": "lighthouse:recommended",
       "assertions": {
         "categories:performance": [
-          "warn",
+          "error",
           {
-            "minScore": 0.8
+            "minScore": 0.8,
+            "aggregationMethod": "median"
           }
         ],
         "categories:accessibility": [
-          "warn",
+          "error",
           {
-            "minScore": 0.9
+            "minScore": 0.9,
+            "aggregationMethod": "median"
           }
         ],
         "categories:best-practices": [
-          "warn",
+          "error",
           {
-            "minScore": 0.9
+            "minScore": 0.9,
+            "aggregationMethod": "median"
           }
         ],
         "categories:seo": [
-          "warn",
+          "error",
           {
-            "minScore": 0.9
+            "minScore": 0.9,
+            "aggregationMethod": "median"
           }
         ],
         "largest-contentful-paint": [
-          "warn",
+          "error",
           {
-            "maxNumericValue": 4000
+            "maxNumericValue": 4000,
+            "aggregationMethod": "median"
           }
         ],
         "cumulative-layout-shift": [
+          "error",
+          {
+            "maxNumericValue": 0.1,
+            "aggregationMethod": "median"
+          }
+        ],
+        "first-contentful-paint": [
+          "error",
+          {
+            "maxNumericValue": 2000,
+            "aggregationMethod": "median"
+          }
+        ],
+        "total-blocking-time": [
+          "error",
+          {
+            "maxNumericValue": 500,
+            "aggregationMethod": "median"
+          }
+        ],
+        "color-contrast": [
           "warn",
           {
-            "maxNumericValue": 0.1
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "label-content-name-mismatch": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "unsized-images": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "target-size": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "render-blocking-resources": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "network-dependency-tree-insight": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "render-blocking-insight": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "dom-size": [
+          "warn",
+          {
+            "maxNumericValue": 4000,
+            "aggregationMethod": "median"
+          }
+        ],
+        "dom-size-insight": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "max-potential-fid": [
+          "warn",
+          {
+            "maxNumericValue": 500,
+            "aggregationMethod": "median"
+          }
+        ],
+        "interactive": [
+          "warn",
+          {
+            "maxNumericValue": 5000,
+            "aggregationMethod": "median"
+          }
+        ],
+        "uses-long-cache-ttl": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "modern-image-formats": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "uses-optimized-images": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "uses-responsive-images": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "cache-insight": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "image-delivery-insight": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "unused-css-rules": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "largest-contentful-paint-element": [
+          "warn",
+          {
+            "minScore": 0.9,
+            "aggregationMethod": "median"
+          }
+        ],
+        "mainthread-work-breakdown": [
+          "warn",
+          {
+            "maxNumericValue": 3000,
+            "aggregationMethod": "median"
           }
         ]
       }
