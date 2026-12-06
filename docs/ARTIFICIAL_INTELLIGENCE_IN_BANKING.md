@@ -390,7 +390,7 @@ Inspect current maintenance, release activity, security policy, licence and depe
 ### Banking-specific research and video sources
 - [Bank of England — AI in UK financial services 2026](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026) — adoption, use cases and risks.
 - [European Central Bank](https://www.bankingsupervision.europa.eu/) — supervisory speeches, research and banking-sector AI discussions.
-- [BIS](https://www.bis.org/) and [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) — policy research and central-bank innovation projects.
+- [BIS](https://www.bis.org/) and [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) — policy research and central-bank innovation projects.
 - [GARP](https://www.garp.org/) — risk-management webinars and professional learning.
 - [CFA Institute](https://www.cfainstitute.org/) — research and educational content on AI in investment and financial analysis.
 
@@ -468,7 +468,7 @@ Include model hosting, inference, data engineering, integration, cyber controls,
 - [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng)
 - [ISO/IEC 42001 — AI management systems](https://www.iso.org/standard/81230.html)
 - [OECD AI Policy Observatory](https://oecd.ai/)
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm)
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm)
 
 ## 19. Glossary
 

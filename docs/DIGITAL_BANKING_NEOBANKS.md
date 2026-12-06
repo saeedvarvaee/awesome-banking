@@ -220,10 +220,10 @@ Study Synapse's BaaS breakdown and the closure of Volt and Xinja in Australia. A
 - Basel Committee: https://www.bis.org/bcbs/
 - EBA Digital Finance: https://www.eba.europa.eu/regulation-and-policy/digital-finance
 - DORA: https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act
-- OCC licensing: https://www.occ.gov/topics/charters-and-licensing/index-charters-and-licensing.html
+- OCC licensing: https://www.occ.treas.gov/topics/charters-and-licensing/index-charters-and-licensing.html
 - FDIC insurance: https://www.fdic.gov/resources/deposit-insurance/
 - MAS: https://www.mas.gov.sg/
-- HKMA virtual banks: https://www.hkma.gov.hk/eng/key-functions/banking/virtual-banks/
+- HKMA virtual banks: https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf
 - World Bank Global Findex: https://www.worldbank.org/en/publication/globalfindex
 - GSMA Mobile Money: https://www.gsma.com/sotir/
 - SEC EDGAR: https://www.sec.gov/edgar/search/

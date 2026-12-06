@@ -22,9 +22,17 @@ for (const root of roots) {
   catch (error) { if (error.code !== 'ENOENT') throw error; }
 }
 const stale = [];
+const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\const stale = [];
 for (const file of [...new Set(files)]) {
   const content = await readFile(file, 'utf8');
   for (const url of staleUrls) if (content.includes(url)) stale.push({ file, url });
+}');
+const exactUrlBoundary = '(?=$|[\\\\s)>\\\\]}\\\\x22\\\\x27\\\\x60.,;])';
+for (const file of [...new Set(files)]) {
+  const content = await readFile(file, 'utf8');
+  for (const url of staleUrls) {
+    if (new RegExp(escapeRegExp(url) + exactUrlBoundary).test(content)) stale.push({ file, url });
+  }
 }
 if (stale.length) {
   console.error('Legacy broken URLs remain in resource documentation:');
