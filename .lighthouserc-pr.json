@@ -53,6 +53,34 @@
           {
             "maxNumericValue": 0.1
           }
+        ],
+        "color-contrast": [
+          "warn",
+          {}
+        ],
+        "network-dependency-tree-insight": [
+          "warn",
+          {}
+        ],
+        "unsized-images": [
+          "warn",
+          {}
+        ],
+        "font-size": [
+          "warn",
+          {}
+        ],
+        "image-delivery-insight": [
+          "warn",
+          {}
+        ],
+        "uses-optimized-images": [
+          "warn",
+          {}
+        ],
+        "uses-responsive-images": [
+          "warn",
+          {}
         ]
       }
     },
