@@ -99,7 +99,8 @@ A technology provider is not automatically a regulated financial institution. Ve
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-077"></a>
+
+<a id="project-
 <details>
 <summary><strong>#077 · Lago</strong> — Open-source billing and metering infrastructure for subscription and usage-based products.</summary>
 
@@ -114,7 +115,8 @@ A technology provider is not automatically a regulated financial institution. Ve
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-100"></a>
+
+<a id="project-
 <details>
 <summary><strong>#100 · FinTech GitHub Topic</strong> — A live GitHub topic directory covering a broad range of fintech repositories.</summary>
 
