@@ -50,8 +50,8 @@ async function optionalGet(endpoint) {
 }
 
 const repoInfoResult = await safeGet('');
-const apiRateLimited = repoInfoResult.unavailable === 'rate-limited';
-const repoInfo = apiRateLimited ? {
+const repoInfoRateLimited = repoInfoResult.unavailable === 'rate-limited';
+const repoInfo = repoInfoRateLimited ? {
   default_branch: process.env.GITHUB_REF_NAME || 'main',
   archived: null,
   pushed_at: null,
@@ -75,10 +75,11 @@ const releases = Array.isArray(releasesResult) ? releasesResult : [];
 const issues = Array.isArray(issuesResult) ? issuesResult : [];
 const pulls = Array.isArray(pullsResult) ? pullsResult : [];
 const runs = runsResult?.workflow_runs ?? [];
+const apiRateLimited = [repoInfoResult, commitsResult, releasesResult, issuesResult, pullsResult, runsResult, trafficViews, trafficClones].some((item) => item?.unavailable === 'rate-limited' || /API rate limit exceeded/i.test(String(item?.reason ?? item?.unavailable ?? '')));
 
 const latestCommit = commits[0] ? {
   sha: commits[0].sha,
-  message: commits[0].commit.message.split('\\n')[0],
+  message: commits[0].commit.message.split('\n')[0],
   committedAt: commits[0].commit.committer?.date ?? commits[0].commit.author?.date ?? null,
   url: commits[0].html_url,
 } : null;
@@ -135,7 +136,7 @@ const report = {
 };
 const outDir = path.join(root, 'reports');
 await mkdir(outDir, { recursive: true });
-await writeFile(path.join(outDir, 'repository-health.json'), JSON.stringify(report, null, 2) + '\\n');
+await writeFile(path.join(outDir, 'repository-health.json'), JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));
 if (process.env.GITHUB_STEP_SUMMARY) {
   const lines = [
@@ -151,9 +152,9 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Open issues / pull requests: ' + openIssues.length + ' / ' + pulls.length,
     '- Recent workflow runs: ' + recentRuns.length,
     '',
-    attentionFlags.length ? '### Attention flags\\n' + attentionFlags.map((flag) => '- ' + flag).join('\\n') : 'No activity flags from the configured checks.',
+    attentionFlags.length ? '### Attention flags\n' + attentionFlags.map((flag) => '- ' + flag).join('\n') : 'No activity flags from the configured checks.',
     '',
     'These signals describe repository maintenance activity; they are not quality or popularity scores.',
   ];
-  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\\n') + '\\n');
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }
