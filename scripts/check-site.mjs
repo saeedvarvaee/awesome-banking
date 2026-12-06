@@ -126,7 +126,7 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   let relativePath;
   try { relativePath = decodeURIComponent(target.pathname.slice(basePath.length)); }
   catch { failures.push('Invalid percent-encoding in internal URL "' + rawValue + '" in ' + sourceFile); return; }
-  let targetPath = path.join(distRoot, relativePath.replace(/^\\//, ''));
+  let targetPath = path.join(distRoot, relativePath.replace(/^\//, ''));
   if (!relativePath || target.pathname.endsWith('/') || !path.extname(targetPath)) targetPath = path.join(targetPath, 'index.html');
   if (!(await exists(targetPath))) {
     failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
