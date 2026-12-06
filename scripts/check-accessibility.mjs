@@ -106,7 +106,7 @@ for (const file of htmlFiles) {
   }
 
   const labels = [...html.matchAll(/<label\b([^>]*)>([\s\S]*?)<\/label\s*>/gi)]
-    .map(match => ({ attrs: attributes('<label ' + match[1] + '>'), text: textContent(match[2]) }));
+    .map(match => ({ attrs: attributes('<label ' + match[1] + '>'), text: textContent(match[2]), start: match.index, end: match.index + match[0].length }));
   const labelFor = new Set(labels.map(label => label.attrs.for).filter(Boolean));
   const controls = [...html.matchAll(/<(input|select|textarea)\b[^>]*>/gi)];
   for (const match of controls) {
