@@ -26,8 +26,8 @@ for (const rule of requiredResponsiveRules) {
   assert.match(responsiveCss, rule, `Missing responsive foundation: ${rule}`);
 }
 
-assert.match(globalCss, /@import\s+["']\.\/responsive\.css["']/,
-  'Global stylesheet must import the shared responsive layer.');
+assert.match(layout, /import ['"]\.\.\/styles\/responsive\.css['"]/,
+  'Every localized route must load the responsive layer after base styles.');
 assert.match(header, /<details class="mobile-navigation">/,
   'Header must expose a native, keyboard-operable mobile navigation disclosure.');
 assert.match(header, /class="mobile-nav-links"/,
