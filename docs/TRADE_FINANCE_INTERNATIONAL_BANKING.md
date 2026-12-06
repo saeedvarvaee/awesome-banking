@@ -613,7 +613,7 @@ Treat each case as a programme with a defined scope, participants and evidence d
 - **Komgo / Konsole:** a multi-bank trade-finance platform for documentary credits, guarantees and standby LCs. Verify each bank's actual product coverage and active corridor rather than relying on platform-wide membership claims. [Komgo newsroom](https://www.komgo.io/newsroom).
 - **ADB Trade Finance Program:** guarantees and loans supporting trade transactions through partner banks, with country and product eligibility. [ADB programme](https://www.adb.org/what-we-do/trade-finance-program).
 - **EBRD Trade Facilitation Programme:** guarantees and risk sharing for trade transactions in eligible countries. [EBRD programme](https://www.ebrd.com/home/work-with-us/trade-facilitation-programme.html).
-- **IFC Global Trade Finance Program:** risk mitigation for trade-related payment obligations of approved issuing banks. [IFC programme](https://www.ifc.org/en/what-we-do/sector-expertise/financial-institutions/trade-finance).
+- **IFC Global Trade Finance Program:** risk mitigation for trade-related payment obligations of approved issuing banks. [IFC programme](https://www.ifc.org/en/what-we-do/sector-expertise/financial-institutions).
 - **ITFC trade-finance operations:** trade finance and trade development in eligible member countries. [ITFC](https://www.itfc-idb.org/).
 - **BIS and central-bank innovation projects:** study tokenisation, interoperable settlement and cross-border payment infrastructure without assuming a prototype is a production trade-finance network.
 

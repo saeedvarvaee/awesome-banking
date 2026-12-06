@@ -91,7 +91,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
 - [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://assets.kpmg.com/content/dam/kpmgsites/be/pdf/industries/BA-Pulse-of-Fintech-H1-2026-Report.pdf.coredownload.inline.pdf)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
@@ -1037,7 +1037,7 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
-- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publicationsd239.htm)
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publications)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
@@ -1075,7 +1075,7 @@ Security testing must be authorised and scoped. Use synthetic data, isolated lab
 - Foued Saâdaoui, Yichuan Zhao and Hana Rabbouch (eds.) — *Data Analytics for Management, Banking and Finance*
 
 ### 17.10 Courses, Tutorials and Media
-[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://www.getdbt.com/podcast)
+[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://roundup.getdbt.com/s/the-analytics-engineering-podcast/archive?sort=top)
 
 ### 17.11 Practical Banking Data Projects
 1. Build a synthetic bank data warehouse with customer, account, transaction, facility and balance facts.
@@ -1164,7 +1164,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](BLOCKCHAIN_DI
 - [European Central Bank - Digital Euro](https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html)
 - [Federal Reserve - CBDC](https://www.federalreserve.gov/central-bank-digital-currency.htm)
 - [World Economic Forum](https://www.weforum.org/)
-- [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm)
+- [Project Agorá](https://www.bis.org/project/agora)
 
 ### Blockchain Infrastructure
 
@@ -1629,7 +1629,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [ISO 22301 — Business Continuity](https://www.iso.org/standard/75106.html)
 - [PCI Security Standards Council](https://www.pcisecuritystandards.org/)
 - [SWIFT Customer Security Programme](https://www.swift.com/myswift/customer-security-programme)
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm)
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/publications)
 - [FS-ISAC](https://www.fsisac.com/)
 - [Banca d’Italia — Cybersecurity framework](https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html)
 
@@ -2542,7 +2542,7 @@ A global research directory for banking, monetary economics, financial instituti
 ### International Research Institutions
 
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — central-bank cooperation, banking research, monetary and financial stability.
-- [BIS Publications](https://www.bis.org/publications/) and [Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) — global working papers and central-bank research series.
+- [BIS Publications](https://www.bis.org/publications/) and [Central Bank Research Hub](https://www.bis.org/) — global working papers and central-bank research series.
 - [International Monetary Fund](https://www.imf.org/) — [Publications](https://www.imf.org/en/Publications), [Working Papers](https://www.imf.org/en/Publications/WP), country reports and financial-sector research.
 - [World Bank Research](https://www.worldbank.org/en/research) — [Policy Research Working Papers](https://www.worldbank.org/en/research/brief/policy-research-working-papers) and [Open Knowledge Repository](https://openknowledge.worldbank.org/).
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, NBFI, resolution and financial innovation.
@@ -2560,7 +2560,7 @@ A global research directory for banking, monetary economics, financial instituti
 - [Bank of England Research](https://www.bankofengland.co.uk/research).
 - [Bank of Canada Research](https://www.bankofcanada.ca/research/).
 - [Deutsche Bundesbank Research](https://www.bundesbank.de/en/publications/research).
-- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications).
+- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications/publications).
 - [Banca d'Italia](https://www.bancaditalia.it/pubblicazioni/index.html).
 - [Bank of Japan Research](https://www.boj.or.jp/en/research/).
 - [Reserve Bank of India](https://www.rbi.org.in/) and [Database on Indian Economy](https://data.rbi.org.in/).
@@ -2660,7 +2660,7 @@ Profiles and portraits should be verified through the linked university or insti
 - [Lars E. O. Svensson](https://larseosvensson.se/) — inflation targeting and monetary policy.
 - [Markus K. Brunnermeier](https://markus.scholar.princeton.edu/) — financial crises and systemic risk.
 - [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-b-gorton) — banking panics and shadow banking.
-- [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-rajan) — banking and financial development.
+- [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-g-rajan) — banking and financial development.
 - [Douglas W. Arner](https://www.law.hku.hk/faculty/douglas-w-arner/) — FinTech and financial regulation.
 - [Ross P. Buckley](https://www.unsw.edu.au/staff/ross-buckley) — digital finance and regulation.
 
@@ -2849,7 +2849,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Feedzai](https://www.feedzai.com/) — AI-driven financial crime and fraud prevention.
 - [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management) — financial crime management.
 - [ComplyAdvantage](https://complyadvantage.com/) — sanctions, adverse media and AML intelligence.
-- [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check) — risk intelligence and screening.
+- [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions) — risk intelligence and screening.
 - [LexisNexis Risk Solutions](https://risk.lexisnexis.com/) — identity, fraud and risk data.
 - [Fenergo](https://www.fenergo.com/) — client lifecycle management and KYC.
 - [SAS AML](https://www.sas.com/en_us/industry/banking.html) — AML analytics and monitoring.
@@ -2886,7 +2886,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 
 ### Cybersecurity, identity, cryptography and resilience
 
-- **Identity and privileged access:** [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
+- **Identity and privileged access:** [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
 - **Secrets, keys and hardware security:** [HashiCorp Vault](https://www.hashicorp.com/products/vault), [Thales](https://cpl.thalesgroup.com/), [Utimaco](https://utimaco.com/), [Entrust](https://www.entrust.com/) and cloud HSM/KMS services.
 - **Endpoint, network and cloud defence:** [CrowdStrike](https://www.crowdstrike.com/), [Palo Alto Networks](https://www.paloaltonetworks.com/), [Fortinet](https://www.fortinet.com/), [Zscaler](https://www.zscaler.com/), [Wiz](https://www.wiz.io/) and [Microsoft Defender](https://www.microsoft.com/en-us/security/business).
 - **SIEM, SOAR and detection:** [Splunk](https://www.splunk.com/), [Microsoft Sentinel](https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel), [Elastic Security](https://www.elastic.co/security), [IBM QRadar](https://www.ibm.com/products/qradar-siem) and [Wazuh](https://wazuh.com/).
@@ -2905,7 +2905,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 ### Integration, APIs, middleware and developer tooling
 
 - API gateways and management: [Kong](https://konghq.com/), [Apigee](https://cloud.google.com/apigee), [Azure API Management](https://azure.microsoft.com/en-us/products/api-management), [WSO2](https://wso2.com/) and [Gravitee](https://www.gravitee.io/).
-- Integration and messaging: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://www.redhat.com/en/technologies/cloud-computing/openshift/integration) and [RabbitMQ](https://www.rabbitmq.com/).
+- Integration and messaging: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://catalog.redhat.com/en/platform/red-hat-openshift) and [RabbitMQ](https://www.rabbitmq.com/).
 - Workflow and business process: [Camunda](https://camunda.com/), [Temporal](https://temporal.io/), [Netflix Conductor](https://conductor-oss.org/) and [Flowable](https://www.flowable.com/).
 - Developer tools: [Git](https://git-scm.com/), [GitHub](https://github.com/), [GitLab](https://about.gitlab.com/), [Postman](https://www.postman.com/), [Insomnia](https://insomnia.rest/), [OpenAPI](https://www.openapis.org/), [AsyncAPI](https://www.asyncapi.com/) and [Backstage](https://backstage.io/).
 - Testing: [JUnit](https://junit.org/), [pytest](https://pytest.org/), [Playwright](https://playwright.dev/), [Cypress](https://www.cypress.io/), [WireMock](https://wiremock.org/), [Pact](https://pact.io/) and [k6](https://k6.io/).
@@ -3188,8 +3188,8 @@ A global directory of financial, banking, economic, market, company, research an
 - [FFIEC Call Reports](https://cdr.ffiec.gov/) — US bank regulatory reports and institution-level data.
 - [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
 - [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
-- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data) — EU bank risk, transparency and supervisory datasets.
-- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-analysis-and-data/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [EBA Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis) — EU bank risk, transparency and supervisory datasets.
+- [EBA Transparency Exercise](https://eba.europa.eu/risk-and-data-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
 - [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
 - [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
 - [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
@@ -3206,10 +3206,10 @@ A global directory of financial, banking, economic, market, company, research an
 - [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) — structured XBRL-derived primary financial statement data, updated quarterly; reconcile with filings.
 - [US Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — public debt, Treasury securities, receipts, spending and cash.
 - [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — futures and options positioning.
-- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives/index-quarterly-report-on-bank-trading-and-derivatives.html) — US bank derivatives and trading activity.
+- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives-activities/index-quarterly-report-on-bank-trading-and-derivatives-activities.html) — US bank derivatives and trading activity.
 - [OpenFIGI](https://www.openfigi.com/) — instrument identifier mapping.
 - [GLEIF LEI API](https://www.gleif.org/en/lei-data/gleif-api) — global legal-entity identifiers and reference data.
-- [ESMA Data](https://www.esma.europa.eu/data) — EU securities, funds, derivatives and supervisory datasets.
+- [ESMA Data](https://www.esma.europa.eu/esmas-activities/data/statistical-information) — EU securities, funds, derivatives and supervisory datasets.
 - [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
 ### 26.4 Company financials, filings, ownership and private markets
@@ -3271,7 +3271,7 @@ A global directory of financial, banking, economic, market, company, research an
 - [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) — factor returns and portfolio datasets for asset pricing.
 - [AQR Data Sets](https://www.aqr.com/Insights/Datasets) — datasets accompanying quantitative research.
 - [NBER Data](https://www.nber.org/research/data) — economic and financial research datasets.
-- [AEA Data and Code Repository](https://www.openicpsr.org/aea) — replication data and code for AEA publications.
+- [AEA Data and Code Repository](https://aeadataeditor.github.io/) — replication data and code for AEA publications.
 - [Jordà-Schularick-Taylor Macrohistory Database](https://www.macrohistory.net/database/) — long-run macro-financial history, credit and crises.
 - [Global Financial Data](https://www.globalfinancialdata.com/) — commercial long-run historical financial series.
 - [World Inequality Database](https://wid.world/) — income and wealth distribution.
@@ -3420,7 +3420,7 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
 - [Docker](https://docs.docker.com/) · [Kubernetes](https://kubernetes.io/docs/) · [Terraform](https://developer.hashicorp.com/terraform/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)
-- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/lerianstudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
+- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://docs.lerian.studio/) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Implementation note:** Public documentation, a standard or a sandbox does not grant production access or regulatory permission. Confirm jurisdiction, provider onboarding, customer consent, contracts, scheme rules, security requirements and data rights before any live integration.
 
