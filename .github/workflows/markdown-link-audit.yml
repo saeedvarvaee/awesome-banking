@@ -12,6 +12,16 @@ on:
       - 'scripts/check-markdown-links.mjs'
       - 'scripts/create-link-health-issue.mjs'
       - '.github/workflows/markdown-link-audit.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'docs/**/*.md'
+      - 'README*.md'
+      - 'src/content/**/*.md'
+      - 'scripts/check-markdown-links.mjs'
+      - 'scripts/create-link-health-issue.mjs'
+      - '.github/workflows/markdown-link-audit.yml'
   schedule:
     - cron: '41 7 * * 1'
   workflow_dispatch:
@@ -56,7 +66,7 @@ jobs:
           retention-days: 90
 
       - name: Open or update issue for confirmed broken links
-        if: always() && steps.links.outcome == 'failure'
+        if: always() && steps.links.outcome == 'failure' && github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/create-link-health-issue.mjs
