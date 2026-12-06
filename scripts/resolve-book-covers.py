@@ -73,12 +73,8 @@ def image_extension(data: bytes, content_type: str) -> str | None:
             if extension == ".webp" and len(data) >= 12 and data[8:12] != b"WEBP":
                 continue
             return extension
-    if content_type == "image/jpeg":
-        return ".jpg"
-    if content_type == "image/png":
-        return ".png"
-    if content_type == "image/webp":
-        return ".webp"
+    if len(data) >= 12 and data[4:8] == b"ftyp" and b"avif" in data[8:16]:
+        return ".avif"
     return None
 
 
@@ -139,13 +135,13 @@ def google_books_cover(record: dict[str, str], isbn: str | None) -> tuple[str, s
         overlap = len(title_tokens & candidate_tokens) / max(1, len(title_tokens))
         if overlap < 0.62:
             continue
-        authors = " ".join(info.get("authors", [])).lower()
+        authors = " ".join(info.get("authors") or []).lower()
         expected_author = record["author"].lower()
         author_tokens = {token for token in re.findall(r"[a-z]{3,}", expected_author)}
         author_match = not author_tokens or bool(author_tokens & set(re.findall(r"[a-z]{3,}", authors)))
         if not author_match and overlap < 0.86:
             continue
-        links = info.get("imageLinks", {})
+        links = info.get("imageLinks") or {}
         image_url = links.get("thumbnail") or links.get("smallThumbnail")
         if image_url:
             image_url = image_url.replace("http://", "https://")
