@@ -115,10 +115,12 @@ for (const file of htmlFiles) {
     const attrs = attributes(tag);
     if (name === 'input' && ['hidden', 'submit', 'button', 'reset', 'image'].includes((attrs.type ?? 'text').toLowerCase())) continue;
     totals.controls += 1;
+    const wrappedByLabel = labels.some(label => label.start <= match.index && label.end >= match.index + tag.length && label.text.length > 0);
     const named = Boolean(
       attrs['aria-label']?.trim() ||
       attrs['aria-labelledby']?.trim() ||
       (attrs.id && labelFor.has(attrs.id)) ||
+      wrappedByLabel ||
       (name === 'input' && attrs.title?.trim())
     );
     if (named) totals.namedControls += 1;
