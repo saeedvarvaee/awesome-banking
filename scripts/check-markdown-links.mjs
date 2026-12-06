@@ -1,6 +1,7 @@
 import { readFile, readdir, mkdir, writeFile, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { extractExternalUrlCandidates, normalizeExternalUrl } from './lib/markdown-processing.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const markdownFiles = [];
@@ -25,21 +26,12 @@ for (const name of ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.m
 const urls = new Map();
 for (const file of [...new Set(markdownFiles)].sort()) {
   const source = await readFile(file, 'utf8');
-  const withoutFences = source.replace(/^\s*```[\s\S]*?^\s*```\s*$/gm, '').replace(/`[^`\n]*`/g, '');
-  const candidates = [];
-  const markdownLink = /\]\(\s*(https?:\/\/[^\s)]+)/g;
-  const angleLink = /<((?:https?:\/\/)[^>]+)>/g;
-  for (const match of withoutFences.matchAll(markdownLink)) candidates.push({ url: match[1], index: match.index });
-  for (const match of withoutFences.matchAll(angleLink)) candidates.push({ url: match[1], index: match.index });
-  for (const candidate of candidates) {
-    const raw = candidate.url.replaceAll('&amp;', '&').replace(/[.,;!?]+$/g, '');
-    let parsed;
-    try { parsed = new URL(raw); } catch { continue; }
-    if (!['http:', 'https:'].includes(parsed.protocol)) continue;
-    if (parsed.hostname === 'translate.google.com') continue;
-    parsed.hash = '';
+  for (const candidate of extractExternalUrlCandidates(source)) {
+    const raw = candidate.url;
+    const parsed = normalizeExternalUrl(raw);
+    if (!parsed || parsed.hostname === 'translate.google.com') continue;
     const normalized = parsed.toString();
-    const line = withoutFences.slice(0, candidate.index).split('\n').length;
+    const line = candidate.line;
     const relativePath = path.relative(root, file).split(path.sep).join('/');
     const sourceRef = relativePath + ':' + line;
     if (!urls.has(normalized)) urls.set(normalized, { id: 'markdown:' + urls.size, title: raw, publisher: parsed.hostname, url: normalized, linkType: 'markdown-reference', sourceRefs: [sourceRef] });
