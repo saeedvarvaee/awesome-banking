@@ -98,3 +98,23 @@ The project remains educational and informational. Inclusion is not endorsement,
 - [Contributor guide](../CONTRIBUTING.md)
 - [Project governance](../GOVERNANCE.md)
 - [Content operations](CONTENT_OPERATIONS.md)
+
+
+## 9. Seven-language editorial review register
+
+The public site publishes English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French editions. The canonical taxonomy and resource records remain in English. The generated localization registry covers 35 categories, 659 canonical topics and 673 resources across six non-English target editions.
+
+Coverage validation and editorial approval are separate states:
+
+- Generated topic names and resource display titles are machine-translated. Their current review state is **pending native-speaker review**.
+- Category titles/descriptions and resource summaries are maintained in locale-specific source files. They also require a recorded native-speaker review. Manual authorship is not proof of independent linguistic validation.
+- Automated checks verify record presence, expected counts, non-empty strings and structural alignment. They do not assess idiomatic quality, semantic equivalence, terminology, regional appropriateness or cultural nuance.
+- Official publication titles, publisher names, trademarks, DOI values, standards identifiers, product names and version strings remain canonical. A localized display title must not replace or obscure the source title.
+
+The public status register is available at /[locale]/localization-review/ for all seven locales. It reports actual registry counts and explicitly labels human review as pending until evidence is recorded. It is a status and workflow page, not a claim that translations have already been reviewed.
+
+### Required evidence for native-speaker approval
+
+For every reviewed batch, record the locale, reviewer GitHub identity, language competence, review date, exact category/resource IDs or topic ranges, source version/commit, outcome, terminology decisions, corrections and primary-source references where relevant. Keep reviewed and unreviewed records distinguishable. Do not approve an entire locale based on a sample.
+
+Use the Localization review GitHub issue template to claim a bounded batch. A review is complete only when the corresponding corrections are merged and reviewer evidence is linked from the issue or pull request.
