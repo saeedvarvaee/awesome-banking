@@ -37,7 +37,7 @@ Typical functions include party/customer master, account opening, product config
 ### Global and enterprise platforms
 - [Temenos Core](https://www.temenos.com/products/core-banking/)
 - [Oracle Financial Services / FLEXCUBE](https://www.oracle.com/financial-services/)
-- [Infosys Finacle](https://www.edgeverve.com/finacle/)
+- [Infosys Finacle](https://www.edgeverve.com/)
 - [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs)
 - [FIS](https://www.fisglobal.com/)
 - [Fiserv](https://www.fiserv.com/)
@@ -84,7 +84,7 @@ Platforms:
 - [Backbase](https://www.backbase.com/) — engagement banking and digital journeys.
 - [Q2](https://www.q2.com/) and [Alkami](https://www.alkami.com/) — digital banking.
 - [CR2](https://www.cr2.com/) — digital banking and card services.
-- [Temenos Digital](https://www.temenos.com/), [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) and [Finacle Digital Engagement](https://www.edgeverve.com/finacle/).
+- [Temenos Digital](https://www.temenos.com/), [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) and [Finacle Digital Engagement](https://www.edgeverve.com/).
 - [nCino](https://www.ncino.com/) — cloud banking and commercial lending workflows.
 - [Salesforce Financial Services Cloud](https://www.salesforce.com/financial-services/) and [Microsoft Dynamics 365](https://www.microsoft.com/en-us/dynamics-365/) — CRM and relationship management.
 
@@ -123,7 +123,7 @@ Platforms: [Kyriba](https://www.kyriba.com/), [FIS](https://www.fisglobal.com/),
 
 Financial crime systems combine identity resolution, customer due diligence, beneficial ownership, sanctions and PEP screening, adverse media, transaction monitoring, behavioural analytics, device intelligence, fraud scoring, case management, investigation, suspicious activity reporting and audit evidence.
 
-Platforms include [NICE Actimize](https://www.niceactimize.com/), [Feedzai](https://www.feedzai.com/), [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management), [ComplyAdvantage](https://complyadvantage.com/), [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check), [LexisNexis Risk Solutions](https://risk.lexisnexis.com/), [Fenergo](https://www.fenergo.com/), [Quantexa](https://www.quantexa.com/), [Hawk](https://hawk.ai/), [Salv](https://salv.com/), [Onfido](https://onfido.com/), [Jumio](https://www.jumio.com/) and [Sumsub](https://sumsub.com/).
+Platforms include [NICE Actimize](https://www.niceactimize.com/), [Feedzai](https://www.feedzai.com/), [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management), [ComplyAdvantage](https://complyadvantage.com/), [LSEG World-Check](https://www.lseg.com/en/risk-intelligence), [LexisNexis Risk Solutions](https://risk.lexisnexis.com/), [Fenergo](https://www.fenergo.com/), [Quantexa](https://www.quantexa.com/), [Hawk](https://hawk.ai/), [Salv](https://salv.com/), [Onfido](https://onfido.com/), [Jumio](https://www.jumio.com/) and [Sumsub](https://sumsub.com/).
 
 Measure detection quality, false positives, missed events, alert ageing, case conversion, investigation time, data coverage, explainability, sanctions-list update latency and audit completeness. Vendor claims about AI accuracy are not a substitute for institution-specific validation.
 
@@ -157,7 +157,7 @@ Mainframe and distributed systems may coexist: IBM z/OS, Linux, Unix, virtual ma
 
 ## 10. Cybersecurity, identity, cryptography and resilience
 
-Identity and privileged access: [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
+Identity and privileged access: [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
 
 Key management and HSM: [HashiCorp Vault](https://www.hashicorp.com/products/vault), [Thales](https://cpl.thalesgroup.com/), [Utimaco](https://utimaco.com/), [Entrust](https://www.entrust.com/) and cloud KMS/HSM services. Map key lifecycle, dual control, separation of duties, rotation, backup, recovery, certificate expiry and compromise response.
 
@@ -187,7 +187,7 @@ Banking use cases include fraud detection, AML alert triage, document processing
 
 API management: [Kong](https://konghq.com/), [Apigee](https://cloud.google.com/apigee), [Azure API Management](https://azure.microsoft.com/en-us/products/api-management), [WSO2](https://wso2.com/) and [Gravitee](https://www.gravitee.io/).
 
-Integration: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://www.redhat.com/en/technologies/cloud-computing/openshift/integration) and [RabbitMQ](https://www.rabbitmq.com/).
+Integration: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://www.redhat.com/en/technologies/cloud-computing/openshift) and [RabbitMQ](https://www.rabbitmq.com/).
 
 Workflow: [Camunda](https://camunda.com/), [Temporal](https://temporal.io/), [Conductor](https://conductor-oss.org/) and [Flowable](https://www.flowable.com/).
 
