@@ -178,7 +178,28 @@ if (await exists(sitemapPath)) {
   if (actualUrls.size !== locations.length) failures.push('Sitemap contains duplicate <loc> entries.');
   for (const url of expectedUrls) if (!actualUrls.has(url)) failures.push('Sitemap is missing required route: ' + url);
   for (const url of actualUrls) if (!expectedUrls.has(url)) failures.push('Sitemap contains an unexpected route: ' + url);
+  if (sitemapEntries.length !== locations.length) failures.push('Sitemap <url> entry count does not match its <loc> count.');
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
+  for (const entry of sitemapEntries) {
+    const loc = entry.match(/<loc>([^<]+)<\\/loc>/)?.[1];
+    if (!loc) continue;
+    const parsedLoc = new URL(loc);
+    const route = parsedLoc.pathname.slice(basePath.length);
+    const localeMatch = route.match(/^\\/(en|fa|ar|zh-cn|es|hi|fr)\\/(.*)$/);
+    if (!localeMatch) continue;
+    const suffix = localeMatch[2];
+    for (const locale of locales) {
+      const language = locale === 'zh-cn' ? 'zh-CN' : locale;
+      const expectedHref = siteOrigin.origin + basePath + '/' + locale + '/' + suffix;
+      if (!entry.includes('hreflang="' + language + '" href="' + expectedHref + '"')) {
+        failures.push('Sitemap entry is missing or misdirects hreflang ' + language + ' for ' + loc);
+      }
+    }
+    const expectedDefault = siteOrigin.origin + basePath + '/en/' + suffix;
+    if (!entry.includes('hreflang="x-default" href="' + expectedDefault + '"')) {
+      failures.push('Sitemap entry has an incorrect x-default target for ' + loc);
+    }
+  }
   for (const url of locations) {
     try {
       const parsed = new URL(url);
