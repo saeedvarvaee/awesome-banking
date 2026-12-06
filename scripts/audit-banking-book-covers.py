@@ -167,15 +167,14 @@ def verify_book(book: dict) -> dict:
         result["verified_url"] = book["source_url"]
         result["provider"] = urllib.parse.urlparse(book["source_url"]).netloc
         result["status"] = "verified-source"
-        source_is_valid = True
+        return result
     except Exception as error:
         result["errors"].append(f"source: {type(error).__name__}: {error}")
-    # Cross-check every title against Google Books, not only broken URLs. When a
-    # matching bibliographic result has a valid cover, prefer that title-aware
-    # image over an ISBN endpoint that might resolve to the wrong edition.
+    # Only spend discovery requests on failed or placeholder cover endpoints.
+    # This avoids rate-limiting providers for titles that already have a valid image.
     providers = (
-        ("Open Library search", open_library_candidates, "verified-open-library-match" if source_is_valid else "verified-open-library-fallback", "openlibrary.org"),
-        ("Google Books", google_books_candidates, "verified-google-books-match" if source_is_valid else "verified-google-books-fallback", "books.google.com"),
+        ("Open Library search", open_library_candidates, "verified-open-library-fallback", "openlibrary.org"),
+        ("Google Books", google_books_candidates, "verified-google-books-fallback", "books.google.com"),
     )
     for provider_name, discover, status, provider_domain in providers:
         try:
