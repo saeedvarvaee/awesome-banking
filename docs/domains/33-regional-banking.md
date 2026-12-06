@@ -50,7 +50,7 @@ These bodies establish standards and comparative frameworks. Their standards do 
 - [Basel Committee on Banking Supervision](https://www.bis.org/bcbs/) — Basel capital, liquidity, leverage, supervisory review, disclosure and operational resilience standards.
 - [Basel Framework](https://www.bis.org/basel_framework/) — consolidated prudential standards.
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, resolution, non-bank finance and cross-border coordination.
-- [Committee on Payments and Market Infrastructures](https://www.bis.org/cpmi/) — payments, clearing and settlement.
+- [Committee on Payments and Market Infrastructures](https://www.bis.org/committees/cpmi/overview) — payments, clearing and settlement.
 - [Financial Action Task Force](https://www.fatf-gafi.org/) — AML/CFT standards, mutual evaluations and country monitoring.
 - [Egmont Group](https://egmontgroup.org/) — cooperation among financial intelligence units.
 - [International Association of Deposit Insurers](https://www.iadi.org/) — deposit-insurance principles and member authorities.

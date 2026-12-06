@@ -36,8 +36,8 @@ This domain helps readers identify who defines a term, in which context, under w
 
 - [CPMI Glossary](https://www.bis.org/committees/cpmi/glossary.htm) — terminology for payment, clearing and settlement systems, including RTGS, CCP, CSD, DvP and PvP.
 - [BIS Red Book Statistics](https://www.bis.org/statistics/payment_stats.htm) — payment, clearing and securities settlement statistics and methodological material.
-- [CPMI Publications](https://www.bis.org/cpmi/publ.htm) — policy reports and technical references on payment systems and financial market infrastructures.
-- [CPMI-IOSCO Principles for Financial Market Infrastructures](https://www.bis.org/cpmi/publ/d101a.htm) — principles and explanatory terminology for systemically important FMIs.
+- [CPMI Publications](https://www.bis.org/committees/cpmi/overviewpubl.htm) — policy reports and technical references on payment systems and financial market infrastructures.
+- [CPMI-IOSCO Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/overviewpubl/d101a.htm) — principles and explanatory terminology for systemically important FMIs.
 - [ISO 20022](https://www.iso20022.org/) — financial messaging standard, message definitions, business concepts and data dictionary.
 - [ISO 20022 Message Definitions](https://www.iso20022.org/iso-20022-message-definitions) — message definitions and catalogue.
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging standards, reference data and implementation material.
@@ -199,7 +199,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [BIS Research](https://www.bis.org/list/research/index.htm) — research on tokenised money, unified ledgers and digital financial infrastructure.
 - [IMF Fintech](https://www.imf.org/en/Topics/fintech) — crypto-assets, CBDCs and digital financial policy.
 - [OECD Crypto-Asset Reporting Framework](https://www.oecd.org/tax/automatic-exchange/crypto-asset-reporting-framework/) — tax transparency framework and crypto-asset reporting definitions.
-- [CPMI Publications](https://www.bis.org/cpmi/publ.htm) — payment-system and settlement implications of tokenisation and digital money.
+- [CPMI Publications](https://www.bis.org/committees/cpmi/overviewpubl.htm) — payment-system and settlement implications of tokenisation and digital money.
 - [Ethereum Developer Documentation](https://ethereum.org/en/developers/docs/) — technical concepts, smart contracts, accounts, transactions and execution.
 - [Bitcoin Developer Documentation](https://developer.bitcoin.org/) — Bitcoin protocol, transactions, scripts and network terminology.
 - [Hyperledger](https://www.hyperledger.org/) — enterprise distributed-ledger technologies and technical references.
@@ -280,7 +280,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [EBA ICT and Security Risk](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-ict-and-security-risk-management) — ICT and security risk-management guidance.
 - [Digital Operational Resilience Act (DORA)](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en) — EU regulatory framework for digital operational resilience in financial entities.
 - [FSB](https://www.fsb.org/) — cyber terminology relevant to financial stability and financial institutions.
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm) — cyber resilience for financial market infrastructures.
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm) — cyber resilience for financial market infrastructures.
 
 ### 18. Multilingual Terminology and Translation Resources
 
