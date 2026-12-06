@@ -13,6 +13,7 @@ The resolver is deliberately build-time and static-first:
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import html
 import json
@@ -31,7 +32,7 @@ MANIFEST = ROOT / "src/data/book-cover-manifest.json"
 PUBLIC = ROOT / "public/images/book-covers/banking-fundamentals"
 REPORT = ROOT / "reports/book-cover-audit.json"
 USER_AGENT = "AwesomeBankingBookCoverAudit/1.0 (https://github.com/saeedvarvaee/awesome-banking)"
-TIMEOUT = 18
+TIMEOUT = 9
 MAX_BYTES = 8 * 1024 * 1024
 IMAGE_SIGNATURES = (
     (b"\xff\xd8\xff", ".jpg"),
@@ -246,31 +247,27 @@ def main() -> int:
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
 
-    covers: dict[str, dict[str, Any]] = {}
-    audit_rows: list[dict[str, Any]] = []
-    for index, record in enumerate(records, start=1):
+    def resolve_one(item: tuple[int, dict[str, str]]) -> tuple[str, dict[str, Any], dict[str, Any]]:
+        index, record = item
         slug = re.sub(r"[^a-z0-9]+", "-", record["title"].lower()).strip("-")[:72]
         isbn = clean_isbn(record["image_url"])
         resolved: tuple[str, str] | None = None
 
-        # Prefer a publisher/library URL already curated in the canonical source.
+        # Prefer an already curated image only when it is a real image response.
         if not args.offline:
             current = request_bytes(record["image_url"], "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
             if current and image_extension(*current):
                 resolved = (record["image_url"], "Existing curated cover URL")
 
-        # An ISBN-keyed Google Books search is more precise than a title-only search.
         if not args.offline and not resolved:
             resolved = google_books_cover(record, isbn)
             time.sleep(max(0.0, args.delay))
-
         if not args.offline and not resolved:
             resolved = openlibrary_cover(record, isbn)
             time.sleep(max(0.0, args.delay))
 
-        saved_path: str
-        kind: str
-        source_name: str
+        source_name = "Awesome Banking original artwork"
+        kind = "generated-placeholder"
         if resolved:
             image_url, source_name = resolved
             downloaded = request_bytes(image_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
@@ -278,7 +275,6 @@ def main() -> int:
             if downloaded and extension:
                 target = PUBLIC / f"{slug}{extension}"
                 target.write_bytes(downloaded[0])
-                saved_path = target.relative_to(ROOT / "public").as_posix()
                 kind = "publisher-cover"
             else:
                 resolved = None
@@ -286,17 +282,15 @@ def main() -> int:
         if not resolved:
             target = PUBLIC / f"{slug}.svg"
             placeholder_svg(record, target, index)
-            saved_path = target.relative_to(ROOT / "public").as_posix()
-            kind = "generated-placeholder"
-            source_name = "Awesome Banking original artwork"
 
-        covers[record["title"]] = {
+        saved_path = target.relative_to(ROOT / "public").as_posix()
+        manifest_entry = {
             "path": saved_path,
             "kind": kind,
             "source": source_name,
             "isbn13": isbn,
         }
-        audit_rows.append({
+        audit_entry = {
             "index": index,
             "title": record["title"],
             "author": record["author"],
@@ -305,8 +299,19 @@ def main() -> int:
             "source": source_name,
             "local_path": saved_path,
             "source_url": resolved[0] if resolved else None,
-        })
-        print(f"[{index:02d}/50] {kind}: {record['title']}")
+        }
+        return record["title"], manifest_entry, audit_entry
+
+    # Bounded concurrency keeps the build practical while avoiding an API burst.
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        results = list(executor.map(resolve_one, enumerate(records, start=1)))
+
+    covers: dict[str, dict[str, Any]] = {}
+    audit_rows: list[dict[str, Any]] = []
+    for title, manifest_entry, audit_entry in results:
+        covers[title] = manifest_entry
+        audit_rows.append(audit_entry)
+        print(f'[{audit_entry["index"]:02d}/50] {audit_entry["kind"]}: {title}')
 
     manifest = {"schemaVersion": 1, "generatedBy": "scripts/resolve-book-covers.py", "covers": covers}
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
