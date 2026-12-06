@@ -33,7 +33,8 @@
     "test:unit": "node --test scripts/lib/*.test.mjs",
     "check:action-pins": "node scripts/check-action-pins.mjs",
     "resolve:book-covers": "python scripts/resolve-book-covers.py",
-    "prebuild": "python scripts/resolve-book-covers.py"
+    "prebuild": "python scripts/resolve-book-covers.py",
+    "test:browser": "node scripts/test-live-site.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
@@ -42,6 +43,8 @@
     "@astrojs/check": "0.9.6",
     "@tailwindcss/vite": "4.3.5",
     "tailwindcss": "4.3.5",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "@axe-core/playwright": "4.10.2",
+    "playwright-core": "1.56.1"
   }
 }
