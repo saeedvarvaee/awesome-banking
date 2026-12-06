@@ -346,7 +346,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 - Eswatini — [Central Bank](https://www.centralbank.org.sz/); Central Bank Order; Financial Institutions Act.
 - Lesotho — [Central Bank](https://www.centralbank.org.ls/); Central Bank of Lesotho Act; Financial Institutions Act.
 - Namibia — [Bank of Namibia](https://www.bon.com.na/); Bank of Namibia Act; Banking Institutions Act; Payment System Management Act.
-- South Africa — [SARB](https://www.resbank.co.za/en/home) / [Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) / [FSCA](https://www.fsca.co.za/) / [Corporation for Deposit Insurance](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/Deposit-insurance); SARB Act; Financial Sector Regulation Act 2017 (Twin Peaks); Banks Act 1990; Financial Intelligence Centre Act; National Payment System Act; Financial Markets Act.
+- South Africa — [SARB](https://www.resbank.co.za/en/home) / [Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) / [FSCA](https://www.fsca.co.za/) / [Corporation for Deposit Insurance](https://www.resbank.co.za/en/home/what-we-do/Deposit-insurance/CODI-Frequently-Asked-Questions); SARB Act; Financial Sector Regulation Act 2017 (Twin Peaks); Banks Act 1990; Financial Intelligence Centre Act; National Payment System Act; Financial Markets Act.
 
 ## 10. Oceania and the Pacific
 
@@ -401,7 +401,7 @@ These are not all sovereign states. They are included because their banking, lic
 Islamic banking may be a dedicated system, a dual banking system or a set of licensed windows. Shariah governance does not replace prudential supervision.
 
 - Global standards: [IFSB](https://www.ifsb.org/), [AAOIFI](https://aaoifi.com/), [International Islamic Financial Market](https://www.iifm.net/), [IsDB Institute](https://isdbinstitute.org/).
-- Malaysia — [BNM Islamic Banking](https://www.bnm.gov.my/islamic-banking); Islamic Financial Services Act 2013; Shariah Advisory Council.
+- Malaysia — [BNM Islamic Banking](https://www.bnm.gov.my/en/our-roles/islamic-finance/); Islamic Financial Services Act 2013; Shariah Advisory Council.
 - Bahrain — CBB Rulebook Volume 2; Shariah governance requirements; AAOIFI standards adoption.
 - UAE — Central Bank Higher Shariah Authority; Islamic financial institution standards.
 - Saudi Arabia — SAMA rulebooks and institutional Shariah governance.
