@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { categories, resources } from '../../../data/knowledge';
+import { locales } from '../../../data/locales';
+import { localizedCategoryTitle, localizedCategoryDescription, localizedCategoryTopics } from '../../../data/category-locales';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const copy = {
+  en: { title: 'Search the Knowledge Hub', description: 'Search banking fields and curated resources across the Awesome Banking knowledge hub.', kicker: 'DISCOVER THE KNOWLEDGE BASE', heading: 'Search across banking knowledge', intro: 'Find fields, topics, institutions, research, standards, datasets and tools in one place.', label: 'Search all banking knowledge', placeholder: 'Try payments, liquidity, Basel, tokenization…', categories: 'Knowledge fields', resources: 'Curated resources', home: 'Home', about: 'About', language: 'Language', count: 'matching results', empty: 'No matching results. Try a broader term or another spelling.' },
+  fa: { title: 'جست‌وجوی مرکز دانش', description: 'جست‌وجو در حوزه‌های بانکداری و منابع گزینش‌شده مرکز دانش Awesome Banking.', kicker: 'جست‌وجو در پایگاه دانش', heading: 'جست‌وجو در دانش بانکداری', intro: 'حوزه‌ها، موضوعات، نهادها، پژوهش‌ها، استانداردها، داده‌ها و ابزارها را یکجا پیدا کنید.', label: 'جست‌وجو در تمام دانش بانکداری', placeholder: 'مثلاً پرداخت، نقدینگی، بازل، توکن‌سازی...', categories: 'حوزه‌های دانش', resources: 'منابع گزینش‌شده', home: 'خانه', about: 'درباره پروژه', language: 'زبان', count: 'نتیجه مرتبط', empty: 'نتیجه‌ای پیدا نشد. عبارت گسترده‌تر یا املای دیگری را امتحان کنید.' },
+  ar: { title: 'البحث في مركز المعرفة', description: 'ابحث في المجالات المصرفية والمصادر المختارة في مركز Awesome Banking.', kicker: 'اكتشف قاعدة المعرفة', heading: 'ابحث في المعرفة المصرفية', intro: 'اعثر على المجالات والموضوعات والمؤسسات والأبحاث والمعايير والبيانات والأدوات في مكان واحد.', label: 'ابحث في جميع المعارف المصرفية', placeholder: 'جرّب المدفوعات أو السيولة أو بازل...', categories: 'مجالات المعرفة', resources: 'مصادر منتقاة', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', count: 'نتائج مطابقة', empty: 'لم يتم العثور على نتائج. جرّب عبارة أوسع أو تهجئة أخرى.' },
+  'zh-cn': { title: '搜索知识中心', description: '搜索 Awesome Banking 知识中心的银行领域与精选资源。', kicker: '探索知识库', heading: '搜索银行业知识', intro: '在一个地方查找领域、主题、机构、研究、标准、数据集和工具。', label: '搜索全部银行业知识', placeholder: '试试支付、流动性、巴塞尔、代币化……', categories: '知识领域', resources: '精选资源', home: '首页', about: '关于项目', language: '语言', count: '条匹配结果', empty: '没有找到匹配结果。请尝试更宽泛的词语或其他拼写。' },
+  es: { title: 'Buscar en el centro de conocimiento', description: 'Busque áreas bancarias y recursos seleccionados en Awesome Banking.', kicker: 'EXPLORAR LA BASE DE CONOCIMIENTO', heading: 'Buscar conocimientos bancarios', intro: 'Encuentre áreas, temas, instituciones, investigaciones, normas, datos y herramientas.', label: 'Buscar en todo el conocimiento bancario', placeholder: 'Pruebe pagos, liquidez, Basilea, tokenización…', categories: 'Áreas de conocimiento', resources: 'Recursos seleccionados', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma', count: 'resultados coincidentes', empty: 'No hay resultados. Pruebe un término más amplio u otra escritura.' },
+  hi: { title: 'ज्ञान केंद्र में खोजें', description: 'Awesome Banking में बैंकिंग क्षेत्रों और चुने हुए संसाधनों को खोजें।', kicker: 'ज्ञान आधार खोजें', heading: 'बैंकिंग ज्ञान में खोजें', intro: 'क्षेत्र, विषय, संस्थान, शोध, मानक, डेटा और उपकरण एक ही जगह खोजें।', label: 'संपूर्ण बैंकिंग ज्ञान खोजें', placeholder: 'भुगतान, तरलता, बेसल, टोकनीकरण खोजें…', categories: 'ज्ञान के क्षेत्र', resources: 'चयनित संसाधन', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', count: 'मिलते-जुलते परिणाम', empty: 'कोई परिणाम नहीं मिला। व्यापक शब्द या दूसरी वर्तनी आज़माएँ।' },
+  fr: { title: 'Rechercher dans le centre de connaissances', description: 'Recherchez des domaines bancaires et des ressources sélectionnées dans Awesome Banking.', kicker: 'EXPLORER LA BASE DE CONNAISSANCES', heading: 'Rechercher dans les connaissances bancaires', intro: 'Trouvez domaines, sujets, institutions, recherches, normes, données et outils.', label: 'Rechercher dans toutes les connaissances bancaires', placeholder: 'Essayez paiements, liquidité, Bâle, tokenisation…', categories: 'Domaines de connaissance', resources: 'Ressources sélectionnées', home: 'Accueil', about: 'À propos', language: 'Langue', count: 'résultats correspondants', empty: 'Aucun résultat. Essayez un terme plus général ou une autre orthographe.' },
+}[locale];
+const base = import.meta.env.BASE_URL;
+const categoryItems = categories.map((category) => ({
+  kind: 'category',
+  title: localizedCategoryTitle(category, locale),
+  description: localizedCategoryDescription(category, locale),
+  keywords: localizedCategoryTopics(category, locale).join(' '),
+  href: base + locale + '/knowledge/' + category.id + '/',
+  label: copy.categories,
+}));
+const resourceItems = resources.map((resource) => ({
+  kind: 'resource',
+  title: resource.title,
+  description: resource.description ?? '',
+  keywords: [resource.publisher, resource.type, ...(resource.categories ?? [])].filter(Boolean).join(' '),
+  href: resource.url,
+  label: copy.resources,
+}));
+const items = [...categoryItems, ...resourceItems];
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.description}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main id="main-content" class="global-search-page">
+    <section class="search-hero">
+      <div class="search-hero-inner">
+        <p class="search-kicker">{copy.kicker}</p>
+        <h1>{copy.heading}</h1>
+        <p class="search-intro">{copy.intro}</p>
+        <form class="global-search-form" role="search" action={base + locale + '/search/'} method="get">
+          <label for="global-search-input">{copy.label}</label>
+          <div class="global-search-control">
+            <input id="global-search-input" name="q" type="search" placeholder={copy.placeholder} autocomplete="off" />
+            <button type="submit">{copy.label}</button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <section class="search-results-section" aria-labelledby="search-results-heading">
+      <div class="search-results-heading">
+        <h2 id="search-results-heading">{copy.categories} &amp; {copy.resources}</h2>
+        <p id="search-result-count" data-label={copy.count} role="status" aria-live="polite">{items.length} {copy.count}</p>
+      </div>
+      <p id="search-empty" class="search-empty" hidden>{copy.empty}</p>
+      <ul class="search-results-list" id="search-results-list">
+        {items.map((item) => <li class="search-result" data-search={(item.title + ' ' + item.description + ' ' + item.keywords).toLocaleLowerCase(locale)}>
+          <span class="search-result-type">{item.label}</span>
+          <h3><a href={item.href} {...(item.kind === 'resource' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{item.title}</a></h3>
+          <p>{item.description}</p>
+        </li>)}
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><span>Awesome Banking</span><span>Independent · Curated · Multilingual</span></div></footer>
+  <script>
+    const input = document.querySelector<HTMLInputElement>('#global-search-input');
+    const form = document.querySelector<HTMLFormElement>('.global-search-form');
+    const results = [...document.querySelectorAll<HTMLElement>('.search-result')];
+    const count = document.querySelector<HTMLElement>('#search-result-count');
+    const empty = document.querySelector<HTMLElement>('#search-empty');
+    const normalize = (value: string) => value.normalize('NFKC').toLocaleLowerCase()
+      .replace(/[\u064A\u0649]/g, '\u06CC')
+      .replace(/\u0643/g, '\u06A9')
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/[\u200c\u200d\u200e\u200f]/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+    const params = new URLSearchParams(window.location.search);
+    if (input) input.value = params.get('q') ?? '';
+    const runSearch = () => {
+      const terms = normalize(input?.value ?? '').split(' ').filter(Boolean);
+      let visible = 0;
+      for (const result of results) {
+        const haystack = normalize(result.dataset.search ?? '');
+        const matches = terms.every((term) => haystack.includes(term));
+        result.hidden = !matches;
+        if (matches) visible += 1;
+      }
+      if (count) count.textContent = visible + ' ' + (count.dataset.label ?? '');
+      if (empty) empty.hidden = visible !== 0;
+    };
+    input?.addEventListener('input', runSearch);
+    form?.addEventListener('submit', (event) => { event.preventDefault(); runSearch(); });
+    runSearch();
+  </script>
+  <style>
+    .global-search-page{background:#f5f7fa;color:#0b1220}
+    .search-hero{padding:clamp(3.5rem,8vw,6.5rem) 1.25rem;background:radial-gradient(ellipse at 82% 12%,rgb(214 179 106 / 15%),transparent 35%),linear-gradient(120deg,#0b1220,#182538 70%,#21344b);color:#fff}
+    .search-hero-inner,.search-results-section{width:min(100%,1160px);margin-inline:auto}
+    .search-kicker{color:#d6b36a;font:600 .75rem/1.5 var(--font-mono,monospace);letter-spacing:.13em}
+    .search-hero h1{max-width:900px;margin:.8rem 0;font-size:clamp(2.2rem,6vw,4.6rem);line-height:1.08;letter-spacing:-.045em}
+    [dir=rtl] .search-hero h1{letter-spacing:0}
+    .search-intro{max-width:68ch;color:#d0d5dd;line-height:1.8}
+    .global-search-form{max-width:850px;margin-top:2.5rem}
+    .global-search-form>label{display:block;margin-bottom:.6rem;color:#fff;font-size:.9rem;font-weight:650}
+    .global-search-control{display:flex;gap:.65rem}
+    .global-search-control input{flex:1;min-width:0;min-height:54px;padding:.8rem 1rem;border:1px solid #d0d5dd;border-radius:4px;background:#fff;color:#0b1220;font:inherit}
+    .global-search-control button{min-width:110px;padding:.7rem 1rem;border:1px solid #d6b36a;border-radius:4px;background:#d6b36a;color:#0b1220;font-weight:700;cursor:pointer}
+    .global-search-control :focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .search-results-section{padding:clamp(2.5rem,6vw,4.5rem) 1.25rem}
+    .search-results-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .search-results-heading h2{margin:0;font-size:clamp(1.4rem,3vw,2rem)}
+    .search-results-heading p{color:#596579;font-size:.9rem}
+    .search-results-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0 0;padding:0;list-style:none}
+    .search-result{min-width:0;padding:1.25rem;border:1px solid #d9dee7;background:#fff}
+    .search-result-type{color:#80612e;font-size:.75rem;font-weight:700}
+    .search-result h3{margin:.5rem 0;font-size:1.05rem;line-height:1.4}
+    .search-result h3 a{color:#172438;text-decoration-thickness:1px;text-underline-offset:.2em}
+    .search-result p{margin:0;color:#596579;font-size:.9rem;line-height:1.7}
+    .search-empty{padding:1.5rem;border:1px dashed #aeb8c6;color:#475467}
+    .search-result[hidden],.search-empty[hidden]{display:none}
+    @media(max-width:650px){.global-search-control{flex-direction:column}.global-search-control button{min-height:48px}.search-results-list{grid-template-columns:1fr}}
+  </style>
+</BaseLayout>
