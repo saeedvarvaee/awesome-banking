@@ -144,7 +144,7 @@ The following is a curated directory of official institutional websites, organis
 - [Monetary Theory and Policy, 4th edition](https://mitpress.mit.edu/9780262035811/monetary-theory-and-policy/) — Carl E. Walsh, MIT Press. Advanced graduate reference; mathematically demanding.
 - [Interest and Prices](https://press.princeton.edu/books/hardcover/9780691010496/interest-and-prices) — Michael Woodford, Princeton University Press. Foundational New Keynesian monetary-policy framework for graduate study.
 - [The Economics of Money, Banking, and Financial Markets, 13th edition](https://www.pearson.com/en-us/pearsonplus/p/9780136893929.html) — Frederic S. Mishkin, Pearson. Broad university-level introduction.
-- [The Economics of Central Banking](https://www.cambridge.org/core/books/economics-of-central-banking/) — Pierre L. Siklos, Cambridge University Press. Research-oriented institutional and policy analysis.
+- [The Economics of Central Banking](https://academic.oup.com/edited-volume/34678) — Pierre L. Siklos, Cambridge University Press. Research-oriented institutional and policy analysis.
 
 ### Practical Research Exercises
 
@@ -422,7 +422,7 @@ A credible financial model links customer growth to account activity, deposit ba
 - [CFPB — Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
 - [EBA — Consumer Trends Report 2024/25](https://eba.europa.eu/sites/default/files/2025-03/514b651f-091b-42d3-b738-1fae79264044/Consumer%20Trends%20Report%202024-2025.pdf)
 - [IFC — MSME Finance Gap Report 2026](https://www.ifc.org/en/insights-reports/2026/msme-finance-gap-in-emerging-markets-and-developing-economies)
-- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-the-smallest-firms-finance-works-for-nano-micro-and-small)
+- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-smallest-firms-finance-works-for-nano-micro-and-small)
 - [American Bankers Association](https://www.aba.com/)
 - [ABA Banking Basics Suite](https://www.aba.com/training-events/online-training/banking-basics-suite) — 12 courses on bank products, deposits, lending, payments and customer relationships.
 - [ABA Banking Fundamentals](https://www.aba.com/training-events/online-training/banking-fundamentals) — instructor-guided courses on the banking industry, lines of business and customer relationships.
@@ -1401,7 +1401,7 @@ A regulatory analysis should begin with the legal entity and the activity, not w
 **Other international standard setters**
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, crisis management and resolution.
 - [FATF Recommendations](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html) — AML/CFT and counter-proliferation-financing standards.
-- [International Association of Deposit Insurers](https://www.iadi.org/en/core-principles-and-guidance/) — deposit-insurance principles.
+- [International Association of Deposit Insurers](https://www.iadi.org/what-we-do/policy/core-principles/) — deposit-insurance principles.
 - [International Monetary Fund](https://www.imf.org/) — Financial Sector Assessment Program, Financial Soundness Indicators and financial stability analysis.
 - [World Bank](https://www.worldbank.org/) — financial-sector development, crisis management and bank-resolution policy.
 - [IOSCO](https://www.iosco.org/) and [IAIS](https://www.iais.org/) — securities and insurance supervisory standards.
@@ -1694,7 +1694,7 @@ Automation should improve supervisory coverage, not turn an opaque model into an
 **Video and public lectures**
 - [BIS](https://www.youtube.com/@bisbribiz) — Basel standards, central banking and financial stability.
 - [Federal Reserve](https://www.youtube.com/@federalreserve) — US banking supervision, regulation and financial stability.
-- [European Central Bank](https://www.youtube.com/@EuropeanCentralBank) — SSM, banking supervision and regulatory briefings.
+- [European Central Bank](https://www.youtube.com/ecbeuro) — SSM, banking supervision and regulatory briefings.
 - [IMF](https://www.youtube.com/@imf) — financial stability, macroprudential policy and country surveillance.
 - [OCC](https://www.occ.gov/) — official examination and policy materials alongside public briefings.
 
@@ -1986,7 +1986,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [Basel Consolidated Guidelines](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines)
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
-- [European Banking Authority — Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data)
+- [European Banking Authority — Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis)
 - [Federal Reserve — Supervision and Regulation](https://www.federalreserve.gov/supervisionreg.htm)
 - [OCC — Comptroller’s Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html)
 - [Financial Stability Board](https://www.fsb.org/)
@@ -2013,8 +2013,8 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [CFA Institute](https://www.cfainstitute.org/) for portfolio, investment and financial-risk learning.
 
 **Video and recorded material**
-- [GARP YouTube](https://www.youtube.com/@GARP_Risk) — risk-management discussions and FRM-related learning.
-- [BIS YouTube](https://www.youtube.com/@BankforInternationalSettlements) — Basel, financial stability and supervisory research.
+- [GARP YouTube](https://www.youtube.com/@GARPvideo) — risk-management discussions and FRM-related learning.
+- [BIS YouTube](https://www.bis.org/media/videos) — Basel, financial stability and supervisory research.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — financial stability and supervision.
 - [NIST Cybersecurity Framework resources](https://www.nist.gov/cyberframework) — cyber framework explainers and implementation material.
 - [NGFS publications and events](https://www.ngfs.net/) — climate risk, scenarios and supervisory work.
@@ -2277,7 +2277,7 @@ Check edition, publication date and jurisdiction. Books explain concepts; curren
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory learning, implementation papers and selected online material.
 - [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, central-bank operations and financial-system explainers.
 - [New York Fed Markets](https://www.newyorkfed.org/markets) — market operations, repo and monetary implementation material.
-- [ECB YouTube channel](https://www.youtube.com/user/europeancentralbank) — central-bank operations, monetary policy and financial-system explainers.
+- [ECB YouTube channel](https://www.youtube.com/ecbeuro) — central-bank operations, monetary policy and financial-system explainers.
 - [Federal Reserve YouTube channel](https://www.youtube.com/user/federalreserve) — policy, payments and financial-system lectures.
 - [CFA Institute YouTube](https://www.youtube.com/user/CFAInstitute) — fixed income, derivatives and investment concepts.
 - [Association for Financial Professionals](https://www.afponline.org/) — treasury webinars and practitioner education.
@@ -2560,7 +2560,7 @@ This domain is not a trading-strategy list. It connects instrument mechanics, is
 
 **Official learning and research**
 
-- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
 - [BIS / CPMI — Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [World Federation of Exchanges — Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [SEC Investor.gov — Investment Products](https://www.investor.gov/introduction-investing/investing-basics/investment-products)
@@ -2595,7 +2595,7 @@ Start with market participants and legal claims, then learn instrument cash flow
 
 ### Primary reference links
 
-- [IOSCO Principles](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
 - [BIS CPMI-IOSCO PFMI](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [WFE Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [CME Education](https://www.cmegroup.com/education)
@@ -3419,8 +3419,8 @@ A global professional reference to digital-only banks, challenger banks, fintech
 
 ### 12.8 Selected research, official data and learning resources
 - [BIS Working Paper 1391: Scenarios for future banking](https://www.bis.org/publications/scenarios-future-banking-implications-profitability-liquidity-and-solvency)
-- [BIS FSI Insights 27: Regulating fintech financing](https://www.bis.org/about/fsi/overviewpubl/insights27.htm)
-- [Basel Committee: Sound practices on fintech](https://www.bis.org/committees/bcbs/publicationsd431.htm)
+- [BIS FSI Insights 27: Regulating fintech financing](https://www.bis.org/about/fsi/publications)
+- [Basel Committee: Sound practices on fintech](https://www.bis.org/committees/bcbs/publications)
 - [EBA Digital Finance](https://www.eba.europa.eu/regulation-and-policy/digital-finance)
 - [EBA Innovation Trends Factsheet 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
 - [EBA DORA](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act)
@@ -3429,13 +3429,13 @@ A global professional reference to digital-only banks, challenger banks, fintech
 - [Monzo Annual Report 2026](https://monzo.com/annual-report/2026)
 - [Starling Annual Report 2026](https://www.starlingbank.com/investors/2026/annual-report-2026/)
 - [Chime SEC filings](https://www.sec.gov/edgar/browse/?CIK=1795586&owner=exclude)
-- [Nubank Investor Relations](https://investors.nu/) · [SoFi](https://investors.sofi.com/) · [KakaoBank](https://www.kakaobank.com/ir)
+- [Nubank Investor Relations](https://investors.nu/) · [SoFi](https://investors.sofi.com/) · [KakaoBank](https://kakaobank.com/view/main?lang=EN)
 - [bunq reports](https://www.bunq.com/documents/reports)
 - [Mambu](https://docs.mambu.com/) · [Thought Machine](https://docs.thoughtmachine.net/) · [Apache Fineract](https://fineract.apache.org/)
 - [Mifos](https://mifos.org/) · [Mojaloop](https://mojaloop.io/) · [Open Bank Project](https://www.openbankproject.com/)
 - [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Alloy](https://docs.alloy.com/) · [Marqeta](https://www.marqeta.com/docs)
 - [FIDO Passkeys](https://fidoalliance.org/passkeys/) · [NIST CSF 2.0](https://www.nist.gov/cyberframework)
-- [OCC Charters](https://www.occ.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/eng/key-functions/banking/virtual-banks/)
+- [OCC Charters](https://www.occ.treas.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf)
 
 ### 12.9 Applied projects
 1. Map legal entities, licences, funds flow, ledger and deposit/safeguarding arrangements.

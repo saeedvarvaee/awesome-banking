@@ -104,7 +104,7 @@ A practical map of the standards, APIs, developer portals, SDKs, sandboxes, data
 | Australia | [Consumer Data Right](https://www.cdr.gov.au/) | Accredited data sharing and sector standards |
 | Brazil | [Open Finance Brasil](https://openfinancebrasil.org.br/) | Open finance technical specifications and ecosystem |
 | Singapore | [API Exchange (APIX)](https://apixplatform.com/) | Fintech collaboration and API ecosystem discovery |
-| Global reference | [BIS - Open Finance](https://www.bis.org/about/fsi/overviewfsipapers.htm) | Policy and supervisory research, not a live API directory |
+| Global reference | [BIS - Open Finance](https://www.bis.org/about/fsi/publications) | Policy and supervisory research, not a live API directory |
 
 A standard is not a universal endpoint directory. For an implementation, find the regulator or scheme rules, the participant directory, the bank's own developer portal, its current API version and the applicable security profile.
 
@@ -221,7 +221,7 @@ These are discovery starting points. Availability, pricing, geography, supported
 - [Mifos](https://mifos.org/): open-source digital financial services ecosystem.
 - [Moov](https://github.com/moov-io): payment infrastructure libraries and services.
 - [Formance Ledger](https://github.com/formancehq/ledger): programmable ledger.
-- [Midaz](https://github.com/lerianstudio/midaz): open-source ledger platform.
+- [Midaz](https://docs.lerian.studio/): open-source ledger platform.
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle): financial transactions database.
 - [Hyperswitch](https://github.com/juspay/hyperswitch): payment orchestration.
 - [Kill Bill](https://github.com/killbill/killbill): subscription billing and payments platform.
