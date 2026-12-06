@@ -525,3 +525,10 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
 .books-catalog article dl dt { color:#795c25 !important; }
 .featured-v2 > .section-aside > span:last-child { color:#526174 !important; }
 .books-catalog > p:nth-child(3) { color:#526174 !important; }
+
+/* WCAG AA contrast corrections from the full-route Playwright/axe scan. */
+.scope-v2 > .section-aside > span:nth-child(3) { color:#475569 !important; }
+.scope-v2 > .section-main > .section-overline,
+.scope-item-v2 > span,
+.glossary-index a span,
+.data-page .dataset dt { color:#76551f !important; }
