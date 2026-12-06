@@ -52,14 +52,13 @@ for (const item of software) {
   entries.push({ id: item.id + '::repository', title: item.name, url: item.url, catalogue: 'software-comparison', linkType: 'repository' });
   if (item.releaseUrl) entries.push({ id: item.id + '::release', title: item.name + ' — release', url: item.releaseUrl, catalogue: 'software-comparison', linkType: 'release' });
 }
-for (const object of extractObjects(institutionDirectories, 'export const institutionDirectories')) {
-  const id = field(object, 'id'), title = field(object, 'title'), url = field(object, 'url'), apiUrl = field(object, 'apiUrl');
-  if (id && title && url) entries.push({ id, title, url, catalogue: 'institution-registers', linkType: 'official-register' });
-  if (id && title && apiUrl) entries.push({ id: id + '::api', title: title + ' — API', url: apiUrl, catalogue: 'institution-registers', linkType: 'official-api' });
+let registerIndex = 0;
+for (const match of institutionDirectories.matchAll(/\b(?:url|apiUrl):\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
+  entries.push({ id: 'institution-register-' + (++registerIndex), title: 'Institution register or API ' + registerIndex, url: match[2], catalogue: 'institution-registers', linkType: 'official-register' });
 }
-for (const object of extractObjects(monetaryInstitutions, 'export const monetaryInstitutions')) {
-  const jurisdiction = field(object, 'jurisdiction'), title = field(object, 'institution'), url = field(object, 'url');
-  if (jurisdiction && title && url) entries.push({ id: 'monetary-' + jurisdiction.toLowerCase().replace(/[^a-z0-9]+/g, '-'), title, url, catalogue: 'monetary-institutions', linkType: 'official-institution' });
+let monetaryIndex = 0;
+for (const match of monetaryInstitutions.matchAll(/\burl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
+  entries.push({ id: 'monetary-institution-' + (++monetaryIndex), title: 'Monetary institution ' + monetaryIndex, url: match[2], catalogue: 'monetary-institutions', linkType: 'official-institution' });
 }
 for (const line of bookshelf.split('\n')) {
   if (!line.startsWith('| <img src=')) continue;
