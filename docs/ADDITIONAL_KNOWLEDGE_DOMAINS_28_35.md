@@ -231,7 +231,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 |---|---|---|
 | <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630321412i/58889716.jpg" alt="Cover of The Pay Off" width="84" /> | **[The Pay Off](https://books.google.com/books?q=The+Pay+Off+Gottfried+Leibbrandt+Tim+Jones)**<br/>Gottfried Leibbrandt and Tim Jones | History and economics of the global payments industry. |
 - [Payments Systems in the U.S.](https://www.federalreserve.gov/paymentsystems.htm) — Federal Reserve educational and technical publications.
-- [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/cpmi/) — standards, reports, and research.
+- [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/committees/cpmi/overview) — standards, reports, and research.
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging and standards.
 - [Open Banking resources](https://www.openbanking.org.uk/) — standards and ecosystem references.
 
@@ -337,7 +337,7 @@ Check each item's license, copyright notice, and reuse conditions.
 | [IIBI digital books](https://islamic-banking.com/browse-books/) | Islamic banking and finance titles digitized by the institute | Free titles as identified by IIBI |
 | [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) | Books and research on finance and development | Open-access items |
 | [IMF Publications](https://www.imf.org/en/Publications) | Financial stability, monetary policy, banking, and macroeconomics | Many reports free |
-| [BIS publications](https://www.bis.org/list/publ.htm) | Regulation, financial stability, payments, and monetary research | Many publications free |
+| [BIS publications](https://www.bis.org/publications) | Regulation, financial stability, payments, and monetary research | Many publications free |
 | [DOAB](https://www.doabooks.org/) | Peer-reviewed scholarly books | Open access |
 | [OAPEN](https://www.oapen.org/) | Academic books from participating publishers | Open access |
 | [Project Gutenberg](https://www.gutenberg.org/) | Public-domain historical texts | Free public-domain downloads |
@@ -360,8 +360,8 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 ### Central Banking and Financial Regulation
 
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
-- [BIS FSI Connect](https://www.bis.org/fsi/fsiconnect.htm)
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
+- [BIS FSI Connect](https://www.bis.org/about/fsi/overviewfsiconnect.htm)
 - [IMF Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC)
 - [IMF Courses on edX](https://www.edx.org/school/imfx)
 - [World Bank Open Learning Campus](https://olc.worldbank.org/)
@@ -421,10 +421,10 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 - [BIS](https://www.youtube.com/@bisbribiz)
 - [IMF](https://www.youtube.com/@imf)
-- [World Bank](https://www.youtube.com/@WorldBank)
+- [World Bank](https://www.worldbank.org/)
 - [Federal Reserve](https://www.youtube.com/@federalreserve)
 - [Federal Reserve Bank of St. Louis](https://www.youtube.com/@stlouisfed)
-- [European Central Bank](https://www.youtube.com/@EuropeanCentralBank)
+- [European Central Bank](https://www.ecb.europa.eu/home/html/index.en.html)
 - [Bank of England](https://www.youtube.com/@bankofengland)
 
 ### Finance and Investment Education
