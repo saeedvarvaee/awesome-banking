@@ -1,0 +1,79 @@
+name: Live browser QA
+
+on:
+  workflow_run:
+    workflows: ["Verify and deploy GitHub Pages"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [qa/live-browser-a11y-v3-2026-12-06]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: live-browser-qa-${{ github.event.workflow_run.head_sha || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  browser-qa:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Check out the exact deployed revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install project dependencies
+        run: npm ci
+
+      - name: Install pinned browser-test dependencies
+        run: npm install --no-save --package-lock=false playwright@1.56.1 @axe-core/playwright@4.10.2
+
+      - name: Install Chromium and system dependencies
+        run: npx playwright install --with-deps chromium
+
+      - name: Validate browser test script syntax
+        run: node --check scripts/test-live-site.mjs
+
+      - name: Build the pull-request site
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: npm run build
+
+      - name: Start local preview for pull-request validation
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: |
+          npm run preview -- --host 127.0.0.1 --port 4321 > /tmp/astro-preview.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4321/awesome-banking/sitemap.xml > /dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/astro-preview.log
+          exit 1
+
+      - name: Test every published sitemap page on mobile and desktop
+        env:
+          BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'push') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
+        run: node scripts/test-live-site.mjs
+
+      - name: Upload browser report and responsive screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: awesome-banking-live-browser-qa-${{ github.run_id }}
+          path: reports/browser-qa/
+          if-no-files-found: warn
+          retention-days: 14
