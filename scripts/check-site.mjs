@@ -258,6 +258,25 @@ for (const filePath of htmlFiles) {
   if (htmlLang !== expectedHtmlLang) failures.push('Incorrect HTML language tag in ' + relative + ': expected ' + expectedHtmlLang + ', found ' + (htmlLang ?? '(missing)') + '.');
   if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
   if (relative.endsWith(path.join('knowledge', 'aml-kyc', 'field-guide', 'index.html')) && !html.includes(amlFieldGuideTitles[routeLocale])) failures.push('AML/KYC field-guide heading is not localized for ' + routeLocale + ' in ' + relative + '.');
+  const localizedDomainMatch = relative.replaceAll(path.sep, '/').match(/^(fa|ar|zh-cn|es|hi|fr)\\/knowledge\\/([^/]+)\\/index\\.html$/);
+  if (localizedDomainMatch && localizedDomainMatch[2] !== 'books' && categoryIds.includes(localizedDomainMatch[2])) {
+    const link = html.match(/<a\\b[^>]*class="[^"]*\\bauto-translate-link\\b[^"]*"[^>]*href="([^"]+)"/i)?.[1]?.replace(/&amp;/g, '&');
+    if (!link) failures.push('Missing English-source translation link in ' + relative + '.');
+    else {
+      try {
+        const translation = new URL(link);
+        const source = new URL(translation.searchParams.get('u') ?? '');
+        const expectedPath = basePath + '/en/knowledge/' + localizedDomainMatch[2] + '/';
+        if (translation.hostname !== 'translate.google.com' || translation.searchParams.get('sl') !== 'en' ||
+            translation.searchParams.get('tl') !== localizedDomainMatch[1] ||
+            source.origin !== siteOrigin.origin || source.pathname !== expectedPath) {
+          failures.push('Incorrect machine-translation source or target locale in ' + relative + '.');
+        }
+      } catch {
+        failures.push('Malformed machine-translation URL in ' + relative + '.');
+      }
+    }
+  }
   const h1Count = (html.match(/<h1\b/gi) ?? []).length;
   if (h1Count !== 1) failures.push('Expected exactly one h1 in ' + relative + '; found ' + h1Count + '.');
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
