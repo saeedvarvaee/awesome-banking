@@ -103,7 +103,7 @@ A curated international media directory for banking, central banking, financial 
 - [Hyperledger Foundation official website](https://www.hyperledger.org/) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
 - [Chainlink — YouTube](https://www.youtube.com/@chainlink) — Blockchain oracles, interoperability, tokenised assets, proof of reserves and institutional digital-asset infrastructure. Treat project-originated material as vendor content.
 - [R3](https://www.r3.com/) — Enterprise distributed-ledger technology, regulated digital assets and institutional financial infrastructure.
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
 
 ### Risk Compliance and Audit
 
