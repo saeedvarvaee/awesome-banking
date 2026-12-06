@@ -17,7 +17,7 @@ const parseBook = (line,index) => {
   const image = line.match(/<img\s+src="([^"]+)"[^>]*alt="([^"]+)"/i), title = line.match(/\*\*\[([^\]]+)\]\(([^)]+)\)\*\*/), author = line.match(/<br\s*\/?>([^|]+)/i);
   const noteIsbn = [...line.matchAll(/\bISBN(?:-13)?\s*:\s*(97[89]\d{10})/gi)].map(m=>m[1]);
   const coverIsbn = [...line.matchAll(/\/isbn\/(97[89]\d{10})/gi)].map(m=>m[1]);
-  return { index:index+1, title:title?.[1]??null, author:author?.[1]?.trim()??null, image:image?.[1]??null, alt:image?.[2]??null, href:title?.[2]??null, accessLabel:/\\b(Open full text|Library \\/ preview|Publisher \\/ author|Research record)\\b/.test(line), isbns:[...new Set([...noteIsbn,...coverIsbn])] };
+  return { index:index+1, title:title?.[1]??null, author:author?.[1]?.trim()??null, image:image?.[1]??null, alt:image?.[2]??null, href:title?.[2]??null, accessLabel:/\b(Open full text|Library \/ preview|Publisher \/ author|Research record)\b/.test(line), isbns:[...new Set([...noteIsbn,...coverIsbn])] };
 };
 const rows = bookRows(books), mirrorRows = bookRows(mirror), records = rows.map(parseBook);
 if (rows.length !== mirrorRows.length || rows.some((row,i)=>row!==mirrorRows[i])) failures.push('Canonical bookshelf and Domain 28 illustrated rows do not match exactly.');
