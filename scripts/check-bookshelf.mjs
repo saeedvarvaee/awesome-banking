@@ -56,6 +56,22 @@ for (let index = 0; index < Math.min(canonicalRows.length, mirrorRows.length); i
   if (canonicalRows[index] !== mirrorRows[index]) failures.push('Canonical bookshelf and Domain 28 diverge at illustrated row ' + (index + 1) + '.');
 }
 
+const section01Start = canonical.indexOf('## 01.');
+const section02Start = canonical.indexOf('## 02.', section01Start + 1);
+const section01Source = section01Start >= 0
+  ? canonical.slice(section01Start, section02Start >= 0 ? section02Start : undefined)
+  : '';
+const section01Records = catalogueRows(section01Source).map(parseRow);
+const section01NewRecords = section01Records.slice(8);
+const section01Titles = new Set(section01Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\\s+/g, ' ')));
+const section01NewIsbns = section01NewRecords.flatMap((record) => record.isbns);
+if (section01Records.length !== 50) failures.push('Section 01 must contain exactly 50 catalogue entries; found ' + section01Records.length + '.');
+if (section01Titles.size !== 50) failures.push('Section 01 must contain 50 unique normalized book titles.');
+if (section01NewRecords.length !== 42) failures.push('Section 01 must contain exactly 42 new entries after its eight existing titles.');
+if (section01NewRecords.some((record) => record.isbns.length !== 1)) failures.push('Every newly added Section 01 record must have exactly one ISBN-13 identifier.');
+if (new Set(section01NewIsbns).size !== 42) failures.push('The 42 new Section 01 records must have unique ISBN-13 identifiers.');
+for (const isbn of section01NewIsbns) if (!validIsbn13(isbn)) failures.push('Section 01 contains an invalid new ISBN-13 checksum: ' + isbn + '.');
+
 const section04Start = canonical.indexOf('## 04.');
 const section05Start = canonical.indexOf('## 05.', section04Start + 1);
 const section04Source = section04Start >= 0
