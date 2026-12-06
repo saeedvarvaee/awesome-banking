@@ -142,7 +142,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Feedzai](https://www.feedzai.com/) — AI-driven financial crime and fraud prevention.
 - [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management) — financial crime management.
 - [ComplyAdvantage](https://complyadvantage.com/) — sanctions, adverse media and AML intelligence.
-- [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check) — risk intelligence and screening.
+- [LSEG World-Check](https://www.lseg.com/en/training/learning-centre/learning-paths/learning-path-for-risk-and-compliance/learn-lseg-world-check-one) — risk intelligence and screening.
 - [LexisNexis Risk Solutions](https://risk.lexisnexis.com/) — identity, fraud and risk data.
 - [Fenergo](https://www.fenergo.com/) — client lifecycle management and KYC.
 - [SAS AML](https://www.sas.com/en_us/industry/banking.html) — AML analytics and monitoring.
