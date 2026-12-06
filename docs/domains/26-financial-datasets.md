@@ -64,8 +64,8 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [FFIEC Call Reports](https://cdr.ffiec.gov/) — US bank regulatory reports and institution-level data.
 - [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
 - [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
-- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data) — EU bank risk, transparency and supervisory datasets.
-- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-analysis-and-data/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [EBA Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis) — EU bank risk, transparency and supervisory datasets.
+- [EBA Transparency Exercise](https://eba.europa.eu/risk-and-data-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
 - [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
 - [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
 - [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
@@ -82,10 +82,10 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) — structured XBRL-derived primary financial statement data, updated quarterly; reconcile with filings.
 - [US Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — public debt, Treasury securities, receipts, spending and cash.
 - [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — futures and options positioning.
-- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives/index-quarterly-report-on-bank-trading-and-derivatives.html) — US bank derivatives and trading activity.
+- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives-activities/index-quarterly-report-on-bank-trading-and-derivatives-activities.html) — US bank derivatives and trading activity.
 - [OpenFIGI](https://www.openfigi.com/) — instrument identifier mapping.
 - [GLEIF LEI API](https://www.gleif.org/en/lei-data/gleif-api) — global legal-entity identifiers and reference data.
-- [ESMA Data](https://www.esma.europa.eu/data) — EU securities, funds, derivatives and supervisory datasets.
+- [ESMA Data](https://www.esma.europa.eu/esmas-activities/data/statistical-information) — EU securities, funds, derivatives and supervisory datasets.
 - [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
 ### 26.4 Company financials, filings, ownership and private markets
@@ -147,7 +147,7 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [Fama/French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) — factor returns and portfolio datasets for asset pricing.
 - [AQR Data Sets](https://www.aqr.com/Insights/Datasets) — datasets accompanying quantitative research.
 - [NBER Data](https://www.nber.org/research/data) — economic and financial research datasets.
-- [AEA Data and Code Repository](https://www.openicpsr.org/aea) — replication data and code for AEA publications.
+- [AEA Data and Code Repository](https://aeadataeditor.github.io/) — replication data and code for AEA publications.
 - [Jordà-Schularick-Taylor Macrohistory Database](https://www.macrohistory.net/database/) — long-run macro-financial history, credit and crises.
 - [Global Financial Data](https://www.globalfinancialdata.com/) — commercial long-run historical financial series.
 - [World Inequality Database](https://wid.world/) — income and wealth distribution.
@@ -228,9 +228,9 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 <details>
 <summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
 
-<p><a href="https://github.com/OpenBB-finance/OpenBB"><img src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
+<p><a href="https://github.com/OpenBB-finance/OpenBB"><img height="336" src="https://opengraph.githubassets.com/1/OpenBB-finance/OpenBB" alt="GitHub repository preview for OpenBB" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/OpenBB-finance/OpenBB?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/OpenBB-finance/OpenBB?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/OpenBB-finance/OpenBB?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [OpenBB-finance/OpenBB](https://github.com/OpenBB-finance/OpenBB)
 
@@ -244,9 +244,9 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 <details>
 <summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
 
-<p><a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
+<p><a href="https://github.com/ranaroussi/yfinance"><img height="336" src="https://opengraph.githubassets.com/1/ranaroussi/yfinance" alt="GitHub repository preview for yfinance" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ranaroussi/yfinance?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ranaroussi/yfinance?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ranaroussi/yfinance?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ranaroussi/yfinance](https://github.com/ranaroussi/yfinance)
 

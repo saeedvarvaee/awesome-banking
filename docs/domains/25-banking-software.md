@@ -37,7 +37,7 @@ A technology map of the systems, infrastructure, platforms, standards, vendors a
 **Global enterprise and universal-bank platforms**
 - [Temenos Core](https://www.temenos.com/products/core-banking/) — core banking and universal banking capabilities.
 - [Oracle Financial Services / FLEXCUBE](https://www.oracle.com/financial-services/) — core banking, digital banking and financial-services applications.
-- [Infosys Finacle](https://www.edgeverve.com/finacle/) — core, digital engagement, payments and ecosystem services.
+- [Infosys Finacle](https://www.finacle.com/) — core, digital engagement, payments and ecosystem services.
 - [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs) — banking, payments, securities and financial-market platforms.
 - [FIS](https://www.fisglobal.com/) — banking, payments, processing and financial technology.
 - [Fiserv](https://www.fiserv.com/) — account processing, payments, cards and merchant services.
@@ -83,7 +83,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [CR2](https://www.cr2.com/) — digital banking and card services.
 - [Temenos Digital](https://www.temenos.com/) — digital engagement capabilities.
 - [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) — digital banking channels.
-- [Finacle Digital Engagement](https://www.edgeverve.com/finacle/) — omnichannel digital banking.
+- [Finacle Digital Engagement](https://www.finacle.com/) — omnichannel digital banking.
 - [Comarch Finance](https://www.comarch.com/finance/) — digital financial services.
 - [nCino](https://www.ncino.com/) — cloud banking, commercial lending and relationship workflows.
 - [Salesforce Financial Services Cloud](https://www.salesforce.com/financial-services/) and [Microsoft Dynamics 365](https://www.microsoft.com/en-us/dynamics-365) — CRM and relationship management platforms.
@@ -106,7 +106,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
 
 **Standards and schemes**
-- [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/cpmi/).
+- [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/committees/cpmi/overview).
 
 ### Lending, mortgage, credit and collections technology
 
@@ -142,7 +142,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Feedzai](https://www.feedzai.com/) — AI-driven financial crime and fraud prevention.
 - [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management) — financial crime management.
 - [ComplyAdvantage](https://complyadvantage.com/) — sanctions, adverse media and AML intelligence.
-- [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check) — risk intelligence and screening.
+- [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions) — risk intelligence and screening.
 - [LexisNexis Risk Solutions](https://risk.lexisnexis.com/) — identity, fraud and risk data.
 - [Fenergo](https://www.fenergo.com/) — client lifecycle management and KYC.
 - [SAS AML](https://www.sas.com/en_us/industry/banking.html) — AML analytics and monitoring.
@@ -179,7 +179,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 
 ### Cybersecurity, identity, cryptography and resilience
 
-- **Identity and privileged access:** [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
+- **Identity and privileged access:** [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
 - **Secrets, keys and hardware security:** [HashiCorp Vault](https://www.hashicorp.com/products/vault), [Thales](https://cpl.thalesgroup.com/), [Utimaco](https://utimaco.com/), [Entrust](https://www.entrust.com/) and cloud HSM/KMS services.
 - **Endpoint, network and cloud defence:** [CrowdStrike](https://www.crowdstrike.com/), [Palo Alto Networks](https://www.paloaltonetworks.com/), [Fortinet](https://www.fortinet.com/), [Zscaler](https://www.zscaler.com/), [Wiz](https://www.wiz.io/) and [Microsoft Defender](https://www.microsoft.com/en-us/security/business).
 - **SIEM, SOAR and detection:** [Splunk](https://www.splunk.com/), [Microsoft Sentinel](https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel), [Elastic Security](https://www.elastic.co/security), [IBM QRadar](https://www.ibm.com/products/qradar-siem) and [Wazuh](https://wazuh.com/).
@@ -198,7 +198,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 ### Integration, APIs, middleware and developer tooling
 
 - API gateways and management: [Kong](https://konghq.com/), [Apigee](https://cloud.google.com/apigee), [Azure API Management](https://azure.microsoft.com/en-us/products/api-management), [WSO2](https://wso2.com/) and [Gravitee](https://www.gravitee.io/).
-- Integration and messaging: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://www.redhat.com/en/technologies/cloud-computing/openshift/integration) and [RabbitMQ](https://www.rabbitmq.com/).
+- Integration and messaging: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://catalog.redhat.com/en/platform/red-hat-openshift) and [RabbitMQ](https://www.rabbitmq.com/).
 - Workflow and business process: [Camunda](https://camunda.com/), [Temporal](https://temporal.io/), [Netflix Conductor](https://conductor-oss.org/) and [Flowable](https://www.flowable.com/).
 - Developer tools: [Git](https://git-scm.com/), [GitHub](https://github.com/), [GitLab](https://about.gitlab.com/), [Postman](https://www.postman.com/), [Insomnia](https://insomnia.rest/), [OpenAPI](https://www.openapis.org/), [AsyncAPI](https://www.asyncapi.com/) and [Backstage](https://backstage.io/).
 - Testing: [JUnit](https://junit.org/), [pytest](https://pytest.org/), [Playwright](https://playwright.dev/), [Cypress](https://www.cypress.io/), [WireMock](https://wiremock.org/), [Pact](https://pact.io/) and [k6](https://k6.io/).
@@ -338,9 +338,9 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 <details>
 <summary><strong>#088 · Apache Kafka</strong> — A distributed event-streaming platform for high-throughput data pipelines and event-driven systems.</summary>
 
-<p><a href="https://github.com/apache/kafka"><img src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
+<p><a href="https://github.com/apache/kafka"><img height="336" src="https://opengraph.githubassets.com/1/apache/kafka" alt="GitHub repository preview for Apache Kafka" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/apache/kafka?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/kafka?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/kafka?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/apache/kafka?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/apache/kafka?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/apache/kafka?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [apache/kafka](https://github.com/apache/kafka)
 
@@ -354,9 +354,9 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 <details>
 <summary><strong>#090 · Apache Camel</strong> — An integration framework with components and routing patterns for connecting software systems.</summary>
 
-<p><a href="https://github.com/apache/camel"><img src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
+<p><a href="https://github.com/apache/camel"><img height="336" src="https://opengraph.githubassets.com/1/apache/camel" alt="GitHub repository preview for Apache Camel" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/camel?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/camel?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/apache/camel?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/apache/camel?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [apache/camel](https://github.com/apache/camel)
 
@@ -370,9 +370,9 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 <details>
 <summary><strong>#093 · Apache Fineract (software-stack cross-reference)</strong> — A cross-reference to Apache Fineract for software architecture and implementation discovery; the canonical core-banking entry is in section 15.</summary>
 
-<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract (software-stack cross-reference)" width="640" /></a></p>
+<p><a href="https://github.com/apache/fineract"><img height="336" src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract (software-stack cross-reference)" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 

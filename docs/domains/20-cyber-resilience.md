@@ -46,7 +46,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [ISO 22301 — Business Continuity](https://www.iso.org/standard/75106.html)
 - [PCI Security Standards Council](https://www.pcisecuritystandards.org/)
 - [SWIFT Customer Security Programme](https://www.swift.com/myswift/customer-security-programme)
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm)
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm)
 - [FS-ISAC](https://www.fsisac.com/)
 - [Banca d’Italia — Cybersecurity framework](https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html)
 
@@ -93,9 +93,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#017 · Microsoft Presidio</strong> — A framework for detecting and anonymising personal and sensitive information in text and data.</summary>
 
-<p><a href="https://github.com/microsoft/presidio"><img src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
+<p><a href="https://github.com/microsoft/presidio"><img height="336" src="https://opengraph.githubassets.com/1/microsoft/presidio" alt="GitHub repository preview for Microsoft Presidio" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/microsoft/presidio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/microsoft/presidio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/microsoft/presidio?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/microsoft/presidio?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/microsoft/presidio?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/microsoft/presidio?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [microsoft/presidio](https://github.com/microsoft/presidio)
 
@@ -109,9 +109,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#089 · Keycloak</strong> — An open identity and access-management platform supporting authentication and authorisation workflows.</summary>
 
-<p><a href="https://github.com/keycloak/keycloak"><img src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
+<p><a href="https://github.com/keycloak/keycloak"><img height="336" src="https://opengraph.githubassets.com/1/keycloak/keycloak" alt="GitHub repository preview for Keycloak" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/keycloak/keycloak?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/keycloak/keycloak?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/keycloak/keycloak?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/keycloak/keycloak?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [keycloak/keycloak](https://github.com/keycloak/keycloak)
 
@@ -125,9 +125,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#110 · Wazuh</strong> — Open-source security monitoring platform for endpoint telemetry, log analysis, configuration assessment and security operations.</summary>
 
-<p><a href="https://github.com/wazuh/wazuh"><img src="https://opengraph.githubassets.com/1/wazuh/wazuh" alt="GitHub repository preview for Wazuh" width="640" /></a></p>
+<p><a href="https://github.com/wazuh/wazuh"><img height="336" src="https://opengraph.githubassets.com/1/wazuh/wazuh" alt="GitHub repository preview for Wazuh" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/wazuh/wazuh?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/wazuh/wazuh?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/wazuh/wazuh?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/wazuh/wazuh?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/wazuh/wazuh?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/wazuh/wazuh?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [wazuh/wazuh](https://github.com/wazuh/wazuh)
 
@@ -141,9 +141,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#111 · Security Onion</strong> — Integrated platform for network security monitoring, threat hunting and log analysis.</summary>
 
-<p><a href="https://github.com/Security-Onion-Solutions/securityonion"><img src="https://opengraph.githubassets.com/1/Security-Onion-Solutions/securityonion" alt="GitHub repository preview for Security Onion" width="640" /></a></p>
+<p><a href="https://github.com/Security-Onion-Solutions/securityonion"><img height="336" src="https://opengraph.githubassets.com/1/Security-Onion-Solutions/securityonion" alt="GitHub repository preview for Security Onion" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Security-Onion-Solutions/securityonion?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Security-Onion-Solutions/securityonion?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/Security-Onion-Solutions/securityonion?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/Security-Onion-Solutions/securityonion?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [Security-Onion-Solutions/securityonion](https://github.com/Security-Onion-Solutions/securityonion)
 
@@ -157,9 +157,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#112 · Zeek</strong> — Network security monitoring framework that produces rich protocol-aware telemetry.</summary>
 
-<p><a href="https://github.com/zeek/zeek"><img src="https://opengraph.githubassets.com/1/zeek/zeek" alt="GitHub repository preview for Zeek" width="640" /></a></p>
+<p><a href="https://github.com/zeek/zeek"><img height="336" src="https://opengraph.githubassets.com/1/zeek/zeek" alt="GitHub repository preview for Zeek" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/zeek/zeek?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/zeek/zeek?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/zeek/zeek?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/zeek/zeek?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/zeek/zeek?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/zeek/zeek?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [zeek/zeek](https://github.com/zeek/zeek)
 
@@ -173,9 +173,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#113 · Suricata</strong> — Open-source network IDS, IPS and network security monitoring engine.</summary>
 
-<p><a href="https://github.com/OISF/suricata"><img src="https://opengraph.githubassets.com/1/OISF/suricata" alt="GitHub repository preview for Suricata" width="640" /></a></p>
+<p><a href="https://github.com/OISF/suricata"><img height="336" src="https://opengraph.githubassets.com/1/OISF/suricata" alt="GitHub repository preview for Suricata" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/OISF/suricata?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OISF/suricata?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OISF/suricata?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/OISF/suricata?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/OISF/suricata?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/OISF/suricata?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [OISF/suricata](https://github.com/OISF/suricata)
 
@@ -189,9 +189,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#114 · Velociraptor</strong> — Endpoint visibility, digital forensics and incident-response collection platform.</summary>
 
-<p><a href="https://github.com/Velocidex/velociraptor"><img src="https://opengraph.githubassets.com/1/Velocidex/velociraptor" alt="GitHub repository preview for Velociraptor" width="640" /></a></p>
+<p><a href="https://github.com/Velocidex/velociraptor"><img height="336" src="https://opengraph.githubassets.com/1/Velocidex/velociraptor" alt="GitHub repository preview for Velociraptor" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/Velocidex/velociraptor?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Velocidex/velociraptor?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Velocidex/velociraptor?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/Velocidex/velociraptor?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/Velocidex/velociraptor?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/Velocidex/velociraptor?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [Velocidex/velociraptor](https://github.com/Velocidex/velociraptor)
 
@@ -205,9 +205,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#115 · MISP</strong> — Threat-intelligence sharing platform for structured indicators and collaborative analysis.</summary>
 
-<p><a href="https://github.com/MISP/MISP"><img src="https://opengraph.githubassets.com/1/MISP/MISP" alt="GitHub repository preview for MISP" width="640" /></a></p>
+<p><a href="https://github.com/MISP/MISP"><img height="336" src="https://opengraph.githubassets.com/1/MISP/MISP" alt="GitHub repository preview for MISP" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/MISP/MISP?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/MISP/MISP?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/MISP/MISP?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/MISP/MISP?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/MISP/MISP?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/MISP/MISP?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [MISP/MISP](https://github.com/MISP/MISP)
 
@@ -221,9 +221,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#116 · OpenCTI</strong> — Cyber threat-intelligence knowledge platform for connecting actors, campaigns, observables and reports.</summary>
 
-<p><a href="https://github.com/OpenCTI-Platform/opencti"><img src="https://opengraph.githubassets.com/1/OpenCTI-Platform/opencti" alt="GitHub repository preview for OpenCTI" width="640" /></a></p>
+<p><a href="https://github.com/OpenCTI-Platform/opencti"><img height="336" src="https://opengraph.githubassets.com/1/OpenCTI-Platform/opencti" alt="GitHub repository preview for OpenCTI" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenCTI-Platform/opencti?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenCTI-Platform/opencti?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/OpenCTI-Platform/opencti?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/OpenCTI-Platform/opencti?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/OpenCTI-Platform/opencti?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [OpenCTI-Platform/opencti](https://github.com/OpenCTI-Platform/opencti)
 
@@ -237,9 +237,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#117 · Shuffle</strong> — Security workflow automation and SOAR platform.</summary>
 
-<p><a href="https://github.com/Shuffle/Shuffle"><img src="https://opengraph.githubassets.com/1/Shuffle/Shuffle" alt="GitHub repository preview for Shuffle" width="640" /></a></p>
+<p><a href="https://github.com/Shuffle/Shuffle"><img height="336" src="https://opengraph.githubassets.com/1/Shuffle/Shuffle" alt="GitHub repository preview for Shuffle" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/Shuffle/Shuffle?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/Shuffle/Shuffle?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/Shuffle/Shuffle?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/Shuffle/Shuffle?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/Shuffle/Shuffle?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/Shuffle/Shuffle?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [Shuffle/Shuffle](https://github.com/Shuffle/Shuffle)
 
@@ -253,9 +253,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#118 · MITRE CALDERA</strong> — Adversary-emulation platform for controlled security validation.</summary>
 
-<p><a href="https://github.com/mitre/caldera"><img src="https://opengraph.githubassets.com/1/mitre/caldera" alt="GitHub repository preview for MITRE CALDERA" width="640" /></a></p>
+<p><a href="https://github.com/mitre/caldera"><img height="336" src="https://opengraph.githubassets.com/1/mitre/caldera" alt="GitHub repository preview for MITRE CALDERA" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/mitre/caldera?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mitre/caldera?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mitre/caldera?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/mitre/caldera?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/mitre/caldera?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/mitre/caldera?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [mitre/caldera](https://github.com/mitre/caldera)
 
@@ -269,9 +269,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#119 · Atomic Red Team</strong> — Library of small, ATT&amp;CK-mapped tests for security-control validation.</summary>
 
-<p><a href="https://github.com/redcanaryco/atomic-red-team"><img src="https://opengraph.githubassets.com/1/redcanaryco/atomic-red-team" alt="GitHub repository preview for Atomic Red Team" width="640" /></a></p>
+<p><a href="https://github.com/redcanaryco/atomic-red-team"><img height="336" src="https://opengraph.githubassets.com/1/redcanaryco/atomic-red-team" alt="GitHub repository preview for Atomic Red Team" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/redcanaryco/atomic-red-team?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/redcanaryco/atomic-red-team?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/redcanaryco/atomic-red-team?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/redcanaryco/atomic-red-team?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/redcanaryco/atomic-red-team?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/redcanaryco/atomic-red-team?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team)
 
@@ -285,9 +285,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#120 · OWASP ZAP</strong> — Open-source web application security testing proxy and scanner.</summary>
 
-<p><a href="https://github.com/zaproxy/zaproxy"><img src="https://opengraph.githubassets.com/1/zaproxy/zaproxy" alt="GitHub repository preview for OWASP ZAP" width="640" /></a></p>
+<p><a href="https://github.com/zaproxy/zaproxy"><img height="336" src="https://opengraph.githubassets.com/1/zaproxy/zaproxy" alt="GitHub repository preview for OWASP ZAP" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/zaproxy/zaproxy?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/zaproxy/zaproxy?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/zaproxy/zaproxy?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/zaproxy/zaproxy?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/zaproxy/zaproxy?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/zaproxy/zaproxy?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy)
 
@@ -301,9 +301,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#121 · Trivy</strong> — Scanner for vulnerabilities, misconfigurations, secrets and software components.</summary>
 
-<p><a href="https://github.com/aquasecurity/trivy"><img src="https://opengraph.githubassets.com/1/aquasecurity/trivy" alt="GitHub repository preview for Trivy" width="640" /></a></p>
+<p><a href="https://github.com/aquasecurity/trivy"><img height="336" src="https://opengraph.githubassets.com/1/aquasecurity/trivy" alt="GitHub repository preview for Trivy" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/aquasecurity/trivy?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/aquasecurity/trivy?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/aquasecurity/trivy?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/aquasecurity/trivy?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/aquasecurity/trivy?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/aquasecurity/trivy?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
 
@@ -317,9 +317,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#122 · Gitleaks</strong> — Secret-scanning tool for detecting exposed credentials in repositories and files.</summary>
 
-<p><a href="https://github.com/gitleaks/gitleaks"><img src="https://opengraph.githubassets.com/1/gitleaks/gitleaks" alt="GitHub repository preview for Gitleaks" width="640" /></a></p>
+<p><a href="https://github.com/gitleaks/gitleaks"><img height="336" src="https://opengraph.githubassets.com/1/gitleaks/gitleaks" alt="GitHub repository preview for Gitleaks" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/gitleaks/gitleaks?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/gitleaks/gitleaks?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/gitleaks/gitleaks?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/gitleaks/gitleaks?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/gitleaks/gitleaks?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/gitleaks/gitleaks?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks)
 
@@ -333,9 +333,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#123 · Falco</strong> — Runtime threat-detection engine for hosts, containers and Kubernetes.</summary>
 
-<p><a href="https://github.com/falcosecurity/falco"><img src="https://opengraph.githubassets.com/1/falcosecurity/falco" alt="GitHub repository preview for Falco" width="640" /></a></p>
+<p><a href="https://github.com/falcosecurity/falco"><img height="336" src="https://opengraph.githubassets.com/1/falcosecurity/falco" alt="GitHub repository preview for Falco" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/falcosecurity/falco?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/falcosecurity/falco?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/falcosecurity/falco?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/falcosecurity/falco?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/falcosecurity/falco?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/falcosecurity/falco?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [falcosecurity/falco](https://github.com/falcosecurity/falco)
 
@@ -349,9 +349,9 @@ The [Cybersecurity and Operational Resilience field guide](https://github.com/sa
 <details>
 <summary><strong>#124 · OpenSSF Scorecard</strong> — Automated security-health checks for open-source software repositories.</summary>
 
-<p><a href="https://github.com/ossf/scorecard"><img src="https://opengraph.githubassets.com/1/ossf/scorecard" alt="GitHub repository preview for OpenSSF Scorecard" width="640" /></a></p>
+<p><a href="https://github.com/ossf/scorecard"><img height="336" src="https://opengraph.githubassets.com/1/ossf/scorecard" alt="GitHub repository preview for OpenSSF Scorecard" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ossf/scorecard?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ossf/scorecard?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ossf/scorecard?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ossf/scorecard?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ossf/scorecard?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ossf/scorecard?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ossf/scorecard](https://github.com/ossf/scorecard)
 

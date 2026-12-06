@@ -53,9 +53,9 @@
 <details>
 <summary><strong>#016 · OpenSanctions</strong> — Open data and tooling for identifying sanctioned, politically exposed and otherwise high-risk people and entities.</summary>
 
-<p><a href="https://github.com/opensanctions/opensanctions"><img src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
+<p><a href="https://github.com/opensanctions/opensanctions"><img height="336" src="https://opengraph.githubassets.com/1/opensanctions/opensanctions" alt="GitHub repository preview for OpenSanctions" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/opensanctions/opensanctions?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/opensanctions?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/opensanctions?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/opensanctions/opensanctions?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/opensanctions/opensanctions?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/opensanctions/opensanctions?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [opensanctions/opensanctions](https://github.com/opensanctions/opensanctions)
 
@@ -69,9 +69,9 @@
 <details>
 <summary><strong>#031 · Moov Watchman</strong> — A watchlist and sanctions-screening service for AML, CTF, KYC and OFAC-related checks.</summary>
 
-<p><a href="https://github.com/moov-io/watchman"><img src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/watchman"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/watchman" alt="GitHub repository preview for Moov Watchman" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/watchman?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/watchman?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/watchman?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/watchman?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/watchman?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/watchman?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/watchman](https://github.com/moov-io/watchman)
 
@@ -85,9 +85,9 @@
 <details>
 <summary><strong>#037 · Ballerine</strong> — An open-source workflow platform for onboarding, identity verification and business-risk operations.</summary>
 
-<p><a href="https://github.com/ballerine-io/ballerine"><img src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
+<p><a href="https://github.com/ballerine-io/ballerine"><img height="336" src="https://opengraph.githubassets.com/1/ballerine-io/ballerine" alt="GitHub repository preview for Ballerine" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ballerine-io/ballerine?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ballerine-io/ballerine?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ballerine-io/ballerine?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ballerine-io/ballerine?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ballerine-io/ballerine?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ballerine-io/ballerine?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)
 
@@ -101,9 +101,9 @@
 <details>
 <summary><strong>#106 · yente</strong> — An entity-resolution and screening API designed to query OpenSanctions datasets and return ranked candidate matches.</summary>
 
-<p><a href="https://github.com/opensanctions/yente"><img src="https://opengraph.githubassets.com/1/opensanctions/yente" alt="GitHub repository preview for yente" width="640" /></a></p>
+<p><a href="https://github.com/opensanctions/yente"><img height="336" src="https://opengraph.githubassets.com/1/opensanctions/yente" alt="GitHub repository preview for yente" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/opensanctions/yente?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/yente?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/yente?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/opensanctions/yente?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/opensanctions/yente?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/opensanctions/yente?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [opensanctions/yente](https://github.com/opensanctions/yente)
 
@@ -117,9 +117,9 @@
 <details>
 <summary><strong>#107 · FollowTheMoney</strong> — A data model and tooling for representing people, companies, assets and relationships in structured investigative datasets.</summary>
 
-<p><a href="https://github.com/opensanctions/followthemoney"><img src="https://opengraph.githubassets.com/1/opensanctions/followthemoney" alt="GitHub repository preview for FollowTheMoney" width="640" /></a></p>
+<p><a href="https://github.com/opensanctions/followthemoney"><img height="336" src="https://opengraph.githubassets.com/1/opensanctions/followthemoney" alt="GitHub repository preview for FollowTheMoney" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/opensanctions/followthemoney?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opensanctions/followthemoney?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opensanctions/followthemoney?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/opensanctions/followthemoney?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/opensanctions/followthemoney?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/opensanctions/followthemoney?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [opensanctions/followthemoney](https://github.com/opensanctions/followthemoney)
 
@@ -133,9 +133,9 @@
 <details>
 <summary><strong>#108 · Aleph</strong> — An open-source platform for searching, linking and analysing large collections of documents and structured investigative data.</summary>
 
-<p><a href="https://github.com/alephdata/aleph"><img src="https://opengraph.githubassets.com/1/alephdata/aleph" alt="GitHub repository preview for Aleph" width="640" /></a></p>
+<p><a href="https://github.com/alephdata/aleph"><img height="336" src="https://opengraph.githubassets.com/1/alephdata/aleph" alt="GitHub repository preview for Aleph" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/alephdata/aleph?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/alephdata/aleph?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/alephdata/aleph?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/alephdata/aleph?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/alephdata/aleph?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/alephdata/aleph?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [alephdata/aleph](https://github.com/alephdata/aleph)
 
@@ -149,9 +149,9 @@
 <details>
 <summary><strong>#109 · AML Platform (community project)</strong> — A community-built AML application combining sanctions screening, local watchlists, transaction monitoring, case management and analyst workflows.</summary>
 
-<p><a href="https://github.com/intuon-technologies/AML"><img src="https://opengraph.githubassets.com/1/intuon-technologies/AML" alt="GitHub repository preview for AML Platform (community project)" width="640" /></a></p>
+<p><a href="https://github.com/intuon-technologies/AML"><img height="336" src="https://opengraph.githubassets.com/1/intuon-technologies/AML" alt="GitHub repository preview for AML Platform (community project)" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/intuon-technologies/AML?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/intuon-technologies/AML?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/intuon-technologies/AML?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/intuon-technologies/AML?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/intuon-technologies/AML?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/intuon-technologies/AML?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [intuon-technologies/AML](https://github.com/intuon-technologies/AML)
 
