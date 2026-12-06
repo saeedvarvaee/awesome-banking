@@ -247,7 +247,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://down-id.img.susercontent.com/file/561a7c3aa890093eb32071b7822fc6af" alt="Cover of The Truth Machine" width="84" /> | **[The Truth Machine](https://books.google.com/books?q=The+Truth+Machine+Michael+Casey+Paul+Vigna)**<br/>Michael J. Casey and Paul Vigna | Explores blockchain technology and its potential applications. |
 | <img src="https://covers.openlibrary.org/b/id/10315586-M.jpg" alt="Cover of Cryptoassets" width="84" /> | **[Cryptoassets](https://books.google.com/books?q=Cryptoassets+Burniske+Tatar)**<br/>Chris Burniske and Jack Tatar | Frameworks for understanding, valuing, and investing in cryptoassets. |
 | <img src="https://covers.openlibrary.org/b/id/11084591-M.jpg" alt="Cover of The Basics of Bitcoins and Blockchains" width="84" /> | **[The Basics of Bitcoins and Blockchains](https://books.google.com/books?q=The+Basics+of+Bitcoins+and+Blockchains+Antony+Lewis)**<br/>Antony Lewis | Accessible introduction to Bitcoin, blockchain systems, and cryptoassets. |
-- [BIS financial market infrastructure publications](https://www.bis.org/topics/fmi.htm) and [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm).
+- [BIS financial market infrastructure publications](https://www.bis.org/committees/cpmi/pfmi/overview) and [Project Agorá](https://www.bis.org/project/agora).
 
 #### 15. Accounting, audit, governance and compliance
 
@@ -361,7 +361,7 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 ### Central Banking and Financial Regulation
 
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
-- [BIS FSI Connect](https://www.bis.org/about/fsi/overviewfsiconnect.htm)
+- [BIS FSI Connect](https://www.bis.org/about/fsi/capacity-development)
 - [IMF Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC)
 - [IMF Courses on edX](https://www.edx.org/school/imfx)
 - [World Bank Open Learning Campus](https://olc.worldbank.org/)
@@ -447,7 +447,7 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 ### Podcasts and Audio
 
-- [BIS Podcasts](https://www.bis.org/podcast.htm)
+- [BIS Podcasts](https://www.bis.org/media/podcasts)
 - [IMF Podcasts](https://www.imf.org/en/News/Podcasts)
 - [Odd Lots - Bloomberg](https://www.bloomberg.com/oddlots)
 - [The Banker's Podcast](https://www.thebanker.com/)
