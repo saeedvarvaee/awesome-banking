@@ -4,7 +4,7 @@ This control set separates machine-verifiable facts from editorial judgments.
 
 ## Automated coverage
 
-- `scripts/check-resource-links.mjs` checks canonical knowledge resources, first-party provenance evidence URLs, research publication destinations and metadata endpoints, software repositories and release pages, institution-register URLs, monetary-authority homepages, and every illustrated book-cover URL in Domain 28's canonical bookshelf.
+- `scripts/check-resource-links.mjs` checks canonical knowledge resources, first-party provenance evidence URLs, research publication destinations and metadata endpoints, software repositories and release pages, the 140-entry open-source project catalogue, financial dataset source/API/methodology URLs, institution-register URLs, monetary-authority homepages, and every illustrated book-cover URL in Domain 28's canonical bookshelf.
 - `scripts/check-catalogue-quality.mjs` validates DOI syntax and DOI/URL consistency, ISBN-13 check digits, ISBN-to-cover identifier consistency, canonical/mirror parity, repeated title-author pairs, duplicate DOI values, required software licence metadata, institution-register review dates, and provenance/verification coverage.
 - The scheduled link monitor records per-catalogue coverage and per-URL outcomes in `reports/resource-link-health.json`.
 - The required quality gate writes `reports/catalogue-quality-audit.json` as an inspectable audit artifact.
