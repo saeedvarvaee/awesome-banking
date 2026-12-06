@@ -3429,7 +3429,7 @@ A global professional reference to digital-only banks, challenger banks, fintech
 - [Monzo Annual Report 2026](https://monzo.com/annual-report/2026)
 - [Starling Annual Report 2026](https://www.starlingbank.com/investors/2026/annual-report-2026/)
 - [Chime SEC filings](https://www.sec.gov/edgar/browse/?CIK=1795586&owner=exclude)
-- [Nubank Investor Relations](https://investors.nu/) · [SoFi](https://investors.sofi.com/) · [KakaoBank](https://kakaobank.com/view/main?lang=EN)
+- [Nubank Investor Relations](https://investors.nu/) · [SoFi](https://investors.sofi.com/) · [KakaoBank](https://kakaobank.com/view/report/overview)
 - [bunq reports](https://www.bunq.com/documents/reports)
 - [Mambu](https://docs.mambu.com/) · [Thought Machine](https://docs.thoughtmachine.net/) · [Apache Fineract](https://fineract.apache.org/)
 - [Mifos](https://mifos.org/) · [Mojaloop](https://mojaloop.io/) · [Open Bank Project](https://www.openbankproject.com/)
