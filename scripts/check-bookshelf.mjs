@@ -131,6 +131,18 @@ for (const [title, entry] of Object.entries(resolvedCovers)) {
   if (!entry?.path || !['publisher-cover', 'generated-placeholder'].includes(entry.kind)) failures.push('Invalid cover manifest entry for ' + title + '.');
   else if (!(await exists(path.join(root, 'public', entry.path)))) failures.push('Resolved local cover asset is missing for ' + title + ': public/' + entry.path);
 }
+const allowedOriginalArtwork = new Set([
+  'Banking Service Management',
+  'Principles and Practices of Banking',
+  'Fundamentals of Banking',
+  'Banking Operations and Procedures',
+  'Principles and Practices of Banking and Insurance',
+]);
+const generatedArtworkTitles = Object.entries(resolvedCovers).filter(([, entry]) => entry.kind === 'generated-placeholder').map(([title]) => title);
+if (generatedArtworkTitles.length > 5) failures.push('More than five books require original catalogue artwork: ' + generatedArtworkTitles.join('; '));
+for (const title of generatedArtworkTitles) if (!allowedOriginalArtwork.has(title)) failures.push('Unexpected generated placeholder for ' + title + '; investigate the publisher/library cover source.');
+const publisherCoverCount = Object.values(resolvedCovers).filter(entry => entry.kind === 'publisher-cover').length;
+if (publisherCoverCount < 45) failures.push('At least 45 of 50 Section 01 books must have verified publisher/library covers; found ' + publisherCoverCount + '.');
 for (const asset of new Set(fallbackAssets)) {
   const localPath = path.join(root, 'public', asset);
   if (!(await exists(localPath))) failures.push('Referenced fallback cover asset does not exist: public/' + asset);
