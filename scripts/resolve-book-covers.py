@@ -103,11 +103,11 @@ def image_extension(data: bytes, content_type: str) -> str | None:
 
 def higher_resolution_url(url: str) -> str:
     """Prefer larger cover variants without changing the underlying book record."""
-    upgraded = re.sub(r"(/b/id/\\d+)-M(\\.jpg)", r"\\1-L\\2", url)
+    upgraded = re.sub(r"(/b/id/\d+)-M(\.jpg)", r"\1-L\2", url)
     if upgraded != url and "default=" not in upgraded:
         upgraded += "?default=false"
     if "books.google.com/books/content" in upgraded:
-        upgraded = re.sub(r"([?&]zoom=)1(?:&|$)", r"\\g<1>3&", upgraded).rstrip("&")
+        upgraded = re.sub(r"([?&]zoom=)1(?:&|$)", r"\g<1>3&", upgraded).rstrip("&")
     return upgraded
 
 
