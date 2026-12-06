@@ -44,7 +44,7 @@ const bodyFooter = [
 const maximumBodyLength = 60000;
 const selectedLines = [];
 for (const line of lines) {
-  const candidate = [...bodyHeader, ...selectedLines, line, ...bodyFooter].join('\\n');
+  const candidate = [...bodyHeader, ...selectedLines, line, ...bodyFooter].join('\n');
   if (candidate.length > maximumBodyLength) break;
   selectedLines.push(line);
 }
@@ -54,7 +54,7 @@ const body = [
   ...selectedLines,
   ...(omitted > 0 ? ['', omitted + ' additional broken-link records omitted from this issue body. See the workflow artifact for the complete list.'] : []),
   ...bodyFooter
-].join('\\n');
+].join('\n');
 if (body.length > maximumBodyLength) throw new Error('Truncated monitoring issue body still exceeds GitHub limit: ' + body.length);
 
 const response = await fetch(api + '/issues?state=open&per_page=100', { headers, signal: AbortSignal.timeout(20000) });
