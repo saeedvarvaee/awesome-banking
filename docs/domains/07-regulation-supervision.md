@@ -46,13 +46,13 @@ A regulatory analysis should begin with the legal entity and the activity, not w
 **Basel Committee on Banking Supervision**
 - [Basel Framework](https://www.bis.org/committees/bcbs/basel-framework) — consolidated prudential standards for internationally active banks.
 - [Basel Core Principles for Effective Banking Supervision (2024)](https://www.bis.org/publications/202404-standards-core-principles-effective-banking-supervision) — revised in April 2024; 29 principles covering supervisory powers and functions, and prudential regulation and requirements.
-- [BCBS publications](https://www.bis.org/bcbs/publ/) — standards, guidelines, consultation papers and implementation monitoring.
-- [Financial Stability Institute](https://www.bis.org/fsi/) — supervisory training, implementation papers and policy analysis.
+- [BCBS publications](https://www.bis.org/committees/bcbs/publications) — standards, guidelines, consultation papers and implementation monitoring.
+- [Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory training, implementation papers and policy analysis.
 
 **Other international standard setters**
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, crisis management and resolution.
 - [FATF Recommendations](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html) — AML/CFT and counter-proliferation-financing standards.
-- [International Association of Deposit Insurers](https://www.iadi.org/en/core-principles-and-guidance/) — deposit-insurance principles.
+- [International Association of Deposit Insurers](https://www.iadi.org/en/) — deposit-insurance principles.
 - [International Monetary Fund](https://www.imf.org/) — Financial Sector Assessment Program, Financial Soundness Indicators and financial stability analysis.
 - [World Bank](https://www.worldbank.org/) — financial-sector development, crisis management and bank-resolution policy.
 - [IOSCO](https://www.iosco.org/) and [IAIS](https://www.iais.org/) — securities and insurance supervisory standards.
@@ -335,7 +335,7 @@ Automation should improve supervisory coverage, not turn an opaque model into an
 - *FATF Recommendations* — FATF. Essential for AML/CFT supervisory frameworks. [FATF](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html).
 
 **Courses and professional learning**
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory and regulatory capacity-building.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory and regulatory capacity-building.
 - [IMF Institute for Capacity Development](https://www.imf.org/en/Capacity-Development/Training/ICDTC) — macro-financial, stability and policy training.
 - [World Bank Open Learning Campus](https://olc.worldbank.org/) — financial-sector policy and development courses.
 - [EBA Single Rulebook](https://www.eba.europa.eu/regulation-and-policy/single-rulebook) — structured reading of EU regulatory materials.
