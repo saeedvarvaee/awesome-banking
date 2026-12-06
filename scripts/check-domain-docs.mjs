@@ -7,6 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
 let checkedMarkdownFiles = 0;
 let checkedLocalLinks = 0;
+let checkedTranslationLinks = 0;
 
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -86,6 +87,35 @@ for (let index = 0; index < 35; index += 1) {
     continue;
   }
   const source = await readFile(filePath, 'utf8');
+  const translationStart = '<!-- GOOGLE_TRANSLATE:START -->';
+  const translationEnd = '<!-- GOOGLE_TRANSLATE:END -->';
+  const translationStartIndex = source.indexOf(translationStart);
+  const translationEndIndex = source.indexOf(translationEnd);
+  const translationBlock = translationStartIndex === 0 && translationEndIndex > translationStartIndex
+    ? source.slice(translationStartIndex, translationEndIndex + translationEnd.length)
+    : '';
+  const translationLocales = [
+    ['English', 'en'], ['فارسی', 'fa'], ['العربية', 'ar'],
+    ['简体中文', 'zh-CN'], ['Español', 'es'], ['हिन्दी', 'hi'], ['Français', 'fr'],
+  ];
+  const canonicalSourceUrl = 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/' + expectedFile;
+  if (!translationBlock) {
+    failures.push('Missing top-of-file Google Translate block in docs/domains/' + expectedFile + '.');
+  } else {
+    if (source.split(translationStart).length !== 2 || source.split(translationEnd).length !== 2) {
+      failures.push('Duplicate Google Translate markers in docs/domains/' + expectedFile + '.');
+    }
+    const translationLinkCount = (translationBlock.match(/https:\/\/translate\.google\.com\/translate\?/g) ?? []).length;
+    if (translationLinkCount !== 7) failures.push('Expected exactly seven translation links in docs/domains/' + expectedFile + '; found ' + translationLinkCount + '.');
+    else checkedTranslationLinks += translationLinkCount;
+    for (const [label, targetLocale] of translationLocales) {
+      const expectedLink = '[' + label + '](https://translate.google.com/translate?sl=en&tl=' + targetLocale + '&u=' + encodeURIComponent(canonicalSourceUrl) + ')';
+      if (!translationBlock.includes(expectedLink)) failures.push('Incorrect or missing ' + targetLocale + ' translation link in docs/domains/' + expectedFile + '.');
+    }
+    if (!translationBlock.includes('Machine translation by Google Translate') || !translationBlock.includes('English source remains authoritative')) {
+      failures.push('Machine-translation disclosure is missing from docs/domains/' + expectedFile + '.');
+    }
+  }
   const hasNumberedHeading = source.split('\n').some((line) => { const match = line.match(/^#{1,2}\s+(0?\d+)\.\s+/); return match && Number(match[1]) === index + 1; });
   if (!hasNumberedHeading) failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
 }
@@ -121,4 +151,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Domain and Markdown integrity passed: 35 ordered domain documents, 7 complete README indexes, ' + checkedMarkdownFiles + ' Markdown files and ' + checkedLocalLinks + ' local links checked.');
+console.log('Domain and Markdown integrity passed: 35 ordered domain documents, 7 complete README indexes, ' + checkedMarkdownFiles + ' Markdown files, ' + checkedLocalLinks + ' local links and ' + checkedTranslationLinks + ' explicit English-source translation targets checked.');
