@@ -230,9 +230,9 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 <details>
 <summary><strong>#042 · ERPNext</strong> — An open ERP platform with accounting, receivables, payables, assets and business-finance workflows.</summary>
 
-<p><a href="https://github.com/frappe/erpnext"><img src="https://opengraph.githubassets.com/1/frappe/erpnext" alt="GitHub repository preview for ERPNext" width="640" /></a></p>
+<p><a href="https://github.com/frappe/erpnext"><img height="336" src="https://opengraph.githubassets.com/1/frappe/erpnext" alt="GitHub repository preview for ERPNext" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/frappe/erpnext?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/frappe/erpnext?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/frappe/erpnext?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/frappe/erpnext?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/frappe/erpnext?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/frappe/erpnext?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [frappe/erpnext](https://github.com/frappe/erpnext)
 
@@ -246,9 +246,9 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 <details>
 <summary><strong>#043 · Odoo</strong> — An integrated ERP suite with accounting, invoicing, payments and business operations modules.</summary>
 
-<p><a href="https://github.com/odoo/odoo"><img src="https://opengraph.githubassets.com/1/odoo/odoo" alt="GitHub repository preview for Odoo" width="640" /></a></p>
+<p><a href="https://github.com/odoo/odoo"><img height="336" src="https://opengraph.githubassets.com/1/odoo/odoo" alt="GitHub repository preview for Odoo" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/odoo/odoo?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/odoo/odoo?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/odoo/odoo?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/odoo/odoo?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/odoo/odoo?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [odoo/odoo](https://github.com/odoo/odoo)
 
@@ -262,9 +262,9 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 <details>
 <summary><strong>#070 · FinanceToolkit</strong> — A Python toolkit for financial statement analysis, valuation ratios and company-level metrics.</summary>
 
-<p><a href="https://github.com/JerBouma/FinanceToolkit"><img src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
+<p><a href="https://github.com/JerBouma/FinanceToolkit"><img height="336" src="https://opengraph.githubassets.com/1/JerBouma/FinanceToolkit" alt="GitHub repository preview for FinanceToolkit" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/JerBouma/FinanceToolkit?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/JerBouma/FinanceToolkit?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/JerBouma/FinanceToolkit?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/JerBouma/FinanceToolkit?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/JerBouma/FinanceToolkit?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/JerBouma/FinanceToolkit?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [JerBouma/FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
 
@@ -278,9 +278,9 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 <details>
 <summary><strong>#073 · Beancount</strong> — A text-based double-entry bookkeeping system with explicit transaction records.</summary>
 
-<p><a href="https://github.com/beancount/beancount"><img src="https://opengraph.githubassets.com/1/beancount/beancount" alt="GitHub repository preview for Beancount" width="640" /></a></p>
+<p><a href="https://github.com/beancount/beancount"><img height="336" src="https://opengraph.githubassets.com/1/beancount/beancount" alt="GitHub repository preview for Beancount" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/beancount/beancount?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/beancount/beancount?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/beancount/beancount?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/beancount/beancount?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/beancount/beancount?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/beancount/beancount?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [beancount/beancount](https://github.com/beancount/beancount)
 
@@ -294,9 +294,9 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 <details>
 <summary><strong>#074 · Fava</strong> — A web interface for exploring and reporting Beancount accounting data.</summary>
 
-<p><a href="https://github.com/beancount/fava"><img src="https://opengraph.githubassets.com/1/beancount/fava" alt="GitHub repository preview for Fava" width="640" /></a></p>
+<p><a href="https://github.com/beancount/fava"><img height="336" src="https://opengraph.githubassets.com/1/beancount/fava" alt="GitHub repository preview for Fava" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/beancount/fava?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/beancount/fava?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/beancount/fava?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/beancount/fava?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/beancount/fava?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/beancount/fava?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [beancount/fava](https://github.com/beancount/fava)
 

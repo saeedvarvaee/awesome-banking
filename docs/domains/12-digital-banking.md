@@ -116,13 +116,13 @@ A global professional reference to digital-only banks, challenger banks, fintech
 - [Monzo Annual Report 2026](https://monzo.com/annual-report/2026)
 - [Starling Annual Report 2026](https://www.starlingbank.com/investors/2026/annual-report-2026/)
 - [Chime SEC filings](https://www.sec.gov/edgar/browse/?CIK=1795586&owner=exclude)
-- [Nubank Investor Relations](https://investors.nu/) · [SoFi](https://investors.sofi.com/) · [KakaoBank](https://www.kakaobank.com/ir)
+- [Nubank Investor Relations](https://investors.nu/) · [SoFi](https://investors.sofi.com/) · [KakaoBank](https://kakaobank.com/view/main?lang=EN)
 - [bunq reports](https://www.bunq.com/documents/reports)
 - [Mambu](https://docs.mambu.com/) · [Thought Machine](https://docs.thoughtmachine.net/) · [Apache Fineract](https://fineract.apache.org/)
 - [Mifos](https://mifos.org/) · [Mojaloop](https://mojaloop.io/) · [Open Bank Project](https://www.openbankproject.com/)
 - [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Alloy](https://docs.alloy.com/) · [Marqeta](https://www.marqeta.com/docs)
 - [FIDO Passkeys](https://fidoalliance.org/passkeys/) · [NIST CSF 2.0](https://www.nist.gov/cyberframework)
-- [OCC Charters](https://www.occ.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/eng/key-functions/banking/virtual-banks/)
+- [OCC Charters](https://www.occ.treas.gov/topics/charters-and-licensing/licensing-office-contacts.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf)
 
 ### 12.9 Applied projects
 1. Map legal entities, licences, funds flow, ledger and deposit/safeguarding arrangements.

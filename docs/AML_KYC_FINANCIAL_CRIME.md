@@ -280,7 +280,7 @@ The following projects are useful for learning, prototyping and research. Verify
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) — structured sanctions, PEP and related public-interest datasets; review data-source terms and the distinction between free and commercial use.
 - [yente](https://github.com/opensanctions/yente) — entity matching and screening API for OpenSanctions data.
 - [FollowTheMoney](https://github.com/opensanctions/followthemoney) — data model and tooling for structured records about people, companies and assets.
-- [Aleph](https://github.com/opensanctions/aleph) — investigative data integration and search platform.
+- [Aleph (legacy repository)](https://github.com/alephdata/aleph) — investigative data integration and search platform; core-repository maintenance ended on 31 December 2025.
 - [OpenSanctions datasets](https://www.opensanctions.org/datasets/) — dataset catalogue and provenance documentation.
 - [Apache Fineract](https://github.com/apache/fineract) — open-source core banking platform; useful for understanding customer/account/transaction data and control integration points.
 - [Mifos](https://github.com/openMF) — open financial inclusion and core-banking ecosystem.
@@ -360,7 +360,7 @@ Prefer current official guidance and legal texts over an older textbook where th
 - [FATF e-learning and publications](https://www.fatf-gafi.org/)
 - [IMF Institute for Capacity Development / Online Learning](https://www.imf.org/en/capacity-development/online-learning)
 - [UNODC education and SHERLOC resources](https://sherloc.unodc.org/)
-- [Basel FSI Connect and public FSI material](https://www.bis.org/fsi/)
+- [Basel FSI Connect and public FSI material](https://www.bis.org/about/fsi/overview)
 - [Wolfsberg Group guidance library](https://wolfsberg-group.org/resources)
 - [ACAMS](https://www.acams.org/) — professional training and certification; many offerings are paid.
 - [ICA](https://www.int-comp.org/) — compliance and financial-crime qualifications; generally paid.

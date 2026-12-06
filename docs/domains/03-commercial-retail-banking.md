@@ -190,7 +190,7 @@ A credible financial model links customer growth to account activity, deposit ba
 - [CFPB — Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
 - [EBA — Consumer Trends Report 2024/25](https://eba.europa.eu/sites/default/files/2025-03/514b651f-091b-42d3-b738-1fae79264044/Consumer%20Trends%20Report%202024-2025.pdf)
 - [IFC — MSME Finance Gap Report 2026](https://www.ifc.org/en/insights-reports/2026/msme-finance-gap-in-emerging-markets-and-developing-economies)
-- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-the-smallest-firms-finance-works-for-nano-micro-and-small)
+- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-smallest-firms-finance-works-for-nano-micro-and-small)
 - [American Bankers Association](https://www.aba.com/)
 - [ABA Banking Basics Suite](https://www.aba.com/training-events/online-training/banking-basics-suite) — 12 courses on bank products, deposits, lending, payments and customer relationships.
 - [ABA Banking Fundamentals](https://www.aba.com/training-events/online-training/banking-fundamentals) — instructor-guided courses on the banking industry, lines of business and customer relationships.
@@ -229,9 +229,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#075 · Actual Budget</strong> — An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.</summary>
 
-<p><a href="https://github.com/actualbudget/actual"><img src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
+<p><a href="https://github.com/actualbudget/actual"><img height="336" src="https://opengraph.githubassets.com/1/actualbudget/actual" alt="GitHub repository preview for Actual Budget" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/actualbudget/actual?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/actualbudget/actual?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/actualbudget/actual?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/actualbudget/actual?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/actualbudget/actual?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/actualbudget/actual?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [actualbudget/actual](https://github.com/actualbudget/actual)
 
@@ -245,9 +245,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#076 · Firefly III</strong> — A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.</summary>
 
-<p><a href="https://github.com/firefly-iii/firefly-iii"><img src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
+<p><a href="https://github.com/firefly-iii/firefly-iii"><img height="336" src="https://opengraph.githubassets.com/1/firefly-iii/firefly-iii" alt="GitHub repository preview for Firefly III" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/firefly-iii/firefly-iii?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/firefly-iii/firefly-iii?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/firefly-iii/firefly-iii?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii)
 
@@ -261,9 +261,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#101 · Apache Fineract</strong> — An Apache-licensed open-source core banking platform with APIs and product capabilities for financial institutions, microfinance and digital financial services.</summary>
 
-<p><a href="https://github.com/apache/fineract"><img src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
+<p><a href="https://github.com/apache/fineract"><img height="336" src="https://opengraph.githubassets.com/1/apache/fineract" alt="GitHub repository preview for Apache Fineract" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/apache/fineract?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/apache/fineract?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/apache/fineract?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [apache/fineract](https://github.com/apache/fineract)
 
@@ -277,9 +277,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#102 · Mifos X Web App</strong> — The current Mifos X staff-facing web application, built on Apache Fineract and used to manage clients, savings, loans and operational workflows.</summary>
 
-<p><a href="https://github.com/openMF/web-app"><img src="https://opengraph.githubassets.com/1/openMF/web-app" alt="GitHub repository preview for Mifos X Web App" width="640" /></a></p>
+<p><a href="https://github.com/openMF/web-app"><img height="336" src="https://opengraph.githubassets.com/1/openMF/web-app" alt="GitHub repository preview for Mifos X Web App" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/openMF/web-app?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/web-app?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/web-app?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/openMF/web-app?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/openMF/web-app?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/openMF/web-app?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [openMF/web-app](https://github.com/openMF/web-app)
 
@@ -293,9 +293,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#103 · Mifos Mobile Banking App</strong> — An open-source customer mobile banking application in the Mifos ecosystem, designed to connect end users with financial services backed by the Fineract platform.</summary>
 
-<p><a href="https://github.com/openMF/mifos-mobile"><img src="https://opengraph.githubassets.com/1/openMF/mifos-mobile" alt="GitHub repository preview for Mifos Mobile Banking App" width="640" /></a></p>
+<p><a href="https://github.com/openMF/mifos-mobile"><img height="336" src="https://opengraph.githubassets.com/1/openMF/mifos-mobile" alt="GitHub repository preview for Mifos Mobile Banking App" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/openMF/mifos-mobile?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/mifos-mobile?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/mifos-mobile?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/openMF/mifos-mobile?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/openMF/mifos-mobile?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/openMF/mifos-mobile?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [openMF/mifos-mobile](https://github.com/openMF/mifos-mobile)
 
@@ -309,9 +309,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#104 · Open Bank Project API</strong> — An open-source REST API platform for banks covering accounts, transactions, payments, counterparties, entitlements and open-banking integration patterns.</summary>
 
-<p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
+<p><a href="https://github.com/OpenBankProject/OBP-API"><img height="336" src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
 
@@ -325,9 +325,9 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 <details>
 <summary><strong>#105 · Mifos Community App (Deprecated)</strong> — The former Mifos X web application, now archived and deprecated upstream in favour of the maintained Mifos X Web App.</summary>
 
-<p><a href="https://github.com/openMF/community-app"><img src="https://opengraph.githubassets.com/1/openMF/community-app" alt="GitHub repository preview for Mifos Community App (Deprecated)" width="640" /></a></p>
+<p><a href="https://github.com/openMF/community-app"><img height="336" src="https://opengraph.githubassets.com/1/openMF/community-app" alt="GitHub repository preview for Mifos Community App (Deprecated)" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/openMF/community-app?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/openMF/community-app?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/openMF/community-app?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/openMF/community-app?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/openMF/community-app?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/openMF/community-app?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [openMF/community-app](https://github.com/openMF/community-app)
 

@@ -104,7 +104,7 @@ A practical map of the standards, APIs, developer portals, SDKs, sandboxes, data
 | Australia | [Consumer Data Right](https://www.cdr.gov.au/) | Accredited data sharing and sector standards |
 | Brazil | [Open Finance Brasil](https://openfinancebrasil.org.br/) | Open finance technical specifications and ecosystem |
 | Singapore | [API Exchange (APIX)](https://apixplatform.com/) | Fintech collaboration and API ecosystem discovery |
-| Global reference | [BIS - Open Finance](https://www.bis.org/fsi/fsipapers.htm) | Policy and supervisory research, not a live API directory |
+| Global reference | [BIS - Open Finance](https://www.bis.org/about/fsi/publications) | Policy and supervisory research, not a live API directory |
 
 A standard is not a universal endpoint directory. For an implementation, find the regulator or scheme rules, the participant directory, the bank's own developer portal, its current API version and the applicable security profile.
 
@@ -130,13 +130,13 @@ These are discovery starting points. Availability, pricing, geography, supported
 - [Tink](https://docs.tink.com/).
 - [Yapily](https://docs.yapily.com/).
 - [Salt Edge](https://docs.saltedge.com/).
-- [GoCardless Bank Account Data](https://developer.gocardless.com/bank-account-data/).
+- [GoCardless Bank Account Data](https://docs.gocardless.com/docs/bank-account-data).
 - [MX](https://docs.mx.com/).
 - [Finicity](https://developer.mastercard.com/product/finicity-open-banking/).
 - [Envestnet | Yodlee](https://developer.yodlee.com/).
 - [Teller](https://teller.io/docs).
 - [Akoya](https://docs.akoya.com/).
-- [Nordigen / GoCardless](https://developer.gocardless.com/bank-account-data/).
+- [Nordigen / GoCardless](https://docs.gocardless.com/docs/bank-account-data).
 
 ### Card networks, issuing and 3-D Secure
 - [Visa Developer](https://developer.visa.com/).
@@ -221,7 +221,7 @@ These are discovery starting points. Availability, pricing, geography, supported
 - [Mifos](https://mifos.org/): open-source digital financial services ecosystem.
 - [Moov](https://github.com/moov-io): payment infrastructure libraries and services.
 - [Formance Ledger](https://github.com/formancehq/ledger): programmable ledger.
-- [Midaz](https://github.com/LerianStudio/midaz): open-source ledger platform.
+- [Midaz documentation](https://docs.lerian.studio/): open-source ledger platform.
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle): financial transactions database.
 - [Hyperswitch](https://github.com/juspay/hyperswitch): payment orchestration.
 - [Kill Bill](https://github.com/killbill/killbill): subscription billing and payments platform.
@@ -356,7 +356,7 @@ Do not infer that a domestic payment rail has a public developer API because a s
 - [BIAN](https://bian.org/)
 - [EMVCo](https://www.emvco.com/)
 - [PCI SSC](https://www.pcisecuritystandards.org/)
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
 - [European Banking Authority](https://www.eba.europa.eu/)
 - [European Data Protection Board](https://www.edpb.europa.eu/)
 

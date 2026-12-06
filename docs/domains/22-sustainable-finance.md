@@ -67,9 +67,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#083 · CLIMADA</strong> — An open-source framework for modelling climate-related hazards, exposure and impact.</summary>
 
-<p><a href="https://github.com/CLIMADA-project/climada_python"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
+<p><a href="https://github.com/CLIMADA-project/climada_python"><img height="336" src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_python" alt="GitHub repository preview for CLIMADA" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_python?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_python?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_python?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/CLIMADA-project/climada_python?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_python?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/CLIMADA-project/climada_python?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [CLIMADA-project/climada_python](https://github.com/CLIMADA-project/climada_python)
 
@@ -83,9 +83,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#084 · CLIMADA Petals</strong> — An extension package adding specialised hazard and impact modules to CLIMADA.</summary>
 
-<p><a href="https://github.com/CLIMADA-project/climada_petals"><img src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
+<p><a href="https://github.com/CLIMADA-project/climada_petals"><img height="336" src="https://opengraph.githubassets.com/1/CLIMADA-project/climada_petals" alt="GitHub repository preview for CLIMADA Petals" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/CLIMADA-project/climada_petals?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_petals?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/CLIMADA-project/climada_petals?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/CLIMADA-project/climada_petals?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/CLIMADA-project/climada_petals?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/CLIMADA-project/climada_petals?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [CLIMADA-project/climada_petals](https://github.com/CLIMADA-project/climada_petals)
 
@@ -99,9 +99,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#085 · PACTA Analysis</strong> — The R-based PACTA analysis code for assessing equity and corporate-bond portfolios against climate transition pathways; this repository is archived.</summary>
 
-<p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
+<p><a href="https://github.com/RMI-PACTA/PACTA_analysis"><img height="336" src="https://opengraph.githubassets.com/1/RMI-PACTA/PACTA_analysis" alt="GitHub repository preview for PACTA Analysis" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/RMI-PACTA/PACTA_analysis?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/RMI-PACTA/PACTA_analysis?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/RMI-PACTA/PACTA_analysis?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/RMI-PACTA/PACTA_analysis?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/RMI-PACTA/PACTA_analysis?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/RMI-PACTA/PACTA_analysis?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [RMI-PACTA/PACTA_analysis](https://github.com/RMI-PACTA/PACTA_analysis)
 
@@ -115,9 +115,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#086 · OS-Climate physrisk</strong> — An open-source engine for bottom-up physical climate-risk assessment of individual assets and operations.</summary>
 
-<p><a href="https://github.com/os-climate/physrisk"><img src="https://opengraph.githubassets.com/1/os-climate/physrisk" alt="GitHub repository preview for OS-Climate physrisk" width="640" /></a></p>
+<p><a href="https://github.com/os-climate/physrisk"><img height="336" src="https://opengraph.githubassets.com/1/os-climate/physrisk" alt="GitHub repository preview for OS-Climate physrisk" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/os-climate/physrisk?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/physrisk?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/physrisk?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/os-climate/physrisk?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/os-climate/physrisk?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/os-climate/physrisk?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [os-climate/physrisk](https://github.com/os-climate/physrisk)
 
@@ -131,9 +131,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#130 · OS-Climate physical-risk financial valuation</strong> — A companion project exploring the financial valuation of physical climate risk.</summary>
 
-<p><a href="https://github.com/os-climate/osc-physrisk-financial"><img src="https://opengraph.githubassets.com/1/os-climate/osc-physrisk-financial" alt="GitHub repository preview for OS-Climate physical-risk financial valuation" width="640" /></a></p>
+<p><a href="https://github.com/os-climate/osc-physrisk-financial"><img height="336" src="https://opengraph.githubassets.com/1/os-climate/osc-physrisk-financial" alt="GitHub repository preview for OS-Climate physical-risk financial valuation" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/os-climate/osc-physrisk-financial?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/osc-physrisk-financial?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/osc-physrisk-financial?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/os-climate/osc-physrisk-financial?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/os-climate/osc-physrisk-financial?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/os-climate/osc-physrisk-financial?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [os-climate/osc-physrisk-financial](https://github.com/os-climate/osc-physrisk-financial)
 
@@ -147,9 +147,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#131 · OS-Climate hazard</strong> — Open-source tooling for onboarding, creating and transforming climate hazard models.</summary>
 
-<p><a href="https://github.com/os-climate/hazard"><img src="https://opengraph.githubassets.com/1/os-climate/hazard" alt="GitHub repository preview for OS-Climate hazard" width="640" /></a></p>
+<p><a href="https://github.com/os-climate/hazard"><img height="336" src="https://opengraph.githubassets.com/1/os-climate/hazard" alt="GitHub repository preview for OS-Climate hazard" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/os-climate/hazard?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/hazard?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/hazard?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/os-climate/hazard?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/os-climate/hazard?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/os-climate/hazard?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [os-climate/hazard](https://github.com/os-climate/hazard)
 
@@ -163,9 +163,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#132 · OS-Climate physrisk API</strong> — An API project for exposing physical climate-risk calculations as a service.</summary>
 
-<p><a href="https://github.com/os-climate/physrisk-api"><img src="https://opengraph.githubassets.com/1/os-climate/physrisk-api" alt="GitHub repository preview for OS-Climate physrisk API" width="640" /></a></p>
+<p><a href="https://github.com/os-climate/physrisk-api"><img height="336" src="https://opengraph.githubassets.com/1/os-climate/physrisk-api" alt="GitHub repository preview for OS-Climate physrisk API" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/os-climate/physrisk-api?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/os-climate/physrisk-api?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/os-climate/physrisk-api?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/os-climate/physrisk-api?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/os-climate/physrisk-api?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/os-climate/physrisk-api?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [os-climate/physrisk-api](https://github.com/os-climate/physrisk-api)
 
@@ -179,9 +179,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#133 · SBTi Finance Tool</strong> — A Python toolkit for assessing temperature alignment of financial-institution targets and investment or lending portfolios; methodology version must be checked.</summary>
 
-<p><a href="https://github.com/ScienceBasedTargets/SBTi-finance-tool"><img src="https://opengraph.githubassets.com/1/ScienceBasedTargets/SBTi-finance-tool" alt="GitHub repository preview for SBTi Finance Tool" width="640" /></a></p>
+<p><a href="https://github.com/ScienceBasedTargets/SBTi-finance-tool"><img height="336" src="https://opengraph.githubassets.com/1/ScienceBasedTargets/SBTi-finance-tool" alt="GitHub repository preview for SBTi Finance Tool" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ScienceBasedTargets/SBTi-finance-tool?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ScienceBasedTargets/SBTi-finance-tool?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ScienceBasedTargets/SBTi-finance-tool?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ScienceBasedTargets/SBTi-finance-tool?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ScienceBasedTargets/SBTi-finance-tool?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ScienceBasedTargets/SBTi-finance-tool?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ScienceBasedTargets/SBTi-finance-tool](https://github.com/ScienceBasedTargets/SBTi-finance-tool)
 
@@ -195,9 +195,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#134 · Equinox Sustainable Finance Platform</strong> — An open-source platform for sustainable project-finance and portfolio-risk management, including geospatial, GHG and Equator Principles concepts.</summary>
 
-<p><a href="https://github.com/open-risk/equinox"><img src="https://opengraph.githubassets.com/1/open-risk/equinox" alt="GitHub repository preview for Equinox Sustainable Finance Platform" width="640" /></a></p>
+<p><a href="https://github.com/open-risk/equinox"><img height="336" src="https://opengraph.githubassets.com/1/open-risk/equinox" alt="GitHub repository preview for Equinox Sustainable Finance Platform" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/open-risk/equinox?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/open-risk/equinox?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/open-risk/equinox?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/open-risk/equinox?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/open-risk/equinox?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/open-risk/equinox?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [open-risk/equinox](https://github.com/open-risk/equinox)
 
@@ -211,9 +211,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#135 · PyPSA</strong> — An open-source framework for optimisation and simulation of electricity and integrated energy systems.</summary>
 
-<p><a href="https://github.com/PyPSA/PyPSA"><img src="https://opengraph.githubassets.com/1/PyPSA/PyPSA" alt="GitHub repository preview for PyPSA" width="640" /></a></p>
+<p><a href="https://github.com/PyPSA/PyPSA"><img height="336" src="https://opengraph.githubassets.com/1/PyPSA/PyPSA" alt="GitHub repository preview for PyPSA" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/PyPSA/PyPSA?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/PyPSA/PyPSA?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/PyPSA/PyPSA?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/PyPSA/PyPSA?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/PyPSA/PyPSA?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/PyPSA/PyPSA?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [PyPSA/PyPSA](https://github.com/PyPSA/PyPSA)
 
@@ -227,9 +227,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#136 · pyam IAMC</strong> — A Python package for analysis and visualisation of integrated-assessment and energy-climate scenarios.</summary>
 
-<p><a href="https://github.com/IAMconsortium/pyam"><img src="https://opengraph.githubassets.com/1/IAMconsortium/pyam" alt="GitHub repository preview for pyam IAMC" width="640" /></a></p>
+<p><a href="https://github.com/IAMconsortium/pyam"><img height="336" src="https://opengraph.githubassets.com/1/IAMconsortium/pyam" alt="GitHub repository preview for pyam IAMC" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/IAMconsortium/pyam?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/IAMconsortium/pyam?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/IAMconsortium/pyam?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/IAMconsortium/pyam?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/IAMconsortium/pyam?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/IAMconsortium/pyam?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [IAMconsortium/pyam](https://github.com/IAMconsortium/pyam)
 
@@ -243,9 +243,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#137 · Green Metrics Tool</strong> — Measures energy use and carbon emissions of software workloads across development and operations; AGPL-3.0-or-later with commercial licensing options stated upstream.</summary>
 
-<p><a href="https://github.com/green-coding-solutions/green-metrics-tool"><img src="https://opengraph.githubassets.com/1/green-coding-solutions/green-metrics-tool" alt="GitHub repository preview for Green Metrics Tool" width="640" /></a></p>
+<p><a href="https://github.com/green-coding-solutions/green-metrics-tool"><img height="336" src="https://opengraph.githubassets.com/1/green-coding-solutions/green-metrics-tool" alt="GitHub repository preview for Green Metrics Tool" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/green-coding-solutions/green-metrics-tool?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/green-coding-solutions/green-metrics-tool?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/green-coding-solutions/green-metrics-tool?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/green-coding-solutions/green-metrics-tool?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/green-coding-solutions/green-metrics-tool?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/green-coding-solutions/green-metrics-tool?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [green-coding-solutions/green-metrics-tool](https://github.com/green-coding-solutions/green-metrics-tool)
 
@@ -259,9 +259,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#138 · Open Climate Investing</strong> — A research-oriented application and data project for climate-aware investment and portfolio analysis; activity and data freshness should be checked.</summary>
 
-<p><a href="https://github.com/opentaps/open-climate-investing"><img src="https://opengraph.githubassets.com/1/opentaps/open-climate-investing" alt="GitHub repository preview for Open Climate Investing" width="640" /></a></p>
+<p><a href="https://github.com/opentaps/open-climate-investing"><img height="336" src="https://opengraph.githubassets.com/1/opentaps/open-climate-investing" alt="GitHub repository preview for Open Climate Investing" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/opentaps/open-climate-investing?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/opentaps/open-climate-investing?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/opentaps/open-climate-investing?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/opentaps/open-climate-investing?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/opentaps/open-climate-investing?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/opentaps/open-climate-investing?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [opentaps/open-climate-investing](https://github.com/opentaps/open-climate-investing)
 
@@ -275,9 +275,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#139 · Awesome Sustainable Finance</strong> — A curated directory of sustainable-finance software, open data, climate-finance models and research resources.</summary>
 
-<p><a href="https://github.com/open-risk/awesome-sustainable-finance"><img src="https://opengraph.githubassets.com/1/open-risk/awesome-sustainable-finance" alt="GitHub repository preview for Awesome Sustainable Finance" width="640" /></a></p>
+<p><a href="https://github.com/open-risk/awesome-sustainable-finance"><img height="336" src="https://opengraph.githubassets.com/1/open-risk/awesome-sustainable-finance" alt="GitHub repository preview for Awesome Sustainable Finance" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/open-risk/awesome-sustainable-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/open-risk/awesome-sustainable-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/open-risk/awesome-sustainable-finance?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/open-risk/awesome-sustainable-finance?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/open-risk/awesome-sustainable-finance?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/open-risk/awesome-sustainable-finance?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [open-risk/awesome-sustainable-finance](https://github.com/open-risk/awesome-sustainable-finance)
 
@@ -291,9 +291,9 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <details>
 <summary><strong>#140 · Cloud Energy</strong> — An open-source model estimating cloud-server power consumption from workload and infrastructure characteristics.</summary>
 
-<p><a href="https://github.com/green-coding-solutions/cloud-energy"><img src="https://opengraph.githubassets.com/1/green-coding-solutions/cloud-energy" alt="GitHub repository preview for Cloud Energy" width="640" /></a></p>
+<p><a href="https://github.com/green-coding-solutions/cloud-energy"><img height="336" src="https://opengraph.githubassets.com/1/green-coding-solutions/cloud-energy" alt="GitHub repository preview for Cloud Energy" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/green-coding-solutions/cloud-energy?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/green-coding-solutions/cloud-energy?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/green-coding-solutions/cloud-energy?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/green-coding-solutions/cloud-energy?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/green-coding-solutions/cloud-energy?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/green-coding-solutions/cloud-energy?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [green-coding-solutions/cloud-energy](https://github.com/green-coding-solutions/cloud-energy)
 

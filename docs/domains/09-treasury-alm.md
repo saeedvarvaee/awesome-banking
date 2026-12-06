@@ -150,11 +150,11 @@ Open-source analytics libraries are not substitutes for a bank's controlled book
 - [Basel Committee — Consolidated Guidelines: Liquidity (2026)](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10) — liquidity governance, measurement, stress testing, CFP, collateral and intraday liquidity.
 - [Basel Framework — Liquidity Coverage Ratio](https://www.bis.org/basel_framework/standard/LCR.htm) — regulatory LCR standard and definitions.
 - [Basel Framework — Net Stable Funding Ratio](https://www.bis.org/basel_framework/standard/NSF.htm) — ASF, RSF and structural funding.
-- [Basel — Monitoring tools for intraday liquidity](https://www.bis.org/publications/bcbs248.htm) — payment flows, intraday usage and supervisory monitoring.
+- [Basel — Monitoring tools for intraday liquidity](https://www.bis.org/committees/bcbs/basel-framework/standard/lcr) — payment flows, intraday usage and supervisory monitoring.
 - [Federal Reserve — Interagency Policy Statement on Funding and Liquidity Risk Management](https://www.federalreserve.gov/frrs/guidance/interagency-policy-statement-on-funding-and-liquidity-risk-management.htm) — cash-flow projections, diversified funding, stress tests, liquid assets and CFP.
 - [OCC Comptroller's Handbook — Liquidity](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/liquidity/index-liquidity.html) — supervisory examination of liquidity positions and controls.
 - [EBA — Guidelines on IRRBB and CSRBB](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/supervisory-review-and-evaluation-process-srep-0) — banking-book interest-rate and credit-spread risk.
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory implementation and financial-sector learning.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory implementation and financial-sector learning.
 - [International Capital Market Association](https://www.icmagroup.org/) — repo, collateral and fixed-income market conventions.
 - [International Swaps and Derivatives Association](https://www.isda.org/) — derivatives documentation, collateral and market standards.
 - [Association for Financial Professionals](https://www.afponline.org/) — treasury and cash-management education.
@@ -180,10 +180,10 @@ Check edition, publication date and jurisdiction. Books explain concepts; curren
 
 ### 12. Video lectures and structured learning
 
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory learning, implementation papers and selected online material.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory learning, implementation papers and selected online material.
 - [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, central-bank operations and financial-system explainers.
 - [New York Fed Markets](https://www.newyorkfed.org/markets) — market operations, repo and monetary implementation material.
-- [ECB YouTube channel](https://www.youtube.com/user/europeancentralbank) — central-bank operations, monetary policy and financial-system explainers.
+- [ECB YouTube channel](https://www.youtube.com/ecbeuro) — central-bank operations, monetary policy and financial-system explainers.
 - [Federal Reserve YouTube channel](https://www.youtube.com/user/federalreserve) — policy, payments and financial-system lectures.
 - [CFA Institute YouTube](https://www.youtube.com/user/CFAInstitute) — fixed income, derivatives and investment concepts.
 - [Association for Financial Professionals](https://www.afponline.org/) — treasury webinars and practitioner education.
@@ -230,9 +230,9 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <details>
 <summary><strong>#065 · PyPortfolioOpt</strong> — A Python library for portfolio optimisation, including mean-variance and Black-Litterman approaches.</summary>
 
-<p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
+<p><a href="https://github.com/PyPortfolio/PyPortfolioOpt"><img height="336" src="https://opengraph.githubassets.com/1/PyPortfolio/PyPortfolioOpt" alt="GitHub repository preview for PyPortfolioOpt" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/PyPortfolio/PyPortfolioOpt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/PyPortfolio/PyPortfolioOpt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/PyPortfolio/PyPortfolioOpt?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/PyPortfolio/PyPortfolioOpt?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/PyPortfolio/PyPortfolioOpt?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/PyPortfolio/PyPortfolioOpt?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [PyPortfolio/PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
 
@@ -246,9 +246,9 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <details>
 <summary><strong>#066 · Riskfolio-Lib</strong> — A portfolio-optimisation library with risk measures such as CVaR and risk-parity methods.</summary>
 
-<p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
+<p><a href="https://github.com/dcajasn/Riskfolio-Lib"><img height="336" src="https://opengraph.githubassets.com/1/dcajasn/Riskfolio-Lib" alt="GitHub repository preview for Riskfolio-Lib" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/dcajasn/Riskfolio-Lib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/dcajasn/Riskfolio-Lib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/dcajasn/Riskfolio-Lib?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/dcajasn/Riskfolio-Lib?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/dcajasn/Riskfolio-Lib?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/dcajasn/Riskfolio-Lib?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [dcajasn/Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib)
 
@@ -262,9 +262,9 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <details>
 <summary><strong>#067 · skfolio</strong> — A scikit-learn-compatible library for portfolio optimisation and quantitative investment workflows.</summary>
 
-<p><a href="https://github.com/skfolio/skfolio"><img src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
+<p><a href="https://github.com/skfolio/skfolio"><img height="336" src="https://opengraph.githubassets.com/1/skfolio/skfolio" alt="GitHub repository preview for skfolio" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/skfolio/skfolio?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/skfolio/skfolio?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/skfolio/skfolio?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/skfolio/skfolio?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/skfolio/skfolio?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/skfolio/skfolio?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [skfolio/skfolio](https://github.com/skfolio/skfolio)
 
@@ -278,9 +278,9 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <details>
 <summary><strong>#068 · QuantStats</strong> — A toolkit for analysing portfolio and strategy performance using return and risk statistics.</summary>
 
-<p><a href="https://github.com/ranaroussi/quantstats"><img src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
+<p><a href="https://github.com/ranaroussi/quantstats"><img height="336" src="https://opengraph.githubassets.com/1/ranaroussi/quantstats" alt="GitHub repository preview for QuantStats" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ranaroussi/quantstats?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ranaroussi/quantstats?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ranaroussi/quantstats?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ranaroussi/quantstats?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ranaroussi/quantstats?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ranaroussi/quantstats?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats)
 
@@ -294,9 +294,9 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <details>
 <summary><strong>#069 · QuantLib</strong> — A quantitative-finance library for pricing, yield curves, fixed income, derivatives and risk calculations.</summary>
 
-<p><a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
+<p><a href="https://github.com/lballabio/QuantLib"><img height="336" src="https://opengraph.githubassets.com/1/lballabio/QuantLib" alt="GitHub repository preview for QuantLib" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/lballabio/QuantLib?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/lballabio/QuantLib?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/lballabio/QuantLib?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/lballabio/QuantLib?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/lballabio/QuantLib?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/lballabio/QuantLib?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [lballabio/QuantLib](https://github.com/lballabio/QuantLib)
 
@@ -310,9 +310,9 @@ Use current legal texts and supervisory standards first, then central-bank and m
 <details>
 <summary><strong>#072 · vectorbt</strong> — A vectorised quantitative-analysis and backtesting framework for testing many strategy configurations.</summary>
 
-<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
+<p><a href="https://github.com/polakowo/vectorbt"><img height="336" src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for vectorbt" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 

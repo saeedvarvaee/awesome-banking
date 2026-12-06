@@ -392,7 +392,7 @@ Interoperability approaches include messaging protocols, light-client verificati
 - [FSB Crypto-assets and Global Stablecoins](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/) — global recommendations and implementation monitoring.
 - [IOSCO FinTech / Crypto-asset work](https://www.iosco.org/) — securities-market integrity, investor protection and policy work.
 - [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) — central-bank experiments and research.
-- [CPMI](https://www.bis.org/cpmi/) — payment, clearing and settlement infrastructure policy.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payment, clearing and settlement infrastructure policy.
 - [BCBS](https://www.bis.org/bcbs/) — prudential treatment and bank exposures to cryptoassets.
 - [IOSCO policy recommendations for crypto and digital asset markets](https://www.iosco.org/) — market conduct, conflicts, custody and cross-border oversight.
 
@@ -508,10 +508,10 @@ Tools: [Dune](https://dune.com/), [DefiLlama](https://defillama.com/), [Ethersca
 - [Bitcoin Magazine](https://www.youtube.com/@BitcoinMagazine)
 - [MIT OpenCourseWare](https://www.youtube.com/@mitocw)
 - [Stanford Online](https://www.youtube.com/@stanfordonline)
-- [Hyperledger / LF Decentralized Trust](https://www.youtube.com/@Hyperledger)
+- [LF Decentralized Trust training resources](https://www.lfdecentralizedtrust.org/learn/training)
 - [BIS](https://www.youtube.com/@bisbribiz)
 - [IMF](https://www.youtube.com/@imf)
-- [FinTech / Finextra](https://www.youtube.com/@Finextra)
+- [FinextraTV](https://www.finextra.com/latest-videos)
 
 ## 22. Practical labs and portfolio projects
 
@@ -563,7 +563,7 @@ Tools: [Dune](https://dune.com/), [DefiLlama](https://defillama.com/), [Ethersca
 - [Financial Stability Board](https://www.fsb.org/) — cryptoasset and stablecoin recommendations and implementation reviews.
 - [FATF](https://www.fatf-gafi.org/) — AML/CFT standards and virtual-asset guidance.
 - [IOSCO](https://www.iosco.org/) — securities-market policy and investor protection.
-- [CPMI](https://www.bis.org/cpmi/) — payments and market infrastructure.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payments and market infrastructure.
 - [Basel Committee](https://www.bis.org/bcbs/) — prudential treatment of bank cryptoasset exposures.
 - [European Commission Digital Finance](https://finance.ec.europa.eu/digital-finance_en) — EU digital-finance policy.
 - [ESMA Digital Finance](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation) — EU securities and cryptoasset supervision.

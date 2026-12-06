@@ -118,7 +118,7 @@ Study these as specific cases in business organization, capital formation, netwo
 | <img src="https://books.google.com/books/content?id=Qpo8mQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of The Last of the Imperious Rich" width="84" /> | **[The Last of the Imperious Rich: Lehman Brothers, 1844–2008](https://www.penguinrandomhouse.com/books/305849/the-last-of-the-imperious-rich-by-peter-chapman/)**<br/>Peter Chapman | History of Lehman Brothers from its founding to its 2008 bankruptcy. |
 | <img src="https://d3525k1ryd2155.cloudfront.net/f/899/201/9781594201899.PE.0.l.jpg" alt="Cover of The Partnership" width="84" /> | **[The Partnership: The Making of Goldman Sachs](https://books.google.com/books?q=The+Partnership+Charles+Ellis)**<br/>Charles D. Ellis | Institutional history of Goldman Sachs. |
 
-Comparative business history: [Business History](https://www.cambridge.org/core/journals/business-history) and [Oxford Academic](https://academic.oup.com/).
+Comparative business history: [Business History](https://www.tandfonline.com/journals/fbsh20) and [Oxford Academic](https://academic.oup.com/).
 #### 06. Political economy, lobbying, regulation and the power of finance
 
 This section studies verifiable mechanisms: lobbying disclosures, campaign finance, revolving-door employment, regulatory capture, legislative drafting, crisis bailouts, market concentration, and political influence.
@@ -231,7 +231,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 |---|---|---|
 | <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630321412i/58889716.jpg" alt="Cover of The Pay Off" width="84" /> | **[The Pay Off](https://books.google.com/books?q=The+Pay+Off+Gottfried+Leibbrandt+Tim+Jones)**<br/>Gottfried Leibbrandt and Tim Jones | History and economics of the global payments industry. |
 - [Payments Systems in the U.S.](https://www.federalreserve.gov/paymentsystems.htm) — Federal Reserve educational and technical publications.
-- [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/cpmi/) — standards, reports, and research.
+- [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/committees/cpmi/overview) — standards, reports, and research.
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging and standards.
 - [Open Banking resources](https://www.openbanking.org.uk/) — standards and ecosystem references.
 
@@ -247,7 +247,7 @@ This is a historical and scholarly subject, not a claim that Jewish people colle
 | <img src="https://down-id.img.susercontent.com/file/561a7c3aa890093eb32071b7822fc6af" alt="Cover of The Truth Machine" width="84" /> | **[The Truth Machine](https://books.google.com/books?q=The+Truth+Machine+Michael+Casey+Paul+Vigna)**<br/>Michael J. Casey and Paul Vigna | Explores blockchain technology and its potential applications. |
 | <img src="https://covers.openlibrary.org/b/id/10315586-M.jpg" alt="Cover of Cryptoassets" width="84" /> | **[Cryptoassets](https://books.google.com/books?q=Cryptoassets+Burniske+Tatar)**<br/>Chris Burniske and Jack Tatar | Frameworks for understanding, valuing, and investing in cryptoassets. |
 | <img src="https://covers.openlibrary.org/b/id/11084591-M.jpg" alt="Cover of The Basics of Bitcoins and Blockchains" width="84" /> | **[The Basics of Bitcoins and Blockchains](https://books.google.com/books?q=The+Basics+of+Bitcoins+and+Blockchains+Antony+Lewis)**<br/>Antony Lewis | Accessible introduction to Bitcoin, blockchain systems, and cryptoassets. |
-- [BIS financial market infrastructure publications](https://www.bis.org/topics/fmi.htm) and [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm).
+- [BIS financial market infrastructure publications](https://www.bis.org/committees/cpmi/overview) and [Project Agorá](https://www.bis.org/project/agora).
 
 #### 15. Accounting, audit, governance and compliance
 
@@ -337,7 +337,7 @@ Check each item's license, copyright notice, and reuse conditions.
 | [IIBI digital books](https://islamic-banking.com/browse-books/) | Islamic banking and finance titles digitized by the institute | Free titles as identified by IIBI |
 | [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) | Books and research on finance and development | Open-access items |
 | [IMF Publications](https://www.imf.org/en/Publications) | Financial stability, monetary policy, banking, and macroeconomics | Many reports free |
-| [BIS publications](https://www.bis.org/list/publ.htm) | Regulation, financial stability, payments, and monetary research | Many publications free |
+| [BIS publications](https://www.bis.org/publications) | Regulation, financial stability, payments, and monetary research | Many publications free |
 | [DOAB](https://www.doabooks.org/) | Peer-reviewed scholarly books | Open access |
 | [OAPEN](https://www.oapen.org/) | Academic books from participating publishers | Open access |
 | [Project Gutenberg](https://www.gutenberg.org/) | Public-domain historical texts | Free public-domain downloads |
@@ -360,8 +360,8 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 ### Central Banking and Financial Regulation
 
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
-- [BIS FSI Connect](https://www.bis.org/fsi/fsiconnect.htm)
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
+- [BIS FSI Connect](https://www.bis.org/about/fsi/capacity-development)
 - [IMF Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC)
 - [IMF Courses on edX](https://www.edx.org/school/imfx)
 - [World Bank Open Learning Campus](https://olc.worldbank.org/)
@@ -421,10 +421,10 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 - [BIS](https://www.youtube.com/@bisbribiz)
 - [IMF](https://www.youtube.com/@imf)
-- [World Bank](https://www.youtube.com/@WorldBank)
+- [World Bank](https://www.youtube.com/@WorldBankGroup)
 - [Federal Reserve](https://www.youtube.com/@federalreserve)
 - [Federal Reserve Bank of St. Louis](https://www.youtube.com/@stlouisfed)
-- [European Central Bank](https://www.youtube.com/@EuropeanCentralBank)
+- [European Central Bank](https://www.youtube.com/ecbeuro)
 - [Bank of England](https://www.youtube.com/@bankofengland)
 
 ### Finance and Investment Education
@@ -438,22 +438,22 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 ### FinTech and Technology
 
-- [Finovate](https://www.youtube.com/@Finovate)
-- [Finextra](https://www.youtube.com/@Finextra)
+- [Finovate TV](https://www.youtube.com/@FinovateTV)
+- [FinextraTV](https://www.finextra.com/latest-videos)
 - [Ethereum Foundation](https://www.youtube.com/@EthereumFoundation)
-- [Hyperledger Foundation](https://www.youtube.com/@Hyperledger)
+- [LF Decentralized Trust training](https://www.lfdecentralizedtrust.org/learn/training)
 - [Google Cloud Tech](https://www.youtube.com/@googlecloudtech)
 - [AWS](https://www.youtube.com/@amazonwebservices)
 
 ### Podcasts and Audio
 
-- [BIS Podcasts](https://www.bis.org/podcast.htm)
+- [BIS Podcasts](https://www.bis.org/media/podcasts)
 - [IMF Podcasts](https://www.imf.org/en/News/Podcasts)
 - [Odd Lots - Bloomberg](https://www.bloomberg.com/oddlots)
 - [The Banker's Podcast](https://www.thebanker.com/)
 - [FT News Briefing](https://www.ft.com/ft-news-briefing)
 - [Planet Money - NPR](https://www.npr.org/sections/money/)
-- [The Indicator - NPR](https://www.npr.org/sections/theindicator/)
+- [The Indicator - NPR](https://theindicatorpodcast.com/)
 
 ---
 
@@ -613,7 +613,7 @@ A global banking directory should represent different financial systems, legal e
 - [IMF Glossary](https://www.imf.org/en/About/Glossary)
 - [World Bank Data Glossary](https://databank.worldbank.org/metadataglossary)
 - [ECB Glossary](https://www.ecb.europa.eu/services/glossary/html/index.en.html)
-- [Federal Reserve Glossary](https://www.federalreserve.gov/faqs/glossary.htm)
+- [Federal Reserve abbreviations](https://www.federalreserve.gov/aboutthefed/abbreviations.htm)
 - [Investopedia](https://www.investopedia.com/)
 - [CFA Institute Glossary](https://www.cfainstitute.org/)
 

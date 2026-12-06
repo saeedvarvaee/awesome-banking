@@ -465,3 +465,19 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .skip-link{min-height:44px;display:inline-flex;align-items:center}
 .brand{min-height:44px}
 .primary-nav a{display:inline-flex;min-height:44px;align-items:center}
+
+
+/* WCAG AA contrast and stable image geometry for the home and domain pages. */
+.bookshelf-copy > .section-overline,
+.library-cta .section-overline { color:#76551f !important; }
+.bookshelf-copy > p:not(.section-overline),
+.library-cta p:not(.section-overline) { color:#526174 !important; }
+.project-preview img { aspect-ratio:16 / 9; }
+.source-domain-content img[src*="opengraph.githubassets.com"] { aspect-ratio:640 / 336; }
+.source-domain-content img[src*="img.shields.io"] { aspect-ratio:5 / 1; }
+
+
+/* Home-page small labels meet WCAG AA on light surfaces. */
+.home-section .section-aside > span:not(.aside-rule) { color:#526174 !important; }
+.home-section .section-main .section-overline { color:#76551f !important; }
+.home-section .scope-grid-v2 .scope-item-v2 > span { color:#76551f !important; }

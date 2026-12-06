@@ -169,7 +169,7 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 - [Financial Data Exchange](https://financialdataexchange.org/) — financial data-sharing standards and certification resources.
 - [Banco Central do Brasil: Open Finance](https://www.bcb.gov.br/en/financialstability/openfinance) — official Brazilian framework.
 - [CFPB: Personal Financial Data Rights](https://www.consumerfinance.gov/personal-financial-data-rights/) — official US rulemaking information; verify current litigation and effective dates.
-- [FCA: Open Finance](https://www.fca.org.uk/firms/open-finance) — UK policy and regulatory material.
+- [FCA: Open Finance](https://www.fca.org.uk/publications/corporate-documents/open-finance-roadmap) — UK policy and regulatory material.
 - [European Banking Authority](https://www.eba.europa.eu/) — PSD2, payments, security and supervisory material.
 - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) — practical API threat taxonomy.
 - [Open Bank Project](https://www.openbankproject.com/) — open API platform and ecosystem resources.
@@ -182,9 +182,9 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 <details>
 <summary><strong>#034 · Open Bank Project API</strong> — An open REST API platform for bank accounts, transactions, payments, counterparties and permissioned financial services.</summary>
 
-<p><a href="https://github.com/OpenBankProject/OBP-API"><img src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
+<p><a href="https://github.com/OpenBankProject/OBP-API"><img height="336" src="https://opengraph.githubassets.com/1/OpenBankProject/OBP-API" alt="GitHub repository preview for Open Bank Project API" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/OpenBankProject/OBP-API?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/OpenBankProject/OBP-API?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/OpenBankProject/OBP-API?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [OpenBankProject/OBP-API](https://github.com/OpenBankProject/OBP-API)
 
@@ -198,9 +198,9 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 <details>
 <summary><strong>#035 · Adorsys Open Banking Gateway</strong> — An API gateway implementation supporting open-banking connectivity and PSD2-oriented integration patterns.</summary>
 
-<p><a href="https://github.com/adorsys/open-banking-gateway"><img src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
+<p><a href="https://github.com/adorsys/open-banking-gateway"><img height="336" src="https://opengraph.githubassets.com/1/adorsys/open-banking-gateway" alt="GitHub repository preview for Adorsys Open Banking Gateway" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/adorsys/open-banking-gateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/adorsys/open-banking-gateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/adorsys/open-banking-gateway?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/adorsys/open-banking-gateway?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/adorsys/open-banking-gateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/adorsys/open-banking-gateway?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [adorsys/open-banking-gateway](https://github.com/adorsys/open-banking-gateway)
 

@@ -354,9 +354,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#026 · Hyperswitch</strong> — Open payment orchestration software for routing transactions across payment processors and managing payment operations.</summary>
 
-<p><a href="https://github.com/juspay/hyperswitch"><img src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
+<p><a href="https://github.com/juspay/hyperswitch"><img height="336" src="https://opengraph.githubassets.com/1/juspay/hyperswitch" alt="GitHub repository preview for Hyperswitch" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/juspay/hyperswitch?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/juspay/hyperswitch?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/juspay/hyperswitch?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/juspay/hyperswitch?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/juspay/hyperswitch?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [juspay/hyperswitch](https://github.com/juspay/hyperswitch)
 
@@ -370,9 +370,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#027 · Moov ACH</strong> — A Go library and service for creating, reading and validating ACH files used in US bank transfers.</summary>
 
-<p><a href="https://github.com/moov-io/ach"><img src="https://opengraph.githubassets.com/1/moov-io/ach" alt="GitHub repository preview for Moov ACH" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/ach"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/ach" alt="GitHub repository preview for Moov ACH" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/ach?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/ach?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/ach?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/ach?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/ach?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/ach?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/ach](https://github.com/moov-io/ach)
 
@@ -386,9 +386,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#028 · Moov ISO 8583</strong> — A library for encoding and decoding ISO 8583 financial transaction messages.</summary>
 
-<p><a href="https://github.com/moov-io/iso8583"><img src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/iso8583"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/iso8583" alt="GitHub repository preview for Moov ISO 8583" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/iso8583?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/iso8583?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/iso8583?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/iso8583?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/iso8583?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/iso8583?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/iso8583](https://github.com/moov-io/iso8583)
 
@@ -402,9 +402,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#029 · Moov Fedwire ISO 20022</strong> — Tools and message structures for ISO 20022 payments in the US Fedwire context.</summary>
 
-<p><a href="https://github.com/moov-io/fedwire20022"><img src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/fedwire20022"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/fedwire20022" alt="GitHub repository preview for Moov Fedwire ISO 20022" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/fedwire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/fedwire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/fedwire20022?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/fedwire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/fedwire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/fedwire20022?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/fedwire20022](https://github.com/moov-io/fedwire20022)
 
@@ -418,9 +418,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#030 · Moov ACH Gateway</strong> — A fault-tolerant gateway for automating ACH operations across distributed services.</summary>
 
-<p><a href="https://github.com/moov-io/achgateway"><img src="https://opengraph.githubassets.com/1/moov-io/achgateway" alt="GitHub repository preview for Moov ACH Gateway" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/achgateway"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/achgateway" alt="GitHub repository preview for Moov ACH Gateway" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/achgateway?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/achgateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/achgateway?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/achgateway?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/achgateway?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/achgateway?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/achgateway](https://github.com/moov-io/achgateway)
 
@@ -434,9 +434,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#032 · Moov Image Cash Letter</strong> — A toolkit for processing US Check 21 Image Cash Letter files and related check-clearing workflows.</summary>
 
-<p><a href="https://github.com/moov-io/imagecashletter"><img src="https://opengraph.githubassets.com/1/moov-io/imagecashletter" alt="GitHub repository preview for Moov Image Cash Letter" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/imagecashletter"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/imagecashletter" alt="GitHub repository preview for Moov Image Cash Letter" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/imagecashletter?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/imagecashletter?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/imagecashletter?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/imagecashletter?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/imagecashletter?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/imagecashletter?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/imagecashletter](https://github.com/moov-io/imagecashletter)
 
@@ -450,9 +450,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#033 · Stripe CLI</strong> — A command-line tool for developing and testing Stripe integrations, webhooks and payment events.</summary>
 
-<p><a href="https://github.com/stripe/stripe-cli"><img src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
+<p><a href="https://github.com/stripe/stripe-cli"><img height="336" src="https://opengraph.githubassets.com/1/stripe/stripe-cli" alt="GitHub repository preview for Stripe CLI" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/stripe/stripe-cli?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/stripe/stripe-cli?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/stripe/stripe-cli?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/stripe/stripe-cli?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/stripe/stripe-cli?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/stripe/stripe-cli?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [stripe/stripe-cli](https://github.com/stripe/stripe-cli)
 
@@ -466,9 +466,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#038 · Mojaloop</strong> — Open-source infrastructure and specifications for interoperable real-time payment ecosystems.</summary>
 
-<p><a href="https://github.com/mojaloop/mojaloop"><img src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
+<p><a href="https://github.com/mojaloop/mojaloop"><img height="336" src="https://opengraph.githubassets.com/1/mojaloop/mojaloop" alt="GitHub repository preview for Mojaloop" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mojaloop/mojaloop?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mojaloop/mojaloop?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/mojaloop/mojaloop?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/mojaloop/mojaloop?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/mojaloop/mojaloop?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [mojaloop/mojaloop](https://github.com/mojaloop/mojaloop)
 
@@ -482,9 +482,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#087 · Hyperledger Fabric (payments cross-reference)</strong> — A cross-reference to Hyperledger Fabric for permissioned payment and settlement-network research; the canonical entry is in the digital-assets section.</summary>
 
-<p><a href="https://github.com/hyperledger/fabric"><img src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric (payments cross-reference)" width="640" /></a></p>
+<p><a href="https://github.com/hyperledger/fabric"><img height="336" src="https://opengraph.githubassets.com/1/hyperledger/fabric" alt="GitHub repository preview for Hyperledger Fabric (payments cross-reference)" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/hyperledger/fabric?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/hyperledger/fabric?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/hyperledger/fabric?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [hyperledger/fabric](https://github.com/hyperledger/fabric)
 
@@ -498,9 +498,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#091 · Moov Wire</strong> — A library for legacy US Fedwire message formats and wire-transfer workflows.</summary>
 
-<p><a href="https://github.com/moov-io/wire"><img src="https://opengraph.githubassets.com/1/moov-io/wire" alt="GitHub repository preview for Moov Wire" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/wire"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/wire" alt="GitHub repository preview for Moov Wire" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/wire?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/wire?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/wire?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/wire?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/wire](https://github.com/moov-io/wire)
 
@@ -514,9 +514,9 @@ This guide is an educational and analytical reference, not a substitute for lega
 <details>
 <summary><strong>#092 · Moov Wire20022</strong> — A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.</summary>
 
-<p><a href="https://github.com/moov-io/wire20022"><img src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
+<p><a href="https://github.com/moov-io/wire20022"><img height="336" src="https://opengraph.githubassets.com/1/moov-io/wire20022" alt="GitHub repository preview for Moov Wire20022" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/moov-io/wire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/moov-io/wire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/moov-io/wire20022?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/moov-io/wire20022?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/moov-io/wire20022?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/moov-io/wire20022?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [moov-io/wire20022](https://github.com/moov-io/wire20022)
 

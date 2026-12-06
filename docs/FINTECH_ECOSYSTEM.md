@@ -359,13 +359,13 @@ A robust analysis identifies the control owner, evidence, escalation path, custo
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech)
 - [IMF FinTech Notes](https://www.imf.org/en/Topics/fintech)
 - [IOSCO](https://www.iosco.org/)
-- [CPMI](https://www.bis.org/cpmi/)
+- [CPMI](https://www.bis.org/committees/cpmi/overview)
 - [IAIS](https://www.iais.org/)
 
 ### Market research and industry intelligence
 - [BCG](https://www.bcg.com/industries/financial-institutions/fintech)
 - [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services)
-- [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
+- [KPMG Pulse of Fintech](https://assets.kpmg.com/content/dam/kpmgsites/be/pdf/industries/BA-Pulse-of-Fintech-H1-2026-Report.pdf.coredownload.inline.pdf)
 - [FT Partners](https://ftpartners.com/)
 - [CB Insights](https://www.cbinsights.com/)
 - [PitchBook](https://pitchbook.com/)
@@ -381,7 +381,7 @@ A robust analysis identifies the control owner, evidence, escalation path, custo
 ### Company and financial disclosures
 - [SEC EDGAR](https://www.sec.gov/edgar/search/)
 - [Companies House](https://find-and-update.company-information.service.gov.uk/)
-- [European Banking Authority data](https://www.eba.europa.eu/risk-analysis-and-data)
+- [European Banking Authority data](https://eba.europa.eu/risk-and-data-analysis)
 - [FDIC BankFind](https://banks.data.fdic.gov/bankfind-suite/)
 - [Bank of England statistics](https://www.bankofengland.co.uk/statistics)
 - Company investor-relations pages, audited annual reports, regulatory filings and official licence registers.
@@ -427,7 +427,7 @@ A robust analysis identifies the control owner, evidence, escalation path, custo
 - *Financial Market Infrastructures: A Practical Guide* — use current CPMI-IOSCO PFMI and central-bank material alongside any commercial text.
 
 ### Professional learning
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
 - [World Bank Open Learning Campus](https://olc.worldbank.org/)
 - [IMF Online Learning](https://www.imf.org/en/capacity-development/online-learning)
 - [CFA Institute](https://www.cfainstitute.org/)

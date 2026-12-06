@@ -225,9 +225,9 @@ Model governance should be proportionate to model materiality, exposure and use.
 ### Primary standards and supervisory material
 - Basel Committee on Banking Supervision: https://www.bis.org/bcbs/
 - Basel Framework: https://www.bis.org/basel_framework/
-- Basel Consolidated Guidelines: https://www.bis.org/committees/bcbs/basel-consolidated-guidelines.htm
-- BIS Financial Stability Institute: https://www.bis.org/fsi/
-- European Banking Authority risk analysis: https://www.eba.europa.eu/risk-analysis-and-data
+- Basel Consolidated Guidelines: https://www.bis.org/committees/bcbs/basel-consolidated-guidelines
+- BIS Financial Stability Institute: https://www.bis.org/about/fsi/overview
+- European Banking Authority risk analysis: https://eba.europa.eu/risk-and-data-analysis
 - Federal Reserve supervision and regulation: https://www.federalreserve.gov/supervisionreg.htm
 - OCC Comptroller’s Handbook: https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html
 - Financial Stability Board: https://www.fsb.org/
@@ -239,7 +239,7 @@ Model governance should be proportionate to model materiality, exposure and use.
 - PRMIA: https://prmia.org/
 - CFA Institute: https://www.cfainstitute.org/
 - IMF Online Learning: https://www.imf.org/en/capacity-development/online-learning
-- BIS Financial Stability Institute: https://www.bis.org/fsi/
+- BIS Financial Stability Institute: https://www.bis.org/about/fsi/overview
 
 ### Books
 - Michel Crouhy, Dan Galai and Robert Mark, *The Essentials of Risk Management*.

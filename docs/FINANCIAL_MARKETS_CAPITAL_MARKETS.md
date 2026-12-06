@@ -180,7 +180,7 @@ A robust dataset should record source, retrieval timestamp, observation timestam
 
 ### Official resources and courses
 
-- IOSCO securities regulation principles: https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf
+- IOSCO securities regulation principles: https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf
 - BIS CPMI-IOSCO PFMI: https://www.bis.org/committees/cpmi/pfmi/overview
 - WFE statistics: https://www.world-exchanges.org/our-work/statistics
 - CME Institute courses: https://www.cmegroup.com/education

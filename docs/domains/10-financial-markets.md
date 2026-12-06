@@ -145,7 +145,7 @@ This domain is not a trading-strategy list. It connects instrument mechanics, is
 
 **Official learning and research**
 
-- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
 - [BIS / CPMI — Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [World Federation of Exchanges — Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [SEC Investor.gov — Investment Products](https://www.investor.gov/introduction-investing/investing-basics/investment-products)
@@ -180,7 +180,7 @@ Start with market participants and legal claims, then learn instrument cash flow
 
 ### Primary reference links
 
-- [IOSCO Principles](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
 - [BIS CPMI-IOSCO PFMI](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [WFE Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [CME Education](https://www.cmegroup.com/education)
@@ -198,9 +198,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#062 · Hummingbot</strong> — An open-source framework for automated market making and algorithmic trading across supported venues.</summary>
 
-<p><a href="https://github.com/hummingbot/hummingbot"><img src="https://opengraph.githubassets.com/1/hummingbot/hummingbot" alt="GitHub repository preview for Hummingbot" width="640" /></a></p>
+<p><a href="https://github.com/hummingbot/hummingbot"><img height="336" src="https://opengraph.githubassets.com/1/hummingbot/hummingbot" alt="GitHub repository preview for Hummingbot" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/hummingbot/hummingbot?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/hummingbot/hummingbot?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/hummingbot/hummingbot?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/hummingbot/hummingbot?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/hummingbot/hummingbot?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/hummingbot/hummingbot?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot)
 
@@ -214,9 +214,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#063 · CCXT</strong> — A unified API library for connecting to cryptocurrency exchanges and retrieving market data or placing orders.</summary>
 
-<p><a href="https://github.com/ccxt/ccxt"><img src="https://opengraph.githubassets.com/1/ccxt/ccxt" alt="GitHub repository preview for CCXT" width="640" /></a></p>
+<p><a href="https://github.com/ccxt/ccxt"><img height="336" src="https://opengraph.githubassets.com/1/ccxt/ccxt" alt="GitHub repository preview for CCXT" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/ccxt/ccxt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/ccxt/ccxt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/ccxt/ccxt?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/ccxt/ccxt?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/ccxt/ccxt?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/ccxt/ccxt?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [ccxt/ccxt](https://github.com/ccxt/ccxt)
 
@@ -230,9 +230,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#064 · Freqtrade</strong> — An open-source crypto-trading bot with backtesting, strategy evaluation and dry-run capabilities.</summary>
 
-<p><a href="https://github.com/freqtrade/freqtrade"><img src="https://opengraph.githubassets.com/1/freqtrade/freqtrade" alt="GitHub repository preview for Freqtrade" width="640" /></a></p>
+<p><a href="https://github.com/freqtrade/freqtrade"><img height="336" src="https://opengraph.githubassets.com/1/freqtrade/freqtrade" alt="GitHub repository preview for Freqtrade" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/freqtrade/freqtrade?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/freqtrade/freqtrade?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/freqtrade/freqtrade?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/freqtrade/freqtrade?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/freqtrade/freqtrade?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/freqtrade/freqtrade?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
 
@@ -246,9 +246,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#078 · QuantConnect LEAN</strong> — An open algorithmic-trading engine supporting research, backtesting and live trading workflows.</summary>
 
-<p><a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
+<p><a href="https://github.com/QuantConnect/Lean"><img height="336" src="https://opengraph.githubassets.com/1/QuantConnect/Lean" alt="GitHub repository preview for QuantConnect LEAN" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/QuantConnect/Lean?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/QuantConnect/Lean?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/QuantConnect/Lean?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/QuantConnect/Lean?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/QuantConnect/Lean?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/QuantConnect/Lean?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [QuantConnect/Lean](https://github.com/QuantConnect/Lean)
 
@@ -262,9 +262,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#079 · Backtrader</strong> — A Python framework for strategy development and historical backtesting.</summary>
 
-<p><a href="https://github.com/mementum/backtrader"><img src="https://opengraph.githubassets.com/1/mementum/backtrader" alt="GitHub repository preview for Backtrader" width="640" /></a></p>
+<p><a href="https://github.com/mementum/backtrader"><img height="336" src="https://opengraph.githubassets.com/1/mementum/backtrader" alt="GitHub repository preview for Backtrader" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/mementum/backtrader?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mementum/backtrader?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mementum/backtrader?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/mementum/backtrader?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/mementum/backtrader?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/mementum/backtrader?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [mementum/backtrader](https://github.com/mementum/backtrader)
 
@@ -278,9 +278,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#080 · NautilusTrader</strong> — A high-performance trading engine designed for multi-asset research and deployment workflows.</summary>
 
-<p><a href="https://github.com/nautechsystems/nautilus_trader"><img src="https://opengraph.githubassets.com/1/nautechsystems/nautilus_trader" alt="GitHub repository preview for NautilusTrader" width="640" /></a></p>
+<p><a href="https://github.com/nautechsystems/nautilus_trader"><img height="336" src="https://opengraph.githubassets.com/1/nautechsystems/nautilus_trader" alt="GitHub repository preview for NautilusTrader" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/nautechsystems/nautilus_trader?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/nautechsystems/nautilus_trader?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/nautechsystems/nautilus_trader?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/nautechsystems/nautilus_trader?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)
 
@@ -294,9 +294,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#081 · Jesse</strong> — A framework for developing, backtesting and optimising algorithmic trading strategies, particularly in crypto markets.</summary>
 
-<p><a href="https://github.com/jesse-ai/jesse"><img src="https://opengraph.githubassets.com/1/jesse-ai/jesse" alt="GitHub repository preview for Jesse" width="640" /></a></p>
+<p><a href="https://github.com/jesse-ai/jesse"><img height="336" src="https://opengraph.githubassets.com/1/jesse-ai/jesse" alt="GitHub repository preview for Jesse" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/jesse-ai/jesse?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/jesse-ai/jesse?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/jesse-ai/jesse?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/jesse-ai/jesse?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/jesse-ai/jesse?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/jesse-ai/jesse?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [jesse-ai/jesse](https://github.com/jesse-ai/jesse)
 
@@ -310,9 +310,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#082 · VectorBT (quant research cross-reference)</strong> — A cross-reference to vectorbt for the quantitative-finance research workflow; the canonical project entry is listed in the treasury and portfolio section.</summary>
 
-<p><a href="https://github.com/polakowo/vectorbt"><img src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for VectorBT (quant research cross-reference)" width="640" /></a></p>
+<p><a href="https://github.com/polakowo/vectorbt"><img height="336" src="https://opengraph.githubassets.com/1/polakowo/vectorbt" alt="GitHub repository preview for VectorBT (quant research cross-reference)" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/polakowo/vectorbt?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/polakowo/vectorbt?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/polakowo/vectorbt?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [polakowo/vectorbt](https://github.com/polakowo/vectorbt)
 
@@ -326,9 +326,9 @@ Start with market participants and legal claims, then learn instrument cash flow
 <details>
 <summary><strong>#095 · Awesome Open Source Trading</strong> — A curated directory of open-source trading systems, backtesting tools and market-data projects.</summary>
 
-<p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
+<p><a href="https://github.com/WallStreetPete/awesome-open-source-trading"><img height="336" src="https://opengraph.githubassets.com/1/WallStreetPete/awesome-open-source-trading" alt="GitHub repository preview for Awesome Open Source Trading" width="640" /></a></p>
 
-<p><img src="https://img.shields.io/github/stars/WallStreetPete/awesome-open-source-trading?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/WallStreetPete/awesome-open-source-trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/WallStreetPete/awesome-open-source-trading?style=flat-square" alt="Repository license" /></p>
+<p><img height="24" width="120" src="https://img.shields.io/github/stars/WallStreetPete/awesome-open-source-trading?style=flat-square&label=stars" alt="GitHub stars" /> <img height="24" width="120" src="https://img.shields.io/github/last-commit/WallStreetPete/awesome-open-source-trading?style=flat-square&label=last%20commit" alt="Last commit" /> <img height="24" width="120" src="https://img.shields.io/github/license/WallStreetPete/awesome-open-source-trading?style=flat-square" alt="Repository license" /></p>
 
 **Repository:** [WallStreetPete/awesome-open-source-trading](https://github.com/WallStreetPete/awesome-open-source-trading)
 
