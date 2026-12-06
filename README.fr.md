@@ -46,7 +46,7 @@ Le dépôt rassemble des ressources issues de banques centrales, d’autorités 
 11. [Paiements et infrastructures financières](docs/domains/11-payments-infrastructure.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/payments-infrastructure/)
 12. [Banque numérique et néobanques](docs/domains/12-digital-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/digital-banking/)
 13. [Écosystème FinTech](docs/domains/13-fintech.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/fintech/)
-14. [Open banking et finance ouverte](docs/domains/14-open-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/open-banking/)
+14. [Open banking et finance ouverte](docs/domains/14-open-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/open-banking/) · [guide détaillé](docs/OPEN_BANKING_OPEN_FINANCE.md)
 15. [Systèmes bancaires centraux](docs/domains/15-core-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/core-banking/)
 16. [Intelligence artificielle dans la banque](docs/domains/16-ai-banking.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/ai-banking/)
 17. [Données et analytique bancaires](docs/domains/17-banking-data-analytics.md) · [page web](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/banking-data-analytics/)
