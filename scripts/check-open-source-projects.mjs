@@ -27,8 +27,19 @@ async function worker() {
         signal: AbortSignal.timeout(20000),
       });
       if (!response.ok) {
-        failures.push(repo + ': GitHub API returned HTTP ' + response.status);
-        results.push({ repo, verification: 'unavailable', httpStatus: response.status });
+        const status = response.status;
+        const message = repo + ': GitHub API returned HTTP ' + status;
+        const isUnavailable = [401, 403, 429].includes(status) || status >= 500;
+        if (isUnavailable) {
+          warnings.push(message + '; upstream status could not be verified in this run.');
+        } else {
+          failures.push(message + '; verify whether the catalogue repository URL is still valid.');
+        }
+        results.push({
+          repo,
+          verification: isUnavailable ? 'inconclusive' : 'unavailable',
+          httpStatus: status,
+        });
         continue;
       }
 
@@ -66,8 +77,9 @@ async function worker() {
         projectIds: linkedProjects.map((project) => project.id),
       });
     } catch (error) {
-      failures.push(repo + ': ' + String(error?.message ?? error));
-      results.push({ repo, verification: 'unavailable', error: String(error?.message ?? error) });
+      const message = repo + ': ' + String(error?.message ?? error);
+      warnings.push(message + '; network or timeout failure is treated as inconclusive, not as evidence of a broken repository.');
+      results.push({ repo, verification: 'inconclusive', error: String(error?.message ?? error) });
     }
   }
 }
@@ -78,7 +90,8 @@ const checkedAt = new Date().toISOString();
 const summary = {
   total: results.length,
   verified: results.filter((item) => item.verification === 'verified').length,
-  unavailable: results.filter((item) => item.verification !== 'verified').length,
+  unavailable: results.filter((item) => item.verification === 'unavailable').length,
+  inconclusive: results.filter((item) => item.verification === 'inconclusive').length,
   archived: results.filter((item) => item.maintenanceSignal === 'archived').length,
   recentActivity: results.filter((item) => item.maintenanceSignal === 'recent-activity').length,
   noPushIn12Months: results.filter((item) => item.maintenanceSignal === 'no-push-in-12-months').length,
@@ -99,16 +112,17 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Unique repositories checked: ' + repositories.length,
     '- Verified: ' + summary.verified,
     '- Unavailable: ' + summary.unavailable,
+    '- Inconclusive (rate limit, server or network response): ' + summary.inconclusive,
     '- Archived: ' + summary.archived,
     '- Recent push activity (12 months): ' + summary.recentActivity,
     '- No push in 12 months: ' + summary.noPushIn12Months,
     '- Unknown activity: ' + summary.unknown,
     '',
     'Recent push activity is not proof of active maintenance, security or production readiness.',
-    warnings.length ? '' : '',
+    '',
     ...warnings.map((item) => '- Review: ' + item),
   ];
-  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.filter((line) => line !== '').join('\n') + '\n');
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }
 if (failures.length) {
   console.error('Open-source project verification failed:');
