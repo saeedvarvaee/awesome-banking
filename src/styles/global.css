@@ -465,3 +465,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .skip-link{min-height:44px;display:inline-flex;align-items:center}
 .brand{min-height:44px}
 .primary-nav a{display:inline-flex;min-height:44px;align-items:center}
+
+/* Reserve image geometry when a source cannot provide intrinsic dimensions.
+   The auto keyword preserves the natural ratio whenever it is available. */
+img:not([width]):not([height]) { aspect-ratio: auto 16 / 9; }
