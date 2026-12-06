@@ -38,14 +38,14 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 ### International Research
 
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/)
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview)
 - [BIS Annual Economic Reports](https://www.bis.org/publ/arpdf/ar2023e.htm)
-- [BIS Papers](https://www.bis.org/list/research/index.htm)
+- [BIS Papers](https://www.bis.org/research/)
 - [IMF FinTech Research](https://www.imf.org/en/Topics/fintech)
 - [European Central Bank - Digital Euro](https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html)
 - [Federal Reserve - CBDC](https://www.federalreserve.gov/central-bank-digital-currency.htm)
 - [World Economic Forum](https://www.weforum.org/)
-- [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm)
+- [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm)
 
 ### Blockchain Infrastructure
 
