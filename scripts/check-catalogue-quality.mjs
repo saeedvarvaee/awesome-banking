@@ -44,17 +44,27 @@ for (const item of publications) {
 }
 for (const [doi,count] of duplicateDois) if(count>1) failures.push('Duplicate DOI: '+doi);
 const normalizeTitle = value => (value ?? '').normalize('NFKC').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
-const crossrefResults = await Promise.all(publications.filter(item => item.doi && item.metadataUrl?.includes('api.crossref.org/works/')).map(async item => {
+const crossrefResults = [];
+for (const item of publications.filter(item => item.doi && item.metadataUrl?.includes('api.crossref.org/works/'))) {
+  await new Promise(resolve => setTimeout(resolve, 1100));
+  let response = null;
   try {
-    const response = await fetch(item.metadataUrl, { headers: { 'User-Agent': 'Awesome-Banking-Metadata-Audit/1.0 (https://github.com/saeedvarvaee/awesome-banking)' }, signal: AbortSignal.timeout(12000) });
-    if (response.status === 404) { failures.push('Crossref does not resolve DOI for '+item.id+': '+item.doi); return { id:item.id, status:404, outcome:'unregistered' }; }
-    if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+': HTTP '+response.status); return { id:item.id, status:response.status, outcome:'inconclusive' }; }
+    for (let attempt = 0; attempt < 3; attempt++) {
+      response = await fetch(item.metadataUrl, { headers: { 'User-Agent': 'Awesome-Banking-Metadata-Audit/1.0 (https://github.com/saeedvarvaee/awesome-banking)' }, signal: AbortSignal.timeout(12000) });
+      if (response.status !== 429) break;
+      if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 4000 * (attempt + 1)));
+    }
+    if (response.status === 404) { failures.push('Crossref does not resolve DOI for '+item.id+': '+item.doi); crossrefResults.push({ id:item.id, status:404, outcome:'unregistered' }); continue; }
+    if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+': HTTP '+response.status); crossrefResults.push({ id:item.id, status:response.status, outcome:'inconclusive' }); continue; }
     const payload = await response.json(), message = payload.message ?? {}, registeredTitle = message.title?.[0] ?? '';
     const titleMatches = normalizeTitle(registeredTitle) === normalizeTitle(item.title);
     if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id+': '+registeredTitle);
-    return { id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch', registeredTitle };
-  } catch (error) { warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error)); return { id:item.id, status:null, outcome:'inconclusive' }; }
-}));
+    crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch', registeredTitle });
+  } catch (error) {
+    warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error));
+    crossrefResults.push({ id:item.id, status:null, outcome:'inconclusive' });
+  }
+}
 const staleAfterDays=365;
 const sourceText=knowledge;
 const dateMatches=[...sourceText.matchAll(/lastVerified:\s*'([^']+)'/g)].map(m=>m[1]);
