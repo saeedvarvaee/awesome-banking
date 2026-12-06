@@ -1,8 +1,8 @@
 # Open-Source Banking and Financial Software Directory
 
 **Reference date:** 2026-12-07  
-**Canonical project catalogue:** \`src/data/open-source-projects.json\`  
-**Related comparison catalogue:** \`src/data/software-comparison.json\`
+**Canonical project catalogue:** `src/data/open-source-projects.json`  
+**Related comparison catalogue:** `src/data/software-comparison.json`
 
 ## 1. Current catalogue baseline
 
