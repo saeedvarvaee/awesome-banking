@@ -28,13 +28,14 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-from PIL import Image
+from PIL import Image, ImageDraw, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "src/content/bookshelf.md"
 MANIFEST = ROOT / "src/data/book-cover-manifest.json"
 PUBLIC = ROOT / "public/images/book-covers/banking-fundamentals"
 REPORT = ROOT / "reports/book-cover-audit.json"
+CONTACT_SHEET = ROOT / "reports/book-cover-contact-sheet.jpg"
 USER_AGENT = "AwesomeBankingBookCoverAudit/1.0 (https://github.com/saeedvarvaee/awesome-banking)"
 TIMEOUT = 9
 MAX_BYTES = 8 * 1024 * 1024
@@ -281,6 +282,37 @@ def placeholder_svg(record: dict[str, str], output: Path, index: int) -> None:
     output.write_text(svg, encoding="utf-8")
 
 
+def create_contact_sheet(records: list[dict[str, Any]]) -> None:
+    """Create a visual QA sheet for all 50 local covers and generated artworks."""
+    columns, cell_width, cell_height = 5, 190, 260
+    rows = (len(records) + columns - 1) // columns
+    sheet = Image.new("RGB", (columns * cell_width, rows * cell_height), "#e8edf4")
+    draw = ImageDraw.Draw(sheet)
+    for position, record in enumerate(records):
+        x = (position % columns) * cell_width
+        y = (position // columns) * cell_height
+        asset = ROOT / "public" / record["local_path"]
+        if asset.suffix.lower() == ".svg":
+            draw.rounded_rectangle((x + 30, y + 8, x + 160, y + 190), radius=4, fill="#172943", outline="#c5a56b", width=2)
+            title_lines = wrap_words(record["title"], 17, 5)
+            for line_index, line in enumerate(title_lines):
+                draw.text((x + 40, y + 42 + line_index * 20), line, fill="#f4efe5")
+            draw.text((x + 40, y + 160), "ORIGINAL ARTWORK", fill="#d9b36c")
+        else:
+            try:
+                with Image.open(asset) as cover:
+                    thumbnail = ImageOps.contain(cover.convert("RGB"), (130, 182))
+                    sheet.paste(thumbnail, (x + (cell_width - thumbnail.width) // 2, y + 8))
+            except Exception:
+                draw.rectangle((x + 30, y + 8, x + 160, y + 190), fill="#7f2935")
+                draw.text((x + 48, y + 85), "INVALID IMAGE", fill="#ffffff")
+        draw.text((x + 6, y + 198), f'{record["index"]:02d} {record["title"][:21]}', fill="#17243a")
+        draw.text((x + 6, y + 220), record["kind"], fill="#53647b")
+        draw.text((x + 6, y + 239), record["source"][:25], fill="#53647b")
+    CONTACT_SHEET.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(CONTACT_SHEET, "JPEG", quality=90, optimize=True)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="Skip remote lookup and create clearly labelled local artwork.")
@@ -409,9 +441,11 @@ def main() -> int:
         "records": audit_rows,
     }
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    create_contact_sheet(audit_rows)
     print(f"Cover audit: {real_count}/50 publisher/library covers; {50-real_count}/50 original placeholders.")
     print(f"Manifest: {MANIFEST.relative_to(ROOT)}")
     print(f"Report: {REPORT.relative_to(ROOT)}")
+    print(f"Contact sheet: {CONTACT_SHEET.relative_to(ROOT)}")
     return 0
 
 
