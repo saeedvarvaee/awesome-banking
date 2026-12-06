@@ -1,0 +1,122 @@
+import { readFile, access } from 'node:fs/promises';
+import { constants } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const canonicalPath = path.join(root, 'src/content/bookshelf.md');
+const mirrorPath = path.join(root, 'docs/domains/28-books.md');
+const routePath = path.join(root, 'src/pages/[locale]/knowledge/books/index.astro');
+const auditPath = path.join(root, 'docs/BOOK_COVER_AUDIT.md');
+const failures = [];
+
+const [canonical, mirror, route, audit] = await Promise.all([
+  readFile(canonicalPath, 'utf8'),
+  readFile(mirrorPath, 'utf8'),
+  readFile(routePath, 'utf8'),
+  readFile(auditPath, 'utf8'),
+]);
+
+function catalogueRows(source) {
+  return source.split('\n').filter((line) => line.startsWith('| <img src='));
+}
+function parseRow(line, index) {
+  const cells = line.split('|').slice(1, -1).map((cell) => cell.trim());
+  const image = cells[0]?.match(/<img\s+src="([^"]+)"[^>]*alt="([^"]+)"/i);
+  const title = cells[1]?.match(/\*\*\[([^\]]+)\]\(([^)]+)\)\*\*/);
+  const author = cells[1]?.match(/<br\s*\/?>([^|]+)/i)?.[1]?.trim();
+  const explicitIsbns = [...line.matchAll(/\bISBN(?:-13)?\s*:\s*(97[89]\d{10})/gi)].map((match) => match[1]);
+  const coverIsbns = [...line.matchAll(/\/isbn\/(97[89]\d{10})/gi)].map((match) => match[1]);
+  return {
+    index: index + 1,
+    cells,
+    imageUrl: image?.[1] ?? null,
+    imageAlt: image?.[2] ?? null,
+    title: title?.[1]?.trim() ?? null,
+    href: title?.[2] ?? null,
+    author: author ?? null,
+    isbns: [...new Set([...explicitIsbns, ...coverIsbns])],
+  };
+}
+function validIsbn13(isbn) {
+  if (!/^97[89]\d{10}$/.test(isbn)) return false;
+  let sum = 0;
+  for (let index = 0; index < 12; index += 1) sum += Number(isbn[index]) * (index % 2 === 0 ? 1 : 3);
+  return (10 - (sum % 10)) % 10 === Number(isbn[12]);
+}
+async function exists(file) {
+  try { await access(file, constants.F_OK); return true; } catch { return false; }
+}
+
+const canonicalRows = catalogueRows(canonical);
+const mirrorRows = catalogueRows(mirror);
+if (canonicalRows.length === 0) failures.push('Canonical bookshelf contains no illustrated catalogue rows.');
+if (canonicalRows.length !== mirrorRows.length) failures.push('Canonical bookshelf and Domain 28 row counts differ.');
+for (let index = 0; index < Math.min(canonicalRows.length, mirrorRows.length); index += 1) {
+  if (canonicalRows[index] !== mirrorRows[index]) failures.push('Canonical bookshelf and Domain 28 diverge at illustrated row ' + (index + 1) + '.');
+}
+
+const records = canonicalRows.map(parseRow);
+for (const record of records) {
+  if (record.cells.length !== 3) failures.push('Catalogue row ' + record.index + ' must contain exactly three table cells.');
+  if (!record.title) failures.push('Catalogue row ' + record.index + ' is missing a linked title.');
+  if (!record.author) failures.push('Catalogue row ' + record.index + ' is missing author metadata.');
+  if (!record.imageUrl || !record.imageAlt) failures.push('Catalogue row ' + record.index + ' is missing a cover URL or alt text.');
+  if (!record.href) failures.push('Catalogue row ' + record.index + ' is missing a publisher or bibliographic link.');
+  for (const [label, raw] of [['cover', record.imageUrl], ['access', record.href]]) {
+    if (!raw) continue;
+    try {
+      const url = new URL(raw);
+      if (url.protocol !== 'https:') failures.push('Catalogue row ' + record.index + ' has a non-HTTPS ' + label + ' URL.');
+    } catch { failures.push('Catalogue row ' + record.index + ' has an invalid ' + label + ' URL.'); }
+  }
+  if (record.isbns.length > 1) failures.push('Catalogue row ' + record.index + ' has conflicting ISBN-13 identifiers: ' + record.isbns.join(', ') + '.');
+  for (const isbn of record.isbns) if (!validIsbn13(isbn)) failures.push('Catalogue row ' + record.index + ' has an invalid ISBN-13 checksum: ' + isbn + '.');
+}
+
+const uniqueTitles = new Set(records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' '))).size;
+const uniqueTitleAuthors = new Set(records.map((record) => (record.title + '|' + record.author).normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' '))).size;
+const uniqueCovers = new Set(records.map((record) => record.imageUrl)).size;
+const recordsWithIsbn = records.filter((record) => record.isbns.length > 0).length;
+const allIsbns = records.flatMap((record) => record.isbns);
+const uniqueIsbns = new Set(allIsbns);
+const isbnCounts = new Map();
+for (const isbn of allIsbns) isbnCounts.set(isbn, (isbnCounts.get(isbn) ?? 0) + 1);
+const repeatedIsbnCount = [...isbnCounts.values()].filter((count) => count > 1).length;
+
+const fallbackAssets = [...route.matchAll(/localAsset\('([^']+)'\)/g)].map((match) => match[1]);
+if (!route.includes('function localAsset(assetPath: string)')) failures.push('Book route is missing the normalized localAsset helper.');
+if (fallbackAssets.length < 5) failures.push('Book route does not reference all expected local fallback assets.');
+if (route.includes('`${base}/images/book-covers/')) failures.push('Book route still contains unsafe BASE_URL concatenation for fallback covers.');
+if (!route.includes("data-fallback-src={localAsset('images/book-covers/awesome-banking-default.svg')}")) failures.push('Featured books do not use the normalized local fallback path.');
+for (const asset of new Set(fallbackAssets)) {
+  const localPath = path.join(root, 'public', asset);
+  if (!(await exists(localPath))) failures.push('Referenced fallback cover asset does not exist: public/' + asset);
+}
+
+const expectedAuditMetrics = [
+  '| Canonical catalogue entries | ' + records.length + ' |',
+  '| Unique normalized book titles | ' + uniqueTitles + ' |',
+  '| Unique title-author pairs | ' + uniqueTitleAuthors + ' |',
+  '| Entries with a cover-image URL | ' + records.filter((record) => record.imageUrl).length + ' |',
+  '| Unique cover-image URLs | ' + uniqueCovers + ' |',
+  '| Entries with an identifiable ISBN-13 | ' + recordsWithIsbn + ' |',
+  '| Unique ISBN-13 identifiers | ' + uniqueIsbns.size + ' |',
+  '| ISBN-13 identifiers repeated across entries | ' + repeatedIsbnCount + ' |',
+  '| ISBN-13 checksum failures | 0 |',
+];
+for (const metric of expectedAuditMetrics) if (!audit.includes(metric)) failures.push('Book cover audit is stale or missing metric: ' + metric);
+
+if (failures.length) {
+  console.error('Bookshelf validation failed with ' + failures.length + ' issue(s):');
+  for (const failure of failures) console.error('- ' + failure);
+  process.exit(1);
+}
+
+console.log(
+  'Bookshelf validation passed: ' + records.length + ' mirrored catalogue rows, ' +
+  uniqueTitles + ' unique titles, ' + uniqueCovers + ' unique cover URLs, ' +
+  recordsWithIsbn + ' entries with valid ISBN-13 metadata, ' +
+  repeatedIsbnCount + ' intentionally repeated ISBN identifiers, and ' +
+  new Set(fallbackAssets).size + ' local fallback assets.'
+);

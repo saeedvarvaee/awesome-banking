@@ -1,42 +1,78 @@
-# Bookshelf Route Audit
+# Bookshelf Route and Catalogue Audit
 
-Date: 2026-12-05
+Audit date: 2026-12-06
 
-Route under review: `/{locale}/knowledge/books/`
+## Route and implementation
+
+Route: `/{locale}/knowledge/books/`
 
 Implementation: `src/pages/[locale]/knowledge/books/index.astro`
 
-Shared dependencies: `src/components/SiteHeader.astro`, `src/layouts/BaseLayout.astro`, `src/content/bookshelf.md`, `src/content/bookshelf-resources.md`.
+Shared dependencies:
 
-## Confirmed architecture
+- `src/components/SiteHeader.astro`
+- `src/layouts/BaseLayout.astro`
+- `src/content/bookshelf.md`
+- `src/content/bookshelf-resources.md`
+- `docs/domains/28-books.md`
 
-- The route is generated for all seven configured locales.
-- Persian and Arabic use RTL document direction.
-- The page renders a featured bookshelf, grouped catalogue records, bibliographic reference material, legal open-access collections and copyright guidance.
-- Catalogue records are sourced from the existing Markdown bookshelf and are preserved.
-- The source catalogue and book cover audit were not replaced or deleted.
+The route is statically generated for all seven configured locales: English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French. Persian and Arabic use right-to-left document direction.
 
-## Findings and changes on the redesign branch
+## Catalogue model
 
-1. **Language switching discarded the current route.** The shared header previously linked every locale to its homepage. It now carries the current route suffix into the selected locale URL.
-2. **Book discovery controls were inconsistently localized.** Search labels, placeholders, sorting labels, filter labels, result counts, empty-state copy, publisher/library links and section labels now have locale-specific strings for English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French.
-3. **Subject group labels were English-only.** The 25 subject headings now have locale-specific display labels. Original source headings remain unchanged for data integrity and filtering.
-4. **No-results feedback was absent.** A localized empty state is shown when a search or filter returns no records.
-5. **Empty subject groups remained visible after filtering.** Groups without visible cards are now hidden during filtering.
-6. **Unavailable remote cover images could render as broken images.** Book-card cover images now fall back to a styled cover placeholder when the remote image fails.
-7. **The catalogue body is a shared English Markdown source.** Book titles and author names remain in their bibliographic language. An optional Google Translate link is provided on non-English routes for readers who want machine translation of the full English catalogue. This is a convenience link, not a claim that the source Markdown has been natively translated.
+- The canonical Markdown source contains 376 illustrated catalogue entries.
+- There are 361 unique normalized titles and 362 unique title-author pairs.
+- The catalogue source and Domain 28 mirror contain the same 376 illustrated rows in the same order.
+- The route adds eight featured titles separately, producing 384 visible book cards before filtering.
+- Subject headings and book records remain in their original editorial language. The localized interface does not claim that every bibliographic title, author or note has been natively translated.
+- Cross-listing across subject sections is preserved. Repeated ISBNs are reported for editorial review, not blindly deleted.
+
+## Route capabilities
+
+The page provides:
+
+1. A featured reading collection and grouped catalogue.
+2. Search across titles, authors, notes and subject groups.
+3. Subject filters and alphabetical sorting.
+4. A localized result count and no-results state.
+5. Localized subject labels and interface controls for all seven locales.
+6. Publisher, library and institutional access links.
+7. A fallback cover when a remote image cannot be loaded.
+8. Copyright and legal-access guidance.
+
+The source catalogue is shared across locales. Machine-translation links are optional convenience features and are not represented as native translations.
+
+## Defect found and corrected
+
+The local fallback image URLs were built by concatenating `BASE_URL` with another leading slash. On GitHub Pages this could produce paths such as:
+
+`/awesome-banking//images/book-covers/awesome-banking-default.svg`
+
+The route now uses a single path-normalization helper for every local cover fallback. The generated-site validator also checks `data-fallback-src` attributes, so a future malformed local fallback path fails the quality gate rather than silently passing.
+
+## Automated verification
+
+The repository quality gate now runs `npm run check:bookshelf`. It verifies:
+
+- Both canonical and mirrored catalogue row counts.
+- Exact row parity and ordering between the two files.
+- Required title, author, publisher/access link and cover-image fields.
+- HTTPS image and access-link URLs.
+- ISBN-13 checksum validity.
+- Agreement between ISBN values in a row's bibliographic note and ISBN-keyed cover URL.
+- Presence of every local fallback SVG referenced by the page.
+- Consistent use of the normalized local asset helper.
+
+The existing Astro type check, production build and `npm run test:site` continue to validate generated routes, internal assets, links and sitemap targets. The generated-site validator now includes fallback-image attributes.
+
+## Verification boundaries
+
+This audit does not claim that all 357 unique remote cover URLs were fetched successfully or visually matched against publisher editions. It also does not claim browser-based interaction testing, screenshot comparison or Lighthouse measurements. Those require a separate browser and visual-quality workstream.
 
 ## Preservation
 
-- No book records were deleted.
-- `src/content/bookshelf.md` remains the catalogue source.
-- `src/content/bookshelf-resources.md` remains the reference-resource source.
-- Existing publisher, library and institutional URLs remain intact.
-- Existing Open Library and publisher cover URLs remain intact.
-- The main production branch has not been changed by these commits.
-
-## Verification status
-
-Source-level checks confirmed that the locale dictionary, localized category helper, filter empty state, image fallback and route-preserving language links are present in the redesign branch.
-
-A production Astro build, automated browser test, visual screenshot comparison, live cover-host check and Lighthouse run have **not** been executed in this session. GitHub Actions has not reported a workflow run for the latest branch head. These checks remain required before merging or deployment.
+- No catalogue entries were deleted.
+- The 376 canonical catalogue rows remain intact, apart from the four documented bibliographic corrections.
+- The Domain 28 mirror remains row-for-row synchronized.
+- The eight featured titles remain separate from the 376-entry grouped catalogue.
+- Existing publisher and library access links were retained except for the three corrected ISBN-specific record URLs and the corrected Lords of Finance edition link.

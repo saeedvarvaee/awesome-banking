@@ -279,7 +279,7 @@ for (const filePath of htmlFiles) {
     if (!href || href.startsWith('#') || /^(mailto:|tel:|data:|javascript:)/i.test(href)) continue;
     await resolveLocalTarget(href, relative);
   }
-  for (const attribute of ['src', 'poster', 'action']) {
+  for (const attribute of ['src', 'poster', 'action', 'data-fallback-src']) {
     for (const value of allAttributes(html, attribute)) {
       if (!value || /^(data:|blob:)/i.test(value)) continue;
       await resolveLocalTarget(value, relative);
