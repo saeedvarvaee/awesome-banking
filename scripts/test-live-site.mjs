@@ -1,7 +1,13 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import AxeBuilder from '@axe-core/playwright';
-import { chromium } from 'playwright';
+import { createRequire } from 'node:module';
+
+const browserNodeModules = process.env.BROWSER_TEST_NODE_MODULES;
+if (!browserNodeModules) throw new Error('BROWSER_TEST_NODE_MODULES must point to the isolated browser-test dependencies.');
+const browserRequire = createRequire(path.join(browserNodeModules, '..', 'package.json'));
+const axeModule = browserRequire('@axe-core/playwright');
+const AxeBuilder = axeModule.default ?? axeModule;
+const { chromium } = browserRequire('playwright');
 
 const baseUrl = process.env.BASE_URL ?? 'https://saeedvarvaee.github.io/awesome-banking/';
 const base = new URL(baseUrl);
