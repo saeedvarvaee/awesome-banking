@@ -105,7 +105,7 @@ Security testing must be authorised and scoped. Use synthetic data, isolated lab
 - Foued Saâdaoui, Yichuan Zhao and Hana Rabbouch (eds.) — *Data Analytics for Management, Banking and Finance*
 
 ### 17.10 Courses, Tutorials and Media
-[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://www.getdbt.com/podcast)
+[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://podcasts.apple.com/us/podcast/the-analytics-engineering-podcast/id1574755368)
 
 ### 17.11 Practical Banking Data Projects
 1. Build a synthetic bank data warehouse with customer, account, transaction, facility and balance facts.
