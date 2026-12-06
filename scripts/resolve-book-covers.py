@@ -156,12 +156,14 @@ def section_rows() -> list[dict[str, str]]:
         author = re.search(r"<br\s*/?>([^|]+)", cells[1], re.I)
         if not image or not title:
             continue
+        isbn_match = re.search(r"\\bISBN(?:-13)?\\s*:\\s*(97[89]\\d{10})", line, re.I)
         records.append({
             "title": title.group(1).strip(),
             "href": title.group(2).strip(),
             "author": author.group(1).strip() if author else "Author details in catalogue",
             "image_url": image.group(1).strip(),
             "alt": image.group(2).strip(),
+            "isbn13": isbn_match.group(1) if isbn_match else "",
         })
     return records
 
@@ -353,7 +355,7 @@ def main() -> int:
         index, record = item
         slug_base = re.sub(r"[^a-z0-9]+", "-", record["title"].lower()).strip("-")[:60]
         slug = f"{slug_base}-{hashlib.sha256(record['title'].encode('utf-8')).hexdigest()[:8]}"
-        isbn = clean_isbn(record["image_url"])
+        isbn = record.get("isbn13") or clean_isbn(record["image_url"])
         resolved: tuple[str, str] | None = None
 
         # Prefer a manually verified publisher/retailer cover for known ISBNs.
