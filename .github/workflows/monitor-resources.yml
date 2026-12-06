@@ -9,6 +9,12 @@ on:
       - 'scripts/check-resource-links.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
+      - 'src/data/research-publications.json'
+      - 'src/data/software-comparison.json'
+      - 'src/data/institution-directories.ts'
+      - 'src/data/monetary-institutions.ts'
+      - 'src/content/bookshelf.md'
+      - 'docs/domains/28-books.md'
   push:
     branches:
       - main
