@@ -68,6 +68,8 @@ CURATED_OVERRIDES = {
     "9780071268813": ("https://rezised-images.knhbt.cz/1920x1920/33271272.webp", "Knihobot book listing"),
     "9789350393277": ("https://www.mahavirlawhouse.com/book_images/Credit%20Appraisal-19%20web.jpg", "Mahavir Law House / Snow White Publications"),
     "9780899826820": ("https://images.isbndb.com/covers/9906883482508.jpg", "ISBNdb cover image, matched to ABA seventh edition"),
+    "9781118660195": ("https://www.worten.pt/i/e19522ce06a526e33b8ed7f5b04a702353181bd4", "Worten book cover image, matching Wiley fourth edition"),
+    "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association official cover"),
 }
 
 PALETTES = [
