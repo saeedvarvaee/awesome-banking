@@ -49,12 +49,17 @@ Added `.github/workflows/research-governance.yml`, a separate pull-request and m
 
 - Research-governance workflow run #3 on commit `06d5dda98a6b3400a4caa6d16b84c1a0d8e0b208`: **failed** on three report-parity regexes. The run output confirmed all source metrics, unique IDs and 35 domain rows were calculated correctly. The failures were caused by literal inline-code delimiters in three report labels not being matched by the validator.
 - Remediation: corrected Markdown inline-code escaping in the reports and changed the validator to match the literal `lastVerified` and `lastChecked` field labels.
-- Post-remediation source inspection on current branch head `8b59036e16776951d37bcec47ff5c1abebb080a`: **11/11 baseline label patterns match**, all 35 domain-tag counts match the canonical source, and 482 resource IDs are unique. This is a deterministic parity recheck, not a rerun of the GitHub Actions workflow.
+- Post-remediation source inspection on current branch head `2fe3a3f167a72b7b36c1894b0e822bc10a0ed22e`: **11/11 baseline label patterns match**, all 35 domain-tag counts match the canonical source, and 482 resource IDs are unique. This is a deterministic parity recheck, not a rerun of the GitHub Actions workflow.
 - Citation metadata workflow run #1113 on the earlier PR head: passed.
 - CodeQL workflow run #197 on the earlier PR head: passed.
 - Repository quality gate run #1064: cancelled before a completed result.
 - Lighthouse PR audit run #188: cancelled before a completed result.
-- Latest exact-head workflow runs on commit `8b59036e16776951d37bcec47ff5c1abebb080a`: research-governance run #13 pending, repository quality gate #1075 pending, Lighthouse #199 pending, CodeQL #208 in progress and citation metadata #1124 in progress. These results must be checked again before merge.
+- Research-governance workflow run #13: the dedicated **Research governance parity** job completed successfully, reported `failures: []`, validated all 35 domain rows and 15 required documents, and uploaded the `research-governance-audit` artifact. The enclosing workflow was later marked cancelled after subsequent PR updates, but the audit job and artifact completed successfully.
+- Citation metadata workflow run #1124: passed.
+- Repository quality gate run #1075: in progress at the last check; no completed result is claimed.
+- CodeQL run #208: in progress at the last check; no completed result is claimed.
+- Lighthouse run #199: cancelled before a completed result.
+- These runs were associated with the previous branch head `8b59036e16776951d37bcec47ff5c1abebb080a`. A fresh run is required for the current documentation-only head before merge.
 - External full-Markdown link audit: not run.
 - Live website deployment: not performed by this branch.
 - Native-speaker translation review: not performed.
