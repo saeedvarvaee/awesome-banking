@@ -360,7 +360,7 @@ Prefer current official guidance and legal texts over an older textbook where th
 - [FATF e-learning and publications](https://www.fatf-gafi.org/)
 - [IMF Institute for Capacity Development / Online Learning](https://www.imf.org/en/capacity-development/online-learning)
 - [UNODC education and SHERLOC resources](https://sherloc.unodc.org/)
-- [Basel FSI Connect and public FSI material](https://www.bis.org/fsi/)
+- [Basel FSI Connect and public FSI material](https://www.bis.org/about/fsi/overview)
 - [Wolfsberg Group guidance library](https://wolfsberg-group.org/resources)
 - [ACAMS](https://www.acams.org/) — professional training and certification; many offerings are paid.
 - [ICA](https://www.int-comp.org/) — compliance and financial-crime qualifications; generally paid.

@@ -34,10 +34,10 @@ This domain helps readers identify who defines a term, in which context, under w
 
 ### 2. Payments, Clearing, Settlement and Financial Market Infrastructures
 
-- [CPMI Glossary](https://www.bis.org/committees/cpmi/glossary.htm) — terminology for payment, clearing and settlement systems, including RTGS, CCP, CSD, DvP and PvP.
+- [CPMI Glossary](https://www.bis.org/committees/cpmi/glossary) — terminology for payment, clearing and settlement systems, including RTGS, CCP, CSD, DvP and PvP.
 - [BIS Red Book Statistics](https://www.bis.org/statistics/payment_stats.htm) — payment, clearing and securities settlement statistics and methodological material.
-- [CPMI Publications](https://www.bis.org/cpmi/publ.htm) — policy reports and technical references on payment systems and financial market infrastructures.
-- [CPMI-IOSCO Principles for Financial Market Infrastructures](https://www.bis.org/cpmi/publ/d101a.htm) — principles and explanatory terminology for systemically important FMIs.
+- [CPMI Publications](https://www.bis.org/committees/cpmi/overviewpubl.htm) — policy reports and technical references on payment systems and financial market infrastructures.
+- [CPMI-IOSCO Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/overviewpubl/d101a.htm) — principles and explanatory terminology for systemically important FMIs.
 - [ISO 20022](https://www.iso20022.org/) — financial messaging standard, message definitions, business concepts and data dictionary.
 - [ISO 20022 Message Definitions](https://www.iso20022.org/iso-20022-message-definitions) — message definitions and catalogue.
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging standards, reference data and implementation material.
@@ -57,7 +57,7 @@ This domain helps readers identify who defines a term, in which context, under w
 
 - [Basel Framework](https://www.bis.org/basel_framework/) — consolidated Basel Committee standards for capital, liquidity, leverage, large exposures and supervision.
 - [Basel Committee on Banking Supervision](https://www.bis.org/bcbs/) — supervisory standards, guidance and definitions.
-- [Basel Core Principles](https://www.bis.org/bcbs/publ/d573.htm) — framework for effective banking supervision.
+- [Basel Core Principles](https://www.bis.org/committees/bcbs/publicationsd573.htm) — framework for effective banking supervision.
 - [Financial Stability Board Standards and Codes](https://www.fsb.org/work-of-the-fsb/standards-and-codes/) — international standards and policy references for financial stability.
 - [FSB](https://www.fsb.org/) — policy work on systemic risk, resolution and financial stability.
 - [European Banking Authority Single Rulebook](https://www.eba.europa.eu/regulation-and-policy/single-rulebook) — EU banking regulation, technical standards and supervisory Q&A.
@@ -112,7 +112,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [Basel Committee Publications](https://www.bis.org/bcbs/publications.htm) — credit risk, market risk, operational risk, liquidity and capital standards.
 - [OCC Comptroller's Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html) — examination procedures and risk-specific supervisory concepts.
 - [Federal Reserve Supervision and Regulation](https://www.federalreserve.gov/supervisionreg.htm) — supervisory guidance, capital and risk-management references.
-- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data) — EU banking risk concepts, indicators and methodologies.
+- [EBA Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis) — EU banking risk concepts, indicators and methodologies.
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, resolution, non-bank financial intermediation and resilience references.
 - [COSO](https://www.coso.org/) — internal control, enterprise risk management and fraud risk frameworks.
 - [ISO 31000](https://www.iso.org/iso-31000-risk-management.html) — risk management principles and guidelines.
@@ -174,7 +174,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [ISO 4914](https://www.iso.org/) — Unique Product Identifier (UPI) for OTC derivatives.
 - [XBRL International](https://www.xbrl.org/) — financial reporting taxonomies and machine-readable concepts.
 - [SEC EDGAR APIs](https://www.sec.gov/edgar/sec-api-documentation) — structured filing data and company submissions.
-- [European Banking Authority Data](https://www.eba.europa.eu/risk-analysis-and-data) — supervisory reporting concepts and datasets.
+- [European Banking Authority Data](https://eba.europa.eu/risk-and-data-analysis) — supervisory reporting concepts and datasets.
 
 ### 10. FinTech, Digital Finance, Open Banking and Financial Inclusion
 
@@ -187,7 +187,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [Open Banking Standard](https://standards.openbanking.org.uk/) — API specifications, data models and terminology.
 - [Financial Data Exchange](https://financialdataexchange.org/) — common API and data-sharing standards.
 - [Berlin Group NextGenPSD2](https://www.berlin-group.org/nextgenpsd2-downloads) — open banking API standards and implementation guidance.
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — fintech regulation, supervisory technology and digital finance references.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — fintech regulation, supervisory technology and digital finance references.
 - [World Bank Global Findex](https://www.worldbank.org/en/publication/globalfindex) — financial inclusion definitions, indicators and survey methodology.
 
 ### 11. Crypto-assets, Blockchain, Stablecoins and Tokenisation
@@ -195,11 +195,11 @@ This domain helps readers identify who defines a term, in which context, under w
 - [FATF Virtual Assets](https://www.fatf-gafi.org/en/topics/virtual-assets.html) — AML/CFT definitions and standards for virtual assets and VASPs.
 - [FSB Crypto-asset Work](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets/) — policy terminology and recommendations on crypto-assets and global stablecoins.
 - [IOSCO](https://www.iosco.org/) — securities-market policy and regulatory references for crypto-assets and decentralised finance.
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) — central bank experiments involving tokenisation, CBDCs and next-generation financial infrastructure.
-- [BIS Research](https://www.bis.org/list/research/index.htm) — research on tokenised money, unified ledgers and digital financial infrastructure.
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) — central bank experiments involving tokenisation, CBDCs and next-generation financial infrastructure.
+- [BIS Research](https://www.bis.org/publications/research) — research on tokenised money, unified ledgers and digital financial infrastructure.
 - [IMF Fintech](https://www.imf.org/en/Topics/fintech) — crypto-assets, CBDCs and digital financial policy.
 - [OECD Crypto-Asset Reporting Framework](https://www.oecd.org/tax/automatic-exchange/crypto-asset-reporting-framework/) — tax transparency framework and crypto-asset reporting definitions.
-- [CPMI Publications](https://www.bis.org/cpmi/publ.htm) — payment-system and settlement implications of tokenisation and digital money.
+- [CPMI Publications](https://www.bis.org/committees/cpmi/overviewpubl.htm) — payment-system and settlement implications of tokenisation and digital money.
 - [Ethereum Developer Documentation](https://ethereum.org/en/developers/docs/) — technical concepts, smart contracts, accounts, transactions and execution.
 - [Bitcoin Developer Documentation](https://developer.bitcoin.org/) — Bitcoin protocol, transactions, scripts and network terminology.
 - [Hyperledger](https://www.hyperledger.org/) — enterprise distributed-ledger technologies and technical references.
@@ -280,7 +280,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [EBA ICT and Security Risk](https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-ict-and-security-risk-management) — ICT and security risk-management guidance.
 - [Digital Operational Resilience Act (DORA)](https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en) — EU regulatory framework for digital operational resilience in financial entities.
 - [FSB](https://www.fsb.org/) — cyber terminology relevant to financial stability and financial institutions.
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm) — cyber resilience for financial market infrastructures.
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm) — cyber resilience for financial market infrastructures.
 
 ### 18. Multilingual Terminology and Translation Resources
 

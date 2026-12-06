@@ -48,7 +48,7 @@ Open source is a licensing and development model. It is not a certification of s
 
 - [Apache Fineract](https://github.com/apache/fineract) — API-first core banking for accounts, deposits, loans and financial-service operations.
 - [Fineract Documentation](https://fineract.apache.org/docs/stable/) — architecture, APIs and implementation guidance.
-- [Apache Fineract CN](https://github.com/apache/fineract-cn) — microservice-oriented architecture; verify lifecycle and compatibility separately from the main Fineract project.
+- [Apache Fineract CN](https://github.com/apache/fineract) — microservice-oriented architecture; verify lifecycle and compatibility separately from the main Fineract project.
 - [Mifos Initiative](https://mifos.org/) — digital financial services, financial inclusion and implementation community.
 - [Mifos GitHub](https://github.com/openMF) — core banking, mobile and financial-inclusion repositories.
 - [Mifos Documentation](https://mifos.org/resources/docs/) — implementation and operational guidance.
@@ -190,7 +190,7 @@ Relevant to double-entry accounting, immutable transaction histories, balances, 
 - [OpenZeppelin Contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) — reusable smart-contract components and access controls.
 - [Chainlink](https://github.com/smartcontractkit/chainlink) — oracle and external-data connectivity.
 - [ERC-3643](https://github.com/ERC-3643/ERC-3643) — permissioned token standard for regulated assets.
-- [ONCHAINID](https://github.com/ONCHAINID) — identity infrastructure in the ERC-3643 ecosystem.
+- [ONCHAINID](https://github.com/ERC-3643/ONCHAINID) — identity infrastructure in the ERC-3643 ecosystem.
 - [Corda](https://github.com/corda) · [Documentation](https://docs.r3.com/) — distributed-ledger technology; distinguish open-source editions from commercial offerings.
 - [Cosmos SDK](https://github.com/cosmos/cosmos-sdk) — application-specific blockchain framework.
 - [CometBFT](https://github.com/cometbft/cometbft) — Byzantine-fault-tolerant consensus engine.
@@ -356,7 +356,7 @@ A directory is a discovery tool, not proof that its entries are maintained, secu
 - [GitHub Ledger Topic](https://github.com/topics/ledger)
 - [GitHub Accounting Topic](https://github.com/topics/accounting)
 - [GitHub Quantitative Finance Topic](https://github.com/topics/quantitative-finance)
-- [GitHub Algorithmic Trading Topic](https://github.com/topics/algorithmic-trading)
+- [GitHub Algorithmic Trading Topic](https://github.com/search?q=algorithmic+trading&type=repositories)
 - [GitHub Financial Data Topic](https://github.com/topics/financial-data)
 - [GitHub Blockchain Topic](https://github.com/topics/blockchain)
 - [GitHub Hyperledger Topic](https://github.com/topics/hyperledger)
@@ -374,7 +374,7 @@ A directory is a discovery tool, not proof that its entries are maintained, secu
 - [Apache Fineract](https://fineract.apache.org/)
 - [Mifos Community](https://mifos.org/)
 - [Mojaloop Community](https://mojaloop.io/)
-- [Hyperledger Community](https://www.hyperledger.org/community)
+- [Hyperledger Community](https://www.lfdecentralizedtrust.org/)
 - [Apache Community](https://community.apache.org/)
 - [CNCF Community](https://www.cncf.io/community/)
 - [OpenTelemetry Community](https://opentelemetry.io/community/)
@@ -492,7 +492,7 @@ A learning environment can be assembled without connecting to real customer acco
 
 ## 17. Research, reports and security references
 
-- [State of Open Source in Financial Services — FINOS / Linux Foundation](https://www.linuxfoundation.org/research/state-of-open-source-in-financial-services) — industry research on adoption, collaboration, governance and risk.
+- [State of Open Source in Financial Services — FINOS / Linux Foundation](https://www.linuxfoundation.org/research/the-2026-state-of-open-source-in-financial-services) — industry research on adoption, collaboration, governance and risk.
 - [FINOS](https://www.finos.org/) — ecosystem reports and working-group publications.
 - [OpenSSF Resources](https://openssf.org/resources/) — software supply-chain security guidance.
 - [CHAOSS](https://chaoss.community/) — open-source project health metrics.
