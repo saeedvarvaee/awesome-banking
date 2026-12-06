@@ -46,8 +46,8 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [IMF Online Learning](https://www.imf.org/en/Capacity-Development/online-learning) — IMF training in macroeconomic policy, monetary policy, central banking, public debt, public financial management, macroeconomic statistics and financial stability. The IMF states that its online learning programme provides free access; credential arrangements vary by course.
 - [IMF Institute for Capacity Development — Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC) — policy-oriented learning for central-bank, ministry of finance and public-sector professionals.
 - [IMF courses on edX](https://www.edx.org/school/imf) — macroeconomics, financial programming, debt, financial markets and policy courses. Audit availability and paid verified certificates vary.
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory policy, prudential standards, financial stability and implementation of international regulatory frameworks. Some learning products are restricted to supervisory authorities.
-- [BIS FSI Connect](https://www.bis.org/fsi/fsiconnect.htm) — e-learning for financial-sector supervisors and central-bank staff; access is subject to institutional eligibility and subscription arrangements.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory policy, prudential standards, financial stability and implementation of international regulatory frameworks. Some learning products are restricted to supervisory authorities.
+- [BIS FSI Connect](https://www.bis.org/about/fsi/overviewfsiconnect.htm) — e-learning for financial-sector supervisors and central-bank staff; access is subject to institutional eligibility and subscription arrangements.
 - [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, the Federal Reserve System, banking, payments, financial institutions and economics. Primarily educational resources rather than a universal certificate programme.
 - [Federal Reserve Bank of St. Louis — Econ Lowdown](https://www.econlowdown.org/) — economics, personal finance, banking and monetary-policy learning resources; certificate and educator features depend on the specific resource.
 - [Bank of England — KnowledgeBank](https://www.bankofengland.co.uk/knowledgebank) — accessible explanations of money, inflation, monetary policy, financial stability and the Bank's role.
@@ -64,7 +64,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [Office of the Comptroller of the Currency — Bank Supervision](https://www.occ.gov/) — supervisory handbooks, examination procedures and bank risk-management material.
 - [World Bank — Financial Sector](https://www.worldbank.org/en/topic/financialsector) — financial-sector development, regulation, inclusion, crisis management and financial infrastructure.
 - [Toronto Centre](https://www.torontocentre.org/) — financial supervision, crisis preparedness, risk-based supervision and regulatory capacity building. Many programmes are designed for regulators and may have eligibility requirements.
-- [Financial Stability Institute — publications and tutorials](https://www.bis.org/fsi/) — a strong companion to formal study of supervisory policy and prudential regulation.
+- [Financial Stability Institute — publications and tutorials](https://www.bis.org/about/fsi/overview) — a strong companion to formal study of supervisory policy and prudential regulation.
 
 ### 2. Financial markets, investments and portfolio management
 
@@ -98,8 +98,8 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 **Accounting foundations and financial statements**
 
 - [ACCA — Free courses and learning resources](https://www.accaglobal.com/) — accounting, bookkeeping, management accounting, financial reporting, audit and business finance. Some introductory learning is free; formal ACCA qualifications and examinations are paid.
-- [Introduction to Bookkeeping — ACCA](https://www.accaglobal.com/gb/en/student/your-study-options/acca-x.html) — bookkeeping foundations, double entry and accounting records. Check the current ACCA-X course and assessment terms.
-- [ACCA-X](https://www.accaglobal.com/gb/en/student/your-study-options/acca-x.html) — online introductory accounting and business courses; course access and assessment fees vary.
+- [Introduction to Bookkeeping — ACCA](https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/acca-x.html) — bookkeeping foundations, double entry and accounting records. Check the current ACCA-X course and assessment terms.
+- [ACCA-X](https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/acca-x.html) — online introductory accounting and business courses; course access and assessment fees vary.
 - [IFRS Foundation — educational material](https://www.ifrs.org/) — IFRS standards, financial reporting concepts and supporting educational resources. Standards and structured certification programmes may require payment.
 - [IFRS Foundation — supporting materials](https://www.ifrs.org/supporting-implementation/) — implementation material and educational support for financial reporting.
 - [OpenLearn — Managing my money](https://www.open.edu/openlearn/money-business/managing-my-money) — budgeting, debt, investment, property, pensions and insurance. Free course with a Statement of Participation on completion.
