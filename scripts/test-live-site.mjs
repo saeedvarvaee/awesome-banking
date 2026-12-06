@@ -25,6 +25,7 @@ const sampleSuffixes = new Set([
   'institution-registers/',
   'research/publications/',
   'knowledge/aml-kyc/field-guide/',
+  '__root__',
 ]);
 const screenshotDir = path.resolve('reports/browser-qa/screenshots');
 await mkdir(screenshotDir, { recursive: true });
@@ -89,7 +90,7 @@ async function inspectLayout(page, url, width, height) {
     viewport: document.querySelector('meta[name="viewport"]')?.content ?? '',
     h1: document.querySelectorAll('h1').length,
     main: document.querySelectorAll('main').length,
-    languageLinks: [...document.querySelectorAll('.language-menu a')].map(link => link.getAttribute('hreflang')).filter(Boolean),
+    languageLinks: [...document.querySelectorAll('.language-menu a, .gateway-language')].map(link => link.getAttribute('hreflang')).filter(Boolean),
   }));
   if (result.documentWidth > width + 2 || result.bodyWidth > width + 2) {
     fail(url, width + 'px viewport has horizontal overflow (document=' + result.documentWidth + ', body=' + result.bodyWidth + ')');
@@ -98,7 +99,7 @@ async function inspectLayout(page, url, width, height) {
   if (result.h1 !== 1) fail(url, width + 'px viewport has ' + result.h1 + ' h1 elements');
   if (result.main !== 1) fail(url, width + 'px viewport has ' + result.main + ' main landmarks');
   const relative = relativeRoute(url);
-  const locale = relative?.split('/')[0];
+  const locale = relative === '' ? 'en' : relative?.split('/')[0];
   const expected = expectedLocales.get(locale);
   if (!expected) fail(url, 'URL does not begin with a supported locale');
   else {
@@ -151,8 +152,8 @@ async function checkPage(url) {
     }
 
     const route = relativeRoute(url);
-    const locale = route?.split('/')[0];
-    const suffix = route?.slice(locale.length + 1) ?? '';
+    const locale = route === '' ? 'en' : route?.split('/')[0];
+    const suffix = route === '' ? '__root__' : route?.slice(locale.length + 1) ?? '';
     if (sampleSuffixes.has(suffix)) {
       const widths = suffix === '' ? [320, 360, 390, 430, 768, 1024, 1440, 1920] : [390, 1440];
       for (const width of widths) {
@@ -171,7 +172,7 @@ async function checkPage(url) {
       totals.desktopLayoutChecks += 1;
     }
 
-    if (suffix === '') {
+    if (suffix === '' || suffix === '__root__') {
       await page.setViewportSize({ width: 390, height: 844 });
       await page.keyboard.press('Tab');
       const focus = await page.evaluate(() => {
@@ -187,11 +188,16 @@ async function checkPage(url) {
       if (!focus.isSkipLink || focus.href !== '#main-content' || !focus.visible) {
         fail(url, 'first keyboard Tab does not reveal a visible skip-to-main-content link');
       }
-      const summary = page.locator('.language-menu summary');
-      await summary.click();
-      const languageCount = await page.locator('.language-menu ul a').count();
+      let languageCount = 0;
+      if (suffix === '__root__') {
+        languageCount = await page.locator('.gateway-language').count();
+      } else {
+        const summary = page.locator('.language-menu summary');
+        await summary.click();
+        languageCount = await page.locator('.language-menu ul a').count();
+      }
       totals.languageSwitchChecks += 1;
-      if (languageCount !== 7) fail(url, 'opened language menu contains ' + languageCount + ' links, expected 7');
+      if (languageCount !== 7) fail(url, 'language selector contains ' + languageCount + ' links, expected 7');
     }
 
     if (pageErrors.length) {
