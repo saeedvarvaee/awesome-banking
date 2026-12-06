@@ -84,7 +84,7 @@ const expectedMetrics = [
   [metrics.resourceRecords,/Unique knowledge-resource IDs\s*\|\s*482/],
   [metrics.resourcesWithProvenanceAndEvidence,/provenance object and first-party evidence URL\s*\|\s*479/],
   [metrics.resourcesWithReviewHistory,/provenance review history\s*\|\s*482/],
-  [metrics.resourcesWithLastVerified,/resources with a lastVerified date\s*\|\s*145/],
+  [metrics.resourcesWithLastVerified,/resources with a lastVerified date\s*\|\s*145/i],
   [metrics.researchPublications,/Structured research publications\s*\|\s*20/],
   [metrics.researchWithDoi,/Research publications with DOI\s*\|\s*13/],
   [metrics.researchWithLastVerified,/Research publications with lastVerified field\s*\|\s*0/],
