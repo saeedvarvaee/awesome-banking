@@ -26,7 +26,7 @@ for (const [text, label] of [
   ['Project Aperta', 'BIS Project Aperta coverage'],
 ]) requireText(files.guide, text, label);
 
-requireText(files.domain, '../OPEN_BANKING_OPEN_FINANCE.md', 'Domain 14 cross-reference');
+requireText(files.domain, 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/OPEN_BANKING_OPEN_FINANCE.md', 'Domain 14 cross-reference');
 requireText(files.englishReadme, 'docs/OPEN_BANKING_OPEN_FINANCE.md', 'English README index');
 requireText(files.persianReadme, 'docs/OPEN_BANKING_OPEN_FINANCE.md', 'Persian README index');
 requireText(files.page, "category.id === 'open-banking'", 'localized knowledge page integration');
