@@ -284,7 +284,7 @@ for (const filePath of htmlFiles) {
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
   const robots = metaContent(html, 'robots', 'name') ?? '';
-  const noindex = /\\bnoindex\\b/i.test(robots);
+  const noindex = /\bnoindex\b/i.test(robots);
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
   const ogTitle = metaContent(html, 'og:title', 'property');
   const ogDescription = metaContent(html, 'og:description', 'property');
