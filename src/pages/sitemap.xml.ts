@@ -4,12 +4,43 @@ import { locales } from '../data/locales';
 
 const site = 'https://saeedvarvaee.github.io';
 const base = site + '/awesome-banking';
-const localeRoutes = ['', 'knowledge/', 'resources/', 'research/', 'learning-paths/', 'datasets/', 'specialist-banking/', 'institution-registers/', 'governance/', 'updates/'];
+
+// Keep this list aligned with the canonical localized route directories under
+// src/pages/[locale]. Route validation checks every generated locale/route pair.
+export const localizedRoutePaths = [
+  '',
+  'api-guides/',
+  'books/',
+  'comparisons/',
+  'datasets/',
+  'governance/',
+  'institution-registers/',
+  'knowledge/',
+  'learning-paths/',
+  'research/',
+  'research/publications/',
+  'resources/',
+  'roadmap/',
+  'software/',
+  'specialist-banking/',
+  'updates/',
+] as const;
+
 const urls = [
   base + '/',
-  ...locales.flatMap((locale) => localeRoutes.map((route) => base + '/' + locale.code + '/' + route)),
-  ...locales.flatMap((locale) => categories.map((category) => base + '/' + locale.code + '/knowledge/' + category.id + '/')),
+  ...locales.flatMap((locale) =>
+    localizedRoutePaths.map((route) => base + '/' + locale.code + '/' + route),
+  ),
+  ...locales.flatMap((locale) =>
+    categories.map((category) => base + '/' + locale.code + '/knowledge/' + category.id + '/'),
+  ),
 ];
+
+const uniqueUrls = [...new Set(urls)];
+
+if (uniqueUrls.length !== urls.length) {
+  throw new Error('Sitemap contains duplicate canonical URLs.');
+}
 
 const escapeXml = (value: string) => value
   .replaceAll('&', '&amp;')
@@ -19,10 +50,10 @@ const escapeXml = (value: string) => value
   .replaceAll("'", '&apos;');
 
 export const GET: APIRoute = () => {
-  const entries = urls.map((url) => {
+  const entries = uniqueUrls.map((url) => {
     const route = url.slice(base.length);
-    const isLocalized = /^\/(en|fa|ar|zh-cn|es|hi|fr)\//.test(route);
-    const suffix = isLocalized ? route.replace(/^\/(en|fa|ar|zh-cn|es|hi|fr)\//, '') : null;
+    const isLocalized = /^\\/(en|fa|ar|zh-cn|es|hi|fr)\\//.test(route);
+    const suffix = isLocalized ? route.replace(/^\\/(en|fa|ar|zh-cn|es|hi|fr)\\//, '') : null;
     const alternates = suffix === null ? '' : [
       ...locales.map((locale) => {
         const lang = locale.code === 'zh-cn' ? 'zh-CN' : locale.code;
