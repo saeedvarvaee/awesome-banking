@@ -255,12 +255,31 @@ def placeholder_svg(record: dict[str, str], output: Path, index: int) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="Skip remote lookup and create clearly labelled local artwork.")
+    parser.add_argument("--force", action="store_true", help="Refresh all downloaded covers even when a complete local manifest already exists.")
     parser.add_argument("--delay", type=float, default=0.12, help="Delay between remote catalogue requests.")
     args = parser.parse_args()
 
     records = section_rows()
     if len(records) != 50:
         raise RuntimeError(f"Expected exactly 50 Section 01 books; found {len(records)}.")
+
+    # npm's prebuild hook may run after the CI quality gate has already resolved
+    # the covers. Avoid a second 50-book network pass when the generated assets
+    # are complete and still match the current canonical title set.
+    if not args.force and MANIFEST.exists():
+        try:
+            existing = json.loads(MANIFEST.read_text(encoding="utf-8"))
+            existing_covers = existing.get("covers", {})
+            complete = len(existing_covers) == 50 and all(
+                record["title"] in existing_covers
+                and (ROOT / "public" / existing_covers[record["title"]].get("path", "__missing__")).is_file()
+                for record in records
+            )
+            if complete:
+                print("All 50 local cover assets already exist; skipping duplicate lookup. Use --force to refresh.")
+                return 0
+        except (OSError, json.JSONDecodeError, TypeError):
+            pass
 
     if PUBLIC.exists():
         shutil.rmtree(PUBLIC)
