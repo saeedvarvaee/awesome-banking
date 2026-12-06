@@ -171,7 +171,7 @@ if (await exists(sitemapPath)) {
         failures.push('Sitemap contains a URL outside the canonical site: ' + url);
         continue;
       }
-      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\\//, '');
+      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\//, '');
       const target = path.join(distRoot, relative, 'index.html');
       if (!(await exists(target))) failures.push('Sitemap URL has no generated page: ' + url);
     } catch {
@@ -250,7 +250,7 @@ for (const filePath of htmlFiles) {
   }
   for (const srcset of allAttributes(html, 'srcset')) {
     for (const candidate of srcset.split(',')) {
-      const value = candidate.trim().split(/\\s+/)[0];
+      const value = candidate.trim().split(/\s+/)[0];
       if (value && !/^(data:|blob:)/i.test(value)) await resolveLocalTarget(value, relative);
     }
   }
