@@ -35,6 +35,8 @@ jobs:
           path: |
             reports/book-cover-audit.json
             reports/book-cover-contact-sheet.jpg
+            src/data/book-cover-manifest.json
+            public/images/book-covers/banking-fundamentals/
           if-no-files-found: warn
           retention-days: 30
 
