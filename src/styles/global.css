@@ -460,3 +460,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
  :is(.knowledge-card,.resource-card,.dataset,.directory-card,.roadmap-item,.learning-grid>article,.glossary-resource-card){transition:none}
  :is(.knowledge-card,.resource-card,.dataset,.directory-card,.learning-grid>article):hover{transform:none}
 }
+
+/* Accessible hit areas for the shared site header and skip navigation. */
+.skip-link{min-height:44px;display:inline-flex;align-items:center}
+.brand{min-height:44px}
+.primary-nav a{display:inline-flex;min-height:44px;align-items:center}
