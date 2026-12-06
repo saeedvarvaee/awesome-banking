@@ -54,6 +54,31 @@ if (localeData.sourceTopicCount !== totalTopics) failures.push('Generated source
 if (localeData.sourceResourceCount !== resources.length) failures.push('Generated resource count does not match the canonical registry.');
 
 const expectedLocales = ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const scriptChecks = {
+  fa: /[\\u0600-\\u06FF]/,
+  ar: /[\\u0600-\\u06FF]/,
+  'zh-cn': /[\\u4E00-\\u9FFF]/,
+  hi: /[\\u0900-\\u097F]/,
+};
+const languageStopwords = {
+  es: /\\b(el|la|los|las|de|del|que|para|con|una|uno|por|y|en|se)\\b/i,
+  fr: /\\b(le|la|les|des|du|de|pour|avec|une|un|et|dans|sur|par|qui)\\b/i,
+};
+function hasLocaleSignal(locale, value) {
+  if (scriptChecks[locale]) return scriptChecks[locale].test(value);
+  if (languageStopwords[locale]) return languageStopwords[locale].test(value);
+  return false;
+}
+const correctionKeys = (localeData.editorialCorrections ?? []).map(item => [item.locale, item.category, item.field, item.index].join('/'));
+if (!Array.isArray(localeData.editorialCorrections) || localeData.editorialCorrectionCount !== localeData.editorialCorrections.length) {
+  failures.push('Editorial correction ledger is missing or its declared count is inconsistent.');
+}
+if (new Set(correctionKeys).size !== correctionKeys.length) failures.push('Duplicate editorial correction entries exist.');
+for (const item of localeData.editorialCorrections ?? []) {
+  if (!expectedLocales.includes(item.locale) || !item.category || !item.field || !item.corrected || !item.note) {
+    failures.push('Malformed editorial correction record: ' + JSON.stringify(item));
+  }
+}
 let translatedTopicCount = 0;
 let translatedTitleCount = 0;
 for (const locale of expectedLocales) {
@@ -69,6 +94,12 @@ for (const locale of expectedLocales) {
     }
     if (typeof item.title !== 'string' || !item.title.trim()) failures.push('Missing localized category title for ' + locale + '/' + category.id);
     if (typeof item.description !== 'string' || !item.description.trim()) failures.push('Missing localized category description for ' + locale + '/' + category.id);
+    if (typeof item.description === 'string' && item.description.length > 60 && !hasLocaleSignal(locale, item.description)) {
+      failures.push('Localized category description may be untranslated or in the wrong script: ' + locale + '/' + category.id);
+    }
+    if (typeof item.description === 'string' && item.description === category.description) {
+      failures.push('Category description is identical to the English source: ' + locale + '/' + category.id);
+    }
     if (!Array.isArray(item.topics) || item.topics.length !== category.topics.length) {
       failures.push('Topic count mismatch for ' + locale + '/' + category.id);
       continue;
@@ -114,8 +145,11 @@ const visit = (node) => {
 };
 visit(ast);
 for (const resource of resources) for (const locale of expectedLocales) {
-  if (typeof summaries?.[resource.id]?.[locale] !== 'string' || !summaries[resource.id][locale].trim()) {
+  const summary = summaries?.[resource.id]?.[locale];
+  if (typeof summary !== 'string' || !summary.trim()) {
     failures.push('Missing localized resource summary: ' + resource.id + '/' + locale);
+  } else if (summary.length > 100 && !hasLocaleSignal(locale, summary)) {
+    failures.push('Resource summary may be untranslated or in the wrong script: ' + resource.id + '/' + locale);
   }
 }
 if (failures.length) {
