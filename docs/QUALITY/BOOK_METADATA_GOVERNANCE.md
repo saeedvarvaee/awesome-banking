@@ -92,4 +92,18 @@ The generated SVG placeholders are identified as original project artwork and ar
 
 The first governance report on the current catalogue found 345 of 418 records with an identifiable ISBN-13, 63 with an explicit publisher, 57 with an edition or explicit edition mention, and no explicit publication-year, access-classification, access-basis, provenance-source or verification-date fields across the complete catalogue. These are measured gaps, not values to be inferred.
 
+| Metadata field | Records with explicit value | Coverage |
+|---|---:|---:|
+| ISBN-13 | 345 / 418 | 82.5% |
+| Publisher | 63 / 418 | 15.1% |
+| Edition or explicit edition mention | 57 / 418 | 13.6% |
+| Publication year | 0 / 418 | 0% |
+| Access classification | 0 / 418 | 0% |
+| Access basis | 0 / 418 | 0% |
+| Explicit bibliographic provenance source | 0 / 418 | 0% |
+| Verification date | 0 / 418 | 0% |
+| Third-party cover rights verified | 0 / 44 | 0% |
+
+The 44 source-linked third-party cover records have asset provenance, but that does not constitute a redistribution licence. The 6 generated placeholders are project-created artwork. The governance gate currently warns on missing historical metadata and fails on malformed or contradictory data. It must not be described as a completed bibliographic or rights-clearance audit.
+
 The quality gate reports these gaps as warnings while still failing on malformed ISBNs, inconsistent mirrored rows, missing required title/author/cover fields, invalid explicit source URLs and invalid explicit dates. Enrichment must use publisher, ISBN agency or library-catalogue evidence and preserve a source reference for every added fact.
