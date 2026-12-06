@@ -122,6 +122,16 @@ def image_extension(data: bytes, content_type: str) -> str | None:
     return extension
 
 
+def normalized_image_digest(path: Path) -> str | None:
+    """Hash normalized pixels so repeated generic 'image unavailable' cards are rejected."""
+    try:
+        with Image.open(path) as image:
+            normalized = image.convert("RGB").resize((48, 72))
+            return hashlib.sha256(normalized.tobytes()).hexdigest()
+    except Exception:
+        return None
+
+
 def higher_resolution_url(url: str) -> str:
     """Prefer larger cover variants without changing the underlying book record."""
     upgraded = re.sub(r"(/b/id/\d+)-M(\.jpg)", r"\1-L\2", url)
@@ -421,6 +431,30 @@ def main() -> int:
     # Bounded concurrency keeps the build practical while avoiding an API burst.
     with ThreadPoolExecutor(max_workers=5) as executor:
         results = list(executor.map(resolve_one, enumerate(records, start=1)))
+
+    # Providers sometimes return a correctly encoded, full-size "image not
+    # available" card. Reject identical pixel payloads used for different titles.
+    digest_groups: dict[str, list[int]] = {}
+    for position, (_, _, audit_entry) in enumerate(results):
+        if audit_entry["kind"] != "publisher-cover":
+            continue
+        digest = normalized_image_digest(ROOT / "public" / audit_entry["local_path"])
+        if digest:
+            digest_groups.setdefault(digest, []).append(position)
+    duplicate_positions = {position for positions in digest_groups.values() if len(positions) > 1 for position in positions}
+    for position in duplicate_positions:
+        title, manifest_entry, audit_entry = results[position]
+        record = records[position]
+        index = position + 1
+        slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60]
+        slug = f"{slug}-{hashlib.sha256(title.encode()).hexdigest()[:8]}"
+        filename = f"{slug}.svg"
+        PUBLIC.mkdir(parents=True, exist_ok=True)
+        (PUBLIC / filename).write_text(placeholder_svg(record, index), encoding="utf-8")
+        local_path = f"images/book-covers/banking-fundamentals/{filename}"
+        manifest_entry.update({"path": local_path, "kind": "generated-placeholder", "source": "Awesome Banking original artwork (duplicate placeholder rejected)"})
+        audit_entry.update({"kind": "generated-placeholder", "source": "Awesome Banking original artwork (duplicate placeholder rejected)", "local_path": local_path, "source_url": None})
+        results[position] = (title, manifest_entry, audit_entry)
 
     covers: dict[str, dict[str, Any]] = {}
     audit_rows: list[dict[str, Any]] = []
