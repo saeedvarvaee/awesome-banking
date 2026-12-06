@@ -44,7 +44,7 @@ const end = knowledge.lastIndexOf('\n];');
 if (start < 0 || end <= start) throw new Error('Cannot locate canonical resources array in src/data/knowledge.ts.');
 const section = knowledge.slice(start, end);
 const records = section.split(/\n\{(?=\s*id:)/).slice(1);
-const ids = records.map((r) => r.match(/\bid:\s*'([^']+)'/)?.[1]).filter(Boolean);
+const ids = records.map((r) => r.match(/\bid:\s*['"]([^'"]+)['"]/)?.[1]).filter(Boolean);
 const categoryCounts = {};
 for (const record of records) {
   const match = record.match(/categories:\s*\[([^\]]*)\]/);
