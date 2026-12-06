@@ -39,6 +39,9 @@ jobs:
       - name: Validate research and software catalogues
         run: npm run check:catalogues
 
+      - name: Validate bookshelf catalogue parity, metadata and cover fallbacks
+        run: npm run check:bookshelf
+
       - name: Validate editorial governance and public update logs
         run: npm run check:governance
 
@@ -76,6 +79,7 @@ jobs:
 
       - name: Validate maintenance scripts
         run: >-
+          node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-topic-locales.mjs &&
           node --check scripts/generate-topic-locales.mjs &&
           node --check scripts/check-data.mjs &&
