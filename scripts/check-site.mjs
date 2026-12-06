@@ -208,7 +208,7 @@ if (await exists(sitemapPath)) {
         failures.push('Sitemap contains a URL outside the canonical site: ' + url);
         continue;
       }
-      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\\//, '');
+      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\//, '');
       const target = path.join(distRoot, relative, 'index.html');
       if (!(await exists(target))) failures.push('Sitemap URL has no generated page: ' + url);
     } catch {
