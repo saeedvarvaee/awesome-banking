@@ -96,6 +96,8 @@ jobs:
 
       - name: Validate complete seven-language localization coverage and source fingerprints
         run: npm run check:topic-locales
+      - name: Validate banking careers directory and regional role pathways
+        run: npm run check:careers
 
       - name: Validate official institution register directory
         run: npm run test:institutions
@@ -115,6 +117,7 @@ jobs:
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
           node --check scripts/check-topic-locales.mjs &&
+          node --check scripts/check-careers-guide.mjs &&
           node --check scripts/check-category-locales.mjs &&
           node --check scripts/generate-topic-locales.mjs &&
           node --check scripts/check-data.mjs &&
