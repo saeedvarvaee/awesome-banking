@@ -225,7 +225,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 ### Open-source projects and practical tools
 
-<a id="project-
+<a id="project-075"></a>
 <details>
 <summary><strong>#075 · Actual Budget</strong> — An open-source personal budgeting application focused on envelope-style budgeting and cash-flow control.</summary>
 
@@ -241,7 +241,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 </details>
 
-<a id="project-
+<a id="project-076"></a>
 <details>
 <summary><strong>#076 · Firefly III</strong> — A self-hosted personal-finance manager for accounts, transactions, budgets and reporting.</summary>
 
@@ -257,7 +257,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 </details>
 
-<a id="project-
+<a id="project-101"></a>
 <details>
 <summary><strong>#101 · Apache Fineract</strong> — An Apache-licensed open-source core banking platform with APIs and product capabilities for financial institutions, microfinance and digital financial services.</summary>
 
@@ -273,7 +273,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 </details>
 
-<a id="project-
+<a id="project-102"></a>
 <details>
 <summary><strong>#102 · Mifos X Web App</strong> — The current Mifos X staff-facing web application, built on Apache Fineract and used to manage clients, savings, loans and operational workflows.</summary>
 
@@ -289,7 +289,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 </details>
 
-<a id="project-
+<a id="project-103"></a>
 <details>
 <summary><strong>#103 · Mifos Mobile Banking App</strong> — An open-source customer mobile banking application in the Mifos ecosystem, designed to connect end users with financial services backed by the Fineract platform.</summary>
 
@@ -305,7 +305,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 </details>
 
-<a id="project-
+<a id="project-104"></a>
 <details>
 <summary><strong>#104 · Open Bank Project API</strong> — An open-source REST API platform for banks covering accounts, transactions, payments, counterparties, entitlements and open-banking integration patterns.</summary>
 
@@ -321,7 +321,7 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 </details>
 
-<a id="project-
+<a id="project-105"></a>
 <details>
 <summary><strong>#105 · Mifos Community App (Deprecated)</strong> — The former Mifos X web application, now archived and deprecated upstream in favour of the maintained Mifos X Web App.</summary>
 
