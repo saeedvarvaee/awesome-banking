@@ -84,7 +84,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [Loan Market Association](https://www.lma.eu.com/) — syndicated lending, loan documentation and market terminology.
 - [Loan Syndications and Trading Association](https://www.lsta.org/) — US loan market definitions and practices.
 - [Futures Industry Association](https://www.fia.org/) — derivatives markets, clearing and market structure.
-- [Cboe Education](https://www.cboe.com/learn/) — options, volatility and exchange-traded product terminology.
+- [Cboe Education](https://www.cboe.com/insights/) — options, volatility and exchange-traded product terminology.
 - [DTCC](https://www.dtcc.com/) — post-trade processing, clearing, settlement and securities servicing.
 - [OpenFIGI](https://www.openfigi.com/) — open financial instrument identification and mapping.
 - [CFA Institute](https://www.cfainstitute.org/) — investment, portfolio management, valuation and ethics terminology.
@@ -210,7 +210,7 @@ This domain helps readers identify who defines a term, in which context, under w
 
 - [IMF Data](https://data.imf.org/) — macroeconomic and financial datasets with definitions and metadata.
 - [World Bank Indicators](https://data.worldbank.org/indicator) — development and financial indicators with methodology and source notes.
-- [OECD Glossary of Statistical Terms](https://stats.oecd.org/glossary/) — statistical and economic definitions.
+- [OECD Glossary of Statistical Terms](https://www.oecd.org/en/publications/oecd-glossary-of-statistical-terms_9789264055087-en.html) — statistical and economic definitions.
 - [Eurostat Statistics Explained](https://ec.europa.eu/eurostat/statistics-explained/) — statistical concepts, methodology and definitions.
 - [UN Statistics Division](https://unstats.un.org/) — international statistical standards and classifications.
 - [UNCTADstat](https://unctadstat.unctad.org/) — trade, investment, development and macroeconomic data.
@@ -260,7 +260,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [OECD Tax Glossary](https://www.oecd.org/ctp/glossaryoftaxterms.htm) — international tax terminology.
 - [OECD Automatic Exchange of Information](https://www.oecd.org/tax/automatic-exchange/) — CRS and tax-information exchange definitions and implementation references.
 - [OECD Corporate Governance](https://www.oecd.org/corporate/) — corporate governance principles and terminology.
-- [UN Tax Committee](https://financing.desa.un.org/un-tax-committee) — international tax cooperation and model convention references.
+- [UN Tax Committee](https://financing.desa.un.org/sites/default/files/2024-12/FAQs_UNTC%20nomination%20and%20selection.pdf) — international tax cooperation and model convention references.
 - [UNCITRAL](https://uncitral.un.org/) — international trade law, insolvency and electronic commerce legal texts.
 - [World Bank Insolvency and Creditor/Debtor Regimes](https://www.worldbank.org/en/topic/financialsector/brief/insolvency-and-creditor-debtor-regimes) — insolvency and secured-transactions principles.
 - [GLEIF](https://www.gleif.org/) — legal entity identification and ownership relationship data.
