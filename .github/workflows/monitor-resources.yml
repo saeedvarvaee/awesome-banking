@@ -30,8 +30,8 @@ permissions:
   actions: read
 
 concurrency:
-  group: resource-link-monitor
-  cancel-in-progress: false
+  group: resource-link-monitor-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   monitor:
