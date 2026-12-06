@@ -283,6 +283,8 @@ for (const filePath of htmlFiles) {
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
+  const robots = metaContent(html, 'robots', 'name') ?? '';
+  const noindex = /\\bnoindex\\b/i.test(robots);
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
   const ogTitle = metaContent(html, 'og:title', 'property');
   const ogDescription = metaContent(html, 'og:description', 'property');
@@ -293,7 +295,7 @@ for (const filePath of htmlFiles) {
   const alternates = [...html.matchAll(/<link\b[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*>/gi)].map((match) => match[1]);
   const jsonLd = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)];
   if (!description) failures.push('Missing meta description in ' + relative);
-  if (!canonical) failures.push('Missing canonical URL in ' + relative);
+  if (!canonical && !noindex) failures.push('Missing canonical URL in ' + relative);
   if (!ogTitle || !ogDescription || !ogUrl) failures.push('Incomplete Open Graph metadata in ' + relative);
   if (twitterCard !== 'summary_large_image' || !ogImage || !twitterImage || ogImage !== twitterImage) failures.push('Missing or inconsistent large social preview metadata in ' + relative);
   if (ogImage && !ogImage.endsWith('/awesome-banking/social-preview.png')) failures.push('Unexpected social preview URL in ' + relative);
