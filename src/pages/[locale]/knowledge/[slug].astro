@@ -162,8 +162,7 @@ const renderCareersMarkdown = (markdown: string) => {
         rows += '<tr>' + headers.map((_header, index) => '<td>' + renderInlineMarkdown(values[index] ?? '') + '</td>').join('') + '</tr>';
         i++;
       }
-      const tableLabel = locale === 'fa' ? 'جدول فرصت‌های شغلی قابل پیمایش' : locale === 'ar' ? 'جدول الوظائف القابل للتمرير' : locale === 'zh-cn' ? '可滚动职位表' : locale === 'es' ? 'Tabla de carreras desplazable' : locale === 'hi' ? 'स्क्रॉल करने योग्य करियर तालिका' : locale === 'fr' ? 'Tableau des carrières défilant' : 'Scrollable careers table';
-      output.push('<div class="careers-table-wrap" tabindex="0" role="region" aria-label="' + tableLabel + '"><table class="careers-table"><thead><tr>' + headers.map((cell) => '<th>' + renderInlineMarkdown(cell) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>');
+      output.push('<div class="careers-table-wrap" tabindex="0" role="region" aria-label="Scrollable data table"><table class="careers-table"><thead><tr>' + headers.map((cell) => '<th>' + renderInlineMarkdown(cell) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>');
       continue;
     }
     if (/^[-*]\s+/.test(line)) {
@@ -396,7 +395,7 @@ const accessLabels = {
     <section class="terminology-section" aria-labelledby="terminology-title">
       <div class="terminology-inner">
         <div class="terminology-heading"><div><p class="section-kicker">01 / KNOWLEDGE BASE</p><h2 id="terminology-title">{resourceUi.terms}</h2><p>{resourceUi.termsIntro}</p></div><div class="terminology-count"><strong>{terminologyRows.length.toString().padStart(2, '0')}</strong><span>{locale === 'fa' ? 'مفهوم کلیدی' : locale === 'ar' ? 'مفاهيم' : locale === 'zh-cn' ? '个核心概念' : locale === 'es' ? 'conceptos' : locale === 'hi' ? 'मुख्य अवधारणाएँ' : locale === 'fr' ? 'concepts' : 'key concepts'}</span></div></div>
-        <div class="terminology-table-shell" tabindex="0" role="region" aria-label={locale === 'fa' ? 'جدول اصطلاحات قابل پیمایش' : locale === 'ar' ? 'جدول المصطلحات القابل للتمرير' : locale === 'zh-cn' ? '可滚动术语表' : locale === 'es' ? 'Tabla de terminología desplazable' : locale === 'hi' ? 'स्क्रॉल करने योग्य शब्दावली तालिका' : locale === 'fr' ? 'Tableau terminologique défilant' : 'Scrollable terminology table'}><table class="terminology-table"><thead><tr><th scope="col">#</th><th scope="col">{resourceUi.term}</th><th scope="col">{resourceUi.definition}</th><th scope="col">{resourceUi.source}</th></tr></thead><tbody>{terminologyRows.map((item, index) => <tr><td class="term-index">{String(index + 1).padStart(2, '0')}</td><th scope="row">{item.term}</th><td>{item.definition}</td><td><span class="term-source">{item.source}</span></td></tr>)}</tbody></table></div>
+        <div class="terminology-table-shell"><table class="terminology-table"><thead><tr><th scope="col">#</th><th scope="col">{resourceUi.term}</th><th scope="col">{resourceUi.definition}</th><th scope="col">{resourceUi.source}</th></tr></thead><tbody>{terminologyRows.map((item, index) => <tr><td class="term-index">{String(index + 1).padStart(2, '0')}</td><th scope="row">{item.term}</th><td>{item.definition}</td><td><span class="term-source">{item.source}</span></td></tr>)}</tbody></table></div>
         <p class="terminology-note">{locale === 'fa' ? 'اصطلاحات تخصصی به زبان اصلی حفظ شده‌اند. توضیح‌ها از سند مرجع حوزه استخراج شده‌اند و جایگزین تعریف حقوقی یا استاندارد رسمی نیستند.' : locale === 'ar' ? 'تُحفظ المصطلحات بلغتها الأصلية. الشروح مستمدة من وثيقة المجال ولا تحل محل التعريفات القانونية أو المعيارية الرسمية.' : locale === 'zh-cn' ? '术语保留原文以确保准确性。释义依据领域参考文档整理，不替代正式法律或标准定义。' : locale === 'es' ? 'Los términos se conservan en su idioma original. Las descripciones no sustituyen definiciones legales o normativas oficiales.' : locale === 'hi' ? 'तकनीकी सटीकता के लिए शब्द मूल भाषा में रखे गए हैं। विवरण आधिकारिक कानूनी या मानक परिभाषाओं का विकल्प नहीं हैं।' : locale === 'fr' ? 'Les termes sont conservés dans leur langue d’origine. Les descriptions ne remplacent pas les définitions officielles.' : 'Technical terms retain their source-language form. Descriptions do not replace formal legal or standards definitions.'}</p>
       </div>
     </section>
@@ -468,7 +467,7 @@ const accessLabels = {
         {related.length ? related.map((resource) => (
           <article class="resource-card" data-resource-card data-kind={resourceKind(resource)} data-title={resource.title.toLowerCase()} data-publisher={resource.publisher.toLowerCase()} data-search={(resource.title + ' ' + resource.publisher + ' ' + resource.description).toLowerCase()}>
             <div class="resource-card-heading">
-              {resource.imageUrl ? <img class="resource-card-image" src={resource.imageUrl} width="96" height="64" alt="" loading="lazy" /> : null}
+              {resource.imageUrl ? <img class="resource-card-image" src={resource.imageUrl} width="640" height="360" alt="" loading="lazy" /> : null}
               <div><div class="resource-card-top"><span>{resourceUi[resourceKind(resource)]}</span><span>{resource.language === 'multilingual' ? resourceLanguageLabels.multilingual : resourceLanguageLabels.english}</span></div>
               <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{localizedResourceTitle(resource, locale)}</a></h3>{localizedResourceTitle(resource, locale) !== resource.title ? <small class="canonical-topic" lang="en">{resource.title}</small> : null}</div>
             </div>
@@ -490,12 +489,12 @@ const accessLabels = {
         <p class="project-library-intro">{projectCopy.intro}</p>
         {relatedProjects.length ? <div class="project-grid">{relatedProjects.map((project) => (
           <article class="project-card" id={project.categories[0] === category.id ? 'project-card-' + project.id : project.id}>
-            {project.preview && project.repo ? <a class="project-preview" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={projectCopy.preview + ': ' + project.name}><img src={'https://opengraph.githubassets.com/1/' + project.repo} width="320" height="180" alt={projectCopy.preview + ': ' + project.name} loading="lazy" /></a> : <div class="project-preview project-preview-empty"><span>{project.kind === 'directory' ? 'DISCOVERY INDEX' : 'LINK UNDER REVIEW'}</span></div>}
+            {project.preview && project.repo ? <a class="project-preview" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={projectCopy.preview + ': ' + project.name}><img src={'https://opengraph.githubassets.com/1/' + project.repo} width="640" height="336" alt={projectCopy.preview + ': ' + project.name} loading="lazy" /></a> : <div class="project-preview project-preview-empty"><span>{project.kind === 'directory' ? 'DISCOVERY INDEX' : 'LINK UNDER REVIEW'}</span></div>}
             <div class="project-card-content">
               <div class="project-card-meta"><span>#{String(project.number).padStart(3, '0')}</span><span>{projectStatusLabel(project.status)}</span></div>
               <h3><a href={project.url} target="_blank" rel="noopener noreferrer">{project.name}</a></h3>
               <p>{localizedProjectSummary(project)}</p>
-              {project.repo ? <div class="project-badges"><img src={'https://img.shields.io/github/stars/' + project.repo + '?style=flat-square&label=stars'} width="120" height="20" alt="GitHub stars" loading="lazy" /><img src={'https://img.shields.io/github/last-commit/' + project.repo + '?style=flat-square&label=last%20commit'} width="120" height="20" alt="Last commit" loading="lazy" /><img src={'https://img.shields.io/github/license/' + project.repo + '?style=flat-square'} width="120" height="20" alt="Repository license" loading="lazy" /></div> : null}
+              {project.repo ? <div class="project-badges"><img src={'https://img.shields.io/github/stars/' + project.repo + '?style=flat-square&label=stars'} width="120" height="24" alt="GitHub stars" loading="lazy" /><img src={'https://img.shields.io/github/last-commit/' + project.repo + '?style=flat-square&label=last%20commit'} width="120" height="24" alt="Last commit" loading="lazy" /><img src={'https://img.shields.io/github/license/' + project.repo + '?style=flat-square'} width="120" height="24" alt="Repository license" loading="lazy" /></div> : null}
               <div class="project-use"><strong>{projectCopy.use}</strong><p>{localizedProjectUseCase(project)}</p></div>
               <a class="project-link" href={project.url} target="_blank" rel="noopener noreferrer">{projectCopy.repository} ↗</a>
             </div>
@@ -1289,7 +1288,7 @@ const accessLabels = {
 .glossary-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;margin:2rem 0 2.5rem}
 .glossary-index a{display:flex;align-items:flex-start;gap:.65rem;min-width:0;padding:.8rem .9rem;border:1px solid #dfe4eb;border-radius:8px;background:#fff;color:#344054;font-size:.78rem;line-height:1.55;text-decoration:none}
 .glossary-index a:hover{border-color:#c5a15d;color:#87652c}
-.glossary-index a span{flex:0 0 auto;color:#806027;font:600 .68rem var(--font-mono)}
+.glossary-index a span{flex:0 0 auto;color:#98763a;font:600 .68rem var(--font-mono)}
 :global(.glossary-markdown-content){padding:clamp(1rem,2.6vw,2rem);border:1px solid #dfe4eb;border-radius:14px;background:#fff}
 .glossary-section+.glossary-section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid #e5e9ef}
 .glossary-section-heading{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.8rem;margin-bottom:1rem}
@@ -1302,7 +1301,7 @@ const accessLabels = {
 .glossary-resource-card h4{margin:0 0 .5rem;font-size:.88rem;line-height:1.5}
 .glossary-resource-card h4 a{color:#243247;text-decoration:none;overflow-wrap:anywhere}
 .glossary-resource-card h4 a:hover{color:#87652c;text-decoration:underline}
-.glossary-resource-card h4 span{color:#806027;font-size:.75rem}
+.glossary-resource-card h4 span{color:#98763a;font-size:.75rem}
 .glossary-resource-card p{margin:0;color:#667085;font-size:.78rem;line-height:1.7}
 .glossary-principle-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0 0;padding:0;list-style:none}
 .glossary-principle-list li{padding:.85rem 1rem;border-inline-start:2px solid #c5a15d;background:#f7f8fa;color:#596579;font-size:.83rem;line-height:1.75}
@@ -1321,7 +1320,7 @@ const accessLabels = {
 .open-source-index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;margin:1.8rem 0 2.2rem}
 .open-source-index a{display:flex;align-items:flex-start;gap:.65rem;min-width:0;padding:.8rem .9rem;border:1px solid #dfe4eb;border-radius:8px;background:#fff;color:#344054;font-size:.78rem;line-height:1.55;text-decoration:none}
 .open-source-index a:hover{border-color:#c5a15d;color:#87652c}
-.open-source-index a span{flex:0 0 auto;color:#806027;font:600 .68rem var(--font-mono)}
+.open-source-index a span{flex:0 0 auto;color:#98763a;font:600 .68rem var(--font-mono)}
 :global(.open-source-markdown-content){padding:clamp(1rem,2.6vw,2rem);border:1px solid #dfe4eb;border-radius:14px;background:#fff;color:#243247;line-height:1.85;overflow-wrap:anywhere}
 .open-source-introduction{padding-bottom:1.3rem;border-bottom:1px solid #e5e9ef}
 :global(.open-source-markdown-content p),:global(.open-source-markdown-content li){color:#536174;font-size:.88rem;line-height:1.85}
@@ -1347,10 +1346,5 @@ const accessLabels = {
 
 
 .canonical-topic{display:block;margin:.15rem 0 .45rem;color:#778397;font-size:.78rem;line-height:1.45;font-weight:400;overflow-wrap:anywhere}
-
-.terminology-table-shell:focus-visible,
-.careers-table-wrap:focus-visible { outline:3px solid var(--color-link); outline-offset:3px; }
-.glossary-section-heading small,
-.canonical-topic { color:#596579 !important; }
 </style>
 
