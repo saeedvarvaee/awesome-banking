@@ -1,4 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import ts from 'typescript';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
@@ -7,6 +8,7 @@ const outputPath = new URL('../src/data/topic-locales.generated.json', import.me
 const localeTargets = { fa: 'fa', ar: 'ar', 'zh-cn': 'zh-CN', es: 'es', hi: 'hi', fr: 'fr' };
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const marker = (index) => '@@@' + String(index).padStart(4, '0') + '@@@';
+const fingerprint = (value) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
 function propertyName(name) {
   return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null;
@@ -130,7 +132,7 @@ try {
   // A missing or malformed generated file is rebuilt from the canonical registry.
 }
 const result = {
-  schemaVersion: 1,
+  schemaVersion: 2,
   translationMethod: 'Google Translate web endpoint; machine-generated',
   reviewStatus: 'pending-native-speaker-review',
   sourceCategoryCount: categories.length,
@@ -138,17 +140,19 @@ const result = {
   sourceResourceCount: resources.length,
   locales: existing.locales && typeof existing.locales === 'object' ? existing.locales : {},
   resourceTitles: existing.resourceTitles && typeof existing.resourceTitles === 'object' ? existing.resourceTitles : {},
+  sourceFingerprints: { categories: {}, resourceTitles: {} },
 };
 for (const [locale, target] of Object.entries(localeTargets)) {
   const existingCategories = result.locales[locale] ?? {};
   const existingTitles = result.resourceTitles[locale] ?? {};
   const categoryComplete = categories.every((category) => {
     const item = existingCategories[category.id];
-    return item?.title?.trim() && item?.description?.trim()
+    return existing.sourceFingerprints?.categories?.[category.id] === fingerprint({ title: category.title, description: category.description, topics: category.topics })
+      && item?.title?.trim() && item?.description?.trim()
       && Array.isArray(item.topics) && item.topics.length === category.topics.length
       && item.topics.every((topic) => typeof topic === 'string' && topic.trim());
   });
-  const titlesComplete = resources.every((resource) => typeof existingTitles[resource.id] === 'string' && existingTitles[resource.id].trim());
+  const titlesComplete = resources.every((resource) => existing.sourceFingerprints?.resourceTitles?.[resource.id] === fingerprint(resource.title) && typeof existingTitles[resource.id] === 'string' && existingTitles[resource.id].trim());
   if (categoryComplete && titlesComplete) {
     console.log('Skipping complete locale ' + locale + ' (validated existing output).');
     continue;
@@ -157,23 +161,33 @@ for (const [locale, target] of Object.entries(localeTargets)) {
   const localized = { ...existingCategories };
   for (const category of categories) {
     const previous = localized[category.id];
-    if (previous?.title?.trim() && previous?.description?.trim()
+    const sourceFingerprint = fingerprint({ title: category.title, description: category.description, topics: category.topics });
+    if (existing.sourceFingerprints?.categories?.[category.id] === sourceFingerprint && previous?.title?.trim() && previous?.description?.trim()
       && Array.isArray(previous.topics) && previous.topics.length === category.topics.length
       && previous.topics.every((topic) => typeof topic === 'string' && topic.trim())) continue;
     const values = [category.title, category.description, ...category.topics];
     const translated = await translateValues(values, target, locale + '/' + category.id, 10);
     localized[category.id] = { title: translated[0], description: translated[1], topics: translated.slice(2) };
-    result.locales[locale] = localized;
+    result.sourceFingerprints.categories[category.id] = sourceFingerprint;
+    for (const category of categories) {
+    const expected = fingerprint({ title: category.title, description: category.description, topics: category.topics });
+    if (existing.sourceFingerprints?.categories?.[category.id] === expected) result.sourceFingerprints.categories[category.id] = expected;
+  }
+  for (const resource of resources) {
+    const expected = fingerprint(resource.title);
+    if (existing.sourceFingerprints?.resourceTitles?.[resource.id] === expected) result.sourceFingerprints.resourceTitles[resource.id] = expected;
+  }
+  result.locales[locale] = localized;
     await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
     console.log('Saved category ' + locale + '/' + category.id + ' (' + category.topics.length + ' topics).');
   }
 
   const titles = { ...existingTitles };
-  const missingResources = resources.filter((resource) => !(typeof titles[resource.id] === 'string' && titles[resource.id].trim()));
+  const missingResources = resources.filter((resource) => existing.sourceFingerprints?.resourceTitles?.[resource.id] !== fingerprint(resource.title) || !(typeof titles[resource.id] === 'string' && titles[resource.id].trim()));
   for (let start = 0; start < missingResources.length; start += 10) {
     const batch = missingResources.slice(start, start + 10);
     const translated = await translateValues(batch.map((resource) => resource.title), target, locale + '/resource-titles', 10);
-    batch.forEach((resource, index) => { titles[resource.id] = translated[index]; });
+    batch.forEach((resource, index) => { titles[resource.id] = translated[index]; result.sourceFingerprints.resourceTitles[resource.id] = fingerprint(resource.title); });
     result.resourceTitles[locale] = titles;
     await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
     console.log('Saved ' + Math.min(start + batch.length, missingResources.length) + '/' + missingResources.length + ' resource titles for ' + locale + '.');
