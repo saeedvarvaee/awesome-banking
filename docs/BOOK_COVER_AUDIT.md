@@ -77,7 +77,7 @@ For each of the 50 books, the resolver:
 4. Downloads and validates the returned image bytes, then stores the image under `public/images/book-covers/banking-fundamentals/`.
 5. Creates a title-specific, clearly labelled original SVG catalogue artwork only when a real publisher/library cover cannot be retrieved.
 
-The Astro bookshelf consumes the generated `src/data/book-cover-manifest.json`. This keeps deployed cover images local to the static site and avoids depending on third-party image hosts at reader page-load time. The resolver is run before the quality-gate build and the dedicated Lighthouse build.
+The Astro bookshelf consumes the generated `src/data/book-cover-manifest.json`. The resolver is also wired to npm's `prebuild` lifecycle, so a normal `npm run build` automatically creates missing local cover assets. CI resolves the assets before the catalogue checker, and the prebuild hook detects the complete manifest to avoid repeating the same network lookups. Run `npm run resolve:book-covers -- --force` when the cover source needs a deliberate refresh. This keeps deployed cover images local to the static site and avoids depending on third-party image hosts at reader page-load time. The resolver is run before the quality-gate build and the dedicated Lighthouse build.
 
 Each build emits `reports/book-cover-audit.json`, with one record per book, the selected source, local asset path, and a distinction between `publisher-cover` and `generated-placeholder`. The CI artifact is the authoritative measurement of actual cover retrieval for that build. A generated placeholder is never counted as a publisher cover and its artwork explicitly says that it is not the publisher's cover.
 
