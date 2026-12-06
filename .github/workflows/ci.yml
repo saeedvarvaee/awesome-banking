@@ -1,10 +1,7 @@
-name: Build and validate Astro site
+name: Repository quality gate
 
 on:
   pull_request:
-    branches:
-      - main
-  push:
     branches:
       - main
   workflow_dispatch:
@@ -17,69 +14,5 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: Type check and production build
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v7
-
-      - name: Install social preview renderer
-        run: python -m pip install --disable-pip-version-check -r requirements-build.txt
-
-      - name: Render social preview
-        run: python scripts/render-social-preview.py
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - name: Install exact dependencies
-        run: npm ci --no-audit --no-fund
-
-      - name: Validate research and software catalogues
-        run: npm run check:catalogues
-
-      - name: Validate editorial governance and public update logs
-        run: npm run check:governance
-
-      - name: Validate comparison tools and standards guides
-        run: npm run check:comparison
-
-      - name: Run Astro type checks
-        run: npm run check
-
-      - name: Build static site
-        run: npm run build
-
-      - name: Validate README language navigation parity
-        run: npm run check:readmes
-
-      - name: Validate domain documents and Markdown links
-        run: npm run check:domains
-
-      - name: Validate resource registry and taxonomy references
-        run: npm run test:data
-
-      - name: Validate complete seven-language localization coverage
-        run: npm run check:topic-locales
-
-      - name: Validate official institution register directory
-        run: npm run test:institutions
-
-      - name: Validate open-source project catalog and README category synchronization
-        run: npm run check:projects
-
-      - name: Verify upstream GitHub repositories
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run verify:projects
-
-      - name: Validate maintenance scripts
-        run: node --check scripts/check-topic-locales.mjs && node --check scripts/generate-topic-locales.mjs && node --check scripts/check-data.mjs && node --check scripts/check-institution-directories.mjs && node --check scripts/check-readme-parity.mjs && node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs && node --check scripts/check-domain-docs.mjs && node --check scripts/check-catalogues.mjs && node --check scripts/check-comparison-guides.mjs && node --check scripts/check-governance.mjs
-
-      - name: Validate routes, metadata, and internal links
-        run: npm run test:site
+  quality-gate:
+    uses: ./.github/workflows/quality-gate.yml
