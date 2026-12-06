@@ -4,7 +4,7 @@
 
 ## 1. Canonical data ownership
 
-The repository identifies \`src/data/knowledge.ts\` as the institutional and learning-resource registry. Other catalogues have separate canonical files, including research publications, open-source projects, software comparisons and the bookshelf. Domain Markdown files are maintained under \`docs/domains/\`. The README and website should be treated as views and indexes of those canonical sources, not independent evidence stores.
+The repository identifies `src/data/knowledge.ts` as the institutional and learning-resource registry. Other catalogues have separate canonical files, including research publications, open-source projects, software comparisons and the bookshelf. Domain Markdown files are maintained under `docs/domains/`. The README and website should be treated as views and indexes of those canonical sources, not independent evidence stores.
 
 ## 2. Claims that must remain synchronized
 
@@ -27,7 +27,7 @@ The following claims are supportable from the inspected main-branch data:
 - All 482 records have provenance review history, but that history records metadata actions and is not equivalent to a full content review.
 - The separate bookshelf has 418 illustrated rows.
 - The open-source discovery catalogue has 140 entries and 132 unique GitHub repositories.
-- The structured research-publication JSON contains 20 records, 13 with DOI and none with a per-record \`lastVerified\` date.
+- The structured research-publication JSON contains 20 records, 13 with DOI and none with a per-record `lastVerified` date.
 
 ## 4. Parity validation
 
