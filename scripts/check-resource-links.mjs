@@ -37,11 +37,11 @@ function field(object, name) {
 }
 const entries = [];
 let knowledgeIndex = 0;
-for (const match of knowledge.matchAll(/\\burl:\\s*(['"])(https?:\\/\\/[^'"]+)\\1/g)) {
+for (const match of knowledge.matchAll(/\burl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
   entries.push({ id: 'knowledge-resource-' + (++knowledgeIndex), title: 'Knowledge resource ' + knowledgeIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'resource' });
 }
 let evidenceIndex = 0;
-for (const match of knowledge.matchAll(/\\bevidenceUrl:\\s*(['"])(https?:\\/\\/[^'"]+)\\1/g)) {
+for (const match of knowledge.matchAll(/\bevidenceUrl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
   entries.push({ id: 'provenance-evidence-' + (++evidenceIndex), title: 'Provenance evidence ' + evidenceIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'provenance-evidence' });
 }
 for (const item of publications) {
