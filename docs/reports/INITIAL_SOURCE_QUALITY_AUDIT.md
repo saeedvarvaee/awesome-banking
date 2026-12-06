@@ -33,7 +33,11 @@ Counts are source-file counts, not counts of individually validated or scientifi
 
 ## 3. Main deficiencies
 
-1. 3 of 482 knowledge resources do not have a provenance object/evidence URL.
+1. 3 of 482 knowledge resources do not have a provenance object/evidence URL. They are:
+   - `iran-interest-free-law` — `law-ir.ir` legal database; the official Persian gazette or government-hosted source was not established.
+   - `iran-central-bank-law-2023` — `irancodify.com` legal-content aggregator; a first-party Majlis or official-gazette record was not established.
+   - `iran-late-payment-circular` — `hoghogh.ai` legal-content aggregator; the original Central Bank circular was not established.
+   These records remain without provenance rather than assigning a third-party mirror as first-party evidence.
 2. Only 145 of 482 knowledge resources carry a `lastVerified` date. The existence of review history is not equivalent to a current destination or content verification.
 3. None of the 20 structured research records carries a per-record `lastVerified` date. The catalogue does not currently establish peer-review status for every item.
 4. The research-publication catalogue is a small selection and should not be presented as comprehensive coverage of banking scholarship.
