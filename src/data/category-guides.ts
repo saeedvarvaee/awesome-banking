@@ -2374,12 +2374,64 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     analystQuestions: ['Who does the organisation represent?', 'Does it issue standards, guidance, research or advocacy?', 'Which outputs are useful to practitioners and which to policymakers?'],
   },
   careers: {
-    operatingFocus: 'Map roles to capabilities: accounting, credit, treasury, risk, compliance, data, product, technology and leadership. Build evidence of work through projects and measurable outcomes.',
-    metrics: ['Role-specific competency coverage', 'Relevant project and portfolio evidence', 'Professional qualification requirements', 'Market and jurisdiction-specific experience'],
-    controlPoints: ['Verify qualification prerequisites and exemptions', 'Distinguish mandatory licenses from optional credentials', 'Avoid presenting course completion as professional experience'],
-    formula: "Competency coverage = role requirements supported by demonstrated evidence ÷ total defined role requirements.",
-    illustrativeExample: "Illustrative only: evidence for 7 of 10 required competencies gives 70% coverage. Evidence should be a work sample, project, assessment or verifiable experience, not only course attendance.",
-    analystQuestions: ['Which job task can be demonstrated today?', 'What is the next capability bottleneck?', 'Which qualifications are recognised by target employers?'],
+    operatingFocus: 'Treat employability as a role-specific evidence problem. Translate job descriptions into observable competencies, build proof through realistic work samples, and distinguish academic learning, credentials, project experience and regulated professional authorisation.',
+    formula: 'Competency coverage = role requirements supported by credible evidence / total defined role requirements.',
+    illustrativeExample: 'Illustrative only: evidence for 8 of 12 defined competencies gives 66.7% coverage. This is a gap-analysis measure, not a probability of receiving an offer.',
+    metrics: [
+      'Role-specific competency coverage and evidence quality',
+      'Share of target vacancies for which mandatory eligibility criteria are met',
+      'Number of portfolio work samples aligned with target-role tasks',
+      'Technical assessment and interview performance by competency',
+      'Application-to-screen, screen-to-interview and interview-to-offer conversion',
+      'Time from application to decision and recruiting-cycle seasonality',
+      'Credential cost, study time, prerequisites and employer recognition',
+      'Geographic eligibility, work authorisation and language requirements'
+    ],
+    controlPoints: [
+      'Verify every vacancy and programme on the employer career portal before applying.',
+      'Do not describe virtual simulations or coursework as employment or internships.',
+      'Separate mandatory licences and authorisations from optional professional certificates.',
+      'Do not infer job availability, sponsorship or remote eligibility from an employer directory.',
+      'Use dated and geographically comparable salary data; avoid unsupported global salary averages.',
+      'Document the source, assumptions and limitations of every portfolio project.',
+      'Do not fabricate quantified achievements, client work or professional experience.',
+      'Review personal data, confidentiality and employer restrictions before publishing portfolio material.'
+    ],
+    analystQuestions: [
+      'Which specific job family and seniority level is the candidate targeting?',
+      'Which requirements recur across a representative sample of current vacancies?',
+      'Which gaps are hard eligibility barriers and which are trainable competencies?',
+      'What work sample most credibly demonstrates each high-priority capability?',
+      'Which credential is recognised by the target employer and jurisdiction?',
+      'Is the opportunity open to the candidate’s country of residence and work status?',
+      'At which recruiting stage are applications failing, and what evidence explains why?',
+      'What is the next highest-value improvement: experience, technical skill, language, network or qualification?'
+    ],
+    learningSequence: [
+      { stage: '1. Select a role family', objective: 'Choose a primary track and one adjacent track, then define realistic entry-level job titles and target jurisdictions.' },
+      { stage: '2. Analyse vacancies', objective: 'Review 20–30 current employer postings and classify mandatory requirements, preferred skills, tools, experience and eligibility.' },
+      { stage: '3. Build foundations', objective: 'Study banking products, accounting, financial analysis, quantitative methods and the regulatory context relevant to the selected role.' },
+      { stage: '4. Develop tool fluency', objective: 'Practise the role’s core software stack such as Excel, SQL, Python, Power BI, Bloomberg or specialist risk platforms.' },
+      { stage: '5. Produce evidence', objective: 'Complete two or three realistic work samples with transparent data sources, assumptions, calculations, documentation and limitations.' },
+      { stage: '6. Validate market readiness', objective: 'Use technical assessments, practitioner feedback, mock interviews and application outcomes to identify remaining gaps.' }
+    ],
+    learningResources: [
+      { title: 'CFA Institute', publisher: 'CFA Institute', format: 'Professional learning and career resources', url: 'https://www.cfainstitute.org/', description: 'Investment analysis, ethics, portfolio management and career development.', access: 'Mixed; programme and membership fees may apply' },
+      { title: 'GARP', publisher: 'Global Association of Risk Professionals', format: 'Professional qualifications and research', url: 'https://www.garp.org/', description: 'Risk-management education, FRM, SCR and industry research.', access: 'Mixed; exams and programmes are paid' },
+      { title: 'ACCA Careers', publisher: 'ACCA', format: 'Career and qualification portal', url: 'https://www.accaglobal.com/', description: 'Accounting and finance career paths, qualifications and employability guidance.', access: 'Mixed' },
+      { title: 'Forage', publisher: 'Forage', format: 'Virtual job simulations', url: 'https://www.theforage.com/', description: 'Structured simulations for practising selected employer-style tasks; not employment experience.', access: 'Open access for many simulations' },
+      { title: 'O*NET OnLine', publisher: 'US Department of Labor', format: 'Occupational database', url: 'https://www.onetonline.org/', description: 'Tasks, skills, knowledge and work activities for US occupations.', access: 'Free' },
+      { title: 'ESCO', publisher: 'European Commission', format: 'Skills and occupations taxonomy', url: 'https://esco.ec.europa.eu/', description: 'Multilingual European occupation and skills classification.', access: 'Free' },
+      { title: 'eFinancialCareers', publisher: 'eFinancialCareers', format: 'Specialist job board', url: 'https://www.efinancialcareers.com/', description: 'Banking, markets, asset management, compliance, risk and fintech vacancies.', access: 'Free job search; employer services vary' },
+      { title: 'EURES', publisher: 'European Labour Authority', format: 'European job mobility portal', url: 'https://eures.europa.eu/', description: 'Vacancies and labour-market information across participating European countries.', access: 'Free' }
+    ],
+    practicalExercises: [
+      { title: 'Build a vacancy competency matrix', task: 'Collect 20–30 job descriptions for one target role. Extract recurring requirements, mark mandatory eligibility, and score each competency against documented evidence.', source: 'Employer career portals and eFinancialCareers', url: 'https://www.efinancialcareers.com/' },
+      { title: 'Produce a role-aligned work sample', task: 'For credit, build a borrower model and credit memo; for investment banking, build a DCF and comparable-company analysis; for data, build a reproducible SQL/Power BI analysis.', source: 'Public company filings and official datasets', url: 'https://www.sec.gov/edgar/search/' },
+      { title: 'Audit an internship search', task: 'Track programme name, location, graduation-year criteria, work authorisation, opening date, deadline and official application URL for 15 employers.', source: 'Official employer early-career portals', url: 'https://jobs.citi.com/early-career-programs' },
+      { title: 'Run a mock technical assessment', task: 'Complete a timed task relevant to the target role, document errors, obtain practitioner feedback and repeat after a focused learning cycle.', source: 'Wall Street Oasis and role-specific assessment resources', url: 'https://www.wallstreetoasis.com/' },
+      { title: 'Create a professional evidence portfolio', task: 'Publish a concise project summary, methodology, source links, assumptions, limitations and a decision-oriented conclusion. Exclude confidential or personal data.', source: 'GitHub and Kaggle', url: 'https://github.com/' }
+    ]
   },
   'regional-banking': {
     operatingFocus: 'Compare jurisdictions using consistent dimensions: market structure, central-bank mandate, deposit protection, prudential rules, payment infrastructure, financial inclusion and currency regime.',
