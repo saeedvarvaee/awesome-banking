@@ -76,6 +76,7 @@ const issues = Array.isArray(issuesResult) ? issuesResult : [];
 const pulls = Array.isArray(pullsResult) ? pullsResult : [];
 const runs = runsResult?.workflow_runs ?? [];
 const apiRateLimited = [repoInfoResult, commitsResult, releasesResult, issuesResult, pullsResult, runsResult, trafficViews, trafficClones].some((item) => item?.unavailable === 'rate-limited' || /API rate limit exceeded/i.test(String(item?.reason ?? item?.unavailable ?? '')));
+const rateLimitSource = [repoInfoResult, commitsResult, releasesResult, issuesResult, pullsResult, runsResult, trafficViews, trafficClones].find((item) => item?.unavailable === 'rate-limited' || /API rate limit exceeded/i.test(String(item?.reason ?? item?.unavailable ?? '')));
 
 const latestCommit = commits[0] ? {
   sha: commits[0].sha,
@@ -112,7 +113,7 @@ const report = {
   checkedAt,
   repository,
   apiStatus: apiRateLimited ? 'inconclusive-rate-limited' : 'available',
-  apiUnavailableReason: apiRateLimited ? repoInfoResult.reason : null,
+  apiUnavailableReason: apiRateLimited ? (rateLimitSource?.reason ?? rateLimitSource?.unavailable ?? 'GitHub API rate limit') : null,
   defaultBranch: repoInfo.default_branch,
   archived: repoInfo.archived,
   pushedAt: repoInfo.pushed_at,
