@@ -58,7 +58,7 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Bank of England | [Research](https://www.bankofengland.co.uk/research) | [Statistics](https://www.bankofengland.co.uk/statistics) |
 | Bank of Canada | [Research](https://www.bankofcanada.ca/research/) | [Statistics](https://www.bankofcanada.ca/rates/) |
 | Deutsche Bundesbank | [Research](https://www.bundesbank.de/en/publications/research) | [Statistics](https://www.bundesbank.de/en/statistics) |
-| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-statistics/publications/publications) | [Statistics](https://www.banque-france.fr/en/statistics) |
+| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-research) | [Statistics](https://www.banque-france.fr/en/statistics) |
 | Banca d'Italia | [Research and publications](https://www.bancaditalia.it/pubblicazioni/index.html) | [Statistics](https://www.bancaditalia.it/statistiche/index.html) |
 | Banco de España | [Research](https://www.bde.es/wbe/en/publicaciones/) | [Statistics](https://www.bde.es/wbe/en/estadisticas/) |
 | Swiss National Bank | [Research](https://www.snb.ch/en/publications) | [Data portal](https://data.snb.ch/en) |
