@@ -41,6 +41,27 @@ IMAGE_SIGNATURES = (
     (b"GIF89a", ".gif"),
     (b"RIFF", ".webp"),
 )
+CURATED_OVERRIDES = {
+    # Publisher-hosted covers verified against the exact title/author record.
+    "9789351425656": ("https://himpub.com/wp-content/uploads/2023/02/BI1081.jpeg", "Himalaya Publishing House"),
+    "9789351426318": ("https://himpub.com/wp-content/uploads/2023/02/BI1304.jpeg", "Himalaya Publishing House"),
+    "9789352623099": ("https://himpub.com/wp-content/uploads/2023/02/BI3886.jpeg", "Himalaya Publishing House"),
+    "9789352621989": ("https://himpub.com/wp-content/uploads/2023/02/BI3884.jpeg", "Himalaya Publishing House"),
+    "9789352023431": ("https://himpub.com/wp-content/uploads/2023/02/BI2810.jpeg", "Himalaya Publishing House"),
+    "9789353678678": ("https://himpub.com/wp-content/uploads/2023/02/BI7792.jpeg", "Himalaya Publishing House"),
+    "9789350240939": ("https://himpub.com/wp-content/uploads/2023/02/BI969.jpeg", "Himalaya Publishing House"),
+    "9789352802531": ("https://books.google.com/books/content?id=Jr6GAwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
+    "9789811276323": ("https://books.google.com/books/content?id=MCW5zwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
+    "9789352605415": ("https://books.google.com/books/content?id=d1pHDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
+    "9781909170117": ("https://books.google.com/books/content?id=awc4nQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
+    "9781912184019": ("https://covers4.booksamillion.com/covers/bam/1/91/218/401/191218401X_b.jpg", "Books-A-Million"),
+    "9781118660195": ("https://www.worten.pt/i/e19522ce06a526e33b8ed7f5b04a702353181bd4", "Worten book listing"),
+    "9783319548937": ("https://media.springernature.com/full/springer-static/cover-hires/book/978-3-319-54894-4", "Springer Nature"),
+    "9783030428686": ("https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-42866-2", "Springer Nature"),
+    "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association"),
+    "9780071268813": ("https://rezised-images.knhbt.cz/1920x1920/33271272.webp", "Knihobot book listing"),
+}
+
 PALETTES = [
     ("#10233f", "#d9b36c", "#f4efe5"),
     ("#182a36", "#b98b58", "#f2eadc"),
@@ -249,8 +270,15 @@ def main() -> int:
         isbn = clean_isbn(record["image_url"])
         resolved: tuple[str, str] | None = None
 
-        # Prefer an already curated image only when it is a real image response.
-        if not args.offline and not isbn:
+        # Prefer a manually verified publisher/retailer cover for known ISBNs.
+        if not args.offline and isbn in CURATED_OVERRIDES:
+            override_url, override_source = CURATED_OVERRIDES[isbn]
+            override_data = request_bytes(override_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
+            if override_data and image_extension(*override_data):
+                resolved = (override_url, override_source)
+
+        # For entries without an ISBN in the source URL, test their curated image first.
+        if not args.offline and not isbn and not resolved:
             current = request_bytes(record["image_url"], "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
             if current and image_extension(*current):
                 resolved = (record["image_url"], "Existing curated cover URL")
