@@ -8,12 +8,12 @@ const localeSource = await readFile(localePath, 'utf8');
 const failures = [];
 const expectedLocales = ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
 const expectedScripts = {
-  fa: /[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]/u,
-  ar: /[\\u0600-\\u06FF\\u0750-\\u077F\\u08A0-\\u08FF]/u,
-  'zh-cn': /\\p{Script=Han}/u,
-  es: /\\p{Script=Latin}/u,
-  hi: /\\p{Script=Devanagari}/u,
-  fr: /\\p{Script=Latin}/u,
+  fa: /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u,
+  ar: /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u,
+  'zh-cn': /\p{Script=Han}/u,
+  es: /\p{Script=Latin}/u,
+  hi: /\p{Script=Devanagari}/u,
+  fr: /\p{Script=Latin}/u,
 };
 function scriptCount(value, pattern) {
   const flags = pattern.flags.includes('g') ? pattern.flags : pattern.flags + 'g';
