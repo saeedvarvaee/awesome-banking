@@ -45,7 +45,6 @@ const staleAfterDays=365;
 const sourceText=knowledge;
 const dateMatches=[...sourceText.matchAll(/lastVerified:\s*'([^']+)'/g)].map(m=>m[1]);
 const staleDates=dateMatches.filter(value=>!/^\d{4}-\d{2}-\d{2}$/.test(value)||((today-Date.parse(value+'T00:00:00Z'))/86400000)>staleAfterDays);
-const missingVerification=(sourceText.match(/export const resources[\s\S]*?(?=\n\];)/)?.[0]??'').split('\n').filter(line=>line.includes('id:')&&!line.includes('lastVerified')).length;
 const registerDates=[...institutions.matchAll(/lastChecked:\s*'([^']+)'/g)].map(m=>m[1]);
 const staleRegisters=registerDates.filter(value=>!/^\d{4}-\d{2}-\d{2}$/.test(value)||((today-Date.parse(value+'T00:00:00Z'))/86400000)>staleAfterDays);
 const projectLicenses=software.filter(item=>!item.license||!item.repo||!item.url);
