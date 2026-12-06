@@ -465,3 +465,30 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .skip-link{min-height:44px;display:inline-flex;align-items:center}
 .brand{min-height:44px}
 .primary-nav a{display:inline-flex;min-height:44px;align-items:center}
+
+
+/* WCAG 2.2 AA contrast corrections from the seven-locale accessibility review. */
+.books-page .books-featured .section-head > .eyebrow,
+.category-page > .eyebrow,
+.compare-tools-v2 .section-aside > span:nth-child(1),
+.home-section .section-aside > span:nth-child(1),
+.compare-tools-v2 .section-main > .section-overline,
+.research-feature > span,
+.publication-top,
+.publication-card dt,
+.software-heading,
+.software-card dt,
+.record-meta,
+.roadmap-index { color:#795c25 !important; }
+.compare-tools-v2 .section-aside > span:nth-child(3),
+.home-section .section-aside > span:nth-child(3),
+.repo-name,
+.publication-card .access-note,
+.roadmap-group-heading > div > p { color:#526174 !important; }
+.comparison-section-alt .section-kicker,
+.comparison-help,
+.comparison-footnote { color:#475569 !important; }
+.catalog-source > a,
+.catalog-source .google-translate-link { display:inline-flex; align-items:center; min-height:28px; padding-block:.25rem; }
+.careers-table-wrap { max-width:100%; overflow-x:auto; }
+.careers-table-wrap:focus-visible { outline:3px solid var(--color-link); outline-offset:3px; }
