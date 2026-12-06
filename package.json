@@ -27,7 +27,8 @@
     "check:topic-locales": "node scripts/check-topic-locales.mjs",
     "generate:topic-locales": "node scripts/generate-topic-locales.mjs",
     "check:bookshelf": "node scripts/check-bookshelf.mjs",
-    "check:category-locales": "node scripts/check-category-locales.mjs"
+    "check:category-locales": "node scripts/check-category-locales.mjs",
+    "check:careers": "node scripts/check-careers-guide.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
