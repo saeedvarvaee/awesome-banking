@@ -130,6 +130,14 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
+      - name: Upload catalogue quality audit
+        uses: actions/upload-artifact@v7
+        with:
+          name: awesome-banking-catalogue-quality-${{ github.run_id }}
+          path: reports/catalogue-quality-audit.json
+          if-no-files-found: error
+          retention-days: 90
+
       - name: Upload social preview for repository settings
         if: inputs.upload_pages_artifact
         uses: actions/upload-artifact@v7
