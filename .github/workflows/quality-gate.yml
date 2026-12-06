@@ -27,6 +27,9 @@ jobs:
       - name: Render social preview
         run: python scripts/render-social-preview.py
 
+      - name: Validate Python book-cover resolver syntax
+        run: python -m py_compile scripts/resolve-book-covers.py
+
       - name: Resolve and locally cache banking fundamentals book covers with Python
         run: python scripts/resolve-book-covers.py
 
