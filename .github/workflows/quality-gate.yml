@@ -56,6 +56,10 @@ jobs:
 
       - name: Audit identifiers, metadata freshness, provenance and catalogue duplication
         run: npm run check:catalogue-quality
+      - name: Validate banking career directory and localized resources
+        run: npm run check:careers
+      - name: Validate complete seven-language topic and resource localization
+        run: npm run check:topic-locales
 
       - name: Validate editorial governance and public update logs
         run: npm run check:governance
@@ -103,6 +107,9 @@ jobs:
           node --check scripts/check-responsive-design.mjs &&
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
+          node --check scripts/check-careers-guide.mjs &&
+          node --check scripts/check-topic-locales.mjs &&
+          node --check scripts/generate-topic-locales.mjs &&
           node --check scripts/check-topic-locales.mjs &&
           node --check scripts/check-category-locales.mjs &&
           node --check scripts/generate-topic-locales.mjs &&
