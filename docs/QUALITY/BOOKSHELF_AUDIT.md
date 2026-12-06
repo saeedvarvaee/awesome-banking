@@ -29,7 +29,7 @@ The route is statically generated for all seven configured locales: English, Per
 
 ## Section 04 completion
 
-The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 376-row catalogue total.
+The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 376-row catalogue.
 
 ## Route capabilities
 
@@ -56,7 +56,7 @@ The route now uses a single path-normalization helper for every local cover fall
 
 ## Automated verification
 
-The repository quality gate now runs `npm run check:bookshelf`. It verifies:
+The repository quality gate runs `npm run check:bookshelf`. It verifies:
 
 - Both canonical and mirrored catalogue row counts.
 - Exact row parity and ordering between the two files.
@@ -66,8 +66,29 @@ The repository quality gate now runs `npm run check:bookshelf`. It verifies:
 - Agreement between ISBN values in a row's bibliographic note and ISBN-keyed cover URL.
 - Presence of every local fallback SVG referenced by the page.
 - Consistent use of the normalized local asset helper.
+- Agreement between measured catalogue metrics and `docs/BOOK_COVER_AUDIT.md`.
 
-The existing Astro type check, production build and `npm run test:site` continue to validate generated routes, internal assets, links and sitemap targets. The generated-site validator now includes fallback-image attributes.
+The same quality gate runs the Astro type check, production build and `npm run test:site` to validate generated routes, internal assets, links and sitemap targets. The generated-site validator also checks fallback-image attributes.
+
+## Latest verified execution
+
+The following evidence was checked against GitHub Actions for the current `main` head on 2026-12-06:
+
+- **Commit:** [`020753c0f162bd18a38ddd032189149386262032`](https://github.com/saeedvarvaee/awesome-banking/commit/020753c0f162bd18a38ddd032189149386262032)
+- **Workflow:** Verify and deploy GitHub Pages
+- **Run:** [`47647055084`](https://github.com/saeedvarvaee/awesome-banking/actions/runs/47647055084), run number 157
+- **Quality-gate job:** passed
+- **Bookshelf validation step:** passed
+- **Astro type-check step:** passed
+- **Static production build:** passed
+- **Generated-route, sitemap, internal-asset and link validation:** passed
+- **Pages publication job:** passed
+
+This is evidence from an actual completed GitHub Actions run, not a claim based only on the workflow definition. The run also generated and uploaded machine-readable release evidence.
+
+A separate repository-health workflow on the same commit failed while verifying maintenance signals for upstream open-source repositories. Its failed step was **Verify upstream GitHub repositories** in run [`47647055049`](https://github.com/saeedvarvaee/awesome-banking/actions/runs/47647055049). That result is outside the bookshelf, Astro build and Pages quality-gate jobs and must not be reported as a bookshelf or site-build failure. It remains a separate repository-health follow-up.
+
+No separate browser-based interaction suite, screenshot comparison or Lighthouse run is claimed here. A successful static build and generated-route validation do not establish those forms of visual or browser testing.
 
 ## Verification boundaries
 
