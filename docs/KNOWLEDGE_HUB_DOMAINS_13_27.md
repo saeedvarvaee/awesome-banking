@@ -91,9 +91,9 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
-- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
+- [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://assets.kpmg.com/content/dam/kpmgsites/be/pdf/industries/BA-Pulse-of-Fintech-H1-2026-Report.pdf.coredownload.inline.pdf)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
 - [Finextra](https://www.finextra.com/) · [FinTech Futures](https://www.fintechfutures.com/) · [The Paypers](https://thepaypers.com/) · [American Banker](https://www.americanbanker.com/)
 - [SEC EDGAR](https://www.sec.gov/edgar/search/) · [Companies House](https://find-and-update.company-information.service.gov.uk/) · [BIS Statistics](https://www.bis.org/statistics/) · [World Bank Data](https://data.worldbank.org/)
@@ -1037,7 +1037,7 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
-- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/bcbs/publ/d239.htm)
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publicationsd239.htm)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
@@ -1157,14 +1157,14 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](BLOCKCHAIN_DI
 
 ### International Research
 
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/)
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview)
 - [BIS Annual Economic Reports](https://www.bis.org/publ/arpdf/ar2023e.htm)
-- [BIS Papers](https://www.bis.org/list/research/index.htm)
+- [BIS Papers](https://www.bis.org/publications/research)
 - [IMF FinTech Research](https://www.imf.org/en/Topics/fintech)
 - [European Central Bank - Digital Euro](https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html)
 - [Federal Reserve - CBDC](https://www.federalreserve.gov/central-bank-digital-currency.htm)
 - [World Economic Forum](https://www.weforum.org/)
-- [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm)
+- [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm)
 
 ### Blockchain Infrastructure
 
@@ -1629,7 +1629,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [ISO 22301 — Business Continuity](https://www.iso.org/standard/75106.html)
 - [PCI Security Standards Council](https://www.pcisecuritystandards.org/)
 - [SWIFT Customer Security Programme](https://www.swift.com/myswift/customer-security-programme)
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm)
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm)
 - [FS-ISAC](https://www.fsisac.com/)
 - [Banca d’Italia — Cybersecurity framework](https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html)
 
@@ -2470,7 +2470,7 @@ These entries are cross-references to the maintained [open-source project catalo
 - [G20/OECD High-Level Principles on Financial Consumer Protection](https://www.oecd.org/finance/financial-consumer-protection.htm) — policy principles for fair treatment, disclosure, conduct and redress.
 - [FATF Guidance on AML/CFT Measures and Financial Inclusion](https://www.fatf-gafi.org/) — risk-based controls and proportionate customer due diligence; consult the current official edition.
 - [World Bank — Payment Aspects of Financial Inclusion (PAFI)](https://www.worldbank.org/en/topic/financialinclusion) — payment-system design and inclusion policy.
-- [CPMI](https://www.bis.org/cpmi/) — payment and market-infrastructure standards and policy analysis.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payment and market-infrastructure standards and policy analysis.
 - [Basel Committee](https://www.bis.org/bcbs/) — prudential standards relevant to banks serving underserved segments.
 - [IFC Performance Standards](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards) — environmental and social risk management for relevant IFC-financed activities.
 - [UN Principles for Responsible Digital Payments](https://www.betterthancash.org/) — responsible digitisation and consumer outcomes.
@@ -2560,7 +2560,7 @@ A global research directory for banking, monetary economics, financial instituti
 - [Bank of England Research](https://www.bankofengland.co.uk/research).
 - [Bank of Canada Research](https://www.bankofcanada.ca/research/).
 - [Deutsche Bundesbank Research](https://www.bundesbank.de/en/publications/research).
-- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics).
+- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications).
 - [Banca d'Italia](https://www.bancaditalia.it/pubblicazioni/index.html).
 - [Bank of Japan Research](https://www.boj.or.jp/en/research/).
 - [Reserve Bank of India](https://www.rbi.org.in/) and [Database on Indian Economy](https://data.rbi.org.in/).
@@ -2618,7 +2618,7 @@ A global research directory for banking, monetary economics, financial instituti
 - [Central Bank of Iran](https://www.cbi.ir/) — official monetary and banking statistics, releases and regulations.
 - [Monetary and Banking Research Institute](https://www.mbri.ac.ir/) — specialist research institute associated with the CBI.
 - [Journal of Monetary and Banking Research](https://ideas.repec.org/s/mbr/jmbres.html).
-- [Journal of Money and Economy](https://ideas.repec.org/s/mbr/jmecon.html).
+- [Journal of Money and Economy](https://ideas.repec.org/s/eee/moneco.html).
 - [Iranian Parliament Research Center](https://rc.majlis.ir/).
 - [Statistical Center of Iran](https://www.amar.org.ir/).
 - [SID](https://sid.ir/) · [Magiran](https://www.magiran.com/) · [Noormags](https://www.noormags.ir/).
@@ -2630,7 +2630,7 @@ A global research directory for banking, monetary economics, financial instituti
 
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/).
 - [IMF eLibrary](https://www.elibrary.imf.org/).
-- [BIS Publications](https://www.bis.org/list/publ.htm).
+- [BIS Publications](https://www.bis.org/publications).
 - [DOAB](https://www.doabooks.org/) · [OAPEN](https://www.oapen.org/).
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) · [OpenStax](https://openstax.org/).
 - [FRASER](https://fraser.stlouisfed.org/) — Federal Reserve historical archive.
@@ -2659,7 +2659,7 @@ Profiles and portraits should be verified through the linked university or insti
 - [Michael Woodford](https://www.columbia.edu/~mw2230/) — monetary theory and central banking.
 - [Lars E. O. Svensson](https://larseosvensson.se/) — inflation targeting and monetary policy.
 - [Markus K. Brunnermeier](https://markus.scholar.princeton.edu/) — financial crises and systemic risk.
-- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-gorton) — banking panics and shadow banking.
+- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-b-gorton) — banking panics and shadow banking.
 - [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-rajan) — banking and financial development.
 - [Douglas W. Arner](https://www.law.hku.hk/faculty/douglas-w-arner/) — FinTech and financial regulation.
 - [Ross P. Buckley](https://www.unsw.edu.au/staff/ross-buckley) — digital finance and regulation.
@@ -2744,7 +2744,7 @@ A technology map of the systems, infrastructure, platforms, standards, vendors a
 **Global enterprise and universal-bank platforms**
 - [Temenos Core](https://www.temenos.com/products/core-banking/) — core banking and universal banking capabilities.
 - [Oracle Financial Services / FLEXCUBE](https://www.oracle.com/financial-services/) — core banking, digital banking and financial-services applications.
-- [Infosys Finacle](https://www.edgeverve.com/finacle/) — core, digital engagement, payments and ecosystem services.
+- [Infosys Finacle](https://www.finacle.com/) — core, digital engagement, payments and ecosystem services.
 - [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs) — banking, payments, securities and financial-market platforms.
 - [FIS](https://www.fisglobal.com/) — banking, payments, processing and financial technology.
 - [Fiserv](https://www.fiserv.com/) — account processing, payments, cards and merchant services.
@@ -2790,7 +2790,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [CR2](https://www.cr2.com/) — digital banking and card services.
 - [Temenos Digital](https://www.temenos.com/) — digital engagement capabilities.
 - [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) — digital banking channels.
-- [Finacle Digital Engagement](https://www.edgeverve.com/finacle/) — omnichannel digital banking.
+- [Finacle Digital Engagement](https://www.finacle.com/) — omnichannel digital banking.
 - [Comarch Finance](https://www.comarch.com/finance/) — digital financial services.
 - [nCino](https://www.ncino.com/) — cloud banking, commercial lending and relationship workflows.
 - [Salesforce Financial Services Cloud](https://www.salesforce.com/financial-services/) and [Microsoft Dynamics 365](https://www.microsoft.com/en-us/dynamics-365) — CRM and relationship management platforms.
@@ -2813,7 +2813,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
 
 **Standards and schemes**
-- [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/cpmi/).
+- [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/committees/cpmi/overview).
 
 ### Lending, mortgage, credit and collections technology
 
@@ -3406,7 +3406,7 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 
 ### Payment, Banking and Financial Data API Portals
 - [Stripe](https://docs.stripe.com/api) · [Adyen](https://developer.adyen.com/) · [PayPal](https://developer.paypal.com/) · [Checkout.com](https://www.checkout.com/docs)
-- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://developer.gocardless.com/bank-account-data/)
+- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://docs.gocardless.com/docs/bank-account-data)
 - [Visa Developer](https://developer.visa.com/) · [Mastercard Developers](https://developer.mastercard.com/) · [SWIFT Developer Portal](https://developer.swift.com/)
 - [Wise Platform](https://docs.wise.com/) · [Currencycloud](https://developer.currencycloud.com/) · [OpenFIGI](https://www.openfigi.com/api)
 - [GLEIF API](https://www.gleif.org/en/lei-data/gleif-api) · [SEC EDGAR APIs](https://www.sec.gov/edgar/sec-api-documentation) · [ECB Data Portal](https://data.ecb.europa.eu/) · [FRED API](https://fred.stlouisfed.org/docs/api/fred/)
@@ -3420,7 +3420,7 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
 - [Docker](https://docs.docker.com/) · [Kubernetes](https://kubernetes.io/docs/) · [Terraform](https://developer.hashicorp.com/terraform/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)
-- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/LerianStudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
+- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/lerianstudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Implementation note:** Public documentation, a standard or a sandbox does not grant production access or regulatory permission. Confirm jurisdiction, provider onboarding, customer consent, contracts, scheme rules, security requirements and data rights before any live integration.
 

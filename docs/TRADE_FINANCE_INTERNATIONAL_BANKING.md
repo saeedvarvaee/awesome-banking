@@ -612,7 +612,7 @@ Treat each case as a programme with a defined scope, participants and evidence d
 - **BRAC Bank and Lloyds / UK–Bangladesh documentary collection:** in November 2026, BRAC Bank acted as remitting bank and Lloyds as collecting bank in a digital documentary collection using an eBL and digital promissory note. Lloyds reported that the transaction process was reduced from a typical 40-day cycle to one day in this specific case. [Lloyds announcement](https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/digitally-executed-documentary-collection.html).
 - **Komgo / Konsole:** a multi-bank trade-finance platform for documentary credits, guarantees and standby LCs. Verify each bank's actual product coverage and active corridor rather than relying on platform-wide membership claims. [Komgo newsroom](https://www.komgo.io/newsroom).
 - **ADB Trade Finance Program:** guarantees and loans supporting trade transactions through partner banks, with country and product eligibility. [ADB programme](https://www.adb.org/what-we-do/trade-finance-program).
-- **EBRD Trade Facilitation Programme:** guarantees and risk sharing for trade transactions in eligible countries. [EBRD programme](https://www.ebrd.com/what-we-do/trade-facilitation-programme.html).
+- **EBRD Trade Facilitation Programme:** guarantees and risk sharing for trade transactions in eligible countries. [EBRD programme](https://www.ebrd.com/home/work-with-us/trade-facilitation-programme.html).
 - **IFC Global Trade Finance Program:** risk mitigation for trade-related payment obligations of approved issuing banks. [IFC programme](https://www.ifc.org/en/what-we-do/sector-expertise/financial-institutions/trade-finance).
 - **ITFC trade-finance operations:** trade finance and trade development in eligible member countries. [ITFC](https://www.itfc-idb.org/).
 - **BIS and central-bank innovation projects:** study tokenisation, interoperable settlement and cross-border payment infrastructure without assuming a prototype is a production trade-finance network.
@@ -624,7 +624,7 @@ For every case, record: launch and evidence date, sponsor, participating banks, 
 Repository listings are for education, research and prototyping. Inspect licence, maintenance, dependencies, security posture, data rights and production suitability before use.
 
 - [Hyperledger Fabric](https://github.com/hyperledger/fabric) — permissioned distributed-ledger framework; useful for modelling controlled multi-party workflows, not a trade-finance product by itself.
-- [Hyperledger Cactus](https://github.com/hyperledger-cactus/cactus) — interoperability framework for heterogeneous blockchain networks.
+- [Hyperledger Cactus](https://github.com/hyperledger-cacti/cacti) — interoperability framework for heterogeneous blockchain networks.
 - [Trade finance and logistics demo](https://github.com/HyperledgerHandsOn/trade-finance-logistics) — educational letter-of-credit and proof-of-shipment demonstration. Treat as a learning prototype and verify compatibility with current Hyperledger releases.
 - [ERPNext](https://github.com/frappe/erpnext) — open-source ERP foundation for procurement, sales, inventory, accounting and trade operations.
 - [Optima Payment ERPNext app](https://github.com/itsystematic/optima_payment) — community ERPNext extension listing LC and bank-guarantee workflows; review jurisdiction-specific functionality and code maturity.
