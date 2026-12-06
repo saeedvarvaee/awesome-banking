@@ -35,7 +35,13 @@ if (!sitemapResponse.ok) throw new Error('Published sitemap returned HTTP ' + si
 const sitemap = await sitemapResponse.text();
 const urls = [...sitemap.matchAll(/<loc>([\s\S]*?)<\/loc>/gi)]
   .map(match => match[1].trim().replaceAll('&amp;', '&'))
-  .filter(value => value.startsWith(baseUrl));
+  .map(value => {
+    const canonical = new URL(value);
+    return canonical.pathname.startsWith(basePath)
+      ? new URL(canonical.pathname + canonical.search, base).toString()
+      : null;
+  })
+  .filter(Boolean);
 if (urls.length < 300) throw new Error('Unexpectedly small published sitemap: ' + urls.length + ' URLs');
 const uniqueUrls = [...new Set(urls)];
 if (uniqueUrls.length !== urls.length) throw new Error('Published sitemap contains duplicate <loc> URLs');
