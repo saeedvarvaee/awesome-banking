@@ -1,0 +1,66 @@
+name: Audit external Markdown, book and data links
+
+on:
+  push:
+    branches:
+      - main
+      - qa/markdown-link-audit-2026-12-06
+    paths:
+      - 'docs/**/*.md'
+      - 'README*.md'
+      - 'src/content/**/*.md'
+      - 'scripts/check-markdown-links.mjs'
+      - 'scripts/create-link-health-issue.mjs'
+      - '.github/workflows/markdown-link-audit.yml'
+  schedule:
+    - cron: '41 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: markdown-link-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    name: Check external Markdown references
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Validate audit script syntax
+        run: node --check scripts/check-markdown-links.mjs && node --check scripts/create-link-health-issue.mjs
+
+      - name: Check documentation, README, book and data-source URLs
+        id: links
+        continue-on-error: true
+        run: node scripts/check-markdown-links.mjs
+
+      - name: Upload Markdown link audit report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: awesome-banking-markdown-link-audit
+          path: reports/markdown-link-health.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Open or update issue for confirmed broken links
+        if: always() && steps.links.outcome == 'failure'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/create-link-health-issue.mjs
+
+      - name: Fail when confirmed broken links exist
+        if: steps.links.outcome == 'failure'
+        run: exit 1

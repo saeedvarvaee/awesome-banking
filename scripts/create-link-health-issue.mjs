@@ -1,8 +1,17 @@
 import { readFile } from 'node:fs/promises';
 
-const report = JSON.parse(await readFile(new URL('../reports/resource-link-health.json', import.meta.url), 'utf8'));
-const broken = report.results.filter((item) => item.outcome === 'broken');
+async function readReport(name) {
+  try { return JSON.parse(await readFile(new URL('../reports/' + name, import.meta.url), 'utf8')); }
+  catch { return null; }
+}
+const reports = (await Promise.all([
+  readReport('resource-link-health.json'),
+  readReport('markdown-link-health.json'),
+])).filter(Boolean);
+const broken = reports.flatMap(report => report.results.filter(item => item.outcome === 'broken').map(item => ({ ...item, reportCheckedAt: report.checkedAt })));
 if (!broken.length) process.exit(0);
+const total = reports.reduce((sum, report) => sum + report.total, 0);
+const checkedAt = reports.map(report => report.checkedAt).sort().at(-1);
 
 const repository = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
@@ -15,14 +24,14 @@ const headers = {
   'X-GitHub-Api-Version': '2022-11-28',
   'Content-Type': 'application/json',
 };
-const title = '[Resource monitoring] Broken curated links detected';
-const lines = broken.map((item) => '- [' + item.title + '](' + item.url + ') — HTTP ' + item.status + ' (' + item.id + ')');
+const title = '[Resource monitoring] Broken resource or documentation links detected';
+const lines = broken.map((item) => '- [' + item.title + '](' + item.url + ') — HTTP ' + item.status + ' (' + item.id + ')' + (item.sourceRefs?.length ? '\n  - Found in: ' + item.sourceRefs.slice(0, 8).join(', ') : ''));
 const runUrl = (process.env.GITHUB_SERVER_URL ?? 'https://github.com') + '/' + repository + '/actions/runs/' + process.env.GITHUB_RUN_ID;
 const body = [
-  'The scheduled resource monitor found URLs returning HTTP 404 or 410.',
+  'The scheduled link monitor found URLs returning HTTP 404 or 410 in the canonical resource registry or Markdown documentation, README files, books and data references.',
   '',
-  'Checked at: ' + report.checkedAt,
-  'Broken links: ' + broken.length + ' / ' + report.total,
+  'Checked at: ' + checkedAt,
+  'Broken links: ' + broken.length + ' / ' + total,
   '',
   ...lines,
   '',
