@@ -4,7 +4,7 @@
 > *Machine translation by Google Translate. The English source remains authoritative. Verify technical, legal and regulatory terminology against the original.*
 <!-- GOOGLE_TRANSLATE:END -->
 
-> **Extended reference:** [Open Banking and Open Finance global field guide](../OPEN_BANKING_OPEN_FINANCE.md) — consent architecture, global regulation, API security, commercial models and cross-border interoperability. The guide includes a dated EU legislative-status note and identifies machine translation as a convenience, not a native review.
+> **Extended reference:** [Open Banking and Open Finance global field guide](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/OPEN_BANKING_OPEN_FINANCE.md) — consent architecture, global regulation, API security, commercial models and cross-border interoperability. The guide includes a dated EU legislative-status note and identifies machine translation as a convenience, not a native review.
 
 [← Previous: FinTech Ecosystem](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md) · [Next: Core Banking Systems →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/15-core-banking.md)
 
