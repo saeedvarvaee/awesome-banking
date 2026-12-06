@@ -24,6 +24,10 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/resources/index.html'),
   ...locales.map((locale) => locale + '/research/index.html'),
   ...locales.map((locale) => locale + '/research/publications/index.html'),
+  ...locales.map((locale) => locale + '/api-guides/index.html'),
+  ...locales.map((locale) => locale + '/books/index.html'),
+  ...locales.map((locale) => locale + '/comparisons/index.html'),
+  ...locales.map((locale) => locale + '/roadmap/index.html'),
   ...locales.map((locale) => locale + '/software/index.html'),
   ...locales.map((locale) => locale + '/learning-paths/index.html'),
   ...locales.map((locale) => locale + '/datasets/index.html'),
@@ -142,9 +146,38 @@ const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
   const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-  const expectedSitemapUrls = 1 + locales.length * (10 + categoryIds.length);
-  if (locations.length !== expectedSitemapUrls) failures.push('Sitemap URL count mismatch: expected ' + expectedSitemapUrls + ', found ' + locations.length + '.');
+  const localizedRoutePaths = [
+    '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
+    'institution-registers/', 'knowledge/', 'learning-paths/', 'research/',
+    'research/publications/', 'resources/', 'roadmap/', 'software/',
+    'specialist-banking/', 'updates/',
+  ];
+  const expectedUrls = new Set([
+    siteOrigin.origin + basePath + '/',
+    ...locales.flatMap((locale) => [
+      ...localizedRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
+      ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/knowledge/' + id + '/'),
+    ]),
+  ]);
+  const actualUrls = new Set(locations);
+  if (actualUrls.size !== locations.length) failures.push('Sitemap contains duplicate <loc> entries.');
+  for (const url of expectedUrls) if (!actualUrls.has(url)) failures.push('Sitemap is missing required route: ' + url);
+  for (const url of actualUrls) if (!expectedUrls.has(url)) failures.push('Sitemap contains an unexpected route: ' + url);
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
+  for (const url of locations) {
+    try {
+      const parsed = new URL(url);
+      if (parsed.origin !== siteOrigin.origin || !parsed.pathname.startsWith(basePath + '/')) {
+        failures.push('Sitemap contains a URL outside the canonical site: ' + url);
+        continue;
+      }
+      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\\//, '');
+      const target = path.join(distRoot, relative, 'index.html');
+      if (!(await exists(target))) failures.push('Sitemap URL has no generated page: ' + url);
+    } catch {
+      failures.push('Sitemap contains an invalid URL: ' + url);
+    }
+  }
   for (const locale of locales) if (!locations.some((url) => url.includes('/' + locale + '/'))) failures.push('Sitemap is missing locale: ' + locale);
 }
 const faviconPath = path.join(distRoot, 'favicon.svg');
@@ -209,9 +242,17 @@ for (const filePath of htmlFiles) {
     if (!href || href.startsWith('#') || /^(mailto:|tel:|data:|javascript:)/i.test(href)) continue;
     await resolveLocalTarget(href, relative);
   }
-  for (const src of allAttributes(html, 'src')) {
-    if (!src || /^(data:|blob:)/i.test(src)) continue;
-    await resolveLocalTarget(src, relative);
+  for (const attribute of ['src', 'poster', 'action']) {
+    for (const value of allAttributes(html, attribute)) {
+      if (!value || /^(data:|blob:)/i.test(value)) continue;
+      await resolveLocalTarget(value, relative);
+    }
+  }
+  for (const srcset of allAttributes(html, 'srcset')) {
+    for (const candidate of srcset.split(',')) {
+      const value = candidate.trim().split(/\\s+/)[0];
+      if (value && !/^(data:|blob:)/i.test(value)) await resolveLocalTarget(value, relative);
+    }
   }
 }
 if (failures.length) {
