@@ -4,12 +4,6 @@
 > *Machine translation by Google Translate. The English source remains authoritative. Verify technical, legal and regulatory terminology against the original.*
 <!-- GOOGLE_TRANSLATE:END -->
 
-<!-- AUTO-TRANSLATION:START -->
-
-**Read this page in another language (Google Translate):** [English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md) · [فارسی](https://translate.google.com/translate?sl=auto&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md) · [العربية](https://translate.google.com/translate?sl=auto&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md) · [简体中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md) · [Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md) · [हिन्दी](https://translate.google.com/translate?sl=auto&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md) · [Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F22-sustainable-finance.md)
-
-<!-- AUTO-TRANSLATION:END -->
-
 [← Previous: Trade Finance and International Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/21-trade-finance.md) · [Next: Financial Inclusion and Development Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/23-financial-inclusion.md)
 
 ## 22. Sustainable and Green Finance
