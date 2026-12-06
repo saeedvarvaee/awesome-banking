@@ -48,7 +48,7 @@ document.querySelectorAll<HTMLSelectElement>('[data-domain-jump]').forEach((sele
 </script>
 <style>
 .domain-navigation{
-  position:fixed;z-index:80;inset-inline-start:50%;bottom:max(1rem,env(safe-area-inset-bottom));
+  position:fixed;z-index:80;left:50%;bottom:max(1rem,env(safe-area-inset-bottom));
   transform:translateX(-50%);width:min(960px,calc(100vw - 2rem));min-width:0;
   padding:.8rem 1rem .7rem;border:1px solid rgba(190,205,224,.72);border-radius:18px;
   background:rgba(250,252,255,.96);color:#14243a;
@@ -84,7 +84,7 @@ document.querySelectorAll<HTMLSelectElement>('[data-domain-jump]').forEach((sele
 :global(body){padding-block-end:clamp(8.5rem,15vh,10.5rem)}
 [dir=rtl] .domain-navigation-step span[aria-hidden]{transform:scaleX(-1)}
 @media(max-width:760px){
-  .domain-navigation{inset-inline:0;bottom:0;transform:none;width:auto;max-width:none;padding:.65rem .75rem max(.65rem,env(safe-area-inset-bottom));border-inline:0;border-bottom:0;border-radius:16px 16px 0 0}
+  .domain-navigation{left:0;right:0;bottom:0;transform:none;width:auto;max-width:none;padding:.65rem .75rem max(.65rem,env(safe-area-inset-bottom));border-inline:0;border-bottom:0;border-radius:16px 16px 0 0}
   .domain-navigation-top{gap:.55rem;margin-bottom:.55rem;font-size:.72rem}
   .domain-navigation-position{font-size:.64rem}
   .domain-navigation-index{font-size:.7rem}
