@@ -1,0 +1,47 @@
+name: Research governance and source-quality parity
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'docs/research/**'
+      - 'docs/reports/**'
+      - 'docs/README_WEBSITE_SOURCE_PARITY.md'
+      - 'src/data/knowledge.ts'
+      - 'src/data/research-publications.json'
+      - 'src/data/open-source-projects.json'
+      - 'src/data/institution-directories.ts'
+      - 'src/content/bookshelf.md'
+      - 'scripts/check-research-governance.mjs'
+      - '.github/workflows/research-governance.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-governance-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    name: Validate research documentation and source parity
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version-file: .nvmrc
+      - name: Validate research governance documents and baseline parity
+        run: node scripts/check-research-governance.mjs
+      - name: Upload research governance audit
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: research-governance-audit-\${{ github.run_id }}
+          path: reports/research-governance-audit.json
+          if-no-files-found: error
+          retention-days: 90
