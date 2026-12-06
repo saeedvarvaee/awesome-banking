@@ -2560,7 +2560,7 @@ A global research directory for banking, monetary economics, financial instituti
 - [Bank of England Research](https://www.bankofengland.co.uk/research).
 - [Bank of Canada Research](https://www.bankofcanada.ca/research/).
 - [Deutsche Bundesbank Research](https://www.bundesbank.de/en/publications/research).
-- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications/publications).
+- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics/publications).
 - [Banca d'Italia](https://www.bancaditalia.it/pubblicazioni/index.html).
 - [Bank of Japan Research](https://www.boj.or.jp/en/research/).
 - [Reserve Bank of India](https://www.rbi.org.in/) and [Database on Indian Economy](https://data.rbi.org.in/).
