@@ -1,4 +1,5 @@
-import { readFile, readdir } from 'node:fs/promises';
+import { access, readFile, readdir } from 'node:fs/promises';
+import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -7,6 +8,16 @@ const distRoot = path.join(root, 'dist');
 const failures = [];
 let checkedFragments = 0;
 let checkedPages = 0;
+
+async function exists(target) {
+  try {
+    await access(target, constants.F_OK);
+    return true;
+  } catch (error) {
+    if (error?.code === 'ENOENT') return false;
+    throw error;
+  }
+}
 
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -20,8 +31,10 @@ async function walk(directory) {
 }
 
 function hasNamedAnchor(html, fragment) {
-  const escaped = fragment.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return new RegExp('\\b(?:id|name)=(["\\'])' + escaped + '\\1').test(html);
+  return html.includes('id="' + fragment + '"') ||
+    html.includes("id='" + fragment + "'") ||
+    html.includes('name="' + fragment + '"') ||
+    html.includes("name='" + fragment + "'");
 }
 
 function decodeFragment(raw, sourceFile) {
@@ -45,23 +58,12 @@ if (!(await exists(distRoot))) {
   process.exit(1);
 }
 
-async function exists(target) {
-  try {
-    await readdir(target);
-    return true;
-  } catch (error) {
-    if (error?.code === 'ENOTDIR') return true;
-    if (error?.code === 'ENOENT') return false;
-    throw error;
-  }
-}
-
 const htmlFiles = await walk(distRoot);
 for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');
   const relative = path.relative(distRoot, filePath);
   checkedPages += 1;
-  for (const match of html.matchAll(/\\bhref=(["'])(.*?)\\1/gi)) {
+  for (const match of html.matchAll(/\bhref=(["'])(.*?)\1/gi)) {
     const href = match[2].trim();
     if (!href.startsWith('#') || href.length === 1) continue;
     const fragment = decodeFragment(href.slice(1), relative);
