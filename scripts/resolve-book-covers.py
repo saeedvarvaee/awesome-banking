@@ -18,6 +18,7 @@ import hashlib
 import html
 import io
 import json
+import math
 import re
 import shutil
 import sys
@@ -69,7 +70,7 @@ CURATED_OVERRIDES = {
     "9789350393277": ("https://www.mahavirlawhouse.com/book_images/Credit%20Appraisal-19%20web.jpg", "Mahavir Law House / Snow White Publications"),
     "9780899826820": ("https://images.isbndb.com/covers/9906883482508.jpg", "ISBNdb cover image, matched to ABA seventh edition"),
     "9781118660195": ("https://books.google.com/books/content?id=n9UbCQAAQBAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books cover, verified Wiley fourth edition"),
-    "9780899827476": ("https://books.google.com/books/content?id=n3xPzQEACAAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books cover, verified ABA twelfth edition"),
+    "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association official cover"),
     "9781292240336": ("https://image.ceneostatic.pl/data/products/127582498/i-introduction-to-banking-barbara-casu.jpg", "Pearson third-edition cover via Ceneo book listing"),
     "9789811276323": ("https://image.slidesharecdn.com/29239790-250524091104-5704a6ec/75/The-Economics-Of-Banking-4th-Edition-Kent-Matthews-Kent-Matthew-1-2048.jpg", "World Scientific fourth-edition cover image"),
     "9781909170117": ("https://ak-asset.jarir.com/akeneo-prod/asset/m1images/4/3/438511.jpg", "Jarir sixth-edition cover image"),
@@ -133,8 +134,18 @@ def image_extension(data: bytes, content_type: str) -> str | None:
     try:
         with Image.open(io.BytesIO(data)) as image:
             width, height = image.size
+            grayscale = image.convert("L")
+            histogram = grayscale.histogram()
+            total = max(sum(histogram), 1)
+            entropy = -sum((count / total) * math.log2(count / total) for count in histogram if count)
+            near_white_ratio = sum(histogram[241:]) / total
             image.verify()
         if width < 70 or height < 90 or width / max(height, 1) > 1.25:
+            return None
+        # Reject the full-size white "image not available" placeholder returned
+        # by some Google Books records. Real white book covers still contain
+        # enough text/artwork to exceed this very low entropy threshold.
+        if entropy < 1.2 and near_white_ratio > 0.85:
             return None
     except Exception:
         return None
