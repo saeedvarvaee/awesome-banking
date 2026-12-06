@@ -31,7 +31,8 @@
     "check:catalogue-quality": "node scripts/check-catalogue-quality.mjs",
     "check:responsive": "node scripts/check-responsive-design.mjs",
     "test:unit": "node --test scripts/lib/*.test.mjs",
-    "check:action-pins": "node scripts/check-action-pins.mjs"
+    "check:action-pins": "node scripts/check-action-pins.mjs",
+    "audit:book-covers": "python scripts/audit-banking-book-covers.py --strict"
   },
   "dependencies": {
     "astro": "7.4.14"
