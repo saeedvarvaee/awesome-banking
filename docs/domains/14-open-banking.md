@@ -4,6 +4,8 @@
 > *Machine translation by Google Translate. The English source remains authoritative. Verify technical, legal and regulatory terminology against the original.*
 <!-- GOOGLE_TRANSLATE:END -->
 
+> **Extended reference:** [Open Banking and Open Finance global field guide](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/OPEN_BANKING_OPEN_FINANCE.md) — consent architecture, global regulation, API security, commercial models and cross-border interoperability. The guide includes a dated EU legislative-status note and identifies machine translation as a convenience, not a native review.
+
 [← Previous: FinTech Ecosystem](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/13-fintech.md) · [Next: Core Banking Systems →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/15-core-banking.md)
 
 ## 14. Open Banking and Open Finance
@@ -167,7 +169,7 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 - [Financial Data Exchange](https://financialdataexchange.org/) — financial data-sharing standards and certification resources.
 - [Banco Central do Brasil: Open Finance](https://www.bcb.gov.br/en/financialstability/openfinance) — official Brazilian framework.
 - [CFPB: Personal Financial Data Rights](https://www.consumerfinance.gov/personal-financial-data-rights/) — official US rulemaking information; verify current litigation and effective dates.
-- [FCA: Open Finance](https://www.fca.org.uk/firms/open-finance) — UK policy and regulatory material.
+- [FCA: Open Finance](https://www.fca.org.uk/publications/corporate-documents/open-finance-roadmap) — UK policy and regulatory material.
 - [European Banking Authority](https://www.eba.europa.eu/) — PSD2, payments, security and supervisory material.
 - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) — practical API threat taxonomy.
 - [Open Bank Project](https://www.openbankproject.com/) — open API platform and ecosystem resources.

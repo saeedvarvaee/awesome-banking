@@ -19,7 +19,7 @@ Use the [dedicated research and publication index](https://saeedvarvaee.github.i
 ### International Research Institutions
 
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — central-bank cooperation, banking research, monetary and financial stability.
-- [BIS Publications](https://www.bis.org/publications/) and [Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) — global working papers and central-bank research series.
+- [BIS Publications](https://www.bis.org/publications/) and [Central Bank Research Hub](https://www.bis.org/publications/central-bank) — global working papers and central-bank research series.
 - [International Monetary Fund](https://www.imf.org/) — [Publications](https://www.imf.org/en/Publications), [Working Papers](https://www.imf.org/en/Publications/WP), country reports and financial-sector research.
 - [World Bank Research](https://www.worldbank.org/en/research) — [Policy Research Working Papers](https://www.worldbank.org/en/research/brief/policy-research-working-papers) and [Open Knowledge Repository](https://openknowledge.worldbank.org/).
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, NBFI, resolution and financial innovation.
@@ -37,7 +37,7 @@ Use the [dedicated research and publication index](https://saeedvarvaee.github.i
 - [Bank of England Research](https://www.bankofengland.co.uk/research).
 - [Bank of Canada Research](https://www.bankofcanada.ca/research/).
 - [Deutsche Bundesbank Research](https://www.bundesbank.de/en/publications/research).
-- [Banque de France](https://www.banque-france.fr/en/publications-and-statistics).
+- [Banque de France](https://www.banque-france.fr/en/publications-and-research).
 - [Banca d'Italia](https://www.bancaditalia.it/pubblicazioni/index.html).
 - [Bank of Japan Research](https://www.boj.or.jp/en/research/).
 - [Reserve Bank of India](https://www.rbi.org.in/) and [Database on Indian Economy](https://data.rbi.org.in/).
@@ -95,7 +95,7 @@ Use the [dedicated research and publication index](https://saeedvarvaee.github.i
 - [Central Bank of Iran](https://www.cbi.ir/) — official monetary and banking statistics, releases and regulations.
 - [Monetary and Banking Research Institute](https://www.mbri.ac.ir/) — specialist research institute associated with the CBI.
 - [Journal of Monetary and Banking Research](https://ideas.repec.org/s/mbr/jmbres.html).
-- [Journal of Money and Economy](https://ideas.repec.org/s/mbr/jmecon.html).
+- [Journal of Money and Economy](https://jme.mbri.ac.ir/).
 - [Iranian Parliament Research Center](https://rc.majlis.ir/).
 - [Statistical Center of Iran](https://www.amar.org.ir/).
 - [SID](https://sid.ir/) · [Magiran](https://www.magiran.com/) · [Noormags](https://www.noormags.ir/).
@@ -107,7 +107,7 @@ Use the [dedicated research and publication index](https://saeedvarvaee.github.i
 
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/).
 - [IMF eLibrary](https://www.elibrary.imf.org/).
-- [BIS Publications](https://www.bis.org/list/publ.htm).
+- [BIS Publications](https://www.bis.org/publications).
 - [DOAB](https://www.doabooks.org/) · [OAPEN](https://www.oapen.org/).
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) · [OpenStax](https://openstax.org/).
 - [FRASER](https://fraser.stlouisfed.org/) — Federal Reserve historical archive.
@@ -136,8 +136,8 @@ Profiles and portraits should be verified through the linked university or insti
 - [Michael Woodford](https://www.columbia.edu/~mw2230/) — monetary theory and central banking.
 - [Lars E. O. Svensson](https://larseosvensson.se/) — inflation targeting and monetary policy.
 - [Markus K. Brunnermeier](https://markus.scholar.princeton.edu/) — financial crises and systemic risk.
-- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-gorton) — banking panics and shadow banking.
-- [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-rajan) — banking and financial development.
+- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-b-gorton) — banking panics and shadow banking.
+- [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-g-rajan) — banking and financial development.
 - [Douglas W. Arner](https://www.law.hku.hk/faculty/douglas-w-arner/) — FinTech and financial regulation.
 - [Ross P. Buckley](https://www.unsw.edu.au/staff/ross-buckley) — digital finance and regulation.
 

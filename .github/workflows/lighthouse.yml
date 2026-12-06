@@ -1,0 +1,58 @@
+name: Lighthouse pull-request audit
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install Python image validation dependency
+        run: python -m pip install --disable-pip-version-check -r requirements-build.txt
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22.23.4'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Resolve and locally cache banking fundamentals book covers with Python
+        run: python scripts/resolve-book-covers.py --force
+      - name: Upload book-cover audit evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: banking-book-cover-audit-lighthouse
+          path: |
+            reports/book-cover-audit.json
+            reports/book-cover-contact-sheet.jpg
+            src/data/book-cover-manifest.json
+            public/images/book-covers/banking-fundamentals/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Build pull-request version
+        run: npm run build -- --config astro.config.lighthouse.mjs
+      - name: Run Lighthouse against the pull-request build
+        run: npx --yes @lhci/cli@0.15.1 autorun --config=.lighthouserc-pr.json
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: lighthouse-pr-reports
+          path: reports/lighthouse-pr/
+          if-no-files-found: warn
+          retention-days: 14

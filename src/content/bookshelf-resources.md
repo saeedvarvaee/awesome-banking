@@ -1,6 +1,6 @@
 ## 21. Book cover and bibliographic discovery
 
-Cover images are visual identifiers retrieved from Open Library's cover service using ISBNs where available. Availability and edition matching are not guaranteed. Cover display does not grant a license to reproduce the book.
+Cover images are resolved at build time from ISBN-keyed publisher and library sources, Google Books, and Open Library. A Python/Pillow pipeline validates image bytes and dimensions, rejects repeated generic placeholders, and stores verified images locally for stable page rendering. When no public edition-matched cover can be verified, the catalogue uses original, title-specific artwork clearly labelled as not being the publisher's cover. Cover display does not grant a license to reproduce the book, and reuse rights remain subject to each source's terms.
 
 - [Open Library](https://openlibrary.org/) — catalogue and lending availability where supported.
 - [Google Books](https://books.google.com/) — bibliographic records and publisher-provided previews.
@@ -23,7 +23,7 @@ Check each item's license, copyright notice, and reuse conditions.
 | [IIBI digital books](https://islamic-banking.com/browse-books/) | Islamic banking and finance titles digitized by the institute | Free titles as identified by IIBI |
 | [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) | Books and research on finance and development | Open-access items |
 | [IMF Publications](https://www.imf.org/en/Publications) | Financial stability, monetary policy, banking, and macroeconomics | Many reports free |
-| [BIS publications](https://www.bis.org/list/publ.htm) | Regulation, financial stability, payments, and monetary research | Many publications free |
+| [BIS publications](https://www.bis.org/publications) | Regulation, financial stability, payments, and monetary research | Many publications free |
 | [DOAB](https://www.doabooks.org/) | Peer-reviewed scholarly books | Open access |
 | [OAPEN](https://www.oapen.org/) | Academic books from participating publishers | Open access |
 | [Project Gutenberg](https://www.gutenberg.org/) | Public-domain historical texts | Free public-domain downloads |

@@ -235,6 +235,7 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 - [Research index methodology](docs/RESEARCH_PUBLICATION_INDEX.md) · [Software comparison methodology](docs/SOFTWARE_COMPARISON_CATALOG.md)
 - [Country & Institution Comparison Workspace](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [Comparison methodology](docs/COUNTRY_INSTITUTION_COMPARISONS.md)
 - [API & Standards Implementation Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Versioned standards and API guide](docs/API_STANDARDS_IMPLEMENTATION_GUIDES.md)
+- [Open Banking and Open Finance — global field guide](docs/OPEN_BANKING_OPEN_FINANCE.md) · consent architecture, regulation, API security, business models and cross-border interoperability.
 
 The two catalogues are generated from versioned structured records in `src/data/`. Their seven localized routes share one canonical data source. Bibliographic titles remain in their publication language; interface controls and taxonomy labels are localized. Software license identifiers and activity signals are snapshots, not legal or production-readiness certifications.
 
@@ -329,7 +330,7 @@ Knowledge is more useful when it is structured, shared, and continuously improve
 
 **Explore. Learn. Research. Build. Contribute.**
 
-[Star the Repository](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[Star the Repository](https://github.com/saeedvarvaee/awesome-banking)
 · [Report an Issue](https://github.com/saeedvarvaee/awesome-banking/issues)
 · [Contribute](https://github.com/saeedvarvaee/awesome-banking/pulls)
 

@@ -387,7 +387,7 @@ Simulate a regional outage, corrupted ledger data, compromised privileged accoun
 - [BIAN Deliverables](https://bian.org/deliverables/) — API portal, Coreless Banking and adoption resources.
 - [ISO 20022](https://www.iso20022.org/about-iso-20022) — official explanation of the financial messaging standard and repository.
 - [ISO 20022 Message Catalogue](https://www.iso20022.org/catalogue-messages) — approved message definitions and related documentation.
-- [BIS Financial Market Infrastructures](https://www.bis.org/topics/fmi.htm) — policy and standards context for payment, clearing and settlement infrastructure.
+- [BIS Financial Market Infrastructures](https://www.bis.org/committees/cpmi/overview) — policy and standards context for payment, clearing and settlement infrastructure.
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) — cybersecurity governance and risk-management reference.
 - [Basel Framework](https://www.bis.org/basel_framework/) — prudential standards relevant to the bank's operating and risk environment.
 

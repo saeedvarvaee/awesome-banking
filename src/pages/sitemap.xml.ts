@@ -18,6 +18,7 @@ export const localizedRoutePaths = [
   'knowledge/',
   'knowledge/aml-kyc/field-guide/',
   'learning-paths/',
+  'localization-review/',
   'research/',
   'research/publications/',
   'resources/',

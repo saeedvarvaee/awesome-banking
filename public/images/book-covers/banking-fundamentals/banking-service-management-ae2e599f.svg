@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720" role="img" aria-labelledby="title desc">
+<title id="title">Banking Service Management</title>
+<desc id="desc">Original Awesome Banking catalogue artwork for Banking Service Management. This is not the publisher's book cover.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10233f"/><stop offset="1" stop-color="#080e19"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#d9b36c" stroke-opacity=".13"/></pattern></defs>
+<style>.title{fill:#f4efe5;font-family:Georgia,serif;font-size:30px;font-weight:700}.author{fill:#f4efe5;fill-opacity:.88;font-family:Arial,sans-serif;font-size:17px}</style>
+<rect width="480" height="720" fill="url(#bg)"/><rect width="480" height="720" fill="url(#grid)"/>
+<rect x="28" y="28" width="424" height="664" rx="3" fill="none" stroke="#d9b36c" stroke-opacity=".8" stroke-width="2"/>
+<path d="M54 90H426" stroke="#d9b36c" stroke-width="4"/>
+<text x="54" y="70" fill="#d9b36c" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">AWESOME BANKING</text>
+<circle cx="374" cy="174" r="52" fill="none" stroke="#d9b36c" stroke-opacity=".5" stroke-width="2"/><circle cx="374" cy="174" r="34" fill="none" stroke="#d9b36c" stroke-opacity=".3"/><path d="M338 174h72M374 138v72" stroke="#d9b36c" stroke-opacity=".3"/>
+<text x="54" y="244" fill="#d9b36c" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">BANKING FUNDAMENTALS / 41</text>
+<text x="54" y="290" class="title">Banking Service</text>
+<text x="54" y="333" class="title">Management</text>
+<path d="M54 520H426" stroke="#d9b36c" stroke-opacity=".8" stroke-width="2"/>
+<text x="54" y="548" class="author">Shashi K. Gupta and Parmod</text>
+<text x="54" y="572" class="author">Sharma</text>
+<text x="54" y="640" fill="#f4efe5" fill-opacity=".72" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">CATALOGUE ARTWORK · NOT PUBLISHER COVER</text>
+<text x="54" y="670" fill="#d9b36c" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BANKING · MANAGEMENT · FINANCE</text>
+</svg>

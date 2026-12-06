@@ -46,7 +46,7 @@ Awesome Banking مشروع معرفي مفتوح ومستقل يهدف إلى ت
 11. [المدفوعات والبنية التحتية المالية](docs/domains/11-payments-infrastructure.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/payments-infrastructure/)
 12. [الخدمات المصرفية الرقمية والبنوك الجديدة](docs/domains/12-digital-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/digital-banking/)
 13. [منظومة التكنولوجيا المالية](docs/domains/13-fintech.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/fintech/)
-14. [الخدمات المصرفية المفتوحة والتمويل المفتوح](docs/domains/14-open-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/open-banking/)
+14. [الخدمات المصرفية المفتوحة والتمويل المفتوح](docs/domains/14-open-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/open-banking/) · [الدليل التفصيلي](docs/OPEN_BANKING_OPEN_FINANCE.md)
 15. [الأنظمة المصرفية الأساسية](docs/domains/15-core-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/core-banking/)
 16. [الذكاء الاصطناعي في الخدمات المصرفية](docs/domains/16-ai-banking.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/ai-banking/)
 17. [البيانات والتحليلات المصرفية](docs/domains/17-banking-data-analytics.md) · [صفحة الويب](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/banking-data-analytics/)

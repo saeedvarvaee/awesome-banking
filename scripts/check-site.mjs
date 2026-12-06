@@ -28,8 +28,10 @@ for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, 
 
 const requiredPages = [
   'index.html',
+  '404.html',
   ...locales.map((locale) => locale + '/index.html'),
   ...locales.map((locale) => locale + '/knowledge/index.html'),
+  ...locales.map((locale) => locale + '/search/index.html'),
   ...locales.map((locale) => locale + '/knowledge/aml-kyc/field-guide/index.html'),
   ...locales.map((locale) => locale + '/resources/index.html'),
   ...locales.map((locale) => locale + '/research/index.html'),
@@ -40,6 +42,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/roadmap/index.html'),
   ...locales.map((locale) => locale + '/software/index.html'),
   ...locales.map((locale) => locale + '/learning-paths/index.html'),
+  ...locales.map((locale) => locale + '/localization-review/index.html'),
   ...locales.map((locale) => locale + '/datasets/index.html'),
   ...locales.map((locale) => locale + '/specialist-banking/index.html'),
   ...locales.map((locale) => locale + '/institution-registers/index.html'),
@@ -174,7 +177,7 @@ if (await exists(sitemapPath)) {
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const localizedRoutePaths = [
     '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
-    'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'research/',
+    'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
     'research/publications/', 'resources/', 'roadmap/', 'software/',
     'specialist-banking/', 'updates/',
   ];
@@ -283,6 +286,10 @@ for (const filePath of htmlFiles) {
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
+  if (relative === '404.html') {
+    if (canonical !== 'https://saeedvarvaee.github.io/awesome-banking/404.html') failures.push('404 fallback must use its real static-file canonical URL.');
+    if (!/\bnoindex\b/i.test(metaContent(html, 'robots', 'name') ?? '')) failures.push('404 fallback must be excluded from search indexing.');
+  }
   const ogTitle = metaContent(html, 'og:title', 'property');
   const ogDescription = metaContent(html, 'og:description', 'property');
   const ogUrl = metaContent(html, 'og:url', 'property');

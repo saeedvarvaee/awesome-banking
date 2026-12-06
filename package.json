@@ -26,7 +26,13 @@
     "check:comparison": "node scripts/check-comparison-guides.mjs",
     "check:topic-locales": "node scripts/check-topic-locales.mjs",
     "generate:topic-locales": "node scripts/generate-topic-locales.mjs",
-    "check:bookshelf": "node scripts/check-bookshelf.mjs"
+    "check:bookshelf": "node scripts/check-bookshelf.mjs",
+    "check:category-locales": "node scripts/check-category-locales.mjs",
+    "check:catalogue-quality": "node scripts/check-catalogue-quality.mjs",
+    "check:responsive": "node scripts/check-responsive-design.mjs",
+    "test:unit": "node --test scripts/lib/*.test.mjs",
+    "check:action-pins": "node scripts/check-action-pins.mjs",
+    "resolve:book-covers": "python scripts/resolve-book-covers.py"
   },
   "dependencies": {
     "astro": "7.4.14"

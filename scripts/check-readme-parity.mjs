@@ -27,6 +27,15 @@ const domains = [
 ];
 const failures = [];
 const expectedTargets = editions.map(({ file }) => file);
+const semanticSections = {
+  en: ['Explore the ecosystem','The 35 knowledge domains','Main project resources','CURATION METHODOLOGY','CONTRIBUTING','Research and software catalogues','LICENSE'],
+  fa: ['درباره پروژه','نقشه دانش','کتابخانه منابع','روش گزینش','مشارکت','نمایه پژوهش','مجوز'],
+  ar: ['نبذة عن المشروع','خريطة المعرفة','مكتبة المصادر','إرشادات اختيار المصادر','المساهمة','فهرس الأبحاث','الترخيص'],
+  zh: ['项目简介','知识地图','资源库','资源筛选原则','如何参与','研究索引','许可证'],
+  es: ['Acerca del proyecto','Mapa de conocimiento','Biblioteca de recursos','Criterios de selección','Cómo contribuir','Índice de investigación','Licencia'],
+  hi: ['परियोजना के बारे में','ज्ञान मानचित्र','संसाधन पुस्तकालय','चयन के सिद्धांत','योगदान कैसे करें','शोध सूचकांक','लाइसेंस'],
+  fr: ['À propos du projet','Cartographie des connaissances','Bibliothèque de ressources','Principes de sélection','Contribuer','Index de recherche','Licence'],
+};
 
 for (const edition of editions) {
   const source = await readFile(path.join(root, edition.file), 'utf8');
@@ -34,6 +43,13 @@ for (const edition of editions) {
   if (/translate\.google\.com/i.test(source)) failures.push(edition.file + ': language navigation still relies on machine-translation URLs.');
   if (!source.includes('social-preview.png')) failures.push(edition.file + ': missing linked project cover image.');
   if (!source.includes('src="public/favicon.svg"')) failures.push(edition.file + ': missing the vector A brand mark (public/favicon.svg).');
+  for (const section of semanticSections[edition.code]) {
+    if (!source.toLocaleLowerCase().includes(section.toLocaleLowerCase())) failures.push(edition.file + ': missing semantic section heading/content marker: ' + section + '.');
+  }
+  const domainLinks = [...source.matchAll(/\]\(docs\/domains\/\d{2}-[a-z0-9-]+\.md\)/g)].length;
+  if (domainLinks !== 35) failures.push(edition.file + ': expected exactly 35 linked domain guides, found ' + domainLinks + '.');
+  const localeSiteLink = source.includes('https://saeedvarvaee.github.io/awesome-banking/' + (edition.code === 'zh' ? 'zh-cn' : edition.code) + '/');
+  if (!localeSiteLink) failures.push(edition.file + ': missing canonical localized website link.');
   const targets = [...source.matchAll(/\]\((README(?:\.[A-Za-z-]+)?\.md)\)/g)].map((match) => match[1]);
   for (const target of expectedTargets) {
     if (target === edition.file) continue;
@@ -51,4 +67,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('README navigation passed: all seven editions link to all 35 domain guides, the linked cover image, and the other six language editions.');
+console.log('README semantic parity passed: seven editions, seven required editorial sections, exactly 35 domain links, canonical localized site links, linked cover image, and six language cross-links. This is structural validation, not native-speaker approval.');
