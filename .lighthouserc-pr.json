@@ -3,11 +3,11 @@
     "collect": {
       "staticDistDir": "dist",
       "url": [
-        "http://localhost:8080/en/",
-        "http://localhost:8080/en/knowledge/",
-        "http://localhost:8080/en/search/",
-        "http://localhost:8080/fa/",
-        "http://localhost:8080/fa/search/"
+        "http://localhost:8080/awesome-banking/en/",
+        "http://localhost:8080/awesome-banking/en/knowledge/",
+        "http://localhost:8080/awesome-banking/en/search/",
+        "http://localhost:8080/awesome-banking/fa/",
+        "http://localhost:8080/awesome-banking/fa/search/"
       ],
       "numberOfRuns": 3,
       "settings": {
