@@ -153,3 +153,27 @@ button,a,summary,input,select,textarea{touch-action:manipulation}
   color:#17243a;
   background:#f1f4f8;
 }
+
+/* Enforce the expanded locale menu surface regardless of theme-layer cascade. */
+.site-header .header-inner details.language-menu[open] > ul{
+  background:#fff !important;
+  background-image:none !important;
+  color:#17243a !important;
+  border:1px solid #dce3ec !important;
+  box-shadow:0 18px 42px rgba(8,18,33,.2) !important;
+  -webkit-backdrop-filter:none !important;
+  backdrop-filter:none !important;
+}
+.site-header .header-inner details.language-menu[open] > ul > li > a,
+.site-header .header-inner details.language-menu[open] > ul > li > a:visited,
+.site-header .header-inner details.language-menu[open] > ul > li > a:hover,
+.site-header .header-inner details.language-menu[open] > ul > li > a:focus-visible,
+.site-header .header-inner details.language-menu[open] > ul > li > a:active{
+  color:#17243a !important;
+  background:transparent;
+  text-decoration:none;
+}
+.site-header .header-inner details.language-menu[open] > ul > li > a:hover,
+.site-header .header-inner details.language-menu[open] > ul > li > a:focus-visible{
+  background:#f1f4f8 !important;
+}
