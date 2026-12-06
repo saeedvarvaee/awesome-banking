@@ -54,6 +54,9 @@ jobs:
       - name: Run Astro type checks
         run: npm run check
 
+      - name: Validate responsive layout and navigation contract
+        run: npm run check:responsive
+
       - name: Build static site
         run: npm run build
 
@@ -85,6 +88,7 @@ jobs:
 
       - name: Validate maintenance scripts
         run: >-
+          node --check scripts/check-responsive-design.mjs &&\
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
           node --check scripts/check-topic-locales.mjs &&
