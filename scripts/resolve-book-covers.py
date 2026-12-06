@@ -16,6 +16,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import html
+import io
 import json
 import re
 import shutil
@@ -26,6 +27,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any
+
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "src/content/bookshelf.md"
@@ -62,6 +65,7 @@ CURATED_OVERRIDES = {
     "9783030428686": ("https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-42866-2", "Springer Nature"),
     "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association"),
     "9780071268813": ("https://rezised-images.knhbt.cz/1920x1920/33271272.webp", "Knihobot book listing"),
+    "9789350393277": ("https://s3.amazonaws.com/ebcwebstore/images/credit-appraisal-risk-analysis-decision-making-d-d-mukherjee.jpg", "Eastern Book Company book image"),
 }
 
 PALETTES = [
@@ -91,14 +95,29 @@ def request_bytes(url: str, accept: str = "*/*") -> tuple[bytes, str] | None:
 
 
 def image_extension(data: bytes, content_type: str) -> str | None:
-    for signature, extension in IMAGE_SIGNATURES:
+    """Accept only decodable, portrait-oriented covers, never 1×1 placeholders."""
+    extension = None
+    for signature, candidate_extension in IMAGE_SIGNATURES:
         if data.startswith(signature):
-            if extension == ".webp" and len(data) >= 12 and data[8:12] != b"WEBP":
+            if candidate_extension == ".webp" and len(data) >= 12 and data[8:12] != b"WEBP":
                 continue
-            return extension
-    if len(data) >= 12 and data[4:8] == b"ftyp" and b"avif" in data[8:16]:
-        return ".avif"
-    return None
+            extension = candidate_extension
+            break
+    if extension is None and len(data) >= 12 and data[4:8] == b"ftyp" and b"avif" in data[8:16]:
+        extension = ".avif"
+    if extension is None:
+        return None
+    if content_type and not content_type.startswith("image/"):
+        return None
+    try:
+        with Image.open(io.BytesIO(data)) as image:
+            width, height = image.size
+            image.verify()
+        if width < 70 or height < 90 or width / max(height, 1) > 1.25:
+            return None
+    except Exception:
+        return None
+    return extension
 
 
 def higher_resolution_url(url: str) -> str:
