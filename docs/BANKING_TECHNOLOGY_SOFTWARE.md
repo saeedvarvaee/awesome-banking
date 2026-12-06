@@ -101,7 +101,7 @@ Payment technology covers initiation, validation, authentication, screening, rou
 [Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
 
 ### Standards and schemes
-[ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [European Payments Council](https://www.europeanpaymentscouncil.eu/), [Nacha](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/cpmi/).
+[ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [European Payments Council](https://www.europeanpaymentscouncil.eu/), [Nacha](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/committees/cpmi/overview).
 
 ISO 20022 is a message standard, not a payment network or guarantee of interoperability by itself. Banks still need implementation guidelines, market-practice alignment, data mapping, validation, exception handling and counterparty testing. ISO 8583 remains relevant to card transaction messaging in many environments.
 
