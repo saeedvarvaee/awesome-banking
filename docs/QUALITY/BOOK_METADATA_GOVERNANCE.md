@@ -84,12 +84,12 @@ The Section 01 resolver emits a separate `reports/book-cover-audit.json` artifac
 - The number of local assets created for the static site.
 - Whether an explicit republication-rights record exists.
 
-A source label or source URL is provenance evidence, not a copyright licence. The current build-time cover audit distinguishes 43 third-party cover images from 7 original generated placeholders. The third-party cover images remain rights-unverified until a publisher licence, public-domain status, compatible open licence or other documented permission is recorded. Do not describe them as rights-cleared.
+A source label or source URL is provenance evidence, not a copyright licence. The current build-time cover audit distinguishes 44 third-party cover images from 6 original generated placeholders. The third-party cover images remain rights-unverified until a publisher licence, public-domain status, compatible open licence or other documented permission is recorded. Do not describe them as rights-cleared.
 
 The generated SVG placeholders are identified as original project artwork and are not represented as publisher covers. The report must preserve this distinction.
 
 ## Current measured metadata gaps
 
-The first governance report on the current catalogue found 344 of 418 records with an identifiable ISBN-13, 63 with an explicit publisher, 57 with an edition or explicit edition mention, and no explicit publication-year, access-classification, access-basis, provenance-source or verification-date fields across the complete catalogue. These are measured gaps, not values to be inferred.
+The first governance report on the current catalogue found 345 of 418 records with an identifiable ISBN-13, 63 with an explicit publisher, 57 with an edition or explicit edition mention, and no explicit publication-year, access-classification, access-basis, provenance-source or verification-date fields across the complete catalogue. These are measured gaps, not values to be inferred.
 
 The quality gate reports these gaps as warnings while still failing on malformed ISBNs, inconsistent mirrored rows, missing required title/author/cover fields, invalid explicit source URLs and invalid explicit dates. Enrichment must use publisher, ISBN agency or library-catalogue evidence and preserve a source reference for every added fact.
