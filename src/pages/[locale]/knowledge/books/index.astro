@@ -233,4 +233,17 @@ const bookUI = {
 @media(max-width:600px){.book-library-controls{position:relative;top:auto;grid-template-columns:1fr;padding:.75rem;border-radius:16px}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.cover-link,.cover-placeholder{min-height:185px}.cover-link img{height:160px}.book-meta{padding:.75rem}.book-meta h3{font-size:.84rem}.book-meta p{font-size:.75rem}.resource-filter-list{flex-wrap:nowrap;overflow-x:auto;padding:.2rem .1rem .7rem;scrollbar-width:thin}.resource-filter{flex:0 0 auto;white-space:nowrap}.books-hero h1{font-size:clamp(2.4rem,11vw,4.2rem)}}
 @media(prefers-reduced-motion:reduce){.book-card,.resource-filter,.books-info .access-links a{transition:none}.book-card:hover{transform:none}}
 
+
+/* WCAG AA contrast for labels and links on the light book catalogue. */
+.books-catalog .eyebrow,
+.book-meta > span,
+.book-access,
+.catalog-source a,
+:global(.bookshelf-markdown a) { color:#795c25 !important; }
+.books-count,
+.book-note,
+.catalog-heading > p:not(.eyebrow),
+:global(.bookshelf-markdown p),
+:global(.bookshelf-markdown li) { color:#435064 !important; }
+
 </style>
