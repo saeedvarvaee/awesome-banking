@@ -48,7 +48,7 @@ Open source is a licensing and development model. It is not a certification of s
 
 - [Apache Fineract](https://github.com/apache/fineract) — API-first core banking for accounts, deposits, loans and financial-service operations.
 - [Fineract Documentation](https://fineract.apache.org/docs/stable/) — architecture, APIs and implementation guidance.
-- [Apache Fineract CN](https://github.com/apache/fineract-cn) — microservice-oriented architecture; verify lifecycle and compatibility separately from the main Fineract project.
+- [Apache Fineract CN](https://github.com/apache/fineract) — microservice-oriented architecture; verify lifecycle and compatibility separately from the main Fineract project.
 - [Mifos Initiative](https://mifos.org/) — digital financial services, financial inclusion and implementation community.
 - [Mifos GitHub](https://github.com/openMF) — core banking, mobile and financial-inclusion repositories.
 - [Mifos Documentation](https://mifos.org/resources/docs/) — implementation and operational guidance.
@@ -374,9 +374,9 @@ A directory is a discovery tool, not proof that its entries are maintained, secu
 - [Apache Fineract](https://fineract.apache.org/)
 - [Mifos Community](https://mifos.org/)
 - [Mojaloop Community](https://mojaloop.io/)
-- [Hyperledger Community](https://www.hyperledger.org/community)
+- [Hyperledger Community](https://www.hyperledger.org/)
 - [Apache Community](https://community.apache.org/)
-- [CNCF Community](https://www.cncf.io/community/)
+- [CNCF Community](https://www.cncf.io/)
 - [OpenTelemetry Community](https://opentelemetry.io/community/)
 - [OpenAPI Initiative](https://www.openapis.org/)
 
