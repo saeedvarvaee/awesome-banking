@@ -1,0 +1,62 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+
+const read = (path) => readFile(new URL('../' + path, import.meta.url), 'utf8');
+const readJson = async (path) => JSON.parse(await read(path));
+
+test('package declares a supported Node runtime and reproducible npm scripts', async () => {
+  const pkg = await readJson('package.json');
+  const lock = await readJson('package-lock.json');
+  assert.match(pkg.engines?.node ?? '', />=22\.23\.4/);
+  assert.equal(pkg.packageManager?.split('@')[0] ?? 'npm', 'npm');
+  assert.equal(lock.name, pkg.name);
+  assert.ok(lock.lockfileVersion >= 3);
+  for (const script of ['check', 'build', 'test:unit', 'test:site', 'check:action-pins']) {
+    assert.ok(pkg.scripts?.[script], `Missing required package script: ${script}`);
+  }
+});
+
+test('Astro production configuration remains static and GitHub Pages aware', async () => {
+  const config = await read('astro.config.mjs');
+  assert.match(config, /site:\s*['"]https:\/\/saeedvarvaee\.github\.io['"]/);
+  assert.match(config, /base:\s*['"]\/awesome-banking['"]/);
+  assert.match(config, /output:\s*['"]static['"]/);
+  assert.match(config, /trailingSlash:\s*['"]always['"]/);
+});
+
+test('TypeScript configuration extends Astro strict mode', async () => {
+  const tsconfig = await readJson('tsconfig.json');
+  assert.equal(tsconfig.extends, 'astro/tsconfigs/strict');
+  assert.equal(tsconfig.compilerOptions?.checkJs, true);
+});
+
+test('pull-request CI delegates to the reusable quality gate', async () => {
+  const workflow = await read('.github/workflows/ci.yml');
+  assert.match(workflow, /pull_request:/);
+  assert.match(workflow, /uses:\s*\.\/\.github\/workflows\/quality-gate\.yml/);
+  assert.match(workflow, /contents:\s*read/);
+});
+
+test('production deployment depends on quality gate and targets main only', async () => {
+  const workflow = await read('.github/workflows/deploy.yml');
+  assert.match(workflow, /push:\s*\n\s+branches:\s*\n\s+- main/);
+  assert.match(workflow, /needs:\s*quality-gate/);
+  assert.match(workflow, /if:\s*github\.ref == 'refs\/heads\/main'/);
+  assert.match(workflow, /pages:\s*write/);
+  assert.match(workflow, /id-token:\s*write/);
+});
+
+test('workflow sources avoid pull_request_target and broad write-all permissions', async () => {
+  const workflows = [
+    'ci.yml', 'deploy.yml', 'quality-gate.yml', 'codeql.yml',
+    'editorial-review.yml', 'generate-topic-locales.yml',
+    'lighthouse-performance.yml', 'lighthouse.yml',
+    'markdown-link-audit.yml', 'monitor-resources.yml', 'validate-citation.yml',
+  ];
+  for (const name of workflows) {
+    const source = await read('.github/workflows/' + name);
+    assert.doesNotMatch(source, /pull_request_target:/, name + ' must not execute untrusted PR code with privileged context');
+    assert.doesNotMatch(source, /permissions:\s*write-all/, name + ' must not request write-all permissions');
+  }
+});
