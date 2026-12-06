@@ -20,16 +20,16 @@ The route is statically generated for all seven configured locales: English, Per
 
 ## Catalogue model
 
-- The canonical Markdown source contains 376 illustrated catalogue entries.
-- There are 361 unique normalized titles and 362 unique title-author pairs.
-- The catalogue source and Domain 28 mirror contain the same 376 illustrated rows in the same order.
-- The route adds eight featured titles separately, producing 384 visible book cards before filtering.
+- The canonical Markdown source contains 418 illustrated catalogue entries.
+- There are 403 unique normalized titles and 404 unique title-author pairs.
+- The catalogue source and Domain 28 mirror contain the same 418 illustrated rows in the same order.
+- The route adds eight featured titles separately, producing 426 visible book cards before filtering.
 - Subject headings and book records remain in their original editorial language. The localized interface does not claim that every bibliographic title, author or note has been natively translated.
 - Cross-listing across subject sections is preserved. Repeated ISBNs are reported for editorial review, not blindly deleted.
 
 ## Section 04 completion
 
-The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 376-row catalogue.
+The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 418-row catalogue.
 
 ## Route capabilities
 
@@ -74,9 +74,9 @@ The same quality gate runs the Astro type check, production build and `npm run t
 
 The following evidence was checked against GitHub Actions for the current `main` head on 2026-12-06:
 
-- **Commit:** [`020753c0f162bd18a38ddd032189149386262032`](https://github.com/saeedvarvaee/awesome-banking/commit/020753c0f162bd18a38ddd032189149386262032)
+- **Commit:** [`4de84c1cfa51529a99d58ac20cbbed09bf6032d8`](https://github.com/saeedvarvaee/awesome-banking/commit/4de84c1cfa51529a99d58ac20cbbed09bf6032d8)
 - **Workflow:** Verify and deploy GitHub Pages
-- **Run:** [`47647055084`](https://github.com/saeedvarvaee/awesome-banking/actions/runs/47647055084), run number 157
+- **Run:** [`47700193466`](https://github.com/saeedvarvaee/awesome-banking/actions/runs/47700193466)
 - **Quality-gate job:** passed
 - **Bookshelf validation step:** passed
 - **Astro type-check step:** passed
@@ -97,7 +97,7 @@ This audit does not claim that all 357 unique remote cover URLs were fetched suc
 ## Preservation
 
 - No catalogue entries were deleted.
-- The 376 canonical catalogue rows remain intact, apart from the four documented bibliographic corrections.
-- The Domain 28 mirror remains row-for-row synchronized.
-- The eight featured titles remain separate from the 376-entry grouped catalogue.
+- The 418 canonical catalogue rows remain intact, apart from the documented bibliographic corrections.
+- The Domain 28 mirror remains row-for-row synchronized at 418 illustrated entries.
+- The eight featured titles remain separate from the 418-entry grouped catalogue.
 - Existing publisher and library access links were retained except for the three corrected ISBN-specific record URLs and the corrected Lords of Finance edition link.

@@ -330,7 +330,7 @@ Knowledge is more useful when it is structured, shared, and continuously improve
 
 **Explore. Learn. Research. Build. Contribute.**
 
-[Star the Repository](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[Star the Repository](https://github.com/saeedvarvaee/awesome-banking)
 · [Report an Issue](https://github.com/saeedvarvaee/awesome-banking/issues)
 · [Contribute](https://github.com/saeedvarvaee/awesome-banking/pulls)
 
