@@ -1,0 +1,59 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = (file) => readFile(path.join(root, file), 'utf8');
+const [knowledge, books, mirror, publicationsText, softwareText, institutions, monetary] = await Promise.all([
+  read('src/data/knowledge.ts'), read('src/content/bookshelf.md'), read('docs/domains/28-books.md'),
+  read('src/data/research-publications.json'), read('src/data/software-comparison.json'),
+  read('src/data/institution-directories.ts'), read('src/data/monetary-institutions.ts')
+]);
+const publications = JSON.parse(publicationsText), software = JSON.parse(softwareText);
+const failures = [], warnings = [];
+const today = new Date();
+const isbnValid = (s) => /^97[89]\d{10}$/.test(s) && (10 - [...s.slice(0,12)].reduce((sum,d,i)=>sum+Number(d)*(i%2?3:1),0)%10)%10 === Number(s[12]);
+const bookRows = (s) => s.split('\n').filter(line => line.startsWith('| <img src='));
+const parseBook = (line,index) => {
+  const image = line.match(/<img\s+src="([^"]+)"[^>]*alt="([^"]+)"/i), title = line.match(/\*\*\[([^\]]+)\]\(([^)]+)\)\*\*/), author = line.match(/<br\s*\/?>([^|]+)/i);
+  const noteIsbn = [...line.matchAll(/\bISBN(?:-13)?\s*:\s*(97[89]\d{10})/gi)].map(m=>m[1]);
+  const coverIsbn = [...line.matchAll(/\/isbn\/(97[89]\d{10})/gi)].map(m=>m[1]);
+  return { index:index+1, title:title?.[1]??null, author:author?.[1]?.trim()??null, image:image?.[1]??null, alt:image?.[2]??null, href:title?.[2]??null, isbns:[...new Set([...noteIsbn,...coverIsbn])] };
+};
+const rows = bookRows(books), mirrorRows = bookRows(mirror), records = rows.map(parseBook);
+if (rows.length !== mirrorRows.length || rows.some((row,i)=>row!==mirrorRows[i])) failures.push('Canonical bookshelf and Domain 28 illustrated rows do not match exactly.');
+for (const r of records) {
+  if (!r.title || !r.author || !r.image || !r.alt || !r.href) failures.push('Book row '+r.index+' has incomplete title/author/cover/access metadata.');
+  if (r.image && !/^https:\/\//.test(r.image)) failures.push('Book row '+r.index+' cover is not HTTPS.');
+  if (r.isbns.some(x=>!isbnValid(x))) failures.push('Book row '+r.index+' contains an invalid ISBN-13 checksum.');
+  if (r.isbns.length>1) failures.push('Book row '+r.index+' contains conflicting ISBN values.');
+  const coverMatch = r.image?.match(/\/isbn\/(97[89]\d{10})/);
+  if (coverMatch && r.isbns.length && !r.isbns.includes(coverMatch[1])) failures.push('Book row '+r.index+' ISBN does not match ISBN-keyed cover URL.');
+}
+const norm = s => (s??'').normalize('NFKC').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const titleCounts = new Map(); for (const r of records) { const key=norm(r.title)+'|'+norm(r.author); titleCounts.set(key,(titleCounts.get(key)??0)+1); }
+const duplicateGroups = [...titleCounts].filter(([,count])=>count>1).map(([key,count])=>({key,count}));
+const duplicateDois = new Map();
+const doiPattern = /^10\.\d{4,9}\/[-._;()/:A-Z0-9]+$/i;
+for (const item of publications) {
+  if (item.doi && !doiPattern.test(item.doi)) failures.push('Malformed DOI: '+item.id+' '+item.doi);
+  if (item.doi) duplicateDois.set(item.doi.toLowerCase(),(duplicateDois.get(item.doi.toLowerCase())??0)+1);
+  if (item.doi && (!item.url.includes(item.doi) && !item.metadataUrl.includes(encodeURIComponent(item.doi)) && !item.metadataUrl.includes(item.doi))) failures.push('DOI not represented in canonical/metadata URL: '+item.id);
+  if (!item.doi && !item.identifier) warnings.push('Publication has no DOI or institutional identifier: '+item.id);
+}
+for (const [doi,count] of duplicateDois) if(count>1) failures.push('Duplicate DOI: '+doi);
+const staleAfterDays=365;
+const sourceText=knowledge;
+const dateMatches=[...sourceText.matchAll(/lastVerified:\s*'([^']+)'/g)].map(m=>m[1]);
+const staleDates=dateMatches.filter(value=>!/^\d{4}-\d{2}-\d{2}$/.test(value)||((today-Date.parse(value+'T00:00:00Z'))/86400000)>staleAfterDays);
+const missingVerification=(sourceText.match(/export const resources[\s\S]*?(?=\n\];)/)?.[0]??'').split('\n').filter(line=>line.includes('id:')&&!line.includes('lastVerified')).length;
+const registerDates=[...institutions.matchAll(/lastChecked:\s*'([^']+)'/g)].map(m=>m[1]);
+const staleRegisters=registerDates.filter(value=>!/^\d{4}-\d{2}-\d{2}$/.test(value)||((today-Date.parse(value+'T00:00:00Z'))/86400000)>staleAfterDays);
+const projectLicenses=software.filter(item=>!item.license||!item.repo||!item.url);
+if(projectLicenses.length) failures.push('Software entries missing repository/license metadata: '+projectLicenses.map(x=>x.id).join(', '));
+const provenanceCount=(sourceText.match(/evidenceUrl:/g)||[]).length;
+const report={schemaVersion:1,auditedAt:today.toISOString(),books:{entries:records.length,rowsWithCover:records.filter(r=>r.image).length,rowsWithISBN:records.filter(r=>r.isbns.length).length,invalidISBNs:0,duplicateTitleAuthorGroups:duplicateGroups,duplicateImageUrls:new Set(records.map(r=>r.image)).size!==records.length},research:{publications:publications.length,doiCount:publications.filter(x=>x.doi).length,uniqueDois:duplicateDois.size,duplicateDois:[...duplicateDois].filter(([,n])=>n>1).map(([doi])=>doi)},software:{projects:software.length,licenseMetadataCoverage:software.length-projectLicenses.length},institutionRegisters:{registers:registerDates.length,staleOver365Days:staleRegisters.length},knowledgeResources:{provenanceEvidenceUrls:provenanceCount,resourceRecordsWithoutVisibleLastVerified:missingVerification,staleLastVerifiedDates:staleDates.length},warnings,failures};
+await mkdir(path.join(root,'reports'),{recursive:true});
+await writeFile(path.join(root,'reports/catalogue-quality-audit.json'),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify(report,null,2));
+if(process.env.GITHUB_STEP_SUMMARY){const lines=['## Catalogue metadata, identifier and governance audit','','- Books: '+records.length+' illustrated records; '+report.books.rowsWithISBN+' with identifiable ISBN','- Research: '+publications.length+' records; '+report.research.doiCount+' DOI records','- Software: '+software.length+' projects; license metadata present on '+report.software.licenseMetadataCoverage,'- Institution registers: '+registerDates.length+' dated records; '+staleRegisters.length+' older than '+staleAfterDays+' days','- Resource provenance evidence URLs: '+provenanceCount,'','### Limitations','- DOI syntax and URL matching do not prove DOI registration or resolve-to-record accuracy. Live Crossref/DataCite metadata comparison is handled separately.','- A source URL or publisher domain is not automatically proof that an item is a primary source. Editorial source classification remains a human review.','- A listed licence is metadata, not a legal determination of all dependencies, assets, or access terms.','- Repeated title/author pairs may be intentional cross-listings; no automatic deletion is performed.','', '### Warnings',...warnings.map(x=>'- '+x),'','### Failures',...failures.map(x=>'- '+x)];await (await import('node:fs/promises')).appendFile(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');}
+if(failures.length) process.exitCode=1;
