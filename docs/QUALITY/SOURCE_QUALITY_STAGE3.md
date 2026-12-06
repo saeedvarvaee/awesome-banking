@@ -19,7 +19,7 @@ A primary-source classification requires an appropriate first-party publisher, r
 
 Repeated title-author pairs can be deliberate cross-listings across subject groups. They are reported for editorial review and must not be automatically deleted. Repeated ISBNs and image URLs are likewise flagged for context-sensitive review.
 
-Licence metadata is not legal advice and must not be inferred from public availability. Repository SPDX labels do not cover every dependency, bundled asset, hosted service, or third-party dataset. Book-cover display does not grant republication rights.
+Licence metadata is not legal advice and must not be inferred from public availability. Repository SPDX labels do not cover every dependency, bundled asset, hosted service, or third-party dataset. The 140-entry open-source discovery catalogue does not yet store per-record licence or access fields; upstream repository licence metadata is checked separately by the GitHub maintenance workflow. The 376-book catalogue has a general copyright/access policy but does not yet classify lawful access status on every individual title. These are explicit editorial follow-up gaps, not completed rights clearances. Book-cover display does not grant republication rights.
 
 ## Human review still required
 
