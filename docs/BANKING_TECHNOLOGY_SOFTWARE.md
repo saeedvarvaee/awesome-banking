@@ -37,7 +37,7 @@ Typical functions include party/customer master, account opening, product config
 ### Global and enterprise platforms
 - [Temenos Core](https://www.temenos.com/products/core-banking/)
 - [Oracle Financial Services / FLEXCUBE](https://www.oracle.com/financial-services/)
-- [Infosys Finacle](https://www.edgeverve.com/finacle/)
+- [Infosys Finacle](https://www.finacle.com/)
 - [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs)
 - [FIS](https://www.fisglobal.com/)
 - [Fiserv](https://www.fiserv.com/)
@@ -84,7 +84,7 @@ Platforms:
 - [Backbase](https://www.backbase.com/) — engagement banking and digital journeys.
 - [Q2](https://www.q2.com/) and [Alkami](https://www.alkami.com/) — digital banking.
 - [CR2](https://www.cr2.com/) — digital banking and card services.
-- [Temenos Digital](https://www.temenos.com/), [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) and [Finacle Digital Engagement](https://www.edgeverve.com/finacle/).
+- [Temenos Digital](https://www.temenos.com/), [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) and [Finacle Digital Engagement](https://www.finacle.com/).
 - [nCino](https://www.ncino.com/) — cloud banking and commercial lending workflows.
 - [Salesforce Financial Services Cloud](https://www.salesforce.com/financial-services/) and [Microsoft Dynamics 365](https://www.microsoft.com/en-us/dynamics-365/) — CRM and relationship management.
 

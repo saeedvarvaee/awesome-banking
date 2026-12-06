@@ -64,7 +64,7 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Swiss National Bank | [Research](https://www.snb.ch/en/publications) | [Data portal](https://data.snb.ch/en) |
 | Sveriges Riksbank | [Research](https://www.riksbank.se/en-gb/press-and-published/) | [Statistics](https://www.riksbank.se/en-gb/statistics/) |
 | Bank of Japan | [Research and publications](https://www.boj.or.jp/en/research/) | [Statistics](https://www.boj.or.jp/en/statistics/) |
-| People's Bank of China | [Publications](http://www.pbc.gov.cn/en/3688110/index.html) | [Statistics](http://www.pbc.gov.cn/en/3688241/index.html) |
+| People's Bank of China | [Publications](https://www.pbc.gov.cn/en/3688006/index.html) | [Statistics](http://www.pbc.gov.cn/en/3688241/index.html) |
 | Reserve Bank of India | [Research](https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx) | [Database on Indian Economy](https://data.rbi.org.in/) |
 | Reserve Bank of Australia | [Research](https://www.rba.gov.au/publications/rdp/) | [Statistical tables](https://www.rba.gov.au/statistics/tables/) |
 | Reserve Bank of New Zealand | [Research](https://www.rbnz.govt.nz/research-and-publications) | [Statistics](https://www.rbnz.govt.nz/statistics) |

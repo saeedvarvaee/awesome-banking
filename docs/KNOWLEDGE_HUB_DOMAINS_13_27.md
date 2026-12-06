@@ -2744,7 +2744,7 @@ A technology map of the systems, infrastructure, platforms, standards, vendors a
 **Global enterprise and universal-bank platforms**
 - [Temenos Core](https://www.temenos.com/products/core-banking/) — core banking and universal banking capabilities.
 - [Oracle Financial Services / FLEXCUBE](https://www.oracle.com/financial-services/) — core banking, digital banking and financial-services applications.
-- [Infosys Finacle](https://www.edgeverve.com/finacle/) — core, digital engagement, payments and ecosystem services.
+- [Infosys Finacle](https://www.finacle.com/) — core, digital engagement, payments and ecosystem services.
 - [TCS BaNCS](https://www.tcs.com/what-we-do/products-platforms/tcs-bancs) — banking, payments, securities and financial-market platforms.
 - [FIS](https://www.fisglobal.com/) — banking, payments, processing and financial technology.
 - [Fiserv](https://www.fiserv.com/) — account processing, payments, cards and merchant services.
@@ -2790,7 +2790,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [CR2](https://www.cr2.com/) — digital banking and card services.
 - [Temenos Digital](https://www.temenos.com/) — digital engagement capabilities.
 - [Oracle Banking Digital Experience](https://www.oracle.com/financial-services/banking/digital-experience/) — digital banking channels.
-- [Finacle Digital Engagement](https://www.edgeverve.com/finacle/) — omnichannel digital banking.
+- [Finacle Digital Engagement](https://www.finacle.com/) — omnichannel digital banking.
 - [Comarch Finance](https://www.comarch.com/finance/) — digital financial services.
 - [nCino](https://www.ncino.com/) — cloud banking, commercial lending and relationship workflows.
 - [Salesforce Financial Services Cloud](https://www.salesforce.com/financial-services/) and [Microsoft Dynamics 365](https://www.microsoft.com/en-us/dynamics-365) — CRM and relationship management platforms.

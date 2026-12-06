@@ -569,7 +569,7 @@ The country framework above identifies the competent public bodies. For institut
 - [APRA register of authorised deposit-taking institutions](https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions) — Australian ADIs and authorised banking entities.
 - [Reserve Bank of India — lists of banks](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3657) — official banking lists; confirm the latest RBI publication.
 - [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid) — MAS-regulated financial institutions and their regulated activities.
-- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — authorised institutions and local representative offices.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices) — authorised institutions and local representative offices.
 - [Japan Financial Services Agency](https://www.fsa.go.jp/en/) — supervisory information and registers for regulated financial businesses.
 
 ### Middle East and Africa
@@ -608,7 +608,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 
 - [APRA — authorised deposit-taking institutions](https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions) — Australian-owned ADIs, foreign subsidiary banks and foreign bank branches. The published page is dated; check its current update date.
 - [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid/institution) — searchable directory by institution, sector, licence type and regulated activity. A single institution may hold multiple licences, so licence counts are not institution counts.
-- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
 
 #### Middle East
 
