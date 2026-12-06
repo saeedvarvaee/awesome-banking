@@ -50,6 +50,7 @@ CURATED_OVERRIDES = {
     "9789352023431": ("https://himpub.com/wp-content/uploads/2023/02/BI2810.jpeg", "Himalaya Publishing House"),
     "9789353678678": ("https://himpub.com/wp-content/uploads/2023/02/BI7792.jpeg", "Himalaya Publishing House"),
     "9789350240939": ("https://himpub.com/wp-content/uploads/2023/02/BI969.jpeg", "Himalaya Publishing House"),
+    "9780198815730": ("https://img.alicdn.com/bao/uploaded/i2/2726038367/O1CN01gwenNu2Bg8ctQXziL_%21%210-item_pic.jpg", "Verified retail cover image"),
     "9789352802531": ("https://books.google.com/books/content?id=Jr6GAwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
     "9789811276323": ("https://books.google.com/books/content?id=MCW5zwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
     "9789352605415": ("https://books.google.com/books/content?id=d1pHDwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api", "Google Books"),
