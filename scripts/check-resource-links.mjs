@@ -20,7 +20,7 @@ function extractObjects(source, marker) {
     const c = source[i], n = source[i + 1];
     if (line) { if (c === '\n') line = false; continue; }
     if (block) { if (c === '*' && n === '/') { block = false; i++; } continue; }
-    if (quote) { if (escaped) { escaped = false; continue; } if (c === '\\\\') { escaped = true; continue; } if (c === quote) quote = null; continue; }
+    if (quote) { if (escaped) { escaped = false; continue; } if (c === '\\') { escaped = true; continue; } if (c === quote) quote = null; continue; }
     if (c === '/' && n === '/') { line = true; i++; continue; }
     if (c === '/' && n === '*') { block = true; i++; continue; }
     if (c === "'" || c === '"' || c === '`') { quote = c; continue; }
