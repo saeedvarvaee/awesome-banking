@@ -141,7 +141,8 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-047"></a>
+
+<a id="project-
 <details>
 <summary><strong>#047 · MIT OpenCBDC</strong> — An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.</summary>
 
