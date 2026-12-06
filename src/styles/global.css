@@ -468,4 +468,4 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 
 /* Reserve image geometry when a source cannot provide intrinsic dimensions.
    The auto keyword preserves the natural ratio whenever it is available. */
-img:not([width]):not([height]) { aspect-ratio: auto 16 / 9; }
+img:not([width][height]) { aspect-ratio: auto 16 / 9; }
