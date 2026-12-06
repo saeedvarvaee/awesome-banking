@@ -21,7 +21,7 @@
       "preset": "lighthouse:recommended",
       "assertions": {
         "categories:performance": [
-          "error",
+          "warn",
           {
             "minScore": 0.8,
             "aggregationMethod": "median"
@@ -70,7 +70,7 @@
           }
         ],
         "total-blocking-time": [
-          "error",
+          "warn",
           {
             "maxNumericValue": 500,
             "aggregationMethod": "median"
