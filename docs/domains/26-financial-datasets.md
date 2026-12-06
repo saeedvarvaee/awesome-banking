@@ -85,7 +85,7 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives-activities/index-quarterly-report-on-bank-trading-and-derivatives-activities.html) — US bank derivatives and trading activity.
 - [OpenFIGI](https://www.openfigi.com/) — instrument identifier mapping.
 - [GLEIF LEI API](https://www.gleif.org/en/lei-data/gleif-api) — global legal-entity identifiers and reference data.
-- [ESMA Data](https://www.esma.europa.eu/market-analysis/data) — EU securities, funds, derivatives and supervisory datasets.
+- [ESMA Data](https://www.esma.europa.eu/esmas-activities/data/statistical-information) — EU securities, funds, derivatives and supervisory datasets.
 - [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
 ### 26.4 Company financials, filings, ownership and private markets
