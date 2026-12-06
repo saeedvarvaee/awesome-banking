@@ -125,10 +125,10 @@ for (const relativePath of editorialMarkdownPaths) {
     if (error?.code === 'ENOENT') continue;
     throw error;
   }
-  const prose = markdown.replace(/```[\\s\\S]*?```/g, '');
-  const urls = [...new Set([...prose.matchAll(/https?:\\/\\/[^\\s)>\\]]+/g)]
-    .map((match) => match[0].replace(/[.,;:]+$/, ''))
-    .filter((url) => !url.includes('translate.google.com')))];
+  const prose = markdown.replace(/\x60\x60\x60[\s\S]*?\x60\x60\x60/g, '');
+  const urls = [...new Set(prose.match(/https?:\/\/[^\s)>\]]+/g) ?? [])]
+    .map((url) => url.replace(/[.,;:]+$/, ''))
+    .filter((url) => !url.includes('translate.google.com'));
   urls.forEach((url, index) => {
     if (knownResourceUrls.has(url) || seenEditorialUrls.has(url)) return;
     seenEditorialUrls.add(url);
