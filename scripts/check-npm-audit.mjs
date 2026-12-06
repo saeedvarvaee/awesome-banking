@@ -22,7 +22,7 @@ try {
 }
 
 mkdirSync('reports', { recursive: true });
-writeFileSync('reports/npm-audit.json', JSON.stringify(report, null, 2) + '\\n');
+writeFileSync('reports/npm-audit.json', JSON.stringify(report, null, 2) + '\n');
 
 if (report.error) {
   console.error('npm audit API error:', report.error.summary || report.error.code || 'unknown error');
