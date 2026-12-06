@@ -118,7 +118,8 @@ if (fallbackAssets.length < 5) failures.push('Book route does not reference all 
 if (route.includes('`${base}/images/book-covers/')) failures.push('Book route still contains unsafe BASE_URL concatenation for fallback covers.');
 if (!route.includes("data-fallback-src={localAsset('images/book-covers/awesome-banking-default.svg')}")) failures.push('Featured books do not use the normalized local fallback path.');
 if (!route.includes('findGoogleBooksCover')) failures.push('Catalogue cards do not attempt a title-aware Google Books cover recovery.');
-if (!route.includes('banking-fundamentals-covers.json')) failures.push('Catalogue cards do not load the verified cover manifest.');
+if (!route.includes('bookCoverManifest') || !route.includes('coverForBook(book, group.title)')) failures.push('Catalogue cards do not render from the Python-generated local cover manifest.');
+if (!route.includes("resolved?.kind === 'generated-placeholder'")) failures.push('Catalogue cards do not distinguish original artwork from publisher cover images.');
 if (!route.includes('data-cover-title={book.title}') || !route.includes('data-cover-author={book.author}')) failures.push('Catalogue cover images are missing title/author recovery metadata.');
 if (!route.includes('decoding="async"') || !route.includes('referrerpolicy="no-referrer"')) failures.push('Catalogue cover images are missing async decoding or referrer privacy attributes.');
 for (const asset of new Set(fallbackAssets)) {
