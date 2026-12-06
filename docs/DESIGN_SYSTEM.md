@@ -42,7 +42,7 @@ LinkedIn: https://www.linkedin.com/in/saeedvarvaee/
 
 GitHub: https://github.com/saeedvarvaee
 
-Instagram: https://www.instagram.com/seed_varvaee/
+Instagram: https://www.instagram.com/saeed_varvaee/
 
 WhatsApp username link: https://wa.me/Saeedvarvaee
 
