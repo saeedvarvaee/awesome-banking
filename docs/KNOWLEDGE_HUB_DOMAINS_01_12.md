@@ -1986,7 +1986,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [Basel Consolidated Guidelines](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines)
 - [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
-- [European Banking Authority — Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis)
+- [European Banking Authority — Risk Analysis and Data](https://www.eba.europa.eu/risk-and-data-analysis)
 - [Federal Reserve — Supervision and Regulation](https://www.federalreserve.gov/supervisionreg.htm)
 - [OCC — Comptroller’s Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html)
 - [Financial Stability Board](https://www.fsb.org/)
@@ -2560,7 +2560,7 @@ This domain is not a trading-strategy list. It connects instrument mechanics, is
 
 **Official learning and research**
 
-- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/pubdocs/pdf/ioscopd561.pdf)
 - [BIS / CPMI — Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [World Federation of Exchanges — Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [SEC Investor.gov — Investment Products](https://www.investor.gov/introduction-investing/investing-basics/investment-products)
@@ -2595,7 +2595,7 @@ Start with market participants and legal claims, then learn instrument cash flow
 
 ### Primary reference links
 
-- [IOSCO Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO Principles](https://www.iosco.org/library/pubdocs/pdf/ioscopd561.pdf)
 - [BIS CPMI-IOSCO PFMI](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [WFE Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [CME Education](https://www.cmegroup.com/education)
@@ -3435,7 +3435,7 @@ A global professional reference to digital-only banks, challenger banks, fintech
 - [Mifos](https://mifos.org/) · [Mojaloop](https://mojaloop.io/) · [Open Bank Project](https://www.openbankproject.com/)
 - [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Alloy](https://docs.alloy.com/) · [Marqeta](https://www.marqeta.com/docs)
 - [FIDO Passkeys](https://fidoalliance.org/passkeys/) · [NIST CSF 2.0](https://www.nist.gov/cyberframework)
-- [OCC Charters](https://www.occ.treas.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf)
+- [OCC Charters](https://www.occ.treas.gov/publications-and-resources/publications/charters-and-licensing-pubs/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf)
 
 ### 12.9 Applied projects
 1. Map legal entities, licences, funds flow, ledger and deposit/safeguarding arrangements.
