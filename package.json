@@ -32,7 +32,8 @@
     "check:responsive": "node scripts/check-responsive-design.mjs",
     "test:unit": "node --test scripts/lib/*.test.mjs",
     "check:action-pins": "node scripts/check-action-pins.mjs",
-    "resolve:book-covers": "python scripts/resolve-book-covers.py"
+    "resolve:book-covers": "python scripts/resolve-book-covers.py",
+    "check:book-metadata-governance": "node scripts/check-book-metadata-governance.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
