@@ -41,7 +41,7 @@ A curated international media directory for banking, central banking, financial 
 ### Banking and Financial Industry Media
 
 - [The Banker](https://www.thebanker.com/) — International banking, bank rankings, financial institutions, regulation, technology and executive interviews.
-- [Finextra](https://www.finextra.com/latest-videos) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
+- [Finextra](https://www.youtube.com/@FinextraResearch) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
 - [FinTech Futures](https://www.fintechfutures.com/) — Banking transformation, fintech business models, payments, lending, digital identity and financial infrastructure.
 - [Tearsheet](https://tearsheet.co/) — Digital banking, embedded finance, payments, fintech business models and financial-services product strategy.
 - [American Banker](https://www.americanbanker.com/) — US banking, bank regulation, community banks, payments, technology and executive developments.
