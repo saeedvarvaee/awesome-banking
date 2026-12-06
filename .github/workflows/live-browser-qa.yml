@@ -52,7 +52,7 @@ jobs:
         run: npm run build
 
       - name: Start local preview for pull-request validation
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
         run: |
           npm run preview -- --host 127.0.0.1 --port 4321 > /tmp/astro-preview.log 2>&1 &
           for attempt in $(seq 1 30); do
