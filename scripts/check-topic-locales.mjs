@@ -1,4 +1,5 @@
 import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import ts from 'typescript';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
@@ -8,6 +9,7 @@ const source = await readFile(sourcePath, 'utf8');
 const localeData = JSON.parse(await readFile(localePath, 'utf8'));
 const resourceLocaleSource = await readFile(resourceLocalePath, 'utf8');
 const failures = [];
+const fingerprint = (value) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
 function keyOf(name) {
   return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null;
@@ -45,7 +47,7 @@ if (categories.length !== 35) failures.push('Expected 35 canonical categories, f
 if (!Array.isArray(resources) || resources.length === 0) failures.push('Canonical resource registry is empty or unreadable.');
 if (new Set(resources.map((resource) => resource.id)).size !== resources.length) failures.push('Canonical resource IDs are not unique.');
 const totalTopics = categories.reduce((sum, category) => sum + category.topics.length, 0);
-if (localeData.schemaVersion !== 1) failures.push('Unsupported topic locale schema version.');
+if (localeData.schemaVersion !== 2) failures.push('Unsupported topic locale schema version.');
 if (localeData.translationMethod !== 'Google Translate web endpoint; machine-generated') failures.push('Translation method metadata is missing or inaccurate.');
 if (localeData.reviewStatus !== 'pending-native-speaker-review') failures.push('Machine translation review status must remain explicit.');
 if (localeData.sourceCategoryCount !== categories.length) failures.push('Generated category count does not match the canonical registry.');
@@ -60,6 +62,8 @@ for (const locale of expectedLocales) {
   if (!records || Object.keys(records).length !== categories.length) failures.push('Missing/incomplete category registry for ' + locale);
   for (const category of categories) {
     const item = records?.[category.id];
+    const expectedFingerprint = fingerprint({ title: category.title, description: category.description, topics: category.topics });
+    if (localeData.sourceFingerprints?.categories?.[category.id] !== expectedFingerprint) failures.push('Stale or untracked source fingerprint: ' + locale + '/' + category.id);
     if (!item) {
       failures.push('Missing category ' + category.id + ' in ' + locale);
       continue;
@@ -83,6 +87,7 @@ for (const locale of expectedLocales) {
   if (!titles || Object.keys(titles).length !== resources.length) failures.push('Missing/incomplete resource title registry for ' + locale);
   for (const resource of resources) {
     const title = titles?.[resource.id];
+    if (localeData.sourceFingerprints?.resourceTitles?.[resource.id] !== fingerprint(resource.title)) failures.push('Stale or untracked resource-title source fingerprint: ' + resource.id + '/' + locale);
     if (typeof title !== 'string' || !title.trim()) {
       failures.push('Missing localized resource title: ' + resource.id + '/' + locale);
       continue;
