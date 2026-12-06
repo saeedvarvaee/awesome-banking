@@ -57,7 +57,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .section-body > p { max-width: var(--reading-width); margin: 1.5rem 0 0; color: #475467; font-size: 1.08rem; line-height: 1.9; }
 .scope-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 2.5rem; margin-top: 3rem; }
 .scope-item { padding-top: 1.2rem; border-top: 1px solid var(--color-border); }
-.scope-item > span { color: #98763A; font-family: var(--font-mono); font-size: .75rem; }
+.scope-item > span { color: #806027; font-family: var(--font-mono); font-size: .75rem; }
 .scope-item h3 { margin: .8rem 0 .5rem; font-size: 1.1rem; letter-spacing: -.02em; }
 .scope-item p { margin: 0; color: #667085; font-size: .94rem; line-height: 1.8; }
 .site-footer { color: #D0D5DD; background: var(--color-ink); }
@@ -101,7 +101,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .knowledge-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
 .knowledge-card { min-height:280px; display:flex; flex-direction:column; padding:1.4rem; border:1px solid var(--color-border); background:#fff; text-decoration:none; transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
 .knowledge-card:hover { transform:translateY(-3px); border-color:#c5a15d; box-shadow:0 14px 36px rgb(11 18 32 / 7%); }
-.knowledge-card-index { color:#98763a; font: .75rem var(--font-mono); }
+.knowledge-card-index { color:#806027; font: .75rem var(--font-mono); }
 .knowledge-card h3 { margin:1rem 0 .55rem; font-size:1.12rem; line-height:1.35; }
 .knowledge-card p { margin:0; color:#667085; font-size:.9rem; line-height:1.7; }
 .knowledge-card-topics { margin-top:auto; padding-top:1.25rem; color:#596579; font-size:.72rem; line-height:1.6; }
@@ -124,7 +124,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .category-resources>h2 { margin-bottom:1.5rem; }
 .resource-card { padding:1.35rem 0; border-top:1px solid var(--color-border); }
 .resource-card-top, .resource-meta { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 1rem; color:#596579; font-size:.72rem; }
-.resource-card-top span:first-child { color:#98763a; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+.resource-card-top span:first-child { color:#806027; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
 .resource-card h3, .resource-card h2 { margin:.65rem 0; font-size:1.15rem; }
 .resource-card h3 a { text-decoration:none; }
 .resource-card p { color:#667085; font-size:.9rem; line-height:1.75; }
@@ -465,3 +465,37 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .skip-link{min-height:44px;display:inline-flex;align-items:center}
 .brand{min-height:44px}
 .primary-nav a{display:inline-flex;min-height:44px;align-items:center}
+
+
+/* WCAG 2.2 AA contrast corrections from the seven-locale accessibility review. */
+.books-page .books-featured .section-head > .eyebrow,
+.category-page > .eyebrow,
+.compare-tools-v2 .section-aside > span:nth-child(1),
+.home-section .section-aside > span:nth-child(1),
+.compare-tools-v2 .section-main > .section-overline,
+.research-feature > span,
+.publication-top,
+.publication-card dt,
+.software-heading,
+.software-card dt,
+.record-meta,
+.roadmap-index { color:#795c25 !important; }
+.compare-tools-v2 .section-aside > span:nth-child(3),
+.home-section .section-aside > span:nth-child(3),
+.repo-name,
+.publication-card .access-note,
+.roadmap-group-heading > div > p { color:#526174 !important; }
+.comparison-section-alt .section-kicker,
+.comparison-help,
+.comparison-footnote { color:#475569 !important; }
+.catalog-source > a,
+.catalog-source .google-translate-link { display:inline-flex; align-items:center; min-height:28px; padding-block:.25rem; }
+.careers-table-wrap { max-width:100%; overflow-x:auto; }
+.careers-table-wrap:focus-visible { outline:3px solid var(--color-link); outline-offset:3px; }
+
+/* Contrast fixes confirmed by the full 372-route axe scan. */
+.scope-v2 > .section-main > .section-overline,
+.scope-item-v2 > span,
+.governance-page article > span,
+a[href^="#glossary-"] > span { color:#76551f !important; }
+.project-library-inner > .section-kicker { color:#b8c2d1 !important; }

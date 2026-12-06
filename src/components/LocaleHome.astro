@@ -178,10 +178,10 @@ const creatorCreditCopy = {
         <a class="bookshelf-link" href={base + locale + '/knowledge/books/'}>Explore the banking bookshelf <span aria-hidden="true">↗</span></a>
       </div>
       <div class="bookshelf-covers" aria-label="Featured banking and financial history books">
-        <img src="https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg" alt="The Ascent of Money book cover" loading="lazy" />
-        <img src="https://covers.openlibrary.org/b/isbn/9780802144652-M.jpg" alt="The House of Morgan book cover" loading="lazy" />
-        <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" alt="The House of Rothschild book cover" loading="lazy" />
-        <img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" alt="Lords of Finance book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780143116172-M.jpg" width="120" height="180" alt="The Ascent of Money book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780802144652-M.jpg" width="120" height="180" alt="The House of Morgan book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780140286625-M.jpg" width="120" height="180" alt="The House of Rothschild book cover" loading="lazy" />
+        <img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" width="120" height="180" alt="Lords of Finance book cover" loading="lazy" />
       </div>
     </section>
     <section class="provenance-showcase" aria-labelledby="provenance-heading">
@@ -286,4 +286,10 @@ const creatorCreditCopy = {
 @media(max-width:850px){.roadmap-teaser{align-items:flex-start}.roadmap-teaser-mark{display:none}.home-section{grid-template-columns:1fr;gap:1.5rem}.section-aside{align-items:center}.featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pathways-grid{grid-template-columns:1fr}.pathway-card>p{min-height:0}.hero-side-note{display:none}.provenance-showcase{grid-template-columns:1fr}}
 @media(max-width:600px){.hero-v2{min-height:600px;padding-bottom:5rem}.hero-v2 h1{font-size:clamp(3rem,15vw,5rem)}.hero-bottomline{flex-wrap:wrap;justify-content:flex-start;gap:.7rem 1.2rem}.metric-strip{grid-template-columns:repeat(2,1fr);gap:1rem}.metric-strip>div{padding:.2rem .6rem}.metric-strip>div:nth-child(odd){border-inline-start:0;padding-inline-start:0}.metric-strip strong{font-size:1.55rem}.featured-grid,.scope-grid-v2{grid-template-columns:1fr}.featured-card{min-height:230px}.section-heading-row,.library-cta{align-items:flex-start;flex-direction:column}.library-cta .button-primary,.library-cta .button-outline{width:100%}.provenance-metrics>div{min-height:115px;padding:.85rem}.provenance-metrics strong{font-size:1.9rem}}
 @media(prefers-reduced-motion:reduce){.button-primary,.button-secondary,.button-outline,.featured-card{transition:none}}
+
+/* WCAG AA text contrast on light editorial surfaces. Dark hero surfaces retain the gold accent. */
+.home-v2 #about .section-overline,
+.home-v2 .featured-v2 .section-heading-row .section-overline { color:#795c25 !important; }
+.home-v2 .featured-v2 .featured-card .card-index,
+.home-v2 .featured-v2 .featured-card .card-topics { color:#795c25 !important; }
 </style>

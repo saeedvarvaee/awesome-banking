@@ -97,3 +97,7 @@
 .compare-tool-card a:hover{text-decoration:underline;text-underline-offset:.2em}
 .primary-nav{flex-wrap:wrap;gap:clamp(.55rem,1.6vw,1.35rem)}
 @media(max-width:700px){.primary-nav{flex-wrap:wrap;gap:.45rem .9rem}.compare-tools-grid{grid-template-columns:1fr}}
+
+/* WCAG AA body copy and supporting text. */
+.comparison-controls small,.comparison-help { color:#475569; }
+.comparison-footnote { color:#475569; }
