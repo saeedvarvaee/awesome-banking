@@ -120,14 +120,18 @@ def google_books_candidates(book: dict) -> list[str]:
 
 def verify_book(book: dict) -> dict:
     result = {**book, "verified_url": None, "image": None, "provider": None, "status": "missing", "errors": []}
+    source_is_valid = False
     try:
         result["image"] = inspect_image(book["source_url"])
         result["verified_url"] = book["source_url"]
         result["provider"] = urllib.parse.urlparse(book["source_url"]).netloc
         result["status"] = "verified-source"
-        return result
+        source_is_valid = True
     except Exception as error:
         result["errors"].append(f"source: {type(error).__name__}: {error}")
+    # Cross-check every title against Google Books, not only broken URLs. When a
+    # matching bibliographic result has a valid cover, prefer that title-aware
+    # image over an ISBN endpoint that might resolve to the wrong edition.
     try:
         candidates = google_books_candidates(book)
     except Exception as error:
@@ -140,7 +144,7 @@ def verify_book(book: dict) -> dict:
                 "verified_url": candidate,
                 "image": image,
                 "provider": "books.google.com",
-                "status": "verified-google-books-fallback",
+                "status": "verified-google-books-match" if source_is_valid else "verified-google-books-fallback",
             })
             return result
         except Exception as error:
