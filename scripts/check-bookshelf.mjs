@@ -8,13 +8,15 @@ const canonicalPath = path.join(root, 'src/content/bookshelf.md');
 const mirrorPath = path.join(root, 'docs/domains/28-books.md');
 const routePath = path.join(root, 'src/pages/[locale]/knowledge/books/index.astro');
 const auditPath = path.join(root, 'docs/BOOK_COVER_AUDIT.md');
+const coverManifestPath = path.join(root, 'src/data/book-cover-manifest.json');
 const failures = [];
 
-const [canonical, mirror, route, audit] = await Promise.all([
+const [canonical, mirror, route, audit, coverManifestText] = await Promise.all([
   readFile(canonicalPath, 'utf8'),
   readFile(mirrorPath, 'utf8'),
   readFile(routePath, 'utf8'),
   readFile(auditPath, 'utf8'),
+  readFile(coverManifestPath, 'utf8'),
 ]);
 
 function catalogueRows(source) {
@@ -62,6 +64,44 @@ const section01Source = section01Start >= 0
   ? canonical.slice(section01Start, section02Start >= 0 ? section02Start : undefined)
   : '';
 const section01Records = catalogueRows(section01Source).map(parseRow);
+
+let coverManifest;
+try {
+  coverManifest = JSON.parse(coverManifestText);
+  if (coverManifest.schemaVersion !== 1 || typeof coverManifest.covers !== 'object') {
+    failures.push('Book-cover manifest has an unsupported schema or missing covers map.');
+  }
+} catch {
+  failures.push('Book-cover manifest is not valid JSON.');
+  coverManifest = { covers: {} };
+}
+const section01CoverRecords = section01Records.map((record) => ({
+  ...record,
+  resolvedCover: coverManifest.covers?.[record.title],
+}));
+for (const record of section01CoverRecords) {
+  const resolved = record.resolvedCover;
+  if (!resolved?.path) {
+    failures.push('Section 01 book is missing a locally resolved cover asset: ' + record.title + '.');
+    continue;
+  }
+  if (!['publisher-cover', 'generated-placeholder'].includes(resolved.kind)) {
+    failures.push('Section 01 book has an unknown cover asset kind: ' + record.title + '.');
+  }
+  if (resolved.path.includes('..') || resolved.path.startsWith('/')) {
+    failures.push('Section 01 cover path is not a safe public-relative path: ' + record.title + '.');
+    continue;
+  }
+  if (!(await exists(path.join(root, 'public', resolved.path)))) {
+    failures.push('Section 01 local cover file does not exist: ' + resolved.path + '.');
+  }
+}
+const resolvedPublisherCovers = section01CoverRecords.filter((record) => record.resolvedCover?.kind === 'publisher-cover').length;
+const generatedCoverArtworks = section01CoverRecords.filter((record) => record.resolvedCover?.kind === 'generated-placeholder').length;
+if (section01CoverRecords.length !== 50 || resolvedPublisherCovers + generatedCoverArtworks !== 50) {
+  failures.push('Section 01 must have exactly 50 locally resolvable cover assets.');
+}
+
 const section01NewRecords = section01Records.slice(8);
 const section01Titles = new Set(section01Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' ')));
 const section01NewIsbns = section01NewRecords.flatMap((record) => record.isbns);
@@ -150,7 +190,8 @@ if (failures.length) {
 
 console.log(
   'Bookshelf validation passed: ' + records.length + ' mirrored catalogue rows, ' +
-  uniqueTitles + ' unique titles, ' + uniqueCovers + ' unique cover URLs, ' +
+  uniqueTitles + ' unique titles, ' + uniqueCovers + ' unique source cover URLs, ' +
+  resolvedPublisherCovers + ' downloaded publisher/library covers and ' + generatedCoverArtworks + ' clearly labelled original fallback artworks, ' +
   recordsWithIsbn + ' entries with valid ISBN-13 metadata, ' +
   repeatedIsbnCount + ' intentionally repeated ISBN identifiers, and ' +
   new Set(fallbackAssets).size + ' local fallback assets.'
