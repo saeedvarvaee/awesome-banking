@@ -68,8 +68,8 @@ CURATED_OVERRIDES = {
     "9780071268813": ("https://rezised-images.knhbt.cz/1920x1920/33271272.webp", "Knihobot book listing"),
     "9789350393277": ("https://www.mahavirlawhouse.com/book_images/Credit%20Appraisal-19%20web.jpg", "Mahavir Law House / Snow White Publications"),
     "9780899826820": ("https://images.isbndb.com/covers/9906883482508.jpg", "ISBNdb cover image, matched to ABA seventh edition"),
-    "9781118660195": ("https://www.worten.pt/i/e19522ce06a526e33b8ed7f5b04a702353181bd4", "Worten book cover image, matching Wiley fourth edition"),
-    "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association official cover"),
+    "9781118660195": ("https://books.google.com/books/content?id=n9UbCQAAQBAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books cover, verified Wiley fourth edition"),
+    "9780899827476": ("https://books.google.com/books/content?id=n3xPzQEACAAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books cover, verified ABA twelfth edition"),
     "9781292240336": ("https://image.ceneostatic.pl/data/products/127582498/i-introduction-to-banking-barbara-casu.jpg", "Pearson third-edition cover via Ceneo book listing"),
     "9789811276323": ("https://image.slidesharecdn.com/29239790-250524091104-5704a6ec/75/The-Economics-Of-Banking-4th-Edition-Kent-Matthews-Kent-Matthew-1-2048.jpg", "World Scientific fourth-edition cover image"),
     "9781909170117": ("https://ak-asset.jarir.com/akeneo-prod/asset/m1images/4/3/438511.jpg", "Jarir sixth-edition cover image"),
@@ -87,19 +87,32 @@ PALETTES = [
 
 
 def request_bytes(url: str, accept: str = "*/*") -> tuple[bytes, str] | None:
-    request = urllib.request.Request(
-        url,
-        headers={"User-Agent": USER_AGENT, "Accept": accept},
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-            content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
-            data = response.read(MAX_BYTES + 1)
-            if len(data) > MAX_BYTES:
+    parsed = urllib.parse.urlparse(url)
+    referer = f"{parsed.scheme}://{parsed.netloc}/"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": accept or "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": referer,
+    }
+    for attempt in range(3):
+        request = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
+                data = response.read(MAX_BYTES + 1)
+                if len(data) > MAX_BYTES:
+                    return None
+                return data, content_type
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 return None
-            return data, content_type
-    except (urllib.error.URLError, TimeoutError, ValueError, OSError):
-        return None
+            time.sleep(0.75 * (2 ** attempt))
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError):
+            if attempt == 2:
+                return None
+            time.sleep(0.5 * (2 ** attempt))
+    return None
 
 
 def image_extension(data: bytes, content_type: str) -> str | None:
