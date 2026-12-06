@@ -196,7 +196,8 @@ Every KPI needs a defined numerator, denominator, population, period, currency, 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-125"></a>
+
+<a id="project-
 <details>
 <summary><strong>#125 · Trade Finance and Logistics Demo</strong> — An educational Hyperledger-based demonstration of letter-of-credit and proof-of-shipment workflows.</summary>
 
@@ -211,7 +212,8 @@ Every KPI needs a defined numerator, denominator, population, period, currency, 
 **Editorial status:** Research project; not a production banking system
 
 </details>
-<a id="project-126"></a>
+
+<a id="project-
 <details>
 <summary><strong>#126 · Optima Payment ERPNext App</strong> — Community ERPNext extension listing bank-guarantee and letter-of-credit workflows alongside payment operations.</summary>
 
@@ -226,7 +228,8 @@ Every KPI needs a defined numerator, denominator, population, period, currency, 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-127"></a>
+
+<a id="project-
 <details>
 <summary><strong>#127 · Export LC for ERPNext</strong> — ERPNext application for export-LC and back-to-back-LC tracking in an exporter workflow.</summary>
 
@@ -241,7 +244,8 @@ Every KPI needs a defined numerator, denominator, population, period, currency, 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-128"></a>
+
+<a id="project-
 <details>
 <summary><strong>#128 · Import LC for ERPNext</strong> — ERPNext application for import-LC tracking from purchase order and pro forma through invoice and utilisation.</summary>
 
@@ -256,7 +260,8 @@ Every KPI needs a defined numerator, denominator, population, period, currency, 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-129"></a>
+
+<a id="project-
 <details>
 <summary><strong>#129 · OpenBoxes</strong> — Open-source inventory and supply-chain management platform designed for procurement, stock and distribution workflows.</summary>
 
