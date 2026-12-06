@@ -146,6 +146,9 @@ if (generatedArtworkTitles.length > 8) failures.push('More than eight books requ
 for (const title of generatedArtworkTitles) if (!allowedOriginalArtwork.has(title)) failures.push('Unexpected generated placeholder for ' + title + '; investigate the publisher/library cover source.');
 const publisherCoverCount = Object.values(resolvedCovers).filter(entry => entry.kind === 'publisher-cover').length;
 if (publisherCoverCount < 42) failures.push('At least 42 of 50 Section 01 books must have verified publisher/library covers; found ' + publisherCoverCount + '.');
+const artworkRefs = [...canonical.matchAll(/<img src="(\.\.\/\.\.\/public\/images\/book-covers\/banking-fundamentals\/[^"]+\.svg)"/g)].map(match => match[1]);
+if (artworkRefs.length !== 5) failures.push('Expected five repository-hosted, clearly labelled original artwork images; found ' + artworkRefs.length + '.');
+for (const artwork of artworkRefs) if (!(await exists(path.resolve(root, 'src/content', artwork)))) failures.push('Repository-hosted original artwork file is missing: ' + artwork);
 for (const asset of new Set(fallbackAssets)) {
   const localPath = path.join(root, 'public', asset);
   if (!(await exists(localPath))) failures.push('Referenced fallback cover asset does not exist: public/' + asset);
