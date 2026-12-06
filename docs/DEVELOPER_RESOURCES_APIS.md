@@ -170,7 +170,7 @@ These are discovery starting points. Availability, pricing, geography, supported
 - [Alpaca API](https://docs.alpaca.markets/).
 - [Coinbase Developer Platform](https://docs.cdp.coinbase.com/).
 - [Kraken API](https://docs.kraken.com/api/).
-- [Ethereum JSON-RPC](https://ethereum.org/en/developers/apis/json-rpc/).
+- [Ethereum JSON-RPC](https://ethereum.org/developers/docs/apis/json-rpc/).
 - [Chainlink Documentation](https://docs.chain.link/).
 
 ## 6. API design, documentation and testing tools
