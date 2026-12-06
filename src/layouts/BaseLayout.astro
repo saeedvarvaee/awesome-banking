@@ -9,10 +9,12 @@ interface Props {
   title: string;
   description: string;
   skipLabel?: string;
+  canonicalPath?: string;
+  noindex?: boolean;
 }
 
-const { lang, dir = 'ltr', title, description, skipLabel = 'Skip to content' } = Astro.props;
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
+const { lang, dir = 'ltr', title, description, skipLabel = 'Skip to content', canonicalPath, noindex = false } = Astro.props;
+const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site).toString();
 const currentLocale = lang.toLowerCase() === 'zh-cn' ? 'zh-cn' : lang.toLowerCase();
 const htmlLang = currentLocale === 'zh-cn' ? 'zh-CN' : currentLocale;
@@ -55,7 +57,7 @@ const alternateLocales = locales.map((locale) => ({
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <meta name="theme-color" content="#0B1220" />
     <meta name="generator" content={Astro.generator} />
     <meta property="og:type" content="website" />
