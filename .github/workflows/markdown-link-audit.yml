@@ -1,6 +1,14 @@
 name: Audit external Markdown, book and data links
 
 on:
+  pull_request:
+    paths:
+      - 'docs/**/*.md'
+      - 'README*.md'
+      - 'src/content/**/*.md'
+      - 'scripts/check-markdown-links.mjs'
+      - 'scripts/create-link-health-issue.mjs'
+      - '.github/workflows/markdown-link-audit.yml'
   push:
     branches:
       - main
