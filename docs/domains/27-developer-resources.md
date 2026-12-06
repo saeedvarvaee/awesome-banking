@@ -37,7 +37,7 @@ The guide records specification versions separately from provider runtime API ve
 
 ### Payment, Banking and Financial Data API Portals
 - [Stripe](https://docs.stripe.com/api) · [Adyen](https://developer.adyen.com/) · [PayPal](https://developer.paypal.com/) · [Checkout.com](https://www.checkout.com/docs)
-- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://developer.gocardless.com/bank-account-data/)
+- [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Tink](https://docs.tink.com/) · [Yapily](https://docs.yapily.com/) · [GoCardless Bank Account Data](https://docs.gocardless.com/docs/bank-account-data)
 - [Visa Developer](https://developer.visa.com/) · [Mastercard Developers](https://developer.mastercard.com/) · [SWIFT Developer Portal](https://developer.swift.com/)
 - [Wise Platform](https://docs.wise.com/) · [Currencycloud](https://developer.currencycloud.com/) · [OpenFIGI](https://www.openfigi.com/api)
 - [GLEIF API](https://www.gleif.org/en/lei-data/gleif-api) · [SEC EDGAR APIs](https://www.sec.gov/edgar/sec-api-documentation) · [ECB Data Portal](https://data.ecb.europa.eu/) · [FRED API](https://fred.stlouisfed.org/docs/api/fred/)
@@ -51,7 +51,7 @@ The guide records specification versions separately from provider runtime API ve
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
 - [Docker](https://docs.docker.com/) · [Kubernetes](https://kubernetes.io/docs/) · [Terraform](https://developer.hashicorp.com/terraform/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)
-- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/LerianStudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
+- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/LerianStudio) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Implementation note:** Public documentation, a standard or a sandbox does not grant production access or regulatory permission. Confirm jurisdiction, provider onboarding, customer consent, contracts, scheme rules, security requirements and data rights before any live integration.
 
