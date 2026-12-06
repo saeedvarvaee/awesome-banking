@@ -67,7 +67,7 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
-- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publicationsd239.htm)
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publications)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
