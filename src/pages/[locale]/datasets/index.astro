@@ -32,7 +32,7 @@ const translateUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
   <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language} />
-  <main class="data-page">
+  <main id="main-content" class="data-page">
     <header class="data-hero">
       <a href={import.meta.env.BASE_URL + locale + '/'}>{t.home}</a>
       <p class="eyebrow">AWESOME BANKING / DATA RESEARCH</p>
