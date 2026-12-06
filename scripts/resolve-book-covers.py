@@ -109,7 +109,7 @@ def image_extension(data: bytes, content_type: str) -> str | None:
         extension = ".avif"
     if extension is None:
         return None
-    if content_type and not content_type.startswith("image/"):
+    if content_type and not content_type.startswith("image/") and content_type not in {"application/octet-stream", "binary/octet-stream"}:
         return None
     try:
         with Image.open(io.BytesIO(data)) as image:
