@@ -20,8 +20,8 @@ The two files contain the same 418 illustrated rows in the same order. The book 
 | Unique title-author pairs | 404 |
 | Entries with a cover-image URL | 418 |
 | Unique cover-image URLs | 399 |
-| Entries with an identifiable ISBN-13 | 344 |
-| Unique ISBN-13 identifiers | 325 |
+| Entries with an identifiable ISBN-13 | 345 |
+| Unique ISBN-13 identifiers | 326 |
 | ISBN-13 identifiers repeated across entries | 16 |
 | ISBN-13 checksum failures | 0 |
 | Section 01 catalogue entries | 50 |
@@ -35,11 +35,11 @@ The two files contain the same 418 illustrated rows in the same order. The book 
 
 Repeated titles and ISBNs are not automatically treated as duplicate records. The same work can legitimately appear in multiple subject sections, and edition-specific records can have distinct ISBNs and cover URLs. The quality check therefore preserves cross-listing while detecting malformed ISBNs and disagreements between an ISBN in the bibliographic note and an ISBN-keyed cover URL.
 
-Seventy-four catalogue rows do not currently expose an ISBN-13 in either the bibliographic note or an ISBN-keyed cover URL. They remain valid catalogue entries, but their bibliographic metadata is less complete and should be enriched from publisher or library catalogue evidence before an ISBN is added.
+Seventy-three catalogue rows do not currently expose an ISBN-13 in either the bibliographic note or an ISBN-keyed cover URL. They remain valid catalogue entries, but their bibliographic metadata is less complete and should be enriched from publisher or library catalogue evidence before an ISBN is added.
 
 ## Focused validation of Section 01
 
-The **Banking fundamentals and bank management** collection contains exactly 50 entries and 50 distinct titles. The 42 additions each carry one checksum-valid ISBN-13 identifier, with no ISBN repeated among the additions. The list combines international textbooks and specialist handbooks with explicitly identified India-focused titles. Those jurisdiction-specific examples should not be read as universal regulatory guidance.
+The **Banking fundamentals and bank management** collection contains exactly 50 entries and 50 distinct titles. The 42 additions each carry one checksum-valid ISBN-13 identifier, with no ISBN repeated among the additions. One previously existing entry, *An Introduction to Banking*, was also enriched with a verified third-edition ISBN. Section 01 now exposes 44 distinct ISBN-13 identifiers. The list combines international textbooks and specialist handbooks with explicitly identified India-focused titles. Those jurisdiction-specific examples should not be read as universal regulatory guidance.
 
 ## Focused validation of Section 04
 
@@ -67,18 +67,20 @@ The automated bookshelf check verifies source parity, row structure, ISBN-13 che
 
 ## Section 01 image-resolution pipeline
 
-The Section 01 page now uses a build-time Python resolver, `scripts/resolve-book-covers.py`, rather than assuming that a syntactically present remote image URL is a working book cover.
+The Section 01 page uses a build-time Python resolver, `scripts/resolve-book-covers.py`, rather than assuming that a syntactically present remote image URL is a working book cover.
 
 For each of the 50 books, the resolver:
 
-1. Uses the ISBN-13 where the canonical cover record provides one.
-2. Looks up a matching volume in Google Books and checks title and author overlap before accepting its image.
-3. Falls back to the Open Library ISBN or catalogue cover endpoint.
-4. Downloads and validates the returned image bytes, then stores the image under `public/images/book-covers/banking-fundamentals/`.
-5. Creates a title-specific, clearly labelled original SVG catalogue artwork only when a real publisher/library cover cannot be retrieved.
+1. Uses ISBN-13 metadata from the row, including explicit identifiers when the image URL itself is not ISBN-based.
+2. Prefers manually verified publisher, library, and retailer cover sources for known editions.
+3. Falls back to Google Books and Open Library catalogue or ISBN endpoints.
+4. Uses Pillow to decode each candidate, reject tiny or malformed images, and require a portrait-oriented image of usable dimensions.
+5. Hashes normalized image pixels to reject repeated generic `image not available` cards and uses a low-entropy/near-white test to reject full-size blank placeholders that otherwise pass image decoding.
+6. Stores verified images under `public/images/book-covers/banking-fundamentals/`.
+7. Creates title-specific, clearly labelled original SVG catalogue artwork only when no usable public edition cover can be retrieved.
 
-The Astro bookshelf consumes the generated `src/data/book-cover-manifest.json`. The resolver is also wired to npm's `prebuild` lifecycle, so a normal `npm run build` automatically creates missing local cover assets. CI resolves the assets before the catalogue checker, and the prebuild hook detects the complete manifest to avoid repeating the same network lookups. Run `npm run resolve:book-covers -- --force` when the cover source needs a deliberate refresh. This keeps deployed cover images local to the static site and avoids depending on third-party image hosts at reader page-load time. The resolver is run before the quality-gate build and the dedicated Lighthouse build.
+The Astro bookshelf consumes the generated `src/data/book-cover-manifest.json`. Both the repository quality gate and the dedicated Lighthouse workflow run the resolver before the Astro build. A local build should first run `npm run resolve:book-covers`; use `npm run resolve:book-covers -- --force` for a deliberate refresh. The resolver is not a hidden network-dependent npm prebuild hook. This keeps deployed cover images local to the static site and avoids depending on third-party image hosts at reader page-load time.
 
-Each build emits `reports/book-cover-audit.json`, with one record per book, the selected source, local asset path, and a distinction between `publisher-cover` and `generated-placeholder`. The CI artifact is the authoritative measurement of actual cover retrieval for that build. A generated placeholder is never counted as a publisher cover and its artwork explicitly says that it is not the publisher's cover.
+Each build emits `reports/book-cover-audit.json` and a five-column `reports/book-cover-contact-sheet.jpg`. The machine-readable report records one row per book, selected source, local asset path, and a distinction between `publisher-cover` and `generated-placeholder`. The contact sheet makes visual edition mismatches and fallback artwork inspectable. CI uploads both files together with the generated local image assets and manifest.
 
-The resolver uses only Python's standard library and does not require an API key or a paid service. If a catalogue endpoint is unavailable, the build still produces a complete set of 50 local images using the labelled original artwork, while the audit records the reduced real-cover coverage. This preserves a complete, stable visual layout without making a false claim that every image is an authentic edition cover.
+The resolver uses Python 3 and Pillow. It requires no API key or paid service. If a catalogue endpoint is unavailable, the build still produces a complete set of 50 local images using clearly labelled original artwork, while the audit records the reduced real-cover coverage. This preserves a complete, stable visual layout without making a false claim that every image is an authentic publisher cover.

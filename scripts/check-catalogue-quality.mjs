@@ -23,7 +23,13 @@ const rows = bookRows(books), mirrorRows = bookRows(mirror), records = rows.map(
 if (rows.length !== mirrorRows.length || rows.some((row,i)=>row!==mirrorRows[i])) failures.push('Canonical bookshelf and Domain 28 illustrated rows do not match exactly.');
 for (const r of records) {
   if (!r.title || !r.author || !r.image || !r.alt || !r.href) failures.push('Book row '+r.index+' has incomplete title/author/cover/access metadata.');
-  if (r.image && !/^https:\/\//.test(r.image)) failures.push('Book row '+r.index+' cover is not HTTPS.');
+  if (r.image && !/^https:\/\//.test(r.image)) {
+    // Repository-local artwork is a valid static cover source when the file exists.
+    if (r.image.startsWith('../../public/')) {
+      const localCover = path.resolve(root, 'src/content', r.image);
+      try { await readFile(localCover); } catch { failures.push('Book row '+r.index+' references a missing local cover asset.'); }
+    } else failures.push('Book row '+r.index+' cover is neither HTTPS nor an approved repository-local asset.');
+  }
   if (r.isbns.some(x=>!isbnValid(x))) failures.push('Book row '+r.index+' contains an invalid ISBN-13 checksum.');
   if (r.isbns.length>1) failures.push('Book row '+r.index+' contains conflicting ISBN values.');
   const coverMatch = r.image?.match(/\/isbn\/(97[89]\d{10})/);

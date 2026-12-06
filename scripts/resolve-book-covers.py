@@ -16,7 +16,9 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import html
+import io
 import json
+import math
 import re
 import shutil
 import sys
@@ -27,11 +29,14 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+from PIL import Image, ImageDraw, ImageOps
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "src/content/bookshelf.md"
 MANIFEST = ROOT / "src/data/book-cover-manifest.json"
 PUBLIC = ROOT / "public/images/book-covers/banking-fundamentals"
 REPORT = ROOT / "reports/book-cover-audit.json"
+CONTACT_SHEET = ROOT / "reports/book-cover-contact-sheet.jpg"
 USER_AGENT = "AwesomeBankingBookCoverAudit/1.0 (https://github.com/saeedvarvaee/awesome-banking)"
 TIMEOUT = 9
 MAX_BYTES = 8 * 1024 * 1024
@@ -62,6 +67,14 @@ CURATED_OVERRIDES = {
     "9783030428686": ("https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-42866-2", "Springer Nature"),
     "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association"),
     "9780071268813": ("https://rezised-images.knhbt.cz/1920x1920/33271272.webp", "Knihobot book listing"),
+    "9789350393277": ("https://www.mahavirlawhouse.com/book_images/Credit%20Appraisal-19%20web.jpg", "Mahavir Law House / Snow White Publications"),
+    "9780899826820": ("https://images.isbndb.com/covers/9906883482508.jpg", "ISBNdb cover image, matched to ABA seventh edition"),
+    "9781118660195": ("https://books.google.com/books/content?id=n9UbCQAAQBAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books cover, verified Wiley fourth edition"),
+    "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association official cover"),
+    "9781292240336": ("https://image.ceneostatic.pl/data/products/127582498/i-introduction-to-banking-barbara-casu.jpg", "Pearson third-edition cover via Ceneo book listing"),
+    "9789811276323": ("https://image.slidesharecdn.com/29239790-250524091104-5704a6ec/75/The-Economics-Of-Banking-4th-Edition-Kent-Matthews-Kent-Matthew-1-2048.jpg", "World Scientific fourth-edition cover image"),
+    "9781909170117": ("https://ak-asset.jarir.com/akeneo-prod/asset/m1images/4/3/438511.jpg", "Jarir sixth-edition cover image"),
+    "9781912184019": ("https://d16057n354qyo4.cloudfront.net/9781912184019.jpg?nextExtension=webp&version=1796593949", "Tertulia fourth-edition cover image"),
 }
 
 PALETTES = [
@@ -75,30 +88,78 @@ PALETTES = [
 
 
 def request_bytes(url: str, accept: str = "*/*") -> tuple[bytes, str] | None:
-    request = urllib.request.Request(
-        url,
-        headers={"User-Agent": USER_AGENT, "Accept": accept},
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-            content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
-            data = response.read(MAX_BYTES + 1)
-            if len(data) > MAX_BYTES:
+    parsed = urllib.parse.urlparse(url)
+    referer = f"{parsed.scheme}://{parsed.netloc}/"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": accept or "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": referer,
+    }
+    for attempt in range(3):
+        request = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                content_type = response.headers.get("Content-Type", "").split(";")[0].lower()
+                data = response.read(MAX_BYTES + 1)
+                if len(data) > MAX_BYTES:
+                    return None
+                return data, content_type
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 return None
-            return data, content_type
-    except (urllib.error.URLError, TimeoutError, ValueError, OSError):
-        return None
+            time.sleep(0.75 * (2 ** attempt))
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError):
+            if attempt == 2:
+                return None
+            time.sleep(0.5 * (2 ** attempt))
+    return None
 
 
 def image_extension(data: bytes, content_type: str) -> str | None:
-    for signature, extension in IMAGE_SIGNATURES:
+    """Accept only decodable, portrait-oriented covers, never 1×1 placeholders."""
+    extension = None
+    for signature, candidate_extension in IMAGE_SIGNATURES:
         if data.startswith(signature):
-            if extension == ".webp" and len(data) >= 12 and data[8:12] != b"WEBP":
+            if candidate_extension == ".webp" and len(data) >= 12 and data[8:12] != b"WEBP":
                 continue
-            return extension
-    if len(data) >= 12 and data[4:8] == b"ftyp" and b"avif" in data[8:16]:
-        return ".avif"
-    return None
+            extension = candidate_extension
+            break
+    if extension is None and len(data) >= 12 and data[4:8] == b"ftyp" and b"avif" in data[8:16]:
+        extension = ".avif"
+    if extension is None:
+        return None
+    if content_type and not content_type.startswith("image/") and content_type not in {"application/octet-stream", "binary/octet-stream"}:
+        return None
+    try:
+        with Image.open(io.BytesIO(data)) as image:
+            width, height = image.size
+            grayscale = image.convert("L")
+            histogram = grayscale.histogram()
+            total = max(sum(histogram), 1)
+            entropy = -sum((count / total) * math.log2(count / total) for count in histogram if count)
+            near_white_ratio = sum(histogram[241:]) / total
+            image.verify()
+        if width < 70 or height < 90 or width / max(height, 1) > 1.25:
+            return None
+        # Reject the full-size white "image not available" placeholder returned
+        # by some Google Books records. Real white book covers still contain
+        # enough text/artwork to exceed this very low entropy threshold.
+        if entropy < 1.2 and near_white_ratio > 0.85:
+            return None
+    except Exception:
+        return None
+    return extension
+
+
+def normalized_image_digest(path: Path) -> str | None:
+    """Hash normalized pixels so repeated generic 'image unavailable' cards are rejected."""
+    try:
+        with Image.open(path) as image:
+            normalized = image.convert("RGB").resize((48, 72))
+            return hashlib.sha256(normalized.tobytes()).hexdigest()
+    except Exception:
+        return None
 
 
 def higher_resolution_url(url: str) -> str:
@@ -135,12 +196,14 @@ def section_rows() -> list[dict[str, str]]:
         author = re.search(r"<br\s*/?>([^|]+)", cells[1], re.I)
         if not image or not title:
             continue
+        isbn_match = re.search(r"\bISBN(?:-13)?\s*:\s*(97[89]\d{10})", line, re.I)
         records.append({
             "title": title.group(1).strip(),
             "href": title.group(2).strip(),
             "author": author.group(1).strip() if author else "Author details in catalogue",
             "image_url": image.group(1).strip(),
             "alt": image.group(2).strip(),
+            "isbn13": isbn_match.group(1) if isbn_match else "",
         })
     return records
 
@@ -262,6 +325,37 @@ def placeholder_svg(record: dict[str, str], output: Path, index: int) -> None:
     output.write_text(svg, encoding="utf-8")
 
 
+def create_contact_sheet(records: list[dict[str, Any]]) -> None:
+    """Create a visual QA sheet for all 50 local covers and generated artworks."""
+    columns, cell_width, cell_height = 5, 190, 260
+    rows = (len(records) + columns - 1) // columns
+    sheet = Image.new("RGB", (columns * cell_width, rows * cell_height), "#e8edf4")
+    draw = ImageDraw.Draw(sheet)
+    for position, record in enumerate(records):
+        x = (position % columns) * cell_width
+        y = (position // columns) * cell_height
+        asset = ROOT / "public" / record["local_path"]
+        if asset.suffix.lower() == ".svg":
+            draw.rounded_rectangle((x + 30, y + 8, x + 160, y + 190), radius=4, fill="#172943", outline="#c5a56b", width=2)
+            title_lines = wrap_words(record["title"], 17, 5)
+            for line_index, line in enumerate(title_lines):
+                draw.text((x + 40, y + 42 + line_index * 20), line, fill="#f4efe5")
+            draw.text((x + 40, y + 160), "ORIGINAL ARTWORK", fill="#d9b36c")
+        else:
+            try:
+                with Image.open(asset) as cover:
+                    thumbnail = ImageOps.contain(cover.convert("RGB"), (130, 182))
+                    sheet.paste(thumbnail, (x + (cell_width - thumbnail.width) // 2, y + 8))
+            except Exception:
+                draw.rectangle((x + 30, y + 8, x + 160, y + 190), fill="#7f2935")
+                draw.text((x + 48, y + 85), "INVALID IMAGE", fill="#ffffff")
+        draw.text((x + 6, y + 198), f'{record["index"]:02d} {record["title"][:21]}', fill="#17243a")
+        draw.text((x + 6, y + 220), record["kind"], fill="#53647b")
+        draw.text((x + 6, y + 239), record["source"][:25], fill="#53647b")
+    CONTACT_SHEET.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(CONTACT_SHEET, "JPEG", quality=90, optimize=True)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="Skip remote lookup and create clearly labelled local artwork.")
@@ -301,7 +395,7 @@ def main() -> int:
         index, record = item
         slug_base = re.sub(r"[^a-z0-9]+", "-", record["title"].lower()).strip("-")[:60]
         slug = f"{slug_base}-{hashlib.sha256(record['title'].encode('utf-8')).hexdigest()[:8]}"
-        isbn = clean_isbn(record["image_url"])
+        isbn = record.get("isbn13") or clean_isbn(record["image_url"])
         resolved: tuple[str, str] | None = None
 
         # Prefer a manually verified publisher/retailer cover for known ISBNs.
@@ -368,6 +462,30 @@ def main() -> int:
     with ThreadPoolExecutor(max_workers=5) as executor:
         results = list(executor.map(resolve_one, enumerate(records, start=1)))
 
+    # Providers sometimes return a correctly encoded, full-size "image not
+    # available" card. Reject identical pixel payloads used for different titles.
+    digest_groups: dict[str, list[int]] = {}
+    for position, (_, _, audit_entry) in enumerate(results):
+        if audit_entry["kind"] != "publisher-cover":
+            continue
+        digest = normalized_image_digest(ROOT / "public" / audit_entry["local_path"])
+        if digest:
+            digest_groups.setdefault(digest, []).append(position)
+    duplicate_positions = {position for positions in digest_groups.values() if len(positions) > 1 for position in positions}
+    for position in duplicate_positions:
+        title, manifest_entry, audit_entry = results[position]
+        record = records[position]
+        index = position + 1
+        slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:60]
+        slug = f"{slug}-{hashlib.sha256(title.encode()).hexdigest()[:8]}"
+        filename = f"{slug}.svg"
+        PUBLIC.mkdir(parents=True, exist_ok=True)
+        placeholder_svg(record, PUBLIC / filename, index)
+        local_path = f"images/book-covers/banking-fundamentals/{filename}"
+        manifest_entry.update({"path": local_path, "kind": "generated-placeholder", "source": "Awesome Banking original artwork (duplicate placeholder rejected)"})
+        audit_entry.update({"kind": "generated-placeholder", "source": "Awesome Banking original artwork (duplicate placeholder rejected)", "local_path": local_path, "source_url": None})
+        results[position] = (title, manifest_entry, audit_entry)
+
     covers: dict[str, dict[str, Any]] = {}
     audit_rows: list[dict[str, Any]] = []
     for title, manifest_entry, audit_entry in results:
@@ -385,14 +503,17 @@ def main() -> int:
         "processedBooks": len(audit_rows),
         "publisherCoverCount": real_count,
         "generatedArtworkCount": len(audit_rows) - real_count,
+        "duplicatePlaceholderCount": len(duplicate_positions),
         "coveragePercent": round(real_count / len(audit_rows) * 100, 1),
         "offlineMode": args.offline,
         "records": audit_rows,
     }
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    create_contact_sheet(audit_rows)
     print(f"Cover audit: {real_count}/50 publisher/library covers; {50-real_count}/50 original placeholders.")
     print(f"Manifest: {MANIFEST.relative_to(ROOT)}")
     print(f"Report: {REPORT.relative_to(ROOT)}")
+    print(f"Contact sheet: {CONTACT_SHEET.relative_to(ROOT)}")
     return 0
 
 
