@@ -56,6 +56,8 @@ jobs:
 
       - name: Audit identifiers, metadata freshness, provenance and catalogue duplication
         run: npm run check:catalogue-quality
+      - name: Audit explicit book metadata, rights classification and provenance coverage
+        run: npm run check:book-metadata-governance
 
       - name: Validate editorial governance and public update logs
         run: npm run check:governance
@@ -103,6 +105,7 @@ jobs:
           node --check scripts/check-responsive-design.mjs &&
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
+          node --check scripts/check-book-metadata-governance.mjs &&
           node --check scripts/check-topic-locales.mjs &&
           node --check scripts/check-category-locales.mjs &&
           node --check scripts/generate-topic-locales.mjs &&
@@ -154,6 +157,14 @@ jobs:
         with:
           name: awesome-banking-catalogue-quality-${{ github.run_id }}
           path: reports/catalogue-quality-audit.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Upload book metadata governance audit
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: awesome-banking-book-metadata-governance-${{ github.run_id }}
+          path: reports/book-metadata-governance.json
           if-no-files-found: error
           retention-days: 90
 
