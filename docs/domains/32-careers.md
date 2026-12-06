@@ -173,7 +173,7 @@ Titles are not standardised. Investment banks often use Associate and Vice Presi
 
 ### Public Institutions and Development Finance Careers
 - [IMF Careers](https://www.imf.org/en/About/Recruitment) · [World Bank Group Careers](https://www.worldbank.org/en/about/careers)
-- [BIS Careers](https://www.bis.org/careers.htm) · [ECB Careers](https://www.ecb.europa.eu/careers/html/index.en.html)
+- [BIS Careers](https://www.bis.org/about/careers/overview) · [ECB Careers](https://www.ecb.europa.eu/careers/html/index.en.html)
 - [EIB Careers](https://www.eib.org/en/about/careers) · [EBRD Careers](https://www.ebrd.com/careers.html)
 - [Asian Development Bank Careers](https://www.adb.org/work-with-us/careers) · [African Development Bank Careers](https://www.afdb.org/en/about-us/careers)
 - [IDB Careers](https://www.iadb.org/en/who-we-are/how-we-work/careers) · [IsDB Careers](https://www.isdb.org/careers)
@@ -619,7 +619,7 @@ Recruitment, licensing and employer status in Iran can change. Verify vacancies 
 - [Cedefop](https://www.cedefop.europa.eu/) — European skills intelligence.
 - [World Economic Forum Reports](https://www.weforum.org/reports/) — employer surveys and changing skill demand.
 - [LinkedIn Economic Graph](https://economicgraph.linkedin.com/) — labour-market and skills research.
-- [BIS Working Papers](https://www.bis.org/list/research/index.htm) · [IMF Working Papers](https://www.imf.org/en/Publications/WP)
+- [BIS Working Papers](https://www.bis.org/publications/working-paper) · [IMF Working Papers](https://www.imf.org/en/Publications/WP)
 
 ## 16. Role-to-Skill Quick Reference
 

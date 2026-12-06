@@ -391,8 +391,8 @@ Interoperability approaches include messaging protocols, light-client verificati
 - [FATF Virtual Assets / VASPs](https://www.fatf-gafi.org/en/topics/virtual-assets.html) — risk-based guidance, licensing, supervision and Travel Rule materials.
 - [FSB Crypto-assets and Global Stablecoins](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/) — global recommendations and implementation monitoring.
 - [IOSCO FinTech / Crypto-asset work](https://www.iosco.org/) — securities-market integrity, investor protection and policy work.
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) — central-bank experiments and research.
-- [CPMI](https://www.bis.org/cpmi/) — payment, clearing and settlement infrastructure policy.
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) — central-bank experiments and research.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payment, clearing and settlement infrastructure policy.
 - [BCBS](https://www.bis.org/bcbs/) — prudential treatment and bank exposures to cryptoassets.
 - [IOSCO policy recommendations for crypto and digital asset markets](https://www.iosco.org/) — market conduct, conflicts, custody and cross-border oversight.
 
@@ -558,12 +558,12 @@ Tools: [Dune](https://dune.com/), [DefiLlama](https://defillama.com/), [Ethersca
 ## 25. Primary-source directory
 
 - [Bank for International Settlements](https://www.bis.org/) — tokenization, money, payments, financial stability and central-bank research.
-- [BIS Innovation Hub projects](https://www.bis.org/about/bisih/topics.htm) — experiments and project reports.
+- [BIS Innovation Hub projects](https://www.bis.org/about/innovation-hub/overview) — experiments and project reports.
 - [IMF FinTech and digital money](https://www.imf.org/en/Topics/fintech) — policy research and country analysis.
 - [Financial Stability Board](https://www.fsb.org/) — cryptoasset and stablecoin recommendations and implementation reviews.
 - [FATF](https://www.fatf-gafi.org/) — AML/CFT standards and virtual-asset guidance.
 - [IOSCO](https://www.iosco.org/) — securities-market policy and investor protection.
-- [CPMI](https://www.bis.org/cpmi/) — payments and market infrastructure.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payments and market infrastructure.
 - [Basel Committee](https://www.bis.org/bcbs/) — prudential treatment of bank cryptoasset exposures.
 - [European Commission Digital Finance](https://finance.ec.europa.eu/digital-finance_en) — EU digital-finance policy.
 - [ESMA Digital Finance](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation) — EU securities and cryptoasset supervision.
