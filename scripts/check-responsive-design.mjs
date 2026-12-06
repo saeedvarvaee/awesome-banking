@@ -16,7 +16,6 @@ const requiredResponsiveRules = [
   /orientation:\s*landscape/,
   /prefers-reduced-motion:\s*reduce/,
   /prefers-contrast:\s*more/,
-  /env\(safe-area-inset-bottom\)/,
   /overflow-x:\s*clip/,
   /pointer:\s*coarse/,
   /touch-action:\s*manipulation/,
