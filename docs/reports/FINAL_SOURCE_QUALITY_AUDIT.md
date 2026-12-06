@@ -26,6 +26,7 @@ The measured baseline is documented in [INITIAL_SOURCE_QUALITY_AUDIT.md](INITIAL
 - Open-source software assessment policy and catalogue baseline.
 - Domain-tag coverage across all 35 domains.
 - Initial audit, verification report, scorecard, link-health boundary and README/website parity rules.
+- Identified three legal-resource provenance gaps and deliberately left them unfilled: `iran-interest-free-law`, `iran-central-bank-law-2023` and `iran-late-payment-circular`. Their current destinations are secondary legal databases/aggregators; first-party official records were not established.
 - Deterministic Node.js validator and a dedicated, action-SHA-pinned GitHub Actions workflow.
 
 ## 4. Five-audit status
@@ -48,12 +49,12 @@ Added `.github/workflows/research-governance.yml`, a separate pull-request and m
 
 - Research-governance workflow run #3 on commit `06d5dda98a6b3400a4caa6d16b84c1a0d8e0b208`: **failed** on three report-parity regexes. The run output confirmed all source metrics, unique IDs and 35 domain rows were calculated correctly. The failures were caused by literal inline-code delimiters in three report labels not being matched by the validator.
 - Remediation: corrected Markdown inline-code escaping in the reports and changed the validator to match the literal `lastVerified` and `lastChecked` field labels.
-- Post-remediation source inspection on current branch head `98841395e919e5027d7330da7b759a0889a2b53e`: **11/11 baseline label patterns match**, all 35 domain-tag counts match the canonical source, and 482 resource IDs are unique. This is a deterministic parity recheck, not a rerun of the GitHub Actions workflow.
+- Post-remediation source inspection on current branch head `8b59036e16776951d37bcec47ff5c1abebb080a`: **11/11 baseline label patterns match**, all 35 domain-tag counts match the canonical source, and 482 resource IDs are unique. This is a deterministic parity recheck, not a rerun of the GitHub Actions workflow.
 - Citation metadata workflow run #1113 on the earlier PR head: passed.
 - CodeQL workflow run #197 on the earlier PR head: passed.
 - Repository quality gate run #1064: cancelled before a completed result.
 - Lighthouse PR audit run #188: cancelled before a completed result.
-- No workflow run is currently recorded for the latest branch head after the remediation commits.
+- Latest exact-head workflow runs on commit `8b59036e16776951d37bcec47ff5c1abebb080a`: research-governance run #13 pending, repository quality gate #1075 pending, Lighthouse #199 pending, CodeQL #208 in progress and citation metadata #1124 in progress. These results must be checked again before merge.
 - External full-Markdown link audit: not run.
 - Live website deployment: not performed by this branch.
 - Native-speaker translation review: not performed.
@@ -63,7 +64,7 @@ No unexecuted test is reported as passed. The latest exact PR head still require
 
 ## 7. Remaining critical work
 
-1. Run the new workflow on the exact branch head and repair any failures.
+1. Confirm research-governance run #13 passes on the exact branch head. Repair any remaining failures.
 2. Run the complete repository quality gate and browser suite on the exact candidate commit.
 3. Perform article-level verification for all research records, including Crossref/DataCite agency selection and correction/retraction status.
 4. Review the 418 book records for edition, publisher, ISBN, lawful access and image rights.
