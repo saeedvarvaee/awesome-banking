@@ -12,7 +12,7 @@
 | Review history | 482 records have provenance review history | History exists; scope is not full content verification |
 | Last-verified dates | 145 of 482 knowledge records | Incomplete freshness coverage |
 | Academic metadata | 20 records, 13 DOI records | Small curated sample |
-| Academic verification dates | 0 of 20 have \`lastVerified\` | Material gap |
+| Academic verification dates | 0 of 20 have `lastVerified` | Material gap |
 | Book catalogue | 418 illustrated rows | Bibliographic, edition, access and image-rights review incomplete |
 | Software discovery | 140 entries / 132 unique GitHub repositories | Discovery baseline; not a security certification |
 | Institution registers | 37 dated records | Curated index, not exhaustive global coverage |
@@ -20,7 +20,7 @@
 
 ## 2. Scoring policy
 
-The universal 100-point model is defined in \`docs/research/SOURCE_EVALUATION_POLICY.md\`. A score is permitted only when the resource-type-specific mandatory evidence is available. If not, use **Not enough evidence**.
+The universal 100-point model is defined in `docs/research/SOURCE_EVALUATION_POLICY.md`. A score is permitted only when the resource-type-specific mandatory evidence is available. If not, use **Not enough evidence**.
 
 ## 3. Platform score
 
