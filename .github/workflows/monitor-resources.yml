@@ -9,6 +9,8 @@ on:
       - 'scripts/check-resource-links.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
+      - 'docs/OPEN_BANKING_OPEN_FINANCE.md'
+      - 'docs/domains/**'
   push:
     branches:
       - main
@@ -19,6 +21,8 @@ on:
       - 'scripts/create-link-health-issue.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
+      - 'docs/OPEN_BANKING_OPEN_FINANCE.md'
+      - 'docs/domains/**'
   schedule:
     - cron: '17 6 * * 1'
   workflow_dispatch:
@@ -37,7 +41,7 @@ jobs:
   monitor:
     name: Check external resource availability
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
