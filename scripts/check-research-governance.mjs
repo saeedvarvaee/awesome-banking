@@ -84,14 +84,14 @@ const expectedMetrics = [
   [metrics.resourceRecords,/Unique knowledge-resource IDs\s*\|\s*482/],
   [metrics.resourcesWithProvenanceAndEvidence,/provenance object and first-party evidence URL\s*\|\s*479/],
   [metrics.resourcesWithReviewHistory,/provenance review history\s*\|\s*482/],
-  [metrics.resourcesWithLastVerified,/resources with a lastVerified date\s*\|\s*145/i],
+  [metrics.resourcesWithLastVerified,/resources with a `lastVerified` date\s*\|\s*145/i],
   [metrics.researchPublications,/Structured research publications\s*\|\s*20/],
   [metrics.researchWithDoi,/Research publications with DOI\s*\|\s*13/],
-  [metrics.researchWithLastVerified,/Research publications with lastVerified field\s*\|\s*0/],
+  [metrics.researchWithLastVerified,/Research publications with `lastVerified` field\s*\|\s*0/],
   [metrics.bookshelfRows,/Illustrated bookshelf rows\s*\|\s*418/],
   [metrics.openSourceEntries,/Open-source discovery entries\s*\|\s*140/],
   [metrics.uniqueGithubRepositories,/Unique GitHub repositories in that catalogue\s*\|\s*132/],
-  [metrics.institutionRegistersWithLastChecked,/Institution-register records with lastChecked\s*\|\s*37/]
+  [metrics.institutionRegistersWithLastChecked,/Institution-register records with `lastChecked`\s*\|\s*37/]
 ];
 for (const [actual, pattern] of expectedMetrics) if (!pattern.test(initial) || !Number.isInteger(actual)) failures.push('Initial audit baseline metric does not match expected snapshot: ' + pattern);
 if (!/Overall score: Not enough evidence/.test(scorecard)) failures.push('Scorecard must withhold an unsupported numerical platform score.');
