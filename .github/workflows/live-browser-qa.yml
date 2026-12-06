@@ -8,6 +8,8 @@ on:
   workflow_dispatch:
   pull_request:
     branches: [main]
+  push:
+    branches: [qa/live-browser-a11y-2026-12-06]
 
 permissions:
   contents: read
@@ -46,7 +48,7 @@ jobs:
         run: node --check scripts/test-live-site.mjs
 
       - name: Build the pull-request site
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
         run: npm run build
 
       - name: Start local preview for pull-request validation
@@ -64,7 +66,7 @@ jobs:
 
       - name: Test every published sitemap page on mobile and desktop
         env:
-          BASE_URL: ${{ github.event_name == 'pull_request' && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
+          BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'push') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
         run: node scripts/test-live-site.mjs
 
       - name: Upload browser report and responsive screenshots
