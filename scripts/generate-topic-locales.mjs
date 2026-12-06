@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import ts from 'typescript';
-import { fingerprint, propertyName, readStaticValue, parseTranslationBatch } from './lib/localization-processing.mjs';
+import { fingerprint, readStaticValue, parseTranslationBatch } from './lib/localization-processing.mjs';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
 const source = await readFile(sourcePath, 'utf8');
