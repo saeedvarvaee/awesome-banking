@@ -7,6 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
 let checkedMarkdownFiles = 0;
 let checkedLocalLinks = 0;
+let checkedTranslationLinks = 0;
 
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -106,6 +107,7 @@ for (let index = 0; index < 35; index += 1) {
     }
     const translationLinkCount = (translationBlock.match(/https:\/\/translate\.google\.com\/translate\?/g) ?? []).length;
     if (translationLinkCount !== 7) failures.push('Expected exactly seven translation links in docs/domains/' + expectedFile + '; found ' + translationLinkCount + '.');
+    else checkedTranslationLinks += translationLinkCount;
     for (const [label, targetLocale] of translationLocales) {
       const expectedLink = '[' + label + '](https://translate.google.com/translate?sl=en&tl=' + targetLocale + '&u=' + encodeURIComponent(canonicalSourceUrl) + ')';
       if (!translationBlock.includes(expectedLink)) failures.push('Incorrect or missing ' + targetLocale + ' translation link in docs/domains/' + expectedFile + '.');
@@ -149,4 +151,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Domain and Markdown integrity passed: 35 ordered domain documents, 7 complete README indexes, ' + checkedMarkdownFiles + ' Markdown files and ' + checkedLocalLinks + ' local links checked.');
+console.log('Domain and Markdown integrity passed: 35 ordered domain documents, 7 complete README indexes, ' + checkedMarkdownFiles + ' Markdown files, ' + checkedLocalLinks + ' local links and ' + checkedTranslationLinks + ' explicit English-source translation targets checked.');
