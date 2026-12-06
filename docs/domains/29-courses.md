@@ -162,7 +162,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [Bitcoin and Cryptocurrency Technologies — Princeton](https://www.coursera.org/learn/cryptocurrency) — blockchain, cryptographic primitives, consensus, Bitcoin and cryptocurrency design. Certificate terms vary.
 - [Ethereum Developer Resources](https://ethereum.org/en/developers/learning-tools/) — smart contracts, Ethereum, token standards and decentralised applications. Open technical learning resources; not a finance credential.
 - [Linux Foundation Training](https://training.linuxfoundation.org/) — open-source infrastructure, blockchain and cloud technologies. Some free courses are available; certificates and exams may be paid.
-- [Hyperledger Learning Resources](https://www.hyperledger.org/) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
+- [Hyperledger Foundation learning and project portal](https://www.hyperledger.org/) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
 - [Corda Training](https://www.r3.com/) — distributed ledger technology and institutional financial-market use cases; course access varies.
 - [Open Banking Excellence](https://www.openbankingexpo.com/) — open banking, open finance and embedded finance events and learning resources.
 - [Open Banking Limited](https://www.openbanking.org.uk/) — UK open banking ecosystem, standards and implementation resources.
