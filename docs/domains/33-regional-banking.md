@@ -50,7 +50,7 @@ These bodies establish standards and comparative frameworks. Their standards do 
 - [Basel Committee on Banking Supervision](https://www.bis.org/bcbs/) — Basel capital, liquidity, leverage, supervisory review, disclosure and operational resilience standards.
 - [Basel Framework](https://www.bis.org/basel_framework/) — consolidated prudential standards.
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, resolution, non-bank finance and cross-border coordination.
-- [Committee on Payments and Market Infrastructures](https://www.bis.org/cpmi/) — payments, clearing and settlement.
+- [Committee on Payments and Market Infrastructures](https://www.bis.org/committees/cpmi/overview) — payments, clearing and settlement.
 - [Financial Action Task Force](https://www.fatf-gafi.org/) — AML/CFT standards, mutual evaluations and country monitoring.
 - [Egmont Group](https://egmontgroup.org/) — cooperation among financial intelligence units.
 - [International Association of Deposit Insurers](https://www.iadi.org/) — deposit-insurance principles and member authorities.
@@ -92,7 +92,7 @@ These bodies establish standards and comparative frameworks. Their standards do 
 - Markets and conduct: [SEC](https://www.sec.gov/), [CFPB](https://www.consumerfinance.gov/), [CFTC](https://www.cftc.gov/).
 - FIU: [FinCEN](https://www.fincen.gov/). Deposit insurer: [FDIC Deposit Insurance](https://www.fdic.gov/resources/deposit-insurance/).
 - Principal laws: Federal Reserve Act; National Bank Act; Federal Deposit Insurance Act; Bank Holding Company Act; Bank Secrecy Act; Dodd-Frank Act; Gramm-Leach-Bliley Act; Electronic Fund Transfer Act; Truth in Lending Act; Community Reinvestment Act; Federal Credit Union Act.
-- Official law: [US Code Title 12 — Banks and Banking](https://uscode.house.gov/browse/prelim@title12&edition=prelim), [eCFR Title 12](https://www.ecfr.gov/current/title-12), [Congress.gov](https://www.congress.gov/).
+- Official law: [US Code Title 12 — Banks and Banking](https://uscode.house.gov/), [eCFR Title 12](https://www.ecfr.gov/current/title-12), [Congress.gov](https://www.congress.gov/).
 
 ### Canada
 
@@ -168,7 +168,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 - Germany — [Bundesbank](https://www.bundesbank.de/en) / [BaFin](https://www.bafin.de/EN/Homepage/homepage_node.html); Banking Act (KWG); Bundesbank Act; Deposit Guarantee Act; Recovery and Resolution Act.
 - Iceland — [Central Bank](https://www.cb.is/); Central Bank Act; Act on Financial Undertakings.
 - Ireland — [Central Bank](https://www.centralbank.ie/); Central Bank Acts; Central Bank Reform Act 2010; European Union (Capital Requirements) Regulations.
-- Liechtenstein — [FMA](https://www.fma-li.li/en.html); Banking Act; Financial Market Supervision Act; EEA-linked framework.
+- Liechtenstein — [FMA](https://www.fma-li.li/en); Banking Act; Financial Market Supervision Act; EEA-linked framework.
 - Luxembourg — [BCL](https://www.bcl.lu/en/index.html) / [CSSF](https://www.cssf.lu/en/); Law of 5 April 1993 on the Financial Sector; BCL Organic Law.
 - Netherlands — [DNB](https://www.dnb.nl/en/) / [AFM](https://www.afm.nl/en); Financial Supervision Act (Wft); Bank Act 1998.
 - Norway — [Norges Bank](https://www.norges-bank.no/en/) / [Finanstilsynet](https://www.finanstilsynet.no/en/); Financial Institutions Act; Norges Bank Act.
@@ -237,7 +237,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 ## 6. South-East Asia
 
 - Brunei — [BDCB](https://www.bdcb.gov.bn/); BDCB Order 2010; Banking Order 2006; Islamic Banking Order 2008.
-- Cambodia — [National Bank](https://www.nbc.gov.kh/english/); Law on the National Bank; Law on Banking and Financial Institutions; Law on Negotiable Instruments and Payment Transactions.
+- Cambodia — [National Bank](https://www.nbc.gov.kh/); Law on the National Bank; Law on Banking and Financial Institutions; Law on Negotiable Instruments and Payment Transactions.
 - Indonesia — [Bank Indonesia](https://www.bi.go.id/en/) / [OJK](https://www.ojk.go.id/en/) / [LPS](https://lps.go.id/); Bank Indonesia Law; Banking Law 7/1992 as amended; OJK Law 21/2011; Financial Sector Development and Strengthening Law 4/2023; Deposit Insurance Law.
 - Laos — [Bank of the Lao PDR](https://www.bol.gov.la/en); Law on the Bank of the Lao PDR; Law on Commercial Banks; payment-system legislation.
 - Malaysia — [Bank Negara Malaysia](https://www.bnm.gov.my/) / [Securities Commission](https://www.sc.com.my/) / [PIDM](https://www.pidm.gov.my/); Central Bank of Malaysia Act 2009; Financial Services Act 2013; Islamic Financial Services Act 2013; Development Financial Institutions Act 2002; Money Services Business Act 2011.
@@ -346,7 +346,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 - Eswatini — [Central Bank](https://www.centralbank.org.sz/); Central Bank Order; Financial Institutions Act.
 - Lesotho — [Central Bank](https://www.centralbank.org.ls/); Central Bank of Lesotho Act; Financial Institutions Act.
 - Namibia — [Bank of Namibia](https://www.bon.com.na/); Bank of Namibia Act; Banking Institutions Act; Payment System Management Act.
-- South Africa — [SARB](https://www.resbank.co.za/en/home) / [Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) / [FSCA](https://www.fsca.co.za/) / [Corporation for Deposit Insurance](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/Deposit-insurance); SARB Act; Financial Sector Regulation Act 2017 (Twin Peaks); Banks Act 1990; Financial Intelligence Centre Act; National Payment System Act; Financial Markets Act.
+- South Africa — [SARB](https://www.resbank.co.za/en/home) / [Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) / [FSCA](https://www.fsca.co.za/) / [Corporation for Deposit Insurance](https://www.resbank.co.za/en/home/what-we-do/Deposit-insurance/CODI-Frequently-Asked-Questions); SARB Act; Financial Sector Regulation Act 2017 (Twin Peaks); Banks Act 1990; Financial Intelligence Centre Act; National Payment System Act; Financial Markets Act.
 
 ## 10. Oceania and the Pacific
 
@@ -401,7 +401,7 @@ These are not all sovereign states. They are included because their banking, lic
 Islamic banking may be a dedicated system, a dual banking system or a set of licensed windows. Shariah governance does not replace prudential supervision.
 
 - Global standards: [IFSB](https://www.ifsb.org/), [AAOIFI](https://aaoifi.com/), [International Islamic Financial Market](https://www.iifm.net/), [IsDB Institute](https://isdbinstitute.org/).
-- Malaysia — [BNM Islamic Banking](https://www.bnm.gov.my/islamic-banking); Islamic Financial Services Act 2013; Shariah Advisory Council.
+- Malaysia — [BNM Islamic Banking](https://www.bnm.gov.my/en/our-roles/islamic-finance/); Islamic Financial Services Act 2013; Shariah Advisory Council.
 - Bahrain — CBB Rulebook Volume 2; Shariah governance requirements; AAOIFI standards adoption.
 - UAE — Central Bank Higher Shariah Authority; Islamic financial institution standards.
 - Saudi Arabia — SAMA rulebooks and institutional Shariah governance.
@@ -420,9 +420,9 @@ Islamic banking may be a dedicated system, a dual banking system or a set of lic
 
 For cross-border activity identify the home supervisor, host supervisor, consolidated supervisor, resolution authority, deposit-protection perimeter and booking entity.
 
-- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/bcbs/publ/d573.htm) — supervisory framework and assessment methodology.
+- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/committees/bcbs/publicationsd573.htm) — supervisory framework and assessment methodology.
 - [FSB Key Attributes of Effective Resolution Regimes](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/post-2008-financial-crisis-reforms/effective-resolution-regimes-and-policies/key-attributes-of-effective-resolution-regimes-for-financial-institutions/) — resolution regimes.
-- [FSB Global Systemically Important Banks](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/post-2008-financial-crisis-reforms/ending-too-big-to-fail/global-systemically-important-banks-g-sibs/) — G-SIB framework.
+- [FSB Global Systemically Important Banks](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/global-systemically-important-financial-institutions-g-sifis/) — G-SIB framework.
 - [BIS International Banking Statistics](https://www.bis.org/statistics/about_banking_stats.htm) — cross-border claims and liabilities.
 - [Wolfsberg Group](https://wolfsberg-group.org/) — financial-crime compliance and correspondent banking.
 - [SWIFT](https://www.swift.com/) — financial messaging network, not a bank or settlement authority.
@@ -531,7 +531,7 @@ country:
 - [FATF country pages](https://www.fatf-gafi.org/en/countries.html)
 - [IADI members](https://www.iadi.org/en/about-iadi/members/)
 - [FSB members](https://www.fsb.org/about/organisation-and-governance/)
-- [EBA national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities)
+- [EBA national competent authorities](https://www.eba.europa.eu/activities/supervisory-convergence/supervisory-disclosure/competent-authorities)
 - [ECB national banking supervisors](https://www.bankingsupervision.europa.eu/about/organisation/national-supervisors/html/index.en.html)
 - [European Commission — financial services legislation](https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/overview-financial-services-legislation_en)
 
@@ -553,7 +553,7 @@ The country framework above identifies the competent public bodies. For institut
 
 - [EBA credit institution register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers-and-other-list-institutions/credit-institutions-register) — EU/EEA credit institutions, EEA branches and non-EEA branches. The EBA states that national competent authorities supply the data and that national registers remain the legally authoritative source.
 - [EBA payment and electronic-money register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register) — payment and e-money institutions, with data supplied by national competent authorities.
-- [EBA national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities) — supervisory authority directory.
+- [EBA national competent authorities](https://www.eba.europa.eu/activities/supervisory-convergence/supervisory-disclosure/competent-authorities) — supervisory authority directory.
 - [ECB national banking supervisors](https://www.bankingsupervision.europa.eu/about/organisation/national-supervisors/html/index.en.html) — national authorities participating in the Single Supervisory Mechanism.
 - [ESMA registers and databases](https://www.esma.europa.eu/publications-and-data/databases-and-registers) — securities-market registers; not a substitute for bank authorisation registers.
 
@@ -569,7 +569,7 @@ The country framework above identifies the competent public bodies. For institut
 - [APRA register of authorised deposit-taking institutions](https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions) — Australian ADIs and authorised banking entities.
 - [Reserve Bank of India — lists of banks](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3657) — official banking lists; confirm the latest RBI publication.
 - [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid) — MAS-regulated financial institutions and their regulated activities.
-- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — authorised institutions and local representative offices.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions](https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/) — authorised institutions and local representative offices.
 - [Japan Financial Services Agency](https://www.fsa.go.jp/en/) — supervisory information and registers for regulated financial businesses.
 
 ### Middle East and Africa
@@ -595,7 +595,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 #### Europe and the European Economic Area
 
 - [Czech National Bank — JERRS regulated and registered entities](https://jerrs.cnb.cz/apljerrsdad/JERRS.WEB07.INTRO_PAGE?p_lang=en) — searchable records of regulated, supervised and registered financial-market participants in Czechia. Filter by the relevant activity and authorisation.
-- [EBA — national competent authorities](https://www.eba.europa.eu/about-us/organisation/national-competent-authorities) — directory of competent supervisory authorities. It is an authority directory, not an institution-level licence list.
+- [EBA — national competent authorities](https://www.eba.europa.eu/activities/supervisory-convergence/supervisory-disclosure/competent-authorities) — directory of competent supervisory authorities. It is an authority directory, not an institution-level licence list.
 - [ECB — list of supervised banks](https://www.bankingsupervision.europa.eu/framework/supervised-banks/html/index.en.html) — significant institutions directly supervised by the ECB and less significant institutions under indirect supervision. Observe the publication cut-off date.
 
 #### North America
@@ -608,7 +608,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 
 - [APRA — authorised deposit-taking institutions](https://www.apra.gov.au/registers/list-registered-authorised-deposit-taking-institutions) — Australian-owned ADIs, foreign subsidiary banks and foreign bank branches. The published page is dated; check its current update date.
 - [Monetary Authority of Singapore — Financial Institutions Directory](https://eservices.mas.gov.sg/fid/institution) — searchable directory by institution, sector, licence type and regulated activity. A single institution may hold multiple licences, so licence counts are not institution counts.
-- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-authorised-institutions-and-local-representative-offices/) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
+- [Hong Kong Monetary Authority — Register of Authorised Institutions and Local Representative Offices](https://vpr.hkma.gov.hk/eng/regulatory-resources/registers/register-of-ais-and-lros/) — distinguish licensed banks, restricted licence banks, deposit-taking companies and representative offices.
 
 #### Middle East
 
@@ -619,7 +619,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 
 - [South African Reserve Bank / Prudential Authority — registered banks and representative offices](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/sa-registered-banks-and-representative-offices) — distinguishes registered banks, mutual banks, foreign branches, co-operative banks and representative offices. The authority notes that the list reflects the latest information available to it.
 - [Central Bank of Egypt — Banking Affairs](https://www.cbe.org.eg/en/financial-stability/licensing/banking-affairs) — official description of the bank-licensing and registration function. This is an authority page, not a public name-by-name register.
-- [Central Bank of Kenya — directory of licensed commercial banks, mortgage finance institutions and authorised non-operating bank holding companies](https://www.centralbank.go.ke/wp-content/uploads/2026/07/Directory-of-Licenced-Commercial-Banks-Mortgage-Finance-Institutions-and-Authorised-Non-Operating-Bank-Holding-Companies.pdf) — official dated directory published in July 2026. Treat it as a dated snapshot and check for a newer edition before use.
+- [Central Bank of Kenya — directory of licensed commercial banks, mortgage finance institutions and authorised non-operating bank holding companies](https://centralbank.go.ke/licensed_institution/licenced-commercial-banks/) — official dated directory published in July 2026. Treat it as a dated snapshot and check for a newer edition before use.
 
 #### Latin America and the Caribbean
 

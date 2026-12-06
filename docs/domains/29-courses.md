@@ -46,8 +46,8 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [IMF Online Learning](https://www.imf.org/en/Capacity-Development/online-learning) — IMF training in macroeconomic policy, monetary policy, central banking, public debt, public financial management, macroeconomic statistics and financial stability. The IMF states that its online learning programme provides free access; credential arrangements vary by course.
 - [IMF Institute for Capacity Development — Online Learning](https://www.imf.org/en/Capacity-Development/Training/ICDTC) — policy-oriented learning for central-bank, ministry of finance and public-sector professionals.
 - [IMF courses on edX](https://www.edx.org/school/imf) — macroeconomics, financial programming, debt, financial markets and policy courses. Audit availability and paid verified certificates vary.
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory policy, prudential standards, financial stability and implementation of international regulatory frameworks. Some learning products are restricted to supervisory authorities.
-- [BIS FSI Connect](https://www.bis.org/fsi/fsiconnect.htm) — e-learning for financial-sector supervisors and central-bank staff; access is subject to institutional eligibility and subscription arrangements.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory policy, prudential standards, financial stability and implementation of international regulatory frameworks. Some learning products are restricted to supervisory authorities.
+- [BIS FSI Connect](https://www.bis.org/about/fsi/overviewfsiconnect.htm) — e-learning for financial-sector supervisors and central-bank staff; access is subject to institutional eligibility and subscription arrangements.
 - [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, the Federal Reserve System, banking, payments, financial institutions and economics. Primarily educational resources rather than a universal certificate programme.
 - [Federal Reserve Bank of St. Louis — Econ Lowdown](https://www.econlowdown.org/) — economics, personal finance, banking and monetary-policy learning resources; certificate and educator features depend on the specific resource.
 - [Bank of England — KnowledgeBank](https://www.bankofengland.co.uk/knowledgebank) — accessible explanations of money, inflation, monetary policy, financial stability and the Bank's role.
@@ -64,7 +64,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [Office of the Comptroller of the Currency — Bank Supervision](https://www.occ.gov/) — supervisory handbooks, examination procedures and bank risk-management material.
 - [World Bank — Financial Sector](https://www.worldbank.org/en/topic/financialsector) — financial-sector development, regulation, inclusion, crisis management and financial infrastructure.
 - [Toronto Centre](https://www.torontocentre.org/) — financial supervision, crisis preparedness, risk-based supervision and regulatory capacity building. Many programmes are designed for regulators and may have eligibility requirements.
-- [Financial Stability Institute — publications and tutorials](https://www.bis.org/fsi/) — a strong companion to formal study of supervisory policy and prudential regulation.
+- [Financial Stability Institute — publications and tutorials](https://www.bis.org/about/fsi/overview) — a strong companion to formal study of supervisory policy and prudential regulation.
 
 ### 2. Financial markets, investments and portfolio management
 
@@ -88,7 +88,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [CFA Program](https://www.cfainstitute.org/programs/cfa) — investment analysis, financial reporting, equity, fixed income, derivatives, portfolio management, ethics and wealth planning. Paid professional examination programme.
 - [CFA Institute Learning Ecosystem](https://www.cfainstitute.org/) — curriculum resources and continuing education for investment professionals; access varies by programme and membership.
 - [CFA Institute Research and Policy Center](https://rpc.cfainstitute.org/) — research-led learning on investment management, capital markets and professional standards.
-- [CISI Qualifications](https://www.cisi.org/cisiweb2/cisi-website/qualifications) — capital markets, wealth management, investment operations, compliance and financial planning. Paid examinations and study materials.
+- [CISI Qualifications](https://www.cisi.org/qualifications) — capital markets, wealth management, investment operations, compliance and financial planning. Paid examinations and study materials.
 - [CMT Association](https://cmtassociation.org/) — technical analysis and market-structure education through the Chartered Market Technician programme. Paid.
 - [CAIA Association](https://caia.org/) — alternative investments, private markets, hedge funds, real assets and portfolio construction. Paid.
 - [CFA Society / local CFA societies](https://www.cfainstitute.org/societies) — local events, professional development and occasional free webinars; availability varies by society.
@@ -98,8 +98,8 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 **Accounting foundations and financial statements**
 
 - [ACCA — Free courses and learning resources](https://www.accaglobal.com/) — accounting, bookkeeping, management accounting, financial reporting, audit and business finance. Some introductory learning is free; formal ACCA qualifications and examinations are paid.
-- [Introduction to Bookkeeping — ACCA](https://www.accaglobal.com/gb/en/student/your-study-options/acca-x.html) — bookkeeping foundations, double entry and accounting records. Check the current ACCA-X course and assessment terms.
-- [ACCA-X](https://www.accaglobal.com/gb/en/student/your-study-options/acca-x.html) — online introductory accounting and business courses; course access and assessment fees vary.
+- [Introduction to Bookkeeping — ACCA](https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/acca-x.html) — bookkeeping foundations, double entry and accounting records. Check the current ACCA-X course and assessment terms.
+- [ACCA-X](https://www.accaglobal.com/gb/en/study-with-acca/tuition-options/acca-x.html) — online introductory accounting and business courses; course access and assessment fees vary.
 - [IFRS Foundation — educational material](https://www.ifrs.org/) — IFRS standards, financial reporting concepts and supporting educational resources. Standards and structured certification programmes may require payment.
 - [IFRS Foundation — supporting materials](https://www.ifrs.org/supporting-implementation/) — implementation material and educational support for financial reporting.
 - [OpenLearn — Managing my money](https://www.open.edu/openlearn/money-business/managing-my-money) — budgeting, debt, investment, property, pensions and insurance. Free course with a Statement of Participation on completion.
@@ -162,7 +162,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [Bitcoin and Cryptocurrency Technologies — Princeton](https://www.coursera.org/learn/cryptocurrency) — blockchain, cryptographic primitives, consensus, Bitcoin and cryptocurrency design. Certificate terms vary.
 - [Ethereum Developer Resources](https://ethereum.org/en/developers/learning-tools/) — smart contracts, Ethereum, token standards and decentralised applications. Open technical learning resources; not a finance credential.
 - [Linux Foundation Training](https://training.linuxfoundation.org/) — open-source infrastructure, blockchain and cloud technologies. Some free courses are available; certificates and exams may be paid.
-- [Hyperledger Learning Resources](https://www.hyperledger.org/learn) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
+- [Hyperledger Learning Resources](https://www.lfdecentralizedtrust.org/learn/training) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
 - [Corda Training](https://www.r3.com/) — distributed ledger technology and institutional financial-market use cases; course access varies.
 - [Open Banking Excellence](https://www.openbankingexpo.com/) — open banking, open finance and embedded finance events and learning resources.
 - [Open Banking Limited](https://www.openbanking.org.uk/) — UK open banking ecosystem, standards and implementation resources.
@@ -230,7 +230,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [World Bank Open Learning Campus](https://olc.worldbank.org/) — public finance, debt management, development finance, financial inclusion and economic policy courses.
 - [Unlocking Investment and Finance in EMDEs](https://www.unsdglearn.org/courses/unlocking-investment-and-finance-in-emerging-markets-and-developing-economies-emdes/) — World Bank Group course on mobilising investment in emerging and developing economies. Free with certificate as listed by UN SDG:Learn.
 - [IMF — Public Financial Management Blog and Resources](https://blog-pfm.imf.org/) — fiscal institutions, budget execution, public investment and government financial management.
-- [World Bank — Debt Management Facility](https://www.worldbank.org/en/programs/debt-management-facility) — sovereign debt management capacity-building and related learning resources; many programmes target eligible public officials.
+- [World Bank — Debt Management Facility](https://www.worldbank.org/en/brief/2023/10/18/debt-management-facility) — sovereign debt management capacity-building and related learning resources; many programmes target eligible public officials.
 - [OECD iLibrary — Finance and Investment](https://www.oecd-ilibrary.org/finance-and-investment) — financial markets, pensions, investment, taxation and policy research; primarily reference material.
 - [CORE Econ](https://www.core-econ.org/) — open economics textbooks and teaching materials for economic reasoning and financial-system context.
 
