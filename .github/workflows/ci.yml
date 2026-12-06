@@ -16,3 +16,5 @@ concurrency:
 jobs:
   quality-gate:
     uses: ./.github/workflows/quality-gate.yml
+    with:
+      upload_pages_artifact: true
