@@ -6,7 +6,9 @@ Every successful invocation of the reusable quality gate produces
 `reports/release-evidence.json` and uploads it as a GitHub Actions artifact.
 The evidence records the exact commit, ref, event, workflow run, generated HTML
 count, sitemap URL count, and the result of the checks that must pass before
-the artifact is accepted.
+the artifact is accepted. The quality-gate record includes the bookshelf
+catalogue integrity check, which validates the canonical/mirror catalogue,
+ISBN-13 metadata and local cover-fallback assets.
 
 The evidence artifact is a run-scoped snapshot with a 90-day retention period,
 not a permanent or tamper-proof archive. Preserve it separately when long-term
@@ -62,6 +64,7 @@ and internal-link validation.
 
 ## Link-checking scope
 
+- `npm run check:bookshelf` validates the canonical bookshelf against Domain 28, required bibliographic fields, ISBN-13 checksums and local cover fallbacks.
 - `npm run check:domains` validates relative Markdown links across repository
   Markdown documents.
 - `npm run test:site` validates generated local links, assets, route targets,
