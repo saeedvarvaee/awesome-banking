@@ -27,7 +27,7 @@ The directory distinguishes peer-reviewed findings from working papers, policy r
 
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — central-bank cooperation, monetary and financial stability, banking, payments, regulation and international banking statistics.
 - [BIS Research and Publications](https://www.bis.org/research/index.htm) — working papers, bulletins, quarterly reviews, committee papers and research publications.
-- [BIS Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) — central-bank working-paper series indexed through RePEc. Particularly useful for comparing national central-bank research.
+- [BIS Central Bank Research Hub](https://www.bis.org/) — central-bank working-paper series indexed through RePEc. Particularly useful for comparing national central-bank research.
 - [International Monetary Fund (IMF)](https://www.imf.org/) — macroeconomics, monetary policy, financial-sector surveillance, country analysis and capacity development.
 - [IMF Publications](https://www.imf.org/en/Publications) — World Economic Outlook, Global Financial Stability Report, Fiscal Monitor, departmental papers and working papers.
 - [IMF Working Papers](https://www.imf.org/en/Publications/WP) — preliminary research by IMF staff and invited contributors. A working paper is not automatically an IMF institutional position.
@@ -58,7 +58,7 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Bank of England | [Research](https://www.bankofengland.co.uk/research) | [Statistics](https://www.bankofengland.co.uk/statistics) |
 | Bank of Canada | [Research](https://www.bankofcanada.ca/research/) | [Statistics](https://www.bankofcanada.ca/rates/) |
 | Deutsche Bundesbank | [Research](https://www.bundesbank.de/en/publications/research) | [Statistics](https://www.bundesbank.de/en/statistics) |
-| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-statistics/publications) | [Statistics](https://www.banque-france.fr/en/statistics) |
+| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-statistics/publications/publications) | [Statistics](https://www.banque-france.fr/en/statistics) |
 | Banca d'Italia | [Research and publications](https://www.bancaditalia.it/pubblicazioni/index.html) | [Statistics](https://www.bancaditalia.it/statistiche/index.html) |
 | Banco de España | [Research](https://www.bde.es/wbe/en/publicaciones/) | [Statistics](https://www.bde.es/wbe/en/estadisticas/) |
 | Swiss National Bank | [Research](https://www.snb.ch/en/publications) | [Data portal](https://data.snb.ch/en) |
@@ -69,15 +69,15 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Reserve Bank of Australia | [Research](https://www.rba.gov.au/publications/rdp/) | [Statistical tables](https://www.rba.gov.au/statistics/tables/) |
 | Reserve Bank of New Zealand | [Research](https://www.rbnz.govt.nz/research-and-publications) | [Statistics](https://www.rbnz.govt.nz/statistics) |
 | Monetary Authority of Singapore | [Monetary and economic reviews](https://www.mas.gov.sg/publications) | [Statistics](https://www.mas.gov.sg/statistics) |
-| Hong Kong Monetary Authority | [Research memoranda](https://www.hkma.gov.hk/eng/news-and-media/publications/) | [Statistics](https://www.hkma.gov.hk/eng/data-publications-and-research/) |
+| Hong Kong Monetary Authority | [Research memoranda](https://www.hkma.gov.hk/eng/data-publications-and-research/publications/) | [Statistics](https://www.hkma.gov.hk/eng/data-publications-and-research/) |
 | Bank of Korea | [Research](https://www.bok.or.kr/eng/main/contents.do?menuNo=400197) | [Economic Statistics System](https://ecos.bok.or.kr/) |
 | Central Bank of Brazil | [Research and publications](https://www.bcb.gov.br/en/publications) | [Time Series Management System](https://www3.bcb.gov.br/sgspub/) |
 | Banco de México | [Research](https://www.banxico.org.mx/publications-and-press/) | [Statistics](https://www.banxico.org.mx/SieInternet/) |
 | South African Reserve Bank | [Research](https://www.resbank.co.za/en/home/publications) | [Statistics](https://www.resbank.co.za/en/home/what-we-do/statistics) |
 | Central Bank of Türkiye | [Research and publications](https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Publications) | [EVDS](https://evds2.tcmb.gov.tr/) |
-| Saudi Central Bank | [Research and publications](https://www.sama.gov.sa/en-US/EconomicReports/Pages/default.aspx) | [Statistics](https://www.sama.gov.sa/en-US/EconomicReports/Pages/Statistics.aspx) |
+| Saudi Central Bank | [Research and publications](https://sama.gov.sa/en-US/Publications/EconomicReports/pages/database.aspx) | [Statistics](https://sama.gov.sa/en-US/Publications/EconomicReports/pages/database.aspx) |
 
-**Research aggregation:** the [BIS Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) is a useful discovery layer across many central banks. Always follow the result to the original institution before citing it.
+**Research aggregation:** the [BIS Central Bank Research Hub](https://www.bis.org/) is a useful discovery layer across many central banks. Always follow the result to the original institution before citing it.
 
 ## 3. Academic discovery engines and bibliographic databases
 
@@ -174,7 +174,7 @@ Journal reputation is field-specific. Check current indexing, editorial policies
 ### 4.5 FinTech, payments and digital finance
 
 - [Electronic Commerce Research and Applications](https://www.sciencedirect.com/journal/electronic-commerce-research-and-applications)
-- [Journal of Financial Transformation](https://www.capco.com/Capco-Institute/Journal)
+- [Journal of Financial Transformation](https://www.capco.com/Capco-Institute)
 - [Financial Innovation](https://jfin-swufe.springeropen.com/)
 - [Journal of Payments Strategy & Systems](https://www.henrystewartpublications.com/jpss)
 - [Journal of Digital Banking](https://www.henrystewartpublications.com/jdb)
@@ -210,7 +210,7 @@ Journal reputation is field-specific. Check current indexing, editorial policies
 - [Yale Program on Financial Stability](https://ypfs.yale.edu/) — financial crises, interventions and crisis-management case studies.
 - [Wharton Financial Institutions Center](https://fic.wharton.upenn.edu/) — financial institutions, banking and regulation.
 - [NYU Stern Volatility and Risk Institute](https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/centers-of-research/volatility-institute) — risk measurement, volatility and financial stability.
-- [Bristol Financial Markets Group](https://www.bristol.ac.uk/economics/research/financial-markets-group/) — financial markets and macro-financial research.
+- [Bristol Financial Markets Group](https://www.bristol.ac.uk/business-school/old-research/research-groups/financial-markets/) — financial markets and macro-financial research.
 - [Asian Bureau of Finance and Economic Research (ABFER)](https://www.abfer.org/) — Asian finance, economics and banking research.
 - [Korea Institute of Finance](https://www.kif.re.kr/kif_eng/) — Korean financial policy, banking and markets.
 - [Japan Center for Economic Research](https://www.jcer.or.jp/english/) — macroeconomic and financial research.
@@ -313,7 +313,7 @@ These are research-oriented starting points, not a substitute for current regula
 - [Waterstones](https://www.waterstones.com/)
 - [AbeBooks](https://www.abebooks.com/)
 - [Better World Books](https://www.betterworldbooks.com/)
-- [Amazon Books](https://www.amazon.com/books-used-books-textbooks/b/)
+- [Amazon Books](https://www.amazon.com/books-used-books-textbooks/b/?ie=UTF8&node=283155)
 - [WorldCat](https://search.worldcat.org/) — locate a title in nearby and university libraries.
 - [Google Books](https://books.google.com/) — verify editions, ISBNs, previews and bibliographic data.
 - [Open Library](https://openlibrary.org/) — identify editions and library availability.
@@ -345,14 +345,14 @@ Portraits are linked from institutional or university-hosted pages. Profiles are
 - [Elena Carletti](https://www.unibocconi.it/en/faculty/elena-carletti) — banking, financial regulation and competition.
 - [Thorsten Beck](https://www.thorstenbeck.com/) — banking, financial development, inclusion and financial stability.
 - [Steven Ongena](https://www.sverigesriksbank.se/en-gb/research/steven-ongena/) — bank lending, credit markets and financial intermediation.
-- [Franklin Allen](https://www.sas.upenn.edu/~allenf/) — financial institutions, banking crises and financial innovation.
+- [Franklin Allen](https://fnce.wharton.upenn.edu/profile/allenf/) — financial institutions, banking crises and financial innovation.
 
 ### 7.2 Monetary economics and central banking
 
 - [Michael Woodford](https://www.columbia.edu/~mw2230/) — monetary theory, central-bank policy and macroeconomics.
 - [Lars E. O. Svensson](https://larseosvensson.se/) — inflation targeting, monetary policy and central-bank frameworks.
 - [Bennett T. McCallum](https://www.cmu.edu/dietrich/sds/people/faculty/) — monetary economics and policy rules.
-- [Charles Goodhart](https://www.lse.ac.uk/people/charles-goodhart) — central banking, monetary institutions and financial regulation.
+- [Charles Goodhart](https://www.fmg.ac.uk/people/charles-goodhart) — central banking, monetary institutions and financial regulation.
 - [Claudio Borio](https://www.bis.org/author/claudio_borio.htm) — financial cycles, macroprudential policy and monetary-financial stability.
 - [Hyun Song Shin](https://www.bis.org/author/hyun_song_shin.htm) — global liquidity, banking and international financial markets.
 - [Hélène Rey](https://www.helenerey.eu/) — international finance, global financial cycles and monetary autonomy.
@@ -366,7 +366,7 @@ Portraits are linked from institutional or university-hosted pages. Profiles are
 - [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-b-gorton) — banking panics, shadow banking and financial crises.
 - [Andrew W. Lo](https://alo.mit.edu/) — financial markets, systemic risk and adaptive markets.
 - [Nobuhiro Kiyotaki](https://www.princeton.edu/~kiyotaki/) — credit cycles, liquidity and macroeconomics.
-- [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-rajan) — banking, financial development and financial-sector incentives.
+- [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-g-rajan) — banking, financial development and financial-sector incentives.
 - [Anil K. Kashyap](https://www.chicagobooth.edu/faculty/directory/k/anil-kashyap) — banking, financial crises and macroprudential policy.
 - [Jeremy C. Stein](https://www.economics.harvard.edu/people/jeremy-stein) — financial economics, monetary policy and financial stability.
 - [Viral V. Acharya](https://www.stern.nyu.edu/faculty/bio/viral-acharya) — systemic risk, bank regulation and financial stability.
@@ -378,7 +378,7 @@ Portraits are linked from institutional or university-hosted pages. Profiles are
 - [Chris Brummer](https://www.law.georgetown.edu/faculty/chris-brummer/) — financial regulation, fintech and digital assets.
 - [Jon Frost](https://www.bis.org/author/jon_frost.htm) — fintech, digital finance and financial stability.
 - [Tobias Adrian](https://www.imf.org/en/About/People/Profiles/Tobias-Adrian) — financial stability, fintech and financial regulation.
-- [Arvind Krishnamurthy](https://www.kellogg.northwestern.edu/faculty/directory/krishnamurthy_arvind.aspx) — financial markets, liquidity and monetary economics.
+- [Arvind Krishnamurthy](https://www.gsb.stanford.edu/faculty-research/faculty/arvind-krishnamurthy) — financial markets, liquidity and monetary economics.
 
 ### 7.5 Research and professional profiles: Iran
 
@@ -411,7 +411,7 @@ These are useful for monitoring debates and discovering research. They are secon
 - [Money and Macro](https://www.youtube.com/@MoneyMacro) — monetary economics explainers.
 - [Patrick Boyle](https://www.youtube.com/@PBoyle) — finance, markets and financial history commentary.
 - [The Plain Bagel](https://www.youtube.com/@ThePlainBagel) — accessible investment and financial-market education.
-- [BIS YouTube](https://www.youtube.com/@bis_org) — official research, events and central-banking discussions.
+- [BIS YouTube](https://www.bis.org/media/videos) — official research, events and central-banking discussions.
 - [IMF YouTube](https://www.youtube.com/@IMF) — institutional briefings and economic research discussions.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — official speeches, events and educational material.
 
@@ -563,7 +563,7 @@ A strong banking research programme should connect institutional detail with eco
 - [BIS conferences](https://www.bis.org/events/index.htm)
 - [NBER conferences](https://www.nber.org/conferences)
 - [CEPR events](https://cepr.org/events)
-- [ECB research events](https://www.ecb.europa.eu/pub/conferences/html/index.en.html)
+- [ECB research events](https://www.ecb.europa.eu/press/conferences/html/index.en.html)
 - [Federal Reserve events](https://www.federalreserve.gov/newsevents.htm)
 - [Bank of England events](https://www.bankofengland.co.uk/events/upcoming-events)
 - [AEA annual meeting](https://www.aeaweb.org/conference/)
@@ -624,7 +624,7 @@ Review links periodically. Mark broken, moved, paywalled, discontinued or supers
 
 ## 20. Core research and data references
 
-- [BIS Central Bank Research Hub](https://www.bis.org/cbhub/index.htm)
+- [BIS Central Bank Research Hub](https://www.bis.org/)
 - [BIS Publications](https://www.bis.org/publications/)
 - [IMF Working Papers](https://www.imf.org/en/Publications/WP)
 - [World Bank Policy Research Working Papers](https://www.worldbank.org/en/research/brief/policy-research-working-papers)

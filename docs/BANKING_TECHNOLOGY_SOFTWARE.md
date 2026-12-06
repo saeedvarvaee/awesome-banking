@@ -123,7 +123,7 @@ Platforms: [Kyriba](https://www.kyriba.com/), [FIS](https://www.fisglobal.com/),
 
 Financial crime systems combine identity resolution, customer due diligence, beneficial ownership, sanctions and PEP screening, adverse media, transaction monitoring, behavioural analytics, device intelligence, fraud scoring, case management, investigation, suspicious activity reporting and audit evidence.
 
-Platforms include [NICE Actimize](https://www.niceactimize.com/), [Feedzai](https://www.feedzai.com/), [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management), [ComplyAdvantage](https://complyadvantage.com/), [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check), [LexisNexis Risk Solutions](https://risk.lexisnexis.com/), [Fenergo](https://www.fenergo.com/), [Quantexa](https://www.quantexa.com/), [Hawk](https://hawk.ai/), [Salv](https://salv.com/), [Onfido](https://onfido.com/), [Jumio](https://www.jumio.com/) and [Sumsub](https://sumsub.com/).
+Platforms include [NICE Actimize](https://www.niceactimize.com/), [Feedzai](https://www.feedzai.com/), [Nasdaq Verafin](https://www.nasdaq.com/solutions/financial-crime-management), [ComplyAdvantage](https://complyadvantage.com/), [LSEG World-Check](https://www.lseg.com/en/risk-intelligence/screening-solutions), [LexisNexis Risk Solutions](https://risk.lexisnexis.com/), [Fenergo](https://www.fenergo.com/), [Quantexa](https://www.quantexa.com/), [Hawk](https://hawk.ai/), [Salv](https://salv.com/), [Onfido](https://onfido.com/), [Jumio](https://www.jumio.com/) and [Sumsub](https://sumsub.com/).
 
 Measure detection quality, false positives, missed events, alert ageing, case conversion, investigation time, data coverage, explainability, sanctions-list update latency and audit completeness. Vendor claims about AI accuracy are not a substitute for institution-specific validation.
 
@@ -157,7 +157,7 @@ Mainframe and distributed systems may coexist: IBM z/OS, Linux, Unix, virtual ma
 
 ## 10. Cybersecurity, identity, cryptography and resilience
 
-Identity and privileged access: [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
+Identity and privileged access: [Microsoft Entra](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id), [Okta](https://www.okta.com/), [Keycloak](https://www.keycloak.org/), [CyberArk](https://www.cyberark.com/), [BeyondTrust](https://www.beyondtrust.com/) and [SailPoint](https://www.sailpoint.com/).
 
 Key management and HSM: [HashiCorp Vault](https://www.hashicorp.com/products/vault), [Thales](https://cpl.thalesgroup.com/), [Utimaco](https://utimaco.com/), [Entrust](https://www.entrust.com/) and cloud KMS/HSM services. Map key lifecycle, dual control, separation of duties, rotation, backup, recovery, certificate expiry and compromise response.
 
@@ -187,7 +187,7 @@ Banking use cases include fraud detection, AML alert triage, document processing
 
 API management: [Kong](https://konghq.com/), [Apigee](https://cloud.google.com/apigee), [Azure API Management](https://azure.microsoft.com/en-us/products/api-management), [WSO2](https://wso2.com/) and [Gravitee](https://www.gravitee.io/).
 
-Integration: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://www.redhat.com/en/technologies/cloud-computing/openshift/integration) and [RabbitMQ](https://www.rabbitmq.com/).
+Integration: [Apache Camel](https://camel.apache.org/), [MuleSoft](https://www.mulesoft.com/), [IBM App Connect](https://www.ibm.com/products/app-connect), [Red Hat Integration](https://catalog.redhat.com/en/platform/red-hat-openshift) and [RabbitMQ](https://www.rabbitmq.com/).
 
 Workflow: [Camunda](https://camunda.com/), [Temporal](https://temporal.io/), [Conductor](https://conductor-oss.org/) and [Flowable](https://www.flowable.com/).
 

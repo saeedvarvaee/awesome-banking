@@ -391,7 +391,7 @@ Interoperability approaches include messaging protocols, light-client verificati
 - [FATF Virtual Assets / VASPs](https://www.fatf-gafi.org/en/topics/virtual-assets.html) — risk-based guidance, licensing, supervision and Travel Rule materials.
 - [FSB Crypto-assets and Global Stablecoins](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/) — global recommendations and implementation monitoring.
 - [IOSCO FinTech / Crypto-asset work](https://www.iosco.org/) — securities-market integrity, investor protection and policy work.
-- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) — central-bank experiments and research.
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) — central-bank experiments and research.
 - [CPMI](https://www.bis.org/committees/cpmi/overview) — payment, clearing and settlement infrastructure policy.
 - [BCBS](https://www.bis.org/bcbs/) — prudential treatment and bank exposures to cryptoassets.
 - [IOSCO policy recommendations for crypto and digital asset markets](https://www.iosco.org/) — market conduct, conflicts, custody and cross-border oversight.
@@ -508,10 +508,10 @@ Tools: [Dune](https://dune.com/), [DefiLlama](https://defillama.com/), [Ethersca
 - [Bitcoin Magazine](https://www.youtube.com/@BitcoinMagazine)
 - [MIT OpenCourseWare](https://www.youtube.com/@mitocw)
 - [Stanford Online](https://www.youtube.com/@stanfordonline)
-- [Hyperledger / LF Decentralized Trust](https://www.youtube.com/@Hyperledger)
+- [Hyperledger / LF Decentralized Trust](https://www.lfdecentralizedtrust.org/learn/training)
 - [BIS](https://www.youtube.com/@bisbribiz)
 - [IMF](https://www.youtube.com/@imf)
-- [FinTech / Finextra](https://www.youtube.com/@Finextra)
+- [FinTech / Finextra](https://www.finextra.com/latest-videos)
 
 ## 22. Practical labs and portfolio projects
 
@@ -558,7 +558,7 @@ Tools: [Dune](https://dune.com/), [DefiLlama](https://defillama.com/), [Ethersca
 ## 25. Primary-source directory
 
 - [Bank for International Settlements](https://www.bis.org/) — tokenization, money, payments, financial stability and central-bank research.
-- [BIS Innovation Hub projects](https://www.bis.org/about/innovation-hub/overviewtopics.htm) — experiments and project reports.
+- [BIS Innovation Hub projects](https://www.bis.org/about/innovation-hub/overview) — experiments and project reports.
 - [IMF FinTech and digital money](https://www.imf.org/en/Topics/fintech) — policy research and country analysis.
 - [Financial Stability Board](https://www.fsb.org/) — cryptoasset and stablecoin recommendations and implementation reviews.
 - [FATF](https://www.fatf-gafi.org/) — AML/CFT standards and virtual-asset guidance.
