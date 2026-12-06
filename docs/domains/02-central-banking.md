@@ -73,7 +73,7 @@ The following is a curated directory of official institutional websites, organis
 - [Monetary Theory and Policy, 4th edition](https://mitpress.mit.edu/9780262035811/monetary-theory-and-policy/) — Carl E. Walsh, MIT Press. Advanced graduate reference; mathematically demanding.
 - [Interest and Prices](https://press.princeton.edu/books/hardcover/9780691010496/interest-and-prices) — Michael Woodford, Princeton University Press. Foundational New Keynesian monetary-policy framework for graduate study.
 - [The Economics of Money, Banking, and Financial Markets, 13th edition](https://www.pearson.com/en-us/pearsonplus/p/9780136893929.html) — Frederic S. Mishkin, Pearson. Broad university-level introduction.
-- [The Economics of Central Banking](https://www.cambridge.org/core/books/economics-of-central-banking/) — Pierre L. Siklos, Cambridge University Press. Research-oriented institutional and policy analysis.
+- [The Economics of Central Banking](https://www.cambridge.org/core) — Pierre L. Siklos, Cambridge University Press. Research-oriented institutional and policy analysis.
 
 ### Practical Research Exercises
 
