@@ -69,7 +69,7 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Reserve Bank of Australia | [Research](https://www.rba.gov.au/publications/rdp/) | [Statistical tables](https://www.rba.gov.au/statistics/tables/) |
 | Reserve Bank of New Zealand | [Research](https://www.rbnz.govt.nz/research-and-publications) | [Statistics](https://www.rbnz.govt.nz/statistics) |
 | Monetary Authority of Singapore | [Monetary and economic reviews](https://www.mas.gov.sg/publications) | [Statistics](https://www.mas.gov.sg/statistics) |
-| Hong Kong Monetary Authority | [Research memoranda](https://www.hkma.gov.hk/eng/news-and-media/publications/) | [Statistics](https://www.hkma.gov.hk/eng/data-publications-and-research/) |
+| Hong Kong Monetary Authority | [Research memoranda](https://www.hkma.gov.hk/eng/data-publications-and-research/publications/) | [Statistics](https://www.hkma.gov.hk/eng/data-publications-and-research/) |
 | Bank of Korea | [Research](https://www.bok.or.kr/eng/main/contents.do?menuNo=400197) | [Economic Statistics System](https://ecos.bok.or.kr/) |
 | Central Bank of Brazil | [Research and publications](https://www.bcb.gov.br/en/publications) | [Time Series Management System](https://www3.bcb.gov.br/sgspub/) |
 | Banco de México | [Research](https://www.banxico.org.mx/publications-and-press/) | [Statistics](https://www.banxico.org.mx/SieInternet/) |
@@ -411,7 +411,7 @@ These are useful for monitoring debates and discovering research. They are secon
 - [Money and Macro](https://www.youtube.com/@MoneyMacro) — monetary economics explainers.
 - [Patrick Boyle](https://www.youtube.com/@PBoyle) — finance, markets and financial history commentary.
 - [The Plain Bagel](https://www.youtube.com/@ThePlainBagel) — accessible investment and financial-market education.
-- [BIS YouTube](https://www.youtube.com/@bis_org) — official research, events and central-banking discussions.
+- [BIS YouTube](https://www.youtube.com/@bisbribiz) — official research, events and central-banking discussions.
 - [IMF YouTube](https://www.youtube.com/@IMF) — institutional briefings and economic research discussions.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — official speeches, events and educational material.
 
