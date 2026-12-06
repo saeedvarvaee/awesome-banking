@@ -12,7 +12,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "test:site": "node scripts/check-site.mjs && node scripts/check-fragment-links.mjs && node scripts/check-accessibility.mjs",
+    "test:site": "node scripts/check-site.mjs && node scripts/check-accessibility.mjs && node scripts/check-fragment-links.mjs",
     "check:readmes": "node scripts/check-readme-parity.mjs",
     "test:data": "node scripts/check-data.mjs",
     "test:institutions": "node scripts/check-institution-directories.mjs",
