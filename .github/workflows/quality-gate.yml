@@ -63,7 +63,10 @@ jobs:
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
 
-      - name: Validate complete seven-language localization coverage
+      - name: Validate final localized category display content
+        run: npm run check:category-locales
+
+      - name: Validate complete seven-language localization coverage and source fingerprints
         run: npm run check:topic-locales
 
       - name: Validate official institution register directory
@@ -81,6 +84,7 @@ jobs:
         run: >-
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-topic-locales.mjs &&
+          node --check scripts/check-category-locales.mjs &&
           node --check scripts/generate-topic-locales.mjs &&
           node --check scripts/check-data.mjs &&
           node --check scripts/check-institution-directories.mjs &&

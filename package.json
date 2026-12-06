@@ -26,7 +26,8 @@
     "check:comparison": "node scripts/check-comparison-guides.mjs",
     "check:topic-locales": "node scripts/check-topic-locales.mjs",
     "generate:topic-locales": "node scripts/generate-topic-locales.mjs",
-    "check:bookshelf": "node scripts/check-bookshelf.mjs"
+    "check:bookshelf": "node scripts/check-bookshelf.mjs",
+    "check:category-locales": "node scripts/check-category-locales.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
