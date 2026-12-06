@@ -4,12 +4,6 @@
 > *Machine translation by Google Translate. The English source remains authoritative. Verify technical, legal and regulatory terminology against the original.*
 <!-- GOOGLE_TRANSLATE:END -->
 
-<!-- AUTO-TRANSLATION:START -->
-
-**Read this page in another language (Google Translate):** [English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [فارسی](https://translate.google.com/translate?sl=auto&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [العربية](https://translate.google.com/translate?sl=auto&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [简体中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [हिन्दी](https://translate.google.com/translate?sl=auto&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md)
-
-<!-- AUTO-TRANSLATION:END -->
-
 [← Previous: Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) · [Next: Banking in Different Regions →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
 
 ## 32. Banking Careers and Professional Development

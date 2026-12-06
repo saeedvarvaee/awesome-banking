@@ -4,12 +4,6 @@
 > *Machine translation by Google Translate. The English source remains authoritative. Verify technical, legal and regulatory terminology against the original.*
 <!-- GOOGLE_TRANSLATE:END -->
 
-<!-- AUTO-TRANSLATION:START -->
-
-**Read this page in another language (Google Translate):** [English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md) · [فارسی](https://translate.google.com/translate?sl=auto&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md) · [العربية](https://translate.google.com/translate?sl=auto&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md) · [简体中文](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md) · [Español](https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md) · [हिन्दी](https://translate.google.com/translate?sl=auto&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md) · [Français](https://translate.google.com/translate?sl=auto&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F03-commercial-retail-banking.md)
-
-<!-- AUTO-TRANSLATION:END -->
-
 [← Previous: Central Banking and Monetary Economics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md) · [Next: Corporate and Investment Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md)
 
 ## 03. Commercial and Retail Banking
