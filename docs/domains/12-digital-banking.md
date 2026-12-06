@@ -106,8 +106,8 @@ A global professional reference to digital-only banks, challenger banks, fintech
 
 ### 12.8 Selected research, official data and learning resources
 - [BIS Working Paper 1391: Scenarios for future banking](https://www.bis.org/publications/scenarios-future-banking-implications-profitability-liquidity-and-solvency)
-- [BIS FSI Insights 27: Regulating fintech financing](https://www.bis.org/about/fsi/overviewpubl/insights27.htm)
-- [Basel Committee: Sound practices on fintech](https://www.bis.org/committees/bcbs/publicationsd431.htm)
+- [BIS FSI Insights 27: Regulating fintech financing](https://www.bis.org/fsi/publ/insights27.htm)
+- [Basel Committee: Sound practices on fintech](https://www.bis.org/bcbs/publ/d431.htm)
 - [EBA Digital Finance](https://www.eba.europa.eu/regulation-and-policy/digital-finance)
 - [EBA Innovation Trends Factsheet 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
 - [EBA DORA](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act)
@@ -122,7 +122,7 @@ A global professional reference to digital-only banks, challenger banks, fintech
 - [Mifos](https://mifos.org/) · [Mojaloop](https://mojaloop.io/) · [Open Bank Project](https://www.openbankproject.com/)
 - [Plaid](https://plaid.com/docs/) · [TrueLayer](https://docs.truelayer.com/) · [Alloy](https://docs.alloy.com/) · [Marqeta](https://www.marqeta.com/docs)
 - [FIDO Passkeys](https://fidoalliance.org/passkeys/) · [NIST CSF 2.0](https://www.nist.gov/cyberframework)
-- [OCC Charters](https://www.occ.treas.gov/topics/charters-and-licensing/index-charters-and-licensing.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf)
+- [OCC Charters](https://www.occ.treas.gov/topics/charters-and-licensing/licensing-office-contacts.html) · [MAS Digital Banks](https://www.mas.gov.sg/regulation/banking/digital-banks) · [HKMA Virtual Banks](https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/guideline/g_Authorization_of_Virtual_Banks.pdf)
 
 ### 12.9 Applied projects
 1. Map legal entities, licences, funds flow, ledger and deposit/safeguarding arrangements.

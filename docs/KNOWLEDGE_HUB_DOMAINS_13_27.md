@@ -91,7 +91,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
 - [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://assets.kpmg.com/content/dam/kpmgsites/be/pdf/industries/BA-Pulse-of-Fintech-H1-2026-Report.pdf.coredownload.inline.pdf)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
@@ -1037,7 +1037,7 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
-- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publicationsd239.htm)
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/basel-framework/standard/srp)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
@@ -1164,7 +1164,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](BLOCKCHAIN_DI
 - [European Central Bank - Digital Euro](https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html)
 - [Federal Reserve - CBDC](https://www.federalreserve.gov/central-bank-digital-currency.htm)
 - [World Economic Forum](https://www.weforum.org/)
-- [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm)
+- [Project Agorá](https://www.bis.org/project/agora)
 
 ### Blockchain Infrastructure
 
@@ -1629,7 +1629,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [ISO 22301 — Business Continuity](https://www.iso.org/standard/75106.html)
 - [PCI Security Standards Council](https://www.pcisecuritystandards.org/)
 - [SWIFT Customer Security Programme](https://www.swift.com/myswift/customer-security-programme)
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm)
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm)
 - [FS-ISAC](https://www.fsisac.com/)
 - [Banca d’Italia — Cybersecurity framework](https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html)
 
@@ -3189,7 +3189,7 @@ A global directory of financial, banking, economic, market, company, research an
 - [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
 - [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
 - [EBA Risk Analysis and Data](https://eba.europa.eu/risk-and-data-analysis) — EU bank risk, transparency and supervisory datasets.
-- [EBA Transparency Exercise](https://eba.europa.eu/risk-and-data-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [EBA Transparency Exercise (archived; discontinued June 2025)](https://www.eba.europa.eu/risk-and-data-analysis/risk-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
 - [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
 - [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
 - [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
@@ -3420,7 +3420,7 @@ A source-backed map of banking APIs, open banking and open finance standards, pa
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
 - [Docker](https://docs.docker.com/) · [Kubernetes](https://kubernetes.io/docs/) · [Terraform](https://developer.hashicorp.com/terraform/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)
-- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/lerianstudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
+- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz documentation](https://docs.lerian.studio/) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Implementation note:** Public documentation, a standard or a sandbox does not grant production access or regulatory permission. Confirm jurisdiction, provider onboarding, customer consent, contracts, scheme rules, security requirements and data rights before any live integration.
 
