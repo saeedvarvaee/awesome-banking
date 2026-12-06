@@ -168,7 +168,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 - Germany — [Bundesbank](https://www.bundesbank.de/en) / [BaFin](https://www.bafin.de/EN/Homepage/homepage_node.html); Banking Act (KWG); Bundesbank Act; Deposit Guarantee Act; Recovery and Resolution Act.
 - Iceland — [Central Bank](https://www.cb.is/); Central Bank Act; Act on Financial Undertakings.
 - Ireland — [Central Bank](https://www.centralbank.ie/); Central Bank Acts; Central Bank Reform Act 2010; European Union (Capital Requirements) Regulations.
-- Liechtenstein — [FMA](https://www.fma-li.li/en.html); Banking Act; Financial Market Supervision Act; EEA-linked framework.
+- Liechtenstein — [FMA](https://www.fma-li.li/en); Banking Act; Financial Market Supervision Act; EEA-linked framework.
 - Luxembourg — [BCL](https://www.bcl.lu/en/index.html) / [CSSF](https://www.cssf.lu/en/); Law of 5 April 1993 on the Financial Sector; BCL Organic Law.
 - Netherlands — [DNB](https://www.dnb.nl/en/) / [AFM](https://www.afm.nl/en); Financial Supervision Act (Wft); Bank Act 1998.
 - Norway — [Norges Bank](https://www.norges-bank.no/en/) / [Finanstilsynet](https://www.finanstilsynet.no/en/); Financial Institutions Act; Norges Bank Act.
@@ -346,7 +346,7 @@ Key EU instruments: Capital Requirements Regulation (CRR, including CRR III, Reg
 - Eswatini — [Central Bank](https://www.centralbank.org.sz/); Central Bank Order; Financial Institutions Act.
 - Lesotho — [Central Bank](https://www.centralbank.org.ls/); Central Bank of Lesotho Act; Financial Institutions Act.
 - Namibia — [Bank of Namibia](https://www.bon.com.na/); Bank of Namibia Act; Banking Institutions Act; Payment System Management Act.
-- South Africa — [SARB](https://www.resbank.co.za/en/home) / [Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) / [FSCA](https://www.fsca.co.za/) / [Corporation for Deposit Insurance](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/Deposit-insurance); SARB Act; Financial Sector Regulation Act 2017 (Twin Peaks); Banks Act 1990; Financial Intelligence Centre Act; National Payment System Act; Financial Markets Act.
+- South Africa — [SARB](https://www.resbank.co.za/en/home) / [Prudential Authority](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation) / [FSCA](https://www.fsca.co.za/) / [Corporation for Deposit Insurance](https://www.resbank.co.za/en/home/what-we-do/Deposit-insurance); SARB Act; Financial Sector Regulation Act 2017 (Twin Peaks); Banks Act 1990; Financial Intelligence Centre Act; National Payment System Act; Financial Markets Act.
 
 ## 10. Oceania and the Pacific
 
@@ -401,7 +401,7 @@ These are not all sovereign states. They are included because their banking, lic
 Islamic banking may be a dedicated system, a dual banking system or a set of licensed windows. Shariah governance does not replace prudential supervision.
 
 - Global standards: [IFSB](https://www.ifsb.org/), [AAOIFI](https://aaoifi.com/), [International Islamic Financial Market](https://www.iifm.net/), [IsDB Institute](https://isdbinstitute.org/).
-- Malaysia — [BNM Islamic Banking](https://www.bnm.gov.my/islamic-banking); Islamic Financial Services Act 2013; Shariah Advisory Council.
+- Malaysia — [BNM Islamic Banking](https://www.bnm.gov.my/en/our-roles/islamic-finance/islamic-banking/); Islamic Financial Services Act 2013; Shariah Advisory Council.
 - Bahrain — CBB Rulebook Volume 2; Shariah governance requirements; AAOIFI standards adoption.
 - UAE — Central Bank Higher Shariah Authority; Islamic financial institution standards.
 - Saudi Arabia — SAMA rulebooks and institutional Shariah governance.
@@ -422,7 +422,7 @@ For cross-border activity identify the home supervisor, host supervisor, consoli
 
 - [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/bcbs/publ/d573.htm) — supervisory framework and assessment methodology.
 - [FSB Key Attributes of Effective Resolution Regimes](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/post-2008-financial-crisis-reforms/effective-resolution-regimes-and-policies/key-attributes-of-effective-resolution-regimes-for-financial-institutions/) — resolution regimes.
-- [FSB Global Systemically Important Banks](https://www.fsb.org/work-of-the-fsb/market-and-institutional-resilience/post-2008-financial-crisis-reforms/ending-too-big-to-fail/global-systemically-important-banks-g-sibs/) — G-SIB framework.
+- [FSB Global Systemically Important Banks](https://www.fsb.org/2026/11/2026-list-of-global-systemically-important-banks-g-sibs/) — G-SIB framework.
 - [BIS International Banking Statistics](https://www.bis.org/statistics/about_banking_stats.htm) — cross-border claims and liabilities.
 - [Wolfsberg Group](https://wolfsberg-group.org/) — financial-crime compliance and correspondent banking.
 - [SWIFT](https://www.swift.com/) — financial messaging network, not a bank or settlement authority.
@@ -619,7 +619,7 @@ The following sources extend the directory beyond central-bank and supervisor ho
 
 - [South African Reserve Bank / Prudential Authority — registered banks and representative offices](https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/sa-registered-banks-and-representative-offices) — distinguishes registered banks, mutual banks, foreign branches, co-operative banks and representative offices. The authority notes that the list reflects the latest information available to it.
 - [Central Bank of Egypt — Banking Affairs](https://www.cbe.org.eg/en/financial-stability/licensing/banking-affairs) — official description of the bank-licensing and registration function. This is an authority page, not a public name-by-name register.
-- [Central Bank of Kenya — directory of licensed commercial banks, mortgage finance institutions and authorised non-operating bank holding companies](https://www.centralbank.go.ke/wp-content/uploads/2026/07/Directory-of-Licenced-Commercial-Banks-Mortgage-Finance-Institutions-and-Authorised-Non-Operating-Bank-Holding-Companies.pdf) — official dated directory published in July 2026. Treat it as a dated snapshot and check for a newer edition before use.
+- [Central Bank of Kenya — directory of licensed commercial banks, mortgage finance institutions and authorised non-operating bank holding companies](https://centralbank.go.ke/licensed_institution/) — official dated directory published in July 2026. Treat it as a dated snapshot and check for a newer edition before use.
 
 #### Latin America and the Caribbean
 
