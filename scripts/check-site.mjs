@@ -160,7 +160,8 @@ for (const page of requiredPages) if (!(await exists(path.join(distRoot, page)))
 const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
-  const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+  const locations = sitemap.split('<loc>').slice(1).map((entry) => entry.split('</loc>')[0]);
+  const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const localizedRoutePaths = [
     '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
     'institution-registers/', 'knowledge/', 'learning-paths/', 'research/',
@@ -181,16 +182,16 @@ if (await exists(sitemapPath)) {
   if (sitemapEntries.length !== locations.length) failures.push('Sitemap <url> entry count does not match its <loc> count.');
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
   for (const entry of sitemapEntries) {
-    const loc = entry.match(/<loc>([^<]+)<\\/loc>/)?.[1];
+    const loc = entry.split('<loc>')[1]?.split('</loc>')[0];
     if (!loc) continue;
     const parsedLoc = new URL(loc);
-    const route = parsedLoc.pathname.slice(basePath.length);
-    const localeMatch = route.match(/^\\/(en|fa|ar|zh-cn|es|hi|fr)\\/(.*)$/);
-    if (!localeMatch) continue;
-    const suffix = localeMatch[2];
-    for (const locale of locales) {
-      const language = locale === 'zh-cn' ? 'zh-CN' : locale;
-      const expectedHref = siteOrigin.origin + basePath + '/' + locale + '/' + suffix;
+    const routeParts = parsedLoc.pathname.slice(basePath.length).split('/').filter(Boolean);
+    const locale = routeParts[0];
+    if (!locales.includes(locale)) continue;
+    const suffix = routeParts.slice(1).join('/') + (routeParts.length > 1 ? '/' : '');
+    for (const alternateLocale of locales) {
+      const language = alternateLocale === 'zh-cn' ? 'zh-CN' : alternateLocale;
+      const expectedHref = siteOrigin.origin + basePath + '/' + alternateLocale + '/' + suffix;
       if (!entry.includes('hreflang="' + language + '" href="' + expectedHref + '"')) {
         failures.push('Sitemap entry is missing or misdirects hreflang ' + language + ' for ' + loc);
       }
@@ -207,7 +208,7 @@ if (await exists(sitemapPath)) {
         failures.push('Sitemap contains a URL outside the canonical site: ' + url);
         continue;
       }
-      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\//, '');
+      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\\//, '');
       const target = path.join(distRoot, relative, 'index.html');
       if (!(await exists(target))) failures.push('Sitemap URL has no generated page: ' + url);
     } catch {
