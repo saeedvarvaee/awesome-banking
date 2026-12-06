@@ -41,6 +41,18 @@ for (const item of publications) {
   if (!item.doi && !item.identifier) warnings.push('Publication has no DOI or institutional identifier: '+item.id);
 }
 for (const [doi,count] of duplicateDois) if(count>1) failures.push('Duplicate DOI: '+doi);
+const normalizeTitle = value => (value ?? '').normalize('NFKC').toLocaleLowerCase('en').replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();
+const crossrefResults = await Promise.all(publications.filter(item => item.doi && item.metadataUrl?.includes('api.crossref.org/works/')).map(async item => {
+  try {
+    const response = await fetch(item.metadataUrl, { headers: { 'User-Agent': 'Awesome-Banking-Metadata-Audit/1.0 (https://github.com/saeedvarvaee/awesome-banking)' }, signal: AbortSignal.timeout(12000) });
+    if (response.status === 404) { failures.push('Crossref does not resolve DOI for '+item.id+': '+item.doi); return { id:item.id, status:404, outcome:'unregistered' }; }
+    if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+': HTTP '+response.status); return { id:item.id, status:response.status, outcome:'inconclusive' }; }
+    const payload = await response.json(), message = payload.message ?? {}, registeredTitle = message.title?.[0] ?? '';
+    const titleMatches = normalizeTitle(registeredTitle) === normalizeTitle(item.title);
+    if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id+': '+registeredTitle);
+    return { id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch', registeredTitle };
+  } catch (error) { warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error)); return { id:item.id, status:null, outcome:'inconclusive' }; }
+}));
 const staleAfterDays=365;
 const sourceText=knowledge;
 const dateMatches=[...sourceText.matchAll(/lastVerified:\s*'([^']+)'/g)].map(m=>m[1]);
@@ -55,7 +67,7 @@ const missingVerification=resourceRecords.filter(record=>!record.includes('lastV
 const provenanceCount=(resourceRecords.filter(record=>record.includes('evidenceUrl:')).length);
 const missingPrimaryEvidence=resourceRecords.filter(record=>record.includes("sourceKind:")&&!record.includes('evidenceUrl:')).length;
 const missingProvenance=resourceRecords.filter(record=>!record.includes('sourceKind:')).length;
-const report={schemaVersion:1,auditedAt:today.toISOString(),books:{entries:records.length,rowsWithCover:records.filter(r=>r.image).length,rowsWithISBN:records.filter(r=>r.isbns.length).length,invalidISBNs:0,duplicateTitleAuthorGroups:duplicateGroups,duplicateImageUrls:new Set(records.map(r=>r.image)).size!==records.length},research:{publications:publications.length,doiCount:publications.filter(x=>x.doi).length,uniqueDois:duplicateDois.size,duplicateDois:[...duplicateDois].filter(([,n])=>n>1).map(([doi])=>doi)},software:{projects:software.length,licenseMetadataCoverage:software.length-projectLicenses.length},institutionRegisters:{registers:registerDates.length,staleOver365Days:staleRegisters.length},knowledgeResources:{provenanceEvidenceUrls:provenanceCount,resourceRecordsWithoutLastVerified:missingVerification,recordsWithSourceKindButNoEvidenceUrl:missingPrimaryEvidence,recordsWithoutProvenanceClassification:missingProvenance,staleLastVerifiedDates:staleDates.length},warnings,failures};
+const report={schemaVersion:1,auditedAt:today.toISOString(),books:{entries:records.length,rowsWithCover:records.filter(r=>r.image).length,rowsWithISBN:records.filter(r=>r.isbns.length).length,invalidISBNs:0,duplicateTitleAuthorGroups:duplicateGroups,duplicateImageUrls:new Set(records.map(r=>r.image)).size!==records.length},research:{publications:publications.length,doiCount:publications.filter(x=>x.doi).length,uniqueDois:duplicateDois.size,crossrefChecks:crossrefResults,duplicateDois:[...duplicateDois].filter(([,n])=>n>1).map(([doi])=>doi)},software:{projects:software.length,licenseMetadataCoverage:software.length-projectLicenses.length},institutionRegisters:{registers:registerDates.length,staleOver365Days:staleRegisters.length},knowledgeResources:{provenanceEvidenceUrls:provenanceCount,resourceRecordsWithoutLastVerified:missingVerification,recordsWithSourceKindButNoEvidenceUrl:missingPrimaryEvidence,recordsWithoutProvenanceClassification:missingProvenance,staleLastVerifiedDates:staleDates.length},warnings,failures};
 await mkdir(path.join(root,'reports'),{recursive:true});
 await writeFile(path.join(root,'reports/catalogue-quality-audit.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));
