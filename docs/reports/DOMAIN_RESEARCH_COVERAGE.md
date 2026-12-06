@@ -1,7 +1,7 @@
 # Domain Research Coverage
 
 **Snapshot date:** 2026-12-07  
-**Source:** Category tags on the 482 canonical records in \`src/data/knowledge.ts\`
+**Source:** Category tags on the 482 canonical records in `src/data/knowledge.ts`
 
 The tagged-record count is a discovery measure only. Records may be assigned to multiple domains, and several domains also have separate catalogues or Markdown guides. Counts are not quality scores.
 
