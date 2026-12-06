@@ -73,7 +73,7 @@ This domain helps readers identify who defines a term, in which context, under w
 
 ### 4. Financial Markets, Securities, Derivatives and Investment
 
-- [IOSCO Publications](https://www.iosco.org/library/index.cfm?section=pubdocs) — securities regulation, market integrity and investor-protection standards.
+- [IOSCO official website](https://www.iosco.org/) — securities regulation, market integrity and investor-protection standards.
 - [US Securities and Exchange Commission](https://www.sec.gov/) — securities laws, disclosure rules, accounting guidance and investor references.
 - [SEC Investor.gov Glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary) — investor-facing securities and investment terminology.
 - [Commodity Futures Trading Commission](https://www.cftc.gov/) — derivatives, futures, swaps and commodity-market definitions.
