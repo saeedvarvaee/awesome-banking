@@ -88,7 +88,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [CFA Program](https://www.cfainstitute.org/programs/cfa) — investment analysis, financial reporting, equity, fixed income, derivatives, portfolio management, ethics and wealth planning. Paid professional examination programme.
 - [CFA Institute Learning Ecosystem](https://www.cfainstitute.org/) — curriculum resources and continuing education for investment professionals; access varies by programme and membership.
 - [CFA Institute Research and Policy Center](https://rpc.cfainstitute.org/) — research-led learning on investment management, capital markets and professional standards.
-- [CISI Qualifications](https://www.cisi.org/cisiweb2/cisi-website/qualifications) — capital markets, wealth management, investment operations, compliance and financial planning. Paid examinations and study materials.
+- [CISI Qualifications](https://www.cisi.org/qualifications) — capital markets, wealth management, investment operations, compliance and financial planning. Paid examinations and study materials.
 - [CMT Association](https://cmtassociation.org/) — technical analysis and market-structure education through the Chartered Market Technician programme. Paid.
 - [CAIA Association](https://caia.org/) — alternative investments, private markets, hedge funds, real assets and portfolio construction. Paid.
 - [CFA Society / local CFA societies](https://www.cfainstitute.org/societies) — local events, professional development and occasional free webinars; availability varies by society.
@@ -162,7 +162,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [Bitcoin and Cryptocurrency Technologies — Princeton](https://www.coursera.org/learn/cryptocurrency) — blockchain, cryptographic primitives, consensus, Bitcoin and cryptocurrency design. Certificate terms vary.
 - [Ethereum Developer Resources](https://ethereum.org/en/developers/learning-tools/) — smart contracts, Ethereum, token standards and decentralised applications. Open technical learning resources; not a finance credential.
 - [Linux Foundation Training](https://training.linuxfoundation.org/) — open-source infrastructure, blockchain and cloud technologies. Some free courses are available; certificates and exams may be paid.
-- [Hyperledger Learning Resources](https://www.hyperledger.org/learn) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
+- [Hyperledger Learning Resources](https://www.lfdecentralizedtrust.org/learn/training) — enterprise blockchain, distributed ledgers and digital-asset infrastructure.
 - [Corda Training](https://www.r3.com/) — distributed ledger technology and institutional financial-market use cases; course access varies.
 - [Open Banking Excellence](https://www.openbankingexpo.com/) — open banking, open finance and embedded finance events and learning resources.
 - [Open Banking Limited](https://www.openbanking.org.uk/) — UK open banking ecosystem, standards and implementation resources.
@@ -230,7 +230,7 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [World Bank Open Learning Campus](https://olc.worldbank.org/) — public finance, debt management, development finance, financial inclusion and economic policy courses.
 - [Unlocking Investment and Finance in EMDEs](https://www.unsdglearn.org/courses/unlocking-investment-and-finance-in-emerging-markets-and-developing-economies-emdes/) — World Bank Group course on mobilising investment in emerging and developing economies. Free with certificate as listed by UN SDG:Learn.
 - [IMF — Public Financial Management Blog and Resources](https://blog-pfm.imf.org/) — fiscal institutions, budget execution, public investment and government financial management.
-- [World Bank — Debt Management Facility](https://www.worldbank.org/en/programs/debt-management-facility) — sovereign debt management capacity-building and related learning resources; many programmes target eligible public officials.
+- [World Bank — Debt Management Facility](https://www.worldbank.org/en/brief/2023/10/18/debt-management-facility) — sovereign debt management capacity-building and related learning resources; many programmes target eligible public officials.
 - [OECD iLibrary — Finance and Investment](https://www.oecd-ilibrary.org/finance-and-investment) — financial markets, pensions, investment, taxation and policy research; primarily reference material.
 - [CORE Econ](https://www.core-econ.org/) — open economics textbooks and teaching materials for economic reasoning and financial-system context.
 

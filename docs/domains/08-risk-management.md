@@ -236,8 +236,8 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 ### 18. Standards, Supervisory Guidance and Research
 - [Basel Committee on Banking Supervision](https://www.bis.org/bcbs/)
 - [Basel Framework](https://www.bis.org/basel_framework/)
-- [Basel Consolidated Guidelines](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines.htm)
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/)
+- [Basel Consolidated Guidelines](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines)
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview)
 - [European Banking Authority — Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data)
 - [Federal Reserve — Supervision and Regulation](https://www.federalreserve.gov/supervisionreg.htm)
 - [OCC — Comptroller’s Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html)
@@ -260,13 +260,13 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 **Courses and professional learning**
 - [GARP — FRM](https://www.garp.org/frm) for market, credit, operational and quantitative risk foundations.
 - [PRMIA](https://prmia.org/) for professional risk education and research.
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) for supervisory implementation and financial-sector risk.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) for supervisory implementation and financial-sector risk.
 - [IMF Online Learning](https://www.imf.org/en/capacity-development/online-learning) for macro-financial surveillance and financial-sector analysis.
 - [CFA Institute](https://www.cfainstitute.org/) for portfolio, investment and financial-risk learning.
 
 **Video and recorded material**
-- [GARP YouTube](https://www.youtube.com/@GARP_Risk) — risk-management discussions and FRM-related learning.
-- [BIS YouTube](https://www.youtube.com/@BankforInternationalSettlements) — Basel, financial stability and supervisory research.
+- [GARP YouTube](https://www.youtube.com/@GARPvideovideo) — risk-management discussions and FRM-related learning.
+- [BIS YouTube](https://www.youtube.com/@bis_org) — Basel, financial stability and supervisory research.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — financial stability and supervision.
 - [NIST Cybersecurity Framework resources](https://www.nist.gov/cyberframework) — cyber framework explainers and implementation material.
 - [NGFS publications and events](https://www.ngfs.net/) — climate risk, scenarios and supervisory work.
@@ -308,7 +308,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 - [Basel Consolidated Guidelines — Credit Risk](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/cri/10)
 - [Basel Consolidated Guidelines — Liquidity Risk](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10)
 - [Basel Consolidated Guidelines — Operational Risk](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr/10)
-- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp.htm)
+- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/publications/202404-standards-core-principles-effective-banking-supervision)
 - [Federal Reserve SR 26-2 — Revised Model Risk Guidance](https://www.federalreserve.gov/supervisionreg/srletters/sr2602.htm)
 - [EBA Risk Assessment Report — Autumn 2026](https://www.eba.europa.eu/publications-and-media/publications/risk-assessment-report-autumn-2026)
 - [FSB Third-Party Risk Toolkit](https://www.fsb.org/2023/12/final-report-on-enhancing-third-party-risk-management-and-oversight-a-toolkit-for-financial-institutions-and-financial-authorities/)
