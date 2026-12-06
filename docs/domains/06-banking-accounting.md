@@ -225,7 +225,8 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-042"></a>
+
+<a id="project-
 <details>
 <summary><strong>#042 · ERPNext</strong> — An open ERP platform with accounting, receivables, payables, assets and business-finance workflows.</summary>
 
@@ -240,7 +241,8 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-043"></a>
+
+<a id="project-
 <details>
 <summary><strong>#043 · Odoo</strong> — An integrated ERP suite with accounting, invoicing, payments and business operations modules.</summary>
 
@@ -255,7 +257,8 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-070"></a>
+
+<a id="project-
 <details>
 <summary><strong>#070 · FinanceToolkit</strong> — A Python toolkit for financial statement analysis, valuation ratios and company-level metrics.</summary>
 
@@ -270,7 +273,8 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-073"></a>
+
+<a id="project-
 <details>
 <summary><strong>#073 · Beancount</strong> — A text-based double-entry bookkeeping system with explicit transaction records.</summary>
 
@@ -285,7 +289,8 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-074"></a>
+
+<a id="project-
 <details>
 <summary><strong>#074 · Fava</strong> — A web interface for exploring and reporting Beancount accounting data.</summary>
 
