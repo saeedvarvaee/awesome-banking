@@ -73,7 +73,8 @@ type BookCoverEntry = { path: string; kind: string; source?: string; isbn13?: st
 const resolvedBookCovers = (bookCoverManifest.covers ?? {}) as Record<string, BookCoverEntry>;
 function coverForBook(book: CatalogueBook, groupTitle: string): string {
  const resolved = resolvedBookCovers[book.title];
- return resolved?.path ? localAsset(resolved.path) : book.cover ?? fallbackCoverForGroup(groupTitle);
+ const sourceCover = book.cover?.startsWith('../../public/') ? localAsset(book.cover.slice('../../public/'.length)) : book.cover;
+ return resolved?.path ? localAsset(resolved.path) : sourceCover ?? fallbackCoverForGroup(groupTitle);
 }
 function coverAltForBook(book: CatalogueBook, groupTitle: string): string {
  const resolved = resolvedBookCovers[book.title];
