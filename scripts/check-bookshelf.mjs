@@ -96,6 +96,11 @@ for (const record of records) {
   if (!record.href) failures.push('Catalogue row ' + record.index + ' is missing a publisher or bibliographic link.');
   for (const [label, raw] of [['cover', record.imageUrl], ['access', record.href]]) {
     if (!raw) continue;
+    if (label === 'cover' && raw.startsWith('../../public/')) {
+      const localCoverPath = path.resolve(root, 'src/content', raw);
+      if (!(await exists(localCoverPath))) failures.push('Catalogue row ' + record.index + ' references a missing repository-local cover asset.');
+      continue;
+    }
     try {
       const url = new URL(raw);
       if (url.protocol !== 'https:') failures.push('Catalogue row ' + record.index + ' has a non-HTTPS ' + label + ' URL.');
