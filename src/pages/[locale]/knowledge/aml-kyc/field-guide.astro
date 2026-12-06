@@ -2,52 +2,233 @@
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../../components/SiteHeader.astro';
 import { locales } from '../../../../data/locales';
-export function getStaticPaths() { return locales.map((locale) => ({ params: { locale: locale.code } })); }
-const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+type Locale = 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const locale = (Astro.params.locale ?? 'en') as Locale;
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
-const title = locale === 'fa' ? 'راهنمای جامع مبارزه با پول‌شویی، احراز هویت و جرایم مالی' : 'AML, KYC and Financial Crime: Professional Field Guide';
-const description = locale === 'fa' ? 'چارچوب تخصصی بانکداری برای شناخت مشتری، مبارزه با پول‌شویی، تحریم‌ها، پایش تراکنش، تحقیقات مالی و فناوری‌های تطبیق.' : 'A structured banking reference for customer due diligence, sanctions, transaction monitoring, financial investigations, virtual assets and compliance technology.';
+
+const copy: Record<Locale, {
+  eyebrow: string;
+  title: string;
+  description: string;
+  home: string;
+  about: string;
+  language: string;
+  back: string;
+  handbookTitle: string;
+  handbook: string;
+  architectureTitle: string;
+  architecture: string[];
+  sourcesTitle: string;
+  disclaimer: string;
+}> = {
+  en: {
+    eyebrow: '19 / Financial Crime Controls',
+    title: 'AML, KYC and Financial Crime: Professional Field Guide',
+    description: 'A structured banking reference for customer due diligence, sanctions, transaction monitoring, financial investigations, virtual assets and compliance technology.',
+    home: 'Home', about: 'About', language: 'Language',
+    back: 'Back to AML and KYC knowledge area',
+    handbookTitle: 'Complete handbook and implementation resources',
+    handbook: 'The full handbook covers international standards, jurisdictional laws, KYC and CDD workflows, beneficial ownership, PEP and sanctions controls, money-laundering typologies, transaction monitoring, network analytics, virtual assets, open-source projects, bank case studies, books, courses and a 12-week learning blueprint.',
+    architectureTitle: 'Field architecture',
+    architecture: [
+      'AML, CFT and CPF governance and enterprise-wide risk assessment',
+      'KYC, customer identification, CDD, EDD and beneficial ownership',
+      'PEP, sanctions, adverse media and payment transparency',
+      'Cash-intensive sectors, shell entities, trade-based laundering, real estate and precious metals',
+      'Fraud, mule accounts, organised crime, tax crime and virtual assets',
+      'Transaction monitoring, alert triage, investigations and FIU reporting',
+      'Financial intelligence, asset tracing, confiscation and public-private partnerships',
+      'Regulatory frameworks, supervisory expectations and enforcement',
+      'Identity technology, biometrics, screening, graph analytics and blockchain analytics',
+      'Open-source software, bank programmes, research, books and professional education',
+    ],
+    sourcesTitle: 'Primary sources to start with',
+    disclaimer: 'Educational reference only. It is not legal advice or a substitute for supervisory instructions, institution-specific risk assessment or current official sanctions lists.',
+  },
+  fa: {
+    eyebrow: '۱۹ / کنترل جرایم مالی',
+    title: 'راهنمای تخصصی مبارزه با پول‌شویی، احراز هویت و جرایم مالی',
+    description: 'مرجع کاربردی بانکداری برای شناخت مشتری، شناسایی مالک ذی‌نفع، تحریم‌ها، پایش تراکنش‌ها، تحقیقات مالی، دارایی‌های مجازی و فناوری‌های تطبیق.',
+    home: 'خانه', about: 'درباره پروژه', language: 'زبان',
+    back: 'بازگشت به حوزه دانش AML و KYC',
+    handbookTitle: 'راهنمای جامع و منابع پیاده‌سازی',
+    handbook: 'راهنمای تفصیلی پروژه، استانداردهای بین‌المللی و قوانین حوزه‌های قضایی، فرایندهای KYC و CDD، شناسایی مالک ذی‌نفع، کنترل اشخاص دارای سمت سیاسی و تحریم‌ها، الگوهای پول‌شویی، پایش تراکنش، تحلیل شبکه، دارایی‌های مجازی، نرم‌افزارهای متن‌باز، تجربه بانک‌ها، کتاب‌ها، دوره‌ها و یک برنامه یادگیری ۱۲ هفته‌ای را پوشش می‌دهد.',
+    architectureTitle: 'ساختار تخصصی حوزه',
+    architecture: [
+      'حاکمیت AML، مبارزه با تأمین مالی تروریسم و تأمین مالی اشاعه و ارزیابی ریسک در سطح مؤسسه',
+      'شناخت مشتری، احراز هویت، مراقبت مقتضی، مراقبت مضاعف و شناسایی مالک ذی‌نفع',
+      'اشخاص دارای سمت سیاسی، تحریم‌ها، اخبار منفی و شفافیت پرداخت',
+      'بخش‌های نقدمحور، شرکت‌های صوری، پول‌شویی مبتنی بر تجارت، املاک و فلزات گران‌بها',
+      'تقلب، حساب‌های واسطه، جرایم سازمان‌یافته، جرایم مالیاتی و دارایی‌های مجازی',
+      'پایش تراکنش، اولویت‌بندی هشدارها، تحقیقات و گزارش‌دهی به واحد اطلاعات مالی',
+      'اطلاعات مالی، ردیابی دارایی، مصادره و همکاری بخش عمومی و خصوصی',
+      'چارچوب‌های مقرراتی، انتظارات نهاد ناظر و اجرای قانون',
+      'فناوری هویت، زیست‌سنجی، غربالگری، تحلیل گراف و تحلیل بلاکچین',
+      'نرم‌افزارهای متن‌باز، برنامه‌های بانکی، پژوهش، کتاب‌ها و آموزش حرفه‌ای',
+    ],
+    sourcesTitle: 'منابع رسمی برای شروع',
+    disclaimer: 'این صفحه مرجع آموزشی است و جایگزین مشاوره حقوقی، دستورالعمل نهاد ناظر، ارزیابی ریسک مختص مؤسسه یا بررسی فهرست‌های رسمی و به‌روز تحریم‌ها نیست.',
+  },
+  ar: {
+    eyebrow: '١٩ / ضوابط الجرائم المالية',
+    title: 'مكافحة غسل الأموال واعرف عميلك والجرائم المالية: دليل مهني',
+    description: 'مرجع مصرفي للخدمات المصرفية بشأن العناية الواجبة بالعملاء والعقوبات ومراقبة المعاملات والتحقيقات المالية والأصول الافتراضية وتقنيات الامتثال.',
+    home: 'الرئيسية', about: 'حول المشروع', language: 'اللغة',
+    back: 'العودة إلى مجال معرفة مكافحة غسل الأموال واعرف عميلك',
+    handbookTitle: 'الدليل الشامل وموارد التطبيق',
+    handbook: 'يغطي الدليل المعايير الدولية والقوانين المحلية وإجراءات اعرف عميلك والعناية الواجبة، والملكية المستفيدة، وضوابط الأشخاص ذوي الصفة السياسية والعقوبات، وأنماط غسل الأموال، ومراقبة المعاملات، وتحليل الشبكات، والأصول الافتراضية، والمشروعات مفتوحة المصدر، ودراسات حالات مصرفية، والكتب والدورات وخطة تعلم لمدة 12 أسبوعاً.',
+    architectureTitle: 'هيكل المجال',
+    architecture: [
+      'حوكمة مكافحة غسل الأموال وتمويل الإرهاب وتمويل انتشار التسلح وتقييم المخاطر على مستوى المؤسسة',
+      'اعرف عميلك وتحديد هوية العميل والعناية الواجبة والعناية المعززة والملكية المستفيدة',
+      'الأشخاص ذوو الصفة السياسية والعقوبات والمعلومات الإعلامية السلبية وشفافية المدفوعات',
+      'القطاعات كثيفة التعامل النقدي والشركات الوهمية وغسل الأموال القائم على التجارة والعقارات والمعادن الثمينة',
+      'الاحتيال والحسابات الوسيطة والجريمة المنظمة والجرائم الضريبية والأصول الافتراضية',
+      'مراقبة المعاملات وفرز التنبيهات والتحقيقات والإبلاغ إلى وحدات المعلومات المالية',
+      'الاستخبارات المالية وتتبع الأصول والمصادرة والشراكات بين القطاعين العام والخاص',
+      'الأطر التنظيمية وتوقعات الجهات الرقابية وإنفاذ القانون',
+      'تقنيات الهوية والقياسات الحيوية والفحص وتحليل الشبكات وتحليل البلوك تشين',
+      'البرمجيات مفتوحة المصدر والبرامج المصرفية والأبحاث والكتب والتعليم المهني',
+    ],
+    sourcesTitle: 'المصادر الرسمية للبدء',
+    disclaimer: 'هذا مرجع تعليمي فقط، ولا يُعد مشورة قانونية أو بديلاً عن تعليمات الجهات الرقابية أو تقييم المخاطر الخاص بالمؤسسة أو قوائم العقوبات الرسمية المحدثة.',
+  },
+  'zh-cn': {
+    eyebrow: '19 / 金融犯罪控制',
+    title: '反洗钱、了解你的客户与金融犯罪专业指南',
+    description: '面向银行业务的结构化参考资料，涵盖客户尽职调查、制裁、交易监控、金融调查、虚拟资产与合规技术。',
+    home: '首页', about: '关于项目', language: '语言',
+    back: '返回反洗钱与客户尽职调查知识领域',
+    handbookTitle: '完整手册与实施资源',
+    handbook: '完整手册涵盖国际标准、各司法辖区法律、KYC 与客户尽职调查流程、受益所有人识别、政治公众人物与制裁控制、洗钱类型、交易监控、网络分析、虚拟资产、开源项目、银行案例、书籍、课程以及为期 12 周的学习计划。',
+    architectureTitle: '领域架构',
+    architecture: [
+      '反洗钱、反恐怖主义融资及反扩散融资治理与机构整体风险评估',
+      '了解你的客户、客户身份识别、客户尽职调查、强化尽职调查与受益所有权',
+      '政治公众人物、制裁、负面媒体信息与支付透明度',
+      '现金密集型行业、空壳实体、贸易型洗钱、房地产与贵金属',
+      '欺诈、钱骡账户、有组织犯罪、税务犯罪与虚拟资产',
+      '交易监控、警报分流、调查及向金融情报机构报告',
+      '金融情报、资产追踪、没收以及公私合作',
+      '监管框架、监管机构要求与执法',
+      '身份技术、生物识别、筛查、图谱分析与区块链分析',
+      '开源软件、银行项目、研究、书籍与专业教育',
+    ],
+    sourcesTitle: '入门权威来源',
+    disclaimer: '本页面仅供教育参考，不构成法律意见，也不能替代监管指引、机构自身风险评估或最新官方制裁名单。',
+  },
+  es: {
+    eyebrow: '19 / Controles contra los delitos financieros',
+    title: 'Prevención del blanqueo, KYC y delitos financieros: guía profesional',
+    description: 'Referencia bancaria estructurada sobre diligencia debida del cliente, sanciones, monitorización de transacciones, investigaciones financieras, activos virtuales y tecnología de cumplimiento.',
+    home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma',
+    back: 'Volver al área de conocimiento sobre AML y KYC',
+    handbookTitle: 'Manual completo y recursos de implementación',
+    handbook: 'El manual aborda las normas internacionales, la legislación por jurisdicción, los procesos KYC y de diligencia debida, la titularidad real, los controles sobre PEP y sanciones, las tipologías de blanqueo, la monitorización de transacciones, el análisis de redes, los activos virtuales, los proyectos de código abierto, casos bancarios, libros, cursos y un itinerario de aprendizaje de 12 semanas.',
+    architectureTitle: 'Estructura del ámbito',
+    architecture: [
+      'Gobernanza de AML, lucha contra la financiación del terrorismo y de la proliferación, y evaluación del riesgo institucional',
+      'KYC, identificación del cliente, diligencia debida, diligencia reforzada y titularidad real',
+      'Personas políticamente expuestas, sanciones, información adversa y transparencia de pagos',
+      'Sectores intensivos en efectivo, sociedades pantalla, blanqueo basado en el comercio, inmuebles y metales preciosos',
+      'Fraude, cuentas mula, delincuencia organizada, delitos fiscales y activos virtuales',
+      'Monitorización de transacciones, clasificación de alertas, investigaciones e informes a las unidades de inteligencia financiera',
+      'Inteligencia financiera, rastreo de activos, decomiso y colaboración público-privada',
+      'Marcos regulatorios, expectativas supervisoras y aplicación de la ley',
+      'Tecnología de identidad, biometría, cribado, análisis de grafos y análisis de cadenas de bloques',
+      'Software de código abierto, programas bancarios, investigación, libros y formación profesional',
+    ],
+    sourcesTitle: 'Fuentes oficiales para empezar',
+    disclaimer: 'Este material es exclusivamente educativo. No constituye asesoramiento jurídico ni sustituye las instrucciones supervisoras, la evaluación de riesgos de cada entidad o las listas oficiales de sanciones vigentes.',
+  },
+  hi: {
+    eyebrow: '19 / वित्तीय अपराध नियंत्रण',
+    title: 'धन शोधन-रोधी, ग्राहक पहचान और वित्तीय अपराध: पेशेवर मार्गदर्शिका',
+    description: 'ग्राहक समुचित जाँच, प्रतिबंध, लेन-देन निगरानी, वित्तीय जाँच, वर्चुअल परिसंपत्तियों और अनुपालन तकनीक पर केंद्रित बैंकिंग संदर्भ।',
+    home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा',
+    back: 'AML और KYC ज्ञान क्षेत्र पर लौटें',
+    handbookTitle: 'विस्तृत मार्गदर्शिका और कार्यान्वयन संसाधन',
+    handbook: 'यह मार्गदर्शिका अंतरराष्ट्रीय मानकों, विभिन्न न्यायक्षेत्रों के कानूनों, KYC और ग्राहक समुचित जाँच प्रक्रियाओं, लाभकारी स्वामित्व, PEP और प्रतिबंध नियंत्रण, धन शोधन के तरीकों, लेन-देन निगरानी, नेटवर्क विश्लेषण, वर्चुअल परिसंपत्तियों, मुक्त-स्रोत परियोजनाओं, बैंकिंग मामलों, पुस्तकों, पाठ्यक्रमों और 12-सप्ताह की अध्ययन योजना को समेटती है।',
+    architectureTitle: 'क्षेत्र की संरचना',
+    architecture: [
+      'AML, आतंकवादी वित्तपोषण और प्रसार वित्तपोषण-रोधी शासन तथा संस्था-व्यापी जोखिम मूल्यांकन',
+      'KYC, ग्राहक पहचान, समुचित जाँच, उन्नत जाँच और लाभकारी स्वामित्व',
+      'राजनीतिक रूप से प्रभावशाली व्यक्ति, प्रतिबंध, प्रतिकूल मीडिया और भुगतान पारदर्शिता',
+      'नकद-प्रधान क्षेत्र, मुखौटा कंपनियाँ, व्यापार-आधारित धन शोधन, अचल संपत्ति और कीमती धातुएँ',
+      'धोखाधड़ी, म्यूल खाते, संगठित अपराध, कर अपराध और वर्चुअल परिसंपत्तियाँ',
+      'लेन-देन निगरानी, अलर्ट प्राथमिकता, जाँच और वित्तीय खुफिया इकाइयों को रिपोर्टिंग',
+      'वित्तीय खुफिया, परिसंपत्ति अनुरेखण, जब्ती और सार्वजनिक-निजी भागीदारी',
+      'नियामक ढाँचे, पर्यवेक्षी अपेक्षाएँ और कानून प्रवर्तन',
+      'पहचान तकनीक, बायोमेट्रिक्स, स्क्रीनिंग, ग्राफ विश्लेषण और ब्लॉकचेन विश्लेषण',
+      'मुक्त-स्रोत सॉफ्टवेयर, बैंक कार्यक्रम, शोध, पुस्तकें और पेशेवर शिक्षा',
+    ],
+    sourcesTitle: 'शुरुआत के लिए आधिकारिक स्रोत',
+    disclaimer: 'यह सामग्री केवल शैक्षिक संदर्भ के लिए है। यह कानूनी सलाह, नियामक निर्देशों, संस्था-विशिष्ट जोखिम मूल्यांकन या वर्तमान आधिकारिक प्रतिबंध सूचियों का विकल्प नहीं है।',
+  },
+  fr: {
+    eyebrow: '19 / Contrôle de la criminalité financière',
+    title: 'Lutte contre le blanchiment, KYC et criminalité financière : guide professionnel',
+    description: 'Référence bancaire structurée sur la vigilance à l’égard des clients, les sanctions, la surveillance des transactions, les enquêtes financières, les actifs virtuels et les technologies de conformité.',
+    home: 'Accueil', about: 'À propos du projet', language: 'Langue',
+    back: 'Retour au domaine de connaissance AML et KYC',
+    handbookTitle: 'Manuel complet et ressources de mise en œuvre',
+    handbook: 'Le manuel couvre les normes internationales, les législations nationales, les processus KYC et de vigilance, les bénéficiaires effectifs, les contrôles relatifs aux PPE et aux sanctions, les typologies de blanchiment, la surveillance des transactions, l’analyse des réseaux, les actifs virtuels, les projets open source, les études de cas bancaires, les livres, les formations et un parcours d’apprentissage de 12 semaines.',
+    architectureTitle: 'Architecture du domaine',
+    architecture: [
+      'Gouvernance AML, lutte contre le financement du terrorisme et de la prolifération, et évaluation globale des risques',
+      'KYC, identification du client, vigilance, vigilance renforcée et bénéficiaires effectifs',
+      'Personnes politiquement exposées, sanctions, informations défavorables et transparence des paiements',
+      'Secteurs à forte intensité de liquidités, sociétés écrans, blanchiment fondé sur le commerce, immobilier et métaux précieux',
+      'Fraude, comptes mules, criminalité organisée, infractions fiscales et actifs virtuels',
+      'Surveillance des transactions, tri des alertes, enquêtes et déclarations aux cellules de renseignement financier',
+      'Renseignement financier, traçage des actifs, confiscation et partenariats public-privé',
+      'Cadres réglementaires, attentes prudentielles et application de la loi',
+      'Technologies d’identité, biométrie, filtrage, analyse de graphes et analyse de la blockchain',
+      'Logiciels open source, programmes bancaires, recherche, livres et formation professionnelle',
+    ],
+    sourcesTitle: 'Sources officielles pour commencer',
+    disclaimer: 'Cette ressource est exclusivement pédagogique. Elle ne constitue pas un conseil juridique et ne remplace ni les instructions des autorités de contrôle, ni l’évaluation des risques propre à chaque établissement, ni les listes officielles de sanctions à jour.',
+  },
+};
+
+const page = copy[locale];
 ---
-<BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={title + ' | Awesome Banking'} description={description}>
-  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : 'Language'} />
+<BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={page.title + ' | Awesome Banking'} description={page.description}>
+  <SiteHeader locale={locale} homeLabel={page.home} aboutLabel={page.about} languageLabel={page.language} />
   <main id="main-content" class="category-page" style="max-width:1120px;margin:0 auto;padding:3rem 1.5rem 6rem">
-    <p class="eyebrow">19 / FINANCIAL CRIME CONTROLS</p>
-    <h1 style="font-size:clamp(2rem,5vw,4rem);line-height:1.12;max-width:900px">{title}</h1>
-    <p style="font-size:1.15rem;line-height:1.8;max-width:850px">{description}</p>
-    <p><a href={base + locale + '/knowledge/aml-kyc/'}>← {locale === 'fa' ? 'بازگشت به حوزه AML و KYC' : 'Back to AML and KYC knowledge area'}</a></p>
+    <p class="eyebrow">{page.eyebrow}</p>
+    <h1 style="font-size:clamp(2rem,5vw,4rem);line-height:1.12;max-width:900px">{page.title}</h1>
+    <p style="font-size:1.15rem;line-height:1.8;max-width:850px">{page.description}</p>
+    <p><a href={base + locale + '/knowledge/aml-kyc/'}>{page.back}</a></p>
     <section style="margin-top:3rem">
-      <h2>{locale === 'fa' ? 'راهنمای کامل و منابع اجرایی' : 'Complete handbook and implementation resources'}</h2>
-      <p>{locale === 'fa' ? 'نسخه تفصیلی این حوزه در مخزن Awesome Banking نگهداری می‌شود و شامل استانداردهای بین‌المللی، قوانین منطقه‌ای، فرایندهای KYC و CDD، شناسایی مالک ذی‌نفع، PEP و تحریم‌ها، گونه‌شناسی پول‌شویی، پایش تراکنش، تحلیل شبکه، رمزارزها، پروژه‌های متن‌باز، نمونه‌های بانکی، کتاب‌ها، دوره‌ها و نقشه یادگیری ۱۲ هفته‌ای است.' : 'The full handbook covers international standards, jurisdictional laws, KYC and CDD workflows, beneficial ownership, PEP and sanctions controls, money-laundering typologies, transaction monitoring, network analytics, virtual assets, open-source projects, bank case studies, books, courses and a 12-week learning blueprint.'}</p>
-      <p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/AML_KYC_FINANCIAL_CRIME.md" target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مطالعه راهنمای کامل در GitHub' : 'Read the complete AML / KYC handbook on GitHub'} ↗</a></p>
+      <h2>{page.handbookTitle}</h2>
+      <p>{page.handbook}</p>
+      <p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/AML_KYC_FINANCIAL_CRIME.md" target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مطالعه راهنمای کامل در GitHub' : locale === 'ar' ? 'اقرأ الدليل الكامل على GitHub' : locale === 'zh-cn' ? '在 GitHub 阅读完整指南' : locale === 'es' ? 'Leer la guía completa en GitHub' : locale === 'hi' ? 'GitHub पर पूरी मार्गदर्शिका पढ़ें' : locale === 'fr' ? 'Lire le guide complet sur GitHub' : 'Read the complete handbook on GitHub'} ↗</a></p>
     </section>
     <section style="margin-top:2.5rem">
-      <h2>{locale === 'fa' ? 'ساختار حوزه' : 'Field architecture'}</h2>
+      <h2>{page.architectureTitle}</h2>
       <ol style="line-height:2">
-        <li>AML / CFT / CPF governance and enterprise-wide risk assessment</li>
-        <li>KYC, customer identification, CDD, EDD and beneficial ownership</li>
-        <li>PEP, sanctions, adverse media and payment transparency</li>
-        <li>Cash-intensive sectors, shell entities, trade-based laundering, real estate and precious metals</li>
-        <li>Fraud, mule accounts, organised crime, tax crime and virtual assets</li>
-        <li>Transaction monitoring, alert triage, investigations and FIU reporting</li>
-        <li>Financial intelligence, asset tracing, confiscation and public-private partnerships</li>
-        <li>Regulatory frameworks, supervisory expectations and enforcement</li>
-        <li>Identity technology, biometrics, screening, graph analytics and blockchain analytics</li>
-        <li>Open-source software, bank programmes, research, books and professional education</li>
+        {page.architecture.map((item) => <li>{item}</li>)}
       </ol>
     </section>
     <section style="margin-top:2.5rem">
-      <h2>{locale === 'fa' ? 'منابع مرجع برای شروع' : 'Primary sources to start with'}</h2>
+      <h2>{page.sourcesTitle}</h2>
       <ul style="line-height:2">
         <li><a href="https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html">FATF Recommendations</a></li>
         <li><a href="https://www.fatf-gafi.org/en/publications/Methodsandtrends/Virtual-assets-red-flag-indicators.html">FATF Virtual Asset Red Flags</a></li>
         <li><a href="https://wolfsberg-group.org/resources">Wolfsberg Group Guidance</a></li>
         <li><a href="https://www.amla.europa.eu/">European Anti-Money Laundering Authority (AMLA)</a></li>
-        <li><a href="https://www.fincen.gov/">FinCEN</a> and <a href="https://ofac.treasury.gov/">OFAC</a></li>
-        <li><a href="https://www.unodc.org/">UNODC</a> and <a href="https://www.europol.europa.eu/">Europol</a></li>
-        <li><a href="https://www.opensanctions.org/">OpenSanctions</a> and <a href="https://github.com/opensanctions/yente">yente</a></li>
+        <li><a href="https://www.fincen.gov/">FinCEN</a> {locale === 'fa' ? 'و' : locale === 'ar' ? 'و' : locale === 'zh-cn' ? '与' : locale === 'hi' ? 'और' : locale === 'fr' ? 'et' : 'and'} <a href="https://ofac.treasury.gov/">OFAC</a></li>
+        <li><a href="https://www.unodc.org/">UNODC</a> {locale === 'fa' ? 'و' : locale === 'ar' ? 'و' : locale === 'zh-cn' ? '与' : locale === 'hi' ? 'और' : locale === 'fr' ? 'et' : 'and'} <a href="https://www.europol.europa.eu/">Europol</a></li>
+        <li><a href="https://www.opensanctions.org/">OpenSanctions</a> {locale === 'fa' ? 'و' : locale === 'ar' ? 'و' : locale === 'zh-cn' ? '与' : locale === 'hi' ? 'और' : locale === 'fr' ? 'et' : 'and'} <a href="https://github.com/opensanctions/yente">yente</a></li>
       </ul>
     </section>
-    <p style="margin-top:3rem;font-size:.9rem;opacity:.75">{locale === 'fa' ? 'این محتوا آموزشی است و جایگزین نظر حقوقی، دستورالعمل نهاد ناظر یا ارزیابی ریسک مؤسسه نیست. قوانین و فهرست‌های تحریمی باید در زمان استفاده از منبع رسمی بررسی شوند.' : 'Educational reference only. It is not legal advice or a substitute for supervisory instructions, institution-specific risk assessment or current official sanctions lists.'}</p>
+    <p style="margin-top:3rem;font-size:.9rem;opacity:.75">{page.disclaimer}</p>
   </main>
 </BaseLayout>
