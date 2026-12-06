@@ -1,13 +1,50 @@
-# Book cover verification audit
+# Book cover and bibliographic metadata audit
 
-At the time of generation, 100 unique book titles have cover-image URLs across 116 illustrated catalogue entries. 0 catalogue rows remain without a matched cover URL.
+Audit date: 2026-12-06
 
-Cover records were matched using title and author metadata, ISBNs where available, and publisher or library cover sources for specific editions. Repeated titles are retained in multiple subject sections where they serve different reading contexts.
+## Scope and source of truth
 
-This is a metadata coverage audit, not a guarantee that third-party image hosts will remain online or that every displayed image is licensed for republication. Cover images are used only as bibliographic identifiers.
+This audit covers the 376 illustrated catalogue rows in:
+
+- `src/content/bookshelf.md` — canonical bookshelf source.
+- `docs/domains/28-books.md` — mirrored public domain document.
+
+The two files contain the same 376 illustrated rows in the same order. The book route also presents eight featured titles separately, so its current rendered catalogue consists of 376 grouped catalogue entries plus eight featured cards.
+
+## Current measured coverage
 
 | Metric | Count |
 |---|---:|
-| Unique titles with cover URLs | 100 |
-| Illustrated catalogue appearances | 116 |
-| Unresolved cover rows | 0 |
+| Canonical catalogue entries | 376 |
+| Unique normalized book titles | 361 |
+| Unique title-author pairs | 362 |
+| Entries with a cover-image URL | 376 |
+| Unique cover-image URLs | 357 |
+| Entries with an identifiable ISBN-13 | 302 |
+| Unique ISBN-13 identifiers | 283 |
+| ISBN-13 identifiers repeated across entries | 16 |
+| ISBN-13 checksum failures | 0 |
+| Rows with missing title, author, publisher/access link, or cover URL | 0 |
+
+Repeated titles and ISBNs are not automatically treated as duplicate records. The same work can legitimately appear in multiple subject sections, and edition-specific records can have distinct ISBNs and cover URLs. The quality check therefore preserves cross-listing while detecting malformed ISBNs and disagreements between an ISBN in the bibliographic note and an ISBN-keyed cover URL.
+
+Seventy-four catalogue rows do not currently expose an ISBN-13 in either the bibliographic note or an ISBN-keyed cover URL. They remain valid catalogue entries, but their bibliographic metadata is less complete and should be enriched from publisher or library catalogue evidence before an ISBN is added.
+
+## Corrections made in this audit
+
+Four record-level corrections were applied to both source files:
+
+1. **Investment Banking: Valuation, LBOs, M&A, and IPOs, 3rd Edition** — corrected the ISBN to `9781119706182`, matching the publisher's third-edition record and the cover URL. [Wiley publisher record](https://www.wiley.com/en-us/investment-banking-valuation-lbos-m-a-and-ipos-3rd-edition-p-9781119706182).
+2. **The Millionaire Real Estate Investor** — corrected the ISBN to `9780071446372`, matching the bibliographic record and cover identifier. [Google Books record](https://books.google.com/books/about/The_Millionaire_Real_Estate_Investor.html?id=YLnyvQAACAAJ).
+3. **Nudge: The Final Edition** — corrected the ISBN to `9780300262285`, matching the library catalogue record and cover identifier. [National Institute of Informatics catalogue](https://ci.nii.ac.jp/ncid/BC08670901).
+4. **Lords of Finance: The Bankers Who Broke the World** — replaced the incorrectly reused *The Alchemists* cover identifier with `9780143116806` and linked the exact Penguin Random House edition. [Penguin Random House publisher record](https://www.penguinrandomhouse.com/books/297027/lords-of-finance-by-liaquat-ahamed/9780143116806/).
+
+## Interpretation and limitations
+
+- The counts above are deterministic metadata measurements from the current source files, not a visual review of 376 physical cover images.
+- A syntactically valid ISBN does not prove that the linked image depicts the exact edition. Edition matching still requires publisher or library evidence.
+- A unique URL does not prove that a third-party image host is available at the time a reader opens the page.
+- Cover artwork is displayed as bibliographic identification. This audit does not make a blanket claim that every third-party image is licensed for republication.
+- Remote image availability and image-content matching remain separate review tasks.
+
+The automated bookshelf check verifies source parity, row structure, ISBN-13 checksum validity, per-row ISBN/cover consistency, and the existence and correct base-path construction of local fallback assets.
