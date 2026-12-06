@@ -126,7 +126,21 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   const relativePath = decodeURIComponent(target.pathname.slice(basePath.length));
   let targetPath = path.join(distRoot, relativePath.replace(/^\//, ''));
   if (!relativePath || target.pathname.endsWith('/') || !path.extname(targetPath)) targetPath = path.join(targetPath, 'index.html');
-  if (!(await exists(targetPath))) failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
+  if (!(await exists(targetPath))) {
+    failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
+    return;
+  }
+  if (target.hash && targetPath.endsWith('.html')) {
+    let fragment;
+    try { fragment = decodeURIComponent(target.hash.slice(1)); }
+    catch { failures.push('Invalid URL fragment "' + target.hash + '" in ' + sourceFile); return; }
+    const targetHtml = await readFile(targetPath, 'utf8');
+    const escapedFragment = fragment.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\  if (!(await exists(targetPath))) failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
+}');
+    if (!new RegExp('(?:id|name)="' + escapedFragment + '"', 'i').test(targetHtml)) {
+      failures.push('Broken internal fragment "' + target.hash + '" in ' + sourceFile + ' (target ' + rawValue + ')');
+    }
+  }
 }
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
