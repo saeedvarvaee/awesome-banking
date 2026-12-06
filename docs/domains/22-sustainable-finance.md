@@ -62,7 +62,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-083"></a>
+
+<a id="project-
 <details>
 <summary><strong>#083 · CLIMADA</strong> — An open-source framework for modelling climate-related hazards, exposure and impact.</summary>
 
@@ -77,7 +78,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-084"></a>
+
+<a id="project-
 <details>
 <summary><strong>#084 · CLIMADA Petals</strong> — An extension package adding specialised hazard and impact modules to CLIMADA.</summary>
 
@@ -92,7 +94,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-085"></a>
+
+<a id="project-
 <details>
 <summary><strong>#085 · PACTA Analysis</strong> — The R-based PACTA analysis code for assessing equity and corporate-bond portfolios against climate transition pathways; this repository is archived.</summary>
 
@@ -107,7 +110,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Editorial status:** Archived
 
 </details>
-<a id="project-086"></a>
+
+<a id="project-
 <details>
 <summary><strong>#086 · OS-Climate physrisk</strong> — An open-source engine for bottom-up physical climate-risk assessment of individual assets and operations.</summary>
 
@@ -122,7 +126,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-130"></a>
+
+<a id="project-
 <details>
 <summary><strong>#130 · OS-Climate physical-risk financial valuation</strong> — A companion project exploring the financial valuation of physical climate risk.</summary>
 
@@ -137,7 +142,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-131"></a>
+
+<a id="project-
 <details>
 <summary><strong>#131 · OS-Climate hazard</strong> — Open-source tooling for onboarding, creating and transforming climate hazard models.</summary>
 
@@ -152,7 +158,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-132"></a>
+
+<a id="project-
 <details>
 <summary><strong>#132 · OS-Climate physrisk API</strong> — An API project for exposing physical climate-risk calculations as a service.</summary>
 
@@ -167,7 +174,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-133"></a>
+
+<a id="project-
 <details>
 <summary><strong>#133 · SBTi Finance Tool</strong> — A Python toolkit for assessing temperature alignment of financial-institution targets and investment or lending portfolios; methodology version must be checked.</summary>
 
@@ -182,7 +190,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-134"></a>
+
+<a id="project-
 <details>
 <summary><strong>#134 · Equinox Sustainable Finance Platform</strong> — An open-source platform for sustainable project-finance and portfolio-risk management, including geospatial, GHG and Equator Principles concepts.</summary>
 
@@ -197,7 +206,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-135"></a>
+
+<a id="project-
 <details>
 <summary><strong>#135 · PyPSA</strong> — An open-source framework for optimisation and simulation of electricity and integrated energy systems.</summary>
 
@@ -212,7 +222,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-136"></a>
+
+<a id="project-
 <details>
 <summary><strong>#136 · pyam IAMC</strong> — A Python package for analysis and visualisation of integrated-assessment and energy-climate scenarios.</summary>
 
@@ -227,7 +238,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-137"></a>
+
+<a id="project-
 <details>
 <summary><strong>#137 · Green Metrics Tool</strong> — Measures energy use and carbon emissions of software workloads across development and operations; AGPL-3.0-or-later with commercial licensing options stated upstream.</summary>
 
@@ -242,7 +254,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-138"></a>
+
+<a id="project-
 <details>
 <summary><strong>#138 · Open Climate Investing</strong> — A research-oriented application and data project for climate-aware investment and portfolio analysis; activity and data freshness should be checked.</summary>
 
@@ -257,7 +270,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-139"></a>
+
+<a id="project-
 <details>
 <summary><strong>#139 · Awesome Sustainable Finance</strong> — A curated directory of sustainable-finance software, open data, climate-finance models and research resources.</summary>
 
@@ -272,7 +286,8 @@ The field guide treats sustainability as both a financial-risk discipline and a 
 **Editorial status:** GitHub topic directory; not a software project
 
 </details>
-<a id="project-140"></a>
+
+<a id="project-
 <details>
 <summary><strong>#140 · Cloud Energy</strong> — An open-source model estimating cloud-server power consumption from workload and infrastructure characteristics.</summary>
 
