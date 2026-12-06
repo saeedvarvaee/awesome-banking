@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import ts from 'typescript';
-import { fingerprint, readStaticValue, parseTranslationBatch } from './lib/localization-processing.mjs';
+
+// Canonical resource titles and reviewed topic strings are reused from the generated registry when complete.
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
 const source = await readFile(sourcePath, 'utf8');
@@ -8,14 +9,31 @@ const outputPath = new URL('../src/data/topic-locales.generated.json', import.me
 const localeTargets = { fa: 'fa', ar: 'ar', 'zh-cn': 'zh-CN', es: 'es', hi: 'hi', fr: 'fr' };
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const marker = (index) => '@@@' + String(index).padStart(4, '0') + '@@@';
+const fingerprint = (value) => { let hash = 0xcbf29ce484222325n; for (const character of JSON.stringify(value)) hash = BigInt.asUintN(64, (hash ^ BigInt(character.charCodeAt(0))) * 0x100000001b3n); return hash.toString(16).padStart(16, '0'); };
 
+function propertyName(name) {
+  return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null;
+}
+function readStaticValue(node) {
+  if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
+  if (ts.isArrayLiteralExpression(node)) return node.elements.map(readStaticValue);
+  if (ts.isObjectLiteralExpression(node)) {
+    const value = {};
+    for (const property of node.properties) if (ts.isPropertyAssignment(property)) {
+      const key = propertyName(property.name);
+      if (key !== null) value[key] = readStaticValue(property.initializer);
+    }
+    return value;
+  }
+  return undefined;
+}
 function readArray(name) {
   const ast = ts.createSourceFile(sourcePath.pathname, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
   if (ast.parseDiagnostics.length) throw new Error('knowledge.ts contains TypeScript syntax errors.');
   let found;
   const visit = (node) => {
     if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer && ts.isArrayLiteralExpression(node.initializer)) {
-      found = readStaticValue(node.initializer, ts);
+      found = readStaticValue(node.initializer);
     }
     ts.forEachChild(node, visit);
   };
@@ -55,8 +73,17 @@ async function translateBatch(values, target, context) {
   const input = values.map((value, index) => value + ' ' + marker(index)).join('\n');
   try {
     const translated = await translate(input, target);
-    const output = parseTranslationBatch(translated, values.length);
-    if (output) return output;
+    const matches = [...translated.matchAll(/@@@(\d{4})@@@/g)];
+    if (matches.length === values.length && matches.every((match, index) => Number(match[1]) === index)) {
+      const output = [];
+      let cursor = 0;
+      for (const match of matches) {
+        const part = translated.slice(cursor, match.index).trim().replace(/^[\s,;:|]+|[\s,;:|]+$/g, '');
+        output.push(part);
+        cursor = match.index + match[0].length;
+      }
+      if (output.every((value) => value.length > 0)) return output;
+    }
     console.warn('Batch markers were altered for ' + context + '; switching to bounded phrase fallback.');
   } catch (error) {
     console.warn('Batch request failed for ' + context + ': ' + error.message + '; switching to bounded phrase fallback.');
@@ -65,14 +92,14 @@ async function translateBatch(values, target, context) {
   const output = new Array(values.length);
   let next = 0;
   let completed = 0;
-  const workers = Array.from({ length: Math.min(10, values.length) }, async () => {
+  const workers = Array.from({ length: Math.min(2, values.length) }, async () => {
     while (next < values.length) {
       const index = next++;
       output[index] = await translate(values[index], target);
       if (!output[index]?.trim()) throw new Error('Empty fallback translation for ' + context + '/' + index);
       completed++;
       if (completed % 10 === 0 || completed === values.length) console.log('Translated ' + completed + '/' + values.length + ' phrases for ' + context + '.');
-      await pause(80);
+      await pause(300);
     }
   });
   await Promise.all(workers);
