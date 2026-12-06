@@ -63,7 +63,7 @@ const section01Source = section01Start >= 0
   : '';
 const section01Records = catalogueRows(section01Source).map(parseRow);
 const section01NewRecords = section01Records.slice(8);
-const section01Titles = new Set(section01Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\\s+/g, ' ')));
+const section01Titles = new Set(section01Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' ')));
 const section01NewIsbns = section01NewRecords.flatMap((record) => record.isbns);
 if (section01Records.length !== 50) failures.push('Section 01 must contain exactly 50 catalogue entries; found ' + section01Records.length + '.');
 if (section01Titles.size !== 50) failures.push('Section 01 must contain 50 unique normalized book titles.');
@@ -80,7 +80,7 @@ const section04Source = section04Start >= 0
 const section04Rows = catalogueRows(section04Source);
 const section04Records = section04Rows.map(parseRow);
 if (section04Records.length !== 50) failures.push('Section 04 must contain exactly 50 catalogue entries; found ' + section04Records.length + '.');
-if (new Set(section04Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\\s+/g, ' '))).size !== 50) failures.push('Section 04 must contain 50 unique normalized book titles.');
+if (new Set(section04Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' '))).size !== 50) failures.push('Section 04 must contain 50 unique normalized book titles.');
 if (section04Records.some((record) => record.isbns.length !== 1)) failures.push('Every Section 04 record must have exactly one ISBN-13 identifier.');
 if (new Set(section04Records.flatMap((record) => record.isbns)).size !== 50) failures.push('Section 04 must contain 50 unique ISBN-13 identifiers.');
 
