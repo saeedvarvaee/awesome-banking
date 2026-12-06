@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { locales } from '../data/locales';
+
+const copy = {
+  en: { title: 'Page not found', code: '404', intro: 'The page you requested does not exist or may have moved.', home: 'Return to the homepage', knowledge: 'Explore the Knowledge Hub', language: 'Choose a language' },
+  fa: { title: 'صفحه پیدا نشد', code: '۴۰۴', intro: 'صفحه درخواستی وجود ندارد یا ممکن است جابه‌جا شده باشد.', home: 'بازگشت به صفحه اصلی', knowledge: 'ورود به مرکز دانش', language: 'انتخاب زبان' },
+  ar: { title: 'الصفحة غير موجودة', code: '404', intro: 'الصفحة المطلوبة غير موجودة أو ربما نُقلت إلى عنوان آخر.', home: 'العودة إلى الصفحة الرئيسية', knowledge: 'استكشف مركز المعرفة', language: 'اختر اللغة' },
+  'zh-cn': { title: '页面未找到', code: '404', intro: '您访问的页面不存在，或可能已移动。', home: '返回首页', knowledge: '浏览知识中心', language: '选择语言' },
+  es: { title: 'Página no encontrada', code: '404', intro: 'La página solicitada no existe o puede haberse trasladado.', home: 'Volver al inicio', knowledge: 'Explorar el centro de conocimiento', language: 'Elegir idioma' },
+  hi: { title: 'पृष्ठ नहीं मिला', code: '404', intro: 'आपका अनुरोधित पृष्ठ मौजूद नहीं है या स्थानांतरित हो गया है।', home: 'मुखपृष्ठ पर लौटें', knowledge: 'ज्ञान केंद्र देखें', language: 'भाषा चुनें' },
+  fr: { title: 'Page introuvable', code: '404', intro: 'La page demandée n’existe pas ou a peut-être été déplacée.', home: 'Retour à l’accueil', knowledge: 'Explorer le centre de connaissances', language: 'Choisir une langue' },
+};
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout lang="en" title="404 — Page not found | Awesome Banking" description="The requested Awesome Banking page could not be found.">
+  <main id="main-content" class="not-found-page">
+    <div class="not-found-inner">
+      <p class="not-found-kicker">AWESOME BANKING / ERROR</p>
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <h1>Page not found</h1>
+      <p class="not-found-intro">The page you requested does not exist or may have moved.</p>
+      <div class="not-found-actions">
+        <a class="not-found-primary" href={base + 'en/'}>Return to the homepage</a>
+        <a class="not-found-secondary" href={base + 'en/knowledge/'}>Explore the Knowledge Hub</a>
+      </div>
+      <nav class="not-found-languages" aria-label="Choose a language">
+        <span>Choose a language</span>
+        <ul>
+          {locales.map((item) => <li><a href={base + item.code + '/'} lang={item.code} hreflang={item.code}>{item.nativeLabel}</a></li>)}
+        </ul>
+      </nav>
+    </div>
+  </main>
+</BaseLayout>
+<style>
+  .not-found-page{min-height:calc(100vh - 76px);display:grid;place-items:center;padding:clamp(2rem,7vw,6rem) 1.25rem;background:radial-gradient(ellipse at 78% 12%,rgb(214 179 106 / 13%),transparent 34%),linear-gradient(125deg,#0b1220,#182538 70%,#21344b);color:#fff}
+  .not-found-inner{width:min(100%,760px);text-align:center}
+  .not-found-kicker{color:#d6b36a;font:600 .75rem/1.5 var(--font-mono,monospace);letter-spacing:.14em}
+  .not-found-code{margin:1rem 0;color:#d6b36a;font:600 clamp(6rem,22vw,13rem)/.95 var(--font-mono,monospace);letter-spacing:-.09em}
+  .not-found-inner h1{margin:1.5rem 0 .75rem;font-size:clamp(2rem,5vw,3.5rem);line-height:1.15}
+  .not-found-intro{max-width:52ch;margin:0 auto;color:#d0d5dd;font-size:1.08rem;line-height:1.8}
+  .not-found-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+  .not-found-actions a{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:.7rem 1.1rem;border:1px solid #d6b36a;text-decoration:none;font-weight:650}
+  .not-found-primary{background:#d6b36a;color:#0b1220}
+  .not-found-secondary{color:#fff}
+  .not-found-languages{margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgb(255 255 255 / 20%)}
+  .not-found-languages>span{color:#d0d5dd;font-size:.88rem}
+  .not-found-languages ul{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem 1rem;margin:1rem 0 0;padding:0;list-style:none}
+  .not-found-languages a{color:#fff;text-underline-offset:.2em}
+  .not-found-page a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+  @media(max-width:520px){.not-found-page{min-height:70vh}.not-found-actions{display:grid}.not-found-actions a{width:100%}}
+</style>
