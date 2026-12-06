@@ -8,8 +8,10 @@ The evidence records the exact commit, ref, event, workflow run, generated HTML
 count, sitemap URL count, and the result of the checks that must pass before
 the artifact is accepted.
 
-The evidence artifact is an immutable run record, not a substitute for the
-workflow logs or a claim that external websites remain reachable. External
+The evidence artifact is a run-scoped snapshot with a 90-day retention period,
+not a permanent or tamper-proof archive. Preserve it separately when long-term
+audit retention is required. It is not a substitute for workflow logs or a
+claim that external websites remain reachable. External
 resource availability is checked independently by the scheduled resource
 monitor. A link monitor result must be interpreted using its outcome category:
 confirmed 404/410, transient, inconclusive, or review.
