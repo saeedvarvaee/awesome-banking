@@ -148,7 +148,7 @@ async function checkPage(url) {
     totals.mobileLayoutChecks += 1;
 
     const axe = await new AxeBuilder({ page })
-      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22a', 'wcag22aa'])
       .analyze();
     totals.axeScans += 1;
     for (const violation of axe.violations) {
