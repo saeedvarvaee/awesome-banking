@@ -1,0 +1,236 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import AxeBuilder from '@axe-core/playwright';
+import { chromium } from 'playwright';
+
+const baseUrl = process.env.BASE_URL ?? 'https://saeedvarvaee.github.io/awesome-banking/';
+const base = new URL(baseUrl);
+const origin = base.origin;
+const basePath = base.pathname.endsWith('/') ? base.pathname : base.pathname + '/';
+const expectedLocales = new Map([
+  ['en', { lang: 'en', dir: 'ltr' }],
+  ['fa', { lang: 'fa', dir: 'rtl' }],
+  ['ar', { lang: 'ar', dir: 'rtl' }],
+  ['zh-cn', { lang: 'zh-CN', dir: 'ltr' }],
+  ['es', { lang: 'es', dir: 'ltr' }],
+  ['hi', { lang: 'hi', dir: 'ltr' }],
+  ['fr', { lang: 'fr', dir: 'ltr' }],
+]);
+const sampleSuffixes = new Set([
+  '',
+  'knowledge/',
+  'resources/',
+  'knowledge/books/',
+  'comparisons/',
+  'institution-registers/',
+  'research/publications/',
+  'knowledge/aml-kyc/field-guide/',
+]);
+const screenshotDir = path.resolve('reports/browser-qa/screenshots');
+await mkdir(screenshotDir, { recursive: true });
+
+const sitemapResponse = await fetch(new URL('sitemap.xml', base), { signal: AbortSignal.timeout(20000) });
+if (!sitemapResponse.ok) throw new Error('Published sitemap returned HTTP ' + sitemapResponse.status);
+const sitemap = await sitemapResponse.text();
+const urls = [...sitemap.matchAll(/<loc>([\s\S]*?)<\/loc>/gi)]
+  .map(match => match[1].trim().replaceAll('&amp;', '&'))
+  .filter(value => value.startsWith(baseUrl));
+if (urls.length < 300) throw new Error('Unexpectedly small published sitemap: ' + urls.length + ' URLs');
+const uniqueUrls = [...new Set(urls)];
+if (uniqueUrls.length !== urls.length) throw new Error('Published sitemap contains duplicate <loc> URLs');
+
+const browser = await chromium.launch({ headless: true });
+const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
+context.setDefaultTimeout(10000);
+
+const failures = [];
+const warnings = [];
+const axeCounts = new Map();
+const totals = {
+  sitemapUrls: uniqueUrls.length,
+  pagesChecked: 0,
+  mobileLayoutChecks: 0,
+  desktopLayoutChecks: 0,
+  axeScans: 0,
+  keyboardSkipLinkChecks: 0,
+  languageSwitchChecks: 0,
+  screenshots: 0,
+  pageErrors: 0,
+  axeCritical: 0,
+  axeSerious: 0,
+  axeModerate: 0,
+  axeMinor: 0,
+};
+
+function fail(url, message) {
+  failures.push({ url, message });
+}
+function warn(url, message) {
+  warnings.push({ url, message });
+}
+function relativeRoute(urlString) {
+  const url = new URL(urlString);
+  if (!url.pathname.startsWith(basePath)) return null;
+  return url.pathname.slice(basePath.length);
+}
+function screenshotName(route, width) {
+  const clean = route.replaceAll('/', '-').replace(/^-|-$/g, '') || 'home';
+  return path.join(screenshotDir, clean + '-' + width + '.png');
+}
+async function inspectLayout(page, url, width, height) {
+  await page.setViewportSize({ width, height });
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+  const result = await page.evaluate(() => ({
+    width: window.innerWidth,
+    documentWidth: document.documentElement.scrollWidth,
+    bodyWidth: document.body.scrollWidth,
+    lang: document.documentElement.lang,
+    dir: document.documentElement.dir,
+    viewport: document.querySelector('meta[name="viewport"]')?.content ?? '',
+    h1: document.querySelectorAll('h1').length,
+    main: document.querySelectorAll('main').length,
+    languageLinks: [...document.querySelectorAll('.language-menu a')].map(link => link.getAttribute('hreflang')).filter(Boolean),
+  }));
+  if (result.documentWidth > width + 2 || result.bodyWidth > width + 2) {
+    fail(url, width + 'px viewport has horizontal overflow (document=' + result.documentWidth + ', body=' + result.bodyWidth + ')');
+  }
+  if (!result.viewport.includes('width=device-width')) fail(url, width + 'px viewport is missing responsive viewport metadata');
+  if (result.h1 !== 1) fail(url, width + 'px viewport has ' + result.h1 + ' h1 elements');
+  if (result.main !== 1) fail(url, width + 'px viewport has ' + result.main + ' main landmarks');
+  const relative = relativeRoute(url);
+  const locale = relative?.split('/')[0];
+  const expected = expectedLocales.get(locale);
+  if (!expected) fail(url, 'URL does not begin with a supported locale');
+  else {
+    if (result.lang !== expected.lang) fail(url, 'html lang expected ' + expected.lang + ', found ' + result.lang);
+    if (result.dir !== expected.dir) fail(url, 'html dir expected ' + expected.dir + ', found ' + result.dir);
+  }
+  if (result.languageLinks.length !== 7 || new Set(result.languageLinks).size !== 7) {
+    fail(url, 'language switcher does not expose seven unique hreflang links');
+  }
+  return result;
+}
+
+async function checkPage(url) {
+  const page = await context.newPage();
+  const pageErrors = [];
+  page.on('pageerror', error => pageErrors.push(error.message));
+  await page.route('**/*', route => {
+    const request = route.request();
+    if (request.resourceType() === 'image' && new URL(request.url()).origin !== origin) return route.abort();
+    return route.continue();
+  });
+
+  try {
+    await page.setViewportSize({ width: 390, height: 844 });
+    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!response) fail(url, 'navigation returned no HTTP response');
+    else if (response.status() !== 200) fail(url, 'published page returned HTTP ' + response.status());
+
+    const mobile = await inspectLayout(page, url, 390, 844);
+    totals.mobileLayoutChecks += 1;
+
+    const axe = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+      .analyze();
+    totals.axeScans += 1;
+    for (const violation of axe.violations) {
+      const current = axeCounts.get(violation.id) ?? { id: violation.id, impact: violation.impact, count: 0, pages: [] };
+      current.count += 1;
+      if (current.pages.length < 12) current.pages.push(url);
+      axeCounts.set(violation.id, current);
+      if (violation.impact === 'critical') totals.axeCritical += 1;
+      else if (violation.impact === 'serious') totals.axeSerious += 1;
+      else if (violation.impact === 'moderate') totals.axeModerate += 1;
+      else totals.axeMinor += 1;
+      if (['critical', 'serious'].includes(violation.impact)) {
+        fail(url, 'axe ' + violation.impact + ' violation: ' + violation.id + ' — ' + violation.help);
+      } else {
+        warn(url, 'axe ' + violation.impact + ' violation: ' + violation.id + ' — ' + violation.help);
+      }
+    }
+
+    const route = relativeRoute(url);
+    const locale = route?.split('/')[0];
+    const suffix = route?.slice(locale.length + 1) ?? '';
+    if (sampleSuffixes.has(suffix)) {
+      const widths = suffix === '' ? [320, 360, 390, 430, 768, 1024, 1440, 1920] : [390, 1440];
+      for (const width of widths) {
+        const height = width < 600 ? 844 : 1000;
+        await page.setViewportSize({ width, height });
+        await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        const file = screenshotName(locale + '-' + suffix, width);
+        await page.screenshot({ path: file, fullPage: false, animations: 'disabled' });
+        totals.screenshots += 1;
+        const layout = await inspectLayout(page, url, width, height);
+        if (width === 1440) totals.desktopLayoutChecks += 1;
+        else if (width !== 390) totals.mobileLayoutChecks += 1;
+      }
+    } else {
+      await inspectLayout(page, url, 1440, 1000);
+      totals.desktopLayoutChecks += 1;
+    }
+
+    if (suffix === '') {
+      await page.setViewportSize({ width: 390, height: 844 });
+      await page.keyboard.press('Tab');
+      const focus = await page.evaluate(() => {
+        const element = document.activeElement;
+        const rect = element?.getBoundingClientRect();
+        return {
+          isSkipLink: element?.classList?.contains('skip-link') ?? false,
+          href: element?.getAttribute?.('href') ?? '',
+          visible: Boolean(rect && rect.width > 0 && rect.height > 0 && rect.top >= 0 && rect.bottom <= window.innerHeight),
+        };
+      });
+      totals.keyboardSkipLinkChecks += 1;
+      if (!focus.isSkipLink || focus.href !== '#main-content' || !focus.visible) {
+        fail(url, 'first keyboard Tab does not reveal a visible skip-to-main-content link');
+      }
+      const summary = page.locator('.language-menu summary');
+      await summary.click();
+      const languageCount = await page.locator('.language-menu ul a').count();
+      totals.languageSwitchChecks += 1;
+      if (languageCount !== 7) fail(url, 'opened language menu contains ' + languageCount + ' links, expected 7');
+    }
+
+    if (pageErrors.length) {
+      totals.pageErrors += pageErrors.length;
+      for (const error of pageErrors) fail(url, 'uncaught browser error: ' + error);
+    }
+    totals.pagesChecked += 1;
+  } catch (error) {
+    fail(url, 'browser test exception: ' + String(error?.message ?? error));
+  } finally {
+    await page.close();
+  }
+}
+
+const concurrency = 4;
+let cursor = 0;
+async function worker() {
+  while (cursor < uniqueUrls.length) {
+    const index = cursor++;
+    await checkPage(uniqueUrls[index]);
+  }
+}
+await Promise.all(Array.from({ length: Math.min(concurrency, uniqueUrls.length) }, worker));
+await browser.close();
+
+const report = {
+  checkedAt: new Date().toISOString(),
+  baseUrl,
+  totals,
+  axeViolationsByRule: [...axeCounts.values()].sort((a, b) => b.count - a.count),
+  warnings: warnings.slice(0, 500),
+  failures,
+};
+await mkdir(path.resolve('reports/browser-qa'), { recursive: true });
+await writeFile(path.resolve('reports/browser-qa/summary.json'), JSON.stringify(report, null, 2) + '\n');
+console.log(JSON.stringify({ totals, axeViolationsByRule: report.axeViolationsByRule, warningCount: warnings.length, failureCount: failures.length }, null, 2));
+if (failures.length) {
+  for (const item of failures.slice(0, 200)) console.error('FAIL ' + item.url + ': ' + item.message);
+  if (failures.length > 200) console.error('... ' + (failures.length - 200) + ' additional failures omitted');
+  process.exit(1);
+}
+console.log('Live browser QA passed. Automated axe checks are not a complete WCAG conformance audit; manual assistive-technology and visual review remain necessary.');
