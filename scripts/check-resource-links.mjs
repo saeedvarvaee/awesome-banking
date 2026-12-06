@@ -1,4 +1,4 @@
-import { readFile, mkdir, writeFile, appendFile } from 'node:fs/promises';
+import { readFile, readdir, mkdir, writeFile, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -111,9 +111,10 @@ const entries = resourceObjects.map((objectSource) => {
     : [resource];
 }).flat();
 
+const domainMarkdownNames = await readdir(path.join(root, 'docs/domains'));
 const editorialMarkdownPaths = [
   'docs/OPEN_BANKING_OPEN_FINANCE.md',
-  'docs/domains/32-careers.md',
+  ...domainMarkdownNames.filter((name) => name.endsWith('.md')).map((name) => 'docs/domains/' + name),
 ];
 const knownResourceUrls = new Set(entries.map((entry) => entry.url));
 const seenEditorialUrls = new Set();
@@ -127,7 +128,7 @@ for (const relativePath of editorialMarkdownPaths) {
   }
   const prose = markdown.replace(/\x60\x60\x60[\s\S]*?\x60\x60\x60/g, '');
   const urls = [...new Set(prose.match(/https?:\/\/[^\s)>\]]+/g) ?? [])]
-    .map((url) => url.replace(/[.,;:]+$/, ''))
+    .map((url) => url.replace(/[.,;:]+$/, '').split('#')[0])
     .filter((url) => !url.includes('translate.google.com'));
   urls.forEach((url, index) => {
     if (knownResourceUrls.has(url) || seenEditorialUrls.has(url)) return;
