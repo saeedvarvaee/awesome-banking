@@ -46,8 +46,8 @@ A regulatory analysis should begin with the legal entity and the activity, not w
 **Basel Committee on Banking Supervision**
 - [Basel Framework](https://www.bis.org/committees/bcbs/basel-framework) — consolidated prudential standards for internationally active banks.
 - [Basel Core Principles for Effective Banking Supervision (2024)](https://www.bis.org/publications/202404-standards-core-principles-effective-banking-supervision) — revised in April 2024; 29 principles covering supervisory powers and functions, and prudential regulation and requirements.
-- [BCBS publications](https://www.bis.org/bcbs/publ/) — standards, guidelines, consultation papers and implementation monitoring.
-- [Financial Stability Institute](https://www.bis.org/fsi/) — supervisory training, implementation papers and policy analysis.
+- [BCBS publications](https://www.bis.org/committees/bcbs/publications) — standards, guidelines, consultation papers and implementation monitoring.
+- [Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory training, implementation papers and policy analysis.
 
 **Other international standard setters**
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, crisis management and resolution.
@@ -335,7 +335,7 @@ Automation should improve supervisory coverage, not turn an opaque model into an
 - *FATF Recommendations* — FATF. Essential for AML/CFT supervisory frameworks. [FATF](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html).
 
 **Courses and professional learning**
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory and regulatory capacity-building.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory and regulatory capacity-building.
 - [IMF Institute for Capacity Development](https://www.imf.org/en/Capacity-Development/Training/ICDTC) — macro-financial, stability and policy training.
 - [World Bank Open Learning Campus](https://olc.worldbank.org/) — financial-sector policy and development courses.
 - [EBA Single Rulebook](https://www.eba.europa.eu/regulation-and-policy/single-rulebook) — structured reading of EU regulatory materials.
@@ -345,7 +345,7 @@ Automation should improve supervisory coverage, not turn an opaque model into an
 **Video and public lectures**
 - [BIS](https://www.youtube.com/@bisbribiz) — Basel standards, central banking and financial stability.
 - [Federal Reserve](https://www.youtube.com/@federalreserve) — US banking supervision, regulation and financial stability.
-- [European Central Bank](https://www.youtube.com/@EuropeanCentralBank) — SSM, banking supervision and regulatory briefings.
+- [European Central Bank](https://www.youtube.com/@ecbeuro) — SSM, banking supervision and regulatory briefings.
 - [IMF](https://www.youtube.com/@imf) — financial stability, macroprudential policy and country surveillance.
 - [OCC](https://www.occ.gov/) — official examination and policy materials alongside public briefings.
 

@@ -22,10 +22,10 @@ A curated international media directory for banking, central banking, financial 
 
 - [BIS — Official YouTube Channel](https://www.youtube.com/@bisbribiz) — Central-bank cooperation, monetary and financial stability, payment systems, CBDCs, tokenisation and research events.
 - [IMF — Official YouTube Channel](https://www.youtube.com/@imf) — Global economic outlooks, country surveillance, debt, inflation, financial stability and policy briefings.
-- [World Bank Group — Official Channel](https://www.youtube.com/@WorldBank) — Development economics, financial inclusion, infrastructure finance, poverty and financial-sector development.
+- [World Bank Group — Official Channel](https://www.youtube.com/@WorldBankGroup) — Development economics, financial inclusion, infrastructure finance, poverty and financial-sector development.
 - [Federal Reserve — Official Channel](https://www.youtube.com/@federalreserve) — FOMC press conferences, monetary-policy speeches, supervision, financial stability, payments and research conferences.
 - [St. Louis Fed — Official Channel](https://www.youtube.com/@stlouisfed) — Economic education, FRED data, inflation, GDP, labour markets, monetary economics and research presentations.
-- [European Central Bank — Official Channel](https://www.youtube.com/@EuropeanCentralBank) — Euro-area monetary policy, press conferences, banking supervision, payments and financial stability.
+- [European Central Bank — Official Channel](https://www.youtube.com/@ecbeuro) — Euro-area monetary policy, press conferences, banking supervision, payments and financial stability.
 - [Bank of England — Official Channel](https://www.youtube.com/@bankofengland) — Monetary Policy Report briefings, Financial Stability Reports, prudential supervision and payment innovation.
 - [OECD — Official Channel](https://www.youtube.com/@OECD) — Comparative economic policy, financial literacy, taxation, productivity, competition and country-level research.
 - [World Economic Forum — Official Channel](https://www.youtube.com/@wef) — Global economic and financial-system debates, technology and public-private initiatives.
@@ -34,7 +34,7 @@ A curated international media directory for banking, central banking, financial 
 
 ### Economic Research and Policy
 
-- [Peterson Institute for International Economics](https://www.youtube.com/@PIIEonline) — Research-led discussions on international trade, sanctions, exchange rates, sovereign debt and global capital flows.
+- [Peterson Institute for International Economics](https://www.youtube.com/@PetersonInstitute) — Research-led discussions on international trade, sanctions, exchange rates, sovereign debt and global capital flows.
 - [Brookings Institution](https://www.youtube.com/@BrookingsInstitution) — Economic policy, financial regulation, development, central banking and public-policy debates.
 - [Institute of International Finance](https://www.iif.com/) — Global banking, capital markets, sovereign risk, sustainable finance and financial-industry research.
 
@@ -103,7 +103,7 @@ A curated international media directory for banking, central banking, financial 
 - [Hyperledger Foundation — YouTube](https://www.youtube.com/@Hyperledger) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
 - [Chainlink — YouTube](https://www.youtube.com/@chainlink) — Blockchain oracles, interoperability, tokenised assets, proof of reserves and institutional digital-asset infrastructure. Treat project-originated material as vendor content.
 - [R3](https://www.r3.com/) — Enterprise distributed-ledger technology, regulated digital assets and institutional financial infrastructure.
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.
 
 ### Risk Compliance and Audit
 
