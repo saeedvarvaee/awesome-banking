@@ -1,7 +1,7 @@
 import { readFile, readdir, mkdir, writeFile, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { extractExternalUrlCandidates, normalizeExternalUrl } from './lib/markdown-processing.mjs';
+import { extractExternalUrlCandidates, normalizeExternalUrl, classifyHttpStatus } from './lib/markdown-processing.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const markdownFiles = [];
@@ -63,11 +63,7 @@ async function check(entry) {
       });
     }
     const status = response.status;
-    const outcome = status >= 200 && status < 400 ? 'ok'
-      : [404, 410].includes(status) ? 'broken'
-      : status >= 500 ? 'transient'
-      : [401, 403, 405, 408, 429].includes(status) ? 'inconclusive'
-      : 'review';
+    const outcome = classifyHttpStatus(status);
     return { ...entry, status, outcome, finalUrl: response.url, elapsedMs: Date.now() - started };
   } catch (error) {
     return { ...entry, status: null, outcome: 'inconclusive', error: String(error?.message ?? error), elapsedMs: Date.now() - started };
