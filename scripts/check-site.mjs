@@ -123,8 +123,10 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   if (target.pathname !== basePath && !target.pathname.startsWith(basePath + '/')) {
     failures.push('Internal URL is missing the GitHub Pages base path: ' + rawValue + ' in ' + sourceFile); return;
   }
-  const relativePath = decodeURIComponent(target.pathname.slice(basePath.length));
-  let targetPath = path.join(distRoot, relativePath.replace(/^\//, ''));
+  let relativePath;
+  try { relativePath = decodeURIComponent(target.pathname.slice(basePath.length)); }
+  catch { failures.push('Invalid percent-encoding in internal URL "' + rawValue + '" in ' + sourceFile); return; }
+  let targetPath = path.join(distRoot, relativePath.replace(/^\\//, ''));
   if (!relativePath || target.pathname.endsWith('/') || !path.extname(targetPath)) targetPath = path.join(targetPath, 'index.html');
   if (!(await exists(targetPath))) {
     failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
@@ -135,9 +137,8 @@ async function resolveLocalTarget(rawValue, sourceFile) {
     try { fragment = decodeURIComponent(target.hash.slice(1)); }
     catch { failures.push('Invalid URL fragment "' + target.hash + '" in ' + sourceFile); return; }
     const targetHtml = await readFile(targetPath, 'utf8');
-    const escapedFragment = fragment.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\  if (!(await exists(targetPath))) failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
-}');
-    if (!new RegExp('(?:id|name)="' + escapedFragment + '"', 'i').test(targetHtml)) {
+    if (!targetHtml.includes('id="' + fragment + '"') && !targetHtml.includes("id='" + fragment + "'") &&
+        !targetHtml.includes('name="' + fragment + '"') && !targetHtml.includes("name='" + fragment + "'")) {
       failures.push('Broken internal fragment "' + target.hash + '" in ' + sourceFile + ' (target ' + rawValue + ')');
     }
   }
