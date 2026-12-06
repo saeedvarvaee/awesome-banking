@@ -513,3 +513,15 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
 
 .catalog-source > a,
 .google-translate-link { display:inline-flex; align-items:center; min-height:24px; padding-block:.25rem; }
+
+/* Final seven-locale contrast fixes found by the full-route axe report. */
+.project-library-inner .section-kicker { color:#cbd5e1 !important; }
+.books-catalog > .eyebrow,
+#about > .section-main > .section-overline,
+.featured-v2 > .section-aside > span:first-child,
+.scope-v2 > .section-aside > span:first-child,
+.section-heading-row > div > .section-overline,
+.featured-card > .card-index,
+.books-catalog article dl dt { color:#795c25 !important; }
+.featured-v2 > .section-aside > span:last-child { color:#526174 !important; }
+.books-catalog > p:nth-child(3) { color:#526174 !important; }
