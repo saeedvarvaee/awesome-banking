@@ -91,7 +91,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
 - [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
@@ -1164,7 +1164,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](BLOCKCHAIN_DI
 - [European Central Bank - Digital Euro](https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html)
 - [Federal Reserve - CBDC](https://www.federalreserve.gov/central-bank-digital-currency.htm)
 - [World Economic Forum](https://www.weforum.org/)
-- [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm)
+- [Project Agorá](https://www.bis.org/project/agora)
 
 ### Blockchain Infrastructure
 
@@ -1629,7 +1629,7 @@ A banking-first reference to cyber defence, information security, fraud and paym
 - [ISO 22301 — Business Continuity](https://www.iso.org/standard/75106.html)
 - [PCI Security Standards Council](https://www.pcisecuritystandards.org/)
 - [SWIFT Customer Security Programme](https://www.swift.com/myswift/customer-security-programme)
-- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/cpmi/publ/d146.htm)
+- [CPMI-IOSCO Cyber Resilience Guidance](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm)
 - [FS-ISAC](https://www.fsisac.com/)
 - [Banca d’Italia — Cybersecurity framework](https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html)
 
@@ -2470,7 +2470,7 @@ These entries are cross-references to the maintained [open-source project catalo
 - [G20/OECD High-Level Principles on Financial Consumer Protection](https://www.oecd.org/finance/financial-consumer-protection.htm) — policy principles for fair treatment, disclosure, conduct and redress.
 - [FATF Guidance on AML/CFT Measures and Financial Inclusion](https://www.fatf-gafi.org/) — risk-based controls and proportionate customer due diligence; consult the current official edition.
 - [World Bank — Payment Aspects of Financial Inclusion (PAFI)](https://www.worldbank.org/en/topic/financialinclusion) — payment-system design and inclusion policy.
-- [CPMI](https://www.bis.org/cpmi/) — payment and market-infrastructure standards and policy analysis.
+- [CPMI](https://www.bis.org/committees/cpmi/overview) — payment and market-infrastructure standards and policy analysis.
 - [Basel Committee](https://www.bis.org/bcbs/) — prudential standards relevant to banks serving underserved segments.
 - [IFC Performance Standards](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards) — environmental and social risk management for relevant IFC-financed activities.
 - [UN Principles for Responsible Digital Payments](https://www.betterthancash.org/) — responsible digitisation and consumer outcomes.
@@ -2813,7 +2813,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
 
 **Standards and schemes**
-- [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/cpmi/).
+- [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/committees/cpmi/overview).
 
 ### Lending, mortgage, credit and collections technology
 
