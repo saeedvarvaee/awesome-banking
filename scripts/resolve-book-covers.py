@@ -156,7 +156,7 @@ def section_rows() -> list[dict[str, str]]:
         author = re.search(r"<br\s*/?>([^|]+)", cells[1], re.I)
         if not image or not title:
             continue
-        isbn_match = re.search(r"\\bISBN(?:-13)?\\s*:\\s*(97[89]\\d{10})", line, re.I)
+        isbn_match = re.search(r"\bISBN(?:-13)?\s*:\s*(97[89]\d{10})", line, re.I)
         records.append({
             "title": title.group(1).strip(),
             "href": title.group(2).strip(),
