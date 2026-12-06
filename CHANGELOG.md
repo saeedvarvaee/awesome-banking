@@ -9,7 +9,7 @@ The project maintains a transparent record of its development, editorial decisio
 
 Dates use the ISO 8601 format: `YYYY-MM-DD`.
 
-## Unreleased
+## [Unreleased]
 
 Changes made after the latest release are recorded here until they are assigned to a version.
 
