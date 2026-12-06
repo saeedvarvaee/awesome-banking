@@ -254,7 +254,7 @@ def main() -> int:
         resolved: tuple[str, str] | None = None
 
         # Prefer an already curated image only when it is a real image response.
-        if not args.offline:
+        if not args.offline and not isbn:
             current = request_bytes(record["image_url"], "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
             if current and image_extension(*current):
                 resolved = (record["image_url"], "Existing curated cover URL")
