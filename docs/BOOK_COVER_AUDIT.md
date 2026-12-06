@@ -75,7 +75,7 @@ For each of the 50 books, the resolver:
 2. Prefers manually verified publisher, library, and retailer cover sources for known editions.
 3. Falls back to Google Books and Open Library catalogue or ISBN endpoints.
 4. Uses Pillow to decode each candidate, reject tiny or malformed images, and require a portrait-oriented image of usable dimensions.
-5. Hashes normalized image pixels to reject repeated generic `image not available` cards that providers sometimes return as valid image files.
+5. Hashes normalized image pixels to reject repeated generic `image not available` cards and uses a low-entropy/near-white test to reject full-size blank placeholders that otherwise pass image decoding.
 6. Stores verified images under `public/images/book-covers/banking-fundamentals/`.
 7. Creates title-specific, clearly labelled original SVG catalogue artwork only when no usable public edition cover can be retrieved.
 
