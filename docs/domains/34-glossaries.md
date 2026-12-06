@@ -73,7 +73,7 @@ This domain helps readers identify who defines a term, in which context, under w
 
 ### 4. Financial Markets, Securities, Derivatives and Investment
 
-- [IOSCO Publications](https://www.iosco.org/library/) — securities regulation, market integrity and investor-protection standards.
+- [IOSCO Publications](https://www.iosco.org/library/index.cfm?section=pubdocs) — securities regulation, market integrity and investor-protection standards.
 - [US Securities and Exchange Commission](https://www.sec.gov/) — securities laws, disclosure rules, accounting guidance and investor references.
 - [SEC Investor.gov Glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary) — investor-facing securities and investment terminology.
 - [Commodity Futures Trading Commission](https://www.cftc.gov/) — derivatives, futures, swaps and commodity-market definitions.
@@ -196,7 +196,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [FSB Crypto-asset Work](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets/) — policy terminology and recommendations on crypto-assets and global stablecoins.
 - [IOSCO](https://www.iosco.org/) — securities-market policy and regulatory references for crypto-assets and decentralised finance.
 - [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) — central bank experiments involving tokenisation, CBDCs and next-generation financial infrastructure.
-- [BIS Research](https://www.bis.org/research/) — research on tokenised money, unified ledgers and digital financial infrastructure.
+- [BIS Research](https://www.bis.org/publications/research) — research on tokenised money, unified ledgers and digital financial infrastructure.
 - [IMF Fintech](https://www.imf.org/en/Topics/fintech) — crypto-assets, CBDCs and digital financial policy.
 - [OECD Crypto-Asset Reporting Framework](https://www.oecd.org/tax/automatic-exchange/crypto-asset-reporting-framework/) — tax transparency framework and crypto-asset reporting definitions.
 - [CPMI Publications](https://www.bis.org/committees/cpmi/publications) — payment-system and settlement implications of tokenisation and digital money.
