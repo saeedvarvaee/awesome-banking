@@ -67,7 +67,7 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
-- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/bcbs/publ/d239.htm)
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
@@ -105,7 +105,7 @@ Security testing must be authorised and scoped. Use synthetic data, isolated lab
 - Foued Saâdaoui, Yichuan Zhao and Hana Rabbouch (eds.) — *Data Analytics for Management, Banking and Finance*
 
 ### 17.10 Courses, Tutorials and Media
-[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://www.getdbt.com/podcast)
+[Oracle University](https://education.oracle.com/) · [Microsoft Learn](https://learn.microsoft.com/training/) · [Databricks Academy](https://www.databricks.com/learn/training) · [Confluent Developer](https://developer.confluent.io/) · [dbt Learn](https://learn.getdbt.com/) · [MIT OpenCourseWare](https://ocw.mit.edu/) · [Data Engineering Podcast](https://www.dataengineeringpodcast.com/) · [The Analytics Engineering Podcast](https://www.getdbt.com/)
 
 ### 17.11 Practical Banking Data Projects
 1. Build a synthetic bank data warehouse with customer, account, transaction, facility and balance facts.
