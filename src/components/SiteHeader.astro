@@ -20,6 +20,7 @@ const roadmapLabel = locale === 'fa' ? 'نقشه راه' : locale === 'ar' ? 'خ
 const compareLabel = locale === 'fa' ? 'مقایسه‌ها' : locale === 'ar' ? 'المقارنات' : locale === 'zh-cn' ? '比较' : locale === 'es' ? 'Comparaciones' : locale === 'hi' ? 'तुलनाएँ' : locale === 'fr' ? 'Comparaisons' : 'Compare';
 const apiGuidesLabel = locale === 'fa' ? 'راهنمای API' : locale === 'ar' ? 'أدلة API' : locale === 'zh-cn' ? 'API 指南' : locale === 'es' ? 'Guías API' : locale === 'hi' ? 'API मार्गदर्शिकाएँ' : locale === 'fr' ? 'Guides API' : 'API Guides';
 const menuLabel = locale === 'fa' ? 'فهرست' : locale === 'ar' ? 'القائمة' : locale === 'zh-cn' ? '菜单' : locale === 'es' ? 'Menú' : locale === 'hi' ? 'मेनू' : locale === 'fr' ? 'Menu' : 'Menu';
+const navLabel = locale === 'fa' ? 'ناوبری اصلی' : locale === 'ar' ? 'التنقل الرئيسي' : locale === 'zh-cn' ? '主导航' : locale === 'es' ? 'Navegación principal' : locale === 'hi' ? 'मुख्य नेविगेशन' : locale === 'fr' ? 'Navigation principale' : 'Primary navigation';
 ---
 <header class="site-header">
   <div class="header-inner">
@@ -27,7 +28,7 @@ const menuLabel = locale === 'fa' ? 'فهرست' : locale === 'ar' ? 'القائ
       <span class="brand-mark" aria-hidden="true">AB</span>
       <span class="brand-name">Awesome Banking</span>
     </a>
-    <nav class="primary-nav" aria-label="Primary navigation">
+    <nav class="primary-nav" aria-label={navLabel}>
       <a href={base + locale + '/'}>{homeLabel}</a>
       <a href={base + locale + '/knowledge/'}>{knowledgeLabel}</a>
       <a href={base + locale + '/resources/'}>{resourcesLabel}</a>
@@ -39,7 +40,7 @@ const menuLabel = locale === 'fa' ? 'فهرست' : locale === 'ar' ? 'القائ
     </nav>
     <details class="mobile-navigation">
       <summary aria-label={menuLabel}><span class="mobile-navigation-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>{menuLabel}</span></summary>
-      <nav class="mobile-nav-links" aria-label="Primary navigation">
+      <nav class="mobile-nav-links" aria-label={navLabel}>
         <a href={base + locale + '/'}>{homeLabel}</a>
         <a href={base + locale + '/knowledge/'}>{knowledgeLabel}</a>
         <a href={base + locale + '/resources/'}>{resourcesLabel}</a>
