@@ -186,7 +186,7 @@ This domain helps readers identify who defines a term, in which context, under w
 - [UK Open Banking](https://www.openbanking.org.uk/) — open banking ecosystem and standard documentation.
 - [Open Banking Standard](https://standards.openbanking.org.uk/) — API specifications, data models and terminology.
 - [Financial Data Exchange](https://financialdataexchange.org/) — common API and data-sharing standards.
-- [Berlin Group NextGenPSD2](https://www.berlin-group.org/nextgenpsd2-downloads) — open banking API standards and implementation guidance.
+- [Berlin Group NextGenPSD2](https://www.berlin-group.org/) — open banking API standards and implementation guidance.
 - [BIS Financial Stability Institute](https://www.bis.org/fsi/) — fintech regulation, supervisory technology and digital finance references.
 - [World Bank Global Findex](https://www.worldbank.org/en/publication/globalfindex) — financial inclusion definitions, indicators and survey methodology.
 
