@@ -51,7 +51,7 @@ The guide records specification versions separately from provider runtime API ve
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
 - [Docker](https://docs.docker.com/) · [Kubernetes](https://kubernetes.io/docs/) · [Terraform](https://developer.hashicorp.com/terraform/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)
-- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/LerianStudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
+- [Open Bank Project](https://www.openbankproject.com/) · [Apache Fineract](https://github.com/apache/fineract) · [Moov](https://github.com/moov-io) · [Formance](https://github.com/formancehq/ledger) · [Midaz](https://github.com/lerianstudio/midaz) · [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) · [Hyperswitch](https://github.com/juspay/hyperswitch)
 
 **Implementation note:** Public documentation, a standard or a sandbox does not grant production access or regulatory permission. Confirm jurisdiction, provider onboarding, customer consent, contracts, scheme rules, security requirements and data rights before any live integration.
 
