@@ -102,7 +102,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-<a id="project-001"></a>
+
+<a id="project-
 <details>
 <summary><strong>#001 · TradingAgents</strong> — A multi-agent framework that separates financial research into analyst roles such as fundamentals, sentiment, technical analysis and risk.</summary>
 
@@ -117,7 +118,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-002"></a>
+
+<a id="project-
 <details>
 <summary><strong>#002 · AI Hedge Fund</strong> — An educational multi-agent investment research and portfolio simulation project.</summary>
 
@@ -132,7 +134,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-003"></a>
+
+<a id="project-
 <details>
 <summary><strong>#003 · Vibe-Trading</strong> — A natural-language-oriented trading agent that helps translate investment ideas into strategy workflows.</summary>
 
@@ -147,7 +150,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-004"></a>
+
+<a id="project-
 <details>
 <summary><strong>#004 · Dexter</strong> — An autonomous agent for deep financial research and multi-step company analysis.</summary>
 
@@ -162,7 +166,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-005"></a>
+
+<a id="project-
 <details>
 <summary><strong>#005 · FinRobot</strong> — An AI-agent platform for financial analysis, equity research, valuation and investment workflows.</summary>
 
@@ -177,7 +182,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-006"></a>
+
+<a id="project-
 <details>
 <summary><strong>#006 · Fincept Terminal</strong> — A desktop-oriented financial terminal combining market data, macroeconomic research and analytical tools.</summary>
 
@@ -192,7 +198,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-008"></a>
+
+<a id="project-
 <details>
 <summary><strong>#008 · FinGPT</strong> — Open financial language-model research covering financial sentiment, news and domain adaptation.</summary>
 
@@ -207,7 +214,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-009"></a>
+
+<a id="project-
 <details>
 <summary><strong>#009 · FinRL</strong> — A research framework for financial reinforcement learning and portfolio or trading experiments.</summary>
 
@@ -222,7 +230,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-010"></a>
+
+<a id="project-
 <details>
 <summary><strong>#010 · FinRL-Trading / FinRL-X</strong> — A modular AI-native quantitative-trading stack connecting data, strategy composition, backtesting and broker execution.</summary>
 
@@ -237,7 +246,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-011"></a>
+
+<a id="project-
 <details>
 <summary><strong>#011 · FinRL-Meta</strong> — Dynamic datasets and market environments for training and evaluating financial reinforcement-learning agents.</summary>
 
@@ -252,7 +262,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-012"></a>
+
+<a id="project-
 <details>
 <summary><strong>#012 · FinNLP</strong> — Tools and datasets for collecting and processing internet-scale financial text and market-related information.</summary>
 
@@ -267,7 +278,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-013"></a>
+
+<a id="project-
 <details>
 <summary><strong>#013 · FinBERT</strong> — A BERT-based language model adapted to financial text and sentiment classification.</summary>
 
@@ -282,7 +294,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-014"></a>
+
+<a id="project-
 <details>
 <summary><strong>#014 · ElegantRL</strong> — A lightweight deep reinforcement-learning library with algorithms that can be applied to financial decision problems.</summary>
 
@@ -297,7 +310,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-015"></a>
+
+<a id="project-
 <details>
 <summary><strong>#015 · Agentic Trading Lab</strong> — A research environment for designing and evaluating LLM-based trading agents.</summary>
 
@@ -312,7 +326,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-018"></a>
+
+<a id="project-
 <details>
 <summary><strong>#018 · PyOD</strong> — A Python toolkit for detecting outliers and anomalous observations across many algorithms.</summary>
 
@@ -327,7 +342,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-019"></a>
+
+<a id="project-
 <details>
 <summary><strong>#019 · XGBoost</strong> — A high-performance gradient-boosting library for classification and prediction.</summary>
 
@@ -342,7 +358,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-020"></a>
+
+<a id="project-
 <details>
 <summary><strong>#020 · LightGBM</strong> — A gradient-boosting framework designed for efficient learning on large structured datasets.</summary>
 
@@ -357,7 +374,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-021"></a>
+
+<a id="project-
 <details>
 <summary><strong>#021 · SHAP</strong> — A model-explanation toolkit that attributes predictions to input features.</summary>
 
@@ -372,7 +390,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-022"></a>
+
+<a id="project-
 <details>
 <summary><strong>#022 · River</strong> — A library for online machine learning on continuously arriving data streams.</summary>
 
@@ -387,7 +406,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-023"></a>
+
+<a id="project-
 <details>
 <summary><strong>#023 · Cleanlab</strong> — Tools for identifying label errors and quality problems in machine-learning datasets.</summary>
 
@@ -402,7 +422,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-024"></a>
+
+<a id="project-
 <details>
 <summary><strong>#024 · MLflow</strong> — An open platform for tracking experiments, packaging models and managing machine-learning lifecycles.</summary>
 
@@ -417,7 +438,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-025"></a>
+
+<a id="project-
 <details>
 <summary><strong>#025 · Langfuse</strong> — Observability and evaluation infrastructure for LLM applications and AI agents.</summary>
 
@@ -432,7 +454,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-094"></a>
+
+<a id="project-
 <details>
 <summary><strong>#094 · Awesome AI4Finance</strong> — A curated index of AI-for-finance repositories, research and learning resources.</summary>
 
@@ -447,7 +470,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-096"></a>
+
+<a id="project-
 <details>
 <summary><strong>#096 · Awesome Trading Agents</strong> — A collection of LLM-based trading agents, MCP integrations and related research tools.</summary>
 
@@ -462,7 +486,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-097"></a>
+
+<a id="project-
 <details>
 <summary><strong>#097 · Awesome Finance Agents</strong> — A directory of AI agents for financial research, operations, risk, compliance and accounting.</summary>
 
@@ -477,7 +502,8 @@ Study [Bank of America Erica](https://promotions.bankofamerica.com/digitalbankin
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-<a id="project-098"></a>
+
+<a id="project-
 <details>
 <summary><strong>#098 · Awesome LLM Finance</strong> — A curated collection of research, models and tools applying large language models to financial services.</summary>
 
