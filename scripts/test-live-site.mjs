@@ -155,17 +155,18 @@ async function checkPage(url) {
     const locale = route === '' ? 'en' : route?.split('/')[0];
     const suffix = route === '' ? '__root__' : route?.slice(locale.length + 1) ?? '';
     if (sampleSuffixes.has(suffix)) {
-      const widths = suffix === '' ? [320, 360, 390, 430, 768, 1024, 1440, 1920] : [390, 1440];
+      const isHome = suffix === '' || suffix === '__root__';
+      const widths = isHome ? [320, 390, 768, 1440, 1920] : [320, 390, 768, 1024, 1440, 1920];
       for (const width of widths) {
         const height = width < 600 ? 844 : 1000;
-        await page.setViewportSize({ width, height });
-        await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-        const file = screenshotName(locale + '-' + suffix, width);
-        await page.screenshot({ path: file, fullPage: false, animations: 'disabled' });
-        totals.screenshots += 1;
         const layout = await inspectLayout(page, url, width, height);
         if (width === 1440) totals.desktopLayoutChecks += 1;
         else if (width !== 390) totals.mobileLayoutChecks += 1;
+        if (isHome || width === 390 || width === 1440) {
+          const file = screenshotName(locale + '-' + suffix, width);
+          await page.screenshot({ path: file, fullPage: false, animations: 'disabled' });
+          totals.screenshots += 1;
+        }
       }
     } else {
       await inspectLayout(page, url, 1440, 1000);
