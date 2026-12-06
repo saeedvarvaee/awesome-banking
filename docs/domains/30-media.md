@@ -41,7 +41,7 @@ A curated international media directory for banking, central banking, financial 
 ### Banking and Financial Industry Media
 
 - [The Banker](https://www.thebanker.com/) — International banking, bank rankings, financial institutions, regulation, technology and executive interviews.
-- [Finextra](https://www.finextra.com/latest-videos) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
+- [FinextraTV](https://www.finextra.com/latest-videos) — Banking technology, payments, digital banking, capital markets, regulation and practitioner interviews.
 - [FinTech Futures](https://www.fintechfutures.com/) — Banking transformation, fintech business models, payments, lending, digital identity and financial infrastructure.
 - [Tearsheet](https://tearsheet.co/) — Digital banking, embedded finance, payments, fintech business models and financial-services product strategy.
 - [American Banker](https://www.americanbanker.com/) — US banking, bank regulation, community banks, payments, technology and executive developments.
@@ -100,7 +100,7 @@ A curated international media directory for banking, central banking, financial 
 ### Blockchain and Digital Assets
 
 - [Ethereum Foundation — YouTube](https://www.youtube.com/@EthereumFoundation) — Ethereum protocol research, developer education, ecosystem updates and decentralised infrastructure.
-- [Hyperledger Foundation — YouTube](https://www.lfdecentralizedtrust.org/learn/training) — Enterprise blockchain, distributed-ledger technology, identity, supply-chain and financial-infrastructure use cases.
+- [LF Decentralized Trust — training resources](https://www.lfdecentralizedtrust.org/learn/training) — Official training and developer-learning resources for Hyperledger Fabric, Besu and other LF Decentralized Trust projects.
 - [Chainlink — YouTube](https://www.youtube.com/@chainlink) — Blockchain oracles, interoperability, tokenised assets, proof of reserves and institutional digital-asset infrastructure. Treat project-originated material as vendor content.
 - [R3](https://www.r3.com/) — Enterprise distributed-ledger technology, regulated digital assets and institutional financial infrastructure.
 - [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview) — Central-bank experimentation in CBDCs, tokenisation, cross-border payments and financial-market infrastructure.

@@ -280,7 +280,7 @@ The following projects are useful for learning, prototyping and research. Verify
 - [OpenSanctions](https://github.com/opensanctions/opensanctions) — structured sanctions, PEP and related public-interest datasets; review data-source terms and the distinction between free and commercial use.
 - [yente](https://github.com/opensanctions/yente) — entity matching and screening API for OpenSanctions data.
 - [FollowTheMoney](https://github.com/opensanctions/followthemoney) — data model and tooling for structured records about people, companies and assets.
-- [Aleph](https://docs.aleph.occrp.org/) — investigative data integration and search platform.
+- [Aleph (legacy repository)](https://github.com/alephdata/aleph) — investigative data integration and search platform; core-repository maintenance ended on 31 December 2025.
 - [OpenSanctions datasets](https://www.opensanctions.org/datasets/) — dataset catalogue and provenance documentation.
 - [Apache Fineract](https://github.com/apache/fineract) — open-source core banking platform; useful for understanding customer/account/transaction data and control integration points.
 - [Mifos](https://github.com/openMF) — open financial inclusion and core-banking ecosystem.

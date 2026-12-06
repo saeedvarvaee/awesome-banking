@@ -266,7 +266,7 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 
 **Video and recorded material**
 - [GARP YouTube](https://www.youtube.com/@GARPvideo) — risk-management discussions and FRM-related learning.
-- [BIS YouTube](https://www.bis.org/media/videos) — Basel, financial stability and supervisory research.
+- [BIS video library](https://www.bis.org/media/videos) — Basel, financial stability and supervisory research.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — financial stability and supervision.
 - [NIST Cybersecurity Framework resources](https://www.nist.gov/cyberframework) — cyber framework explainers and implementation material.
 - [NGFS publications and events](https://www.ngfs.net/) — climate risk, scenarios and supervisory work.

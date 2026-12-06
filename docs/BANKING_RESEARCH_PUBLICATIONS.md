@@ -411,7 +411,7 @@ These are useful for monitoring debates and discovering research. They are secon
 - [Money and Macro](https://www.youtube.com/@MoneyMacro) — monetary economics explainers.
 - [Patrick Boyle](https://www.youtube.com/@PBoyle) — finance, markets and financial history commentary.
 - [The Plain Bagel](https://www.youtube.com/@ThePlainBagel) — accessible investment and financial-market education.
-- [BIS YouTube](https://www.bis.org/media/videos) — official research, events and central-banking discussions.
+- [BIS video library](https://www.bis.org/media/videos) — official research, events and central-banking discussions.
 - [IMF YouTube](https://www.youtube.com/@IMF) — institutional briefings and economic research discussions.
 - [Federal Reserve YouTube](https://www.youtube.com/@FederalReserve) — official speeches, events and educational material.
 

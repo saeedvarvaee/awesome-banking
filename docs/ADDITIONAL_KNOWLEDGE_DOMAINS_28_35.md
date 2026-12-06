@@ -438,10 +438,10 @@ Course availability, pricing, eligibility, certificates, and free audit options 
 
 ### FinTech and Technology
 
-- [Finovate](https://www.youtube.com/@FinovateTV)
-- [Finextra](https://www.finextra.com/latest-videos)
+- [Finovate TV](https://www.youtube.com/@FinovateTV)
+- [FinextraTV](https://www.finextra.com/latest-videos)
 - [Ethereum Foundation](https://www.youtube.com/@EthereumFoundation)
-- [Hyperledger Foundation](https://www.lfdecentralizedtrust.org/learn/training)
+- [LF Decentralized Trust training](https://www.lfdecentralizedtrust.org/learn/training)
 - [Google Cloud Tech](https://www.youtube.com/@googlecloudtech)
 - [AWS](https://www.youtube.com/@amazonwebservices)
 

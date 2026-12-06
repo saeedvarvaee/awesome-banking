@@ -508,10 +508,10 @@ Tools: [Dune](https://dune.com/), [DefiLlama](https://defillama.com/), [Ethersca
 - [Bitcoin Magazine](https://www.youtube.com/@BitcoinMagazine)
 - [MIT OpenCourseWare](https://www.youtube.com/@mitocw)
 - [Stanford Online](https://www.youtube.com/@stanfordonline)
-- [Hyperledger / LF Decentralized Trust](https://www.lfdecentralizedtrust.org/learn/training)
+- [LF Decentralized Trust training resources](https://www.lfdecentralizedtrust.org/learn/training)
 - [BIS](https://www.youtube.com/@bisbribiz)
 - [IMF](https://www.youtube.com/@imf)
-- [FinTech / Finextra](https://www.finextra.com/latest-videos)
+- [FinextraTV](https://www.finextra.com/latest-videos)
 
 ## 22. Practical labs and portfolio projects
 
