@@ -1,7 +1,7 @@
 # Resource Discovery Report
 
 **Snapshot date:** 2026-12-07  
-**Baseline branch:** \`main\`  
+**Baseline branch:** `main`  
 **Purpose:** Identify coverage strengths and evidence gaps before further expansion.
 
 ## 1. Discovery approach
@@ -48,7 +48,7 @@ The existing 35-domain taxonomy was preserved. The canonical resource registry w
 | 34 | Glossaries and Reference Libraries | 1 |
 | 35 | Open-Source Communities | 9 |
 
-The table measures only the 482 records in \`src/data/knowledge.ts\` with their category tags. It does not include every Markdown link in domain guides, the 418-row bookshelf, the 140-entry open-source catalogue or all software-comparison records. A low count is a discovery signal, not by itself a quality score.
+The table measures only the 482 records in `src/data/knowledge.ts` with their category tags. It does not include every Markdown link in domain guides, the 418-row bookshelf, the 140-entry open-source catalogue or all software-comparison records. A low count is a discovery signal, not by itself a quality score.
 
 ## 3. Priority gaps
 
