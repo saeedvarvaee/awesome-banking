@@ -1,6 +1,14 @@
 name: Monitor repository and resource health
 
 on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/monitor-resources.yml'
+      - 'scripts/check-resource-links.mjs'
+      - 'src/data/knowledge.ts'
+      - 'src/data/open-source-projects.json'
   push:
     branches:
       - main
@@ -22,8 +30,8 @@ permissions:
   actions: read
 
 concurrency:
-  group: resource-link-monitor
-  cancel-in-progress: false
+  group: resource-link-monitor-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   monitor:

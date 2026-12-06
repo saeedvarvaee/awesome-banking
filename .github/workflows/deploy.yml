@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Verify and deploy GitHub Pages
 
 on:
   push:
@@ -14,79 +14,14 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: Build and verify Pages artifact
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    permissions:
-      contents: read
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v7
-
-      - name: Install social preview renderer
-        run: python -m pip install --disable-pip-version-check -r requirements-build.txt
-
-      - name: Render social preview
-        run: python scripts/render-social-preview.py
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - name: Install exact dependencies
-        run: npm ci --no-audit --no-fund
-
-      - name: Validate README language and brand asset parity
-        run: npm run check:readmes
-
-      - name: Validate domain documents and Markdown links
-        run: npm run check:domains
-
-      - name: Validate resource registry and taxonomy references
-        run: npm run test:data
-
-      - name: Validate complete seven-language localization coverage
-        run: npm run check:topic-locales
-
-      - name: Validate open-source project catalogue and README synchronization
-        run: npm run check:projects
-
-      - name: Verify upstream GitHub repositories
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run verify:projects
-
-      - name: Validate maintenance scripts
-        run: node --check scripts/check-data.mjs && node --check scripts/check-readme-parity.mjs && node --check scripts/check-resource-links.mjs && node --check scripts/check-repository-health.mjs && node --check scripts/create-link-health-issue.mjs && node --check scripts/sync-open-source-projects.mjs && node --check scripts/check-open-source-projects.mjs && node --check scripts/check-domain-docs.mjs
-
-      - name: Run Astro type checks
-        run: npm run check
-
-      - name: Build static site
-        run: npm run build
-
-      - name: Validate routes, metadata, and internal links
-        run: npm run test:site
-
-      - name: Upload social preview for GitHub repository settings
-        uses: actions/upload-artifact@v7
-        with:
-          name: awesome-banking-social-preview-1200x630
-          path: public/social-preview.png
-          if-no-files-found: error
-          retention-days: 30
-
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: ./dist
+  quality-gate:
+    uses: ./.github/workflows/quality-gate.yml
+    with:
+      upload_pages_artifact: true
 
   deploy:
-    name: Publish GitHub Pages
-    needs: build
+    name: Publish verified GitHub Pages artifact
+    needs: quality-gate
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
@@ -96,6 +31,6 @@ jobs:
       pages: write
       id-token: write
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy verified artifact
         id: deployment
         uses: actions/deploy-pages@v5

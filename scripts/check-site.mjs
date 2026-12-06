@@ -24,6 +24,10 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/resources/index.html'),
   ...locales.map((locale) => locale + '/research/index.html'),
   ...locales.map((locale) => locale + '/research/publications/index.html'),
+  ...locales.map((locale) => locale + '/api-guides/index.html'),
+  ...locales.map((locale) => locale + '/books/index.html'),
+  ...locales.map((locale) => locale + '/comparisons/index.html'),
+  ...locales.map((locale) => locale + '/roadmap/index.html'),
   ...locales.map((locale) => locale + '/software/index.html'),
   ...locales.map((locale) => locale + '/learning-paths/index.html'),
   ...locales.map((locale) => locale + '/datasets/index.html'),
@@ -119,10 +123,25 @@ async function resolveLocalTarget(rawValue, sourceFile) {
   if (target.pathname !== basePath && !target.pathname.startsWith(basePath + '/')) {
     failures.push('Internal URL is missing the GitHub Pages base path: ' + rawValue + ' in ' + sourceFile); return;
   }
-  const relativePath = decodeURIComponent(target.pathname.slice(basePath.length));
+  let relativePath;
+  try { relativePath = decodeURIComponent(target.pathname.slice(basePath.length)); }
+  catch { failures.push('Invalid percent-encoding in internal URL "' + rawValue + '" in ' + sourceFile); return; }
   let targetPath = path.join(distRoot, relativePath.replace(/^\//, ''));
   if (!relativePath || target.pathname.endsWith('/') || !path.extname(targetPath)) targetPath = path.join(targetPath, 'index.html');
-  if (!(await exists(targetPath))) failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
+  if (!(await exists(targetPath))) {
+    failures.push('Broken internal target "' + rawValue + '" in ' + sourceFile + ' (expected ' + path.relative(projectRoot, targetPath) + ')');
+    return;
+  }
+  if (target.hash && targetPath.endsWith('.html')) {
+    let fragment;
+    try { fragment = decodeURIComponent(target.hash.slice(1)); }
+    catch { failures.push('Invalid URL fragment "' + target.hash + '" in ' + sourceFile); return; }
+    const targetHtml = await readFile(targetPath, 'utf8');
+    if (!targetHtml.includes('id="' + fragment + '"') && !targetHtml.includes("id='" + fragment + "'") &&
+        !targetHtml.includes('name="' + fragment + '"') && !targetHtml.includes("name='" + fragment + "'")) {
+      failures.push('Broken internal fragment "' + target.hash + '" in ' + sourceFile + ' (target ' + rawValue + ')');
+    }
+  }
 }
 async function walk(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -141,10 +160,61 @@ for (const page of requiredPages) if (!(await exists(path.join(distRoot, page)))
 const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
-  const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-  const expectedSitemapUrls = 1 + locales.length * (10 + categoryIds.length);
-  if (locations.length !== expectedSitemapUrls) failures.push('Sitemap URL count mismatch: expected ' + expectedSitemapUrls + ', found ' + locations.length + '.');
+  const locations = sitemap.split('<loc>').slice(1).map((entry) => entry.split('</loc>')[0]);
+  const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
+  const localizedRoutePaths = [
+    '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
+    'institution-registers/', 'knowledge/', 'learning-paths/', 'research/',
+    'research/publications/', 'resources/', 'roadmap/', 'software/',
+    'specialist-banking/', 'updates/',
+  ];
+  const expectedUrls = new Set([
+    siteOrigin.origin + basePath + '/',
+    ...locales.flatMap((locale) => [
+      ...localizedRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
+      ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/knowledge/' + id + '/'),
+    ]),
+  ]);
+  const actualUrls = new Set(locations);
+  if (actualUrls.size !== locations.length) failures.push('Sitemap contains duplicate <loc> entries.');
+  for (const url of expectedUrls) if (!actualUrls.has(url)) failures.push('Sitemap is missing required route: ' + url);
+  for (const url of actualUrls) if (!expectedUrls.has(url)) failures.push('Sitemap contains an unexpected route: ' + url);
+  if (sitemapEntries.length !== locations.length) failures.push('Sitemap <url> entry count does not match its <loc> count.');
   if (!sitemap.includes('hreflang="x-default"')) failures.push('Sitemap is missing x-default language alternates.');
+  for (const entry of sitemapEntries) {
+    const loc = entry.split('<loc>')[1]?.split('</loc>')[0];
+    if (!loc) continue;
+    const parsedLoc = new URL(loc);
+    const routeParts = parsedLoc.pathname.slice(basePath.length).split('/').filter(Boolean);
+    const locale = routeParts[0];
+    if (!locales.includes(locale)) continue;
+    const suffix = routeParts.slice(1).join('/') + (routeParts.length > 1 ? '/' : '');
+    for (const alternateLocale of locales) {
+      const language = alternateLocale === 'zh-cn' ? 'zh-CN' : alternateLocale;
+      const expectedHref = siteOrigin.origin + basePath + '/' + alternateLocale + '/' + suffix;
+      if (!entry.includes('hreflang="' + language + '" href="' + expectedHref + '"')) {
+        failures.push('Sitemap entry is missing or misdirects hreflang ' + language + ' for ' + loc);
+      }
+    }
+    const expectedDefault = siteOrigin.origin + basePath + '/en/' + suffix;
+    if (!entry.includes('hreflang="x-default" href="' + expectedDefault + '"')) {
+      failures.push('Sitemap entry has an incorrect x-default target for ' + loc);
+    }
+  }
+  for (const url of locations) {
+    try {
+      const parsed = new URL(url);
+      if (parsed.origin !== siteOrigin.origin || !parsed.pathname.startsWith(basePath + '/')) {
+        failures.push('Sitemap contains a URL outside the canonical site: ' + url);
+        continue;
+      }
+      const relative = decodeURIComponent(parsed.pathname.slice(basePath.length)).replace(/^\//, '');
+      const target = path.join(distRoot, relative, 'index.html');
+      if (!(await exists(target))) failures.push('Sitemap URL has no generated page: ' + url);
+    } catch {
+      failures.push('Sitemap contains an invalid URL: ' + url);
+    }
+  }
   for (const locale of locales) if (!locations.some((url) => url.includes('/' + locale + '/'))) failures.push('Sitemap is missing locale: ' + locale);
 }
 const faviconPath = path.join(distRoot, 'favicon.svg');
@@ -209,9 +279,17 @@ for (const filePath of htmlFiles) {
     if (!href || href.startsWith('#') || /^(mailto:|tel:|data:|javascript:)/i.test(href)) continue;
     await resolveLocalTarget(href, relative);
   }
-  for (const src of allAttributes(html, 'src')) {
-    if (!src || /^(data:|blob:)/i.test(src)) continue;
-    await resolveLocalTarget(src, relative);
+  for (const attribute of ['src', 'poster', 'action']) {
+    for (const value of allAttributes(html, attribute)) {
+      if (!value || /^(data:|blob:)/i.test(value)) continue;
+      await resolveLocalTarget(value, relative);
+    }
+  }
+  for (const srcset of allAttributes(html, 'srcset')) {
+    for (const candidate of srcset.split(',')) {
+      const value = candidate.trim().split(/\s+/)[0];
+      if (value && !/^(data:|blob:)/i.test(value)) await resolveLocalTarget(value, relative);
+    }
   }
 }
 if (failures.length) {
