@@ -1,5 +1,4 @@
 import { readFile } from 'node:fs/promises';
-import { createHash } from 'node:crypto';
 import ts from 'typescript';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
@@ -9,7 +8,7 @@ const source = await readFile(sourcePath, 'utf8');
 const localeData = JSON.parse(await readFile(localePath, 'utf8'));
 const resourceLocaleSource = await readFile(resourceLocalePath, 'utf8');
 const failures = [];
-const fingerprint = (value) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
+const fingerprint = (value) => { let hash = 0xcbf29ce484222325n; for (const byte of new TextEncoder().encode(JSON.stringify(value))) hash = BigInt.asUintN(64, (hash ^ BigInt(byte)) * 0x100000001b3n); return hash.toString(16).padStart(16, '0'); };
 
 function keyOf(name) {
   return ts.isIdentifier(name) || ts.isStringLiteral(name) ? name.text : null;
