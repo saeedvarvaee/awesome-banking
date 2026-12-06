@@ -52,8 +52,8 @@ const escapeXml = (value: string) => value
 export const GET: APIRoute = () => {
   const entries = uniqueUrls.map((url) => {
     const route = url.slice(base.length);
-    const isLocalized = /^\\/(en|fa|ar|zh-cn|es|hi|fr)\\//.test(route);
-    const suffix = isLocalized ? route.replace(/^\\/(en|fa|ar|zh-cn|es|hi|fr)\\//, '') : null;
+    const isLocalized = /^\/(en|fa|ar|zh-cn|es|hi|fr)\//.test(route);
+    const suffix = isLocalized ? route.replace(/^\/(en|fa|ar|zh-cn|es|hi|fr)\//, '') : null;
     const alternates = suffix === null ? '' : [
       ...locales.map((locale) => {
         const lang = locale.code === 'zh-cn' ? 'zh-CN' : locale.code;
