@@ -7,6 +7,18 @@ const source = await readFile(sourcePath, 'utf8');
 const localeSource = await readFile(localePath, 'utf8');
 const failures = [];
 const expectedLocales = ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const expectedScripts = {
+  fa: /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u,
+  ar: /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u,
+  'zh-cn': /\p{Script=Han}/u,
+  es: /\p{Script=Latin}/u,
+  hi: /\p{Script=Devanagari}/u,
+  fr: /\p{Script=Latin}/u,
+};
+function scriptCount(value, pattern) {
+  const flags = pattern.flags.includes('g') ? pattern.flags : pattern.flags + 'g';
+  return [...value.matchAll(new RegExp(pattern.source, flags))].length;
+}
 
 function staticValue(node) {
   if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
@@ -49,7 +61,23 @@ for (const locale of expectedLocales) {
       if (typeof value !== 'string' || !value.trim()) failures.push('Blank final display value: ' + locale + '/' + field + '/' + id);
       else if (/^(todo|tbd|translation pending|lorem ipsum)$/i.test(value.trim())) failures.push('Placeholder content: ' + locale + '/' + field + '/' + id);
       if (field === 'titles' && typeof value === 'string' && value === categories[index]?.title) failures.push('Category title is identical to English source: ' + locale + '/' + id);
+      if (field === 'descriptions' && typeof value === 'string') {
+        if (value === categories[index]?.description) failures.push('Category description is identical to English source: ' + locale + '/' + id);
+        const count = scriptCount(value, expectedScripts[locale]);
+        if (count < 18) failures.push('Category description has too few characters in the expected writing system (' + count + '): ' + locale + '/' + id);
+      }
     });
+  }
+}
+for (let index = 0; index < categories.length; index += 1) {
+  const descriptions = expectedLocales.map((locale) => ({ locale, value: localized?.[locale]?.descriptions?.[index] }));
+  for (let left = 0; left < descriptions.length; left += 1) {
+    for (let right = left + 1; right < descriptions.length; right += 1) {
+      const a = descriptions[left], b = descriptions[right];
+      if (typeof a.value === 'string' && a.value.length > 60 && a.value === b.value) {
+        failures.push('Localized category descriptions are duplicated across ' + a.locale + ' and ' + b.locale + ': ' + categories[index].id);
+      }
+    }
   }
 }
 if (failures.length) {
@@ -57,4 +85,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Final category display-data validation passed: 35 categories × six localized editions × title and description fields. This validates presence and source separation, not linguistic quality.');
+console.log('Final category localization integrity passed: 35 categories × six localized editions, with non-empty titles/descriptions, expected writing-system checks, English-source separation and cross-locale duplicate detection. This does not certify semantic accuracy or native-speaker quality.');
