@@ -473,6 +473,7 @@ def main() -> int:
         "processedBooks": len(audit_rows),
         "publisherCoverCount": real_count,
         "generatedArtworkCount": len(audit_rows) - real_count,
+        "duplicatePlaceholderCount": len(duplicate_positions),
         "coveragePercent": round(real_count / len(audit_rows) * 100, 1),
         "offlineMode": args.offline,
         "records": audit_rows,
