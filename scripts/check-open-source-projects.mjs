@@ -62,6 +62,9 @@ async function worker() {
       if (maintenanceSignal === 'no-push-in-12-months') {
         warnings.push(repo + ': no push activity for ' + daysSincePush + ' days; editorial review recommended.');
       }
+      if (!data.license?.spdx_id || data.license.spdx_id === 'NOASSERTION') {
+        warnings.push(repo + ': GitHub does not expose a clear SPDX licence identifier; review upstream licence terms.');
+      }
 
       results.push({
         repo: data.full_name,
@@ -96,6 +99,8 @@ const summary = {
   recentActivity: results.filter((item) => item.maintenanceSignal === 'recent-activity').length,
   noPushIn12Months: results.filter((item) => item.maintenanceSignal === 'no-push-in-12-months').length,
   unknown: results.filter((item) => item.maintenanceSignal === 'unknown').length,
+  licenseKnown: results.filter((item) => item.verification === 'verified' && item.license && item.license !== 'NOASSERTION').length,
+  licenseMissingOrUnclear: results.filter((item) => item.verification === 'verified' && (!item.license || item.license === 'NOASSERTION')).length,
 };
 const report = { checkedAt, catalogueEntries: projects.length, uniqueRepositories: repositories.length, summary, warnings, failures, results };
 const outDir = path.join(root, 'reports');
@@ -117,6 +122,8 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Recent push activity (12 months): ' + summary.recentActivity,
     '- No push in 12 months: ' + summary.noPushIn12Months,
     '- Unknown activity: ' + summary.unknown,
+    '- SPDX licence identifier present: ' + summary.licenseKnown,
+    '- Licence missing or unclear: ' + summary.licenseMissingOrUnclear,
     '',
     'Recent push activity is not proof of active maintenance, security or production readiness.',
     '',
