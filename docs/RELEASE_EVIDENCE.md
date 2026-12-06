@@ -31,12 +31,15 @@ and required review-thread resolution is disabled. Therefore, a PR can satisfy
 the branch rules without passing the repository's automated quality checks.
 
 The connected GitHub integration can read this ruleset but does not expose a
-ruleset mutation action. The owner must edit
-**Settings → Rules → Rulesets → main-branch-protection** and:
+ruleset mutation action. An import-ready configuration is committed at
+[`docs/github-main-branch-ruleset.json`](github-main-branch-ruleset.json).
+The owner can import that JSON from **Settings → Rules → Rulesets → Import a
+ruleset**, then verify the target branch and required status-check contexts.
+Alternatively, edit **Settings → Rules → Rulesets → main-branch-protection** and:
 
-- Add `quality-gate / Quality gate` from the `Repository quality gate`
-  workflow as a required status check.
-- Add `Validate CITATION.cff` as a required status check.
+- Require `quality-gate / Quality gate` from the `Repository quality gate`
+  workflow and `Validate CITATION.cff` as status checks. The JSON file contains
+  these exact check contexts.
 - Enable required review-thread resolution.
 - Keep the pull-request requirement, deletion protection, non-fast-forward
   protection, linear-history requirement and empty bypass list.
