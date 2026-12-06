@@ -96,9 +96,17 @@ for (const record of records) {
   if (!record.href) failures.push('Catalogue row ' + record.index + ' is missing a publisher or bibliographic link.');
   for (const [label, raw] of [['cover', record.imageUrl], ['access', record.href]]) {
     if (!raw) continue;
-    if (label === 'cover' && raw.startsWith('../../public/')) {
-      const localCoverPath = path.resolve(root, 'src/content', raw);
-      if (!(await exists(localCoverPath))) failures.push('Catalogue row ' + record.index + ' references a missing repository-local cover asset.');
+    if (label === 'cover' && !/^https:\/\//i.test(raw)) {
+      // Markdown catalogue rows may use repository-local SVGs. Resolve them
+      // against both the content directory and public/ and require a real file.
+      const candidates = [
+        path.resolve(root, 'src/content', raw),
+        path.resolve(root, 'public', raw.replace(/^(?:\.\.\/)+public\//, '').replace(/^\//, '')),
+        path.resolve(root, raw.replace(/^\.\.\//, '')),
+      ];
+      let found = false;
+      for (const candidate of candidates) if (await exists(candidate)) { found = true; break; }
+      if (!found) failures.push('Catalogue row ' + record.index + ' references a missing or invalid local cover asset.');
       continue;
     }
     try {
