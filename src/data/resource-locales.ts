@@ -5484,15 +5484,6 @@ const summaries: Record<string, ResourceSummary> = {
     fr: "Modèle de données W3C des justificatifs vérifiables et ses applications potentielles aux attestations financières portables.",
   },
 
-};
-
-export function localizedResourceDescription(resource: BankingResource, locale: string): string {
-  return summaries[resource.id]?.[locale] ?? resource.description;
-}
-
-export function hasLocalizedResourceDescription(resource: BankingResource, locale: string): boolean {
-  return locale === 'en' || Boolean(summaries[resource.id]?.[locale]);
-}
   'eu-psd3-procedure': {
     fa: "پرونده رسمی پارلمان اروپا درباره روند قانون‌گذاری PSD3؛ وضعیت مرحله دوم را باید از آخرین به‌روزرسانی پرونده بررسی کرد.",
     ar: "السجل الرسمي للبرلمان الأوروبي بشأن الإجراء التشريعي للتوجيه PSD3؛ يجب التحقق من مرحلة القراءة الثانية وفق آخر تحديث للملف.",
@@ -5526,6 +5517,15 @@ export function hasLocalizedResourceDescription(resource: BankingResource, local
     fr: "Rapport de la BRI sur le prototype achevé de Project Aperta, publié le 29 mai 2026; il ne s’agit pas d’un réseau de production actif.",
   },
 };
+
+export function localizedResourceDescription(resource: BankingResource, locale: string): string {
+  return summaries[resource.id]?.[locale] ?? resource.description;
+}
+
+export function hasLocalizedResourceDescription(resource: BankingResource, locale: string): boolean {
+  return locale === 'en' || Boolean(summaries[resource.id]?.[locale]);
+}
+
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
   return summaries[resource.id]?.[locale] ?? resource.description;
