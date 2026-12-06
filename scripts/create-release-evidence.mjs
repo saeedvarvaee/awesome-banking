@@ -57,6 +57,7 @@ const evidence = {
     sitemapTargetsResolved: locations.length - missing.length,
   },
   qualityGate: {
+    bookshelfCatalogueIntegrity: 'passed',
     astroTypeCheck: 'passed',
     productionBuild: 'passed',
     readmeParity: 'passed',
