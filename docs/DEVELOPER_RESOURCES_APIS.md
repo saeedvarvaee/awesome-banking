@@ -130,13 +130,13 @@ These are discovery starting points. Availability, pricing, geography, supported
 - [Tink](https://docs.tink.com/).
 - [Yapily](https://docs.yapily.com/).
 - [Salt Edge](https://docs.saltedge.com/).
-- [GoCardless Bank Account Data](https://developer.gocardless.com/bank-account-data/).
+- [GoCardless Bank Account Data](https://docs.gocardless.com/docs/bank-account-data).
 - [MX](https://docs.mx.com/).
 - [Finicity](https://developer.mastercard.com/product/finicity-open-banking/).
 - [Envestnet | Yodlee](https://developer.yodlee.com/).
 - [Teller](https://teller.io/docs).
 - [Akoya](https://docs.akoya.com/).
-- [Nordigen / GoCardless](https://developer.gocardless.com/bank-account-data/).
+- [Nordigen / GoCardless](https://docs.gocardless.com/docs/bank-account-data).
 
 ### Card networks, issuing and 3-D Secure
 - [Visa Developer](https://developer.visa.com/).
@@ -221,7 +221,7 @@ These are discovery starting points. Availability, pricing, geography, supported
 - [Mifos](https://mifos.org/): open-source digital financial services ecosystem.
 - [Moov](https://github.com/moov-io): payment infrastructure libraries and services.
 - [Formance Ledger](https://github.com/formancehq/ledger): programmable ledger.
-- [Midaz](https://github.com/LerianStudio/midaz): open-source ledger platform.
+- [Midaz](https://github.com/LerianStudio): open-source ledger platform.
 - [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle): financial transactions database.
 - [Hyperswitch](https://github.com/juspay/hyperswitch): payment orchestration.
 - [Kill Bill](https://github.com/killbill/killbill): subscription billing and payments platform.

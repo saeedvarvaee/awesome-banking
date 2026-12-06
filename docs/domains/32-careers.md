@@ -1,277 +1,654 @@
 <!-- GOOGLE_TRANSLATE:START -->
 > **Read this page in:** [English](https://translate.google.com/translate?sl=en&tl=en&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [فارسی](https://translate.google.com/translate?sl=en&tl=fa&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [العربية](https://translate.google.com/translate?sl=en&tl=ar&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [简体中文](https://translate.google.com/translate?sl=en&tl=zh-CN&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [Español](https://translate.google.com/translate?sl=en&tl=es&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [हिन्दी](https://translate.google.com/translate?sl=en&tl=hi&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md) · [Français](https://translate.google.com/translate?sl=en&tl=fr&u=https%3A%2F%2Fgithub.com%2Fsaeedvarvaee%2Fawesome-banking%2Fblob%2Fmain%2Fdocs%2Fdomains%2F32-careers.md)
 >
-> *Machine translation by Google Translate. The English source remains authoritative. Verify technical, legal and regulatory terminology against the original.*
+> *Machine translation by Google Translate. The English source remains authoritative. Verify role titles, professional qualifications, legal eligibility and employer information against primary sources.*
 <!-- GOOGLE_TRANSLATE:END -->
 
-[← Previous: Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) · [Next: Banking in Different Regions →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
+[← Previous: Banking Associations and Professional Networks](31-associations.md) · [Next: Banking in Different Regions →](33-regional-banking.md)
 
 ## 32. Banking Careers and Professional Development
 
-A practical guide to career paths, role requirements, professional skills and evidence of competence across banks, financial institutions and financial technology companies.
+**Editorial review date:** 6 December 2026. This is a role and employer directory, not a vacancy feed. Job titles and eligibility vary by institution and jurisdiction. Verify every opening, programme, credential prerequisite, location restriction and work-authorisation condition on the responsible employer or awarding body's official website.
 
-Banking careers are not a single ladder. They are a network of specialist tracks with different entry requirements, working rhythms, technical depth and routes into leadership. A useful career plan starts with the work a role actually performs, not with a job title or a list of certificates.
+A global career directory covering banking, capital markets, financial services, fintech, financial infrastructure, regulation, consulting and financial technology. Role titles differ by institution and jurisdiction. Employer listings do not imply an active vacancy.
 
-## 1. Understand the main career tracks
+## 1. Banking Career Paths
 
-### 1.1 Retail and personal banking
-**Typical work:** customer onboarding, deposits, lending, cards, branch and contact-centre operations, customer retention and financial education.
+### Retail, Consumer and Branch Banking
+- **Personal Banker / Relationship Banker** — customer onboarding, deposits, lending referrals, financial needs analysis and service controls.
+- **Branch Manager / Branch Operations Manager** — branch performance, staff leadership, cash controls, service quality and operational risk.
+- **Premier / Affluent Relationship Manager** — high-value customer relationships, deposits, investments, lending coordination and suitability.
+- **Mortgage Advisor / Mortgage Underwriter** — affordability, collateral, income verification, loan structuring and mortgage risk.
+- **Consumer Lending Analyst** — personal loans, auto finance, cards, affordability, credit policy and portfolio performance.
+- **SME Banker / Small Business Relationship Manager** — working capital, business accounts, credit needs and cash management.
+- **Customer Experience Specialist** — complaints, service recovery, customer journeys, contact-centre operations and quality assurance.
 
-**Common roles:** personal banker, relationship officer, branch operations specialist, consumer-lending analyst, cards specialist and retail product manager.
+### Corporate, Commercial and Institutional Banking
+- **Corporate Banking Analyst / Associate** — financial spreading, credit proposals, client research and transaction execution.
+- **Corporate Relationship Manager** — corporate coverage, client strategy, wallet share, cross-selling and credit coordination.
+- **Credit Analyst / Corporate Credit Officer** — borrower assessment, financial statements, ratings, covenants and credit memoranda.
+- **Credit Portfolio Manager** — portfolio monitoring, concentration analysis, watchlists, limits and early-warning indicators.
+- **Structured Finance Analyst** — bespoke financing, cash-flow waterfalls, collateral packages and transaction structuring.
+- **Syndicated / Leveraged Finance Analyst** — debt sizing, underwriting, lender coordination, documentation and distribution.
+- **Project Finance Analyst** — infrastructure cash flows, debt sizing, sensitivity analysis, risk allocation and financial close.
+- **Trade Finance Specialist** — letters of credit, guarantees, documentary collections, supply-chain finance and trade risk.
+- **Transaction Banking Specialist** — payments, collections, liquidity, virtual accounts, receivables and corporate APIs.
+- **Correspondent Banking Officer** — nostro/vostro relationships, payment corridors, due diligence, sanctions and counterparty limits.
+- **Financial Institutions Group (FIG) Analyst** — bank and non-bank financial institution coverage, peer analysis and interbank products.
 
-**Core capabilities:** customer needs analysis, product suitability, credit basics, service operations, conduct requirements, complaint handling and sales-quality controls.
+### Investment Banking and Capital Markets
+- **Investment Banking Analyst / Associate** — valuation, financial modelling, pitchbooks, due diligence and transaction execution.
+- **M&A Analyst** — target screening, comparable companies, precedent transactions, DCF and deal process.
+- **Equity Capital Markets Analyst** — IPOs, follow-on offerings, equity issuance and investor materials.
+- **Debt Capital Markets Analyst** — bond issuance, yield analysis, debt capacity, ratings and capital structure.
+- **Sales & Trading Analyst** — market execution, pricing, client coverage and risk monitoring.
+- **Fixed Income / Rates / FX / Credit Trader** — market making, hedging, execution, liquidity and position risk.
+- **Equity Research Analyst** — company research, earnings forecasts, valuation and investment recommendations.
+- **Credit Research Analyst** — issuer creditworthiness, debt structure, default risk and recovery analysis.
+- **Quantitative Analyst / Quant Researcher** — statistical modelling, pricing, portfolio construction and backtesting.
+- **Structurer / Derivatives Specialist** — product design, payoff modelling, hedging, documentation and suitability.
+- **Portfolio Manager / Investment Analyst** — asset allocation, security selection, risk budgeting and performance attribution.
+- **Private Equity / Venture Capital Analyst** — deal sourcing, due diligence, valuation and portfolio monitoring.
+- **Hedge Fund / Alternatives Analyst** — strategy research, portfolio analytics and manager due diligence.
+- **Custody / Securities Services Specialist** — safekeeping, corporate actions, fund administration and settlement.
 
-### 1.2 Corporate and commercial banking
-**Typical work:** financing companies, managing business relationships, assessing borrowers, structuring facilities and monitoring credit exposure.
+### Treasury, ALM and Balance-Sheet Management
+- **Treasury Analyst / Dealer** — funding, liquidity, money markets, FX, securities and daily treasury operations.
+- **ALM Analyst** — repricing gaps, behavioural assumptions, liquidity gaps, EVE, NII and balance-sheet scenarios.
+- **Liquidity Risk Analyst** — LCR, NSFR, cash-flow projections, survival horizon and stress testing.
+- **Market Risk Analyst** — VaR, expected shortfall, sensitivities, limits and trading-book controls.
+- **IRRBB Specialist** — NII sensitivity, EVE, deposit behaviour, basis risk and hedging.
+- **Funds Transfer Pricing Analyst** — funding curves, liquidity premiums, product profitability and balance-sheet incentives.
+- **Collateral / Repo Specialist** — secured funding, margining, collateral eligibility, haircuts and optimisation.
 
-**Common roles:** corporate banking analyst, relationship manager, credit analyst, portfolio manager, trade finance specialist and structured-finance analyst.
+### Risk, Compliance and Financial Crime
+- **Enterprise Risk Analyst** — risk taxonomy, appetite, aggregation, reporting and governance.
+- **Credit Risk Modeler / Validator** — PD, LGD, EAD, scorecards, IFRS 9 ECL, backtesting and validation.
+- **Operational Risk Analyst** — RCSA, loss events, key risk indicators, control testing and scenario analysis.
+- **Model Risk Specialist** — model inventory, conceptual soundness, outcomes analysis and governance.
+- **Operational Resilience Manager** — critical operations, impact tolerances, third-party dependencies and recovery testing.
+- **Cyber / Technology Risk Analyst** — security controls, access, vulnerability management and incident risk.
+- **Compliance Officer** — regulatory obligations, monitoring, policy implementation and remediation.
+- **AML / Financial Crime Investigator** — transaction monitoring, alert investigation, escalation and case documentation.
+- **KYC / CDD / EDD Analyst** — customer due diligence, beneficial ownership, source of funds and risk classification.
+- **Sanctions Screening Specialist** — screening, alert disposition, sanctions controls and audit trail.
+- **Fraud Analyst / Fraud Strategy Manager** — fraud typologies, detection rules, false positives and prevention.
+- **Regulatory Reporting Analyst** — prudential returns, data reconciliation and regulatory submissions.
+- **Conduct Risk Specialist** — product governance, suitability, complaints and fair customer outcomes.
 
-**Core capabilities:** financial statement analysis, cash-flow assessment, working-capital analysis, industry research, credit memoranda, covenant analysis, collateral assessment and relationship management.
+### Finance, Accounting, Audit and Control
+- **Financial Controller** — financial close, accounting policy, reconciliations, reporting and controls.
+- **FP&A Analyst** — budgets, forecasts, variance analysis and management reporting.
+- **Product Control Analyst** — P&L attribution, valuation controls and independent price verification.
+- **Management Accountant** — cost allocation, profitability, planning and cost control.
+- **Internal Auditor** — risk-based audit planning, walkthroughs, control testing and remediation validation.
+- **External Auditor** — audit evidence, financial instruments, ECL, controls and assurance.
+- **Forensic Accountant** — financial investigations, fraud indicators and transaction tracing.
+- **Tax Specialist** — corporate tax, withholding, transfer pricing and financial-services tax.
 
-### 1.3 Investment banking and capital markets
-**Typical work:** mergers and acquisitions, debt and equity issuance, capital raising, valuation and transaction execution.
+### Digital Banking, FinTech and Product
+- **Digital Banking Product Manager** — product strategy, discovery, roadmap, adoption, conversion and unit economics.
+- **Payments Product Manager** — cards, transfers, acquiring, issuing, wallets, payment APIs and scheme integrations.
+- **Open Banking / API Product Manager** — consent, API products, developer experience and partner integrations.
+- **Lending Product Manager** — loan journeys, underwriting policy, pricing and credit decisioning.
+- **Product Owner / Business Analyst** — requirements, process maps, user stories and acceptance criteria.
+- **FinTech Business Development Manager** — partnerships, bank integrations, distribution and commercial negotiations.
+- **Innovation / Transformation Manager** — operating-model change, process redesign and technology adoption.
+- **Digital Transformation Consultant** — target operating models, platform modernisation and delivery governance.
+- **UX Researcher / Service Designer** — user research, journey mapping, accessibility and usability testing.
 
-**Common roles:** investment banking analyst, M&A analyst, equity research associate, debt-capital-markets analyst, syndicate analyst and corporate-finance adviser.
+### Banking Technology, Data and Cybersecurity
+- **Core Banking Analyst** — deposits, lending, general ledger, product configuration, integration and migration.
+- **Banking Software Engineer** — secure financial applications, APIs, distributed systems and reliability.
+- **Backend / API Engineer** — payment services, account services, identity and ledger integrations.
+- **Solution / Enterprise Architect** — target architecture, integration, cloud, data platforms and technology standards.
+- **Data / BI Analyst** — SQL, data modelling, dashboards, KPI definitions and reconciliation.
+- **Banking Data Engineer** — ingestion, ETL/ELT, data quality, lineage, warehouses and streaming.
+- **Data Scientist / ML Engineer** — credit scoring, fraud detection, forecasting, NLP and model monitoring.
+- **AI Governance Specialist** — AI inventories, risk classification, explainability, bias testing and human oversight.
+- **Information Security Analyst** — IAM, SIEM, incident response, vulnerability management and security architecture.
+- **SRE / DevOps Engineer** — deployment automation, observability, availability and disaster recovery.
+- **Blockchain / Digital Asset Engineer** — smart contracts, custody integration, token standards and security audits.
+- **RWA / Tokenisation Specialist** — asset eligibility, legal-right mapping, issuance, custody, settlement and servicing.
 
-**Core capabilities:** accounting, valuation, financial modelling, transaction analysis, presentation development, due diligence and capital-markets knowledge.
+### Regulation, Policy, Research and Development Finance
+- **Banking Supervision Analyst** — prudential reviews, supervisory data and monitoring.
+- **Financial Regulation Specialist** — regulatory analysis, consultation responses and implementation.
+- **Central Banking Economist** — monetary policy, inflation, financial stability and macroeconomic research.
+- **Financial Stability Analyst** — systemic risk, stress testing and macroprudential policy.
+- **Development Finance Analyst** — project appraisal, additionality, impact measurement and blended finance.
+- **Sustainable Finance / Climate Risk Analyst** — climate scenarios, transition risk and sustainable products.
+- **Islamic Finance Specialist / Shariah Reviewer** — product structures, governance and contract review.
+- **Financial Inclusion Specialist** — access, affordability, digital inclusion and SME finance.
+- **Banking Strategy Consultant** — market analysis, growth strategy, profitability and transformation.
+- **Financial Services Consultant** — strategy, risk, technology, operations and regulatory remediation.
 
-### 1.4 Risk management
-**Typical work:** identifying, measuring, monitoring and controlling financial and non-financial risks.
+## 2. Career Levels and Job Title Taxonomy
+- **Student / Trainee:** Intern, Working Student, Summer Analyst, Off-cycle Intern, Apprentice, Graduate Trainee.
+- **Entry level:** Junior Analyst, Analyst I, Associate Analyst, Operations Specialist, Assistant Relationship Manager.
+- **Early career:** Analyst, Associate, Business Analyst, Junior Risk Officer, Product Analyst, Research Associate.
+- **Experienced:** Senior Analyst, Associate, Manager, Vice President, Lead Specialist.
+- **Leadership:** Director, Executive Director, Managing Director, Head of Function, CRO, CFO, COO, CTO, CCO.
+- **Expert track:** Principal, Staff Engineer, Quant Researcher, Subject Matter Expert, Independent Consultant.
 
-**Specialisms and roles:** credit risk analyst, market risk analyst, liquidity risk analyst, operational risk specialist, model-risk analyst, enterprise-risk manager and stress-testing analyst.
+Titles are not standardised. Investment banks often use Associate and Vice President as formal grades, while technology companies use them differently. Compare scope, decision rights and experience, not titles alone.
 
-**Core capabilities:** risk concepts, data analysis, scenario design, model limitations, control testing, regulatory interpretation and clear risk reporting.
+## 3. Global Job Search Platforms
 
-### 1.5 Treasury, asset-liability management and liquidity
-**Typical work:** managing funding, liquidity, interest-rate exposure, balance-sheet structure and financial-market transactions.
+### Finance and Banking Specialist Boards
+- [eFinancialCareers](https://www.efinancialcareers.com/) — banking, markets, asset management, compliance and fintech.
+- [FinancialCareers](https://www.financialcareers.com/) — financial-services roles and career information.
+- [Selby Jennings](https://www.selbyjennings.com/) — quantitative finance, investment banking, risk and compliance recruitment.
+- [Robert Walters](https://www.robertwalters.com/) — banking, finance, risk, compliance and technology.
+- [Michael Page](https://www.michaelpage.com/) — finance, accounting, banking and financial-services roles.
+- [Hays](https://www.hays.com/) — banking, financial markets, accounting and technology.
+- [Wall Street Oasis](https://www.wallstreetoasis.com/) — recruiting guides, interviews and finance community.
+- [Mergers & Inquisitions](https://mergersandinquisitions.com/) — investment banking and private equity recruiting.
+- [Breaking Into Wall Street](https://breakingintowallstreet.com/) — modelling and investment banking training.
+- [Financial Edge](https://www.fe.training/) — financial modelling and banking training.
 
-**Common roles:** treasury analyst, ALM analyst, liquidity-risk specialist, funding manager, money-market dealer and balance-sheet management specialist.
+### General and Startup Job Platforms
+- [LinkedIn Jobs](https://www.linkedin.com/jobs/) · [Indeed](https://www.indeed.com/) · [Glassdoor](https://www.glassdoor.com/Job/index.htm)
+- [Google Jobs](https://www.google.com/search?q=banking+jobs) · [Jooble](https://jooble.org/) · [Adzuna](https://www.adzuna.com/)
+- [Monster](https://www.monster.com/) · [CareerBuilder](https://www.careerbuilder.com/) · [Talent.com](https://www.talent.com/)
+- [Wellfound](https://wellfound.com/jobs) — startup and fintech roles.
+- [Welcome to the Jungle](https://www.welcometothejungle.com/) — technology and startup hiring.
+- [Remote OK](https://remoteok.com/) · [We Work Remotely](https://weworkremotely.com/) · [Himalayas](https://himalayas.app/jobs)
+- [Working Nomads](https://www.workingnomads.com/jobs) · [Remotive](https://remotive.com/remote-jobs) · [FlexJobs](https://www.flexjobs.com/)
 
-**Core capabilities:** cash-flow projections, maturity and repricing gaps, interest-rate risk, liquidity metrics, funding plans, market instruments and scenario analysis.
+### Regional Job Platforms
+- **US / Canada:** [USAJOBS](https://www.usajobs.gov/), [Dice](https://www.dice.com/), [Built In](https://builtin.com/jobs), [Job Bank Canada](https://www.jobbank.gc.ca/).
+- **UK / Ireland:** [Find a Job](https://www.gov.uk/find-a-job), [Reed](https://www.reed.co.uk/), [Totaljobs](https://www.totaljobs.com/), [IrishJobs](https://www.irishjobs.ie/).
+- **EU:** [EURES](https://eures.europa.eu/), [EuroBrussels](https://www.eurobrussels.com/), [StepStone](https://www.stepstone.com/), [XING Jobs](https://www.xing.com/jobs).
+- **Germany:** [Bundesagentur für Arbeit](https://www.arbeitsagentur.de/), [StepStone Germany](https://www.stepstone.de/).
+- **France:** [France Travail](https://www.francetravail.fr/), [APEC](https://www.apec.fr/).
+- **Netherlands:** [Nationale Vacaturebank](https://www.nationalevacaturebank.nl/), [IamExpat](https://www.iamexpat.nl/career/jobs-netherlands).
+- **Switzerland:** [jobs.ch](https://www.jobs.ch/), [JobScout24](https://www.jobscout24.ch/).
+- **Italy:** [Cliclavoro](https://www.cliclavoro.gov.it/), [InfoJobs Italy](https://www.infojobs.it/), [Indeed Italy](https://it.indeed.com/).
+- **Nordics:** [Jobindex](https://www.jobindex.dk/), [Arbetsförmedlingen](https://arbetsformedlingen.se/), [NAV](https://www.nav.no/).
+- **Middle East:** [GulfTalent](https://www.gulftalent.com/), [Bayt](https://www.bayt.com/), [Naukrigulf](https://www.naukrigulf.com/), [Dubai Careers](https://www.dubaicareers.ae/).
+- **India:** [Naukri](https://www.naukri.com/), [Foundit](https://www.foundit.in/), [ iimjobs](https://www.iimjobs.com/), [Instahyre](https://www.instahyre.com/).
+- **Singapore / Hong Kong:** [MyCareersFuture](https://www.mycareersfuture.gov.sg/), [JobsDB](https://hk.jobsdb.com/), [JobStreet](https://www.jobstreet.com/).
+- **Australia / New Zealand:** [SEEK Australia](https://www.seek.com.au/), [SEEK New Zealand](https://www.seek.co.nz/), [Jora](https://au.jora.com/).
 
-### 1.6 Compliance, AML and financial crime
-**Typical work:** preventing financial crime, implementing regulatory obligations, monitoring transactions and managing customer and counterparty risk.
+### Public Institutions and Development Finance Careers
+- [IMF Careers](https://www.imf.org/en/About/Recruitment) · [World Bank Group Careers](https://www.worldbank.org/en/about/careers)
+- [BIS Careers](https://www.bis.org/careers.htm) · [ECB Careers](https://www.ecb.europa.eu/careers/html/index.en.html)
+- [EIB Careers](https://www.eib.org/en/about/careers) · [EBRD Careers](https://www.ebrd.com/careers.html)
+- [Asian Development Bank Careers](https://www.adb.org/work-with-us/careers) · [African Development Bank Careers](https://www.afdb.org/en/about-us/careers)
+- [IDB Careers](https://www.iadb.org/en/who-we-are/how-we-work/careers) · [IsDB Careers](https://www.isdb.org/careers)
+- [Federal Reserve Careers](https://www.federalreserve.gov/careers.htm) · [Bank of England Careers](https://www.bankofengland.co.uk/careers)
+- [Bank of Canada Careers](https://www.bankofcanada.ca/careers/) · [MAS Careers](https://www.mas.gov.sg/careers)
+- [FCA Careers](https://www.fca.org.uk/careers) · [ESMA Careers](https://www.esma.europa.eu/about-esma/careers)
+- [OECD Careers](https://www.oecd.org/careers/) · [United Nations Careers](https://careers.un.org/)
 
-**Common roles:** KYC analyst, AML analyst, sanctions-screening analyst, transaction-monitoring investigator, compliance officer, financial-crime data analyst and compliance advisory specialist.
+## 4. Internships, Graduate Schemes and Early Careers
 
-**Core capabilities:** risk-based customer due diligence, beneficial-ownership analysis, sanctions concepts, alert investigation, case documentation, escalation and regulatory reporting.
+### Internship and Student Platforms
+- [Forage](https://www.theforage.com/) — employer-designed virtual job simulations; not equivalent to employment.
+- [Parker Dewey](https://www.parkerdewey.com/) — micro-internships and project-based experience.
+- [Riipen](https://www.riipen.com/) — employer-linked experiential projects.
+- [Handshake](https://joinhandshake.com/) — university career services and internships.
+- [Bright Network](https://www.brightnetwork.co.uk/) — UK graduate jobs, internships and employer events.
+- [RateMyPlacement](https://www.ratemyplacement.co.uk/) — UK placements and internships.
+- [Student Circus](https://studentcircus.com/) — international-student job discovery in selected markets.
+- [Prosple](https://au.prosple.com/) · [GradConnection](https://au.gradconnection.com/) — graduate jobs and internships.
+- [WayUp](https://www.wayup.com/) · [RippleMatch](https://ripplematch.com/) — early-career recruitment.
 
-### 1.7 Audit, controls and governance
-**Typical work:** independently assessing controls, governance, risk management, financial reporting and operational processes.
+### Official Bank Student and Graduate Portals
+- [JPMorganChase Students](https://careers.jpmorgan.com/us/en/students)
+- [Goldman Sachs Students](https://www.goldmansachs.com/careers/students)
+- [Morgan Stanley Students](https://www.morganstanley.com/people-opportunities/students-graduates)
+- [Bank of America Students](https://careers.bankofamerica.com/en-us/students)
+- [Citi Early Careers](https://jobs.citi.com/early-career-programs)
+- [HSBC Students and Graduates](https://www.hsbc.com/careers/students-and-graduates)
+- [Barclays Careers](https://search.jobs.barclays/)
+- [Deutsche Bank Students](https://careers.db.com/students-graduates/)
+- [BNP Paribas Careers](https://group.bnpparibas/en/careers)
+- [Santander Future Talents](https://www.santander.com/en/careers/where-you-want-to-create-an-impact/students-recent-graduates)
+- [UBS Students](https://www.ubs.com/global/en/careers/student-and-graduate.html)
+- [RBC Students](https://jobs.rbc.com/ca/en/students)
+- [TD Early Talent](https://careers.td.com/student-new-grads/early-talent-programs/)
+- [Wells Fargo Early Careers](https://www.wellsfargo.com/about/careers/early-careers/)
+- [Capital One Students](https://www.capitalonecareers.com/students)
+- [BlackRock Students](https://careers.blackrock.com/students-and-graduates)
+- [Fidelity Careers](https://jobs.fidelity.com/) · [Vanguard Jobs](https://www.vanguardjobs.com/)
+- [State Street Careers](https://careers.statestreet.com/) · [Nomura Careers](https://www.nomura.com/careers/)
+- [ING Careers](https://www.ing.jobs/) · [Rabobank Careers](https://rabobank.jobs/)
+- [Lloyds Early Careers](https://www.lloydsbankinggroup.com/careers/early-careers.html)
+- [NatWest Early Careers](https://jobs.natwestgroup.com/pages/early-careers)
+- [Standard Chartered Early Careers](https://www.sc.com/en/global-careers/early-careers/)
+- [Macquarie Students](https://www.macquarie.com/careers/students-and-graduates)
+- [BNY Careers](https://www.bny.com/corporate/global/en/careers.html)
 
-**Common roles:** internal auditor, IT auditor, control tester, SOX specialist, governance analyst and audit manager.
+### Consulting and Professional Services
+- [Deloitte Students](https://www.deloitte.com/global/en/careers/students.html) · [PwC Students](https://www.pwc.com/gx/en/careers/students.html)
+- [EY Students](https://www.ey.com/en_gl/careers/students) · [KPMG Students](https://kpmg.com/xx/en/careers/students.html)
+- [Accenture Students](https://www.accenture.com/us-en/careers/local/students)
+- [McKinsey Careers](https://www.mckinsey.com/careers) · [BCG Careers](https://careers.bcg.com/)
+- [Bain Careers](https://www.bain.com/careers/) · [Oliver Wyman Careers](https://www.oliverwyman.com/careers.html)
+- [Kearney Careers](https://www.kearney.com/careers)
 
-**Core capabilities:** process mapping, audit evidence, control design, sampling, issue validation, root-cause analysis and professional scepticism.
+Common programme labels include Summer Analyst, Summer Associate, Off-cycle Internship, Spring Week, Insight Programme, Graduate Analyst, Management Trainee, Apprenticeship, Co-op and Industrial Placement. Eligibility, graduation year, work authorisation and application windows vary by country. Verify all dates on the employer's official vacancy page.
 
-### 1.8 Banking operations and payments
-**Typical work:** processing and controlling payments, settlements, reconciliations, account servicing, lending operations and back-office activities.
+## 5. Global Employer Directory
 
-**Common roles:** payment operations analyst, reconciliation specialist, settlement analyst, loan operations officer, securities operations analyst and operations-control manager.
+### Universal and Commercial Banks
+- [JPMorgan Chase](https://www.jpmorganchase.com/) · [Careers](https://careers.jpmorgan.com/)
+- [Bank of America](https://www.bankofamerica.com/) · [Careers](https://careers.bankofamerica.com/)
+- [Citi](https://www.citigroup.com/) · [Careers](https://jobs.citi.com/)
+- [Wells Fargo](https://www.wellsfargo.com/) · [Careers](https://www.wellsfargo.com/about/careers/)
+- [Goldman Sachs](https://www.goldmansachs.com/) · [Careers](https://www.goldmansachs.com/careers/)
+- [Morgan Stanley](https://www.morganstanley.com/) · [Careers](https://www.morganstanley.com/people-opportunities)
+- [Barclays](https://home.barclays/) · [Careers](https://search.jobs.barclays/)
+- [HSBC](https://www.hsbc.com/) · [Careers](https://www.hsbc.com/careers)
+- [Standard Chartered](https://www.sc.com/) · [Careers](https://www.sc.com/en/global-careers/)
+- [Deutsche Bank](https://www.db.com/) · [Careers](https://careers.db.com/)
+- [BNP Paribas](https://group.bnpparibas/) · [Careers](https://group.bnpparibas/en/careers)
+- [Société Générale](https://www.societegenerale.com/) · [Careers](https://careers.societegenerale.com/)
+- [Crédit Agricole](https://www.credit-agricole.com/) · [Careers](https://groupecreditagricole.jobs/)
+- [ING](https://www.ing.com/) · [Careers](https://www.ing.jobs/)
+- [Santander](https://www.santander.com/) · [Careers](https://www.santander.com/en/careers)
+- [BBVA](https://www.bbva.com/) · [Careers](https://www.bbva.com/en/careers/)
+- [UniCredit](https://www.unicreditgroup.eu/) · [Careers](https://www.unicreditgroup.eu/en/careers.html)
+- [Intesa Sanpaolo](https://group.intesasanpaolo.com/) · [Careers](https://group.intesasanpaolo.com/en/careers)
+- [UBS](https://www.ubs.com/) · [Careers](https://www.ubs.com/global/en/careers.html)
+- [RBC](https://www.rbc.com/) · [Careers](https://jobs.rbc.com/)
+- [TD](https://www.td.com/) · [Careers](https://careers.td.com/)
+- [Scotiabank](https://www.scotiabank.com/) · [Careers](https://jobs.scotiabank.com/)
+- [BMO](https://www.bmo.com/) · [Careers](https://jobs.bmo.com/)
+- [CIBC](https://www.cibc.com/) · [Careers](https://cibc.wd3.myworkdayjobs.com/)
+- [Capital One](https://www.capitalone.com/) · [Careers](https://www.capitalonecareers.com/)
+- [U.S. Bank](https://www.usbank.com/) · [Careers](https://careers.usbank.com/)
+- [Mizuho](https://www.mizuhogroup.com/) · [Careers](https://www.mizuhogroup.com/careers)
+- [MUFG](https://www.mufg.jp/english/) · [Careers](https://www.mufg.jp/english/career/)
+- [SMBC Group](https://www.smbcgroup.com/) · [Careers](https://www.smbcgroup.com/careers)
+- [DBS](https://www.dbs.com/) · [Careers](https://www.dbs.com/careers)
+- [OCBC](https://www.ocbc.com/) · [Careers](https://www.ocbc.com/group/careers)
+- [UOB](https://www.uobgroup.com/) · [Careers](https://www.uobgroup.com/careers)
+- [Emirates NBD](https://www.emiratesnbd.com/) · [Careers](https://www.emiratesnbd.com/en/careers)
+- [First Abu Dhabi Bank](https://www.bankfab.com/) · [Careers](https://www.bankfab.com/en-ae/about-fab/careers)
+- [Qatar National Bank](https://www.qnb.com/) · [Careers](https://www.qnb.com/sites/qnb/qnbglobal/page/en/en-careers.html)
+- [Saudi National Bank](https://www.alahli.com/) · [Careers](https://www.alahli.com/en/pages/careers)
 
-**Core capabilities:** process discipline, exception handling, operational controls, reconciliations, payment messages, cut-off management, incident escalation and service-level monitoring.
+### Investment Banks, Brokers and Market Infrastructure
+- [Jefferies](https://www.jefferies.com/) · [Careers](https://www.jefferies.com/careers/)
+- [Lazard](https://www.lazard.com/) · [Careers](https://www.lazard.com/careers/)
+- [Evercore](https://www.evercore.com/) · [Careers](https://www.evercore.com/careers/)
+- [Moelis & Company](https://www.moelis.com/) · [Careers](https://www.moelis.com/careers/)
+- [Rothschild & Co](https://www.rothschildandco.com/) · [Careers](https://www.rothschildandco.com/en/careers/)
+- [Houlihan Lokey](https://hl.com/) · [Careers](https://hl.com/careers/)
+- [PJT Partners](https://www.pjtpartners.com/) · [Careers](https://www.pjtpartners.com/careers)
+- [Nomura](https://www.nomura.com/) · [Careers](https://www.nomura.com/careers/)
+- [Baird](https://www.rwbaird.com/) · [Careers](https://www.rwbaird.com/careers/)
+- [Nasdaq](https://www.nasdaq.com/) · [Careers](https://www.nasdaq.com/about/careers)
+- [CME Group](https://www.cmegroup.com/) · [Careers](https://www.cmegroup.com/careers.html)
+- [Intercontinental Exchange](https://www.ice.com/) · [Careers](https://www.ice.com/careers)
+- [LSEG](https://www.lseg.com/) · [Careers](https://www.lseg.com/en/careers)
+- [Euronext](https://www.euronext.com/) · [Careers](https://www.euronext.com/en/about/careers)
+- [Deutsche Börse](https://www.deutsche-boerse.com/) · [Careers](https://careers.deutsche-boerse.com/)
 
-### 1.9 Digital banking, product and customer experience
-**Typical work:** designing and improving digital products, customer journeys, onboarding, mobile and internet banking and financial-service platforms.
+### Asset Managers, Wealth and Private Banking
+- [BlackRock](https://www.blackrock.com/) · [Careers](https://careers.blackrock.com/)
+- [Vanguard](https://www.vanguard.com/) · [Careers](https://www.vanguardjobs.com/)
+- [State Street](https://www.ssga.com/) · [Careers](https://careers.statestreet.com/)
+- [Fidelity](https://www.fidelity.com/) · [Careers](https://jobs.fidelity.com/)
+- [J.P. Morgan Asset Management](https://am.jpmorgan.com/) · [Careers](https://careers.jpmorgan.com/)
+- [PIMCO](https://www.pimco.com/) · [Careers](https://www.pimco.com/en-us/careers)
+- [Amundi](https://www.amundi.com/) · [Careers](https://www.amundi.com/)
+- [Invesco](https://www.invesco.com/) · [Careers](https://careers.invesco.com/)
+- [Franklin Templeton](https://www.franklintempleton.com/) · [Careers](https://www.franklintempleton.com/careers)
+- [Schroders](https://www.schroders.com/) · [Careers](https://www.schroders.com/en/global/individual/careers/)
+- [Northern Trust](https://www.northerntrust.com/) · [Careers](https://www.northerntrust.com/united-states/about-us/careers)
+- [BNY](https://www.bny.com/) · [Careers](https://www.bny.com/corporate/global/en/careers.html)
 
-**Common roles:** digital banking analyst, product analyst, product manager, UX researcher, business analyst, customer-journey specialist and growth analyst.
+### Payments, FinTech and Digital Finance
+- [Stripe](https://stripe.com/) · [Careers](https://stripe.com/jobs)
+- [PayPal](https://www.paypal.com/) · [Careers](https://careers.pypl.com/)
+- [Block](https://block.xyz/) · [Careers](https://block.xyz/careers)
+- [Adyen](https://www.adyen.com/) · [Careers](https://careers.adyen.com/)
+- [Wise](https://wise.com/) · [Careers](https://wise.jobs/)
+- [Revolut](https://www.revolut.com/) · [Careers](https://www.revolut.com/careers/)
+- [Klarna](https://www.klarna.com/) · [Careers](https://www.klarna.com/careers/)
+- [Checkout.com](https://www.checkout.com/) · [Careers](https://www.checkout.com/careers)
+- [Worldpay](https://www.worldpay.com/) · [Careers](https://www.worldpay.com/us/careers)
+- [Fiserv](https://www.fiserv.com/) · [Careers](https://www.fiserv.com/en/careers.html)
+- [FIS](https://www.fisglobal.com/) · [Careers](https://www.fisglobal.com/en/careers)
+- [Global Payments](https://www.globalpayments.com/) · [Careers](https://www.globalpayments.com/careers)
+- [Nexi](https://www.nexigroup.com/) · [Careers](https://www.nexigroup.com/en/careers/)
+- [Mollie](https://www.mollie.com/) · [Careers](https://www.mollie.com/careers)
+- [Plaid](https://plaid.com/) · [Careers](https://plaid.com/careers/)
+- [Marqeta](https://www.marqeta.com/) · [Careers](https://www.marqeta.com/company/careers)
+- [Nium](https://www.nium.com/) · [Careers](https://www.nium.com/careers)
+- [Airwallex](https://www.airwallex.com/) · [Careers](https://www.airwallex.com/careers)
+- [Solaris](https://www.solarisgroup.com/) · [Careers](https://www.solarisgroup.com/en/careers/)
+- [Tink](https://tink.com/) · [Careers](https://tink.com/careers/)
+- [Temenos](https://www.temenos.com/) · [Careers](https://www.temenos.com/careers/)
+- [Mambu](https://mambu.com/) · [Careers](https://mambu.com/careers)
+- [Thought Machine](https://www.thoughtmachine.net/) · [Careers](https://www.thoughtmachine.net/careers)
+- [Backbase](https://www.backbase.com/) · [Careers](https://www.backbase.com/careers)
+- [nCino](https://www.ncino.com/) · [Careers](https://www.ncino.com/careers)
+- [Nubank](https://international.nubank.com.br/) · [Careers](https://international.nubank.com.br/careers/)
+- [Monzo](https://monzo.com/) · [Careers](https://monzo.com/careers/)
+- [Starling Bank](https://www.starlingbank.com/) · [Careers](https://www.starlingbank.com/careers/)
+- [Chime](https://www.chime.com/) · [Careers](https://www.chime.com/careers/)
+- [SoFi](https://www.sofi.com/) · [Careers](https://www.sofi.com/careers/)
+- [Robinhood](https://robinhood.com/) · [Careers](https://careers.robinhood.com/)
+- [Coinbase](https://www.coinbase.com/) · [Careers](https://www.coinbase.com/careers)
+- [Ripple](https://ripple.com/) · [Careers](https://ripple.com/careers/)
+- [Chainalysis](https://www.chainalysis.com/) · [Careers](https://www.chainalysis.com/careers/)
+- [Fireblocks](https://www.fireblocks.com/) · [Careers](https://www.fireblocks.com/careers/)
+- [Circle](https://www.circle.com/) · [Careers](https://www.circle.com/careers)
+- [BitGo](https://www.bitgo.com/) · [Careers](https://www.bitgo.com/careers/)
 
-**Core capabilities:** product discovery, customer research, requirements writing, prioritisation, experimentation, service design, product analytics and regulatory-aware delivery.
+### Consulting, Audit, Technology and Data Employers
+- [Deloitte](https://www.deloitte.com/) · [Careers](https://www.deloitte.com/global/en/careers.html)
+- [PwC](https://www.pwc.com/) · [Careers](https://www.pwc.com/gx/en/careers.html)
+- [EY](https://www.ey.com/) · [Careers](https://www.ey.com/en_gl/careers)
+- [KPMG](https://kpmg.com/) · [Careers](https://kpmg.com/xx/en/careers.html)
+- [Accenture](https://www.accenture.com/) · [Careers](https://www.accenture.com/us-en/careers)
+- [McKinsey](https://www.mckinsey.com/) · [Careers](https://www.mckinsey.com/careers)
+- [BCG](https://www.bcg.com/) · [Careers](https://careers.bcg.com/)
+- [Bain](https://www.bain.com/) · [Careers](https://www.bain.com/careers/)
+- [Oliver Wyman](https://www.oliverwyman.com/) · [Careers](https://www.oliverwyman.com/careers.html)
+- [Kearney](https://www.kearney.com/) · [Careers](https://www.kearney.com/careers)
+- [Capgemini](https://www.capgemini.com/) · [Careers](https://www.capgemini.com/careers/)
+- [IBM](https://www.ibm.com/) · [Careers](https://www.ibm.com/careers)
+- [Microsoft](https://www.microsoft.com/) · [Careers](https://careers.microsoft.com/)
+- [Google](https://careers.google.com/) · [Amazon](https://www.amazon.jobs/)
+- [Bloomberg](https://www.bloomberg.com/) · [Careers](https://www.bloomberg.com/company/careers/)
+- [S&P Global](https://www.spglobal.com/) · [Careers](https://careers.spglobal.com/)
+- [Moody's](https://www.moodys.com/) · [Careers](https://careers.moodys.com/)
+- [Fitch Ratings](https://www.fitchratings.com/) · [Careers](https://careers.fitch.group/)
+- [MSCI](https://www.msci.com/) · [Careers](https://www.msci.com/careers)
+- [FactSet](https://www.factset.com/) · [Careers](https://www.factset.com/careers)
+- [Morningstar](https://www.morningstar.com/) · [Careers](https://careers.morningstar.com/)
 
-### 1.10 Data, analytics and artificial intelligence
-**Typical work:** turning banking data into operational, commercial, risk and strategic decisions.
+## 6. Professional Qualifications and Certifications
 
-**Common roles:** banking data analyst, BI developer, data engineer, data scientist, machine-learning engineer, model validator and AI governance specialist.
+Credentials must be selected by target role, country, employer recognition, prerequisites, cost and continuing-education obligations. A certificate is not automatically a statutory licence.
 
-**Core capabilities:** SQL, statistics, data quality, data modelling, visualisation, Python or R where relevant, model evaluation, explainability, privacy and governance.
+### Investment, Valuation and Portfolio Management
+- [CFA Program](https://www.cfainstitute.org/programs/cfa) — investment analysis, ethics and portfolio management.
+- [CFA Investment Foundations](https://www.cfainstitute.org/programs/investment-foundations) — introductory financial-services knowledge.
+- [CAIA Charter](https://caia.org/) — alternative investments.
+- [CMT Program](https://cmtassociation.org/) — technical analysis.
+- [CISI Qualifications](https://www.cisi.org/) — capital markets, wealth management and operations.
 
-### 1.11 Technology, architecture and cybersecurity
-**Typical work:** building, integrating, securing and operating banking technology.
+### Risk, Treasury and Quantitative Finance
+- [FRM](https://www.garp.org/frm) — financial risk management.
+- [SCR](https://www.garp.org/scr) — sustainability and climate risk.
+- [PRM](https://prmia.org/) — professional risk management.
+- [ACT Qualifications](https://www.treasurers.org/) — treasury and corporate finance.
+- [CTP](https://www.financialprofessionals.org/) — treasury management.
+- [CQF](https://www.cqf.com/) — quantitative finance and computational methods.
 
-**Common roles:** software engineer, core-banking specialist, solution architect, API engineer, cloud engineer, security analyst, application-security engineer and technology-risk specialist.
+### Accounting, Audit and Finance
+- [ACCA](https://www.accaglobal.com/) — accounting, audit and financial reporting.
+- [ICAEW ACA](https://www.icaew.com/learning-and-development/aca) — accounting and assurance.
+- [CPA / AICPA](https://www.aicpa-cima.com/) — US accounting; state licensing rules apply.
+- [CIMA / CGMA](https://www.aicpa-cima.com/) — management accounting.
+- [CMA](https://www.imanet.org/cma-certification) — management accounting and FP&A.
+- [CIA](https://www.theiia.org/en/certifications/cia/) — internal audit.
+- [CISA](https://www.isaca.org/credentialing/cisa) — information systems audit.
+- [CRMA](https://www.theiia.org/en/certifications/crma/) — risk management assurance.
 
-**Core capabilities:** software engineering, systems integration, API design, identity and access management, secure development, resilience, observability and change control.
+### Compliance, AML and Financial Crime
+- [CAMS](https://www.acams.org/en/certifications/cams-certification) — anti-money laundering.
+- [ACAMS](https://www.acams.org/) — financial crime, sanctions and compliance learning.
+- [ICA Qualifications](https://www.int-comp.org/) — AML, compliance and governance.
+- [CFE](https://www.acfe.com/cfe-credential) — fraud examination.
+- [CIPP/E](https://iapp.org/certify/cippe/) — European data protection.
+- [CIPM](https://iapp.org/certify/cipm/) — privacy programme management.
 
-### 1.12 Islamic banking and finance
-**Typical work:** structuring and operating Shariah-compliant financial products, governance and investment activities.
+### Banking and Islamic Finance
+- [Chartered Banker Institute](https://www.charteredbanker.com/) — professional banking qualifications.
+- [LIBF](https://www.libf.ac.uk/) — banking, finance and mortgages.
+- [ABA Professional Certifications](https://www.aba.com/training-events/certifications) — US banking, lending and operations.
+- [CIBAFI](https://cibafi.org/) — Islamic banking professional development.
+- [AAOIFI](https://aaoifi.com/) — Islamic finance standards and qualifications.
+- [IFSB](https://www.ifsb.org/) — Islamic financial services standards and capacity building.
 
-**Common roles:** Islamic-finance analyst, product structurer, Shariah audit specialist, Shariah governance officer and Islamic treasury specialist.
+### Technology, Data, Security and Project Delivery
+- [Microsoft Credentials](https://learn.microsoft.com/credentials/) · [AWS Certifications](https://aws.amazon.com/certification/)
+- [Google Cloud Certifications](https://cloud.google.com/learn/certification) · [Databricks Certifications](https://www.databricks.com/learn/certification)
+- [Snowflake Certifications](https://www.snowflake.com/en/certifications/) · [CISSP](https://www.isc2.org/certifications/cissp)
+- [CISM](https://www.isaca.org/credentialing/cism) · [CCSP](https://www.isc2.org/certifications/ccsp)
+- [PMP](https://www.pmi.org/certifications/project-management-pmp) · [PRINCE2](https://www.peoplecert.org/)
+- [Scrum.org](https://www.scrum.org/) · [IIBA Certifications](https://www.iiba.org/business-analysis-certifications/)
+- [FINOS](https://www.finos.org/) — open-source financial technology community.
 
-**Core capabilities:** relevant contract structures, product economics, accounting treatment, Shariah governance, regulatory requirements and the practical operation of the institution's products.
+## 7. Technical and Professional Skills
 
-### 1.13 Research, economics and public policy
-**Typical work:** analysing monetary and financial systems, banking-sector performance, regulation, financial inclusion and economic policy.
+### Banking and Financial Analysis
+- Bank balance-sheet analysis, income statement and cash-flow interpretation.
+- NII, NIM, ROA, ROE, cost-to-income and cost of risk.
+- Deposit pricing, loan pricing, funds transfer pricing and product profitability.
+- Financial statement analysis, accounting and IFRS 9.
+- Credit analysis, cash-flow lending, collateral and covenant analysis.
+- Corporate finance, capital structure, working capital and valuation.
+- Banking products, payments, settlement, clearing and correspondent banking.
+- Financial markets, fixed income, FX, derivatives and investment products.
 
-**Common roles:** banking research analyst, economist, financial-stability analyst, policy researcher, supervisory analyst and development-finance specialist.
+### Quantitative Skills
+- Algebra, percentages, ratios, logarithms and time value of money.
+- Probability, distributions, sampling, confidence intervals and hypothesis testing.
+- Descriptive statistics, correlation, regression and time-series analysis.
+- Forecasting, scenario analysis, sensitivity analysis and Monte Carlo simulation.
+- Optimisation, portfolio mathematics and risk-adjusted return.
+- PD, LGD, EAD, expected credit loss, VaR and expected shortfall.
+- Model validation, backtesting, stability, calibration and performance monitoring.
 
-**Core capabilities:** economic reasoning, statistical analysis, research design, source evaluation, data documentation, technical writing and policy communication.
+### Software and Data Stack
+- **Excel:** advanced formulas, PivotTables, Power Query, Power Pivot, Solver and VBA.
+- **PowerPoint:** investment committee papers, credit proposals, board reports and client presentations.
+- **Power BI:** DAX, data modelling, Power Query, dashboards and row-level security.
+- **SQL:** joins, CTEs, window functions, aggregation, query optimisation and data quality.
+- **Python:** pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib and Jupyter.
+- **R:** statistics, econometrics, time series and visualisation.
+- **Tableau:** dashboards, calculated fields and business intelligence.
+- **Git / GitHub:** version control, reproducible analysis and collaboration.
+- **VBA / Office Scripts:** spreadsheet automation and controlled reporting.
+- **Cloud / data:** AWS, Azure, GCP, Snowflake, Databricks and dbt.
+- **Financial data:** Bloomberg Terminal, LSEG Workspace, FactSet, S&P Capital IQ, Moody's, Fitch and Morningstar. Access is commonly paid or employer-provided.
 
-## 2. Compare tracks before choosing one
+### Risk, Regulation and Control
+- Risk identification, appetite, limits, aggregation and escalation.
+- Basel framework, capital adequacy, liquidity and prudential reporting.
+- AML/CFT, KYC, sanctions, fraud and suspicious activity investigation.
+- Internal controls, audit testing, issue management and remediation.
+- Regulatory interpretation, regulatory change and policy writing.
+- Model risk, data governance, privacy and AI governance.
+- Business continuity, incident management and operational resilience.
 
-| Career track | Typical analytical focus | Common working outputs |
+### Technology and Product
+- Product discovery, customer research, prioritisation and roadmapping.
+- API concepts, REST, OAuth, OpenAPI and event-driven architecture.
+- Core banking, payment rails, cards, digital identity and reconciliation.
+- Agile, Scrum, Kanban, Jira, Confluence and product analytics.
+- UX research, service design, accessibility and experimentation.
+- Cloud architecture, DevSecOps, cybersecurity and software delivery.
+- Blockchain, token standards, custody, smart contracts and RWA lifecycle design.
+
+### Communication and Leadership
+- Business writing, executive summaries and decision memos.
+- Credit memoranda, investment research, board papers and regulatory responses.
+- Data storytelling, presentation design and public speaking.
+- Stakeholder management, negotiation and client communication.
+- Critical thinking, structured problem solving and commercial judgement.
+- Team leadership, coaching, feedback and conflict resolution.
+- Project management, prioritisation, delivery governance and change management.
+- Professional ethics, confidentiality and accountability.
+
+## 8. Practical Work Samples and Portfolio Projects
+
+Build work products that resemble real analyst deliverables. Use public information, label assumptions and never present a simulated case as employment experience.
+- **Bank analysis model:** three-statement bank model, NIM bridge, loan/deposit growth, provisions, capital and liquidity ratios.
+- **Credit memorandum:** borrower overview, industry risk, historical financials, cash-flow forecast, debt capacity, collateral and covenants.
+- **DCF valuation:** revenue drivers, operating model, WACC, terminal value and sensitivity tables.
+- **Comparable-company analysis:** peer selection, EV/EBITDA, P/E, P/B, ROE and business-model adjustments.
+- **M&A model:** sources and uses, purchase price, financing, accretion/dilution and synergies.
+- **Project finance model:** construction schedule, operating cash flows, debt sculpting, DSCR and downside scenarios.
+- **ALM dashboard:** cash flows, liquidity gaps, LCR/NSFR components and stress assumptions.
+- **Credit-risk model:** vintage curves, PD estimation, loss rates, calibration and validation.
+- **AML case study:** synthetic transaction patterns, alert rationale, investigation narrative and escalation decision.
+- **Payments economics model:** volume, take rate, scheme fees, processing cost, fraud and contribution margin.
+- **Digital banking product case:** customer problem, market, user journey, business model, roadmap, KPIs and risk controls.
+- **Power BI portfolio:** bank peer dashboard, credit portfolio dashboard or payments performance dashboard.
+- **Python portfolio:** financial data analysis, credit-risk notebook, time-series forecast or reconciliation automation.
+- **Research note:** documented thesis, primary sources, data, methodology, limitations and reproducible calculations.
+
+## 9. Interview Preparation and Recruiting Resources
+
+- [Wall Street Oasis](https://www.wallstreetoasis.com/) — investment banking, private equity and markets interview discussions.
+- [Mergers & Inquisitions](https://mergersandinquisitions.com/) — technical and behavioural preparation.
+- [Corporate Finance Institute](https://corporatefinanceinstitute.com/) — accounting, modelling, valuation and finance refreshers.
+- [Breaking Into Wall Street](https://breakingintowallstreet.com/) — modelling and investment banking training.
+- [Macabacus](https://macabacus.com/) — Excel, PowerPoint and financial modelling references.
+- [Street of Walls](https://www.streetofwalls.com/) — finance interview and technical guides.
+- [AnalystPrep](https://analystprep.com/) — finance, risk and exam preparation.
+- [QuantStart](https://www.quantstart.com/) — quantitative finance and algorithmic research.
+- [Project Finance Institute](https://www.projectfinanceinstitute.com/) — project finance learning and modelling.
+- [Harvard CV and Resume Guide](https://careerservices.fas.harvard.edu/resources/create-a-resume-cv-or-cover-letter/) — CV and application guidance.
+- [Europass](https://europa.eu/europass/) — European CV and skills profile.
+- [Overleaf](https://www.overleaf.com/) — LaTeX CV templates.
+- [GitHub](https://github.com/) · [Kaggle](https://www.kaggle.com/) · [Tableau Public](https://public.tableau.com/) — portfolio hosting and project discovery.
+
+Practise behavioural interviews, accounting and valuation questions, credit case studies, market awareness, Excel modelling tests, SQL/Python assessments, product cases, risk scenarios and written presentations.
+
+## 10. Professional Networks and Mentorship
+
+- [CFA Institute Societies](https://www.cfainstitute.org/en/membership/societies) — investment and finance communities.
+- [GARP](https://www.garp.org/) · [PRMIA](https://prmia.org/) — risk-management networks.
+- [ACAMS](https://www.acams.org/) · [ICA](https://www.int-comp.org/) — AML and compliance professionals.
+- [Association for Financial Professionals](https://www.financialprofessionals.org/) — treasury and corporate finance.
+- [Chartered Banker Institute](https://www.charteredbanker.com/) · [CISI](https://www.cisi.org/) — banking and capital markets.
+- [The Institute of Internal Auditors](https://www.theiia.org/) · [ISACA](https://www.isaca.org/) — audit, assurance and technology governance.
+- [FINOS](https://www.finos.org/) — open-source financial technology.
+- [Women in Banking and Finance](https://www.wibf.org.uk/) · [100 Women in Finance](https://100women.org/) — professional networks.
+- [Association of Corporate Treasurers](https://www.treasurers.org/) — treasury community.
+- [Toastmasters International](https://www.toastmasters.org/) — communication and public speaking.
+
+## 11. Career Development Framework
+
+1. **Choose a target role family.** Select one primary track and one adjacent track instead of applying indiscriminately.
+2. **Reverse-engineer vacancies.** Collect 20–30 current job descriptions and identify repeated requirements.
+3. **Build a competency matrix.** Separate mandatory qualifications, technical skills, tools, experience, language and jurisdiction-specific eligibility.
+4. **Close high-value gaps.** Prioritise skills repeatedly requested by employers and demonstrable through work.
+5. **Create evidence.** Build two or three high-quality projects with source files, assumptions, calculations and documentation.
+6. **Translate experience into outcomes.** Quantify scale, accuracy, time saved, risk reduced or decisions improved. Never invent metrics.
+7. **Network with purpose.** Ask practitioners about workflows, entry routes, team expectations and recruiting cycles.
+8. **Prepare for assessments.** Practise technical questions, case studies, modelling tests and behavioural examples.
+9. **Track applications.** Record employer, role, location, deadline, eligibility, referral, stage and outcome.
+10. **Review and recalibrate.** Diagnose screening failures before collecting more certificates.
+
+**Competency coverage** = evidenced role requirements / total defined role requirements.
+
+Illustrative example: evidence for 8 of 12 competencies gives 66.7% coverage. This is a self-assessment tool, not a hiring probability.
+
+A course demonstrates exposure. A certificate demonstrates assessed knowledge within its syllabus. A portfolio project demonstrates applied work when assumptions and limitations are transparent. Regulated activities may require local authorisation or supervised experience.
+
+## 12. Emerging Career Specialisations
+- AI Governance and Responsible AI in Financial Services.
+- AI Model Risk, Validation and Monitoring.
+- GenAI Product Management for Banking.
+- Digital Identity, Biometrics and Fraud Prevention.
+- Open Finance and Financial Data Governance.
+- Embedded Finance and Banking-as-a-Service.
+- Payment Orchestration and Real-Time Payments.
+- Cross-Border Payments and ISO 20022 Transformation.
+- Digital Assets, Tokenised Deposits and Stablecoin Risk.
+- RWA Tokenisation and Digital Securities.
+- Digital Asset Custody and Institutional Operations.
+- CBDC Research and Payment Infrastructure.
+- Cyber Resilience and Third-Party Technology Risk.
+- Cloud Risk, FinOps and Resilient Banking Architecture.
+- Climate Risk, Transition Finance and Sustainable Banking.
+- Data Product Management and Financial Data Engineering.
+- Financial Crime Analytics and Network Intelligence.
+- Model Governance and Algorithmic Accountability.
+- Operational Resilience and Critical Third-Party Oversight.
+- RegTech, SupTech and Regulatory Data Automation.
+
+## 13. Remote and International Career Considerations
+
+- Check whether a role is genuinely remote, country-restricted or hybrid.
+- Financial institutions restrict remote work due to licensing, data residency, confidentiality, tax, employment law and resilience requirements.
+- Confirm work authorisation, sponsorship, relocation and language requirements before applying.
+- Contract, freelance and project work have different tax, legal and confidentiality obligations from employment.
+- Do not assume a vacancy is open to applicants in every country. Residence, citizenship, sanctions rules and regulatory perimeter may restrict eligibility.
+- Remote-compatible adjacent roles can include financial research, data analysis, financial modelling, software engineering, product analytics and technical writing, subject to employer policy and legal eligibility.
+
+## 14. Iran: Banking and Financial Career Resources
+
+### Domestic Job Platforms
+- [Jobinja](https://jobinja.ir/) · [JobVision](https://jobvision.ir/) · [IranTalent](https://www.irantalent.com/)
+- [Quera Jobs](https://quera.org/magnet/jobs) · [E-Estekhdam](https://www.e-estekhdam.com/) · [Divar](https://divar.ir/)
+- [LinkedIn Jobs](https://www.linkedin.com/jobs/)
+
+### Banks and Financial Institutions
+- [Bank Mellat](https://www.bankmellat.ir/) · [Bank Melli](https://www.bmi.ir/) · [Bank Tejarat](https://www.tejaratbank.ir/)
+- [Bank Saderat](https://www.bsi.ir/) · [Bank Sepah](https://www.banksepah.ir/) · [Bank Pasargad](https://www.bpi.ir/)
+- [Bank Parsian](https://www.parsian-bank.ir/) · [Eghtesad Novin](https://www.enbank.ir/) · [Bank Shahr](https://www.shahr-bank.ir/)
+- [Bank Karafarin](https://www.karafarinbank.ir/) · [Bank Saman](https://www.sb24.ir/) · [Bank Dey](https://www.day24.ir/)
+- [Bank Tourism](https://www.tourismbank.ir/) · [Bank Keshavarzi](https://www.bki.ir/) · [Bank Maskan](https://www.bank-maskan.ir/)
+- [Post Bank of Iran](https://www.postbank.ir/) · [Central Bank of Iran](https://www.cbi.ir/)
+- [Tehran Stock Exchange](https://www.tse.ir/) · [Iran Fara Bourse](https://www.ifb.ir/) · [SEO](https://www.seo.ir/)
+- [Iran Mercantile Exchange](https://www.ime.co.ir/)
+
+### FinTech and Payment Employers
+- [Tosan](https://www.tosan.com/) · [Fanap](https://www.fanap.com/) · [Sadad](https://www.sadadpsp.ir/)
+- [Behpardakht Mellat](https://www.behpardakht.com/) · [Asan Pardakht](https://www.asanpardakht.ir/) · [Saman Electronic Payment](https://www.sep.ir/)
+- [Iran Kish](https://www.irankish.com/) · [ZarinPal](https://www.zarinpal.com/) · [IDPay](https://idpay.ir/)
+
+### Professional and Regulatory Resources
+- [Central Bank of Iran](https://www.cbi.ir/) — banking regulation and payment infrastructure.
+- [Securities and Exchange Organization](https://www.seo.ir/) — capital-market regulation and licensing.
+- [Iran Chamber of Commerce](https://iccima.ir/) — business and economic networks.
+- [Iranian Association of Certified Public Accountants](https://www.iacpa.ir/) — accounting and audit profession.
+
+Recruitment, licensing and employer status in Iran can change. Verify vacancies and legal status with the employer and competent authority. For international work, assess sanctions, export-control, payment, data-access and employer compliance requirements.
+
+## 15. Labour-Market and Career Research
+- [ILO / ILOSTAT](https://ilostat.ilo.org/) — employment and labour-market statistics.
+- [OECD Employment](https://www.oecd.org/employment/) — labour-market policy and indicators.
+- [Eurostat Labour Market](https://ec.europa.eu/eurostat/web/labour-market) — European employment data.
+- [US Bureau of Labor Statistics](https://www.bls.gov/) — occupational outlook, wages and projections.
+- [O*NET Online](https://www.onetonline.org/) — occupational tasks, skills and knowledge profiles.
+- [ESCO](https://esco.ec.europa.eu/) — European skills, competences and occupations taxonomy.
+- [Cedefop](https://www.cedefop.europa.eu/) — European skills intelligence.
+- [World Economic Forum Reports](https://www.weforum.org/reports/) — employer surveys and changing skill demand.
+- [LinkedIn Economic Graph](https://economicgraph.linkedin.com/) — labour-market and skills research.
+- [BIS Working Papers](https://www.bis.org/list/research/index.htm) · [IMF Working Papers](https://www.imf.org/en/Publications/WP)
+
+## 16. Role-to-Skill Quick Reference
+
+| Target role | Priority skills | Portfolio evidence |
 |---|---|---|
-| Corporate banking | Borrower and industry creditworthiness | Credit memo, cash-flow model, covenant review |
-| Investment banking | Valuation and transaction economics | Financial model, valuation, pitchbook |
-| Risk management | Exposure, loss and control effectiveness | Risk dashboard, scenario analysis, risk report |
-| Treasury and ALM | Funding, liquidity and repricing | Liquidity forecast, gap analysis, funding plan |
-| Compliance and AML | Customer and transaction risk | KYC file, alert investigation, suspicious-activity escalation |
-| Audit and controls | Control design and operating effectiveness | Audit workpaper, control test, issue report |
-| Operations and payments | Processing accuracy and operational resilience | Reconciliation, exception report, process map |
-| Digital product | Customer outcomes and product performance | Product brief, journey map, prioritised backlog |
-| Data and AI | Data quality, prediction and decision support | Dataset, dashboard, model card, validation report |
-| Technology and security | Reliability, integration and protection | API specification, architecture diagram, security assessment |
-| Research and economics | Evidence, causal reasoning and policy implications | Research note, dataset, policy brief |
+| Credit Analyst | Accounting, cash flow, Excel, credit risk | Credit memo and borrower model |
+| Investment Banking Analyst | Accounting, valuation, Excel, PowerPoint | DCF and comps model |
+| Risk Analyst | Statistics, SQL, Excel, Basel | Risk dashboard and stress test |
+| Treasury / ALM Analyst | Excel, liquidity, rates, cash flows | ALM gap and liquidity model |
+| FP&A Analyst | Excel, accounting, Power BI | Budget and variance dashboard |
+| AML Analyst | KYC, sanctions, investigations, writing | Synthetic transaction investigation |
+| Internal Auditor | Controls, process mapping, audit evidence | Risk-control matrix and audit plan |
+| Product Analyst | SQL, analytics, experimentation | Funnel and cohort analysis |
+| Product Manager | Discovery, strategy, metrics, delivery | Product case and roadmap |
+| Data Analyst | SQL, Excel, Power BI, statistics | Reproducible banking dashboard |
+| Data Scientist | Python, statistics, ML, validation | Credit or fraud model |
+| Banking Engineer | APIs, databases, security, testing | Ledger or payment API project |
+| Sustainable Finance Analyst | Climate risk, credit, disclosure | Climate-risk sector analysis |
+| Islamic Finance Specialist | Contracts, AAOIFI/IFSB, governance | Product structure review |
 
-These are typical outputs, not universal job requirements. Responsibilities vary by institution, jurisdiction, seniority and business model.
-
-## 3. Build a role-specific competency profile
-
-Most banking roles combine five competency layers:
-
-1. **Domain knowledge:** products, customers, markets, regulation and the institution's business model.
-2. **Analytical capability:** accounting, quantitative reasoning, research, data interpretation and problem solving.
-3. **Tools:** spreadsheets, databases, reporting platforms, programming or specialist systems relevant to the role.
-4. **Execution:** documentation, controls, stakeholder coordination, prioritisation and delivery under deadlines.
-5. **Judgement and conduct:** confidentiality, integrity, customer fairness, escalation and awareness of conflicts of interest.
-
-Do not attempt to master every tool. Select tools from actual job descriptions and the work products expected in the target role.
-
-### Practical skill map
-
-| Skill | Where it is especially useful | Evidence of competence |
-|---|---|---|
-| Accounting and financial statements | Credit, corporate banking, investment banking, audit | Reconciled analysis of a bank or company |
-| Excel and financial modelling | Credit, treasury, finance, investment banking | Transparent, checked model with assumptions |
-| SQL | Risk, operations, finance, analytics | Reproducible query and documented dataset |
-| Python or R | Quantitative risk, research, data science | Reproducible analysis with validation |
-| Power BI or Tableau | Risk, finance, operations, management reporting | Dashboard with definitions and source notes |
-| Regulatory research | Compliance, policy, risk, audit | Short note citing the applicable primary source |
-| Business writing | Almost every professional track | Concise memo with evidence and recommendation |
-| Product and process analysis | Digital banking, operations, transformation | Process map, requirements or product brief |
-| Cybersecurity fundamentals | Technology, operational risk, audit | Threat model or control assessment |
-
-## 4. Entry routes and progression
-
-A common progression pattern is shown below. Actual titles and promotion criteria differ across institutions.
-
-| Stage | Typical scope | What changes at this stage |
-|---|---|---|
-| Intern or trainee | Bounded tasks with close supervision | Learn systems, controls and professional standards |
-| Junior analyst or officer | Repeatable analysis and operational work | Deliver accurate work independently |
-| Analyst or specialist | Own a defined process, portfolio or analytical area | Exercise judgement and explain findings |
-| Senior analyst or senior specialist | Handle complex cases and review others' work | Improve methods and manage exceptions |
-| Manager or team lead | People, controls, delivery and performance | Allocate work and remain accountable for outcomes |
-| Head or director | A function, portfolio or major programme | Set priorities, risk appetite and operating standards |
-| Executive leadership | Institution-wide strategy and accountability | Balance financial, regulatory, customer and stakeholder outcomes |
-
-Two progression routes often coexist: a **specialist route**, built on deep technical expertise, and a **management route**, built on people leadership, delivery and broader accountability. Moving into management is not the only valid measure of career progress.
-
-## 5. Build evidence, not just a certificate collection
-
-A strong early-career portfolio demonstrates that a candidate can perform relevant work. Use public information, synthetic data or explicitly authorised material. Never publish confidential customer, employer or transaction data.
-
-Examples of portfolio projects:
-
-- **Credit analysis:** analyse a public company's financial statements, build a cash-flow view and write a concise credit memorandum. Separate reported facts from assumptions.
-- **Bank analysis:** compare two banks using their published annual reports. Define ratios consistently and explain differences in business models and accounting.
-- **ALM and liquidity:** build a synthetic repricing-gap or liquidity-bucket model and test a small number of clearly stated scenarios.
-- **Risk analytics:** create a documented portfolio-risk dashboard using a public or synthetic dataset. Explain data limitations and model assumptions.
-- **AML operations:** design a synthetic customer due-diligence workflow and demonstrate how alerts are investigated and escalated. Do not use real personal data.
-- **Payments:** map a payment lifecycle, identify reconciliation points and document exception handling.
-- **Digital banking:** analyse a public banking app journey and produce a problem statement, user flow and prioritised product requirements.
-- **Banking data:** build a reproducible SQL analysis or dashboard with a data dictionary and source citations.
-- **Regulatory research:** write a short comparison of a rule or supervisory expectation across two jurisdictions, using the official texts and effective dates.
-
-Each portfolio item should state the question, source, method, assumptions, result, limitations and what decision the work could support. A polished chart without a defensible method is weak evidence.
-
-## 6. Professional qualifications and learning resources
-
-Qualifications can structure learning and signal commitment, but they do not replace relevant experience, sound judgement or demonstrable skills. Before paying for an examination or course, check eligibility, total cost, syllabus, recognition in the target market and whether employers actually request it.
-
-### Broad professional bodies and qualifications
-
-- [CFA Institute](https://www.cfainstitute.org/) — investment analysis, portfolio management and professional ethics; particularly relevant to investment and research roles.
-- [Global Association of Risk Professionals (GARP)](https://www.garp.org/) — financial risk education and the FRM programme.
-- [Association of Certified Anti-Money Laundering Specialists (ACAMS)](https://www.acams.org/) — financial-crime and AML professional development.
-- [Association of Certified Fraud Examiners (ACFE)](https://www.acfe.com/) — fraud examination and investigation.
-- [Institute of Internal Auditors (IIA)](https://www.theiia.org/) — internal audit and the CIA qualification.
-- [Association of Chartered Certified Accountants (ACCA)](https://www.accaglobal.com/) — accounting, finance, audit and business.
-- [Chartered Institute of Management Accountants (AICPA & CIMA)](https://www.aicpa-cima.com/) — management accounting and business finance.
-- [Project Management Institute (PMI)](https://www.pmi.org/) — project and programme management.
-- [ISACA](https://www.isaca.org/) — information systems audit, governance, risk and cybersecurity.
-- [PRMIA](https://prmia.org/) — professional risk management education and community.
-
-### Learning and practical experience
-
-- [Forage](https://www.theforage.com/) — virtual job simulations that introduce selected tasks and workflows. A simulation is not employment or a professional licence.
-- [CFA Institute Learning](https://www.cfainstitute.org/) — investment and finance learning resources.
-- [GARP Learning](https://www.garp.org/) — risk-management education.
-- [Corporate Finance Institute](https://corporatefinanceinstitute.com/) — financial modelling and corporate-finance courses.
-- [MIT OpenCourseWare](https://ocw.mit.edu/) — open academic material in economics, finance, mathematics and computing.
-- [OpenLearn](https://www.open.edu/openlearn/) — open learning resources across business, finance and related disciplines.
-- [LinkedIn Learning](https://www.linkedin.com/learning/) — professional and software training; course access may require a subscription.
-- [Coursera](https://www.coursera.org/) — university and industry courses; access and certificates may be paid.
-- [edX](https://www.edx.org/) — university and professional courses; access and certificates vary.
-
-### Job-market and career research
-
-- [eFinancialCareers](https://www.efinancialcareers.com/) — finance and financial-services vacancies and career content.
-- [LinkedIn Jobs](https://www.linkedin.com/jobs/) — role discovery and employer research.
-- [Indeed](https://www.indeed.com/) — job listings and descriptions; coverage varies by country.
-- [Wall Street Oasis](https://www.wallstreetoasis.com/) — investment-banking and finance career discussions. Treat community anecdotes as opinion, not verified compensation or hiring data.
-- [O*NET OnLine](https://www.onetonline.org/) — occupational tasks, skills and work activities, primarily for the US labour market.
-- [ESCO](https://esco.ec.europa.eu/) — European classification of skills, competences, qualifications and occupations.
-
-## 7. A practical method for choosing a career track
-
-1. **Start with work you want to do.** Choose between analysing companies, managing risk, serving customers, building products, operating payment systems, researching policy or engineering technology.
-2. **Collect real job descriptions.** Review a sample of current vacancies in the target country and at the target seniority. Record repeated responsibilities, tools and qualification requirements.
-3. **Separate essential from preferred requirements.** Do not treat every item in a job advertisement as a universal industry standard.
-4. **Identify the skill gaps.** Compare your current evidence with the actual tasks in those descriptions.
-5. **Build one relevant work sample.** Prefer a small, well-documented project over several generic certificates.
-6. **Test the fit.** Speak with practitioners, attend a professional event or complete a realistic task simulation.
-7. **Review after evidence.** Reassess the track when you understand its daily work, constraints and progression options.
-
-A simple comparison can help. Score each prospective track against interest in its daily tasks, current skill fit, access to entry opportunities, learning cost and long-term options. Keep the scores as personal assumptions, not objective labour-market measurements.
-
-## 8. Interview preparation and professional communication
-
-Prepare to explain how you think and work, not only what you have studied.
-
-- **Technical questions:** practise the concepts and calculations that appear in the role's real work.
-- **Case questions:** state the problem, assumptions, method, risks and conclusion in a structured way.
-- **Behavioural questions:** use specific examples and explain your own contribution, the result and what you learned.
-- **Ethics and conduct:** be ready to discuss confidentiality, conflicts of interest, customer fairness, data handling and escalation.
-- **Communication:** explain complex analysis to a non-specialist without hiding uncertainty or overstating conclusions.
-
-For analytical roles, bring a concise portfolio item that you can explain line by line. Be ready to discuss data provenance, assumptions, limitations and how you checked the result.
-
-## 9. Professional standards and career risks
-
-- Never disclose customer information, internal documents, non-public financial information or employer-confidential data in a portfolio or interview.
-- Do not claim a certification, licence, job title or practical experience that you have not earned.
-- Verify whether a role requires regulatory approval, registration or a fit-and-proper assessment in its jurisdiction.
-- Distinguish a course-completion certificate from a professional designation or legally recognised licence.
-- Treat salary reports, online forums and recruiter claims as market signals that require local verification.
-- Understand that banking roles can involve conduct obligations, conflicts of interest, recordkeeping and personal accountability.
-- In technology and data roles, include privacy, cybersecurity, model risk and operational resilience in the definition of competent work.
-
-## 10. Related Awesome Banking domains
-
-- [Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) — foundational banking concepts and business models.
-- [Banking Accounting and Financial Analysis](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md) — financial statements and bank analysis.
-- [Banking Regulation and Supervision](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/07-regulation-supervision.md) — regulatory frameworks and supervisory expectations.
-- [Banking Risk Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/08-risk-management.md) — risk disciplines and measurement.
-- [Treasury, ALM and Liquidity Management](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/09-treasury-alm.md) — balance-sheet and liquidity roles.
-- [Investment Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md) — corporate finance and transaction work.
-- [Artificial Intelligence in Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/16-ai-banking.md) — AI use cases, models and governance.
-- [Banking Data and Analytics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/17-banking-data-analytics.md) — data skills and analytical workflows.
-- [AML, KYC and Financial Crime](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/19-aml-kyc.md) — financial-crime prevention and compliance.
-- [Cybersecurity and Operational Resilience](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md) — technology and operational-risk skills.
-- [Banking Research and Publications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/24-banking-research.md) — research methods and publications.
-- [Online Courses and Certifications](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md) — structured learning options.
-- [Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) — professional communities and networks.
-- [Banking in Different Regions](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) — jurisdiction-specific institutions and labour-market context.
+## 17. Editorial and Verification Notes
+- Job boards aggregate vacancies; employer career portals are authoritative for current openings and eligibility.
+- Employer directories identify organisations with relevant business lines. They do not imply active vacancies, sponsorship or remote-work availability.
+- Credentials differ in recognition, cost, prerequisites and legal status. Check awarding-body pages.
+- Job titles are illustrative and vary across institutions.
+- Organisations restructure, merge, rename or discontinue programmes. Historical brand references are not hiring recommendations.
+- Review external links periodically. A working homepage does not guarantee a current vacancy or programme.
+- Salary claims require geography, seniority, date, compensation basis and source methodology.
 
 ---
 
-[← Previous: Banking Associations and Professional Networks](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/31-associations.md) · [Next: Banking in Different Regions →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/33-regional-banking.md) · [Back to main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md)
+[← Previous: Banking Associations and Professional Networks](31-associations.md) · [Next: Banking in Different Regions →](33-regional-banking.md)

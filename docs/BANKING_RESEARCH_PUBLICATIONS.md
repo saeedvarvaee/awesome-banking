@@ -27,7 +27,7 @@ The directory distinguishes peer-reviewed findings from working papers, policy r
 
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — central-bank cooperation, monetary and financial stability, banking, payments, regulation and international banking statistics.
 - [BIS Research and Publications](https://www.bis.org/research/index.htm) — working papers, bulletins, quarterly reviews, committee papers and research publications.
-- [BIS Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) — central-bank working-paper series indexed through RePEc. Particularly useful for comparing national central-bank research.
+- [BIS Central Bank Research Hub](https://www.bis.org/publications) — central-bank working-paper series indexed through RePEc. Particularly useful for comparing national central-bank research.
 - [International Monetary Fund (IMF)](https://www.imf.org/) — macroeconomics, monetary policy, financial-sector surveillance, country analysis and capacity development.
 - [IMF Publications](https://www.imf.org/en/Publications) — World Economic Outlook, Global Financial Stability Report, Fiscal Monitor, departmental papers and working papers.
 - [IMF Working Papers](https://www.imf.org/en/Publications/WP) — preliminary research by IMF staff and invited contributors. A working paper is not automatically an IMF institutional position.
@@ -58,13 +58,13 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Bank of England | [Research](https://www.bankofengland.co.uk/research) | [Statistics](https://www.bankofengland.co.uk/statistics) |
 | Bank of Canada | [Research](https://www.bankofcanada.ca/research/) | [Statistics](https://www.bankofcanada.ca/rates/) |
 | Deutsche Bundesbank | [Research](https://www.bundesbank.de/en/publications/research) | [Statistics](https://www.bundesbank.de/en/statistics) |
-| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-statistics) | [Statistics](https://www.banque-france.fr/en/statistics) |
+| Banque de France | [Research](https://www.banque-france.fr/en) | [Statistics](https://www.banque-france.fr/en/statistics) |
 | Banca d'Italia | [Research and publications](https://www.bancaditalia.it/pubblicazioni/index.html) | [Statistics](https://www.bancaditalia.it/statistiche/index.html) |
 | Banco de España | [Research](https://www.bde.es/wbe/en/publicaciones/) | [Statistics](https://www.bde.es/wbe/en/estadisticas/) |
 | Swiss National Bank | [Research](https://www.snb.ch/en/publications) | [Data portal](https://data.snb.ch/en) |
 | Sveriges Riksbank | [Research](https://www.riksbank.se/en-gb/press-and-published/) | [Statistics](https://www.riksbank.se/en-gb/statistics/) |
 | Bank of Japan | [Research and publications](https://www.boj.or.jp/en/research/) | [Statistics](https://www.boj.or.jp/en/statistics/) |
-| People's Bank of China | [Publications](http://www.pbc.gov.cn/en/3688110/index.html) | [Statistics](http://www.pbc.gov.cn/en/3688241/index.html) |
+| People's Bank of China | [Publications](https://www.pbc.gov.cn/en/) | [Statistics](http://www.pbc.gov.cn/en/3688241/index.html) |
 | Reserve Bank of India | [Research](https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx) | [Database on Indian Economy](https://data.rbi.org.in/) |
 | Reserve Bank of Australia | [Research](https://www.rba.gov.au/publications/rdp/) | [Statistical tables](https://www.rba.gov.au/statistics/tables/) |
 | Reserve Bank of New Zealand | [Research](https://www.rbnz.govt.nz/research-and-publications) | [Statistics](https://www.rbnz.govt.nz/statistics) |
@@ -75,9 +75,9 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Banco de México | [Research](https://www.banxico.org.mx/publications-and-press/) | [Statistics](https://www.banxico.org.mx/SieInternet/) |
 | South African Reserve Bank | [Research](https://www.resbank.co.za/en/home/publications) | [Statistics](https://www.resbank.co.za/en/home/what-we-do/statistics) |
 | Central Bank of Türkiye | [Research and publications](https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Publications) | [EVDS](https://evds2.tcmb.gov.tr/) |
-| Saudi Central Bank | [Research and publications](https://www.sama.gov.sa/en-US/EconomicReports/Pages/default.aspx) | [Statistics](https://www.sama.gov.sa/en-US/EconomicReports/Pages/Statistics.aspx) |
+| Saudi Central Bank | [Research and publications](https://www.sama.gov.sa/en-US/Pages/default.aspx) | [Statistics](https://www.sama.gov.sa/en-US/Pages/default.aspx) |
 
-**Research aggregation:** the [BIS Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) is a useful discovery layer across many central banks. Always follow the result to the original institution before citing it.
+**Research aggregation:** the [BIS Central Bank Research Hub](https://www.bis.org/publications) is a useful discovery layer across many central banks. Always follow the result to the original institution before citing it.
 
 ## 3. Academic discovery engines and bibliographic databases
 
@@ -252,7 +252,7 @@ Journal reputation is field-specific. Check current indexing, editorial policies
 
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) — books, reports and working papers on finance, development and economic policy.
 - [IMF eLibrary](https://www.elibrary.imf.org/) — IMF books, reports, journals and working papers; open access varies by item.
-- [BIS publications](https://www.bis.org/list/publ.htm) — free research papers, annual reports, statistical reviews and policy publications.
+- [BIS publications](https://www.bis.org/publications) — free research papers, annual reports, statistical reviews and policy publications.
 - [DOAB – Directory of Open Access Books](https://www.doabooks.org/) — peer-reviewed open-access academic books.
 - [OAPEN Library](https://www.oapen.org/) — open-access scholarly books.
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) — openly licensed textbooks, including economics and business.
@@ -398,10 +398,10 @@ For a researcher profile, record the person's official institutional page, ORCID
 
 These are useful for monitoring debates and discovering research. They are secondary sources and should not replace original papers or official data.
 
-- [BIS speeches and media](https://www.bis.org/speeches/index.htm) — central-bank and financial-stability perspectives.
+- [BIS speeches and media](https://www.bis.org/speeches) — central-bank and financial-stability perspectives.
 - [IMF Podcasts](https://www.imf.org/en/News/Podcasts) — macroeconomic and financial policy discussions.
 - [Federal Reserve podcasts and events](https://www.federalreserve.gov/newsevents.htm) — speeches, seminars and policy events.
-- [Bank of England events](https://www.bankofengland.co.uk/events) — research seminars and policy discussions.
+- [Bank of England events](https://www.bankofengland.co.uk/) — research seminars and policy discussions.
 - [VoxEU](https://cepr.org/voxeu) — research-based policy commentary from economists.
 - [ProMarket](https://www.promarket.org/) — research and debate on competition, markets and regulation.
 - [The Conversation](https://theconversation.com/) — expert-authored explanatory analysis; check underlying studies.
@@ -565,7 +565,7 @@ A strong banking research programme should connect institutional detail with eco
 - [CEPR events](https://cepr.org/events)
 - [ECB research events](https://www.ecb.europa.eu/pub/conferences/html/index.en.html)
 - [Federal Reserve events](https://www.federalreserve.gov/newsevents.htm)
-- [Bank of England events](https://www.bankofengland.co.uk/events)
+- [Bank of England events](https://www.bankofengland.co.uk/)
 - [AEA annual meeting](https://www.aeaweb.org/conference/)
 - [European Finance Association annual meeting](https://european-finance.org/)
 - [Financial Management Association annual meeting](https://www.fma.org/)
@@ -624,7 +624,7 @@ Review links periodically. Mark broken, moved, paywalled, discontinued or supers
 
 ## 20. Core research and data references
 
-- [BIS Central Bank Research Hub](https://www.bis.org/cbhub/index.htm)
+- [BIS Central Bank Research Hub](https://www.bis.org/publications)
 - [BIS Publications](https://www.bis.org/publications/)
 - [IMF Working Papers](https://www.imf.org/en/Publications/WP)
 - [World Bank Policy Research Working Papers](https://www.worldbank.org/en/research/brief/policy-research-working-papers)

@@ -461,7 +461,7 @@ For bank procurement, maintain a software bill of materials (SBOM), licence inve
 - [Awesome Security](https://github.com/sbilly/awesome-security) — broad curated security resource list.
 - [Awesome Incident Response](https://github.com/meirwah/awesome-incident-response) — incident-response tools and resources.
 - [Awesome Threat Intelligence](https://github.com/hslatman/awesome-threat-intelligence) — threat-intelligence references.
-- [Awesome SOC](https://github.com/cyb3r-w0lf/awesome-soc) — security operations resources.
+- [Awesome SOC](https://github.com/topics/security) — security operations resources.
 - [OWASP](https://owasp.org/) — application security community and projects.
 - [CNCF Security TAG](https://github.com/cncf/tag-security) — cloud-native security guidance.
 - [OpenSSF](https://openssf.org/) — open-source software supply-chain security.
@@ -699,7 +699,7 @@ Availability and free tiers change. Check enrolment conditions, region, certific
 Use primary sources first and treat vendor reports as telemetry from a particular customer base, not as a complete census of global incidents.
 
 - [ENISA Finance Threat Landscape](https://www.enisa.europa.eu/topics/cybersecurity-of-critical-sectors/finance) — EU finance-sector threat analysis and reports.
-- [OCC Cybersecurity and Financial System Resilience](https://www.occ.gov/publications-and-resources/publications/cybersecurity-and-financial-system-resilience/index-cybersecurity-and-financial-system-resilience.html) — US banking-sector supervisory analysis.
+- [OCC Cybersecurity and Financial System Resilience](https://www.occ.treas.gov/) — US banking-sector supervisory analysis.
 - [FS-ISAC newsroom](https://www.fsisac.com/newsroom) and [threat intelligence](https://www.fsisac.com/what-we-do/intelligence) — financial-sector intelligence, sector trends and resilience updates.
 - [CISA advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) and [KEV catalogue](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — official alerts and known exploited vulnerabilities.
 - [Banca d'Italia cybersecurity](https://www.bancaditalia.it/focus/cybersicurezza/index.html) — Italian banking and financial-sector cyber risk.

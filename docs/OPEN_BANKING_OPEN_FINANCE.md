@@ -120,7 +120,7 @@ Useful API domains include:
 - [OpenAPI Initiative](https://www.openapis.org/) — machine-readable API description standard and tooling ecosystem.
 - [ISO 20022](https://www.iso20022.org/) — financial messaging standard relevant to payment and account-data interoperability; it is not an open-banking API standard.
 - [W3C Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/) — verifiable credential data model with potential relevance to portable financial identity and attestations.
-- [GLEIF vLEI](https://www.gleif.org/en/vlei) — verifiable organizational identity credentials, relevant to business onboarding and cross-border trust.
+- [GLEIF vLEI](https://www.gleif.org/en/organizational-identity/lei-vlei/the-verifiable-lei-vlei) — verifiable organizational identity credentials, relevant to business onboarding and cross-border trust.
 
 ### Security concepts to understand
 
@@ -588,7 +588,7 @@ The investable opportunity is often easier to assess bottom-up:
 - [OpenAPI Initiative](https://www.openapis.org/)
 - [OWASP API Security](https://owasp.org/www-project-api-security/)
 - [ISO 20022](https://www.iso20022.org/)
-- [GLEIF vLEI](https://www.gleif.org/en/vlei)
+- [GLEIF vLEI](https://www.gleif.org/en/organizational-identity/lei-vlei/the-verifiable-lei-vlei)
 - [W3C Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/)
 
 ### Open-source and community directories

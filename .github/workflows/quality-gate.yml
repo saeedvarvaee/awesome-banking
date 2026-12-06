@@ -36,6 +36,9 @@ jobs:
       - name: Install exact dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Audit npm dependency vulnerabilities
+        run: npm audit --audit-level=high
+
       - name: Validate research and software catalogues
         run: npm run check:catalogues
 
@@ -65,6 +68,9 @@ jobs:
 
       - name: Validate domain documents and Markdown links
         run: npm run check:domains
+
+      - name: Validate banking career directory and localized resources
+        run: npm run check:careers
 
       - name: Validate resource registry and taxonomy references
         run: npm run test:data
@@ -103,6 +109,7 @@ jobs:
           node --check scripts/sync-open-source-projects.mjs &&
           node --check scripts/check-open-source-projects.mjs &&
           node --check scripts/check-domain-docs.mjs &&
+          node --check scripts/check-careers-guide.mjs &&
           node --check scripts/check-catalogues.mjs &&
           node --check scripts/check-comparison-guides.mjs &&
           node --check scripts/check-governance.mjs &&

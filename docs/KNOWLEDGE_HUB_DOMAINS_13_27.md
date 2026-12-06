@@ -91,7 +91,7 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 ### Research, data and industry intelligence
 
-- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/bisih/topics.htm) · [FSB](https://www.fsb.org/)
+- [BIS FinTech](https://www.bis.org/topic/fintech.htm) · [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overviewtopics.htm) · [FSB](https://www.fsb.org/)
 - [World Bank FinTech](https://www.worldbank.org/en/topic/fintech) · [IMF FinTech](https://www.imf.org/en/Topics/fintech) · [FATF](https://www.fatf-gafi.org/)
 - [BCG](https://www.bcg.com/industries/financial-institutions/fintech) · [McKinsey Financial Services](https://www.mckinsey.com/industries/financial-services) · [KPMG Pulse of Fintech](https://kpmg.com/xx/en/our-insights/financial-services/pulse-of-fintech.html)
 - [FT Partners](https://ftpartners.com/) · [CB Insights](https://www.cbinsights.com/) · [PitchBook](https://pitchbook.com/) · [Dealroom](https://dealroom.co/)
@@ -1037,7 +1037,7 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
-- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/bcbs/publ/d239.htm)
+- [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
 - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
@@ -1157,14 +1157,14 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](BLOCKCHAIN_DI
 
 ### International Research
 
-- [BIS Innovation Hub](https://www.bis.org/about/bisih/)
+- [BIS Innovation Hub](https://www.bis.org/about/innovation-hub/overview)
 - [BIS Annual Economic Reports](https://www.bis.org/publ/arpdf/ar2023e.htm)
-- [BIS Papers](https://www.bis.org/list/research/index.htm)
+- [BIS Papers](https://www.bis.org/publications)
 - [IMF FinTech Research](https://www.imf.org/en/Topics/fintech)
 - [European Central Bank - Digital Euro](https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html)
 - [Federal Reserve - CBDC](https://www.federalreserve.gov/central-bank-digital-currency.htm)
 - [World Economic Forum](https://www.weforum.org/)
-- [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm)
+- [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm)
 
 ### Blockchain Infrastructure
 
@@ -2542,7 +2542,7 @@ A global research directory for banking, monetary economics, financial instituti
 ### International Research Institutions
 
 - [Bank for International Settlements (BIS)](https://www.bis.org/) — central-bank cooperation, banking research, monetary and financial stability.
-- [BIS Publications](https://www.bis.org/publications/) and [Central Bank Research Hub](https://www.bis.org/cbhub/index.htm) — global working papers and central-bank research series.
+- [BIS Publications](https://www.bis.org/publications/) and [Central Bank Research Hub](https://www.bis.org/publications) — global working papers and central-bank research series.
 - [International Monetary Fund](https://www.imf.org/) — [Publications](https://www.imf.org/en/Publications), [Working Papers](https://www.imf.org/en/Publications/WP), country reports and financial-sector research.
 - [World Bank Research](https://www.worldbank.org/en/research) — [Policy Research Working Papers](https://www.worldbank.org/en/research/brief/policy-research-working-papers) and [Open Knowledge Repository](https://openknowledge.worldbank.org/).
 - [Financial Stability Board](https://www.fsb.org/) — systemic risk, NBFI, resolution and financial innovation.
@@ -2630,7 +2630,7 @@ A global research directory for banking, monetary economics, financial instituti
 
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/).
 - [IMF eLibrary](https://www.elibrary.imf.org/).
-- [BIS Publications](https://www.bis.org/list/publ.htm).
+- [BIS Publications](https://www.bis.org/publications).
 - [DOAB](https://www.doabooks.org/) · [OAPEN](https://www.oapen.org/).
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) · [OpenStax](https://openstax.org/).
 - [FRASER](https://fraser.stlouisfed.org/) — Federal Reserve historical archive.
@@ -3188,8 +3188,8 @@ A global directory of financial, banking, economic, market, company, research an
 - [FFIEC Call Reports](https://cdr.ffiec.gov/) — US bank regulatory reports and institution-level data.
 - [Federal Reserve National Information Center](https://www.ffiec.gov/npw) — US financial institution structure and relationships.
 - [NCUA Call Report Data](https://ncua.gov/analysis/credit-union-corporate-call-report-data) — US credit union financials.
-- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-analysis-and-data) — EU bank risk, transparency and supervisory datasets.
-- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-analysis-and-data/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
+- [EBA Risk Analysis and Data](https://www.eba.europa.eu/risk-and-data-analysis) — EU bank risk, transparency and supervisory datasets.
+- [EBA Transparency Exercise](https://www.eba.europa.eu/risk-and-data-analysis/eu-wide-transparency-exercise) — harmonised bank-level capital, exposures and asset-quality information.
 - [ECB Supervisory Banking Statistics](https://www.bankingsupervision.europa.eu/banking/statistics/html/index.en.html) — capital, NPL, profitability and liquidity indicators.
 - [Bank of England Statistics](https://www.bankofengland.co.uk/statistics) — UK banking, deposits, lending and monetary aggregates.
 - [World Bank Global Payment Systems Survey](https://www.worldbank.org/en/topic/financialinclusion) — national payment-system information and policy resources.
@@ -3206,10 +3206,10 @@ A global directory of financial, banking, economic, market, company, research an
 - [SEC Financial Statement Data Sets](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) — structured XBRL-derived primary financial statement data, updated quarterly; reconcile with filings.
 - [US Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — public debt, Treasury securities, receipts, spending and cash.
 - [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — futures and options positioning.
-- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/publications-and-resources/publications/quarterly-report-on-bank-trading-and-derivatives/index-quarterly-report-on-bank-trading-and-derivatives.html) — US bank derivatives and trading activity.
+- [OCC Quarterly Bank Trading and Derivatives Report](https://www.occ.treas.gov/) — US bank derivatives and trading activity.
 - [OpenFIGI](https://www.openfigi.com/) — instrument identifier mapping.
 - [GLEIF LEI API](https://www.gleif.org/en/lei-data/gleif-api) — global legal-entity identifiers and reference data.
-- [ESMA Data](https://www.esma.europa.eu/data) — EU securities, funds, derivatives and supervisory datasets.
+- [ESMA Data](https://www.esma.europa.eu/) — EU securities, funds, derivatives and supervisory datasets.
 - [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
 ### 26.4 Company financials, filings, ownership and private markets

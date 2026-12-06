@@ -150,11 +150,11 @@ Open-source analytics libraries are not substitutes for a bank's controlled book
 - [Basel Committee — Consolidated Guidelines: Liquidity (2026)](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10) — liquidity governance, measurement, stress testing, CFP, collateral and intraday liquidity.
 - [Basel Framework — Liquidity Coverage Ratio](https://www.bis.org/basel_framework/standard/LCR.htm) — regulatory LCR standard and definitions.
 - [Basel Framework — Net Stable Funding Ratio](https://www.bis.org/basel_framework/standard/NSF.htm) — ASF, RSF and structural funding.
-- [Basel — Monitoring tools for intraday liquidity](https://www.bis.org/publications/bcbs248.htm) — payment flows, intraday usage and supervisory monitoring.
+- [Basel — Monitoring tools for intraday liquidity](https://www.bis.org/committees/bcbs/publications) — payment flows, intraday usage and supervisory monitoring.
 - [Federal Reserve — Interagency Policy Statement on Funding and Liquidity Risk Management](https://www.federalreserve.gov/frrs/guidance/interagency-policy-statement-on-funding-and-liquidity-risk-management.htm) — cash-flow projections, diversified funding, stress tests, liquid assets and CFP.
 - [OCC Comptroller's Handbook — Liquidity](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/liquidity/index-liquidity.html) — supervisory examination of liquidity positions and controls.
 - [EBA — Guidelines on IRRBB and CSRBB](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/supervisory-review-and-evaluation-process-srep-0) — banking-book interest-rate and credit-spread risk.
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory implementation and financial-sector learning.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory implementation and financial-sector learning.
 - [International Capital Market Association](https://www.icmagroup.org/) — repo, collateral and fixed-income market conventions.
 - [International Swaps and Derivatives Association](https://www.isda.org/) — derivatives documentation, collateral and market standards.
 - [Association for Financial Professionals](https://www.afponline.org/) — treasury and cash-management education.
@@ -180,10 +180,10 @@ Check edition, publication date and jurisdiction. Books explain concepts; curren
 
 ### 12. Video lectures and structured learning
 
-- [BIS Financial Stability Institute](https://www.bis.org/fsi/) — supervisory learning, implementation papers and selected online material.
+- [BIS Financial Stability Institute](https://www.bis.org/about/fsi/overview) — supervisory learning, implementation papers and selected online material.
 - [Federal Reserve Education](https://www.federalreserveeducation.org/) — monetary policy, central-bank operations and financial-system explainers.
 - [New York Fed Markets](https://www.newyorkfed.org/markets) — market operations, repo and monetary implementation material.
-- [ECB YouTube channel](https://www.youtube.com/user/europeancentralbank) — central-bank operations, monetary policy and financial-system explainers.
+- [ECB YouTube channel](https://www.ecb.europa.eu/home/html/index.en.html) — central-bank operations, monetary policy and financial-system explainers.
 - [Federal Reserve YouTube channel](https://www.youtube.com/user/federalreserve) — policy, payments and financial-system lectures.
 - [CFA Institute YouTube](https://www.youtube.com/user/CFAInstitute) — fixed income, derivatives and investment concepts.
 - [Association for Financial Professionals](https://www.afponline.org/) — treasury webinars and practitioner education.
