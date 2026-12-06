@@ -24,14 +24,22 @@ jobs:
       - name: Install social preview renderer
         run: python -m pip install --disable-pip-version-check -r requirements-build.txt
 
+      - name: Verify and recover all 50 banking fundamentals book covers with Python
+        run: npm run audit:book-covers
+
+      - name: Upload banking fundamentals cover audit and contact sheet
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: banking-fundamentals-cover-audit-${{ github.run_id }}
+          path: |
+            reports/banking-fundamentals-cover-audit.json
+            reports/banking-fundamentals-cover-contact-sheet.jpg
+          if-no-files-found: warn
+          retention-days: 30
+
       - name: Render social preview
         run: python scripts/render-social-preview.py
-
-      - name: Validate Python book-cover resolver syntax
-        run: python -m py_compile scripts/resolve-book-covers.py
-
-      - name: Resolve and locally cache banking fundamentals book covers with Python
-        run: python scripts/resolve-book-covers.py
 
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
@@ -100,6 +108,7 @@ jobs:
 
       - name: Validate maintenance scripts
         run: >-
+          python -m py_compile scripts/audit-banking-book-covers.py &&
           node --check scripts/check-responsive-design.mjs &&
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
@@ -154,14 +163,6 @@ jobs:
         with:
           name: awesome-banking-catalogue-quality-${{ github.run_id }}
           path: reports/catalogue-quality-audit.json
-          if-no-files-found: error
-          retention-days: 90
-
-      - name: Upload banking fundamentals book-cover audit
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
-        with:
-          name: awesome-banking-book-cover-audit-${{ github.run_id }}
-          path: reports/book-cover-audit.json
           if-no-files-found: error
           retention-days: 90
 
