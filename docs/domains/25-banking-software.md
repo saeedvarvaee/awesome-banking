@@ -333,8 +333,6 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-
-<a id="project-088"></a>
 <details>
 <summary><strong>#088 · Apache Kafka</strong> — A distributed event-streaming platform for high-throughput data pipelines and event-driven systems.</summary>
 
@@ -349,8 +347,6 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-090"></a>
 <details>
 <summary><strong>#090 · Apache Camel</strong> — An integration framework with components and routing patterns for connecting software systems.</summary>
 
@@ -365,8 +361,6 @@ Use synthetic data and sandbox environments. Do not connect prototypes to real c
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-093"></a>
 <details>
 <summary><strong>#093 · Apache Fineract (software-stack cross-reference)</strong> — A cross-reference to Apache Fineract for software architecture and implementation discovery; the canonical core-banking entry is in section 15.</summary>
 
