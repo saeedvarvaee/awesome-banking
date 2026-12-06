@@ -11,7 +11,7 @@ const description = locale === 'fa' ? 'چارچوب تخصصی بانکداری 
 ---
 <BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={title + ' | Awesome Banking'} description={description}>
   <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : 'Language'} />
-  <main class="category-page" style="max-width:1120px;margin:0 auto;padding:3rem 1.5rem 6rem">
+  <main id="main-content" class="category-page" style="max-width:1120px;margin:0 auto;padding:3rem 1.5rem 6rem">
     <p class="eyebrow">19 / FINANCIAL CRIME CONTROLS</p>
     <h1 style="font-size:clamp(2rem,5vw,4rem);line-height:1.12;max-width:900px">{title}</h1>
     <p style="font-size:1.15rem;line-height:1.8;max-width:850px">{description}</p>
