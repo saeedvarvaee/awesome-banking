@@ -18,13 +18,13 @@ Recovery is institution-led action to restore viability before non-viability. Re
 Coverage limits, eligible products, ownership categories, aggregation, payout timing, funding and branch treatment vary by jurisdiction. Bank marketing language is not evidence of statutory protection.  
 **Core topics:** mandate and legal authority; explicit versus implicit protection; coverage limit and currency; depositor and product eligibility; aggregation; joint and trust accounts; temporary high balances; payout process; reimbursement speed; ex-ante and ex-post funding; risk-based premiums; least-cost resolution; subrogation; depositor preference; cross-border branches and information exchange.  
 **Deliverables:** eligibility decision tree, payout data-quality checklist, insured-deposit estimate, public-awareness plan and failure simulation.  
-**Primary sources:** [IADI Core Principles](https://www.iadi.org/en/core-principles-and-guidance/core-principles/), [FDIC deposit insurance](https://www.fdic.gov/resources/deposit-insurance/), [EBA deposit guarantee schemes](https://www.eba.europa.eu/regulation-and-policy/recovery-and-resolution/deposit-guarantee-schemes).
+**Primary sources:** [IADI Core Principles](https://www.iadi.org/en/core-principles-and-guidance/core-principles/), [FDIC deposit insurance](https://www.fdic.gov/resources/deposit-insurance/), [EBA deposit guarantee schemes](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/depositor-protection/deposit-guarantee-schemes-data).
 
 ## Trade finance
 **Lifecycle:** commercial contract → facility and risk approval → instrument issuance → advising/confirmation → shipment and presentation → examination → honour, negotiation or refusal → reimbursement → settlement and reconciliation → contingent-liability release.  
 **Core topics:** documentary credits and UCP 600; ISBP; collections and URC 522; demand guarantees and URDG 758; standby credits and ISP98; Incoterms 2020; export credit agencies; receivables, factoring and forfaiting; supply-chain finance; inventory and commodity finance; correspondent banking; SWIFT and ISO 20022; sanctions, export controls and trade-based money laundering; eBL and MLETR.  
 **Deliverables:** document-checking matrix, discrepancy notice, reimbursement map, country/bank risk assessment and sanctions escalation record.  
-**Primary sources:** [ICC Banking Commission](https://iccwbo.org/commission/banking-commission/), [ICC trade finance](https://iccwbo.org/business-solutions/trade-finance/), [SWIFT trade finance](https://www.swift.com/your-needs/corporate-banking/trade-finance).
+**Primary sources:** [ICC Banking Commission](https://iccwbo.org/commission/banking-commission/), [ICC trade finance](https://iccwbo.org/business-solutions/trade-finance/), [SWIFT trade finance](https://www.swift.com/your-needs/trade-finance).
 
 ## Islamic banking and finance
 Assess legal form, contract sequence, asset ownership, possession, risk transfer, cash flows, accounting and Shariah governance. Product labels alone do not demonstrate compliance.  
