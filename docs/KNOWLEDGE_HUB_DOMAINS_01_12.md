@@ -2244,7 +2244,7 @@ Open-source analytics libraries are not substitutes for a bank's controlled book
 - [Basel Committee — Consolidated Guidelines: Liquidity (2026)](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10) — liquidity governance, measurement, stress testing, CFP, collateral and intraday liquidity.
 - [Basel Framework — Liquidity Coverage Ratio](https://www.bis.org/basel_framework/standard/LCR.htm) — regulatory LCR standard and definitions.
 - [Basel Framework — Net Stable Funding Ratio](https://www.bis.org/basel_framework/standard/NSF.htm) — ASF, RSF and structural funding.
-- [Basel — Monitoring tools for intraday liquidity](https://www.bis.org/publications/bcbs248.htm) — payment flows, intraday usage and supervisory monitoring.
+- [Basel — Monitoring tools for intraday liquidity](https://www.bis.org/publications/201304-standards-monitoring-tools-intraday-liquidity-management) — payment flows, intraday usage and supervisory monitoring.
 - [Federal Reserve — Interagency Policy Statement on Funding and Liquidity Risk Management](https://www.federalreserve.gov/frrs/guidance/interagency-policy-statement-on-funding-and-liquidity-risk-management.htm) — cash-flow projections, diversified funding, stress tests, liquid assets and CFP.
 - [OCC Comptroller's Handbook — Liquidity](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/liquidity/index-liquidity.html) — supervisory examination of liquidity positions and controls.
 - [EBA — Guidelines on IRRBB and CSRBB](https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/supervisory-review-and-evaluation-process-srep-0) — banking-book interest-rate and credit-spread risk.
@@ -3419,8 +3419,8 @@ A global professional reference to digital-only banks, challenger banks, fintech
 
 ### 12.8 Selected research, official data and learning resources
 - [BIS Working Paper 1391: Scenarios for future banking](https://www.bis.org/publications/scenarios-future-banking-implications-profitability-liquidity-and-solvency)
-- [BIS FSI Insights 27: Regulating fintech financing](https://www.bis.org/about/fsi/overviewpubl/insights27.htm)
-- [Basel Committee: Sound practices on fintech](https://www.bis.org/committees/bcbs/publicationsd431.htm)
+- [BIS FSI Insights 27: Regulating fintech financing](https://www.bis.org/publications/fsi-insight-27-regulating-fintech-financing-digital-banks-and-fintech-platforms)
+- [Basel Committee: Sound practices on fintech](https://www.bis.org/publications/201802-practices-sound-practices-implications-fintech-developments-banks-and-bank-supervisors)
 - [EBA Digital Finance](https://www.eba.europa.eu/regulation-and-policy/digital-finance)
 - [EBA Innovation Trends Factsheet 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
 - [EBA DORA](https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act)
