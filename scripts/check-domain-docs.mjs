@@ -87,6 +87,9 @@ for (let index = 0; index < 35; index += 1) {
     continue;
   }
   const source = await readFile(filePath, 'utf8');
+  if (source.includes('<!-- AUTO-TRANSLATION:START -->') || source.includes('<!-- AUTO-TRANSLATION:END -->')) {
+    failures.push('Legacy duplicate auto-detected translation block remains in docs/domains/' + expectedFile + '.');
+  }
   const translationStart = '<!-- GOOGLE_TRANSLATE:START -->';
   const translationEnd = '<!-- GOOGLE_TRANSLATE:END -->';
   const translationStartIndex = source.indexOf(translationStart);
