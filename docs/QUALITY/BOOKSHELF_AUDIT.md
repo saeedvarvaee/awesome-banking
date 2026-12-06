@@ -23,7 +23,7 @@ The route is statically generated for all seven configured locales: English, Per
 - The canonical Markdown source contains 418 illustrated catalogue entries.
 - There are 403 unique normalized titles and 404 unique title-author pairs.
 - The catalogue source and Domain 28 mirror contain the same 418 illustrated rows in the same order.
-- The route adds eight featured titles separately, producing 384 visible book cards before filtering.
+- The route adds eight featured titles separately, producing 426 visible book cards before filtering.
 - Subject headings and book records remain in their original editorial language. The localized interface does not claim that every bibliographic title, author or note has been natively translated.
 - Cross-listing across subject sections is preserved. Repeated ISBNs are reported for editorial review, not blindly deleted.
 
