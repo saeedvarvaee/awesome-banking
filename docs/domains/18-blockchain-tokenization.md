@@ -72,7 +72,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 ### Open-source projects and practical tools
 
-<a id="project-
+<a id="project-048"></a>
 <details>
 <summary><strong>#048 · Hyperledger Besu</strong> — An Ethereum client suitable for public networks and permissioned enterprise blockchain deployments.</summary>
 
@@ -88,7 +88,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-049"></a>
 <details>
 <summary><strong>#049 · Hyperledger Fabric</strong> — A permissioned distributed-ledger framework designed for enterprise networks with known participants.</summary>
 
@@ -104,7 +104,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-050"></a>
 <details>
 <summary><strong>#050 · Go Ethereum (Geth)</strong> — The Go implementation of the Ethereum protocol and execution client.</summary>
 
@@ -120,7 +120,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-051"></a>
 <details>
 <summary><strong>#051 · Solidity</strong> — The primary high-level programming language for Ethereum smart contracts.</summary>
 
@@ -136,7 +136,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-052"></a>
 <details>
 <summary><strong>#052 · Bitcoin Core</strong> — The reference implementation of the Bitcoin peer-to-peer protocol and node software.</summary>
 
@@ -152,7 +152,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-053"></a>
 <details>
 <summary><strong>#053 · Hyperledger Cacti</strong> — An interoperability framework for connecting heterogeneous distributed-ledger networks.</summary>
 
@@ -168,7 +168,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-054"></a>
 <details>
 <summary><strong>#054 · Chainlink</strong> — Decentralised oracle infrastructure connecting smart contracts with external data and services.</summary>
 
@@ -184,7 +184,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-055"></a>
 <details>
 <summary><strong>#055 · ERC-3643</strong> — A token standard for permissioned assets with identity, eligibility and transfer-compliance controls.</summary>
 
@@ -200,7 +200,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-056"></a>
 <details>
 <summary><strong>#056 · ONCHAINID</strong> — A digital-identity framework used in the ERC-3643 ecosystem.</summary>
 
@@ -216,7 +216,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-057"></a>
 <details>
 <summary><strong>#057 · T-REX by Tokeny</strong> — A legacy implementation of tokenised securities with identity and transfer-restriction features.</summary>
 
@@ -232,7 +232,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-058"></a>
 <details>
 <summary><strong>#058 · OpenZeppelin Contracts</strong> — A widely used library of reusable smart-contract components, access controls and token standards.</summary>
 
@@ -248,7 +248,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-059"></a>
 <details>
 <summary><strong>#059 · Aave V3 / V3 Origin</strong> — Aave's current V3 Origin codebase for decentralised liquidity markets; the older aave-v3-core repository is archived.</summary>
 
@@ -264,7 +264,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-060"></a>
 <details>
 <summary><strong>#060 · Uniswap V4 Core</strong> — The core smart contracts for Uniswap V4 automated market-making infrastructure.</summary>
 
@@ -280,7 +280,7 @@ Read the [Blockchain, Digital Assets and Tokenization field guide](https://githu
 
 </details>
 
-<a id="project-
+<a id="project-061"></a>
 <details>
 <summary><strong>#061 · Compound Protocol</strong> — A smart-contract lending protocol that illustrates pooled liquidity and algorithmic interest-rate mechanisms.</summary>
 
