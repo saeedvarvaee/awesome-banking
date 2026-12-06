@@ -110,6 +110,37 @@ const entries = resourceObjects.map((objectSource) => {
     ? [resource, { id: id + '::provenance-evidence', title: title + ' — first-party evidence', publisher, url: evidenceUrl, linkType: 'provenance-evidence' }]
     : [resource];
 }).flat();
+
+const editorialMarkdownPaths = [
+  'docs/OPEN_BANKING_OPEN_FINANCE.md',
+  'docs/domains/32-careers.md',
+];
+const knownResourceUrls = new Set(entries.map((entry) => entry.url));
+const seenEditorialUrls = new Set();
+for (const relativePath of editorialMarkdownPaths) {
+  let markdown;
+  try {
+    markdown = await readFile(path.join(root, relativePath), 'utf8');
+  } catch (error) {
+    if (error?.code === 'ENOENT') continue;
+    throw error;
+  }
+  const prose = markdown.replace(/```[\\s\\S]*?```/g, '');
+  const urls = [...new Set([...prose.matchAll(/https?:\\/\\/[^\\s)>\\]]+/g)]
+    .map((match) => match[0].replace(/[.,;:]+$/, ''))
+    .filter((url) => !url.includes('translate.google.com')))];
+  urls.forEach((url, index) => {
+    if (knownResourceUrls.has(url) || seenEditorialUrls.has(url)) return;
+    seenEditorialUrls.add(url);
+    entries.push({
+      id: 'editorial:' + relativePath + ':' + (index + 1),
+      title: relativePath + ' external reference ' + (index + 1),
+      publisher: 'Editorial reference',
+      url,
+      linkType: 'editorial-reference',
+    });
+  });
+}
 const unique = [...new Map(entries.map((entry) => [entry.id, entry])).values()];
 const queue = [...unique];
 const results = [];
@@ -169,7 +200,7 @@ const summary = { checkedAt: report.checkedAt, total: report.total, summary: rep
 console.log(JSON.stringify(summary, null, 2));
 if (process.env.GITHUB_STEP_SUMMARY) {
   const lines = [
-    '## Curated resource and provenance-evidence link health',
+    '## Curated resource, editorial-reference and provenance-evidence link health',
     '',
     '- Checked at: ' + report.checkedAt,
     '- Total URLs: ' + report.total,
@@ -179,7 +210,7 @@ if (process.env.GITHUB_STEP_SUMMARY) {
     '- Inconclusive: ' + report.summary.inconclusive,
     '- Other responses requiring review: ' + report.summary.review,
     '',
-    'HTTP reachability is not an editorial review of source authority, content or freshness. Provenance evidence links are checked for reachability separately from the resource destination.',
+    'The audit includes external references in the Open Banking field guide and the Banking Careers guide. HTTP reachability is not an editorial review of source authority, content or freshness. Provenance evidence links are checked for reachability separately from the resource destination.',
   ];
   await appendFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
 }
