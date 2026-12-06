@@ -8,14 +8,17 @@ const canonicalPath = path.join(root, 'src/content/bookshelf.md');
 const mirrorPath = path.join(root, 'docs/domains/28-books.md');
 const routePath = path.join(root, 'src/pages/[locale]/knowledge/books/index.astro');
 const auditPath = path.join(root, 'docs/BOOK_COVER_AUDIT.md');
+const manifestPath = path.join(root, 'src/data/book-cover-manifest.json');
 const failures = [];
 
-const [canonical, mirror, route, audit] = await Promise.all([
+const [canonical, mirror, route, audit, manifestRaw] = await Promise.all([
   readFile(canonicalPath, 'utf8'),
   readFile(mirrorPath, 'utf8'),
   readFile(routePath, 'utf8'),
   readFile(auditPath, 'utf8'),
+  readFile(manifestPath, 'utf8'),
 ]);
+const coverManifest = JSON.parse(manifestRaw);
 
 function catalogueRows(source) {
   return source.split('\n').filter((line) => line.startsWith('| <img src='));
@@ -122,6 +125,12 @@ if (!route.includes('bookCoverManifest') || !route.includes('coverForBook(book, 
 if (!route.includes("resolved?.kind === 'generated-placeholder'")) failures.push('Catalogue cards do not distinguish original artwork from publisher cover images.');
 if (!route.includes('data-cover-title={book.title}') || !route.includes('data-cover-author={book.author}')) failures.push('Catalogue cover images are missing title/author recovery metadata.');
 if (!route.includes('decoding="async"') || !route.includes('referrerpolicy="no-referrer"')) failures.push('Catalogue cover images are missing async decoding or referrer privacy attributes.');
+const resolvedCovers = coverManifest.covers ?? {};
+if (Object.keys(resolvedCovers).length !== 50) failures.push('Python cover manifest must contain exactly 50 Section 01 records; found ' + Object.keys(resolvedCovers).length + '.');
+for (const [title, entry] of Object.entries(resolvedCovers)) {
+  if (!entry?.path || !['publisher-cover', 'generated-placeholder'].includes(entry.kind)) failures.push('Invalid cover manifest entry for ' + title + '.');
+  else if (!(await exists(path.join(root, 'public', entry.path)))) failures.push('Resolved local cover asset is missing for ' + title + ': public/' + entry.path);
+}
 for (const asset of new Set(fallbackAssets)) {
   const localPath = path.join(root, 'public', asset);
   if (!(await exists(localPath))) failures.push('Referenced fallback cover asset does not exist: public/' + asset);
