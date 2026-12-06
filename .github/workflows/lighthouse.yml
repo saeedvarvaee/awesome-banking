@@ -28,6 +28,12 @@ jobs:
         run: npm ci
       - name: Build pull-request version
         run: npm run build
+      - name: Prepare the GitHub Pages base path for the local static server
+        run: |
+          mkdir -p /tmp/awesome-banking-dist
+          cp -a dist/. /tmp/awesome-banking-dist/
+          mkdir -p dist/awesome-banking
+          cp -a /tmp/awesome-banking-dist/. dist/awesome-banking/
       - name: Run Lighthouse against the pull-request build
         run: npx --yes @lhci/cli@0.15.1 autorun --config=.lighthouserc-pr.json
       - name: Upload Lighthouse reports
