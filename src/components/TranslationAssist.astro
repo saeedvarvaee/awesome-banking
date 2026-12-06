@@ -1,0 +1,92 @@
+---
+interface Props {
+  locale: string;
+  sourceUrl: string;
+}
+
+const { locale, sourceUrl } = Astro.props;
+const targetLanguage: Record<string, string> = {
+  fa: 'fa',
+  ar: 'ar',
+  'zh-cn': 'zh-CN',
+  es: 'es',
+  hi: 'hi',
+  fr: 'fr',
+};
+const copy: Record<string, { label: string; note: string; source: string }> = {
+  fa: {
+    label: 'ترجمه فوری متن انگلیسی با Google Translate',
+    note: 'این ترجمه ماشینی و برای مطالعه سریع است، نه نسخه تأییدشده تحریریه‌ای.',
+    source: 'متن اصلی انگلیسی',
+  },
+  ar: {
+    label: 'ترجمة فورية للنص الإنجليزي عبر Google Translate',
+    note: 'هذه ترجمة آلية للقراءة السريعة وليست نسخة معتمدة تحريرياً.',
+    source: 'النص الإنجليزي الأصلي',
+  },
+  'zh-cn': {
+    label: '使用 Google 翻译即时翻译英文原文',
+    note: '这是便于快速阅读的机器翻译，并非经过编辑审核的正式译本。',
+    source: '英文原文',
+  },
+  es: {
+    label: 'Traducir ahora el texto original con Google Translate',
+    note: 'Es una traducción automática para consulta rápida, no una versión revisada y aprobada.',
+    source: 'Texto original en inglés',
+  },
+  hi: {
+    label: 'Google Translate से अंग्रेज़ी मूल सामग्री का तुरंत अनुवाद करें',
+    note: 'यह त्वरित पठन के लिए मशीन अनुवाद है, संपादकीय रूप से स्वीकृत अनुवाद नहीं।',
+    source: 'अंग्रेज़ी मूल पाठ',
+  },
+  fr: {
+    label: 'Traduire immédiatement le texte source avec Google Traduction',
+    note: 'Cette traduction automatique facilite la lecture, mais ne constitue pas une version éditorialement approuvée.',
+    source: 'Texte original en anglais',
+  },
+};
+const language = targetLanguage[locale];
+const text = copy[locale];
+const isRtl = locale === 'fa' || locale === 'ar';
+const translateUrl = new URL('https://translate.google.com/translate');
+translateUrl.searchParams.set('sl', 'en');
+translateUrl.searchParams.set('tl', language ?? locale);
+translateUrl.searchParams.set('u', sourceUrl);
+---
+{ text && language ? (
+  <aside class="translation-assist" dir={isRtl ? 'rtl' : 'ltr'} aria-label={text.label}>
+    <div class="translation-assist__copy">
+      <strong>{text.label}</strong>
+      <span>{text.note}</span>
+    </div>
+    <div class="translation-assist__actions">
+      <a class="translation-assist__primary" href={translateUrl.toString()} target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'ترجمه صفحه' : locale === 'ar' ? 'ترجمة الصفحة' : locale === 'zh-cn' ? '翻译页面' : locale === 'es' ? 'Traducir página' : locale === 'hi' ? 'पृष्ठ का अनुवाद करें' : 'Traduire la page'}</a>
+      <a class="translation-assist__source" href={sourceUrl} target="_blank" rel="noopener noreferrer">{text.source}</a>
+    </div>
+  </aside>
+) : null }
+<style>
+  .translation-assist {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .85rem 1.5rem;
+    padding: .65rem max(1rem, calc((100% - 1180px) / 2));
+    border-bottom: 1px solid #e3e7ed;
+    background: #f7f8fa;
+    color: #344054;
+    font-size: .78rem;
+    line-height: 1.5;
+  }
+  .translation-assist__copy { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .65rem; min-width: 0; }
+  .translation-assist__copy strong { color: #182230; font-weight: 650; }
+  .translation-assist__copy span { color: #667085; }
+  .translation-assist__actions { display: flex; align-items: center; flex: 0 0 auto; gap: .9rem; }
+  .translation-assist__primary { display: inline-flex; align-items: center; min-height: 34px; padding: .35rem .7rem; border-radius: 4px; background: #101828; color: #fff; font-weight: 650; text-decoration: none; }
+  .translation-assist__primary:hover { background: #344054; }
+  .translation-assist__source { color: #344054; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 760px) {
+    .translation-assist { align-items: flex-start; flex-direction: column; padding: .7rem 1rem; }
+    .translation-assist__actions { flex-wrap: wrap; }
+  }
+</style>

@@ -32,6 +32,7 @@
     "check:responsive": "node scripts/check-responsive-design.mjs",
     "test:unit": "node --test scripts/lib/*.test.mjs",
     "check:action-pins": "node scripts/check-action-pins.mjs",
+    "check:translation-bridge": "node scripts/check-translation-bridge.mjs",
     "resolve:book-covers": "python scripts/resolve-book-covers.py"
   },
   "dependencies": {
