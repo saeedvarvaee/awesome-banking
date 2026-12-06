@@ -56,6 +56,20 @@ for (let index = 0; index < Math.min(canonicalRows.length, mirrorRows.length); i
   if (canonicalRows[index] !== mirrorRows[index]) failures.push('Canonical bookshelf and Domain 28 diverge at illustrated row ' + (index + 1) + '.');
 }
 
+const sourceLines = canonical.split('\\n');
+let activeSection = '';
+const section04Rows = [];
+for (const line of sourceLines) {
+  const heading = line.match(/^## (\\d{2}\\. .+)$/);
+  if (heading) activeSection = heading[1];
+  else if (activeSection.startsWith('04.') && line.startsWith('| <img src=')) section04Rows.push(line);
+}
+const section04Records = section04Rows.map(parseRow);
+if (section04Records.length !== 50) failures.push('Section 04 must contain exactly 50 catalogue entries; found ' + section04Records.length + '.');
+if (new Set(section04Records.map((record) => record.title?.normalize('NFKC').toLocaleLowerCase('en').replace(/\\s+/g, ' '))).size !== 50) failures.push('Section 04 must contain 50 unique normalized book titles.');
+if (section04Records.some((record) => record.isbns.length !== 1)) failures.push('Every Section 04 record must have exactly one ISBN-13 identifier.');
+if (new Set(section04Records.flatMap((record) => record.isbns)).size !== 50) failures.push('Section 04 must contain 50 unique ISBN-13 identifiers.');
+
 const records = canonicalRows.map(parseRow);
 for (const record of records) {
   if (record.cells.length !== 3) failures.push('Catalogue row ' + record.index + ' must contain exactly three table cells.');
@@ -104,6 +118,9 @@ const expectedAuditMetrics = [
   '| Unique ISBN-13 identifiers | ' + uniqueIsbns.size + ' |',
   '| ISBN-13 identifiers repeated across entries | ' + repeatedIsbnCount + ' |',
   '| ISBN-13 checksum failures | 0 |',
+  '| Section 04 catalogue entries | 50 |',
+  '| Section 04 unique titles | 50 |',
+  '| Section 04 unique ISBN-13 identifiers | 50 |',
 ];
 for (const metric of expectedAuditMetrics) if (!audit.includes(metric)) failures.push('Book cover audit is stale or missing metric: ' + metric);
 
