@@ -104,7 +104,7 @@ for (let index = 0; index < 35; index += 1) {
     if (source.split(translationStart).length !== 2 || source.split(translationEnd).length !== 2) {
       failures.push('Duplicate Google Translate markers in docs/domains/' + expectedFile + '.');
     }
-    const translationLinkCount = (translationBlock.match(/https:\/\/translate\\.google\\.com\\/translate\\?/g) ?? []).length;
+    const translationLinkCount = (translationBlock.match(/https:\/\/translate\.google\.com\/translate\?/g) ?? []).length;
     if (translationLinkCount !== 7) failures.push('Expected exactly seven translation links in docs/domains/' + expectedFile + '; found ' + translationLinkCount + '.');
     for (const [label, targetLocale] of translationLocales) {
       const expectedLink = '[' + label + '](https://translate.google.com/translate?sl=en&tl=' + targetLocale + '&u=' + encodeURIComponent(canonicalSourceUrl) + ')';
