@@ -53,6 +53,15 @@ const researchToolsCopyByLocale = {
   fr: { kicker: '07 / OUTILS DE RECHERCHE', title: 'Comparer les systèmes financiers et mettre en œuvre les normes', intro: 'Comparez les indicateurs publics des pays, les bilans bancaires et la couverture des registres officiels. Consultez ensuite les guides versionnés des API et des normes d’infrastructure financière.', compare: 'Comparaison des pays et institutions', compareText: 'Comparez les indicateurs de la Banque mondiale, les bilans des banques assurées par la FDIC et les registres institutionnels officiels.', compareLink: 'Ouvrir l’espace de comparaison', guides: 'Guides de mise en œuvre des API et des normes', guidesText: 'Références versionnées et étapes pratiques pour OpenAPI, SDMX, OAuth, FAPI et ISO 20022.', guidesLink: 'Consulter les guides de mise en œuvre' }
 };
 const researchToolsCopy = researchToolsCopyByLocale[locale as keyof typeof researchToolsCopyByLocale] ?? researchToolsCopyByLocale.en;
+const creatorCreditCopy = {
+  en: 'Designed and curated by',
+  fa: 'طراحی و گردآوری توسط',
+  ar: 'تصميم وإعداد',
+  'zh-cn': '设计与策划',
+  es: 'Diseñado y seleccionado por',
+  hi: 'डिज़ाइन और संकलन',
+  fr: 'Conçu et sélectionné par',
+}[locale] ?? 'Designed and curated by';
 
 ---
 <BaseLayout lang={lang} dir={dir} title={title + ' | Awesome Banking'} description={description}>
@@ -64,6 +73,7 @@ const researchToolsCopy = researchToolsCopyByLocale[locale as keyof typeof resea
       <div class="hero-inner-v2">
         <p class="eyebrow"><span class="eyebrow-line"></span>{eyebrow}</p>
         <h1>{title}</h1>
+        <p class="hero-credit">{creatorCreditCopy} <a href="https://www.instagram.com/saeed_varvaee/" target="_blank" rel="me noopener noreferrer" aria-label="Saeed Varvaee on Instagram">Saeed Varvaee</a></p>
         <p class="hero-copy">{intro}</p>
         <div class="hero-actions">
           <a class="button-primary" href={base + locale + '/knowledge/'}>{exploreLabel}<span aria-hidden="true">↗</span></a>
@@ -204,6 +214,7 @@ const researchToolsCopy = researchToolsCopyByLocale[locale as keyof typeof resea
 .eyebrow,.section-overline{display:flex;align-items:center;gap:.7rem;color:#c9a96b;font:600 .72rem var(--font-mono);letter-spacing:.14em;text-transform:uppercase}
 .eyebrow-line{width:28px;height:1px;background:#c9a96b}
 .hero-v2 h1{max-width:900px;margin:1.5rem 0 1.2rem;font-size:clamp(3.2rem,8vw,7.3rem);line-height:.98;letter-spacing:-.065em;font-weight:650}
+.hero-credit{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin:-.35rem 0 1.15rem;color:#c9b17c;font-size:clamp(.82rem,1.35vw,.98rem);font-weight:550;letter-spacing:.015em}.hero-credit a{color:#f3d99d;text-decoration:none;font-weight:750;text-underline-offset:4px;text-decoration-color:rgba(243,217,157,.45);transition:color .2s ease,text-decoration-color .2s ease}.hero-credit a:hover{color:#fff;text-decoration:underline;text-decoration-color:#f3d99d}.hero-credit a:focus-visible{outline:2px solid #f3d99d;outline-offset:4px;border-radius:2px}
 .hero-copy{max-width:690px;color:#c4ccda;font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.85}
 .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem}
 .button-primary,.button-secondary,.button-outline{display:inline-flex;align-items:center;justify-content:center;gap:1.4rem;min-height:52px;padding:.85rem 1.2rem;text-decoration:none;font-size:.9rem;font-weight:650;transition:transform .2s ease,border-color .2s ease,background .2s ease}
