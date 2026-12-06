@@ -29,7 +29,8 @@
     "check:bookshelf": "node scripts/check-bookshelf.mjs",
     "check:category-locales": "node scripts/check-category-locales.mjs",
     "check:catalogue-quality": "node scripts/check-catalogue-quality.mjs",
-    "check:open-banking-guide": "node scripts/check-open-banking-guide.mjs"
+    "check:open-banking-guide": "node scripts/check-open-banking-guide.mjs",
+    "check:careers": "node scripts/check-careers-guide.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
