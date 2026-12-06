@@ -460,3 +460,30 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
  :is(.knowledge-card,.resource-card,.dataset,.directory-card,.roadmap-item,.learning-grid>article,.glossary-resource-card){transition:none}
  :is(.knowledge-card,.resource-card,.dataset,.directory-card,.learning-grid>article):hover{transform:none}
 }
+
+
+/* WCAG 2.2 AA contrast corrections verified by full-route axe scans */
+.books-page .books-featured .section-head > .eyebrow,
+.category-page > .eyebrow { color:#795c25 !important; }
+.compare-tools-v2 .section-aside > span:nth-child(1),
+.home-section .section-aside > span:nth-child(1) { color:#795c25 !important; }
+.compare-tools-v2 .section-aside > span:nth-child(3),
+.home-section .section-aside > span:nth-child(3) { color:#596579 !important; }
+.compare-tools-v2 .section-main > .section-overline { color:#795c25 !important; }
+.comparison-section-alt .section-kicker,
+.comparison-help,
+.comparison-footnote { color:#475569 !important; }
+.research-feature > span,
+.publication-top,
+.publication-card dt,
+.software-heading,
+.software-card dt,
+.record-meta { color:#795c25 !important; }
+.repo-name,
+.publication-card .access-note,
+.roadmap-group-heading > div > p { color:#526174 !important; }
+.roadmap-index { color:#795c25 !important; }
+.catalog-source > a,
+.catalog-source .google-translate-link { display:inline-flex; align-items:center; min-height:28px; padding-block:.25rem; }
+.careers-table-wrap { max-width:100%; overflow-x:auto; }
+.careers-table-wrap:focus-visible { outline:3px solid var(--color-link); outline-offset:3px; }
