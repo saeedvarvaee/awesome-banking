@@ -74,7 +74,7 @@ CURATED_OVERRIDES = {
     "9781292240336": ("https://image.ceneostatic.pl/data/products/127582498/i-introduction-to-banking-barbara-casu.jpg", "Pearson third-edition cover via Ceneo book listing"),
     "9789811276323": ("https://image.slidesharecdn.com/29239790-250524091104-5704a6ec/75/The-Economics-Of-Banking-4th-Edition-Kent-Matthews-Kent-Matthew-1-2048.jpg", "World Scientific fourth-edition cover image"),
     "9781909170117": ("https://ak-asset.jarir.com/akeneo-prod/asset/m1images/4/3/438511.jpg", "Jarir sixth-edition cover image"),
-    "9781912184019": ("https://covers4.booksamillion.com/covers/bam/1/91/218/401/191218401X_b.jpg", "Books-A-Million fourth-edition cover image"),
+    "9781912184019": ("https://d16057n354qyo4.cloudfront.net/9781912184019.jpg?nextExtension=webp&version=1796593949", "Tertulia fourth-edition cover image"),
 }
 
 PALETTES = [
