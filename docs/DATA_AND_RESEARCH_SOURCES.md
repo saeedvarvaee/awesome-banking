@@ -38,8 +38,8 @@
 ## 4. Standards and regulatory references
 
 - [Basel Framework](https://www.bis.org/basel_framework/)
-- [CPMI publications](https://www.bis.org/committees/cpmi/overviewpubl.htm)
-- [Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/overviewpubl/d101a.htm)
+- [CPMI publications](https://www.bis.org/committees/cpmi/publications)
+- [Principles for Financial Market Infrastructures](https://www.bis.org/cpmi/publ/d101a.htm)
 - [FATF Recommendations](https://www.fatf-gafi.org/en/topics/fatf-recommendations.html)
 - [ISO 20022](https://www.iso20022.org/)
 - [EBA Single Rulebook](https://www.eba.europa.eu/regulation-and-policy/single-rulebook)

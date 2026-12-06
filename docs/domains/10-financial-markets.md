@@ -145,7 +145,7 @@ This domain is not a trading-strategy list. It connects instrument mechanics, is
 
 **Official learning and research**
 
-- [IOSCO — Securities Regulation Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO — Securities Regulation Principles](https://www.iosco.org/publications/?subsection=public_reportspubdocs/pdf/IOSCOPD154.pdf)
 - [BIS / CPMI — Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [World Federation of Exchanges — Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [SEC Investor.gov — Investment Products](https://www.investor.gov/introduction-investing/investing-basics/investment-products)
@@ -180,7 +180,7 @@ Start with market participants and legal claims, then learn instrument cash flow
 
 ### Primary reference links
 
-- [IOSCO Principles](https://www.iosco.org/library/index.cfm?section=pubdocspubdocs/pdf/IOSCOPD154.pdf)
+- [IOSCO Principles](https://www.iosco.org/publications/?subsection=public_reportspubdocs/pdf/IOSCOPD154.pdf)
 - [BIS CPMI-IOSCO PFMI](https://www.bis.org/committees/cpmi/pfmi/overview)
 - [WFE Statistics](https://www.world-exchanges.org/our-work/statistics)
 - [CME Education](https://www.cmegroup.com/education)

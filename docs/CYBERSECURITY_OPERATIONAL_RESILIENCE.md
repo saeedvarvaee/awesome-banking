@@ -494,7 +494,7 @@ Useful public references:
 - [ECB TIBER-EU](https://www.ecb.europa.eu/paym/cyber-resilience/tiber-eu/html/index.en.html)
 - [Bank of England operational resilience](https://www.bankofengland.co.uk/financial-stability/operational-resilience-of-the-financial-sector)
 - [BIS operational risk and resilience](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/orr)
-- [BIS CPMI-IOSCO cyber resilience](https://www.bis.org/committees/cpmi/overviewpubl/d146.htm)
+- [BIS CPMI-IOSCO cyber resilience](https://www.bis.org/cpmi/publ/d146.htm)
 - [Sheltered Harbor](https://shelteredharbor.org/)
 
 ### Publicly documented bank programmes and case studies
