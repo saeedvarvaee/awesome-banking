@@ -13,6 +13,15 @@ let checkedLinks = 0;
 let checkedSeoDocuments = 0;
 
 const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const amlFieldGuideTitles = {
+  en: 'AML, KYC and Financial Crime: Professional Field Guide',
+  fa: 'راهنمای تخصصی مبارزه با پول‌شویی، احراز هویت و جرایم مالی',
+  ar: 'مكافحة غسل الأموال واعرف عميلك والجرائم المالية: دليل مهني',
+  'zh-cn': '反洗钱、了解你的客户与金融犯罪专业指南',
+  es: 'Prevención del blanqueo, KYC y delitos financieros: guía profesional',
+  hi: 'धन शोधन-रोधी, ग्राहक पहचान और वित्तीय अपराध: पेशेवर मार्गदर्शिका',
+  fr: 'Lutte contre le blanchiment, KYC et criminalité financière : guide professionnel',
+};
 const requiredReadmes = ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.md', 'README.es.md', 'README.hi.md', 'README.fr.md'];
 if (!(await exists(path.join(distRoot, 'sitemap.xml')))) failures.push('Missing SEO asset: dist/sitemap.xml');
 for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, readme)))) failures.push('Missing language README: ' + readme);
@@ -248,6 +257,7 @@ for (const filePath of htmlFiles) {
   const expectedDir = routeLocale === 'fa' || routeLocale === 'ar' ? 'rtl' : 'ltr';
   if (htmlLang !== expectedHtmlLang) failures.push('Incorrect HTML language tag in ' + relative + ': expected ' + expectedHtmlLang + ', found ' + (htmlLang ?? '(missing)') + '.');
   if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
+  if (relative.endsWith(path.join('knowledge', 'aml-kyc', 'field-guide', 'index.html')) && !html.includes(amlFieldGuideTitles[routeLocale])) failures.push('AML/KYC field-guide heading is not localized for ' + routeLocale + ' in ' + relative + '.');
   const h1Count = (html.match(/<h1\b/gi) ?? []).length;
   if (h1Count !== 1) failures.push('Expected exactly one h1 in ' + relative + '; found ' + h1Count + '.');
   const title = html.match(/<title>\s*[^<]+\s*<\/title>/i);
