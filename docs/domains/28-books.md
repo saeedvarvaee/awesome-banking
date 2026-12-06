@@ -232,7 +232,7 @@ This list examines documented mechanisms including lobbying disclosures, campaig
 | <img src="https://covers.openlibrary.org/b/isbn/9780071806770-M.jpg" alt="Cover of The Financial Crisis and the Free Market Cure" width="84" /> | **[The Financial Crisis and the Free Market Cure](https://books.google.com/books?q=The+Financial+Crisis+and+the+Free+Market+Cure+John+A.+Allison)**<br/>John A. Allison | A market-oriented interpretation of crisis and regulation; compare competing accounts. |
 | <img src="https://covers.openlibrary.org/b/isbn/9781137525758-M.jpg" alt="Cover of Manias, Panics, and Crashes" width="84" /> | **[Manias, Panics, and Crashes](https://books.google.com/books?q=Manias%2C+Panics%2C+and+Crashes+Charles+P.+Kindleberger+and+Robert+Z.+Aliber)**<br/>Charles P. Kindleberger and Robert Z. Aliber | A classic comparative history of financial crises and their political-economic causes. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780691168357-M.jpg" alt="Cover of Fragile by Design" width="84" /> | **[Fragile by Design](https://books.google.com/books?q=Fragile+by+Design+Charles+W.+Calomiris+and+Stephen+H.+Haber)**<br/>Charles W. Calomiris and Stephen H. Haber | How political institutions shape banking systems, stability and financial crises. |
-| <img src="https://covers.openlibrary.org/b/isbn/9781788211963-M.jpg" alt="Cover of Banking on the State" width="84" /> | **[Banking on the State](https://books.google.com/https://edinburghuniversitypress.com/book-banking-on-the-state.html)**<br/>Mark K. Cassell | The political economy of Germany’s public savings banks, their institutional resilience and their role in regional credit provision. |
+| <img src="https://covers.openlibrary.org/b/isbn/9781788211963-M.jpg" alt="Cover of Banking on the State" width="84" /> | **[Banking on the State](https://edinburghuniversitypress.com/book-banking-on-the-state.html)**<br/>Mark K. Cassell | The political economy of Germany’s public savings banks, their institutional resilience and their role in regional credit provision. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780470768778-M.jpg" alt="Cover of Regulating Wall Street" width="84" /> | **[Regulating Wall Street](https://books.google.com/books?q=Regulating+Wall+Street+Viral+V.+Acharya%2C+Thomas+F.+Cooley%2C+Matthew+P.+Richardson+and+Ingo+Walter%2C+editors)**<br/>Viral V. Acharya, Thomas F. Cooley, Matthew P. Richardson and Ingo Walter, editors | Analysis of the Dodd-Frank Act and post-crisis financial regulation. |
 | <img src="https://covers.openlibrary.org/b/isbn/9780691120119-M.jpg" alt="Cover of The New Financial Order" width="84" /> | **[The New Financial Order](https://books.google.com/books?q=The+New+Financial+Order+Robert+J.+Shiller)**<br/>Robert J. Shiller | Risk management, financial innovation and the social purpose of financial markets. |
 | <img src="https://covers.openlibrary.org/b/isbn/9781843768746-M.jpg" alt="Cover of Financialization and the World Economy" width="84" /> | **[Financialization and the World Economy](https://books.google.com/books?q=Financialization+and+the+World+Economy+Gerald+A.+Epstein%2C+editor)**<br/>Gerald A. Epstein, editor | Research on financialization, policy choices and macroeconomic consequences. |
@@ -379,7 +379,7 @@ This expanded bibliography deliberately covers more than lending. It includes pr
 |---|---|---|
 | <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1630321412i/58889716.jpg" alt="Cover of The Pay Off" width="84" /> | **[The Pay Off](https://books.google.com/books?q=The+Pay+Off+Gottfried+Leibbrandt+Tim+Jones)**<br/>Gottfried Leibbrandt and Tim Jones | History and economics of the global payments industry. |
 - [Payments Systems in the U.S.](https://www.federalreserve.gov/paymentsystems.htm) — Federal Reserve educational and technical publications.
-- [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/cpmi/) — standards, reports, and research.
+- [BIS Committee on Payments and Market Infrastructures](https://www.bis.org/committees/cpmi/overview) — standards, reports, and research.
 - [SWIFT Standards](https://www.swift.com/standards) — financial messaging and standards.
 - [Open Banking resources](https://www.openbanking.org.uk/) — standards and ecosystem references.
 
@@ -395,7 +395,7 @@ This expanded bibliography deliberately covers more than lending. It includes pr
 | <img src="https://down-id.img.susercontent.com/file/561a7c3aa890093eb32071b7822fc6af" alt="Cover of The Truth Machine" width="84" /> | **[The Truth Machine](https://books.google.com/books?q=The+Truth+Machine+Michael+Casey+Paul+Vigna)**<br/>Michael J. Casey and Paul Vigna | Explores blockchain technology and its potential applications. |
 | <img src="https://covers.openlibrary.org/b/id/10315586-M.jpg" alt="Cover of Cryptoassets" width="84" /> | **[Cryptoassets](https://books.google.com/books?q=Cryptoassets+Burniske+Tatar)**<br/>Chris Burniske and Jack Tatar | Frameworks for understanding, valuing, and investing in cryptoassets. |
 | <img src="https://covers.openlibrary.org/b/id/11084591-M.jpg" alt="Cover of The Basics of Bitcoins and Blockchains" width="84" /> | **[The Basics of Bitcoins and Blockchains](https://books.google.com/books?q=The+Basics+of+Bitcoins+and+Blockchains+Antony+Lewis)**<br/>Antony Lewis | Accessible introduction to Bitcoin, blockchain systems, and cryptoassets. |
-- [BIS financial market infrastructure publications](https://www.bis.org/topics/fmi.htm) and [Project Agorá](https://www.bis.org/about/bisih/topics/fmis/agora.htm).
+- [BIS financial market infrastructure publications](https://www.bis.org/committees/cpmi/overview) and [Project Agorá](https://www.bis.org/about/innovation-hub/overviewtopics/fmis/agora.htm).
 
 #### 15. Accounting, audit, governance and compliance
 
@@ -484,7 +484,7 @@ Check each item's license, copyright notice, and reuse conditions.
 | [IIBI digital books](https://islamic-banking.com/browse-books/) | Islamic banking and finance titles digitized by the institute | Free titles as identified by IIBI |
 | [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) | Books and research on finance and development | Open-access items |
 | [IMF Publications](https://www.imf.org/en/Publications) | Financial stability, monetary policy, banking, and macroeconomics | Many reports free |
-| [BIS publications](https://www.bis.org/list/publ.htm) | Regulation, financial stability, payments, and monetary research | Many publications free |
+| [BIS publications](https://www.bis.org/publications) | Regulation, financial stability, payments, and monetary research | Many publications free |
 | [DOAB](https://www.doabooks.org/) | Peer-reviewed scholarly books | Open access |
 | [OAPEN](https://www.oapen.org/) | Academic books from participating publishers | Open access |
 | [Project Gutenberg](https://www.gutenberg.org/) | Public-domain historical texts | Free public-domain downloads |

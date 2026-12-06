@@ -58,7 +58,7 @@ Use each central bank's research, publications, statistics and working-paper pag
 | Bank of England | [Research](https://www.bankofengland.co.uk/research) | [Statistics](https://www.bankofengland.co.uk/statistics) |
 | Bank of Canada | [Research](https://www.bankofcanada.ca/research/) | [Statistics](https://www.bankofcanada.ca/rates/) |
 | Deutsche Bundesbank | [Research](https://www.bundesbank.de/en/publications/research) | [Statistics](https://www.bundesbank.de/en/statistics) |
-| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-statistics) | [Statistics](https://www.banque-france.fr/en/statistics) |
+| Banque de France | [Research](https://www.banque-france.fr/en/publications-and-statistics/publications) | [Statistics](https://www.banque-france.fr/en/statistics) |
 | Banca d'Italia | [Research and publications](https://www.bancaditalia.it/pubblicazioni/index.html) | [Statistics](https://www.bancaditalia.it/statistiche/index.html) |
 | Banco de España | [Research](https://www.bde.es/wbe/en/publicaciones/) | [Statistics](https://www.bde.es/wbe/en/estadisticas/) |
 | Swiss National Bank | [Research](https://www.snb.ch/en/publications) | [Data portal](https://data.snb.ch/en) |
@@ -224,7 +224,7 @@ Journal reputation is field-specific. Check current indexing, editorial policies
 - [Central Bank of the Islamic Republic of Iran](https://www.cbi.ir/) — monetary and banking statistics, policy publications, regulations and official releases. Confirm current publication location and series metadata.
 - [Monetary and Banking Research Institute (MBRI)](https://www.mbri.ac.ir/) — the Central Bank's specialist research institute; monetary economics, banking, financial stability and policy research.
 - [Journal of Monetary and Banking Research](https://ideas.repec.org/s/mbr/jmbres.html) — Persian and English research outputs indexed in RePEc/IDEAS.
-- [Journal of Money and Economy](https://ideas.repec.org/s/mbr/jmecon.html) — research associated with the Monetary and Banking Research Institute.
+- [Journal of Money and Economy](https://ideas.repec.org/s/eee/moneco.html) — research associated with the Monetary and Banking Research Institute.
 - [Statistical Center of Iran](https://www.amar.org.ir/) — official population, household, price and national statistical releases.
 - [Iranian National Tax Administration](https://www.intamedia.ir/) — official tax information and publications.
 - [Management and Planning Organization of Iran](https://www.mporg.ir/) — development plans, planning and budget-related material; check the current official portal.
@@ -252,7 +252,7 @@ Journal reputation is field-specific. Check current indexing, editorial policies
 
 - [World Bank Open Knowledge Repository](https://openknowledge.worldbank.org/) — books, reports and working papers on finance, development and economic policy.
 - [IMF eLibrary](https://www.elibrary.imf.org/) — IMF books, reports, journals and working papers; open access varies by item.
-- [BIS publications](https://www.bis.org/list/publ.htm) — free research papers, annual reports, statistical reviews and policy publications.
+- [BIS publications](https://www.bis.org/publications) — free research papers, annual reports, statistical reviews and policy publications.
 - [DOAB – Directory of Open Access Books](https://www.doabooks.org/) — peer-reviewed open-access academic books.
 - [OAPEN Library](https://www.oapen.org/) — open-access scholarly books.
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) — openly licensed textbooks, including economics and business.
@@ -338,7 +338,7 @@ Portraits are linked from institutional or university-hosted pages. Profiles are
 
 - [Xavier Freixas](https://www.upf.edu/web/xavier-freixas) — banking theory, financial intermediation and regulation.
 - [Allen N. Berger](https://www.american.edu/kogod/faculty/aberger.cfm) — bank efficiency, competition, financial stability and small-business lending.
-- [Philip Molyneux](https://www.bangor.ac.uk/staff/business/philip-molyneux) — banking markets, financial institutions and bank performance.
+- [Philip Molyneux](https://www.adu.ac.ae/research-adu/research-centers/profile-detail/prof.-philip-molyneux) — banking markets, financial institutions and bank performance.
 - [John O. S. Wilson](https://www.st-andrews.ac.uk/management/people/josw/) — banking, financial institutions and financial technology research.
 - [Arnoud W. A. Boot](https://www.uva.nl/en/profile/b/o/a.w.a.boot/a.w.a.boot.html) — financial intermediation, bank strategy and fintech.
 - [Anjan V. Thakor](https://olin.wustl.edu/EN-US/Faculty-Research/Faculty/Pages/FacultyDetail.aspx?username=thakor) — banking, financial institutions and corporate finance.
@@ -363,7 +363,7 @@ Portraits are linked from institutional or university-hosted pages. Profiles are
 ### 7.3 Financial stability, crises and systemic risk
 
 - [Markus K. Brunnermeier](https://markus.scholar.princeton.edu/) — financial crises, liquidity, macro-finance and systemic risk.
-- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-gorton) — banking panics, shadow banking and financial crises.
+- [Gary Gorton](https://som.yale.edu/faculty-research/faculty-directory/gary-b-gorton) — banking panics, shadow banking and financial crises.
 - [Andrew W. Lo](https://alo.mit.edu/) — financial markets, systemic risk and adaptive markets.
 - [Nobuhiro Kiyotaki](https://www.princeton.edu/~kiyotaki/) — credit cycles, liquidity and macroeconomics.
 - [Raghuram G. Rajan](https://www.chicagobooth.edu/faculty/directory/r/raghuram-rajan) — banking, financial development and financial-sector incentives.
@@ -398,10 +398,10 @@ For a researcher profile, record the person's official institutional page, ORCID
 
 These are useful for monitoring debates and discovering research. They are secondary sources and should not replace original papers or official data.
 
-- [BIS speeches and media](https://www.bis.org/speeches/index.htm) — central-bank and financial-stability perspectives.
+- [BIS speeches and media](https://www.bis.org/speeches) — central-bank and financial-stability perspectives.
 - [IMF Podcasts](https://www.imf.org/en/News/Podcasts) — macroeconomic and financial policy discussions.
 - [Federal Reserve podcasts and events](https://www.federalreserve.gov/newsevents.htm) — speeches, seminars and policy events.
-- [Bank of England events](https://www.bankofengland.co.uk/events) — research seminars and policy discussions.
+- [Bank of England events](https://www.bankofengland.co.uk/events/upcoming-events) — research seminars and policy discussions.
 - [VoxEU](https://cepr.org/voxeu) — research-based policy commentary from economists.
 - [ProMarket](https://www.promarket.org/) — research and debate on competition, markets and regulation.
 - [The Conversation](https://theconversation.com/) — expert-authored explanatory analysis; check underlying studies.
@@ -565,7 +565,7 @@ A strong banking research programme should connect institutional detail with eco
 - [CEPR events](https://cepr.org/events)
 - [ECB research events](https://www.ecb.europa.eu/pub/conferences/html/index.en.html)
 - [Federal Reserve events](https://www.federalreserve.gov/newsevents.htm)
-- [Bank of England events](https://www.bankofengland.co.uk/events)
+- [Bank of England events](https://www.bankofengland.co.uk/events/upcoming-events)
 - [AEA annual meeting](https://www.aeaweb.org/conference/)
 - [European Finance Association annual meeting](https://european-finance.org/)
 - [Financial Management Association annual meeting](https://www.fma.org/)
