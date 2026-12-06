@@ -41,7 +41,7 @@ for (const item of publications) {
   if (!item.doi && !item.identifier) warnings.push('Publication has no DOI or institutional identifier: '+item.id);
 }
 for (const [doi,count] of duplicateDois) if(count>1) failures.push('Duplicate DOI: '+doi);
-const normalizeTitle = value => (value ?? '').normalize('NFKC').toLocaleLowerCase('en').replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();
+const normalizeTitle = value => (value ?? '').normalize('NFKC').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const crossrefResults = await Promise.all(publications.filter(item => item.doi && item.metadataUrl?.includes('api.crossref.org/works/')).map(async item => {
   try {
     const response = await fetch(item.metadataUrl, { headers: { 'User-Agent': 'Awesome-Banking-Metadata-Audit/1.0 (https://github.com/saeedvarvaee/awesome-banking)' }, signal: AbortSignal.timeout(12000) });
