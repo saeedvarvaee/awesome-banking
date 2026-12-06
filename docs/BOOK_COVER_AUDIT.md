@@ -1,6 +1,6 @@
 # Book cover and bibliographic metadata audit
 
-Audit date: 2026-12-06
+Audit date: 2026-12-07
 
 ## Scope and source of truth
 
@@ -63,3 +63,22 @@ Four record-level corrections were applied to both source files:
 - Remote image availability and image-content matching remain separate review tasks.
 
 The automated bookshelf check verifies source parity, row structure, ISBN-13 checksum validity, per-row ISBN/cover consistency, and the existence and correct base-path construction of local fallback assets.
+
+
+## Section 01 image-resolution pipeline
+
+The Section 01 page now uses a build-time Python resolver, `scripts/resolve-book-covers.py`, rather than assuming that a syntactically present remote image URL is a working book cover.
+
+For each of the 50 books, the resolver:
+
+1. Uses the ISBN-13 where the canonical cover record provides one.
+2. Looks up a matching volume in Google Books and checks title and author overlap before accepting its image.
+3. Falls back to the Open Library ISBN or catalogue cover endpoint.
+4. Downloads and validates the returned image bytes, then stores the image under `public/images/book-covers/banking-fundamentals/`.
+5. Creates a title-specific, clearly labelled original SVG catalogue artwork only when a real publisher/library cover cannot be retrieved.
+
+The Astro bookshelf consumes the generated `src/data/book-cover-manifest.json`. This keeps deployed cover images local to the static site and avoids depending on third-party image hosts at reader page-load time. The resolver is run before the quality-gate build and the dedicated Lighthouse build.
+
+Each build emits `reports/book-cover-audit.json`, with one record per book, the selected source, local asset path, and a distinction between `publisher-cover` and `generated-placeholder`. The CI artifact is the authoritative measurement of actual cover retrieval for that build. A generated placeholder is never counted as a publisher cover and its artwork explicitly says that it is not the publisher's cover.
+
+The resolver uses only Python's standard library and does not require an API key or a paid service. If a catalogue endpoint is unavailable, the build still produces a complete set of 50 local images using the labelled original artwork, while the audit records the reduced real-cover coverage. This preserves a complete, stable visual layout without making a false claim that every image is an authentic edition cover.
