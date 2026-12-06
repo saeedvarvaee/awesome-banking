@@ -57,7 +57,7 @@ The current main revision is `c8c85aa169ed921fec8ce6c0b3c61e2f263e0427`. It incl
 
 ### Independent review requirement
 
-The active ruleset requires one approval, dismissal of stale approvals, approval of the latest reviewable push, conversation resolution and up-to-date branches. A PR authored by the repository owner needs approval from another account. Do not self-approve or bypass this requirement.
+The live ruleset requires pull requests, stale-approval dismissal, conversation resolution and up-to-date branches, but it currently requires zero approving reviews and does not require approval of the latest reviewable push. Obtain an independent review as repository policy until the ruleset is updated. Do not self-approve or claim GitHub enforces an approval that the live ruleset does not require.
 
 ## Merge and release acceptance
 
