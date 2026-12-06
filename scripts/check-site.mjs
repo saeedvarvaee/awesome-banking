@@ -288,7 +288,7 @@ for (const filePath of htmlFiles) {
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
   if (relative === '404.html') {
     if (canonical !== 'https://saeedvarvaee.github.io/awesome-banking/404.html') failures.push('404 fallback must use its real static-file canonical URL.');
-    if (!/\\bnoindex\\b/i.test(metaContent(html, 'robots', 'name') ?? '')) failures.push('404 fallback must be excluded from search indexing.');
+    if (!/\bnoindex\b/i.test(metaContent(html, 'robots', 'name') ?? '')) failures.push('404 fallback must be excluded from search indexing.');
   }
   const ogTitle = metaContent(html, 'og:title', 'property');
   const ogDescription = metaContent(html, 'og:description', 'property');
