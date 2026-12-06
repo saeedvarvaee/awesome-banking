@@ -223,8 +223,6 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
-
-<a id="project-007"></a>
 <details>
 <summary><strong>#007 · OpenBB</strong> — An open financial data and research platform for accessing and analysing market, economic and alternative datasets.</summary>
 
@@ -239,8 +237,6 @@ Licensing must be evaluated at dataset level. Open access, free API access, comm
 **Maintenance status:** Listing only; maintenance status not audited
 
 </details>
-
-<a id="project-071"></a>
 <details>
 <summary><strong>#071 · yfinance</strong> — A Python interface for retrieving publicly available Yahoo Finance market data.</summary>
 
