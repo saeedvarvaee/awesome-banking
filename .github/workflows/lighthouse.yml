@@ -1,0 +1,40 @@
+name: Lighthouse pull-request audit
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.4'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build pull-request version
+        run: npm run build
+      - name: Run Lighthouse against the pull-request build
+        run: npx --yes @lhci/cli@0.15.1 autorun --config=.lighthouserc-pr.json
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-pr-reports
+          path: reports/lighthouse-pr/
+          if-no-files-found: warn
+          retention-days: 14
