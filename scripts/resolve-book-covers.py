@@ -70,6 +70,10 @@ CURATED_OVERRIDES = {
     "9780899826820": ("https://images.isbndb.com/covers/9906883482508.jpg", "ISBNdb cover image, matched to ABA seventh edition"),
     "9781118660195": ("https://www.worten.pt/i/e19522ce06a526e33b8ed7f5b04a702353181bd4", "Worten book cover image, matching Wiley fourth edition"),
     "9780899827476": ("https://www.aba.com/-/media/images/cover-images/principles-of-banking.jpg?hash=10174F5E280506A8FD6655E3853883D0&rev=516ab5ef9e4e4a97beec5c779ea1a91e", "American Bankers Association official cover"),
+    "9781292240336": ("https://image.ceneostatic.pl/data/products/127582498/i-introduction-to-banking-barbara-casu.jpg", "Pearson third-edition cover via Ceneo book listing"),
+    "9789811276323": ("https://image.slidesharecdn.com/29239790-250524091104-5704a6ec/75/The-Economics-Of-Banking-4th-Edition-Kent-Matthews-Kent-Matthew-1-2048.jpg", "World Scientific fourth-edition cover image"),
+    "9781909170117": ("https://ak-asset.jarir.com/akeneo-prod/asset/m1images/4/3/438511.jpg", "Jarir sixth-edition cover image"),
+    "9781912184019": ("https://covers4.booksamillion.com/covers/bam/1/91/218/401/191218401X_b.jpg", "Books-A-Million fourth-edition cover image"),
 }
 
 PALETTES = [
