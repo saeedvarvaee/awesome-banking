@@ -95,7 +95,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 ### Open-source projects and practical tools
 
-<a id="project-
+<a id="project-036"></a>
 <details>
 <summary><strong>#036 · Adorsys Ledgers</strong> — A reference implementation of deposit-account and core-banking services for open-banking scenarios.</summary>
 
@@ -111,7 +111,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 </details>
 
-<a id="project-
+<a id="project-039"></a>
 <details>
 <summary><strong>#039 · Apache Fineract</strong> — An Apache-licensed core-banking platform for customer, account, deposit, loan and servicing workflows.</summary>
 
@@ -127,7 +127,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 </details>
 
-<a id="project-
+<a id="project-040"></a>
 <details>
 <summary><strong>#040 · Mifos X</strong> — A digital financial-services stack and implementation ecosystem built around Fineract.</summary>
 
@@ -143,7 +143,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 </details>
 
-<a id="project-
+<a id="project-041"></a>
 <details>
 <summary><strong>#041 · Apache Fineract Backoffice UI</strong> — An Angular back-office interface for the Apache Fineract core-banking platform.</summary>
 
@@ -159,7 +159,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 </details>
 
-<a id="project-
+<a id="project-044"></a>
 <details>
 <summary><strong>#044 · Midaz</strong> — The supplied LerianStudio/midaz repository returned HTTP 404 during the automated GitHub API check; this link opens the organisation's repository directory for discovery.</summary>
 
@@ -171,7 +171,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 </details>
 
-<a id="project-
+<a id="project-045"></a>
 <details>
 <summary><strong>#045 · TigerBeetle</strong> — A high-performance database designed specifically for financial transaction recording and correctness.</summary>
 
@@ -187,7 +187,7 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 </details>
 
-<a id="project-
+<a id="project-046"></a>
 <details>
 <summary><strong>#046 · FinAegis Core Banking Prototype</strong> — A Laravel-based prototype illustrating accounts, multi-asset balances, payments and lending workflows.</summary>
 
