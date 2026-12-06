@@ -14,7 +14,7 @@ A global career directory covering banking, capital markets, financial services,
 
 ## 1. Banking Career Paths
 
-###  Retail, Consumer and Branch Banking
+### Retail, Consumer and Branch Banking
 - **Personal Banker / Relationship Banker** — customer onboarding, deposits, lending referrals, financial needs analysis and service controls.
 - **Branch Manager / Branch Operations Manager** — branch performance, staff leadership, cash controls, service quality and operational risk.
 - **Premier / Affluent Relationship Manager** — high-value customer relationships, deposits, investments, lending coordination and suitability.
@@ -23,7 +23,7 @@ A global career directory covering banking, capital markets, financial services,
 - **SME Banker / Small Business Relationship Manager** — working capital, business accounts, credit needs and cash management.
 - **Customer Experience Specialist** — complaints, service recovery, customer journeys, contact-centre operations and quality assurance.
 
-###  Corporate, Commercial and Institutional Banking
+### Corporate, Commercial and Institutional Banking
 - **Corporate Banking Analyst / Associate** — financial spreading, credit proposals, client research and transaction execution.
 - **Corporate Relationship Manager** — corporate coverage, client strategy, wallet share, cross-selling and credit coordination.
 - **Credit Analyst / Corporate Credit Officer** — borrower assessment, financial statements, ratings, covenants and credit memoranda.
@@ -36,7 +36,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Correspondent Banking Officer** — nostro/vostro relationships, payment corridors, due diligence, sanctions and counterparty limits.
 - **Financial Institutions Group (FIG) Analyst** — bank and non-bank financial institution coverage, peer analysis and interbank products.
 
-###  Investment Banking and Capital Markets
+### Investment Banking and Capital Markets
 - **Investment Banking Analyst / Associate** — valuation, financial modelling, pitchbooks, due diligence and transaction execution.
 - **M&A Analyst** — target screening, comparable companies, precedent transactions, DCF and deal process.
 - **Equity Capital Markets Analyst** — IPOs, follow-on offerings, equity issuance and investor materials.
@@ -52,7 +52,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Hedge Fund / Alternatives Analyst** — strategy research, portfolio analytics and manager due diligence.
 - **Custody / Securities Services Specialist** — safekeeping, corporate actions, fund administration and settlement.
 
-###  Treasury, ALM and Balance-Sheet Management
+### Treasury, ALM and Balance-Sheet Management
 - **Treasury Analyst / Dealer** — funding, liquidity, money markets, FX, securities and daily treasury operations.
 - **ALM Analyst** — repricing gaps, behavioural assumptions, liquidity gaps, EVE, NII and balance-sheet scenarios.
 - **Liquidity Risk Analyst** — LCR, NSFR, cash-flow projections, survival horizon and stress testing.
@@ -61,7 +61,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Funds Transfer Pricing Analyst** — funding curves, liquidity premiums, product profitability and balance-sheet incentives.
 - **Collateral / Repo Specialist** — secured funding, margining, collateral eligibility, haircuts and optimisation.
 
-###  Risk, Compliance and Financial Crime
+### Risk, Compliance and Financial Crime
 - **Enterprise Risk Analyst** — risk taxonomy, appetite, aggregation, reporting and governance.
 - **Credit Risk Modeler / Validator** — PD, LGD, EAD, scorecards, IFRS 9 ECL, backtesting and validation.
 - **Operational Risk Analyst** — RCSA, loss events, key risk indicators, control testing and scenario analysis.
@@ -76,7 +76,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Regulatory Reporting Analyst** — prudential returns, data reconciliation and regulatory submissions.
 - **Conduct Risk Specialist** — product governance, suitability, complaints and fair customer outcomes.
 
-###  Finance, Accounting, Audit and Control
+### Finance, Accounting, Audit and Control
 - **Financial Controller** — financial close, accounting policy, reconciliations, reporting and controls.
 - **FP&A Analyst** — budgets, forecasts, variance analysis and management reporting.
 - **Product Control Analyst** — P&L attribution, valuation controls and independent price verification.
@@ -86,7 +86,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Forensic Accountant** — financial investigations, fraud indicators and transaction tracing.
 - **Tax Specialist** — corporate tax, withholding, transfer pricing and financial-services tax.
 
-###  Digital Banking, FinTech and Product
+### Digital Banking, FinTech and Product
 - **Digital Banking Product Manager** — product strategy, discovery, roadmap, adoption, conversion and unit economics.
 - **Payments Product Manager** — cards, transfers, acquiring, issuing, wallets, payment APIs and scheme integrations.
 - **Open Banking / API Product Manager** — consent, API products, developer experience and partner integrations.
@@ -97,7 +97,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Digital Transformation Consultant** — target operating models, platform modernisation and delivery governance.
 - **UX Researcher / Service Designer** — user research, journey mapping, accessibility and usability testing.
 
-###  Banking Technology, Data and Cybersecurity
+### Banking Technology, Data and Cybersecurity
 - **Core Banking Analyst** — deposits, lending, general ledger, product configuration, integration and migration.
 - **Banking Software Engineer** — secure financial applications, APIs, distributed systems and reliability.
 - **Backend / API Engineer** — payment services, account services, identity and ledger integrations.
@@ -111,7 +111,7 @@ A global career directory covering banking, capital markets, financial services,
 - **Blockchain / Digital Asset Engineer** — smart contracts, custody integration, token standards and security audits.
 - **RWA / Tokenisation Specialist** — asset eligibility, legal-right mapping, issuance, custody, settlement and servicing.
 
-###  Regulation, Policy, Research and Development Finance
+### Regulation, Policy, Research and Development Finance
 - **Banking Supervision Analyst** — prudential reviews, supervisory data and monitoring.
 - **Financial Regulation Specialist** — regulatory analysis, consultation responses and implementation.
 - **Central Banking Economist** — monetary policy, inflation, financial stability and macroeconomic research.
