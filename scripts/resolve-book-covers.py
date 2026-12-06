@@ -452,7 +452,7 @@ def main() -> int:
         slug = f"{slug}-{hashlib.sha256(title.encode()).hexdigest()[:8]}"
         filename = f"{slug}.svg"
         PUBLIC.mkdir(parents=True, exist_ok=True)
-        (PUBLIC / filename).write_text(placeholder_svg(record, index), encoding="utf-8")
+        placeholder_svg(record, PUBLIC / filename, index)
         local_path = f"images/book-covers/banking-fundamentals/{filename}"
         manifest_entry.update({"path": local_path, "kind": "generated-placeholder", "source": "Awesome Banking original artwork (duplicate placeholder rejected)"})
         audit_entry.update({"kind": "generated-placeholder", "source": "Awesome Banking original artwork (duplicate placeholder rejected)", "local_path": local_path, "source_url": None})
