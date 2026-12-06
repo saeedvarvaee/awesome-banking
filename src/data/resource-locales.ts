@@ -5403,6 +5403,39 @@ const summaries: Record<string, ResourceSummary> = {
     'hi': "World Intellectual Property Organization: WIPO Lex — National Legislation Database। बैंकिंग और वित्तीय सेवाओं के क्षेत्र के लिए अनुसंधान संसाधन।",
     'fr': "World Intellectual Property Organization : WIPO Lex — National Legislation Database. Ressource de recherche destinée aux secteurs bancaire et financier.",
   },
+
+  'eu-psd3-procedure': {
+    fa: "پرونده رسمی پارلمان اروپا درباره روند قانون‌گذاری PSD3؛ وضعیت مرحله دوم را باید از آخرین به‌روزرسانی پرونده بررسی کرد.",
+    ar: "السجل الرسمي للبرلمان الأوروبي بشأن الإجراء التشريعي للتوجيه PSD3؛ يجب التحقق من مرحلة القراءة الثانية وفق آخر تحديث للملف.",
+    'zh-cn': "欧洲议会关于 PSD3 立法程序的官方记录；第二读程序状态应以该文件的最新更新为准。",
+    es: "Registro oficial del Parlamento Europeo del procedimiento legislativo de PSD3; el estado de la segunda lectura debe verificarse en la ficha actualizada.",
+    hi: "PSD3 की विधायी प्रक्रिया का यूरोपीय संसद का आधिकारिक रिकॉर्ड; दूसरी-पढ़ाई की स्थिति नवीनतम प्रक्रिया फ़ाइल से सत्यापित करें।",
+    fr: "Fiche officielle du Parlement européen sur la procédure législative PSD3; vérifier l’état de la deuxième lecture dans le dossier actualisé.",
+  },
+  'eu-psr-procedure': {
+    fa: "پرونده رسمی پارلمان اروپا درباره مقررات خدمات پرداخت اتحادیه اروپا و مراحل رسیدگی نهایی آن.",
+    ar: "السجل الرسمي للبرلمان الأوروبي بشأن لائحة خدمات الدفع الأوروبية ومراحلها التشريعية النهائية.",
+    'zh-cn': "欧洲议会关于欧盟支付服务条例及其最终立法步骤的官方程序记录。",
+    es: "Registro oficial del Parlamento Europeo sobre el Reglamento de Servicios de Pago de la UE y sus etapas legislativas finales.",
+    hi: "यूरोपीय संघ के भुगतान सेवा विनियमन और उसके अंतिम विधायी चरणों का यूरोपीय संसद का आधिकारिक रिकॉर्ड।",
+    fr: "Fiche officielle du Parlement européen sur le règlement européen relatif aux services de paiement et ses dernières étapes législatives.",
+  },
+  'eu-fida-procedure': {
+    fa: "پرونده رسمی روند قانون‌گذاری چارچوب دسترسی به داده‌های مالی اتحادیه اروپا؛ این پیشنهاد هنوز قانون نهایی نیست.",
+    ar: "السجل الرسمي للإجراء التشريعي لإطار الوصول إلى البيانات المالية في الاتحاد الأوروبي؛ لا يزال المقترح غير قانون نهائي.",
+    'zh-cn': "欧盟金融数据访问框架立法程序的官方记录；该提案尚未成为最终法律。",
+    es: "Registro oficial del procedimiento legislativo del marco europeo de acceso a datos financieros; la propuesta aún no es ley definitiva.",
+    hi: "यूरोपीय संघ के वित्तीय डेटा पहुँच ढाँचे की विधायी प्रक्रिया का आधिकारिक रिकॉर्ड; प्रस्ताव अभी अंतिम कानून नहीं है।",
+    fr: "Fiche officielle de la procédure législative du cadre européen d’accès aux données financières; la proposition n’est pas encore une loi définitive.",
+  },
+  'bis-project-aperta-report': {
+    fa: "گزارش BIS درباره نمونه آزمایشی تکمیل‌شده Project Aperta که در ۲۹ مه ۲۰۲۶ منتشر شد؛ این پروژه شبکه تولیدی زنده نیست.",
+    ar: "تقرير بنك التسويات الدولية عن النموذج التجريبي المكتمل لمشروع Aperta، نُشر في 29 مايو 2026؛ المشروع ليس شبكة إنتاجية عاملة.",
+    'zh-cn': "国际清算银行于2026年5月29日发布的 Project Aperta 完成报告；该项目是原型实验，并非运行中的生产网络。",
+    es: "Informe del BPI sobre el prototipo completado de Project Aperta, publicado el 29 de mayo de 2026; no es una red de producción activa.",
+    hi: "29 मई 2026 को प्रकाशित Project Aperta के पूर्ण प्रोटोटाइप पर BIS की रिपोर्ट; यह सक्रिय उत्पादन नेटवर्क नहीं है।",
+    fr: "Rapport de la BRI sur le prototype achevé de Project Aperta, publié le 29 mai 2026; il ne s’agit pas d’un réseau de production actif.",
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {

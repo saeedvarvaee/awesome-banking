@@ -4,7 +4,7 @@
   "reviewStatus": "pending-native-speaker-review",
   "sourceCategoryCount": 35,
   "sourceTopicCount": 659,
-  "sourceResourceCount": 673,
+  "sourceResourceCount": 677,
   "locales": {
     "fa": {
       "banking-fundamentals": {
@@ -5907,7 +5907,11 @@
       "regional-apra": "اداره مقررات احتیاطی استرالیا",
       "regional-rbnz": "بانک رزرو نیوزلند",
       "regional-countries-worldbank": "کشورها و اقتصادهای بانک جهانی",
-      "regional-wipo-lex": "WIPO Lex — پایگاه داده قوانین ملی"
+      "regional-wipo-lex": "WIPO Lex — پایگاه داده قوانین ملی",
+      "eu-psd3-procedure": "فرایند قانون‌گذاری دستورالعمل PSD3",
+      "eu-psr-procedure": "فرایند قانون‌گذاری مقررات خدمات پرداخت",
+      "eu-fida-procedure": "فرایند قانون‌گذاری چارچوب دسترسی به داده‌های مالی",
+      "bis-project-aperta-report": "گزارش نهایی پروژه آپرتا"
     },
     "ar": {
       "imf-online-learning": "التعلم عبر الإنترنت الخاص بصندوق النقد الدولي",
@@ -6582,7 +6586,11 @@
       "regional-apra": "هيئة التنظيم الاحترازية الأسترالية",
       "regional-rbnz": "بنك الاحتياطي النيوزيلندي",
       "regional-countries-worldbank": "دول واقتصادات البنك الدولي",
-      "regional-wipo-lex": "ويبو ليكس — قاعدة بيانات التشريعات الوطنية"
+      "regional-wipo-lex": "ويبو ليكس — قاعدة بيانات التشريعات الوطنية",
+      "eu-psd3-procedure": "الإجراء التشريعي للتوجيه PSD3",
+      "eu-psr-procedure": "الإجراء التشريعي للائحة خدمات الدفع",
+      "eu-fida-procedure": "الإجراء التشريعي لإطار الوصول إلى البيانات المالية",
+      "bis-project-aperta-report": "التقرير النهائي لمشروع أبيرتا"
     },
     "zh-cn": {
       "imf-online-learning": "国际货币基金组织在线学习",
@@ -7257,7 +7265,11 @@
       "regional-apra": "澳大利亚审慎监管局",
       "regional-rbnz": "新西兰储备银行",
       "regional-countries-worldbank": "世界银行国家和经济体",
-      "regional-wipo-lex": "WIPO Lex — 国家立法数据库"
+      "regional-wipo-lex": "WIPO Lex — 国家立法数据库",
+      "eu-psd3-procedure": "PSD3 指令立法程序",
+      "eu-psr-procedure": "支付服务条例立法程序",
+      "eu-fida-procedure": "金融数据访问框架立法程序",
+      "bis-project-aperta-report": "Aperta 项目最终报告"
     },
     "es": {
       "imf-online-learning": "Aprendizaje en línea del FMI",
@@ -7932,7 +7944,11 @@
       "regional-apra": "Autoridad Australiana de Regulación Prudencial",
       "regional-rbnz": "Banco de la Reserva de Nueva Zelanda",
       "regional-countries-worldbank": "Países y economías del Banco Mundial",
-      "regional-wipo-lex": "WIPO Lex — Base de datos sobre legislación nacional"
+      "regional-wipo-lex": "WIPO Lex — Base de datos sobre legislación nacional",
+      "eu-psd3-procedure": "Procedimiento legislativo de la Directiva PSD3",
+      "eu-psr-procedure": "Procedimiento legislativo del Reglamento de Servicios de Pago",
+      "eu-fida-procedure": "Procedimiento legislativo del marco de acceso a datos financieros",
+      "bis-project-aperta-report": "Informe final del proyecto Aperta"
     },
     "hi": {
       "imf-online-learning": "आईएमएफ ऑनलाइन लर्निंग",
@@ -8607,7 +8623,11 @@
       "regional-apra": "ऑस्ट्रेलियाई प्रूडेंशियल रेगुलेशन अथॉरिटी",
       "regional-rbnz": "न्यूज़ीलैंड का रिज़र्व बैंक",
       "regional-countries-worldbank": "विश्व बैंक के देश और अर्थव्यवस्थाएँ",
-      "regional-wipo-lex": "डब्ल्यूआईपीओ लेक्स - राष्ट्रीय विधान डेटाबेस"
+      "regional-wipo-lex": "डब्ल्यूआईपीओ लेक्स - राष्ट्रीय विधान डेटाबेस",
+      "eu-psd3-procedure": "PSD3 निर्देश का विधायी प्रक्रिया रिकॉर्ड",
+      "eu-psr-procedure": "भुगतान सेवा विनियमन की विधायी प्रक्रिया",
+      "eu-fida-procedure": "वित्तीय डेटा पहुँच ढाँचे की विधायी प्रक्रिया",
+      "bis-project-aperta-report": "प्रोजेक्ट अपर्टा की अंतिम रिपोर्ट"
     },
     "fr": {
       "imf-online-learning": "Apprentissage en ligne du FMI",
@@ -9282,7 +9302,11 @@
       "regional-apra": "Autorité australienne de régulation prudentielle",
       "regional-rbnz": "Banque de réserve de Nouvelle-Zélande",
       "regional-countries-worldbank": "Pays et économies de la Banque mondiale",
-      "regional-wipo-lex": "WIPO Lex — Base de données sur les législations nationales"
+      "regional-wipo-lex": "WIPO Lex — Base de données sur les législations nationales",
+      "eu-psd3-procedure": "Procédure législative de la directive PSD3",
+      "eu-psr-procedure": "Procédure législative du règlement sur les services de paiement",
+      "eu-fida-procedure": "Procédure législative du cadre d’accès aux données financières",
+      "bis-project-aperta-report": "Rapport final du projet Aperta"
     }
   },
   "sourceFingerprints": {
@@ -9996,7 +10020,11 @@
       "regional-apra": "ec81984f71542680",
       "regional-rbnz": "efc38ff5803b2537",
       "regional-countries-worldbank": "28366ba45b6c7b76",
-      "regional-wipo-lex": "b09ed3b934ee2441"
+      "regional-wipo-lex": "b09ed3b934ee2441",
+      "eu-psd3-procedure": "7f76570d02620bc9",
+      "eu-psr-procedure": "bf4ce8fcb3179006",
+      "eu-fida-procedure": "6dbc18de317f4030",
+      "bis-project-aperta-report": "d8b1444c9d08167b"
     }
   }
 }

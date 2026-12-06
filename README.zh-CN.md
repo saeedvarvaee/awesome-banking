@@ -46,7 +46,7 @@ Awesome Banking 是一个独立的开放知识项目，旨在系统整理银行�
 11. [支付与金融基础设施](docs/domains/11-payments-infrastructure.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/payments-infrastructure/)
 12. [数字银行与新型银行](docs/domains/12-digital-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/digital-banking/)
 13. [金融科技生态](docs/domains/13-fintech.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/fintech/)
-14. [开放银行与开放金融](docs/domains/14-open-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/open-banking/)
+14. [开放银行与开放金融](docs/domains/14-open-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/open-banking/) · [专题指南](docs/OPEN_BANKING_OPEN_FINANCE.md)
 15. [核心银行系统](docs/domains/15-core-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/core-banking/)
 16. [银行业人工智能](docs/domains/16-ai-banking.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/ai-banking/)
 17. [银行数据与分析](docs/domains/17-banking-data-analytics.md) · [网页](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/banking-data-analytics/)
