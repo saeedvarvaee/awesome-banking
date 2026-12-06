@@ -162,7 +162,8 @@ const renderCareersMarkdown = (markdown: string) => {
         rows += '<tr>' + headers.map((_header, index) => '<td>' + renderInlineMarkdown(values[index] ?? '') + '</td>').join('') + '</tr>';
         i++;
       }
-      output.push('<div class="careers-table-wrap" tabindex="0" role="region" aria-label={locale === 'fa' ? 'جدول فرصت‌های شغلی قابل پیمایش' : locale === 'ar' ? 'جدول الوظائف القابل للتمرير' : locale === 'zh-cn' ? '可滚动职位表' : locale === 'es' ? 'Tabla de carreras desplazable' : locale === 'hi' ? 'स्क्रॉल करने योग्य करियर तालिका' : locale === 'fr' ? 'Tableau des carrières défilant' : 'Scrollable careers table'}><table class="careers-table"><thead><tr>' + headers.map((cell) => '<th>' + renderInlineMarkdown(cell) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>');
+      const tableLabel = locale === 'fa' ? 'جدول فرصت‌های شغلی قابل پیمایش' : locale === 'ar' ? 'جدول الوظائف القابل للتمرير' : locale === 'zh-cn' ? '可滚动职位表' : locale === 'es' ? 'Tabla de carreras desplazable' : locale === 'hi' ? 'स्क्रॉल करने योग्य करियर तालिका' : locale === 'fr' ? 'Tableau des carrières défilant' : 'Scrollable careers table';
+      output.push('<div class="careers-table-wrap" tabindex="0" role="region" aria-label="' + tableLabel + '"><table class="careers-table"><thead><tr>' + headers.map((cell) => '<th>' + renderInlineMarkdown(cell) + '</th>').join('') + '</tr></thead><tbody>' + rows + '</tbody></table></div>');
       continue;
     }
     if (/^[-*]\s+/.test(line)) {
