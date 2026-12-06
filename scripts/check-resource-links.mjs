@@ -7,6 +7,8 @@ const read = (file) => readFile(path.join(root, file), 'utf8');
 const knowledge = await read('src/data/knowledge.ts');
 const publications = JSON.parse(await read('src/data/research-publications.json'));
 const software = JSON.parse(await read('src/data/software-comparison.json'));
+const openSourceProjects = JSON.parse(await read('src/data/open-source-projects.json'));
+const datasetsPage = await read('src/pages/[locale]/datasets/index.astro');
 const bookshelf = await read('src/content/bookshelf.md');
 const institutionDirectories = await read('src/data/institution-directories.ts');
 const monetaryInstitutions = await read('src/data/monetary-institutions.ts');
@@ -51,6 +53,13 @@ for (const item of publications) {
 for (const item of software) {
   entries.push({ id: item.id + '::repository', title: item.name, url: item.url, catalogue: 'software-comparison', linkType: 'repository' });
   if (item.releaseUrl) entries.push({ id: item.id + '::release', title: item.name + ' — release', url: item.releaseUrl, catalogue: 'software-comparison', linkType: 'release' });
+}
+for (const item of openSourceProjects) {
+  if (item.url) entries.push({ id: item.id, title: item.name, url: item.url, catalogue: 'open-source-projects', linkType: 'repository' });
+}
+let datasetIndex = 0;
+for (const match of datasetsPage.matchAll(/\b(?:apiUrl|sourceUrl|methodUrl):\s*'([^']+)'/g)) {
+  if (match[1].startsWith('https://')) entries.push({ id: 'dataset-source-' + (++datasetIndex), title: 'Dataset source ' + datasetIndex, url: match[1], catalogue: 'financial-datasets', linkType: 'dataset-source' });
 }
 let registerIndex = 0;
 for (const match of institutionDirectories.matchAll(/\b(?:url|apiUrl):\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
