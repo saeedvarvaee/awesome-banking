@@ -6,7 +6,7 @@ const dist = path.join(root, 'dist');
 const reportDir = path.join(root, 'reports');
 const sitemapPath = path.join(dist, 'sitemap.xml');
 const sitemap = await readFile(sitemapPath, 'utf8');
-const locations = [...sitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map((match) => match[1]);
+const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 if (locations.length === 0 || new Set(locations).size !== locations.length) {
   throw new Error('Release evidence cannot be generated: sitemap is empty or contains duplicate URLs.');
 }
@@ -29,7 +29,7 @@ for (const url of locations) {
     missing.push(url);
     continue;
   }
-  const relative = decodeURIComponent(parsed.pathname.slice(base.length)).replace(/^\\//, '');
+  const relative = decodeURIComponent(parsed.pathname.slice(base.length)).replace(/^\//, '');
   const target = path.join(dist, relative, 'index.html');
   try { await readFile(target); } catch { missing.push(url); }
 }
@@ -71,6 +71,6 @@ const evidence = {
 };
 await mkdir(reportDir, { recursive: true });
 const output = path.join(reportDir, 'release-evidence.json');
-await writeFile(output, JSON.stringify(evidence, null, 2) + '\\n');
+await writeFile(output, JSON.stringify(evidence, null, 2) + '\n');
 console.log('Release evidence generated: ' + output);
 console.log(JSON.stringify({ commit: evidence.commit, htmlDocuments: htmlFiles.length, sitemapUrls: locations.length, workflowRunUrl: evidence.workflowRunUrl }, null, 2));
