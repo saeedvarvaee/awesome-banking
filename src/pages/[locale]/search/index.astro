@@ -4,6 +4,7 @@ import SiteHeader from '../../../components/SiteHeader.astro';
 import { categories, resources } from '../../../data/knowledge';
 import { locales } from '../../../data/locales';
 import { localizedCategoryTitle, localizedCategoryDescription, localizedCategoryTopics } from '../../../data/category-locales';
+import { localizedResourceDescription, localizedResourceTitle } from '../../../data/resource-locales';
 
 export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
@@ -31,8 +32,8 @@ const categoryItems = categories.map((category) => ({
 }));
 const resourceItems = resources.map((resource) => ({
   kind: 'resource',
-  title: resource.title,
-  description: resource.description ?? '',
+  title: localizedResourceTitle(resource, locale),
+  description: localizedResourceDescription(resource, locale),
   keywords: [resource.publisher, resource.type, ...(resource.categories ?? [])].filter(Boolean).join(' '),
   href: resource.url,
   label: copy.resources,
