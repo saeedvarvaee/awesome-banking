@@ -21,6 +21,7 @@ const sampleSuffixes = new Set([
   'knowledge/',
   'resources/',
   'knowledge/books/',
+  'books/',
   'comparisons/',
   'institution-registers/',
   'research/publications/',
@@ -108,9 +109,28 @@ async function inspectLayout(page, url, width, height) {
         && getComputedStyle(image).aspectRatio === 'auto')
       .map(image => image.currentSrc || image.src)
       .slice(0, 20),
+    overflowCandidates: [...document.querySelectorAll('body *')]
+      .map(element => {
+        const rect = element.getBoundingClientRect();
+        const style = getComputedStyle(element);
+        return {
+          tag: element.tagName.toLowerCase(),
+          className: typeof element.className === 'string' ? element.className : '',
+          id: element.id || '',
+          left: Math.round(rect.left),
+          right: Math.round(rect.right),
+          width: Math.round(rect.width),
+          scrollWidth: element.scrollWidth,
+          clientWidth: element.clientWidth,
+          minWidth: style.minWidth,
+          whiteSpace: style.whiteSpace,
+        };
+      })
+      .filter(item => item.right > width + 2 || item.left < -2 || item.scrollWidth > item.clientWidth + 2)
+      .slice(0, 12),
   }));
   if (result.documentWidth > width + 2 || result.bodyWidth > width + 2) {
-    fail(url, width + 'px viewport has horizontal overflow (document=' + result.documentWidth + ', body=' + result.bodyWidth + ')');
+    fail(url, width + 'px viewport has horizontal overflow (document=' + result.documentWidth + ', body=' + result.bodyWidth + '); candidates=' + JSON.stringify(result.overflowCandidates));
   }
   if (!result.viewport.includes('width=device-width')) fail(url, width + 'px viewport is missing responsive viewport metadata');
   if (result.h1 !== 1) fail(url, width + 'px viewport has ' + result.h1 + ' h1 elements');
