@@ -67,6 +67,7 @@ const totals = {
   keyboardSkipLinkChecks: 0,
   languageSwitchChecks: 0,
   screenshots: 0,
+  searchBehaviorChecks: 0,
   pageErrors: 0,
   axeCritical: 0,
   axeSerious: 0,
@@ -253,6 +254,49 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: Math.min(concurrency, testUrls.length) }, worker));
+
+async function checkSearchBehavior(locale, queries) {
+  const page = await context.newPage();
+  const url = new URL(locale + '/search/', base).toString();
+  try {
+    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!response || response.status() !== 200) {
+      fail(url, 'search route did not return HTTP 200');
+      return;
+    }
+    const input = page.locator('#global-search-input');
+    const visibleCount = async () => page.locator('.search-result:not([hidden])').count();
+    for (const query of queries) {
+      await input.fill(query.value);
+      const visible = await visibleCount();
+      if (query.expected === 'some' && visible < 1) fail(url, 'search query "' + query.value + '" returned no results');
+      if (query.expected === 'none' && visible !== 0) fail(url, 'search query "' + query.value + '" should return no results, found ' + visible);
+      const announced = await page.locator('#search-result-count').innerText();
+      if (!announced.includes(String(visible))) fail(url, 'live result count does not match visible search results for "' + query.value + '"');
+      totals.searchBehaviorChecks += 1;
+    }
+    await page.goto(url + '?q=' + encodeURIComponent(queries[0].value), { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const prefilled = await page.locator('#global-search-input').inputValue();
+    if (prefilled !== queries[0].value) fail(url, 'search query parameter was not restored into the search field');
+    const visibleAfterReload = await visibleCount();
+    if (visibleAfterReload < 1) fail(url, 'search query parameter did not filter results after reload');
+    totals.searchBehaviorChecks += 1;
+  } catch (error) {
+    fail(url, 'search behavior test exception: ' + String(error?.message ?? error));
+  } finally {
+    await page.close();
+  }
+}
+await checkSearchBehavior('en', [
+  { value: 'liquidity', expected: 'some' },
+  { value: 'Basel', expected: 'some' },
+  { value: 'no-such-banking-term-xyz-9482', expected: 'none' },
+]);
+await checkSearchBehavior('fa', [
+  { value: 'نقدینگی', expected: 'some' },
+  { value: 'بازل', expected: 'some' },
+  { value: 'عبارت-ناموجود-۹۸۴۲', expected: 'none' },
+]);
 await browser.close();
 
 const report = {
