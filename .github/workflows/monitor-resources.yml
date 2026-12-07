@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/monitor-resources.yml'
       - 'scripts/check-resource-links.mjs'
+      - 'scripts/check-repository-health.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
       - 'src/data/research-publications.json'

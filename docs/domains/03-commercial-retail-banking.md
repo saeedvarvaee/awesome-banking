@@ -190,7 +190,7 @@ A credible financial model links customer growth to account activity, deposit ba
 - [CFPB — Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
 - [EBA — Consumer Trends Report 2024/25](https://eba.europa.eu/sites/default/files/2025-03/514b651f-091b-42d3-b738-1fae79264044/Consumer%20Trends%20Report%202024-2025.pdf)
 - [IFC — MSME Finance Gap Report 2026](https://www.ifc.org/en/insights-reports/2026/msme-finance-gap-in-emerging-markets-and-developing-economies)
-- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-the-smallest-firms-finance-works-for-nano-micro-and-small)
+- [CGAP — Finance for nano, micro and small enterprises](https://www.cgap.org/research/publication/big-futures-for-smallest-firms-finance-works-for-nano-micro-and-small)
 - [American Bankers Association](https://www.aba.com/)
 - [ABA Banking Basics Suite](https://www.aba.com/training-events/online-training/banking-basics-suite) — 12 courses on bank products, deposits, lending, payments and customer relationships.
 - [ABA Banking Fundamentals](https://www.aba.com/training-events/online-training/banking-fundamentals) — instructor-guided courses on the banking industry, lines of business and customer relationships.
