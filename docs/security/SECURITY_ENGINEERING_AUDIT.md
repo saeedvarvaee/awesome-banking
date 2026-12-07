@@ -1,7 +1,7 @@
 # Security Engineering Audit
 
 **Snapshot:** 2026-12-07  
-**Baseline SHA:** `c8c85aa169ed921fec8ce6c0b3c61e2f263e0427`
+**Baseline SHA:** `24745c327739181d0a962888a3cec4554a0ac8fa`
 
 ## Threat model
 
@@ -34,7 +34,7 @@ These controls reduce selected risks but do not prove that the entire applicatio
 - Keep workflow permissions least-privilege and explicit.
 - Avoid `pull_request_target` for workflows that execute untrusted pull-request code.
 - Pin external Actions to full commit SHAs.
-- Keep npm dependencies locked and review `npm audit`/Dependabot advisories.
+- Keep npm dependencies locked and review `npm audit`/Dependabot advisories. This engineering branch adds a blocking `npm audit --audit-level=high` check against the committed lockfile after `npm ci`; the result remains pending until the branch workflow executes.
 - Avoid unsafe dynamic HTML. Escape or sanitize user-controlled content before HTML rendering.
 - Validate URL schemes and destinations before generating links.
 - Use `rel="noopener noreferrer"` for external links opened in a new tab.
