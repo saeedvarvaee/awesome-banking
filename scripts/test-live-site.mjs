@@ -94,7 +94,7 @@ function screenshotName(route, width) {
 async function inspectLayout(page, url, width, height) {
   await page.setViewportSize({ width, height });
   await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-  const result = await page.evaluate(() => ({
+  const result = await page.evaluate((viewportWidth) => ({
     width: window.innerWidth,
     documentWidth: document.documentElement.scrollWidth,
     bodyWidth: document.body.scrollWidth,
@@ -128,7 +128,7 @@ async function inspectLayout(page, url, width, height) {
       })
       .filter(item => item.right > width + 2 || item.left < -2 || item.scrollWidth > item.clientWidth + 2)
       .slice(0, 12),
-  }));
+  }), width);
   if (result.documentWidth > width + 2 || result.bodyWidth > width + 2) {
     fail(url, width + 'px viewport has horizontal overflow (document=' + result.documentWidth + ', body=' + result.bodyWidth + '); candidates=' + JSON.stringify(result.overflowCandidates));
   }
