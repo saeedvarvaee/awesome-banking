@@ -126,7 +126,7 @@ async function inspectLayout(page, url, width, height) {
           whiteSpace: style.whiteSpace,
         };
       })
-      .filter(item => item.right > width + 2 || item.left < -2 || item.scrollWidth > item.clientWidth + 2)
+      .filter(item => item.right > viewportWidth + 2 || item.left < -2 || item.scrollWidth > item.clientWidth + 2)
       .slice(0, 12),
   }), width);
   if (result.documentWidth > width + 2 || result.bodyWidth > width + 2) {
