@@ -67,8 +67,10 @@ async function check(entry) {
       });
     }
     const status = response.status;
+    const finalUrl = response.url;
     const outcome = classifyHttpStatus(status);
-    return { ...entry, status, outcome, finalUrl: response.url, elapsedMs: Date.now() - started };
+    try { await response.body?.cancel(); } catch {}
+    return { ...entry, status, outcome, finalUrl, elapsedMs: Date.now() - started };
   } catch (error) {
     return { ...entry, status: null, outcome: 'inconclusive', error: String(error?.message ?? error), elapsedMs: Date.now() - started };
   }
