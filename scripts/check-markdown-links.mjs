@@ -48,13 +48,17 @@ const concurrency = 6;
 async function check(entry) {
   const started = Date.now();
   try {
+    const host = new URL(entry.url).hostname.toLowerCase();
+    const isGitHubHtml = host === 'github.com' || host === 'www.github.com';
+    // GitHub repository HTML pages can reject HEAD and ranged GET requests even
+    // when the normal page is public. Use a normal GET for those pages.
     let response = await fetch(entry.url, {
-      method: 'HEAD',
+      method: isGitHubHtml ? 'GET' : 'HEAD',
       redirect: 'follow',
       signal: AbortSignal.timeout(18000),
       headers: { 'User-Agent': 'Awesome-Banking-Markdown-Link-Audit/1.0 (+https://github.com/saeedvarvaee/awesome-banking)', Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' },
     });
-    if ([400, 403, 404, 405, 410, 429].includes(response.status)) {
+    if (!isGitHubHtml && [400, 403, 404, 405, 410, 429].includes(response.status)) {
       response = await fetch(entry.url, {
         method: 'GET',
         redirect: 'follow',
