@@ -4,6 +4,7 @@
       "staticDistDir": "dist",
       "url": [
         "http://localhost:8080/en/",
+        "http://localhost:8080/zh-cn/",
         "http://localhost:8080/en/knowledge/",
         "http://localhost:8080/en/knowledge/books/",
         "http://localhost:8080/fa/knowledge/books/",
