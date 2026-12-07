@@ -533,3 +533,13 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
 .scope-item-v2 > span,
 .glossary-index a span,
 .data-page .dataset dt { color:#76551f !important; }
+
+
+/* Contrast corrections verified by the full-route axe report. */
+.audience-pathway-index,
+.featured-card .card-topics,
+.open-source-index a span,
+.book-meta > span,
+.bookshelf-copy > .section-overline,
+.library-cta > div > .section-overline { color:#76551f !important; }
+.canonical-topic { color:#526174 !important; }
