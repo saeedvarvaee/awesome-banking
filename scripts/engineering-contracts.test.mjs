@@ -12,7 +12,7 @@ test('package declares a supported Node runtime and reproducible npm scripts', a
   assert.equal(pkg.packageManager?.split('@')[0] ?? 'npm', 'npm');
   assert.equal(lock.name, pkg.name);
   assert.ok(lock.lockfileVersion >= 3);
-  for (const script of ['check', 'build', 'test:unit', 'test:site', 'check:action-pins']) {
+  for (const script of ['check', 'build', 'test:unit', 'test:site', 'check:action-pins', 'security:audit']) {
     assert.ok(pkg.scripts?.[script], `Missing required package script: ${script}`);
   }
 });
@@ -59,4 +59,12 @@ test('workflow sources avoid pull_request_target and broad write-all permissions
     assert.doesNotMatch(source, /pull_request_target:/, name + ' must not execute untrusted PR code with privileged context');
     assert.doesNotMatch(source, /permissions:\s*write-all/, name + ' must not request write-all permissions');
   }
+});
+
+test('quality gate audits the exact lockfile dependency tree after npm ci', async () => {
+  const pkg = await readJson('package.json');
+  const workflow = await read('.github/workflows/quality-gate.yml');
+  assert.equal(pkg.scripts?.['security:audit'], 'npm audit --audit-level=high');
+  assert.match(workflow, /npm ci --no-audit --no-fund/);
+  assert.match(workflow, /name: Audit the locked dependency tree for high and critical advisories[\s\S]*?run: npm run security:audit/);
 });

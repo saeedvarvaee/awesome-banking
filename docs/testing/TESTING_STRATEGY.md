@@ -15,7 +15,7 @@ This document describes the test layers that exist in the repository and the add
 | Static output | `npm run build`, `npm run test:site` | Generated routes, metadata, assets, internal links and static accessibility assertions |
 | Workflow security | `check:action-pins`, CodeQL and workflow permissions | Selected supply-chain and source-analysis controls |
 | Lighthouse | Existing Lighthouse workflows | Lab performance, accessibility, best-practice and SEO diagnostics |
-| Browser E2E | Not present in the baseline `package.json`; a full-route Playwright workflow is proposed in open PR #258 | Real browser behavior, viewport checks and axe results when merged and passing |
+| Browser E2E | Not present in the baseline `package.json`; overlapping full-route Playwright/axe implementations are open in PRs #263 and #258 (with older related work in #184, #197 and #250) | Real browser behavior, viewport checks and axe results only after one consolidated implementation is merged and passes on the target SHA |
 
 ## Regression principles
 
@@ -51,7 +51,7 @@ Other catalogue-specific commands are listed in `package.json`. Run the relevant
 
 ## Browser test coverage
 
-The baseline branch does not declare a browser-test script in `package.json`. PR #258 introduces a Playwright-based full-route browser workflow. Until that work is merged and passes on the exact main revision, browser coverage must be described as pending rather than an existing main-branch guarantee.
+The baseline branch does not declare a browser-test script in `package.json`. PR #263 contains a newer Playwright/axe implementation, while PR #258 also contains overlapping browser workflow and runner files. Older PRs #184, #197 and #250 overlap the same paths. Do not merge these independently: select one implementation, rebase it onto the current main SHA, reconcile its route and accessibility fixes with the other changes, then run it on the resulting commit. Until that work is merged and passes on the exact main revision, browser coverage must be described as pending rather than an existing main-branch guarantee.
 
 A complete browser suite should include:
 
