@@ -89,54 +89,107 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 
 ---
 
-### Digital-asset taxonomy and financial claims
+---
 
-- Native cryptoassets, protocol tokens and utility or governance tokens
-- Stablecoins: fiat-backed, commodity-backed, crypto-collateralised and algorithmic designs
-- Tokenized bank deposits, tokenized central-bank reserves and CBDCs
-- Tokenized bonds, funds, equities, private credit, real estate, commodities and receivables
-- Legal ownership, issuer liability, redemption rights, custody and insolvency treatment
+---
 
-### Protocols, cryptography and engineering
+### Monetary institutions, mandates and operating frameworks
 
-- Hash functions, digital signatures, Merkle trees and public-key infrastructure
-- UTXO and account-based ledger models
-- Public, private, permissioned, consortium and hybrid DLT
-- Proof of Work, Proof of Stake, BFT, Proof of Authority, finality and fork choice
-- Bitcoin Core, Ethereum, EVM, execution clients, validators and nodes
-- Solidity, ERC standards, smart-contract testing, fuzzing and security audits
-- Wallets, hardware custody, multisignature, MPC, identity and recovery
-- Oracles, bridges, interoperability, indexing and blockchain analytics
+Central banks differ in legal mandate, ownership, governance, monetary regime, financial-system structure and the allocation of supervisory powers. A central bank may supervise banks directly, share supervision with a separate authority, or focus on monetary policy and payment-system oversight while another agency conducts prudential supervision. Never infer the supervisory perimeter from the institution's name.
 
-### Institutional banking and tokenization
+A mandate usually combines some subset of price stability, monetary stability, financial stability, currency issuance, payment-system oversight and support for general economic policy. The legal hierarchy matters: constitutional provisions, central-bank statutes, banking laws, government remits and operational regulations can allocate powers differently. Independence is multidimensional. Instrument independence, goal independence, personnel arrangements, budgetary autonomy and limits on monetary financing should be analysed separately rather than reduced to a single score.
 
-- Tokenized deposits, wholesale CBDC and unified-ledger architectures
-- Atomic delivery-versus-payment and payment-versus-payment
-- Programmable payments, cross-border settlement and liquidity management
-- Tokenized securities, fund units, repo, collateral and corporate actions
-- RWA legal structuring, SPVs, custodians, transfer agents and authoritative registers
-- Issuance, distribution, transfer restrictions, servicing, redemption and default
-- Privacy-preserving compliance, AML/CFT, sanctions and Travel Rule
+### Key terminology and distinctions
 
-### Regulation, market structure and economics
+- **Monetary policy framework:** the institutional strategy linking the central bank's mandate, nominal anchor, decision process, operating target, instruments and communication.
+- **Nominal anchor:** the variable used to stabilise the price level or nominal expectations, such as an inflation target, exchange-rate peg or monetary aggregate.
+- **Operating target:** the short-term variable the central bank seeks to control directly, commonly an overnight interest rate or reserve-market condition.
+- **Policy rate:** an administered rate or target rate used to signal and transmit the monetary-policy stance. It is not necessarily the rate at which every bank or household borrows.
+- **Corridor system:** standing lending and deposit facilities place bounds around overnight market rates. A floor system instead uses ample remunerated reserves to anchor short-term rates near the administered deposit/reserve rate.
+- **Open-market operation (OMO):** a central-bank transaction, often repo or outright purchase/sale, used to manage reserve conditions and implement policy.
+- **Autonomous liquidity factor:** a balance-sheet item that changes reserves independently of the central bank's discretionary monetary operation, such as currency demand or government deposits.
+- **Monetary base:** central-bank liabilities commonly comprising currency in circulation and reserve balances. Definitions vary by statistical framework.
+- **Broad money:** a monetary aggregate including specified deposit and other liquid liabilities of banks and sometimes other issuers. Components vary by country.
+- **Seigniorage:** income associated with issuing monetary liabilities, subject to central-bank costs, asset returns and remittance rules.
+- **Lender of last resort (LOLR):** emergency liquidity support to solvent or otherwise eligible institutions under the applicable legal and policy framework. It is not equivalent to a solvency bailout.
+- **Emergency liquidity assistance (ELA):** exceptional liquidity provision, often subject to strict eligibility, collateral, pricing, governance and fiscal-risk safeguards.
+- **Macroprudential policy:** tools aimed at system-wide resilience and systemic-risk accumulation, distinct from the setting of the monetary-policy stance even when instruments interact.
+- **Sterilisation:** operations that offset the domestic liquidity effect of another transaction, for example foreign-exchange intervention.
+- **Monetary-fiscal interaction:** the effect of fiscal choices, public debt management and central-bank balance-sheet operations on inflation, rates, public finances and institutional independence.
 
-- EU MiCA, DLT Pilot Regime, DORA and Transfer of Funds Regulation
-- US GENIUS Act and applicable securities, commodities, banking and state rules
-- FATF virtual-asset standards and VASP/CASP licensing
-- FSB, IOSCO, CPMI and Basel Committee policy work
-- Exchanges, OTC, market makers, order books, AMMs, derivatives and DeFi
-- Mining, staking, validator economics, slashing, liquidity and market integrity
-- Revenue models, unit economics, custody, compliance and operational risk
+### Monetary transmission: a practical causal map
 
-### Global institutional projects
+A policy-rate decision affects the economy through several channels, with lags and feedback:
 
-- [BIS Project Agorá](https://www.bis.org/project/agora)
-- [BIS Unified Ledger research](https://www.bis.org/publ/arpdf/ar2023e.htm)
-- [MAS Project Guardian](https://www.mas.gov.sg/schemes-and-initiatives/project-guardian)
-- [J.P. Morgan Kinexys](https://www.jpmorgan.com/kinexys/about)
-- [ESMA DLT Pilot Regime](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime)
-- [FATF Virtual Assets and VASPs](https://www.fatf-gafi.org/en/topics/virtual-assets.html)
-- [FSB Crypto-assets and Global Stablecoins](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/crypto-assets-and-global-stablecoins/)
+1. **Money-market channel:** administered rates and reserve operations influence overnight and short-term funding rates.
+2. **Bank pricing channel:** funding costs and reference rates influence deposit pricing, loan rates, credit standards and bank margins.
+3. **Expectations channel:** communication changes expected future rates, inflation and wage/price setting.
+4. **Exchange-rate channel:** relative interest-rate expectations and risk premia can affect capital flows and the exchange rate, subject to regime and external conditions.
+5. **Asset-price and collateral channel:** discount rates and risk appetite affect bond, equity and property valuations, borrower net worth and collateral.
+6. **Credit channel:** bank balance-sheet capacity and borrower risk can amplify or dampen the initial impulse.
+7. **Cash-flow channel:** higher rates redistribute income between borrowers, savers and institutions, changing spending and debt-service capacity.
+
+The channels are not independent. For example, a weaker exchange rate may raise imported inflation while also supporting exporters; a higher policy rate may reduce credit growth but increase debt-service stress and bank credit losses. The observed effect depends on credibility, fiscal conditions, financial openness, currency denomination of debt, bank competition and the health of financial intermediaries.
+
+### Central-bank balance sheet: analytical reading
+
+A stylised central-bank balance sheet contains assets such as foreign reserves, government securities, lending to banks and other claims. Liabilities may include bank reserve balances, currency, government deposits and other central-bank liabilities. Capital and revaluation accounts complete the accounting picture. A change in total assets does not, by itself, reveal the policy stance: the composition, liability counterpart, maturity, remuneration and reason for the change must be examined.
+
+For empirical work, distinguish:
+- a change in the monetary-policy rate from a change in the quantity or composition of reserves;
+- policy-driven asset purchases from liquidity support and foreign-exchange operations;
+- gross reserves from usable foreign-exchange reserves after encumbrances and valuation effects;
+- accounting losses from constraints on the ability to conduct policy;
+- central-bank liquidity support from fiscal transfers or recapitalisation.
+
+### Comparative operating models
+
+| Framework | Operating logic | Main analytical caveat |
+|---|---|---|
+| Inflation targeting | Public numerical inflation objective, forecast-based decisions and communication | Formal adoption does not guarantee credibility or fiscal consistency |
+| Exchange-rate anchor | Domestic monetary conditions are constrained by a peg or target band | Capital mobility and domestic objectives create trade-offs |
+| Monetary targeting | Policy gives an explicit role to monetary aggregates | Velocity instability and financial innovation can weaken the aggregate's information content |
+| Floor / ample-reserves system | Administered reserve remuneration anchors overnight rates | Reserve demand, counterparties and market structure determine implementation details |
+| Corridor / scarce-reserves system | Lending and deposit facilities bound rates while reserve supply is actively managed | Forecasting and fine-tuning liquidity are operationally important |
+| Hybrid framework | Combines several nominal and operational anchors | Communication and accountability become harder when objectives conflict |
+
+These categories are analytical descriptions, not a legal taxonomy. Many central banks operate hybrid arrangements and may change implementation frameworks without changing their statutory mandate.
+
+### Global institutional frameworks
+
+- **BIS:** central-bank cooperation, research, statistics and committees. BIS publications are not automatically binding domestic law.
+- **IMF Central Bank Transparency Code and central-bank law work:** provide diagnostic and capacity-development frameworks for transparency, governance and legal design. They do not replace national statutes.
+- **BIS Markets Committee:** comparative material on monetary-policy implementation, market operations and communication among participating central banks.
+- **CPMI:** standards and analysis for payment, clearing and settlement systems. Its work is especially relevant to central-bank oversight of financial market infrastructure.
+- **FSB:** system-wide financial-stability coordination and policy recommendations. Its standards and recommendations require jurisdictional implementation.
+- **National statutes and policy documents:** the primary legal source for mandate, powers, governance and accountability. Always cite the current consolidated law or official legal publication.
+
+### Applied central-bank cases and primary sources
+
+- **United Kingdom — Bank of England:** its 2014 analysis of modern money creation explains the interaction between commercial-bank lending, deposits, reserves and the policy-rate operating framework. It is useful for correcting the simplistic money-multiplier narrative, but its description of the UK system should not be universalised to reserve regimes elsewhere: [Money creation in the modern economy](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy).
+- **Euro area — European Central Bank:** the ECB's monetary-policy strategy and operational framework illustrate a supranational central bank operating through the Eurosystem, with national central banks participating in implementation. The ECB's mandate and governance arise from EU treaty and statutory arrangements: [ECB monetary policy](https://www.ecb.europa.eu/mopo/html/index.en.html).
+- **United States — Federal Reserve:** the Federal Open Market Committee sets the target range for the federal funds rate, while the Federal Reserve Bank of New York implements policy through its trading desk and operating tools. The institutional separation between decision and implementation is important: [FOMC](https://www.federalreserve.gov/monetarypolicy/fomc.htm) and [Federal Reserve Bank of New York Markets & Policy Implementation](https://www.newyorkfed.org/markets).
+- **Japan — Bank of Japan:** its policy framework and use of large-scale asset purchases illustrate how an operating framework can evolve under low inflation and the effective lower bound. Historical policy settings should be read with their announcement dates and subsequent decisions: [Bank of Japan monetary policy](https://www.boj.or.jp/en/mopo/).
+
+### Research and empirical workflow
+
+For a central-bank policy study, record the jurisdiction, policy regime, decision date, effective date, instrument, target variable, forecast horizon and relevant communication. Use the original central-bank release for the policy decision, then pair it with statistical metadata and a consistent time series. A policy rate series from one country may represent a target midpoint, a deposit facility rate or a market rate; these are not interchangeable.
+
+Useful data gateways include [BIS Statistics](https://data.bis.org/), [IMF Data](https://data.imf.org/), [ECB Data Portal](https://data.ecb.europa.eu/), [Federal Reserve FRED](https://fred.stlouisfed.org/) and national central-bank statistical portals. Check frequency, seasonal adjustment, units, breaks, revisions and institutional coverage before estimating transmission effects.
+
+### Related domains and learning progression
+
+- **01 Banking Fundamentals:** commercial-bank money, bank balance sheets and financial intermediation.
+- **07 Banking Regulation and Supervision:** supervisory architecture and macroprudential responsibilities.
+- **08 Banking Risk Management:** systemic risk, stress testing and bank resilience.
+- **09 Treasury, ALM and Liquidity Management:** reserve management, funding markets, collateral and rate risk.
+- **10 Financial Markets and Capital Markets:** yield curves, sovereign debt, FX and market pricing.
+- **11 Payments and Financial Infrastructure:** settlement assets, RTGS, oversight and cross-border payment arrangements.
+- **18 Blockchain, Digital Assets and Tokenization:** CBDC design and the boundary between central-bank money, tokenised deposits and private digital money.
+
+A beginner should first learn monetary aggregates, inflation measurement and the central-bank balance sheet. Intermediate study should map the operating framework and transmission channels for one jurisdiction. Advanced work can estimate policy surprises, forecast errors, pass-through, bank-lending responses or exchange-rate transmission, with explicit identification assumptions and robustness checks.
+
+[← Previous: Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md)
 
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
@@ -163,10 +216,3 @@ A central bank, a monetary authority, a prudential supervisor and a deposit insu
 - [#048 · Hyperledger Besu](#project-048)
 
 <!-- OPEN_SOURCE_PROJECTS:END -->
-
-
----
-
----
-
-[← Previous: Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md)
