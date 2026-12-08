@@ -146,7 +146,7 @@ for (const source of sources) {
 
 const relationshipTuples = new Set();
 for (const relationship of relationships) {
-  if (!relationship.id || !relationship.sourceId || !relationship.targetId || !relationship.note?.trim()) {
+  if (typeof relationship.id !== 'string' || !relationship.id || typeof relationship.sourceId !== 'string' || !relationship.sourceId || typeof relationship.targetId !== 'string' || !relationship.targetId || typeof relationship.note !== 'string' || !relationship.note.trim()) {
     failures.push('Incomplete relationship record: ' + (relationship.id ?? '(unknown)'));
   }
   if (!entityIds.has(relationship.sourceId)) failures.push('Unknown relationship source entity: ' + relationship.id);
@@ -168,8 +168,9 @@ for (const relationship of relationships) {
 
   if (relationship.type === 'central-bank-of') {
     const bank = bankById.get(relationship.sourceId);
-    const countryCode = relationship.targetId.startsWith('country-')
-      ? relationship.targetId.slice('country-'.length)
+    const targetId = typeof relationship.targetId === 'string' ? relationship.targetId : '';
+    const countryCode = targetId.startsWith('country-')
+      ? targetId.slice('country-'.length)
       : '';
     const country = countryByCode.get(countryCode);
     if (!bank || !country) {
@@ -181,7 +182,8 @@ for (const relationship of relationships) {
   }
 
   if (relationship.verificationStatus === 'verified') {
-    const evidence = relationship.sourceReferenceIds
+    const evidenceIds = Array.isArray(relationship.sourceReferenceIds) ? relationship.sourceReferenceIds : [];
+    const evidence = evidenceIds
       .map(id => sources.find(source => source.id === id))
       .filter(Boolean);
     if (!evidence.some(source => /mandate|jurisdiction|supervis|legal authority|statutory/i.test(source.claimSupported))) {
