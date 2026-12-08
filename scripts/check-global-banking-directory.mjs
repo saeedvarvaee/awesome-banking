@@ -170,6 +170,9 @@ for (const relationship of relationships) {
   if (relationship.supersededBy !== undefined && (typeof relationship.supersededBy !== 'string' || relationship.supersededBy === relationship.id)) {
     failures.push('Invalid relationship supersession reference: ' + relationship.id);
   }
+  if (relationship.supersededBy && relationship.verificationStatus !== 'historical') {
+    failures.push('A superseded relationship must be marked historical: ' + relationship.id);
+  }
   if (relationship.verificationStatus === 'verified' && !relationship.lastVerified) {
     failures.push('Verified relationship requires a dated verification event: ' + relationship.id);
   }
@@ -224,6 +227,9 @@ for (const relationship of relationships) {
       if (!relationship.validTo) failures.push('Superseded relationship requires validTo: ' + relationship.id);
       if (successor.type !== relationship.type || successor.targetId !== relationship.targetId) {
         failures.push('Superseding relationship must preserve relationship type and target: ' + relationship.id);
+      }
+      if (relationship.validTo && successor.validFrom && successor.validFrom < relationship.validTo) {
+        failures.push('Successor relationship starts before its predecessor ends: ' + relationship.id);
       }
     }
   }
