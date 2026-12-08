@@ -92,7 +92,6 @@ if (root) {
   const regionName=(r:string)=>r||'—';
   const countryUrl=(codes:string)=>api+'/country/'+codes+'/indicator/';
   const safe=(s:any)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
-  const knownTerritories=new Set(['HKG','MAC','PRI','XKX','PSE']);
   const currencyCache=new Map<string,string>();
   const countryExtraByIso2=new Map<string,any>();
   const translationKey:Record<string,string>={fa:'fas',ar:'ara','zh-cn':'zho',es:'spa',hi:'hin',fr:'fra'};
@@ -172,7 +171,7 @@ if (root) {
     const host=el<HTMLElement>('[data-globe]');try{
       const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ 'https://esm.sh/globe.gl@2.45.0'),fetch('https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson')]);
       if(!geoRes.ok)throw Error('Country boundaries unavailable');const geo=await geoRes.json();const Globe=(mod as any).default||mod;
-      const globe=Globe()(host).width(host.clientWidth).height(host.clientHeight).backgroundColor('rgba(0,0,0,0)').globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg').bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png').showAtmosphere(true).atmosphereColor('#6faeea').atmosphereAltitude(.17).polygonsData(geo.features||[]).polygonAltitude(.008).polygonCapColor((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3']||d.properties?.ADM0_A3;return selected.has(code)?'rgba(214,173,104,.78)':regionColors[regionByIso.get(code)||'']||'rgba(83,150,210,.20)'}).polygonLabel((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3'];const c=countries.find(x=>x.id===code);return c?'<b>'+safe(localized(c))+'</b><br/>'+safe(c.region?.value||''):'<b>'+safe(d.properties?.name||'')+'</b>'}).polygonSideColor(()=>'rgba(90,145,200,.12)').polygonStrokeColor(()=>'rgba(177,204,232,.55)').onPolygonClick((d:any)=>{const code=d.properties?.ISO_A3||d.properties?.ADM0_A3;const c=countries.find(x=>x.id===code);if(c){renderProfile(c);addCountry(c)}}).onPolygonHover((d:any)=>{host.style.cursor=d?'pointer':'grab'});
+      const globe=Globe()(host).width(host.clientWidth).height(host.clientHeight).backgroundColor('rgba(0,0,0,0)').globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg').bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png').showAtmosphere(true).atmosphereColor('#6faeea').atmosphereAltitude(.17).polygonsData(geo.features||[]).polygonAltitude(.008).polygonCapColor((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3']||d.properties?.ADM0_A3;return selected.has(code)?'rgba(214,173,104,.78)':regionColors[regionByIso.get(code)||'']||'rgba(83,150,210,.20)'}).polygonLabel((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3'];const c=countries.find(x=>x.id===code);return c?'<b>'+safe(localized(c))+'</b><br/>'+safe(c.region?.value||''):'<b>'+safe(d.properties?.name||'')+'</b>'}).polygonSideColor(()=>'rgba(90,145,200,.12)').polygonStrokeColor(()=>'rgba(177,204,232,.55)').onPolygonClick((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3']||d.properties?.ADM0_A3;const c=countries.find(x=>x.id===code);if(c){renderProfile(c);addCountry(c)}}).onPolygonHover((d:any)=>{host.style.cursor=d?'pointer':'grab'});
       globe.controls().autoRotate=true;globe.controls().autoRotateSpeed=.28;globe.controls().enableDamping=true;
       el('[data-globe]').querySelector('.gcp-globe-fallback')?.remove();
       el('[data-reset-globe]').addEventListener('click',()=>{globe.pointOfView({lat:18,lng:0,altitude:2.4},900)});
@@ -182,13 +181,13 @@ if (root) {
   async function loadCurrencies(){
     if(currenciesLoaded)return;currenciesLoaded=true;
     try{const res=await fetch('https://api.frankfurter.dev/v1/currencies');if(!res.ok)throw Error('Currency list unavailable');const data=await res.json();const codes=Object.keys(data).sort();for(const selector of ['[data-fx-from]','[data-fx-to]']){const s=el<HTMLSelectElement>(selector);s.innerHTML='';codes.forEach(code=>{const o=document.createElement('option');o.value=code;o.textContent=code+' · '+data[code];s.append(o)})}el<HTMLSelectElement>('[data-fx-from]').value='USD';el<HTMLSelectElement>('[data-fx-to]').value='EUR';await convert()}
-    catch(e){el('[data-fx-result]').textContent='Currency provider unavailable: '+String(e)}
+    catch(e){currenciesLoaded=false;el('[data-fx-result]').textContent='Currency provider unavailable: '+String(e)}
   }
   async function convert(){
     const amount=Number(el<HTMLInputElement>('[data-fx-amount]').value),from=el<HTMLSelectElement>('[data-fx-from]').value,to=el<HTMLSelectElement>('[data-fx-to]').value;
     if(!Number.isFinite(amount)||amount<0){el('[data-fx-result]').textContent='Enter a non-negative amount.';return}
     if(from===to){el('[data-fx-result]').textContent=fmt(amount)+' '+to+' · same currency';return}
-    try{const res=await fetch('https://api.frankfurter.dev/v1/latest?amount='+encodeURIComponent(String(amount))+'&from='+encodeURIComponent(from)+'&to='+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const value=d.rates?.[to];el('[data-fx-result]').textContent=value==null?'No rate published for this currency pair':fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter / ECB reference data'}
+    try{const res=await fetch('https://api.frankfurter.dev/v1/latest?base='+encodeURIComponent(from)+'&symbols='+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const rate=d.rates?.[to];const value=rate==null?null:amount*rate;el('[data-fx-result]').textContent=value==null?'No rate published for this currency pair':fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter / ECB reference data (rate '+fmt(rate)+')'}
     catch(e){el('[data-fx-result]').textContent='Reference rate unavailable: '+String(e)}
   }
   el('[data-indicator-search]').addEventListener('focus',loadIndicators);
