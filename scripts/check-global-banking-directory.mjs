@@ -245,17 +245,17 @@ for (const relationship of relationships) {
   }
 }
 
-const activeCentralBankRelationships = relationships.filter(relationship =>
+const currentRegistryCentralBankRelationships = relationships.filter(relationship =>
   relationship.type === 'central-bank-of' && !relationship.validTo && relationship.verificationStatus !== 'historical',
 );
 for (const country of countries) {
   if (country.centralBankId) {
-    const matches = activeCentralBankRelationships.filter(relationship =>
+    const matches = currentRegistryCentralBankRelationships.filter(relationship =>
       relationship.sourceId === country.centralBankId
       && relationship.targetId === 'country-' + country.code,
     );
     if (matches.length !== 1) failures.push('Country must have exactly one active matching central-bank relationship: ' + country.code);
-  } else if (activeCentralBankRelationships.some(relationship =>
+  } else if (currentRegistryCentralBankRelationships.some(relationship =>
     relationship.targetId === 'country-' + country.code,
   )) {
     failures.push('Country without centralBankId cannot have an active central-bank relationship: ' + country.code);
@@ -265,7 +265,7 @@ for (const country of countries) {
 if (countries.length !== 20) failures.push('Expected 20 country profiles; found ' + countries.length + '.');
 if (banks.length < 10) failures.push('Institution seed coverage unexpectedly small: ' + banks.length + '.');
 if (organizations.length < 6) failures.push('Organization seed coverage unexpectedly small: ' + organizations.length + '.');
-if (activeCentralBankRelationships.length !== countries.filter(country => country.centralBankId).length) {
+if (currentRegistryCentralBankRelationships.length !== countries.filter(country => country.centralBankId).length) {
   failures.push('Relationship registry must account for every country with a central-bank reference.');
 }
 if (!source.includes('humanReviewRequired:true') || !source.includes('publicationApproved:false')) {
@@ -319,7 +319,7 @@ console.log(
   + organizations.length + ' organizations, '
   + countries.length + ' country profiles, '
   + sources.length + ' source records, '
-  + relationships.length + ' relationship records (' + activeCentralBankRelationships.length + ' active), '
+  + relationships.length + ' relationship records (' + currentRegistryCentralBankRelationships.length + ' current registry links), '
   + profiles.length + ' entity profiles and '
   + locales.length + ' localized route sets. '
   + 'Unique IDs, ISO alpha-2 syntax, entity references, relationship provenance and verification states, '
