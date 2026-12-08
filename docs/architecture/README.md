@@ -5,6 +5,7 @@ This directory contains architecture decisions and dated implementation evidence
 - [Technical architecture baseline](../TECHNICAL_ARCHITECTURE.md) — system context, static-first design, technology baseline and engineering constraints.
 - [ADR 0001: Static public core and modular backend boundary](decisions/0001-static-public-core-and-modular-backend-boundary.md) — why the public knowledge platform remains static and the gates for a future persistent backend.
 - [Verified implementation baseline — 2026-12-08](implementation-status-2026-12-08.md) — evidence-based distinction between implemented, validated, deployed, live-verified, proposed and unconfigured capabilities.
+- [Product Capability Register](../product/CAPABILITY_REGISTER.md) — canonical status boundaries for Knowledge, Research, Directory, Community, Events and Institute, backed by a machine-readable manifest and CI validator.
 
 ## Maintenance rules
 
