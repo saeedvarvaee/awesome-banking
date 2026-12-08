@@ -20,7 +20,7 @@
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Country & Institution Comparisons](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [API & Standards Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) · [Editorial Governance](https://saeedvarvaee.github.io/awesome-banking/en/governance/) · [Release & Data Updates](https://saeedvarvaee.github.io/awesome-banking/en/updates/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Global Banking Directory](https://saeedvarvaee.github.io/awesome-banking/en/directory/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Country & Institution Comparisons](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [API & Standards Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) · [Editorial Governance](https://saeedvarvaee.github.io/awesome-banking/en/governance/) · [Release & Data Updates](https://saeedvarvaee.github.io/awesome-banking/en/updates/)
 
 </div>
 
@@ -31,6 +31,13 @@
 Awesome Banking is a curated map of the institutions, rules, markets, technologies, data and research that shape banking. It connects authoritative primary sources with selected educational material, open datasets, technical standards and maintained open-source projects.
 
 The repository is organized into 35 independent knowledge guides. The full text of every domain is preserved in its own Markdown file under `docs/domains/`. This keeps the homepage navigable and avoids turning one oversized README into a fragile single point of failure. Each guide can be expanded without forcing the homepage beyond GitHub's rendering limits.
+
+
+## Global Banking Directory
+
+[Explore the multilingual Global Banking Directory](https://saeedvarvaee.github.io/awesome-banking/en/directory/) for structured country, banking-institution and international-organization discovery. The directory landing page includes an interactive WebGL globe, local geographic boundaries, country-level profile indicators, multilingual aliases and combined search filters.
+
+The current structured sample contains 20 country profiles, 11 banking-institution profiles and 8 organization profiles. The globe displays 177 Natural Earth geographic features, which are a cartographic layer rather than a claim of 177 researched banking profiles. Country and institutional coverage remains selective and every profile retains explicit source and verification limitations. See [directory methodology and coverage](docs/GLOBAL_BANKING_DIRECTORY.md) and [geographic data provenance](docs/data-sources/GLOBAL_GEO_BOUNDARIES.md).
 
 ## The 35 knowledge domains
 
