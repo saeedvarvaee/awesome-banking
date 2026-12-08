@@ -14,6 +14,7 @@ export const localizedRoutePaths = [
   'api-guides/',
   'books/',
   'comparisons/',
+  'community/',
   'datasets/',
   'directory/',
   'governance/',
