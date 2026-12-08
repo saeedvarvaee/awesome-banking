@@ -22,7 +22,7 @@ const categories = [
   ["16","ai-banking","Artificial Intelligence in Banking","16-ai-banking.md"],
   ["17","banking-data-analytics","Banking Data and Analytics","17-banking-data-analytics.md"],
   ["18","blockchain-tokenization","Blockchain, Digital Assets and Tokenization","18-blockchain-tokenization.md"],
-  ["19","aml-kyc","AML, KYC and Financial Crime","19-aml-kyc.md"],
+  ["19","aml-kyc","Financial Crime, Banking Integrity and Anti-Corruption","19-aml-kyc.md"],
   ["20","cyber-resilience","Cybersecurity and Operational Resilience","20-cyber-resilience.md"],
   ["21","trade-finance","Trade Finance and International Banking","21-trade-finance.md"],
   ["22","sustainable-finance","Sustainable and Green Finance","22-sustainable-finance.md"],
