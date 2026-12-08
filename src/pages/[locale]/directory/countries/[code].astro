@@ -1,8 +1,8 @@
 ---
-import BaseLayout from '../../../../../../layouts/BaseLayout.astro';
-import SiteHeader from '../../../../../../components/SiteHeader.astro';
-import { locales } from '../../../../../../data/locales';
-import { countries, institutions, sources, relationships } from '../../../../../../data/global-banking-directory';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../../components/SiteHeader.astro';
+import { locales } from '../../../../data/locales';
+import { countries, institutions, sources } from '../../../../data/global-banking-directory';
 export function getStaticPaths(){return locales.flatMap(locale=>countries.map(country=>({params:{locale:locale.code,code:country.code}})));}
 const locale=Astro.params.locale??'en';const rtl=locale==='fa'||locale==='ar';const base=import.meta.env.BASE_URL;
 const country=countries.find(item=>item.code===Astro.params.code);if(!country)throw new Error('Unknown country');
