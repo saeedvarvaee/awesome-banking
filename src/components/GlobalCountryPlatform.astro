@@ -191,9 +191,9 @@ if (root) {
     try{const res=await fetch('https://api.frankfurter.dev/v1/latest?amount='+encodeURIComponent(String(amount))+'&from='+encodeURIComponent(from)+'&to='+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const value=d.rates?.[to];el('[data-fx-result]').textContent=value==null?'No rate published for this currency pair':fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter / ECB reference data'}
     catch(e){el('[data-fx-result]').textContent='Reference rate unavailable: '+String(e)}
   }
-  el('[data-indicator-search]').addEventListener('focus',loadIndicators,{once:true});
+  el('[data-indicator-search]').addEventListener('focus',loadIndicators);
   el('[data-indicator]').addEventListener('focus',loadIndicators,{once:true});
-  el('[data-convert]').addEventListener('focus',loadCurrencies,{once:true});
+  el('[data-convert]').addEventListener('focus',loadCurrencies);
   el('[data-fx-amount]').addEventListener('focus',loadCurrencies,{once:true});
   el('[data-fx-from]').addEventListener('focus',loadCurrencies,{once:true});
   el('[data-fx-to]').addEventListener('focus',loadCurrencies,{once:true});
