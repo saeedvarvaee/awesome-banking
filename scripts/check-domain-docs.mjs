@@ -6,6 +6,7 @@ import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
+const localeRegistry = await loadLocaleRegistry();
 let checkedMarkdownFiles = 0;
 let checkedLocalLinks = 0;
 let checkedTranslationLinks = 0;
@@ -98,7 +99,7 @@ for (let index = 0; index < 35; index += 1) {
   const translationBlock = translationStartIndex === 0 && translationEndIndex > translationStartIndex
     ? source.slice(translationStartIndex, translationEndIndex + translationEnd.length)
     : '';
-  const translationLocales = (await loadLocaleRegistry()).map((locale) => [
+  const translationLocales = localeRegistry.map((locale) => [
     locale.nativeLabel,
     locale.code === 'zh-cn' ? 'zh-CN' : locale.code,
   ]);
@@ -124,7 +125,7 @@ for (let index = 0; index < 35; index += 1) {
   if (!hasNumberedHeading) failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
 }
 
-const readmes = (await loadLocaleRegistry()).map(({ code }) => [
+const readmes = localeRegistry.map(({ code }) => [
   code,
   code === 'en' ? 'README.md' : code === 'zh-cn' ? 'README.zh-CN.md' : 'README.' + code + '.md',
 ]);
