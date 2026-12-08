@@ -1,0 +1,6 @@
+trade_id,invoice_value,shipment_value,currency,goods_description,origin,destination,document_date
+TR001,125000,125000,EUR,industrial pumps,DE,NL,2026-01-05
+TR002,84000,81000,USD,medical equipment,US,DE,2026-01-08
+TR003,215000,215000,EUR,agricultural machinery,IT,DE,2026-01-11
+TR004,56000,65000,USD,spare parts,TR,DE,2026-01-15
+TR005,99000,99000,EUR,packaging material,FR,BE,2026-01-20
