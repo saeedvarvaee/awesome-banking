@@ -41,12 +41,13 @@ The implementation is static-first: the Astro page is generated at build time an
 
 ### Exchange rates
 
-- Provider: Frankfurter, `https://api.frankfurter.dev/v1/`.
-- Currency list: `/currencies`.
-- Latest rate: `/latest?base={ISO4217}&symbols={ISO4217}`.
-- The calculator multiplies the returned reference rate by the entered amount. It displays the provider observation date and identifies the result as a Frankfurter / ECB reference-data rate.
-- Rates are reference observations, not live executable bid/ask prices. Unsupported pairs and provider errors are reported without substituting another source.
-- Frankfurter v1 is documented as deprecated in favor of v2 but remains supported. The current implementation uses the documented v1 response contract for stability. A v2 migration should be separately tested against its changed response schema before release.
+- Provider: Frankfurter v2, `https://api.frankfurter.dev/v2/`.
+- Currency list: `/currencies`, using ISO 4217 currency identifiers.
+- Latest pair rate: `/rate/{BASE}/{QUOTE}`.
+- The calculator multiplies the returned `rate` by the entered amount. It displays the provider observation date and identifies the result as a Frankfurter blended reference rate.
+- Frankfurter v2 blends reference rates from multiple central banks and official institutions. The blended rate is not an executable bid/ask quote. The provider can also pin a specific authority through its provider parameter, but provider selection is not yet exposed in this interface.
+- Unsupported pairs and provider errors are reported without substituting another source.
+- Historical rates and time-series endpoints are available from the provider but are not yet wired into this interface.
 
 ## Localization and navigation
 
@@ -80,6 +81,6 @@ The existing localized route paths and canonical URL structure are preserved. Pe
 - World Bank country metadata and V2 improvements: https://datahelpdesk.worldbank.org/knowledgebase/articles/1886674
 - Natural Earth country polygons: https://github.com/datasets/geo-countries
 - Globe.gl: https://globe.gl/
-- Frankfurter API v1: https://frankfurter.dev/v1/
+- Frankfurter API v2: https://frankfurter.dev/
 - Frankfurter methodology: https://frankfurter.dev/methodology/
 - REST Countries: https://restcountries.com/
