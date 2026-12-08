@@ -23,6 +23,7 @@
     "check:domains": "node scripts/check-domain-docs.mjs",
     "check:catalogues": "node scripts/check-catalogues.mjs",
     "check:governance": "node scripts/check-governance.mjs",
+    "check:institutional": "node scripts/check-institutional-framework.mjs",
     "check:comparison": "node scripts/check-comparison-guides.mjs",
     "check:topic-locales": "node scripts/check-topic-locales.mjs",
     "generate:topic-locales": "node scripts/generate-topic-locales.mjs",
