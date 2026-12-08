@@ -31,6 +31,12 @@ The existing Astro route continues to generate all seven locale paths. Interface
 
 Controls are native HTML elements with labels, keyboard focus styles, tab-to-panel relationships, and arrow/Home/End keyboard navigation. Search normalization applies Unicode compatibility normalization and common Arabic/Persian character and diacritic normalization. The responsive layout collapses to fewer columns on narrow screens and honors reduced-motion preferences. The illustration is decorative and does not carry research data.
 
+## Researcher selection and verification methodology
+
+The current two records are a seed set, not a league table. Candidate discovery may use IDEAS/RePEc Banking rankings, OpenAlex, Semantic Scholar and institutional research pages. The IDEAS/RePEc banking ranking is explicitly experimental and sample-based: it measures only material catalogued in RePEc, uses parsed citations for some criteria, and covers registered RePEc authors and listed institutions. It is therefore a discovery signal, not a complete population or a direct measure of research quality.
+
+A profile is eligible for the public verified set only after the identity and the displayed role have a first-party institutional or scholarly source. Selected works must be present on the issuing institution's or publisher's own record and the person's authorship must be visible there. Missing current affiliation, country, identifiers and portrait rights remain null or omitted. The directory does not publish a composite score or citation ranking.
+
 ## Researcher directory status
 
 The researcher panel is a deliberately small, typed and source-linked seed set, not a claim to have completed the requested 100-person directory. The current records include Claudio Borio and Hyun Song Shin. Their institutional biographies and selected works were checked on 2026-12-08:
