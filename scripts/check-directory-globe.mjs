@@ -54,6 +54,13 @@ for (const [index, feature] of features.entries()) {
 
 const profileCodes = [...registry.matchAll(/\{code:'([A-Z]{2})'/g)].map((match) => match[1]);
 if (alpha2.size !== 174) failures.push('Expected 174 valid ISO alpha-2 attributes in the pinned map layer; found ' + alpha2.size + '.');
+const alpha3Block = page.match(/const countryAlpha3:Record<string,string>=\\{([^}]*)\\}/);
+const alpha3Aliases = alpha3Block ? Object.fromEntries([...alpha3Block[1].matchAll(/([A-Z]{2}):'([A-Z]{3})'/g)].map((match) => [match[1], match[2]])) : {};
+for (const [code, alpha3Code] of Object.entries(alpha3Aliases)) {
+  const feature = features.find((item) => item.properties?.iso_a2 === code);
+  if (feature && feature.properties?.iso_a3 !== alpha3Code) failures.push('Alpha-3 alias does not match the geographic source for ' + code + '.');
+}
+if (Object.keys(alpha3Aliases).length !== 20) failures.push('Expected alpha-3 search aliases for all 20 structured country profiles.');
 const missingGeometry = profileCodes.filter((code) => !alpha2.has(code));
 if (missingGeometry.length !== 1 || missingGeometry[0] !== 'SG') failures.push('Unexpected profile-to-map geometry mismatch: ' + missingGeometry.join(', '));
 if (!component.includes("getContext('webgl'") || !component.includes('directory-globe-overlay')) failures.push('Interactive globe must use WebGL with a geographic overlay.');
