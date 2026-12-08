@@ -16,7 +16,7 @@
     "check:readmes": "node scripts/check-readme-parity.mjs",
     "test:data": "node scripts/check-data.mjs",
     "test:institutions": "node scripts/check-institution-directories.mjs",
-    "test:directory": "node scripts/check-global-banking-directory.mjs",
+    "test:directory": "node scripts/check-global-banking-directory.mjs && node scripts/check-directory-globe.mjs",
     "check:resource-links": "node scripts/check-resource-links.mjs",
     "sync:projects": "node scripts/sync-open-source-projects.mjs",
     "check:projects": "node scripts/sync-open-source-projects.mjs --check",
