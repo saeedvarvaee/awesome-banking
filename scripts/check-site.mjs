@@ -119,6 +119,10 @@ for (const sectionNode of researchArray.elements) {
     }
   }
 }
+if (!researchText.includes("author: 'Awesome Banking Research Desk'") || !researchText.includes("publicationDate: '2026-12-08'") || !researchText.includes("lastUpdated: '2026-12-08'") || !researchText.includes("reviewStatus: 'Editorially curated; not peer-reviewed'")) {
+  console.error('Research records must inherit explicit authorship, publication/update dates and review status.');
+  process.exit(1);
+}
 if (new Set(sectionSlugs).size !== sectionSlugs.length || new Set(researchIds).size !== researchIds.length) {
   console.error('Research section slugs and record IDs must be unique.');
   process.exit(1);
@@ -392,4 +396,5 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
+console.log('Research & Practice integrity passed: ' + sectionSlugs.length + ' sections, ' + researchIds.length + ' records and ' + researchSourceCount + ' source references.');
 console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');

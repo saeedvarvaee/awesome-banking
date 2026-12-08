@@ -46,7 +46,7 @@ const evidenceNames = {A:'Official primary documentation',B:'Peer-reviewed acade
       {section.items.map((item, index) => (
         <article class="rp-record">
           <div class="rp-record-head"><span class="rp-record-number">{String(index + 1).padStart(2,'0')}</span><div><p class="rp-meta">{item.category}</p><h2>{item.title}</h2></div></div>
-          <div class="rp-tags"><span>{copy.status}: {item.status}</span><span>{copy.period}: {item.period}</span></div>
+          <div class="rp-tags"><span>{copy.status}: {item.status}</span><span>{copy.period}: {item.period}</span><span>Author: {item.author}</span><span>Published: {item.publicationDate}</span><span>Updated: {item.lastUpdated}</span><span>Scope: {item.geographicScope}</span><span>Review: {item.reviewStatus}</span></div>
           <section><h3>{copy.question}</h3><p>{item.question}</p></section>
           <section><h3>{copy.context}</h3><p>{item.context}</p></section>
           <section><h3>{copy.analysis}</h3><ul>{item.analysis.map((point)=><li>{point}</li>)}</ul></section>

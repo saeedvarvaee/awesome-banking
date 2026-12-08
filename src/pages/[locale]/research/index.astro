@@ -29,6 +29,16 @@ const catalogueLinks = {
  fr: { publications: 'Index de recherche et de publications', publicationsDetail: 'Explorez les articles avec DOI et les documents institutionnels avec éditeur, auteurs, date et type.', software: 'Comparateur de logiciels bancaires', softwareDetail: 'Comparez les licences des dépôts, l’activité des versions, les rôles architecturaux et les déploiements.', open: 'Ouvrir le catalogue' }
 }[locale];
 
+const practiceLinks = {
+ en: { title: 'Banking Research & Practice', detail: 'Evidence-based bank case studies, business-model analysis, digital transformation, emerging technologies and lessons from operational failures.', open: 'Explore research & practice' },
+ fa: { title: 'پژوهش و کاربرد بانکداری', detail: 'مطالعات موردی مستند بانک‌ها، تحلیل مدل‌های کسب‌وکار، تحول دیجیتال، فناوری‌های نوظهور و درس‌آموخته‌های شکست‌های عملیاتی.', open: 'ورود به پژوهش کاربردی' },
+ ar: { title: 'البحث والممارسة المصرفية', detail: 'دراسات حالة موثقة وتحليل نماذج الأعمال والتحول الرقمي والتقنيات الناشئة ودروس الإخفاقات التشغيلية.', open: 'استكشف البحث والممارسة' },
+ 'zh-cn': { title: '银行研究与实践', detail: '基于证据的银行案例、商业模式分析、数字化转型、新兴技术及运营失败经验。', open: '探索研究与实践' },
+ es: { title: 'Investigación y práctica bancaria', detail: 'Estudios de caso basados en evidencia, modelos de negocio, transformación digital, tecnologías emergentes y lecciones de fallos operativos.', open: 'Explorar investigación y práctica' },
+ hi: { title: 'बैंकिंग शोध और व्यवहार', detail: 'साक्ष्य-आधारित बैंक केस स्टडी, व्यवसाय मॉडल विश्लेषण, डिजिटल परिवर्तन, उभरती तकनीक और परिचालन विफलताओं से सीख।', open: 'शोध और व्यवहार देखें' },
+ fr: { title: 'Recherche et pratique bancaires', detail: 'Études de cas étayées, modèles économiques, transformation numérique, technologies émergentes et enseignements des défaillances opérationnelles.', open: 'Explorer la recherche et la pratique' }
+}[locale];
+
 const groups = [
   { title: copy.docs, items: [
     { name: 'International benchmark', detail: 'How the project compares with specialist directories, institutional data portals and financial infrastructure projects.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/INTERNATIONAL_BENCHMARK.md' },
@@ -87,7 +97,7 @@ const groups = [
       </a>
     </section>
       <a class="research-feature" href={import.meta.env.BASE_URL + locale + '/research-practice/'}>
-        <span>03 / APPLIED RESEARCH</span><h2>{locale === 'fa' ? 'پژوهش و کاربرد بانکداری' : locale === 'ar' ? 'البحث والممارسة المصرفية' : locale === 'zh-cn' ? '银行研究与实践' : locale === 'es' ? 'Investigación y práctica bancaria' : locale === 'hi' ? 'बैंकिंग शोध और व्यवहार' : locale === 'fr' ? 'Recherche et pratique bancaires' : 'Banking Research & Practice'}</h2><p>{locale === 'fa' ? 'مطالعات موردی بانک‌ها، تحلیل مدل‌های کسب‌وکار، تحول دیجیتال، فناوری‌های نوظهور و درس‌آموخته‌های شکست‌های عملیاتی.' : 'Evidence-based bank case studies, business-model analysis, digital transformation, emerging technologies and lessons from operational failures.'}</p><strong>{locale === 'fa' ? 'ورود به پژوهش کاربردی' : 'Explore research & practice'} ↗</strong>
+        <span>03 / APPLIED RESEARCH</span><h2>{practiceLinks.title}</h2><p>{practiceLinks.detail}</p><strong>{practiceLinks.open} ↗</strong>
       </a>
     <section class="library-content">
       {groups.map((group) => (

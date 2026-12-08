@@ -9,6 +9,12 @@ export type ResearchSource = {
 export type ResearchEntry = {
   id: string;
   title: string;
+  author?: string;
+  publicationDate?: string;
+  lastUpdated?: string;
+  geographicScope?: string;
+  methodology?: string;
+  reviewStatus?: string;
   category: string;
   status: string;
   period: string;
@@ -36,7 +42,7 @@ export const evidenceGuide = [
   { code: 'E', label: 'Secondary commentary', detail: 'News, opinion and other secondary material. Context only unless independently corroborated.' },
 ] as const;
 
-export const researchSections: ResearchSection[] = [
+const rawResearchSections: ResearchSection[] = [
   {
     slug: 'case-studies',
     title: 'Global Banking Case Studies',
@@ -891,6 +897,18 @@ export const researchSections: ResearchSection[] = [
     ]
   }
 ];
+export const researchSections: ResearchSection[] = rawResearchSections.map((section) => ({
+  ...section,
+  items: section.items.map((item) => ({
+    author: 'Awesome Banking Research Desk',
+    publicationDate: '2026-12-08',
+    lastUpdated: '2026-12-08',
+    geographicScope: section.slug === 'country-profiles' ? item.title : section.slug === 'failure-lessons' ? 'United Kingdom' : 'Cross-jurisdictional; local applicability must be assessed',
+    methodology: 'Qualitative synthesis of cited primary and institutional sources; no causal inference unless explicitly documented.',
+    reviewStatus: 'Editorially curated; not peer-reviewed',
+    ...item,
+  })),
+}));
 
 export const researchNavigation = [
   { slug: 'case-studies', short: 'Case studies', title: 'Global Banking Case Studies' },
