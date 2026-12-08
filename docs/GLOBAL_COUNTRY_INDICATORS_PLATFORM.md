@@ -17,8 +17,8 @@ The implementation is static-first: the Astro page is generated at build time an
 - Fields used: World Bank economy identifier (ISO alpha-3 where supplied), ISO alpha-2, name, capital city, region, administrative region, income level, lending type and coordinates.
 - Aggregate records are excluded when `region.id === "NA"`.
 - The selector is a World Bank economy directory, not a complete ISO 3166 country-and-territory registry. The World Bank's coverage is the source-of-record for this view; territories and special administrative economies are present only where the publisher provides a country/economy record.
-- Country names are localized through the browser's `Intl.DisplayNames` implementation when an ISO alpha-2 code is available. The World Bank's official English name remains the fallback. This is interface localization, not a publisher-certified official translation.
-- The profile retrieves the latest non-empty population observation using `mrnev=1`. Currency metadata is looked up from REST Countries and cached in the current page session. Missing metadata remains unavailable.
+- Country names first use REST Countries translations for the selected interface language, then the browser's `Intl.DisplayNames` implementation when an ISO alpha-2 code is available. The World Bank's official English name remains the fallback. This is interface localization, not a publisher-certified official translation.
+- The World Bank directory is rendered before optional enrichment. One REST Countries request then adds localized common names, subregions, currency metadata and the provider's independent-status field, cached in the current page session. The profile retrieves the latest non-empty population observation using `mrnev=1`. Missing metadata remains unavailable.
 
 ### World Bank indicator catalogue and observations
 
