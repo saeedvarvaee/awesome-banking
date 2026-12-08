@@ -614,7 +614,7 @@ A global banking directory should represent different financial systems, legal e
 - [World Bank Data Glossary](https://databank.worldbank.org/metadataglossary)
 - [ECB Glossary](https://www.ecb.europa.eu/services/glossary/html/index.en.html)
 - [Federal Reserve Glossary](https://www.federalreserve.gov/regreform/acronym.htm)
-- [Investopedia](https://www.investopedia.com/)
+- [Investopedia](https://www.investopedia.com/financial-term-dictionary-4769738)
 - [CFA Institute Glossary](https://www.cfainstitute.org/)
 
 ### Standards and Technical References
