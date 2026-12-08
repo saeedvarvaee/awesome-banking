@@ -31,3 +31,11 @@ test('rejects a registry without English', () => {
 test('rejects a registry missing a supported locale', () => {
   assert.throws(() => parseLocaleRegistry(valid.replace("  { code: 'fr', label: 'French', nativeLabel: 'Français', direction: 'ltr' },\n", '')), /exactly the seven supported locale codes/);
 });
+
+test('rejects invalid HTML language tags', () => {
+  assert.throws(() => parseLocaleRegistry(valid.replace("htmlLang: 'zh-CN'", "htmlLang: 'zh-cn'")), /Invalid HTML language tag/);
+});
+
+test('rejects invalid Open Graph locale tags', () => {
+  assert.throws(() => parseLocaleRegistry(valid.replace("openGraphLocale: 'zh_CN'", "openGraphLocale: 'zh-CN'")), /Invalid Open Graph locale/);
+});
