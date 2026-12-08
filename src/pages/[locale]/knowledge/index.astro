@@ -136,7 +136,7 @@ const editorialNotice = {
       </div>
       <div class="knowledge-grid" id="category-grid">
         {categories.map((category, index) => (
-          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} style={`--domain-hue: ${Math.round(index * 360 / categories.length)}deg`} data-domain={category.id} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
+          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-domain={category.id} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
             <span class="knowledge-card-index"><span class="knowledge-card-symbol" aria-hidden="true">✦</span>{String(index + 1).padStart(2, '0')}</span>
             <h3>{localizedCategoryTitle(category, locale)}</h3>
             <p>{localizedCategoryDescription(category, locale)}</p>
