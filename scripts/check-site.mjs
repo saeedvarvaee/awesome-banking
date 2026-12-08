@@ -74,7 +74,7 @@ const researchText = await readFile(researchPath, 'utf8');
 const researchAst = ts.createSourceFile(researchPath, researchText, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
 let researchArray;
 function findResearchArray(node) {
-  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === 'researchSections' && node.initializer && ts.isArrayLiteralExpression(node.initializer)) researchArray = node.initializer;
+  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === 'rawResearchSections' && node.initializer && ts.isArrayLiteralExpression(node.initializer)) researchArray = node.initializer;
   ts.forEachChild(node, findResearchArray);
 }
 findResearchArray(researchAst);
