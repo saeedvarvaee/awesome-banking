@@ -41,6 +41,7 @@ const urls = [
   ),
   ...locales.flatMap((locale) =>
     categories.map((category) => base + '/' + locale.code + '/knowledge/' + category.id + '/'),
+    categories.map((category) => base + '/' + locale.code + '/community/' + category.id + '/'),
   ),
   ...locales.flatMap((locale) => directoryProfiles.map((entry) => base + '/' + locale.code + '/directory/' + entry.id + '/')),
   ...locales.flatMap((locale) => countries.map((country) => base + '/' + locale.code + '/directory/countries/' + country.code + '/')),
