@@ -110,7 +110,7 @@ const editorialNotice = {
     </section>
     <section class="audience-pathways" aria-labelledby="audience-pathways-title">
       <div class="audience-pathways-heading">
-        <p class="section-kicker">01 / START WITH YOUR TASK</p>
+        <p class="section-kicker">START WITH YOUR TASK</p>
         <h2 id="audience-pathways-title">{audienceRoutes.heading}</h2>
         <p>{audienceRoutes.intro}</p>
       </div>
@@ -136,8 +136,8 @@ const editorialNotice = {
       </div>
       <div class="knowledge-grid" id="category-grid">
         {categories.map((category, index) => (
-          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
-            <span class="knowledge-card-index">{String(index + 1).padStart(2, '0')}</span>
+          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} style={`--domain-hue: ${Math.round(index * 360 / categories.length)}deg`} data-domain={category.id} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
+            <span class="knowledge-card-index"><span class="knowledge-card-symbol" aria-hidden="true">✦</span>{String(index + 1).padStart(2, '0')}</span>
             <h3>{localizedCategoryTitle(category, locale)}</h3>
             <p>{localizedCategoryDescription(category, locale)}</p>
             <span class="knowledge-card-topics">{localizedCategoryTopics(category, locale).slice(0, 3).join(' · ')}</span>
@@ -145,7 +145,15 @@ const editorialNotice = {
           </a>
         ))}
       </div>
+      <p class="knowledge-results" id="search-results" aria-live="polite">{categories.length} fields</p>
       <p class="knowledge-empty" id="search-empty" hidden>{locale === 'es' ? 'No hay áreas coincidentes. Pruebe otro término.' : locale === 'hi' ? 'कोई मेल खाता क्षेत्र नहीं मिला। कोई व्यापक शब्द आज़माएँ।' : locale === 'fr' ? 'Aucun domaine correspondant. Essayez un terme plus général.' : 'No matching fields. Try a broader term.'}</p>
+    </section>
+    <section class="resource-overview">
+      <div><p class="section-kicker">02 / RESOURCE LIBRARY</p><h2>{copy.resources}</h2><p>{copy.sourceNote}</p></div>
+      <div class="resource-type-grid">
+        {resourceTypes.map((type) => <a href={base + locale + '/resources/?type=' + type.id}><strong>{type.label}</strong><span>{resources.filter((resource) => resource.type === type.id).length} entries <span aria-hidden="true">↗</span></span></a>)}
+      </div>
+      <a class="text-link" href={base + locale + '/resources/'}>Browse the complete resource library <span aria-hidden="true">↗</span></a>
     </section>
     <section class="knowledge-bookshelf">
       <div class="knowledge-bookshelf-copy">
@@ -160,28 +168,24 @@ const editorialNotice = {
         <img src="https://covers.openlibrary.org/b/isbn/9780143116806-M.jpg" alt="" loading="lazy" />
       </div>
     </section>
-    <section class="resource-overview">
-      <div><p class="section-kicker">02 / RESOURCE LIBRARY</p><h2>{copy.resources}</h2><p>{copy.sourceNote}</p></div>
-      <div class="resource-type-grid">
-        {resourceTypes.map((type) => <a href={base + locale + '/resources/?type=' + type.id}><strong>{type.label}</strong><span>{resources.filter((resource) => resource.type === type.id).length} entries <span aria-hidden="true">↗</span></span></a>)}
-      </div>
-      <a class="text-link" href={base + locale + '/resources/'}>Browse the complete resource library <span aria-hidden="true">↗</span></a>
-    </section>
   </main>
   <footer class="site-footer"><div class="footer-inner"><span>Awesome Banking</span><span>Independent · Curated · Multilingual</span></div></footer>
   <script>
     const search = document.querySelector<HTMLInputElement>('#category-search');
     const cards = [...document.querySelectorAll<HTMLElement>('.knowledge-card')];
     const empty = document.querySelector<HTMLElement>('#search-empty');
+    const results = document.querySelector<HTMLElement>('#search-results');
+    const normalize = (value: string) => value.toLocaleLowerCase().normalize('NFKD').replace(/[\u064a\u0649]/g, 'ي').replace(/\u0643/g, 'ک').replace(/[\u064b-\u065f\u0670\u0640]/g, '').replace(/[\u200c\u200d]/g, ' ').replace(/\s+/g, ' ').trim();
     search?.addEventListener('input', () => {
-      const query = search.value.trim().toLowerCase();
+      const query = normalize(search.value);
       let visible = 0;
       for (const card of cards) {
-        const match = (card.dataset.search ?? '').includes(query);
+        const match = normalize(card.dataset.search ?? '').includes(query);
         card.hidden = !match;
         if (match) visible += 1;
       }
       if (empty) empty.hidden = visible > 0;
+      if (results) results.textContent = `${visible} / ${cards.length} fields`;
     });
   </script>
   <style>
