@@ -341,4 +341,84 @@ This field covers general commercial and retail banking concepts. OCC, FDIC, FFI
 
 ---
 
+
+### Operating model: from customer proposition to balance-sheet outcome
+
+Commercial and retail banking is best analysed as a set of customer franchises, not as a list of products. Each proposition combines a target segment, distribution channel, product bundle, pricing model, servicing process, risk appetite, funding source and regulatory obligation. Retail households, micro-enterprises, SMEs, mid-market firms and large corporates have different cash-flow patterns, information asymmetries, service expectations and credit needs. A bank may share platforms across these segments, but the underwriting, conduct, relationship and capital economics should not be assumed identical.
+
+### Customer and product lifecycle
+
+A typical lifecycle links the front office to the bank's control environment:
+
+1. **Acquisition and eligibility:** define the target customer, permitted geography, product eligibility and responsible-marketing rules.
+2. **Identity and onboarding:** perform customer identification, beneficial-owner checks where applicable, sanctions screening, risk classification and account-opening controls.
+3. **Product selection and pricing:** match transaction, savings, credit and protection needs to the customer's profile. Disclose fees, rates, conditions and risks.
+4. **Credit origination:** capture application data, verify income and liabilities, assess affordability and repayment capacity, evaluate collateral and run policy rules.
+5. **Decision and booking:** separate automated decision support from delegated approval authority; record overrides, reasons, model version and evidence.
+6. **Servicing and monitoring:** process payments, statements, changes, complaints, covenant or limit monitoring and early-warning signals.
+7. **Collections and remediation:** use proportionate arrears treatment, forbearance and restructuring where appropriate, while applying fair-treatment and consumer-protection rules.
+8. **Closure and retention:** settle balances, release security, close accounts and preserve required records under applicable law.
+
+The lifecycle is not always linear. A deposit relationship may exist without credit, and a customer can move between segments. Digital onboarding does not remove the need for identity assurance, fraud controls, accessibility or human escalation.
+
+### Key terminology and concepts
+
+- **Current / transaction account:** an account designed for payments and day-to-day money management. Interest, overdraft and protection features vary by jurisdiction and product.
+- **Savings account:** a deposit product intended to hold balances and typically pay variable interest or another permitted return.
+- **Term deposit / certificate of deposit:** a deposit accepted for a defined term, often with withdrawal restrictions or penalties.
+- **Deposit beta:** the sensitivity of a bank's deposit rate to a change in a market or policy reference rate over a stated period. It depends on segment, product, competition and the rate cycle.
+- **Loan-to-value (LTV):** loan exposure divided by the defined collateral value. Valuation date, seniority and haircut assumptions matter.
+- **Debt-service-to-income (DSTI) / debt-to-income (DTI):** debt obligations relative to income, with definitions varying by regulator and product.
+- **Affordability assessment:** evaluation of whether a borrower can meet repayments under relevant income, expenditure and stress assumptions. It is not synonymous with collateral coverage.
+- **Credit score:** a model output or bureau-derived indicator used as one input to decisioning. It is not the same as a complete credit assessment.
+- **Delinquency:** payment past due under the contract. The days-past-due threshold and treatment depend on the applicable accounting and regulatory rules.
+- **Non-performing loan (NPL):** a credit exposure classified as non-performing under the relevant supervisory or accounting definition. Definitions are not identical worldwide.
+- **Forbearance:** a concession or modification granted to a borrower experiencing or likely to experience financial difficulty. It does not automatically cure impairment or restore performing status.
+- **Cost-to-serve:** direct and allocated costs required to acquire, operate and service a customer or product relationship.
+- **Customer lifetime value (CLV):** an estimate of the discounted economic contribution of a customer relationship over an assumed horizon. Results are sensitive to retention, cost allocation, discount rate and risk.
+- **Open banking:** regulated or consent-based access to specified customer-permissioned account or payment data through secure interfaces. It is not blanket access to all bank data.
+- **Embedded finance:** financial products distributed through a non-bank customer journey, often with a licensed institution or regulated provider supplying the underlying financial service.
+
+### Product economics and performance measurement
+
+A product's contribution should be measured after funding, expected credit loss, servicing, acquisition, fraud, liquidity and capital costs where the data permits. For deposits, assess balance stability, rate sensitivity, concentration, operational cost and payment activity. For lending, assess risk-adjusted yield, expected loss, utilisation, prepayment, servicing cost, collateral recovery and capital consumption. A high headline yield can conceal weak economics if loss and acquisition costs are high.
+
+Common measures include NIM, deposit beta, loan growth, arrears, NPL ratio, coverage ratio, net charge-off rate, cost of risk, ROA, ROE, cost-to-income, customer acquisition cost, product penetration, attrition, complaints and digital servicing adoption. Definitions must be documented before peer comparison. Customer experience metrics should not replace conduct, suitability, affordability or outcome testing.
+
+### Technology and control architecture
+
+Retail and commercial banking technology commonly spans customer channels, identity and access management, CRM, product catalogue, origination, decision engines, core ledger, payments, cards, document management, case management, collections, data platforms, fraud controls and regulatory reporting. A vendor platform's presence does not establish that a bank has implemented every capability. The legal bank remains accountable for outsourced activity and customer outcomes under the applicable regime.
+
+Automation should be governed across data quality, model validation, explainability, fair treatment, bias monitoring, access control, cybersecurity, vendor concentration and operational fallback. A straight-through process is useful only when exceptions, complaints, fraud alerts and vulnerable-customer cases have safe escalation routes.
+
+### Regulatory and supervisory framework
+
+- **Basel Framework:** capital, leverage and liquidity requirements for internationally active banks, subject to domestic implementation and proportionality.
+- **BCBS Core Principles:** supervisory benchmark for governance, risk management, licensing and effective supervision.
+- **IFRS 9:** expected credit-loss requirements for IFRS reporters. Staging and lifetime ECL must be interpreted under the standard and relevant local endorsement.
+- **FATF Recommendations:** AML/CFT standards implemented through national laws and supervisory expectations. Customer due diligence is risk-based and should not be reduced to a one-size-fits-all document checklist.
+- **Consumer-protection and conduct rules:** disclosure, affordability, fair treatment, complaints, sales incentives, data use and product governance. The responsible regulator and legal requirements differ by jurisdiction.
+- **Open-banking rules:** the UK, EU, Australia, Brazil and other markets use different legal bases, consent models, technical standards and liability arrangements. Do not assume one jurisdiction's API rules apply globally.
+
+### Verifiable practice and research cases
+
+The OCC's *Retail Lending* booklet (October 2021) sets out how U.S. national-bank supervisors assess retail credit risk management across consumer, card, auto, student and residential lending. It is a supervisory examination resource, not a universal product rule: [official booklet](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/retail-lending/index-retail-lending.html).
+
+The FDIC *Quarterly Banking Profile* and accompanying Graph Book provide U.S. industry-level trends in deposits, loans, net interest margin, returns and loan performance. They support longitudinal sector analysis, but not causal claims about an individual bank or customer segment without additional evidence: [FDIC profile](https://www.fdic.gov/quarterly-banking-profile) and [QBP Graph Book](https://qbpgraphbook-q.fdic.gov/).
+
+For country-specific comparison, use official bank annual reports and regulatory publications alongside national account-protection and consumer-credit rules. A product label such as "savings", "wallet" or "deposit" must be mapped to the local legal definition before comparing customer protection or funding treatment.
+
+### Related domains and professional progression
+
+- **01 Banking Fundamentals:** bank balance sheets, funding, credit creation and performance.
+- **06 Banking Accounting and Financial Analysis:** income recognition, impairment, NPLs and ratio construction.
+- **07 Banking Regulation and Supervision:** licensing, conduct, capital, liquidity and consumer protection.
+- **08 Banking Risk Management:** underwriting, portfolio concentrations, fraud and operational risk.
+- **09 Treasury, ALM and Liquidity Management:** deposit behaviour, pricing and liquidity forecasting.
+- **12 Digital Banking and Neobanks:** channel strategy, digital operating models and licensed-bank boundaries.
+- **14 Open Banking and Open Finance:** consent, APIs and data portability.
+- **19 AML, KYC and Financial Crime:** onboarding, beneficial ownership and transaction monitoring.
+
+A practical learning project is to map one bank's current-account and unsecured-lending journeys from public product terms, annual-report disclosures and supervisory guidance. Produce a process map, identify decision and control points, calculate a transparent set of product metrics and document where public evidence is insufficient. Do not infer internal approval rules from marketing pages.
+
 [← Previous: Central Banking and Monetary Economics](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md) · [Next: Corporate and Investment Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md)
