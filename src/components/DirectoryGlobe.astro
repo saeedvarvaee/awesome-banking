@@ -1,5 +1,6 @@
 ---
 import { countries, institutions } from '../data/global-banking-directory';
+import { countryGeography, getDirectoryRegion } from '../data/country-geography';
 interface Props { locale: string; base: string; }
 const { locale, base } = Astro.props;
 const labels = {
@@ -11,10 +12,30 @@ const labels = {
   hi: { title:'वैश्विक मानचित्र देखें', hint:'घुमाने के लिए खींचें · ज़ूम के लिए स्क्रॉल करें · देश चुनें', loading:'स्थानीय भौगोलिक डेटा लोड हो रहा है…', fallback:'WebGL उपलब्ध नहीं है। हल्का 2D विकल्प दिखाया जा रहा है।', error:'भौगोलिक डेटा लोड नहीं हुआ। देश खोज और प्रोफ़ाइल लिंक उपलब्ध हैं।', select:'ग्लोब पर देश चुनें', noProfile:'इस क्षेत्र के लिए अभी शोध-आधारित बैंकिंग प्रोफ़ाइल उपलब्ध नहीं है।', profile:'देश प्रोफ़ाइल खोलें', central:'केंद्रीय बैंक रिकॉर्ड', centralPending:'संस्थागत संबंध के लिए स्रोत समीक्षा आवश्यक है', region:'भौगोलिक क्षेत्र', code:'ISO alpha-2 विशेषता', source:'मानचित्र ज्यामिति: Natural Earth 1:110m', count:'भौगोलिक विशेषताएँ', close:'चयन हटाएँ' },
   fr: { title:'Explorer le monde', hint:'Faites glisser pour tourner · Défilez pour zoomer · Sélectionnez un pays', loading:'Chargement des données géographiques locales…', fallback:'WebGL est indisponible. Le globe utilise un mode 2D léger.', error:'Les données géographiques sont indisponibles. La recherche et les profils restent accessibles.', select:'Sélectionnez un pays sur le globe', noProfile:'Aucun profil bancaire structuré et documenté n’existe encore pour cette zone.', profile:'Ouvrir le profil du pays', central:'Fiche de banque centrale', centralPending:'La relation institutionnelle doit être vérifiée à la source', region:'Région géographique', code:'Attribut ISO alpha-2', source:'Géométrie : Natural Earth 1:110m', count:'Entités géographiques', close:'Effacer la sélection' }
 }[locale] ?? { title:'Explore the world', hint:'Drag to rotate · Scroll to zoom · Select a country', loading:'Loading local geographic data…', fallback:'WebGL is unavailable. The globe is running in its lightweight 2D fallback.', error:'Geographic data could not be loaded.', select:'Select a country on the globe', noProfile:'No structured banking profile is available yet.', profile:'Open country profile', central:'Central-bank record', centralPending:'Institutional relationship requires source review', region:'Geographic region', code:'ISO alpha-2 attribute', source:'Natural Earth 1:110m', count:'Geographic features', close:'Clear selection' };
-const profileData = countries.map((country) => {
-  const institution = institutions.find((item) => item.id === country.centralBankId);
-  return { code: country.code, name: country.name, region: country.region, centralBankId: country.centralBankId ?? null, coverageStatus: country.coverageStatus, verificationStatus: country.verificationStatus, institutionName: institution?.name ?? null, institutionWebsite: institution?.website ?? null };
+const profileData = countryGeography.map((geo) => {
+  const country = countries.find((item) => item.code === geo.code);
+  const institution = country?.centralBankId ? institutions.find((item) => item.id === country.centralBankId) : undefined;
+  return {
+    code: geo.code,
+    alpha3: geo.alpha3,
+    numericCode: geo.numericCode,
+    name: country?.name ?? geo.name,
+    region: country?.region ?? getDirectoryRegion(geo),
+    continent: geo.continent,
+    subregion: geo.subregion,
+    nativeName: geo.nativeName,
+    nameFr: geo.nameFr,
+    nameEs: geo.nameEs,
+    lat: geo.labelLat,
+    lng: geo.labelLng,
+    centralBankId: country?.centralBankId ?? null,
+    coverageStatus: country?.coverageStatus ?? 'not-yet-profiled',
+    verificationStatus: country?.verificationStatus ?? 'needs-review',
+    institutionName: institution?.name ?? null,
+    institutionWebsite: institution?.website ?? null
+  };
 });
+
 ---
 <section class="directory-globe-section" aria-labelledby="directory-globe-title">
   <div class="directory-globe-heading">
