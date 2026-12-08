@@ -124,7 +124,7 @@ const items = [...categoryItems, ...resourceItems];
         const haystack = normalize(result.dataset.search ?? '');
         const matchesText = terms.every((term) => haystack.includes(term));
         const matchesType = selectedType === 'all' || result.dataset.kind === selectedType;
-        const domains = (result.dataset.domains ?? '').split(/\\s+/).filter(Boolean);
+        const domains = (result.dataset.domains ?? '').split(/\s+/).filter(Boolean);
         const matchesDomain = selectedDomain === 'all' || domains.includes(selectedDomain);
         const matches = matchesText && matchesType && matchesDomain;
         result.hidden = !matches;
