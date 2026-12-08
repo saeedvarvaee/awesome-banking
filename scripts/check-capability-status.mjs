@@ -19,7 +19,6 @@ const manifest = JSON.parse(await read('docs/product/capability-status.json'));
 const packageJson = JSON.parse(await read('package.json'));
 const astroConfig = await read('astro.config.mjs');
 const communityPage = await read('src/pages/[locale]/community/index.astro');
-const institutePage = await read('src/pages/[locale]/institute/index.astro');
 const instituteData = await read('src/data/institute.ts');
 const communityArchitecture = await read('docs/community/ARCHITECTURE.md');
 const communitySecurity = await read('docs/community/SECURITY-PRIVACY-AND-OPERATIONS.md');
