@@ -222,6 +222,30 @@ Video availability and course catalogues change. Prefer the publisher's current 
 
 Use current legal texts and supervisory standards first, then central-bank and market-infrastructure publications, official data, audited bank disclosures, textbooks and vendor documentation. Record the publication date, jurisdiction, applicable version and access conditions for every source.
 
+### Liquidity supervision update: BCBS targeted review opened in December 2026
+
+On 8 December 2026, the Basel Committee on Banking Supervision published a consultative document proposing targeted changes to its **Principles for Sound Liquidity Risk Management and Supervision**. The consultation is open until **8 March 2027**. The proposal is not a final standard and should not be described as an already applicable requirement. The existing 2008 principles remain the current published baseline while the consultation is open.
+
+The Committee identifies four objectives for the targeted review: reflect risks from short-term acute liquidity shocks; clarify the role of central-bank liquidity facilities in liquidity risk management; clarify the operational readiness required to access those facilities when they are included in a bank's liquidity planning; and highlight banks' capacity to monetise assets. These themes are directly relevant to treasury operating models, collateral management, contingency funding plans and liquidity stress testing.
+
+**What treasury and ALCO teams should examine now**
+- **Acute liquidity shocks:** test high-frequency deposit outflows, intraday payment peaks, wholesale funding withdrawal and correlated client drawdowns. Daily or month-end ratios alone may not reveal the timing of cash needs.
+- **Central-bank facilities:** distinguish routine facilities, standing facilities, emergency liquidity assistance and exceptional public support. Eligibility, discretion, legal access and collateral requirements differ by jurisdiction.
+- **Operational readiness:** test legal documentation, account access, collateral pre-positioning, valuation, haircut application, operational cut-offs, settlement routes, authorised signatories and the ability to mobilise assets under stress.
+- **Asset monetisation:** assess whether securities can actually be sold, repoed or pledged in the required currency and time window. Market value is not the same as immediately available liquidity.
+- **Contingency funding:** assign owners, triggers, decision rights, communication protocols and evidence for each funding option. Do not count uncommitted or legally uncertain support as assured liquidity.
+
+**Intraday liquidity remains a distinct control discipline.** The Basel Committee's monitoring tools require banks and supervisors to understand payment flows, intraday positions, available balances, credit capacity and collateral. Treasury should reconcile expected and actual payment activity, monitor peak usage, identify time-critical obligations and test the ability to obtain intraday funding. This is especially important where a bank is a direct participant, correspondent, custodian or settlement bank.
+
+**Primary sources**
+- [BCBS — Targeted review of the Principles for Sound Liquidity Risk Management and Supervision (8 December 2026)](https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision) — consultation document and stated objectives; comments due 8 March 2027.
+- [BCBS — Monitoring tools for intraday liquidity management](https://www.bis.org/publications/201304-standards-monitoring-tools-intraday-liquidity-management) — supervisory monitoring framework integrated into the Basel Framework.
+- [Basel Framework — Liquidity risk](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10) — current consolidated guidance, including intraday monitoring and funding.
+- [BCBS — Interest rate risk in the banking book](https://www.bis.org/committees/bcbs/basel-framework/standard/srp/31/inforce/2026-01-01/published/2024-07-16) — current supervisory standard effective 1 January 2026.
+
+**Status discipline:** The December 2026 liquidity paper is a consultation. Banks should monitor the final outcome and local supervisory implementation rather than pre-emptively treating proposed text as binding. Central-bank facility access must be assessed under the law and operational arrangements of the relevant jurisdiction.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
