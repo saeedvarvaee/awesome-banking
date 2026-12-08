@@ -66,4 +66,99 @@ Understand the fundamental principles, structures, functions, and economics of b
 
 ---
 
+
+### Banking system architecture and institutional boundaries
+
+A bank is not defined merely by the fact that it moves money. The defining legal perimeter is jurisdiction-specific, but a deposit-taking bank generally accepts repayable funds from the public, maintains payment accounts and extends credit under a banking licence. Its balance sheet creates maturity, liquidity and credit transformations that are subject to prudential supervision.
+
+| Institution | Typical economic function | What it generally does not do |
+|---|---|---|
+| Deposit-taking bank | Accepts deposits, lends, provides payment accounts and may create deposit money through lending | It is not free to expand credit without capital, liquidity, risk, funding and supervisory constraints |
+| Credit union / cooperative bank | Member-owned deposit-taking and lending, subject to local law | It is not necessarily a shareholder-owned commercial bank |
+| Non-bank lender | Provides credit funded by equity, debt, securitisation or other sources | It generally cannot accept deposits repayable on demand unless separately authorised |
+| Payment institution | Executes payment services, acquiring, remittance or account-information services under a payment licence | A payment-services licence does not by itself authorise deposit-taking or ordinary bank lending |
+| E-money institution | Issues electronically stored monetary value against received funds and provides permitted payment services | E-money is not automatically a bank deposit and safeguarding rules differ from deposit insurance |
+| Money-market fund | Pools investor money and invests in short-term instruments | Fund units are investment claims, not insured bank deposits |
+| Finance company | Specialises in consumer, vehicle, leasing or commercial credit | Its funding and resolution framework may differ materially from a bank |
+
+The legal classification must be checked against the relevant regulator's register. Product branding such as "digital bank", "wallet" or "neobank" is not proof of a banking licence. Some digital brands operate through a licensed sponsor bank; others hold a payment or e-money licence.
+
+### Key terminology and analytical distinctions
+
+- **Financial intermediation:** matching savers, borrowers and investors through institutions and markets. For banks, this includes screening, monitoring, liquidity provision and payment services, not simply passing deposits to borrowers.
+- **Deposit money:** a liability of a commercial bank that is generally transferable at par within the payment system. It is distinct from central-bank reserves, which eligible institutions hold at the central bank.
+- **Credit creation:** a bank loan normally creates a matching deposit at origination. This does not mean the bank can create unlimited purchasing power: capital, liquidity, credit risk, funding costs, regulation, borrower demand and monetary policy constrain expansion.
+- **Maturity transformation:** funding longer-dated or less liquid assets with liabilities that can mature or be withdrawn earlier. It creates economic value but also exposes the bank to liquidity and interest-rate risk.
+- **Net interest income (NII):** interest income less interest expense over a reporting period. **Net interest margin (NIM)** divides NII by average interest-earning assets. NIM is not the same as the contractual spread on an individual loan.
+- **Non-interest income:** fees, commissions, payment income, trading results and other operating income. Classification varies by accounting presentation.
+- **Regulatory capital:** eligible loss-absorbing instruments under prudential rules. Accounting equity and regulatory capital are related but not interchangeable.
+- **Liquidity:** the ability to meet obligations when due without unacceptable losses. Solvency and liquidity are different conditions.
+- **Cost of risk:** credit-impairment expense or a defined credit-loss measure relative to a specified exposure base. Always state the numerator, denominator and period.
+- **Universal banking:** a model combining several banking and financial services within one group, subject to activity restrictions and legal-entity boundaries.
+
+### Reading a simplified bank balance sheet
+
+Illustrative amounts, in currency units:
+
+| Assets | Amount | Liabilities and equity | Amount |
+|---|---:|---|---:|
+| Cash and central-bank reserves | 8 | Customer deposits | 70 |
+| Government and other securities | 17 | Wholesale funding | 18 |
+| Gross customer loans | 80 | Other liabilities | 7 |
+| Less: impairment allowance | (2) | Equity | 8 |
+| Other assets | 0 | | |
+| **Total assets** | **103** | **Total liabilities and equity** | **103** |
+
+The identity is:
+
+\`Assets = Liabilities + Equity\`
+
+The loan book is shown gross and the allowance separately to make credit-loss recognition visible. Actual published statements may present net loans, accrued interest, fair-value adjustments, derivatives, deferred tax, goodwill and other categories. The example is not a recommended funding mix or a regulatory benchmark.
+
+A simplified origination entry for a new loan of 100 is a debit to loans (asset) and a credit to the customer's deposit (liability). If the customer pays a beneficiary at another bank, the originating bank transfers settlement balances and the deposit liability moves through the payment system. Repayment of principal generally reduces both the loan asset and deposit money. Interest and fees are recognised separately under the applicable accounting policy.
+
+### Banking economics: how the balance sheet becomes a business
+
+A bank's earnings depend on the volume and risk of earning assets, the cost and stability of funding, fees, operating expenses, impairment and capital consumed. Growth can destroy value if new assets are priced below their expected credit, liquidity, operating and capital costs. Conversely, a low NIM does not automatically mean a weak bank if it has stable low-cost funding, high fee income, low losses and efficient operations.
+
+A useful first-pass analytical sequence is:
+
+1. Reconcile the balance sheet and identify the reporting perimeter and accounting basis.
+2. Separate interest-bearing assets, non-interest-bearing assets, customer deposits and wholesale liabilities.
+3. Reconcile NII, fee income, trading income and operating costs to pre-provision and net profit.
+4. Examine asset quality, provisioning, concentrations and write-offs.
+5. Assess capital, leverage, liquidity and funding concentration using the definitions applicable to that jurisdiction.
+6. Compare peers only after aligning period, consolidation perimeter, accounting rules and ratio definitions.
+
+### Global frameworks and their status
+
+- **Basel Core Principles for Effective Banking Supervision:** the Basel Committee's minimum global supervisory principles. They are a benchmark for sound supervision, not a directly applicable statute in every country.
+- **Basel Framework:** international prudential standards for capital, leverage, liquidity, large exposures, disclosure and related topics. Implementation depends on national legislation, supervisory rules and transition arrangements.
+- **IFRS 9:** governs classification and measurement of financial assets and liabilities and expected credit-loss impairment for entities applying IFRS. Local adoption and permitted accounting frameworks vary.
+- **Financial Stability Board (FSB):** coordinates international financial-stability policy and monitors systemic vulnerabilities; its recommendations are not automatically binding domestic law.
+- **FATF Recommendations:** international AML/CFT and proliferation-financing standards. Jurisdictions implement them through their own laws and supervisory regimes.
+- **CPMI-IOSCO Principles for Financial Market Infrastructures:** relevant where a bank operates or participates in payment systems, securities settlement systems, central counterparties or trade repositories.
+
+### Applied institutional evidence
+
+The Bank of England's article *Money creation in the modern economy* (McLeay, Radia and Thomas, 2014) explains the accounting mechanism through which bank lending creates deposits and why the textbook money-multiplier story is not a literal description of modern operating practice. It also explains the constraints imposed by profitability, prudential regulation and monetary policy. Read it as a central-bank explanatory analysis, not as a universal legal description of every country's reserve regime: [official article](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy).
+
+The FDIC's *Quarterly Banking Profile* provides a recurring U.S. sector-level evidence base for earnings, deposits, loans, capital and asset quality. It is an aggregate industry publication, not a substitute for an individual bank's audited statements: [official profile](https://www.fdic.gov/quarterly-banking-profile).
+
+### Related domains and professional progression
+
+- **02 Central Banking:** reserve money, monetary policy and the settlement asset underpinning the banking system.
+- **03 Commercial and Retail Banking:** customer products, deposit franchises, credit origination and distribution.
+- **06 Banking Accounting and Financial Analysis:** recognition, measurement, impairment and ratio analysis.
+- **07 Banking Regulation and Supervision:** licensing, capital, liquidity, conduct and supervisory powers.
+- **08 Banking Risk Management:** risk appetite, credit, market, liquidity, operational and model risk.
+- **09 Treasury, ALM and Liquidity Management:** funding strategy, cash-flow gaps, collateral and interest-rate risk.
+- **11 Payments and Financial Infrastructure:** clearing, settlement, payment rails and access to central-bank money.
+
+Begin with financial statements, double-entry accounting, basic monetary economics and the legal perimeter of financial institutions. Progress to bank ratio analysis, credit lifecycle mapping, liquidity and capital concepts, then use annual reports and supervisory datasets to produce a short bank-comparison note. Do not infer a certification requirement from this learning sequence.
+
+### Resource access and verification notes
+
+The Bank of England article and FDIC profile above are official, open institutional sources. The OCC Comptroller's Handbook is supervisory guidance for institutions within the OCC's remit, not a global rulebook: [OCC handbook index](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html). For U.S. institution-level records, use [FDIC BankFind Suite](https://banks.data.fdic.gov/bankfind-suite/). For cross-country macro-financial series, consult the original publisher's metadata through [BIS Data Portal](https://data.bis.org/) and [IMF Data](https://data.imf.org/). Verify each series definition and jurisdiction before comparing values.
+
 [← Main index](https://github.com/saeedvarvaee/awesome-banking/blob/main/README.md) · [Next: Central Banking and Monetary Economics →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/02-central-banking.md)

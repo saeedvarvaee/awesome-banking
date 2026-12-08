@@ -320,4 +320,76 @@ This section is an educational and research directory. It does not issue fatwas 
 
 ---
 
+
+### Contract taxonomy: legal form, economic substance and operational evidence
+
+Islamic finance should be analysed at three connected levels. The first is the **jurisprudential basis** of the contract and the scholarly interpretation applied. The second is the **legal and regulatory implementation** in a jurisdiction, including enforceability, tax, insolvency and supervisory rules. The third is the **executed transaction**, including asset ownership, possession, sequencing, pricing, documentation, risk transfer and accounting. A product label or Shariah-board approval alone does not prove that every transaction was executed as designed.
+
+| Contract | Core commercial structure | Main analytical questions |
+|---|---|---|
+| Murabaha | Sale at disclosed acquisition cost plus an agreed profit margin | Did the institution acquire the asset before resale? Was the sale price fixed and disclosed? Who bore ownership risk between the two sales? |
+| Ijarah | Transfer of usufruct for rent while ownership remains with the lessor | Who owns the asset, bears ownership-related risk, maintains it and insures it? Are lease and transfer undertakings correctly sequenced? |
+| Mudarabah | Capital supplied by one party and management by another, with profit shared by an agreed ratio | Who provides capital and management? How are negligence and misconduct distinguished from ordinary commercial loss? |
+| Musharakah | Partnership in which parties contribute capital and share profit under agreed rules | Are profit-sharing and loss-allocation rules consistent with the capital contributions and applicable jurisprudence? |
+| Salam | Advance payment for specified goods delivered at a future date | Are quantity, quality, delivery date and place sufficiently specified? Are the conditions for advance payment satisfied? |
+| Istisna | Commissioned manufacture or construction with agreed specifications and delivery terms | How are construction, delivery, parallel contracts, completion risk and payment milestones structured? |
+| Tawarruq | A sequence of commodity sales intended to generate liquidity | Are trades genuine, properly sequenced and supported by possession and agency evidence? Scholarly and regulatory treatment varies. |
+| Sukuk | Certificates representing defined rights in assets, usufruct, services, projects or investment activity, depending on structure | What do investors legally own? Who bears asset, obligor, market and servicing risks? What happens on default or asset impairment? |
+
+This table is a learning aid, not a ruling. Contract validity depends on detailed terms, execution, governing law and the scholarly standard or authority being applied.
+
+### Terminology that should not be conflated
+
+- **Riba:** a prohibited increase within specified lending or exchange contexts under Islamic jurisprudence. Its scope and application are discussed across legal schools and contemporary standards.
+- **Gharar:** excessive or prohibited uncertainty in a contract. It is not identical to ordinary commercial risk or every form of uncertainty.
+- **Maysir:** gambling or games of chance involving prohibited gain and loss. It should not be used as a synonym for all speculation without qualification.
+- **Qabd:** possession or constructive possession under the applicable jurisprudential analysis. The evidence and legal effect of constructive possession can vary.
+- **Wakalah:** agency. An agent's authority, duties, remuneration and liability must be defined.
+- **Wadiah:** safekeeping or custody. Its legal and balance-sheet treatment should not be assumed to match a conventional guaranteed deposit in every structure.
+- **Qard:** a loan of fungible assets with an obligation to return an equivalent. Any stipulated benefit to the lender raises distinct jurisprudential questions.
+- **Profit rate:** a commercial pricing term. Its use does not by itself establish whether a transaction is Shariah-compliant; the underlying contract and execution are decisive.
+- **Shariah non-compliance income:** income identified by the institution or its Shariah governance process as arising from non-compliant activity and treated under the applicable remediation policy. It should not be confused with ordinary late-payment compensation.
+- **Displaced commercial risk:** risk that an Islamic bank forgoes part of its own return or absorbs losses to maintain competitive returns to investment-account holders, depending on the business model and jurisdiction.
+- **Profit equalisation reserve (PER):** a reserve mechanism used in some Islamic banking models to smooth profit distributions, subject to applicable standards and governance. It is not a universal feature.
+- **Investment account holder:** a customer whose funds are placed under a specified investment or agency arrangement. The degree of principal protection, risk-sharing and depositor-like protection depends on contract and law.
+
+### Institutional standards and legal status
+
+- **AAOIFI:** issues Shariah, financial accounting, auditing, governance and ethics standards for Islamic financial institutions. Adoption is jurisdiction- and regulator-dependent. AAOIFI publication does not automatically make a standard binding in every country.
+- **IFSB:** develops prudential and supervisory standards and guiding principles for Islamic financial services. National authorities decide how to implement them.
+- **IIFM:** develops standard documentation and market guidance for Islamic financial markets. Its templates are not a substitute for local legal review or regulatory approval.
+- **National Shariah councils and supervisory authorities:** may issue binding rulings, regulatory standards or supervisory directions within their statutory powers. Their legal authority differs across countries.
+- **National banking, tax, insolvency and securities law:** determines licensing, enforceability, capital treatment, customer protection, tax consequences and resolution. A Shariah opinion does not displace these laws.
+
+### Comparative implementation: three distinct models
+
+- **Malaysia:** operates a dual financial system with dedicated statutory and supervisory arrangements for Islamic financial services. Bank Negara Malaysia's Shariah Advisory Council has a formal role under the national framework. The legal status and effect of its decisions should be read from the current legislation and official central-bank material: [Bank Negara Malaysia Islamic finance](https://www.bnm.gov.my/our-roles/islamic-finance/).
+- **Pakistan:** the State Bank of Pakistan issues Islamic-banking regulations and circulars, and adopts selected AAOIFI standards through jurisdiction-specific instruments with local clarifications. For example, IFPD Circular No. 01 of 2024 adopted specified AAOIFI Shariah Standards subject to the attached clarifications and alongside existing domestic instructions. This is an example of national adoption, not proof that all AAOIFI standards apply automatically: [official circular, 22 January 2024](https://www.sbp.org.pk/circulars/ifpd-circular-no-01-of-2024).
+- **Iran:** the legal architecture is based on the Law for Usury-Free Banking Operations and subsequent central-bank and banking legislation and directives. The statutory model, contractual forms used by banks, monetary policy, accounting treatment and actual customer experience should be examined separately. Do not describe the Iranian system as identical to the dual-banking model in Malaysia or the standard-adoption approach in Pakistan. Use the current official consolidated laws and Central Bank of Iran publications for legal conclusions.
+
+### Applied case-study method
+
+A useful institutional case study compares the published legal model with transaction-level evidence. For a Malaysian Islamic bank, collect the relevant annual report, Shariah committee report, product disclosure sheets, financial statements and central-bank requirements. For a Pakistani bank, add the relevant SBP circular and the bank's implementation disclosures. For an Iranian bank, map each statutory contract form to the published regulations, accounting policy and actual customer documentation available for review.
+
+For every case, record the jurisdiction, legal entity, reporting period, product, contract type, asset or service, sequence of ownership and sale/lease, agency relationships, profit allocation, loss allocation, collateral, default treatment, Shariah approval and supervisory requirements. If public sources do not establish one of these elements, mark it as unknown rather than inferring compliance.
+
+### Risk, accounting and performance analysis
+
+Islamic banks face credit, market, liquidity, operational, legal, Shariah non-compliance, rate-of-return and displaced-commercial risks. The risk labels may differ from conventional banking, but the underlying exposure can overlap. A sale-based receivable can create credit risk; an owned asset can create inventory and market risk; an investment partnership can expose capital to business loss; and a commodity transaction can create settlement, counterparty and operational risk.
+
+Financial analysis should separate financing receivables, investment assets, lease assets, unrestricted and restricted investment accounts, current accounts, profit-sharing liabilities, equity and off-balance-sheet commitments. Ratio definitions must be aligned with the applicable AAOIFI or IFRS-based reporting framework and local prudential rules. Conventional NIM should not be applied mechanically where the institution's income and balance-sheet structure differs; define a comparable net financing margin and its denominator before benchmarking.
+
+### Related domains and professional progression
+
+- **01 Banking Fundamentals:** bank balance sheets, funding, profitability and financial intermediation.
+- **06 Banking Accounting and Financial Analysis:** AAOIFI / IFRS reporting, profit recognition, impairment and investment-account treatment.
+- **07 Banking Regulation and Supervision:** licensing, Shariah governance, prudential rules and supervisory powers.
+- **08 Banking Risk Management:** credit, market, liquidity, operational and displaced-commercial risks.
+- **09 Treasury, ALM and Liquidity Management:** Islamic money markets, sukuk, collateral and liquidity facilities.
+- **10 Financial Markets and Capital Markets:** sukuk, Islamic funds, equities and market infrastructure.
+- **18 Blockchain, Digital Assets and Tokenization:** ownership representation, asset-backed structures and Shariah review of digital claims.
+- **22 Sustainable and Green Finance:** social finance, waqf, zakat and sustainable sukuk, with distinct legal and governance boundaries.
+
+Study the jurisprudential foundations before comparing product structures. Then read the relevant national law, AAOIFI / IFSB materials and bank disclosures. Advanced work should include transaction-document analysis, accounting reconciliation, risk mapping and comparative regulatory research. Optional professional qualifications and courses should be evaluated by syllabus, issuer, assessment and recognition in the intended jurisdiction; none should be presented as universally mandatory.
+
 [← Previous: Corporate and Investment Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/04-corporate-investment-banking.md) · [Next: Banking Accounting and Financial Analysis →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/06-banking-accounting.md)
