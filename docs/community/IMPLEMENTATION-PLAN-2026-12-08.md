@@ -23,6 +23,17 @@ The current Community topic list contains 15 manually curated topic records, whe
 
 The repository's canonical category validator reads `src/data/knowledge.ts` and expects exactly 35 category records. Community must consume that export directly. It must not maintain a second authoritative domain list. The existing localized category registry is machine-generated and explicitly pending native-speaker review; Community must preserve that provenance rather than imply professional translation review.
 
+A recursive Git tree snapshot of `main` at the audit point contained 394 tracked paths, 35 files under `docs/domains/`, and 13 GitHub Actions workflows. The top-level structure includes `.github/`, `docs/`, `public/`, `scripts/` and `src/`, alongside package/build configuration and the seven README variants.
+
+Recent mainline history relevant to this work:
+- `d25451b` — Phase 04 public Community foundation (#279).
+- `1213b37` — Phase 05 institutional framework and validation (#283).
+- `d289f0c` — Community/research contrast remediation (#284).
+- `7d54aa6` — accepted static-public-core/backend-boundary ADR (#285).
+- `6403449` — latest mainline Community/research contrast improvement.
+
+The remote GitHub API does not expose the owner's local uncommitted working tree. No local filesystem status is claimed. The branch and pull-request audit is therefore a remote-repository audit only.
+
 ## 2. Non-interference and Git safety
 
 - All work is isolated on this branch, created from `main`.
