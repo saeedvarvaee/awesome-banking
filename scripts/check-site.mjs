@@ -241,7 +241,7 @@ for (const locale of locales) {
     if (!(await exists(page))) continue;
     const html = await readFile(page, 'utf8');
     if (!html.includes('id="rp-search"') || !html.includes('id="rp-category"')) failures.push('Research search and category filters are missing on ' + locale + '/research-practice/' + slug + '/.');
-    const renderedRecords = (html.match(/<article\\b[^>]*\\bdata-rp-record\\b/g) ?? []).length;
+    const renderedRecords = (html.match(/<article\b[^>]*\bdata-rp-record\b/g) ?? []).length;
     if (renderedRecords !== researchRecordCounts.get(slug)) failures.push('Research record count mismatch on ' + locale + '/research-practice/' + slug + '/: expected ' + researchRecordCounts.get(slug) + ', found ' + renderedRecords + '.');
     if (!html.includes('class="rp-related"')) failures.push('Related Phase 01 knowledge links are missing on ' + locale + '/research-practice/' + slug + '/.');
     checkedResearchPages += 1;
