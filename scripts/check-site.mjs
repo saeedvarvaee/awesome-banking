@@ -163,7 +163,12 @@ if (categoryIds.some((id) => !id) || new Set(categoryIds).size !== categoryIds.l
   console.error('Canonical taxonomy contains a missing or duplicate category ID.');
   process.exit(1);
 }
-for (const locale of locales) for (const id of categoryIds) requiredPages.push(locale + '/knowledge/' + id + '/index.html');
+for (const locale of locales) {
+  for (const id of categoryIds) {
+    requiredPages.push(locale + '/knowledge/' + id + '/index.html');
+    requiredPages.push(locale + '/community/' + id + '/index.html');
+  }
+}
 
 let checkedDomainNavigationPages = 0;
 for (const locale of locales) {
@@ -290,6 +295,7 @@ if (await exists(sitemapPath)) {
     ...locales.flatMap((locale) => [
       ...localizedRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
       ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/knowledge/' + id + '/'),
+      ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/community/' + id + '/'),
       ...directoryProfileIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/directory/' + id + '/'),
       ...directoryCountryCodes.map((code) => siteOrigin.origin + basePath + '/' + locale + '/directory/countries/' + code + '/'),
     ]),
