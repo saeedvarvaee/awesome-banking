@@ -72,7 +72,7 @@ The 35 guides are presented in canonical numerical order. Each numbered Markdown
 16. [Artificial Intelligence in Banking](docs/domains/16-ai-banking.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/)
 17. [Banking Data and Analytics](docs/domains/17-banking-data-analytics.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
 18. [Blockchain, Digital Assets and Tokenization](docs/domains/18-blockchain-tokenization.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/blockchain-tokenization/)
-19. [AML, KYC and Financial Crime](docs/domains/19-aml-kyc.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/)
+19. [Financial Crime, Banking Integrity and Anti-Corruption](docs/domains/19-aml-kyc.md) · [Knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/)
 20. [Cybersecurity and Operational Resilience](docs/domains/20-cyber-resilience.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/cyber-resilience/)
 21. [Trade Finance and International Banking](docs/domains/21-trade-finance.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
 22. [Sustainable and Green Finance](docs/domains/22-sustainable-finance.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/)
