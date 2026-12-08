@@ -1,6 +1,7 @@
 import { readFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 import ts from 'typescript';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -217,7 +218,7 @@ if (!source.includes('humanReviewRequired:true') || !source.includes('publicatio
   failures.push('Person profile model must enforce human review before publication.');
 }
 
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const locales = (await loadLocaleRegistry()).map((locale) => locale.code);
 const profiles = [...banks.map(seed => seed[0]), ...organizations.map(seed => seed[0])];
 const base = '/awesome-banking';
 for (const locale of locales) {
