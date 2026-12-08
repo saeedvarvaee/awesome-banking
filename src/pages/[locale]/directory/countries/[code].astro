@@ -3,9 +3,14 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../../components/SiteHeader.astro';
 import { locales } from '../../../../data/locales';
 import { countries, institutions, sources, relationships } from '../../../../data/global-banking-directory';
-export function getStaticPaths(){return locales.flatMap(locale=>countries.map(country=>({params:{locale:locale.code,code:country.code}})));}
+import { countryGeography, countryGeographyByCode, getDirectoryRegion } from '../../../../data/country-geography';
+export function getStaticPaths(){return locales.flatMap(locale=>countryGeography.map(country=>({params:{locale:locale.code,code:country.code}})));}
 const locale=(Astro.params.locale??'en') as 'en'|'fa'|'ar'|'zh-cn'|'es'|'hi'|'fr';const rtl=locale==='fa'||locale==='ar';const base=import.meta.env.BASE_URL;
-const country=countries.find(item=>item.code===Astro.params.code);if(!country)throw new Error('Unknown country');
+const geography=countryGeographyByCode.get(Astro.params.code??'');if(!geography)throw new Error('Unknown ISO 3166-1 geography');
+const registeredCountry=countries.find(item=>item.code===geography.code);
+const geographyOnly=!registeredCountry;
+const country=registeredCountry??{code:geography.code,name:geography.name,region:getDirectoryRegion(geography),centralBankId:undefined,coverageStatus:'not-yet-profiled' as const,sourceReferences:['source-natural-earth-country-geography'],verificationStatus:'needs-review' as const,limitations:['Geographic reference record only. Banking-institution and regulatory research has not yet been completed for this entity.']};
+const flagEmoji=String.fromCodePoint(...[...geography.code].map(char=>127397+char.charCodeAt(0)));
 const centralBank=institutions.find(item=>item.id===country.centralBankId);
 const centralBankRelationship=relationships.find(item=>item.type==='central-bank-of'&&item.sourceId===centralBank?.id&&item.targetId==='country-'+country.code);
 const relationshipSources=centralBankRelationship?.sourceReferenceIds.map(id=>sources.find(item=>item.id===id)).filter(Boolean)??[];
