@@ -83,7 +83,7 @@ const messages = {
   hi:{official:'आधिकारिक नाम',independent:'स्वतंत्र इकाई',nonIndependent:'गैर-स्वतंत्र क्षेत्र',statusUnknown:'स्थिति वर्गीकृत नहीं',allRegions:'सभी क्षेत्र',allIncome:'सभी आय समूह',countrySearch:'जापान, JPN या JPY…',indicatorSearch:'संकेतक का नाम या कोड खोजें…',loadingCountries:'देश मेटाडेटा लोड हो रहा है…',noMatches:'कोई मेल खाती अर्थव्यवस्था नहीं मिली। फ़िल्टर बदलें।',results:'परिणाम',economies:'विश्व बैंक अर्थव्यवस्थाएँ',selected:'चयनित',country:'देश',iso:'ISO',year:'वर्ष',value:'अवलोकित मान',unit:'इकाई',selectTwo:'कम से कम दो देश चुनें।',invalidYear:'मान्य संकेतक और अवलोकन वर्ष चुनें।',loadingObservations:'प्रकाशक के अवलोकन प्राप्त हो रहे हैं…',notReported:'रिपोर्ट नहीं किया गया',noRate:'इस मुद्रा जोड़ी के लिए संदर्भ दर प्रकाशित नहीं है।',currencyError:'मुद्रा प्रदाता उपलब्ध नहीं है',amountError:'गैर-ऋणात्मक राशि दर्ज करें।'},
   fr:{official:'Nom officiel',independent:'Entité indépendante',nonIndependent:'Territoire ou zone non indépendant',statusUnknown:'Statut non classé',allRegions:'Toutes les régions',allIncome:'Tous les groupes de revenu',countrySearch:'Japon, JPN ou JPY…',indicatorSearch:'Rechercher un nom ou code d’indicateur…',loadingCountries:'Chargement des métadonnées des pays…',noMatches:'Aucune économie correspondante. Modifiez les filtres.',results:'résultats',economies:'économies de la Banque mondiale',selected:'sélectionnés',country:'Pays',iso:'ISO',year:'Année',value:'Valeur observée',unit:'Unité',selectTwo:'Sélectionnez au moins deux pays.',invalidYear:'Choisissez un indicateur et une année valides.',loadingObservations:'Récupération des observations du fournisseur…',notReported:'Non publié',noRate:'Aucun taux de référence publié pour cette paire.',currencyError:'Fournisseur de devises indisponible',amountError:'Saisissez un montant non négatif.'}
 };
-const root = document.querySelector<HTMLElement>('[data-global-country-platform]');
+const root = document.querySelector<HTMLElement>('[data-global-country-platform]')!;
 if (root) {
   const locale = root.dataset.locale || 'en';
   const t = translations[locale as keyof typeof translations] || translations.en;
@@ -169,7 +169,7 @@ if (root) {
     try{
       const url=countryUrl(ids.join(';'))+encodeURIComponent(code)+'?date='+year+'&format=json&per_page=1000';
       const res=await fetch(url);if(!res.ok)throw Error('World Bank observation request '+res.status);
-      const json=await res.json();const records=json?.[1]||[];const by=new Map(records.map((x:any)=>[x.countryiso3code,x]));
+      const json=await res.json();const records=json?.[1]||[];const by=new Map<string,any>(records.map((x:any)=>[x.countryiso3code,x] as [string,any]));
       comparisonRows=ids.map(id=>{const c=selected.get(id),v=by.get(id);return{country:localized(c),code:c.iso2Code,iso3:id,indicator:code,year,value:v?.value??null,unit:v?.unit||'',source:'World Bank'}});
       const x=indicators.find(i=>i.id===code);el('[data-indicator-meta]').textContent=x?.name+' · '+code+' · '+(x?.unit||'Unit not specified')+' · source: '+(x?.source?.value||'World Bank');
       el('[data-comparison-results]').innerHTML='<table><thead><tr><th>'+safe(m.country)+'</th><th>'+safe(m.iso)+'</th><th>'+safe(m.year)+'</th><th>'+safe(m.value)+'</th><th>'+safe(m.unit)+'</th></tr></thead><tbody>'+comparisonRows.map(v=>'<tr><td>'+safe(v.country)+'</td><td>'+safe(v.iso3)+'</td><td>'+v.year+'</td><td class="'+(v.value==null?'missing':'')+'">'+(v.value==null?safe(m.notReported):fmt(v.value))+'</td><td>'+safe(v.unit||x?.unit||'Not specified')+'</td></tr>').join('')+'</tbody></table>';
@@ -179,7 +179,8 @@ if (root) {
   function exportCsv(){if(!comparisonRows.length)return;const head=['country','iso2','iso3','indicator_code','year','value','unit','source'];const rows=comparisonRows.map(x=>[x.country,x.code,x.iso3,x.indicator,x.year,x.value??'',x.unit,'World Bank']);const csv=[head,...rows].map(row=>row.map((v:any)=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='country-indicator-comparison.csv';a.click();URL.revokeObjectURL(a.href)}
   async function loadGlobe(){
     const host=el<HTMLElement>('[data-globe]');try{
-      const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ 'https://esm.sh/globe.gl@2.45.0'),fetch('https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson')]);
+      const globeModuleUrl: string = 'https://esm.sh/globe.gl@2.45.0';
+      const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ globeModuleUrl),fetch('https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson')]);
       if(!geoRes.ok)throw Error('Country boundaries unavailable');const geo=await geoRes.json();const Globe=(mod as any).default||mod;
       const globe=Globe()(host).width(host.clientWidth).height(host.clientHeight).backgroundColor('rgba(0,0,0,0)').globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg').bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png').showAtmosphere(true).atmosphereColor('#6faeea').atmosphereAltitude(.17).polygonsData(geo.features||[]).polygonAltitude(.008) .polygonCapColor((d:any)=>{const c=countryForFeature(d);return c&&selected.has(c.id)?'rgba(214,173,104,.78)':regionColors[c?.region?.id||'']||'rgba(83,150,210,.20)'}).polygonLabel((d:any)=>{const c=countryForFeature(d);return c?'<b>'+safe(localized(c))+'</b><br/>'+safe(c.region?.value||''):'<b>'+safe(d.properties?.name||'')+'</b>'}).polygonSideColor(()=>'rgba(90,145,200,.12)').polygonStrokeColor(()=>'rgba(177,204,232,.55)') .onPolygonClick((d:any)=>{const c=countryForFeature(d);if(c){renderProfile(c);addCountry(c)}}).onPolygonHover((d:any)=>{host.style.cursor=d?'pointer':'grab'});
       globe.controls().autoRotate=true;globe.controls().autoRotateSpeed=.28;globe.controls().enableDamping=true;
@@ -206,7 +207,7 @@ if (root) {
   el('[data-fx-amount]').addEventListener('focus',loadCurrencies,{once:true});
   el('[data-fx-from]').addEventListener('focus',loadCurrencies,{once:true});
   el('[data-fx-to]').addEventListener('focus',loadCurrencies,{once:true});
-  el('[data-year]').value=String(new Date().getFullYear()-2);
+  el<HTMLInputElement>('[data-year]').value=String(new Date().getFullYear()-2);
   el('[data-country-search]').addEventListener('input',renderCountries);el('[data-region-filter]').addEventListener('change',renderCountries);el('[data-income-filter]').addEventListener('change',renderCountries);
   el('[data-clear-country-filters]').addEventListener('click',()=>{el<HTMLInputElement>('[data-country-search]').value='';el<HTMLSelectElement>('[data-region-filter]').value='';el<HTMLSelectElement>('[data-income-filter]').value='';renderCountries()});
   el('[data-add-profile]').addEventListener('click',()=>{if(active)addCountry(active)});
