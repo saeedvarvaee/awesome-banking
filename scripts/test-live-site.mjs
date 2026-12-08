@@ -2,20 +2,16 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import AxeBuilder from '@axe-core/playwright';
 import { chromium } from 'playwright-core';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const baseUrl = process.env.BASE_URL ?? 'https://saeedvarvaee.github.io/awesome-banking/';
 const base = new URL(baseUrl);
 const origin = base.origin;
 const basePath = base.pathname.endsWith('/') ? base.pathname : base.pathname + '/';
-const expectedLocales = new Map([
-  ['en', { lang: 'en', dir: 'ltr' }],
-  ['fa', { lang: 'fa', dir: 'rtl' }],
-  ['ar', { lang: 'ar', dir: 'rtl' }],
-  ['zh-cn', { lang: 'zh-CN', dir: 'ltr' }],
-  ['es', { lang: 'es', dir: 'ltr' }],
-  ['hi', { lang: 'hi', dir: 'ltr' }],
-  ['fr', { lang: 'fr', dir: 'ltr' }],
-]);
+const expectedLocales = new Map((await loadLocaleRegistry()).map((locale) => [
+  locale.code,
+  { lang: locale.htmlLang, dir: locale.direction },
+]));
 const sampleSuffixes = new Set([
   '',
   'knowledge/',

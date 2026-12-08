@@ -1,5 +1,6 @@
 import type { BankingCategory } from './knowledge';
 import topicLocales from './topic-locales.generated.json';
+import { locales } from './locales';
 
 const ids = [
   'banking-fundamentals','central-banking','commercial-retail-banking','corporate-investment-banking','islamic-banking',
@@ -327,4 +328,4 @@ export function hasLocalizedCategoryContent(locale: string): boolean {
   return locale === 'en' || Boolean(content[locale]);
 }
 
-export const localizedContentLocales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'] as const;
+export const localizedContentLocales = locales.map((locale) => locale.code);

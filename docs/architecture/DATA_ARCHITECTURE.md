@@ -46,7 +46,7 @@ The `categories` array is a many-to-many relationship from a resource to the tax
 
 ### Locale
 
-The locale registry defines the supported route code, user-facing labels and direction. The current canonical codes are `en`, `fa`, `ar`, `zh-cn`, `es`, `hi` and `fr`. Persian and Arabic are RTL; the other configured locales are LTR. Locale identifiers used in generated filenames, URL segments, metadata and translation maps must agree with this registry.
+The locale registry defines the supported route code, HTML language tag, Open Graph locale, user-facing and native labels, and text direction. Shared layout metadata and route validators derive their values from this registry. The current canonical codes are `en`, `fa`, `ar`, `zh-cn`, `es`, `hi` and `fr`. Persian and Arabic are RTL; the other configured locales are LTR. Locale identifiers used in generated filenames, URL segments, metadata and translation maps must agree with this registry.
 
 ### Provenance and review history
 

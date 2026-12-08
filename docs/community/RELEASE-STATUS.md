@@ -1,48 +1,50 @@
-Phase 04 — Release Status and Acceptance Ledger
+# Community Release and Capability Status
 
-Branch: feature/phase-04-global-banking-community
-Initial branch point: main at eae8498830eedcc56fecb06e4589edb651e706e3
-Synchronized main: b26cb96add3e2733eb2fb25085c6af20ac027e8d (Phase 02 merged)
-Production deployment: unchanged by this branch.
+**Reference baseline:** main commit `7d54aa6e313edeb190233db9ee75e0cccb87986c`  
+**Deployment model:** Astro static output on GitHub Pages  
+**Locales:** en, fa, ar, zh-cn, es, hi, fr  
+**Status:** Public informational foundation. No persistent member backend is deployed.
 
-## Delivered in this branch
-- [x] Seven-locale static community overview route.
-- [x] Professional topic taxonomy linked to existing knowledge domains.
-- [x] Six regional chapter framework entries without claiming active appointments.
-- [x] Proposed research themes with explicit proposed status.
-- [x] Empty event and member states that do not simulate live workflows.
-- [x] Contribution, privacy, confidentiality and advice disclaimers.
-- [x] Community architecture and capability boundary documentation.
-- [x] Future roles and permission matrix.
-- [x] Ambassador eligibility, approval, term, review and removal policy.
-- [x] Security, privacy, data lifecycle and operational release requirements.
+## Implemented public capabilities
 
-## Not delivered and not represented as operational
-- [ ] Registration, login, logout or password recovery.
-- [ ] Persistent member profiles or visibility controls.
-- [ ] Email, professional, academic or representative verification.
-- [ ] Private topic groups or messaging.
-- [ ] Event registration, attendance or calendar integration.
-- [ ] Research proposal intake, team formation or project updates.
-- [ ] Mentorship matching, messaging or session planning.
-- [ ] Reporting, blocking, moderation queue or appeals.
-- [ ] Ambassador application, identity review or appointment.
-- [ ] University or industry partnership workflow.
-- [ ] Member analytics or behavioral tracking.
-- [ ] Backend, database, identity provider or secrets.
+- Seven-locale Community overview route.
+- Professional topic taxonomy connected to existing knowledge domains.
+- Six regional framework entries that do not claim active chapters or appointed representatives.
+- Proposed research themes, explicitly distinguished from active projects.
+- Empty event and member states that do not simulate live workflows.
+- Contribution guidance, conduct standards, privacy and confidentiality disclosures.
+- Community architecture, governance, role boundaries, security and privacy requirements.
+- Product capability register at `docs/product/CAPABILITY_REGISTER.md`.
 
-## Required validation before merge
-- [ ] Astro build and type check on final branch head.
-- [ ] Seven generated community routes return HTTP 200 in preview.
+## Not implemented
+
+- Registration, authentication, logout, account recovery or session management.
+- Persistent member profiles, profile visibility, export or deletion service.
+- Email, professional, academic or representative verification.
+- Private groups, discussions, messaging, bookmarks or professional connections.
+- Membership applications, decisions, renewals, suspension or appeals.
+- Event registration, attendance, capacity management, calendar integration or payments.
+- Research proposal intake, team formation, project management or member collaboration.
+- Mentorship matching, private communications or session scheduling.
+- Reporting, blocking, moderation queues, sanctions or appeals.
+- Ambassador applications, identity review, appointment or chapter administration.
+- A production API, database, identity provider, email sender, private storage, monitoring or backup service for member workflows.
+
+## Required release checks
+
+- [ ] Exact-head quality gate and Astro type check pass.
+- [ ] Seven Community routes and seven Institute routes are generated.
 - [ ] Topic links resolve to generated knowledge routes.
-- [ ] Locale and RTL checks pass.
-- [ ] Keyboard and axe checks pass for all seven routes.
-- [ ] Responsive checks at 320px and desktop widths pass.
-- [ ] Canonical, hreflang and sitemap output are correct.
-- [ ] Existing full-site regression suite passes.
-- [ ] GitHub Actions on the exact PR head complete successfully.
-- [ ] Human review of Persian and Arabic content and navigation.
-- [ ] Production deployment only after approved merge and successful deploy workflow.
+- [ ] Localized navigation and RTL checks pass.
+- [ ] Keyboard and axe checks pass for all required routes.
+- [ ] Responsive checks pass at mobile and desktop widths.
+- [ ] Canonical URLs, hreflang and sitemap output are correct.
+- [ ] Product capability register validator passes.
+- [ ] Human review of Persian and Arabic content is recorded where required.
+- [ ] Deployment workflow succeeds and post-deployment HTTP/browser checks verify the published routes.
 
 ## Release rule
-A source branch or open pull request is not a production release. Do not mark Phase 04 complete until all applicable checks are green and live production routes have been verified after deployment. Backend-dependent criteria remain deferred until a separately approved backend phase.
+
+An open pull request, source branch, passing local check or generated page is not a production release. A static information page is not a functioning member service. Backend-dependent criteria remain deferred until the operational gates in the architecture decision and security/privacy policy are approved.
+
+The current static deployment must not collect member data or imply membership, partnership, active chapter, event registration or appointed community roles.
