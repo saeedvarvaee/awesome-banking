@@ -186,3 +186,38 @@ The operational targets are initial triage within seven calendar days and a subs
 Material product changes are recorded in [CHANGELOG.md](CHANGELOG.md) and the structured release registry. Dataset catalogue changes are recorded in [docs/DATASET_UPDATE_LOG.md](docs/DATASET_UPDATE_LOG.md) and src/data/dataset-update-log.json. Never describe a catalogue metadata check as a refresh of provider observations. Preserve unknown values and publisher limitations.
 
 See the public [editorial governance page](https://saeedvarvaee.github.io/awesome-banking/en/governance/) and [release/data updates page](https://saeedvarvaee.github.io/awesome-banking/en/updates/).
+
+
+## 13. Governance policies and evidence requirements
+
+The canonical policy index is [docs/governance/README.md](docs/governance/README.md). Contributors should consult the relevant policy before submitting material changes:
+
+- [Editorial handbook](docs/governance/EDITORIAL_HANDBOOK.md) for claim classification, neutrality and conflicts.
+- [Source evaluation](docs/governance/SOURCE_EVALUATION.md) for evidence hierarchy and acceptance.
+- [Citation and attribution](docs/governance/CITATION_ATTRIBUTION.md) for citations, data, quotations and third-party material.
+- [Content lifecycle](docs/governance/CONTENT_LIFECYCLE.md) for publication, review, deprecation and archival.
+- [Documentation standard](docs/governance/DOCUMENTATION_STANDARD.md) for policy and methodology documents.
+- [Compliance checklist](docs/governance/COMPLIANCE_CHECKLIST.md) for review and publication checks.
+
+### Minimum information by contribution type
+
+| Contribution | Minimum submission information |
+|---|---|
+| New resource | Canonical URL, publisher, resource type, banking relevance, concise neutral description, access conditions and source evidence |
+| Correction/update | Affected record ID or path, corrected value, authoritative evidence and reason for change |
+| Broken link | Affected URL/record, observed status or error, date checked and replacement only if verified |
+| Research publication | Canonical title, author order, publication date, document type, publisher/venue, DOI or stable series ID, access note |
+| Dataset | Provider, dataset/series ID, geography, period, frequency, unit, methodology and retrieval date where available |
+| Software/API | Upstream repository/docs, scope, SPDX metadata source, release evidence and known limitations |
+| Translation | Locale, source section, terminology decisions, changed strings and reviewer status |
+| New topic/category | Reader need, proposed scope, exclusions, overlap analysis and authoritative seed sources |
+| Licensing concern | Affected material, source/rights holder, relevant licence or permission evidence and requested action |
+
+### Proportionate review
+
+Typographical corrections and clearly evidenced link fixes can use a lightweight review. New resources require source and rights checks. Changes involving law, prudential requirements, quantitative analysis, dataset methodology, security, licensing, or a new taxonomy/domain require deeper review and a second qualified reviewer where available. If specialist review is unavailable, state that limitation in the pull request.
+
+### Pull request decision
+
+A maintainer may accept, request changes, defer or reject a contribution. A submission is not approved merely because automated checks pass. Authors must not approve their own pull requests. The current maintainer-led approval model and its limitations are described in [GOVERNANCE.md](GOVERNANCE.md).
+
