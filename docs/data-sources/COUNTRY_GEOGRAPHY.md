@@ -37,7 +37,7 @@ The geography dataset and the banking registry serve different purposes:
 
 - `country-geography.ts` is the single source for the 249-entry country/territory discovery index, ISO attributes, regional labels and map label points.
 - `global-banking-directory.ts` remains the canonical source for researched banking country profiles, institution profiles, organization profiles, source records and institutional relationships.
-- The 20 country records in the banking registry enrich matching geography records. The other 229 pages are explicitly marked **geographic record only** and **banking research pending**.
+- The banking registry has 20 country records. Eleven have a recorded central-bank association; nine are registry entries still awaiting banking research. The other 229 pages are explicitly marked **geographic record only** and **banking research pending**.
 - Absence of a central-bank or regulator record is not evidence that an institution does not exist.
 - All 249 geography records receive localized country-profile routes in each of the seven supported site languages. The profile content is not represented as a full translation of official national information.
 
