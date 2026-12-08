@@ -11,6 +11,8 @@
 - Replaced the manually curated 15-item Community topic list with a projection of the 35 canonical `categories` exported by `src/data/knowledge.ts`.
 - Connected localized category names, descriptions and topics to the existing `src/data/category-locales.ts` helpers. The repository's translation provenance remains authoritative.
 - Derived the research collaboration theme catalogue from the same 35 canonical domain IDs and ordering. Every theme is labelled proposed; this does not create or imply an active research project.
+- Added 245 localized static domain-community routes (35 canonical domains × seven locales) with domain overview, subtopics, proposed research context, discussion/event unavailable states and governance guidance.
+- Added all 245 domain-community routes to the multilingual sitemap.
 - Added localized search copy in all seven existing locales.
 - Added client-side search across domain names, descriptions and topic labels, including Unicode normalization and common Persian/Arabic character normalization.
 - Preserved GitHub Pages base-path-safe knowledge links.
@@ -39,7 +41,7 @@ The remote source contract was inspected after the edits:
 - The Community module imports the canonical categories export and shared localization helpers.
 - All seven locale codes have Community search labels.
 - Domain and research views use the same canonical category identity.
-- Search/filter hooks and base-path-safe links are present.
+- Search/filter hooks, dedicated domain routes and multilingual sitemap route generation are present.
 
 This is source inspection, not execution of the Node test script, Astro build, TypeScript checks, browser tests, axe, security tests or GitHub Actions. Those remain pending until CI is run on the exact branch head. The Community-specific workflow has been added but no successful run has yet been observed. No local working tree is available through the GitHub API, so local uncommitted changes on the owner's machine were not inspected.
 
