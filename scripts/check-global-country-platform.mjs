@@ -15,7 +15,7 @@ const required = [
   ['component', component, "mrnev=1"],
   ['component', component, "ISO3166-1-Alpha-3"],
   ['component', component, 'https://api.frankfurter.dev/v2/rate/'],
-  ['component', component, '&symbols='],
+  ['component', component, 'https://api.frankfurter.dev/v2/currencies'],
   ['component', component, 'data-global-country-platform'],
   ['component', component, 'data-export-csv'],
   ['component', component, 'polygonLabel'],
