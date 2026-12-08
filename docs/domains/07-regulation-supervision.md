@@ -389,6 +389,30 @@ Prefer original institutions, dated content and the version of the rule in force
 
 **Editorial and legal boundary:** This section is educational and research-oriented. It is not legal advice or a regulatory interpretation for a specific institution. International standards, domestic law, supervisory guidance and institution-specific decisions must be labelled separately. Where a legal text is reproduced by a secondary database or translated unofficially, verify the original publication before relying on it.
 
+### Basel Framework change control and 2027 implementation watchlist — 9 December 2026
+
+The Basel Framework should be treated as a versioned supervisory standard, not as a static PDF. The Basel Committee's live framework records both effective and forthcoming chapter versions. At the 9 December 2026 review point, the framework lists a revised **CRE20 — Standardised approach: individual exposures** as current from 30 November 2026. The Committee's timeline also lists changes scheduled to take effect on 1 January 2027, including SCO40, DIS10, OPE25, RBC30 and DIS51. These dates describe the Basel Framework's publication and effective-date status. They do not prove that every jurisdiction has transposed each change into domestic law on the same date.
+
+For a bank or supervisor, the practical task is controlled applicability analysis. A regulatory change must be mapped to legal entity, consolidation scope, exposure class, calculation methodology, reporting template, data lineage, system configuration, policy owner, validation evidence and local implementation date. A Basel chapter becoming effective is not equivalent to a new domestic statutory obligation without the relevant jurisdictional adoption step.
+
+**CRE20 deserves a specific version check.** The current chapter effective 30 November 2026 sets out the standardised approach for individual credit exposures. Its future version is listed for 1 January 2028. Analysts should preserve the version used in each capital calculation and avoid comparing risk-weighted assets across periods without checking whether the applicable chapter, national discretions, external-rating treatment, exposure classification or credit-risk mitigation rules changed.
+
+**2027 supervisory change-control work**
+- Maintain a rule inventory with issuing body, document identifier, publication date, effective date, local transposition status, transitional provisions and affected entities.
+- Separate current rules from future versions, consultation papers, supervisory expectations and non-binding implementation guidance.
+- Map each affected rule to prudential returns, data fields, calculation engines, model inventories, controls, board reporting and audit evidence.
+- Run parallel calculations and impact assessments before a new rule becomes applicable. Record materiality, data gaps, manual workarounds and approval authority.
+- Test disclosures and reporting taxonomies against the version effective for the reporting period, not simply the latest document visible on a website.
+
+**Primary sources**
+- [Basel Framework — current chapters and future changes](https://www.bis.org/committees/bcbs/basel-framework) — authoritative version index and effective-date timeline.
+- [CRE20 — Standardised approach: individual exposures, current version](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/20/inforce/2026-11-30/published/2026-11-30) — chapter effective 30 November 2026.
+- [Basel Framework change timeline](https://www.bis.org/committees/bcbs/basel-framework/timeline) — publication, effective and superseded-version history.
+- [Basel Core Principles for Effective Banking Supervision (2024)](https://www.bis.org/publications/202404-standards-core-principles-effective-banking-supervision) — supervisory framework and essential preconditions.
+
+**Status discipline:** Basel standards are global minimum standards for member jurisdictions to implement according to their own legal and regulatory processes. They are not automatically identical to domestic law. Every implementation statement must name the jurisdiction and the applicable local instrument.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Related project cross-references
