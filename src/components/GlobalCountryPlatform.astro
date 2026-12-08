@@ -116,7 +116,7 @@ if (root) {
     el('[data-profile-currency]').textContent='—';el('[data-profile-iso]').textContent=(c.iso2Code||'—')+' / '+(c.id||'—');
     el<HTMLButtonElement>('[data-add-profile]').disabled=false;
     if(populationCache.has(c.id)){el('[data-profile-population]').textContent=populationCache.get(c.id)!;}else if(c.iso2Code) fetch(api+'/country/'+c.id+'/indicator/SP.POP.TOTL?format=json&mrnev=1').then(r=>r.json()).then(j=>{const v=j?.[1]?.find((x:any)=>x.value!=null),value=v?fmt(v.value)+' ('+v.date+')':'Not reported';populationCache.set(c.id,value);if(active?.id===c.id)el('[data-profile-population]').textContent=value;}).catch(()=>{if(active?.id===c.id)el('[data-profile-population]').textContent='Not available'});
-    const extra=countryExtraByIso2.get(c.iso2Code);if(extra?.currencies){const vals=Object.entries(extra.currencies).map(([k,v]:any)=>k+' '+(v.name||'')).join(', ');currencyCache.set(c.iso2Code,vals);el('[data-profile-currency]').textContent=vals||'—';}else if(currencyCache.has(c.iso2Code)){el('[data-profile-currency]').textContent=currencyCache.get(c.iso2Code)!;}else el('[data-profile-currency]').textContent='Not available';
+    if(extra?.currencies){const vals=Object.entries(extra.currencies).map(([k,v]:any)=>k+' '+(v.name||'')).join(', ');currencyCache.set(c.iso2Code,vals);el('[data-profile-currency]').textContent=vals||'—';}else if(currencyCache.has(c.iso2Code)){el('[data-profile-currency]').textContent=currencyCache.get(c.iso2Code)!;}else el('[data-profile-currency]').textContent='Not available';
     el('[data-globe-selection]').textContent=localized(c)+' · '+c.id;
   }
   function renderSelected(){
