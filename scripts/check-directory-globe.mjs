@@ -66,6 +66,7 @@ if (missingGeometry.length !== 1 || missingGeometry[0] !== 'SG') failures.push('
 if (!component.includes("getContext('webgl'") || !component.includes('directory-globe-overlay')) failures.push('Interactive globe must use WebGL with a geographic overlay.');
 if (!component.includes('fallback.hidden = false') || !component.includes('createRadialGradient')) failures.push('A non-WebGL fallback is required.');
 if (!component.includes('pointerdown') || !component.includes('wheel') || !component.includes('directory:country-focus')) failures.push('Globe rotation, zoom and country focus interactions are incomplete.');
+if (!component.includes('targetYaw') || !component.includes('delta*.085')) failures.push('Animated camera focus transitions are missing.');
 if (!component.includes('keydown') || !component.includes('tabindex="0"')) failures.push('Keyboard-accessible globe controls are missing.');
 if (!component.includes('pagehide') || !component.includes('cancelAnimationFrame')) failures.push('Globe lifecycle cleanup is missing.');
 if (!page.includes('<DirectoryGlobe locale={locale} base={base}/>')) failures.push('Directory landing route does not render the globe component.');
