@@ -25,10 +25,17 @@ The site currently exposes the English domain source with a Google Translate han
 - [x] Active pull requests inspected; the premium Knowledge Hub design work in PR #295 is left untouched.
 - [x] Five canonical domain documents inspected before editing.
 - [x] Shared Astro route and content-import mechanism inspected.
-- [ ] Markdown/link validation on the completed branch.
-- [ ] Astro production build and TypeScript checks.
-- [ ] Seven-locale route and RTL browser verification.
+- [ ] Markdown/link validation on the completed branch (CI link audit is queued).
+- [ ] Astro production build and TypeScript checks (quality-gate workflow is queued).
+- [ ] Seven-locale route and RTL browser verification (browser accessibility workflow is queued).
 - [ ] Native-speaker review of Persian, Arabic, Simplified Chinese, Spanish, Hindi and French.
 - [ ] Final diff and pull-request review.
 
 No test or deployment success is claimed in this record until the corresponding check has run on this exact branch head.
+
+
+## Editorial correction during QA
+
+A review of the central-banking document found an unrelated digital-assets/tokenisation section embedded in Domain 02. That block was removed in a follow-up commit so Domain 02 remains focused on central banking and monetary economics. This is a content-scope correction, not a claim that the full batch has passed QA.
+
+The PR base advanced after the branch was created. The only intervening `main` changes are in the shared Astro domain route and the learning-path page; neither overlaps the six files in this batch. GitHub currently reports the pull request as mergeable, but the queued checks must finish before merge.
