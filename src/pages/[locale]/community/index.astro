@@ -2,10 +2,19 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { locales } from '../../../data/locales';
-import { communityTopics, communityRegions, proposedResearchThemes } from '../../../data/community';
+import { communityRegions, getCommunityDomains } from '../../../data/community';
 export function getStaticPaths() { return locales.map((item) => ({ params: { locale: item.code } })); }
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
+const searchCopy = {
+  en: { label: 'Search domains and research themes', placeholder: 'Search all 35 domains', noResults: 'No matching domains or research themes.' },
+  fa: { label: 'جست‌وجو در حوزه‌ها و موضوعات پژوهشی', placeholder: 'جست‌وجو در ۳۵ حوزه', noResults: 'حوزه یا موضوع پژوهشی مطابقی پیدا نشد.' },
+  ar: { label: 'ابحث في المجالات وموضوعات البحث', placeholder: 'ابحث في المجالات الـ35', noResults: 'لا توجد مجالات أو موضوعات بحث مطابقة.' },
+  'zh-cn': { label: '搜索知识领域和研究主题', placeholder: '搜索全部 35 个领域', noResults: '没有找到匹配的领域或研究主题。' },
+  es: { label: 'Buscar dominios y temas de investigación', placeholder: 'Buscar en los 35 dominios', noResults: 'No se encontraron dominios ni temas coincidentes.' },
+  hi: { label: 'डोमेन और शोध विषय खोजें', placeholder: 'सभी 35 डोमेन खोजें', noResults: 'कोई मिलता-जुलता डोमेन या शोध विषय नहीं मिला।' },
+  fr: { label: 'Rechercher des domaines et thèmes de recherche', placeholder: 'Rechercher parmi les 35 domaines', noResults: 'Aucun domaine ni thème de recherche correspondant.' },
+}[locale];
 const messages = {
 en:{title:'Global Banking Community',intro:'Connecting global banking knowledge with global banking people.',home:'Home',about:'About',language:'Language',skip:'Skip to content',overview:'A professional community, built around the work',overviewText:'A place for banking professionals, students, researchers, academics and financial technology specialists to discover shared interests, contribute knowledge and develop cross-border research. This public edition provides information architecture and governance. Member accounts and private interactions are not enabled on this static website.',topics:'Professional topic communities',topicsText:'A structured taxonomy connected to existing knowledge domains. These are topic areas, not claims that staffed or moderated groups already exist.',regions:'Regional chapters',regionsText:'A progressive framework for local banking ecosystems. No region or country is an active chapter until local participation and authorization are confirmed.',research:'Research collaboration themes',researchText:'Topics suitable for future proposals and research teams. These are proposed themes, not active projects or existing collaborators.',events:'Events and expert sessions',eventsText:'Only events with a confirmed organizer, date, time zone and public source should appear here. No verified public community events are currently listed.',mentorship:'Mentorship and professional development',mentorshipText:'A future opt-in programme with consent, safeguarding, clear boundaries and private communications. Mentor matching and member messaging are not available.',contribute:'Contribute to the knowledge hub',contributeText:'The current contribution path is the repository review process. Propose a source, improve a guide, review a translation or strengthen the software and tests. A merged contribution is not an endorsement or institutional partnership.',contributeLink:'Contribution guidelines',researchLink:'Research & Data',knowledgeLink:'Explore Knowledge Hub',guidelines:'Community standards',guidelinesText:'Professional conduct, evidence-led discussion, attribution, conflict disclosure, privacy and respect for confidential information govern participation.',unavailable:'Not available on this static deployment',emptyEvents:'No verified public events listed',emptyMembers:'Member directory is not enabled',emptyProjects:'No active community research projects listed',proposed:'Proposed theme',publicOnly:'Public information only',disclaimer:'Community discussions are educational and informational. They are not personalized financial, investment or legal advice. Never submit confidential banking, customer or personal data.',foot:'Public knowledge and collaboration framework. No membership, partnership or appointment is implied.'},
 fa:{title:'جامعه جهانی بانکداری',intro:'پیوند دانش جهانی بانکداری با متخصصان و علاقه‌مندان آن.',home:'خانه',about:'درباره پروژه',language:'زبان',skip:'رفتن به محتوای اصلی',overview:'جامعه‌ای حرفه‌ای حول کار و دانش',overviewText:'فضایی برای آشنایی متخصصان بانکی، دانشجویان، پژوهشگران، دانشگاهیان و فعالان فناوری مالی با حوزه‌های مشترک، مشارکت دانشی و توسعه پژوهش‌های فرامرزی. این نسخه عمومی، ساختار اطلاعات و قواعد حکمرانی را ارائه می‌کند. حساب کاربری و تعامل خصوصی در وب‌سایت ایستا فعال نیست.',topics:'انجمن‌های تخصصی موضوعی',topicsText:'طبقه‌بندی ساختاریافته و متصل به حوزه‌های دانش موجود. این عناوین حوزه‌های موضوعی‌اند و به معنی وجود گروه‌های فعال یا مدیران منصوب‌شده نیستند.',regions:'فصل‌های منطقه‌ای',regionsText:'چارچوبی تدریجی برای شناخت زیست‌بوم‌های بانکی محلی. هیچ منطقه یا کشوری تا پیش از تأیید مشارکت و مجوزهای لازم، فصل فعال یا نماینده معرفی نمی‌شود.',research:'موضوعات همکاری پژوهشی',researchText:'موضوعات مناسب برای پیشنهادهای آینده و تشکیل تیم پژوهش. موارد زیر صرفاً موضوع پیشنهادی‌اند، نه پروژه فعال یا ادعای وجود همکار.',events:'رویدادها و نشست‌های تخصصی',eventsText:'فقط رویدادهایی باید نمایش داده شوند که برگزارکننده، تاریخ، منطقه زمانی و منبع عمومی آن‌ها تأیید شده باشد. در حال حاضر رویداد عمومی تأییدشده‌ای ثبت نشده است.',mentorship:'منتورینگ و توسعه حرفه‌ای',mentorshipText:'برنامه‌ای آتی و داوطلبانه با رضایت آگاهانه، حفاظت از افراد، مرزبندی روشن و ارتباط خصوصی. تطبیق منتور و پیام‌رسانی اعضا هنوز فعال نیست.',contribute:'مشارکت در مرکز دانش',contributeText:'مسیر فعلی مشارکت از فرایند بازبینی مخزن می‌گذرد. منبعی پیشنهاد کنید، راهنمایی را بهبود دهید، ترجمه‌ای را بازبینی کنید یا نرم‌افزار و آزمون‌ها را تقویت کنید. ادغام مشارکت به معنی تأیید یا شراکت نهادی نیست.',contributeLink:'راهنمای مشارکت',researchLink:'پژوهش و داده',knowledgeLink:'مشاهده مرکز دانش',guidelines:'استانداردهای جامعه',guidelinesText:'رفتار حرفه‌ای، گفت‌وگوی مستند، ارجاع به منابع، افشای تعارض منافع، حفظ حریم خصوصی و احترام به اطلاعات محرمانه مبنای مشارکت‌اند.',unavailable:'در این نسخه ایستا فعال نیست',emptyEvents:'رویداد عمومی تأییدشده‌ای ثبت نشده است',emptyMembers:'فهرست اعضا فعال نیست',emptyProjects:'پروژه پژوهشی فعال جامعه ثبت نشده است',proposed:'موضوع پیشنهادی',publicOnly:'فقط اطلاعات عمومی',disclaimer:'گفت‌وگوهای جامعه جنبه آموزشی و اطلاع‌رسانی دارند و مشاوره شخصی مالی، سرمایه‌گذاری یا حقوقی نیستند. اطلاعات محرمانه بانکی، مشتریان یا اشخاص را ارسال نکنید.',foot:'چارچوب عمومی دانش و همکاری. این صفحه به معنی عضویت، شراکت یا انتصاب هیچ شخصی نیست.'},
@@ -16,19 +25,24 @@ hi:{title:'वैश्विक बैंकिंग समुदाय',intro
 fr:{title:'Communauté bancaire mondiale',intro:'Relier les connaissances bancaires mondiales aux professionnels du secteur.',home:'Accueil',about:'À propos',language:'Langue',skip:'Aller au contenu',overview:'Une communauté professionnelle fondée sur les pratiques',overviewText:'Un espace permettant aux professionnels bancaires, étudiants, chercheurs, universitaires et spécialistes des technologies financières de découvrir des intérêts communs, partager des connaissances et développer des recherches transfrontalières. Cette édition publique définit l’architecture de l’information et la gouvernance. Les comptes et interactions privées ne sont pas activés sur ce site statique.',topics:'Communautés professionnelles thématiques',topicsText:'Une taxonomie structurée reliée aux domaines de connaissance existants. Il s’agit de thèmes, et non de groupes actifs ou de modérateurs nommés.',regions:'Chapitres régionaux',regionsText:'Un cadre progressif pour les écosystèmes bancaires locaux. Aucune région ou aucun pays ne sera présenté comme chapitre actif sans confirmation de la participation et de l’autorisation locales.',research:'Thèmes de collaboration scientifique',researchText:'Des thèmes adaptés à de futures propositions et équipes de recherche. Tous les éléments ci-dessous sont proposés, et non des projets actifs ou des collaborateurs existants.',events:'Événements et rencontres d’experts',eventsText:'Seuls les événements dont l’organisateur, la date, le fuseau horaire et la source publique sont confirmés doivent être affichés. Aucun événement communautaire public vérifié n’est actuellement répertorié.',mentorship:'Mentorat et développement professionnel',mentorshipText:'Un futur programme volontaire fondé sur le consentement, la protection des personnes, des limites claires et des échanges privés. La mise en relation et la messagerie ne sont pas disponibles.',contribute:'Contribuer au centre de connaissances',contributeText:'La voie de contribution actuelle est le processus de revue du dépôt. Proposez une source, améliorez un guide, révisez une traduction ou renforcez le logiciel et les tests. Une contribution fusionnée ne constitue ni une approbation ni un partenariat institutionnel.',contributeLink:'Guide de contribution',researchLink:'Recherche et données',knowledgeLink:'Explorer le centre de connaissances',guidelines:'Règles de la communauté',guidelinesText:'Le comportement professionnel, les échanges fondés sur des preuves, l’attribution, la déclaration des conflits, la confidentialité et le respect des informations confidentielles régissent la participation.',unavailable:'Indisponible sur ce déploiement statique',emptyEvents:'Aucun événement public vérifié',emptyMembers:'L’annuaire des membres n’est pas activé',emptyProjects:'Aucun projet de recherche communautaire actif répertorié',proposed:'Thème proposé',publicOnly:'Informations publiques uniquement',disclaimer:'Les échanges sont éducatifs et informatifs. Ils ne constituent pas un conseil financier, juridique ou d’investissement personnalisé. Ne transmettez jamais de données bancaires, clients ou personnelles confidentielles.',foot:'Cadre public de connaissance et de collaboration. Aucune adhésion, association ou nomination n’est implicite.'}
 };
 const t = messages[locale];
-const topics = communityTopics.map((item) => ({...item,name:item.names[locale]}));
-const researchThemes = proposedResearchThemes[locale];
+const topics = getCommunityDomains(locale);
+const researchThemes = topics;
 const regions = communityRegions.map((item) => ({...item,name:item.names[locale]}));
 ---
 <BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro} skipLabel={t.skip}>
 <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language}/>
-<main id="main-content">
+<main id="main-content" class="community-page">
 <section class="community-hero"><div class="community-hero-inner"><p class="community-eyebrow">PEOPLE · KNOWLEDGE · COLLABORATION</p><p class="community-status">{t.unavailable}</p><h1>{t.title}</h1><p class="community-lead">{t.intro}</p><div class="community-actions"><a class="community-primary" href={import.meta.env.BASE_URL + locale + '/knowledge/'}>{t.knowledgeLink}</a><a class="community-secondary" href={import.meta.env.BASE_URL + locale + '/research/'}>{t.researchLink}</a></div></div><div class="community-hero-index" aria-hidden="true">AB / COMMUNITY / 04</div></section>
 <div class="community-shell">
-<section class="community-section" id="overview"><div class="community-section-label">01 / FOUNDATION</div><div class="community-section-content"><h2>{t.overview}</h2><p>{t.overviewText}</p><div class="community-stat-grid"><article><strong>15</strong><span>{t.topics}</span></article><article><strong>6</strong><span>{t.regions}</span></article><article><strong>7</strong><span>{t.publicOnly}</span></article></div><p class="community-boundary">{t.emptyMembers} · {t.unavailable}</p></div></section>
-<section class="community-section" id="topics"><div class="community-section-label">02 / TOPIC NETWORK</div><div class="community-section-content"><h2>{t.topics}</h2><p>{t.topicsText}</p><div class="community-topic-grid">{topics.map((item,index)=><a class="community-topic" href={import.meta.env.BASE_URL + locale + '/knowledge/' + item.domain + '/'}><span>{String(index+1).padStart(2,'0')}</span><strong>{item.name}</strong><span aria-hidden="true">↗</span></a>)}</div></div></section>
+<section class="community-section" id="overview"><div class="community-section-label">01 / FOUNDATION</div><div class="community-section-content"><h2>{t.overview}</h2><p>{t.overviewText}</p><div class="community-stat-grid"><article><strong>{topics.length}</strong><span>{t.topics}</span></article><article><strong>{regions.length}</strong><span>{t.regions}</span></article></div><p class="community-boundary">{t.emptyMembers} · {t.unavailable}</p></div></section>
+<section class="community-section" id="topics"><div class="community-section-label">02 / TOPIC NETWORK</div><div class="community-section-content"><h2>{t.topics}</h2><p>{t.topicsText}</p><div class="community-search">
+<label class="visually-hidden" for="community-domain-search">{searchCopy.label}</label>
+<input id="community-domain-search" type="search" data-community-search placeholder={searchCopy.placeholder} autocomplete="off" />
+<p class="community-search-empty" data-community-search-empty hidden aria-live="polite">{searchCopy.noResults}</p>
+</div>
+<div class="community-topic-grid">{topics.map((item,index)=><a class="community-topic" data-community-filter-item data-community-search-text={[item.name,item.description,...item.topics].join(' ')} href={import.meta.env.BASE_URL + locale + '/knowledge/' + item.domain + '/'}><span>{String(index+1).padStart(2,'0')}</span><strong>{item.name}</strong><span aria-hidden="true">↗</span></a>)}</div></div></section>
 <section class="community-section" id="regions"><div class="community-section-label">03 / REGIONAL NETWORK</div><div class="community-section-content"><h2>{t.regions}</h2><p>{t.regionsText}</p><div class="community-region-grid">{regions.map((item,index)=><article><span>{String(index+1).padStart(2,'0')}</span><h3>{item.name}</h3><p>{t.unavailable}</p></article>)}</div></div></section>
-<section class="community-section" id="research"><div class="community-section-label">04 / RESEARCH</div><div class="community-section-content"><h2>{t.research}</h2><p>{t.researchText}</p><div class="community-research-list">{researchThemes.map((theme,index)=><article><span>{String(index+1).padStart(2,'0')}</span><strong>{theme}</strong><small>{t.proposed}</small></article>)}</div><p class="community-boundary">{t.emptyProjects}</p></div></section>
+<section class="community-section" id="research"><div class="community-section-label">04 / RESEARCH</div><div class="community-section-content"><h2>{t.research}</h2><p>{t.researchText}</p><div class="community-research-list">{researchThemes.map((theme,index)=><article data-community-filter-item data-community-search-text={[theme.name,theme.description,...theme.topics].join(' ')}><span>{String(index+1).padStart(2,'0')}</span><div class="community-research-copy"><a href={import.meta.env.BASE_URL + locale + '/knowledge/' + theme.domain + '/'}>{theme.name}</a><p>{theme.description}</p><small>{theme.topicCount} topics</small></div><small>{t.proposed}</small></article>)}</div><p class="community-boundary">{t.emptyProjects}</p></div></section>
 <section class="community-section" id="events"><div class="community-section-label">05 / EVENTS</div><div class="community-section-content"><h2>{t.events}</h2><p>{t.eventsText}</p><div class="community-empty-state"><strong>{t.emptyEvents}</strong><span>{t.unavailable}</span></div></div></section>
 <section class="community-section" id="mentorship"><div class="community-section-label">06 / DEVELOPMENT</div><div class="community-section-content"><h2>{t.mentorship}</h2><p>{t.mentorshipText}</p><div class="community-empty-state"><strong>{t.unavailable}</strong><span>{t.publicOnly}</span></div></div></section>
 <section class="community-section community-contribute"><div class="community-section-label">07 / PARTICIPATION</div><div class="community-section-content"><h2>{t.contribute}</h2><p>{t.contributeText}</p><div class="community-actions"><a class="community-primary" href="https://github.com/saeedvarvaee/awesome-banking/blob/main/CONTRIBUTING.md">{t.contributeLink}</a><a class="community-secondary" href={import.meta.env.BASE_URL + locale + '/research/'}>{t.researchLink}</a></div></div></section>
@@ -36,6 +50,34 @@ const regions = communityRegions.map((item) => ({...item,name:item.names[locale]
 </div></main>
 <footer class="community-footer"><span>AWESOME BANKING / GLOBAL COMMUNITY</span><span>{t.foot}</span></footer>
 </BaseLayout>
+<script>
+  const searchInput = document.querySelector('[data-community-search]');
+  const filterItems = Array.from(document.querySelectorAll('[data-community-filter-item]'));
+  const emptyState = document.querySelector('[data-community-search-empty]');
+
+  const normalizeCommunityText = (value) => value
+    .normalize('NFKC')
+    .toLocaleLowerCase()
+    .replace(/[يى]/g, 'ی')
+    .replace(/ك/g, 'ک')
+    .replace(/[ًٌٍَُِّْـ]/g, '')
+    .replace(/\\s+/g, ' ')
+    .trim();
+
+  searchInput?.addEventListener('input', (event) => {
+    const query = normalizeCommunityText(event.currentTarget.value);
+    let visible = 0;
+
+    filterItems.forEach((item) => {
+      const content = normalizeCommunityText(item.getAttribute('data-community-search-text') || '');
+      const matches = !query || content.includes(query);
+      item.hidden = !matches;
+      if (matches) visible += 1;
+    });
+
+    if (emptyState) emptyState.hidden = visible !== 0;
+  });
+</script>
 <style>
 .community-hero{position:relative;overflow:hidden;min-height:470px;display:flex;align-items:center;color:#F8FAFC;background:radial-gradient(ellipse at 78% 18%,rgba(214,168,95,.17),transparent 34%),linear-gradient(118deg,#080B12 0%,#101827 58%,#1b2a40 100%)}
 .community-hero-inner,.community-shell{width:min(100% - 2 * var(--page-gutter),var(--content-width));margin-inline:auto}.community-hero-inner{padding-block:5.4rem}
@@ -62,4 +104,42 @@ const regions = communityRegions.map((item) => ({...item,name:item.names[locale]
 @media(max-width:760px){.community-hero{min-height:420px}.community-hero-inner{padding-block:4rem}.community-section{grid-template-columns:1fr;gap:1.2rem}.community-topic-grid{grid-template-columns:1fr}.community-region-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.community-footer{flex-direction:column;gap:.6rem}}
 @media(max-width:430px){.community-stat-grid{grid-template-columns:1fr}.community-region-grid{grid-template-columns:1fr}.community-research-list article{grid-template-columns:1.8rem 1fr;padding-block:.7rem}.community-research-list small{grid-column:2}.community-hero h1{font-size:2.65rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.community-page{background:#070B14;color:#F5F7FA}
+.community-page .community-section{border-color:rgba(168,180,197,.16)}
+.community-page .community-section-label{color:#D6A85F}
+.community-page .community-section-content h2,.community-page .community-governance h2{color:#F5F7FA}
+.community-page .community-section-content>p,.community-page .community-governance>p{color:#A8B4C5}
+.community-page .community-stat-grid article{border-color:rgba(168,180,197,.22)}
+.community-page .community-stat-grid strong{color:#F5F7FA}
+.community-page .community-stat-grid span{color:#A8B4C5}
+.community-page .community-boundary{color:#D7E0EC;background:rgba(214,168,95,.08);border-inline-start-color:#D6A85F}
+.community-page .community-topic{min-height:76px;padding:.65rem .8rem;border:1px solid rgba(168,180,197,.16);border-radius:12px;background:linear-gradient(145deg,rgba(19,30,48,.94),rgba(13,20,34,.88));box-shadow:0 10px 28px rgba(0,0,0,.14);transition:transform .2s ease,border-color .2s ease,background .2s ease}
+.community-page .community-topic strong{color:#F5F7FA}
+.community-page .community-topic>span:first-child,.community-page .community-topic>span:last-child{color:#D6A85F}
+.community-page .community-topic:hover{transform:translateY(-2px);border-color:rgba(214,168,95,.55);background:linear-gradient(145deg,rgba(25,40,62,.98),rgba(13,20,34,.95))}
+.community-page .community-region-grid article{border:1px solid rgba(168,180,197,.18);border-radius:14px;background:linear-gradient(145deg,rgba(19,30,48,.95),rgba(13,20,34,.92));box-shadow:0 14px 36px rgba(0,0,0,.18)}
+.community-page .community-region-grid h3{color:#F5F7FA}
+.community-page .community-region-grid p{color:#A8B4C5}
+.community-page .community-research-list{border-color:rgba(168,180,197,.2)}
+.community-page .community-research-list article{grid-template-columns:2.3rem minmax(0,1fr) auto;align-items:start;padding:1rem .75rem;border-color:rgba(168,180,197,.16);background:rgba(19,30,48,.42)}
+.community-page .community-research-list strong,.community-page .community-research-copy>a{color:#F5F7FA;font-size:.95rem;font-weight:650;text-decoration:none}
+.community-page .community-research-copy>a:hover{color:#D6A85F}
+.community-page .community-research-copy p{margin:.45rem 0;color:#A8B4C5;font-size:.84rem;line-height:1.7}
+.community-page .community-research-copy small{color:#8EA0B7}
+.community-page .community-research-list>article>small{color:#D6A85F;white-space:nowrap}
+.community-page .community-empty-state{border-color:rgba(214,168,95,.35);background:rgba(19,30,48,.72)}
+.community-page .community-empty-state strong{color:#F5F7FA}
+.community-page .community-empty-state span{color:#A8B4C5}
+.community-page .community-governance{border:1px solid rgba(168,180,197,.18);border-radius:16px;background:linear-gradient(145deg,rgba(19,30,48,.95),rgba(13,20,34,.92))}
+.community-page .community-governance .community-disclaimer{border-color:rgba(168,180,197,.2);color:#A8B4C5}
+.community-search{margin-top:1.6rem}
+.community-search input{width:100%;min-height:48px;padding:.75rem 1rem;border:1px solid rgba(168,180,197,.3);border-radius:10px;color:#F5F7FA;background:#0D1422;font:inherit}
+.community-search input:focus-visible{outline:2px solid #4D9DE0;outline-offset:3px}
+.community-search input::placeholder{color:#8C9AAF}
+.community-search-empty{padding:1rem;border:1px dashed rgba(214,168,95,.45);border-radius:10px;color:#E7D7B8!important;background:rgba(214,168,95,.06)}
+.community-page [hidden]{display:none!important}
+.community-research-list article[hidden],.community-topic[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.community-page .community-topic{transition:none}.community-page .community-topic:hover{transform:none}}
+
 </style>
