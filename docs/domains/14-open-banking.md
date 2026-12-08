@@ -174,6 +174,29 @@ Every metric needs stable denominator rules, time windows, endpoint scope and ow
 - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/) — practical API threat taxonomy.
 - [Open Bank Project](https://www.openbankproject.com/) — open API platform and ecosystem resources.
 
+### Open Banking and Open Finance update — United States rule status and implementation discipline (9 December 2026)
+
+The US Consumer Financial Protection Bureau's Section 1033 framework requires especially careful status tracking. The CFPB's current Personal Financial Data Rights materials state that the compliance dates for the 2024 Personal Financial Data Rights Rule were stayed by a court on 29 October 2025 in *Forcht Bank, N.A. et al. v. CFPB*. The Bureau also issued an Advance Notice of Proposed Rulemaking on 22 August 2025 to reconsider aspects of the rule and announced plans to propose an extension of compliance dates.
+
+This status does not justify either of two shortcuts: describing the original compliance timetable as fully operative, or claiming that the rule has simply disappeared. The final rule remains part of the published regulatory record, while its compliance dates have been stayed and the Bureau's reconsideration process affects the implementation outlook. Institutions should monitor the court docket, CFPB rulemaking notices and the current text of 12 CFR Part 1033 before setting delivery commitments or legal conclusions.
+
+**Implementation implications**
+- Separate the statutory data-access right, the final rule text, the stayed compliance dates, subsequent agency proposals and any later judicial or regulatory action.
+- Maintain a jurisdiction-and-date register for data-access obligations. A US Section 1033 requirement should not be projected onto UK, EU, Brazilian or Australian frameworks.
+- Preserve the complete consent lifecycle: purpose, data categories, recipient identity, duration, renewal, revocation, downstream sharing and deletion/retention rules.
+- Record the legal entity and permission of each data provider, data recipient, aggregator and payment-initiation provider.
+- Test revocation propagation, token expiry, refresh-token handling, third-party subcontractors, API outages and data deletion evidence.
+- Distinguish account-information access from payment initiation. An API response, payment acceptance and final settlement are separate events.
+- Keep API security, customer authentication, authorisation, data minimisation and complaint ownership in the same control model rather than treating consent as a standalone checkbox.
+
+**Primary sources**
+- [CFPB — Personal Financial Data Rights: current implementation resources and status](https://www.consumerfinance.gov/compliance/compliance-resources/other-applicable-requirements/personal-financial-data-rights/)
+- [CFPB — 12 CFR Part 1033: Personal Financial Data Rights; Industry Standard-Setting](https://www.consumerfinance.gov/rules-policy/regulations/1033/)
+- [CFPB — Required Rulemaking on Personal Financial Data Rights](https://www.consumerfinance.gov/personal-financial-data-rights/)
+
+**Status discipline:** This update records the CFPB's published position available on 9 December 2026. A court stay of compliance dates is not the same as a final judgment on every substantive provision. Re-check the docket and current agency notices before relying on the timetable for a legal or compliance decision.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
