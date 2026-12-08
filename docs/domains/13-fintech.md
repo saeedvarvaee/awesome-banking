@@ -116,7 +116,7 @@ The BIS Financial Stability Institute's April 2026 brief on digitalisation and f
 
 **Primary sources**
 - [EBA — Innovation Trends Factsheet 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
-- [BIS Financial Stability Institute — Digitalisation and innovation: opportunities and risks for financial health (29 April 2026)](https://www.bis.org/publications/fsi-brief-31-digitalisation-and-innovation-opportunities-risks-financial-health)
+- [BIS Financial Stability Institute — Digitalisation and innovation: opportunities and risks for financial health (29 April 2026)](https://www.bis.org/publications/fsi-brief-31-digitalisation-and-innovation-opportunities-and-risks-financial-health)
 
 **Analytical boundary:** EBA percentages are EU/EEA survey findings and distinguish use, testing, development and expectations. The BIS FSI brief presents analytical views and does not create a binding regulatory requirement. Tokenisation and embedded-finance models must be classified by legal substance rather than marketing terminology.
 
