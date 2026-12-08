@@ -22,6 +22,15 @@ const copy = {
   fr: { title: 'Rechercher dans le centre de connaissances', description: 'Recherchez des domaines bancaires et des ressources sélectionnées dans Awesome Banking.', kicker: 'EXPLORER LA BASE DE CONNAISSANCES', heading: 'Rechercher dans les connaissances bancaires', intro: 'Trouvez domaines, sujets, institutions, recherches, normes, données et outils.', label: 'Rechercher dans toutes les connaissances bancaires', placeholder: 'Essayez paiements, liquidité, Bâle, tokenisation…', categories: 'Domaines de connaissance', resources: 'Ressources sélectionnées', home: 'Accueil', about: 'À propos', language: 'Langue', count: 'résultats correspondants', empty: 'Aucun résultat. Essayez un terme plus général ou une autre orthographe.' },
 }[locale];
 const base = import.meta.env.BASE_URL;
+const filterCopy = {
+  en: { type: 'Content type', allTypes: 'All content types', domain: 'Knowledge domain', allDomains: 'All domains' },
+  fa: { type: 'نوع محتوا', allTypes: 'همه انواع محتوا', domain: 'حوزه دانش', allDomains: 'همه حوزه‌ها' },
+  ar: { type: 'نوع المحتوى', allTypes: 'جميع أنواع المحتوى', domain: 'مجال المعرفة', allDomains: 'جميع المجالات' },
+  'zh-cn': { type: '内容类型', allTypes: '所有内容类型', domain: '知识领域', allDomains: '所有领域' },
+  es: { type: 'Tipo de contenido', allTypes: 'Todos los tipos', domain: 'Área de conocimiento', allDomains: 'Todas las áreas' },
+  hi: { type: 'सामग्री का प्रकार', allTypes: 'सभी प्रकार', domain: 'ज्ञान क्षेत्र', allDomains: 'सभी क्षेत्र' },
+  fr: { type: 'Type de contenu', allTypes: 'Tous les types', domain: 'Domaine de connaissance', allDomains: 'Tous les domaines' },
+}[locale];
 const categoryItems = categories.map((category) => ({
   kind: 'category',
   title: localizedCategoryTitle(category, locale),
@@ -29,6 +38,7 @@ const categoryItems = categories.map((category) => ({
   keywords: localizedCategoryTopics(category, locale).join(' '),
   href: base + locale + '/knowledge/' + category.id + '/',
   label: copy.categories,
+  domains: [category.id],
 }));
 const resourceItems = resources.map((resource) => ({
   kind: 'resource',
@@ -37,6 +47,7 @@ const resourceItems = resources.map((resource) => ({
   keywords: [resource.publisher, resource.type, ...(resource.categories ?? [])].filter(Boolean).join(' '),
   href: resource.url,
   label: copy.resources,
+  domains: resource.categories ?? [],
 }));
 const items = [...categoryItems, ...resourceItems];
 ---
@@ -62,9 +73,24 @@ const items = [...categoryItems, ...resourceItems];
         <h2 id="search-results-heading">{copy.categories} &amp; {copy.resources}</h2>
         <p id="search-result-count" data-label={copy.count} role="status" aria-live="polite">{items.length} {copy.count}</p>
       </div>
+      <div class="search-filters">
+        <label for="search-type-filter">{filterCopy.type}
+          <select id="search-type-filter">
+            <option value="all">{filterCopy.allTypes}</option>
+            <option value="category">{copy.categories}</option>
+            <option value="resource">{copy.resources}</option>
+          </select>
+        </label>
+        <label for="search-domain-filter">{filterCopy.domain}
+          <select id="search-domain-filter">
+            <option value="all">{filterCopy.allDomains}</option>
+            {categories.map((category) => <option value={category.id}>{localizedCategoryTitle(category, locale)}</option>)}
+          </select>
+        </label>
+      </div>
       <p id="search-empty" class="search-empty" hidden>{copy.empty}</p>
       <ul class="search-results-list" id="search-results-list">
-        {items.map((item) => <li class="search-result" data-search={(item.title + ' ' + item.description + ' ' + item.keywords).toLocaleLowerCase(locale)}>
+        {items.map((item) => <li class="search-result" data-kind={item.kind} data-domains={item.domains.join(' ')} data-search={(item.title + ' ' + item.description + ' ' + item.keywords).toLocaleLowerCase(locale)}>
           <span class="search-result-type">{item.label}</span>
           <h3><a href={item.href} {...(item.kind === 'resource' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{item.title}</a></h3>
           <p>{item.description}</p>
@@ -79,6 +105,8 @@ const items = [...categoryItems, ...resourceItems];
     const results = [...document.querySelectorAll<HTMLElement>('.search-result')];
     const count = document.querySelector<HTMLElement>('#search-result-count');
     const empty = document.querySelector<HTMLElement>('#search-empty');
+    const typeFilter = document.querySelector<HTMLSelectElement>('#search-type-filter');
+    const domainFilter = document.querySelector<HTMLSelectElement>('#search-domain-filter');
     const normalize = (value: string) => value.normalize('NFKC').toLocaleLowerCase()
       .replace(/[\u064A\u0649]/g, '\u06CC')
       .replace(/\u0643/g, '\u06A9')
@@ -89,10 +117,16 @@ const items = [...categoryItems, ...resourceItems];
     if (input) input.value = params.get('q') ?? '';
     const runSearch = () => {
       const terms = normalize(input?.value ?? '').split(' ').filter(Boolean);
+      const selectedType = typeFilter?.value ?? 'all';
+      const selectedDomain = domainFilter?.value ?? 'all';
       let visible = 0;
       for (const result of results) {
         const haystack = normalize(result.dataset.search ?? '');
-        const matches = terms.every((term) => haystack.includes(term));
+        const matchesText = terms.every((term) => haystack.includes(term));
+        const matchesType = selectedType === 'all' || result.dataset.kind === selectedType;
+        const domains = (result.dataset.domains ?? '').split(/\\s+/).filter(Boolean);
+        const matchesDomain = selectedDomain === 'all' || domains.includes(selectedDomain);
+        const matches = matchesText && matchesType && matchesDomain;
         result.hidden = !matches;
         if (matches) visible += 1;
       }
@@ -100,6 +134,8 @@ const items = [...categoryItems, ...resourceItems];
       if (empty) empty.hidden = visible !== 0;
     };
     input?.addEventListener('input', runSearch);
+    typeFilter?.addEventListener('change', runSearch);
+    domainFilter?.addEventListener('change', runSearch);
     form?.addEventListener('submit', (event) => { event.preventDefault(); runSearch(); });
     runSearch();
   </script>
@@ -118,6 +154,10 @@ const items = [...categoryItems, ...resourceItems];
     .global-search-control button{min-width:110px;padding:.7rem 1rem;border:1px solid #d6b36a;border-radius:4px;background:#d6b36a;color:#0b1220;font-weight:700;cursor:pointer}
     .global-search-control :focus-visible{outline:3px solid #fff;outline-offset:3px}
     .search-results-section{padding:clamp(2.5rem,6vw,4.5rem) 1.25rem}
+    .search-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+    .search-filters label{display:grid;gap:.45rem;color:#344054;font-size:.82rem;font-weight:650}
+    .search-filters select{width:100%;min-height:46px;padding:.65rem .8rem;border:1px solid #d9dee7;border-radius:4px;background:#fff;color:#172438;font:inherit}
+    .search-filters select:focus-visible{outline:3px solid #356AE6;outline-offset:3px}
     .search-results-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     .search-results-heading h2{margin:0;font-size:clamp(1.4rem,3vw,2rem)}
     .search-results-heading p{color:#596579;font-size:.9rem}
@@ -129,6 +169,6 @@ const items = [...categoryItems, ...resourceItems];
     .search-result p{margin:0;color:#596579;font-size:.9rem;line-height:1.7}
     .search-empty{padding:1.5rem;border:1px dashed #aeb8c6;color:#475467}
     .search-result[hidden],.search-empty[hidden]{display:none}
-    @media(max-width:650px){.global-search-control{flex-direction:column}.global-search-control button{min-height:48px}.search-results-list{grid-template-columns:1fr}}
+    @media(max-width:650px){.global-search-control{flex-direction:column}.global-search-control button{min-height:48px}.search-results-list,.search-filters{grid-template-columns:1fr}}
   </style>
 </BaseLayout>
