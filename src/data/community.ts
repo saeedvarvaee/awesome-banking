@@ -72,4 +72,3 @@ export const communityCapabilities = {
   backendRequired: ['Authentication','Member profiles and privacy controls','Role enforcement','Private groups and messaging','Event registration','Research submissions','Moderation and appeals','Mentorship matching']
 } as const;
 
-export const communityCapabilities = { static: ['Public overview','Topic taxonomy','Regional chapter framework','Governance policies','Proposed research themes'], backendRequired: ['Authentication','Member profiles and privacy controls','Role enforcement','Private groups and messaging','Event registration','Research submissions','Moderation and appeals','Mentorship matching'] } as const;
