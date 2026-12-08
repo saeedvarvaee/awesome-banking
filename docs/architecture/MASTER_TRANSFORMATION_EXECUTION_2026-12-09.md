@@ -167,6 +167,51 @@ For every implementation batch:
 4. Establish a reproducible local/CI validation run and capture the exact failing checks before changing implementation.
 5. Select the first implementation batch from verified defects, not from the aspirational technology list.
 
+
+## 9. Open pull-request overlap analysis — 2026-12-09
+
+A filename-level review was performed for the 17 open pull requests visible at the time of this snapshot.
+
+- 17 open PRs reviewed.
+- 398 changed-file occurrences across those PRs.
+- 132 distinct file paths.
+- 81 paths are modified by more than one open PR.
+- 347 changed-file occurrences belong to those overlapping paths.
+
+These figures measure changed-file overlap, not line-level merge conflicts. They demonstrate that merging broad PRs independently would carry substantial regression and overwrite risk.
+
+### Main overlap clusters
+
+| Workstream | PRs | Shared high-risk files |
+|---|---|---|
+| Browser accessibility | #263, #258, #250, #206, #197, #184 | `.github/workflows/live-browser-qa.yml`, `scripts/test-live-site.mjs`, `src/pages/[locale]/knowledge/[slug].astro`, `src/styles/global.css` |
+| Release and external-link remediation | #258, #254, #250, #206 | `.github/workflows/markdown-link-audit.yml`, `.github/workflows/monitor-resources.yml`, README and many domain documents |
+| Careers and localization | #258, #256, #252, #206, #190 | `src/data/knowledge.ts`, `src/data/category-guides.ts`, `src/data/resource-locales.ts`, `src/data/topic-locales.generated.json`, career domain and guide |
+| Book metadata governance | #258, #257, #251, #246 | `package.json`, `.github/workflows/quality-gate.yml`, bookshelf governance documents and checker |
+| Search localization | #271 | `src/pages/[locale]/search/index.astro` and its audit document; no filename overlap with the other 16 PRs in this snapshot |
+
+### Highest-concentration paths
+
+- `package.json`: 10 PRs.
+- `.github/workflows/quality-gate.yml`: 9 PRs.
+- `src/pages/[locale]/datasets/index.astro`: 7 PRs.
+- `src/pages/[locale]/institution-registers/index.astro`: 7 PRs.
+- Browser QA workflow, browser test script, knowledge domain route, books route and global stylesheet: 6 PRs each.
+
+### Reconciliation decision
+
+Do not merge PRs #258, #250, #206 or other broad overlapping branches as independent releases. Do not close or discard them merely because they overlap. For each cluster:
+
+1. Compare the PR's base SHA with current `main`.
+2. Read the full patch and review comments.
+3. Identify the latest valid implementation of each file-level change.
+4. Rebase or reconstruct one focused integration branch from current `main`.
+5. Run the exact relevant quality gates and browser checks.
+6. Close superseded PRs only after their non-duplicated work has been accounted for.
+
+PR #271 is a smaller, distinct search-localization change by changed-file inventory, but its behavior and base-branch freshness still require review before merge.
+
+
 ---
 
 **Evidence boundary:** This document records repository-source inspection and GitHub metadata at the stated base commit. It does not claim that a local production build, complete test suite, all browser journeys, manual accessibility review or independent live-site verification has been executed in this session.
