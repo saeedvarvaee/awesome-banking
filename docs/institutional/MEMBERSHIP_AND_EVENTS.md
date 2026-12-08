@@ -1,0 +1,39 @@
+# Membership, Events and Participation Framework
+
+**Status:** Proposed design only. No membership or event service is currently offered under the Global Banking Institute identity.
+**Version:** 0.2.0 | **Prepared:** 2026-12-08
+
+## Membership categories
+
+| Category | Indicative eligibility | Participation | Governance rights |
+|---|---|---|---|
+| Student Member | Enrolled student | Learning events and student research calls | None unless a future constitution grants them |
+| Individual Member | Individual interested in banking knowledge | Community discussions and open events | Defined by future legal form |
+| Academic Member | Verified academic or researcher | Research exchange and working groups | Advisory unless separately elected |
+| Professional Member | Relevant industry experience | Practice discussions and events | No licence or endorsement |
+| Research Member | Approved research contribution | Project collaboration | No automatic authority |
+| Institutional Member | Eligible legal institution | Institutional dialogue | No automatic control or veto |
+| Corporate Supporter | Disclosed supporting entity | Publicly described support | No editorial privilege |
+| Honorary Member | Documented exceptional contribution | Recognition with consent | No automatic voting or office |
+
+These categories are concepts, not current membership offers. Titles must not imply licensing, accreditation, employment or endorsement.
+
+## Admission, rights and responsibilities
+
+A future scheme must publish objective eligibility, evidence requirements, application steps, decision authority, appeal process, conduct, confidentiality, privacy, renewal, resignation, suspension, termination and complaints procedures. Identity checks must be proportionate and lawful.
+
+Member rights must be defined in the governing instrument. Do not imply voting rights for an institute model without member governance. A future association must define voting eligibility, notice, quorum, proxies, elections, candidate rules, conflicts and dispute resolution. Members may not speak for or bind the organisation without written authority.
+
+## Fees and consumer safeguards
+
+No fee is set or collected by this framework. Before any fee is introduced, obtain jurisdiction-specific tax and consumer advice and publish price, currency, billing period, renewal, cancellation, refund, access and support terms. Do not collect payment details before lawful payment processing, privacy, security and reconciliation controls exist.
+
+## Events and participation
+
+Events are proposed activities. Each event requires a written brief covering purpose, audience, format, date, time zone, venue/platform, capacity, accessibility, safety, accountable host, verified speaker biography and consent, recording rights, sponsor disclosure, budget, cancellation and refund terms.
+
+Speaker participation does not imply endorsement by an employer, university, regulator or professional body. Logos and affiliations require permission. Public roundtables must state attribution and confidentiality rules.
+
+Until a separate institutional contact function exists, public project feedback may use the repository issue tracker. Do not submit confidential banking information, personal data, credentials or vulnerabilities in public issues. This is not an institutional membership or complaints channel.
+
+Launch only after legal-form review, approved terms, accountable owner, privacy and records controls, payment/refund arrangements, accessibility and safety arrangements, verified speakers/instructors, financial controls, public contact and escalation routes, and documented approval.

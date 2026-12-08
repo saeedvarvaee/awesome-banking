@@ -85,6 +85,9 @@ jobs:
       - name: Build static site
         run: npm run build
 
+      - name: Validate institutional governance, source policies and all localized routes
+        run: npm run check:institutional
+
       - name: Validate README language navigation parity
         run: npm run check:readmes
 
@@ -138,6 +141,7 @@ jobs:
           node --check scripts/check-catalogues.mjs &&
           node --check scripts/check-comparison-guides.mjs &&
           node --check scripts/check-governance.mjs &&
+          node --check scripts/check-institutional-framework.mjs &&
           node --check scripts/check-site.mjs &&
           node --check scripts/check-fragment-links.mjs &&
           node --check scripts/check-accessibility.mjs &&

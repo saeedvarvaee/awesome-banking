@@ -18,6 +18,7 @@ const communityLabel = locale === 'fa' ? 'جامعه جهانی' : locale === 'a
 const directoryLabel = locale === 'fa' ? 'فهرست جهانی بانکداری' : locale === 'ar' ? 'الدليل المصرفي العالمي' : locale === 'zh-cn' ? '全球银行业目录' : locale === 'es' ? 'Directorio bancario' : locale === 'hi' ? 'वैश्विक बैंकिंग निर्देशिका' : locale === 'fr' ? 'Répertoire bancaire' : 'Directory';
 const resourcesLabel = locale === 'fa' ? 'منابع' : locale === 'ar' ? 'المصادر' : locale === 'zh-cn' ? '资源' : locale === 'es' ? 'Recursos' : locale === 'hi' ? 'संसाधन' : locale === 'fr' ? 'Ressources' : 'Resources';
 const researchLabel = locale === 'fa' ? 'پژوهش و داده' : locale === 'ar' ? 'البحث والبيانات' : locale === 'zh-cn' ? '研究与数据' : locale === 'es' ? 'Investigación y datos' : locale === 'hi' ? 'शोध और डेटा' : locale === 'fr' ? 'Recherche et données' : 'Research & Data';
+const instituteLabel = locale === 'fa' ? 'مؤسسه جهانی بانکداری' : locale === 'ar' ? 'المعهد العالمي للمصارف' : locale === 'zh-cn' ? '全球银行业研究院' : locale === 'es' ? 'Instituto Global de Banca' : locale === 'hi' ? 'वैश्विक बैंकिंग संस्थान' : locale === 'fr' ? 'Institut bancaire mondial' : 'Global Banking Institute';
 const roadmapLabel = locale === 'fa' ? 'نقشه راه' : locale === 'ar' ? 'خارطة الطريق' : locale === 'zh-cn' ? '路线图' : locale === 'es' ? 'Hoja de ruta' : locale === 'hi' ? 'रोडमैप' : locale === 'fr' ? 'Feuille de route' : 'Roadmap';
 const compareLabel = locale === 'fa' ? 'مقایسه‌ها' : locale === 'ar' ? 'المقارنات' : locale === 'zh-cn' ? '比较' : locale === 'es' ? 'Comparaciones' : locale === 'hi' ? 'तुलनाएँ' : locale === 'fr' ? 'Comparaisons' : 'Compare';
 const apiGuidesLabel = locale === 'fa' ? 'راهنمای API' : locale === 'ar' ? 'أدلة API' : locale === 'zh-cn' ? 'API 指南' : locale === 'es' ? 'Guías API' : locale === 'hi' ? 'API मार्गदर्शिकाएँ' : locale === 'fr' ? 'Guides API' : 'API Guides';
@@ -39,6 +40,7 @@ const navigationLabel = locale === 'fa' ? 'پیمایش اصلی' : locale === '
       <a href={base + locale + '/search/'}>{searchLabel}</a>
       <a href={base + locale + '/resources/'}>{resourcesLabel}</a>
       <a href={base + locale + '/research/'}>{researchLabel}</a>
+      <a href={base + locale + '/institute/'}>{instituteLabel}</a>
       <a href={base + locale + '/roadmap/'}>{roadmapLabel}</a>
       <a href={base + locale + '/comparisons/'}>{compareLabel}</a>
       <a href={base + locale + '/api-guides/'}>{apiGuidesLabel}</a>
@@ -54,6 +56,7 @@ const navigationLabel = locale === 'fa' ? 'پیمایش اصلی' : locale === '
       <a href={base + locale + '/search/'}>{searchLabel}</a>
         <a href={base + locale + '/resources/'}>{resourcesLabel}</a>
         <a href={base + locale + '/research/'}>{researchLabel}</a>
+        <a href={base + locale + '/institute/'}>{instituteLabel}</a>
         <a href={base + locale + '/roadmap/'}>{roadmapLabel}</a>
         <a href={base + locale + '/comparisons/'}>{compareLabel}</a>
         <a href={base + locale + '/api-guides/'}>{apiGuidesLabel}</a>

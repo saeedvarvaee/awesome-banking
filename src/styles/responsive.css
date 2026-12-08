@@ -177,3 +177,8 @@ button,a,summary,input,select,textarea{touch-action:manipulation}
 .site-header .header-inner details.language-menu[open] > ul > li > a:focus-visible{
   background:#f1f4f8 !important;
 }
+
+@media (min-width: 981px) and (max-width: 1440px) {
+  .primary-nav { gap: .65rem; }
+  .primary-nav a { font-size: .76rem; }
+}
