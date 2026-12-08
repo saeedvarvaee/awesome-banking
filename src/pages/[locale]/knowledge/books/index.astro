@@ -280,8 +280,9 @@ const bookUI = {
 @media(max-width:600px){.book-library-controls{position:relative;top:auto;grid-template-columns:1fr;padding:.75rem;border-radius:16px}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.cover-link,.cover-placeholder{min-height:185px}.cover-link img{height:160px}.book-meta{padding:.75rem}.book-meta h3{font-size:.84rem}.book-meta p{font-size:.75rem}.resource-filter-list{flex-wrap:nowrap;overflow-x:auto;padding:.2rem .1rem .7rem;scrollbar-width:thin}.resource-filter{flex:0 0 auto;white-space:nowrap}.books-hero h1{font-size:clamp(2.4rem,11vw,4.2rem)}}
 @media(prefers-reduced-motion:reduce){.book-card,.resource-filter,.books-info .access-links a{transition:none}.book-card:hover{transform:none}}
 
-/* Defer layout and paint for the long reference sections until they approach the viewport. */
+/* Defer layout and paint for below-the-fold content without removing it from the document. */
 .books-info{content-visibility:auto;contain-intrinsic-size:auto 620px}
-.books-catalog{content-visibility:auto;contain-intrinsic-size:auto 2400px}
+.bookshelf-markdown{content-visibility:auto;contain-intrinsic-size:auto 48000px}
+@media(max-width:600px){.bookshelf-markdown{contain-intrinsic-size:auto 72000px}}
 
 </style>
