@@ -39,7 +39,7 @@ The GitHub integration exposes remote repository state and file operations; it d
 
 ### Phase A — public static experience
 1. Replace the manually curated Community topic list with a projection of the canonical 35 `categories`.
-2. Reuse localized category titles from `topic-locales.generated.json`; show an explicit English-source fallback only when a translation is absent, and preserve machine-translation disclosure.
+2. Reuse the existing `category-locales.ts` title, description and topic helpers, which already combine curated locale content with the generated registry fallback. Preserve the repository's documented translation provenance and review status.
 3. Generate topic and research-theme directories from the same category IDs.
 4. Add search, category filtering, accessible empty states and stable localized routes without adding a client-side application framework.
 5. Preserve regional discovery as geography, not as evidence of an appointed chapter. Use verified country-boundary data only after source/licence and bundle-size review. A map must distinguish country/institution discovery from actual chapter status.
