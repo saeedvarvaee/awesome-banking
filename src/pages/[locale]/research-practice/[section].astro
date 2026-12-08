@@ -1,8 +1,8 @@
 ---
-import BaseLayout from '../../../BaseLayout.astro';
-import SiteHeader from '../../../SiteHeader.astro';
-import { locales } from '../../../locales';
-import { researchSections, researchNavigation, evidenceGuide } from '../../../research-practice';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+import { researchSections, researchNavigation, evidenceGuide } from '../../../data/research-practice';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => researchSections.map((section) => ({
