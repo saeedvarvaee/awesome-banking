@@ -6,7 +6,7 @@
 
 [← Previous: Blockchain, Digital Assets and Tokenization](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/18-blockchain-tokenization.md) · [Next: Cybersecurity and Operational Resilience →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md)
 
-## 19. AML, KYC and Financial Crime
+## 19. Financial Crime, Banking Integrity and Anti-Corruption
 
 ### Core Topics
 
