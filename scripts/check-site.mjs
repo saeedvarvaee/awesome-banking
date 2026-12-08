@@ -3,6 +3,7 @@ import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distRoot = path.join(projectRoot, 'dist');
@@ -12,7 +13,8 @@ const failures = [];
 let checkedLinks = 0;
 let checkedSeoDocuments = 0;
 
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const localeRegistry = await loadLocaleRegistry();
+const locales = localeRegistry.map((locale) => locale.code);
 const amlFieldGuideTitles = {
   en: 'AML, KYC and Financial Crime: Professional Field Guide',
   fa: 'راهنمای تخصصی مبارزه با پول‌شویی، احراز هویت و جرایم مالی',
