@@ -56,6 +56,18 @@ The GitHub integration exposes remote repository state and file operations; it d
 5. Preserve regional discovery as geography, not as evidence of an appointed chapter. Use verified country-boundary data only after source/licence and bundle-size review. A map must distinguish country/institution discovery from actual chapter status.
 6. Publish no event, speaker, member, organization, partnership, metric or active research record without evidence and a verification timestamp.
 
+The public Community page now exposes an eight-source official event-discovery directory, checked on 2026-12-08. These are primary-source entry points, not an event ingestion service:
+- BIS events: https://www.bis.org/media/events
+- IMF Live: https://www.imf.org/en/live
+- World Bank Group events: https://www.worldbank.org/en/events/all
+- ECB conferences and seminars: https://www.ecb.europa.eu/press/conferences/html/index.en.html
+- Bank of England upcoming events: https://www.bankofengland.co.uk/events/upcoming-events
+- Federal Reserve calendar: https://www.federalreserve.gov/newsevents/calendar.htm
+- FATF event calendar: https://www.fatf-gafi.org/en/calendars/events.html (many meetings are restricted to delegations)
+- OECD events: https://www.oecd.org/en/events.html
+
+Automated ingestion, event normalization, time-zone conversion, duplicate detection, event verification workflow, ICS export and event calendar/map views remain future work. The directory distinguishes public listings from mixed-access sources and does not imply that every source event is open to the public.
+
 ### Phase B — backend decision gate
 The existing accepted ADR 0001 says not to introduce a production backend until there is a named operational owner, approved data-processing boundary, privacy jurisdiction, identity/email configuration, security review, backup/restore plan and deployment target. This work must respect that decision. A schema prototype or client SDK is not a deployed backend.
 
