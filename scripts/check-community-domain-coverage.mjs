@@ -71,7 +71,7 @@ if (!page.includes('communityEventSources.map((source)') ||
 }
 const eventCopyBlock = page.match(/const eventSourceCopy = \{([\s\S]*?)\n\}\[locale\];/)?.[1] ?? '';
 const eventCopyLocales = [...eventCopyBlock.matchAll(/^\s*['"]?([a-z-]+)['"]?\s*:/gm)].map((match) => match[1]);
-for (const locale of [...localeSource.matchAll(/code:\\s*'([^']+)'/g)].map((match) => match[1])) {
+for (const locale of ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
   if (!eventCopyLocales.includes(locale)) failures.push('Event source labels are missing locale: ' + locale + '.');
 }
 if (!categoryLocales.includes('export function localizedCategoryTitle') ||
