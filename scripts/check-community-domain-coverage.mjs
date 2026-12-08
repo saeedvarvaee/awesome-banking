@@ -53,7 +53,7 @@ if (!community.includes('localizedCategoryTitle(category, locale)') ||
 if (!community.includes('export const getCommunityResearchThemes = getCommunityDomains')) {
   failures.push('Research themes must share the canonical domain identity and ordering.');
 }
-const eventSourceBlock = community.match(/export const communityEventSources = \[([\\s\\S]*?)\\n\\] as const;/)?.[1] ?? '';
+const eventSourceBlock = community.match(/export const communityEventSources = \[([\s\S]*?)\n\] as const;/)?.[1] ?? '';
 const eventSourceRecords = [...eventSourceBlock.matchAll(/\{ id: '([^']+)', name: '([^']+)', scope: '(public|mixed)', url: '(https:\/\/[^']+)' \}/g)];
 const eventSourceIds = eventSourceRecords.map((match) => match[1]);
 if (eventSourceRecords.length < 8) {
