@@ -33,7 +33,7 @@ requireText(files.persianReadme, 'docs/OPEN_BANKING_OPEN_FINANCE.md', 'Persian R
 requireText(files.page, "category.id === 'open-banking'", 'localized knowledge page integration');
 requireText(files.page, 'OPEN_BANKING_OPEN_FINANCE.md', 'specialist guide page link');
 
-const expectedLocales = (await loadLocaleRegistry()).map((locale) => locale.code === 'zh-cn' ? 'zh-CN' : locale.code);
+const expectedLocales = (await loadLocaleRegistry()).map((locale) => locale.htmlLang);
 const links = [...files.guide.matchAll(/https:\/\/translate\.google\.com\/translate\?sl=en&tl=([^&]+)&u=/g)].map(match => match[1]);
 for (const locale of expectedLocales) {
   if (!links.includes(locale)) failures.push('Specialist guide is missing explicit English-source translation target: ' + locale);
