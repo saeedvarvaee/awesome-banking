@@ -1398,5 +1398,74 @@ const accessLabels = {
   @media(max-width:650px){.careers-overview-stats{grid-template-columns:1fr}.careers-section-nav{grid-template-columns:1fr}:global(.careers-markdown-content){padding:1rem}}
   @media(prefers-reduced-motion:reduce){.careers-section-nav a{transition:none}.careers-section-nav a:hover{transform:none}}
 
+
+  /* Domain 32: high-contrast neutral reading surfaces for section headings and comparison tables. */
+  :global(.careers-markdown-content){
+    background:#e9edf2;
+    border-color:#c8d0da;
+    color:#111827;
+  }
+  :global(.careers-markdown-content h2){
+    color:#111827;
+    border-top-color:#c5cdd7;
+  }
+  :global(.careers-markdown-content h3){
+    background:#dce2e9;
+    border-inline-start-color:#a9823f;
+    color:#111827;
+  }
+  :global(.careers-markdown-content h4){
+    padding:.7rem .9rem;
+    border-inline-start:3px solid #a9823f;
+    border-radius:0 7px 7px 0;
+    background:#e1e6ec;
+    color:#111827;
+  }
+  :global(.careers-markdown-content p),
+  :global(.careers-markdown-content li){
+    color:#202a36;
+  }
+  :global(.careers-markdown-content a){
+    color:#674817;
+    text-decoration-thickness:1px;
+  }
+  :global(.careers-markdown-content strong){
+    color:#111827;
+  }
+  :global(.careers-markdown-content blockquote){
+    border-inline-start-color:#a9823f;
+    background:#dce2e9;
+    color:#202a36;
+  }
+  .careers-table-wrap{
+    border-color:#c2cbd6;
+    background:#e2e7ed;
+  }
+  .careers-table th,
+  .careers-table td{
+    border-bottom-color:#c8d0da;
+    color:#17212d;
+  }
+  .careers-table th{
+    background:#d2dae3;
+    color:#111827;
+  }
+  .careers-table tbody tr:nth-child(even) td{
+    background:#e1e6ec;
+  }
+  .careers-table tbody tr:nth-child(odd) td{
+    background:#edf0f4;
+  }
+  :global(.careers-markdown-content code){
+    padding:.12rem .32rem;
+    border:1px solid #c8d0da;
+    border-radius:4px;
+    background:#d8dfe7;
+    color:#111827;
+  }
+  :global(.careers-markdown-content hr){
+    border-top-color:#c5cdd7;
+  }
+
 </style>
 
