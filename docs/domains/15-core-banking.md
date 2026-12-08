@@ -91,6 +91,32 @@ Core banking systems are the transaction-processing and record-keeping foundatio
 
 **Practical work:** design a deposit product, post and reverse a transfer, reconcile a sub-ledger to the GL, trace a payment to settlement, build a migration control matrix and compare enterprise, cloud-native and open-source cores using a five-to-ten-year TCO model.
 
+### Core banking systems update — reference architecture and third-party resilience (9 December 2026)
+
+The Banking Industry Architecture Network (BIAN) published Service Landscape 14.0 in February 2026. The release focuses on rationalising service-domain definitions, removing unnecessary service operations, strengthening links to ISO 20022 and revising service domains, particularly in the payments area. BIAN describes this as a reference landscape for organising banking capabilities and service boundaries. It is not a regulator-issued standard, a mandatory target architecture or a vendor product specification.
+
+For core-modernisation programmes, the practical value is in using the reference model to make boundaries explicit. A bank should map business capabilities and service domains to its own legal entities, products, systems of record, APIs, events, data owners and control owners. A BIAN-aligned label does not prove that two implementations share the same semantics, data quality, service levels or security posture. Version the mapping and document local extensions.
+
+The Basel Committee's 18 November 2026 discussion of banking-system vulnerabilities also reinforces the supervisory importance of operational resilience, information security and third-party dependencies. The Committee noted that digital channels, cloud services and AI can improve efficiency while increasing exposure to cyber attacks, operational incidents, digital fraud, technology failures and correlated dependencies. For a core-banking estate, these risks are not limited to the core vendor: they can arise across cloud hosting, identity, network, integration middleware, data platforms, model providers and managed operations.
+
+**Core-modernisation control priorities**
+- Maintain a capability-to-system map identifying the authoritative record for customer, account, product, transaction, balance, accounting entry and regulatory data.
+- Use BIAN 14.0 as a versioned design reference. Record the release, service-domain mapping, local extensions and links to ISO 20022 or internal API/event contracts.
+- Treat ledger correctness, customer-channel availability, payment settlement and analytical data freshness as distinct service outcomes with separate controls.
+- Test event replay, idempotency, duplicate suppression, out-of-order delivery, schema evolution, reconciliation and compensating transactions across service boundaries.
+- Inventory critical third parties and subcontractors by service dependency, data access, substitutability, concentration, recovery capability and exit feasibility.
+- Exercise recovery scenarios that include loss of cloud region, identity provider, network connectivity, integration platform, core vendor support and privileged-access tooling.
+- For replacement or migration, reconcile customer records, account balances, accrued interest, fees, pending transactions, suspense items and general-ledger control totals before and after cutover.
+- Do not use a vendor's cloud-native, coreless or AI-enabled claims as evidence of resilience, accounting integrity or regulatory compliance.
+
+**Primary sources**
+- [BIAN — Service Landscape 14.0, February 2026](https://bian.org/deliverables/service-landscape/)
+- [BIAN — announcement of Service Landscape 14.0 (13 March 2026)](https://bian.org/news-room/bian-unveils-new-service-landscape-14-0-to-accelerate-ai-ready-banking-architecture/)
+- [Basel Committee — discussion of global banking risks and vulnerabilities (18 November 2026)](https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system)
+
+**Architecture boundary:** BIAN is an industry reference architecture. Basel Committee discussion of supervisory priorities is not, by itself, a new technical specification for core banking systems. Apply binding requirements through the relevant jurisdiction's laws, supervisory instruments and institution-specific decisions.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
