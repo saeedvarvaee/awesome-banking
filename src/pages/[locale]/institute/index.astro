@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const base = import.meta.env.BASE_URL;
+const copy = {
+  en: { title: 'Global Banking Institute', eyebrow: 'INSTITUTIONAL DEVELOPMENT', intro: 'A proposed research and professional knowledge identity within Awesome Banking.', status: 'Proposed digital framework · Not a legally incorporated institute', notice: 'The institutional framework is currently published in English. Other locale routes provide localized navigation and status information; the substantive policy documents have not yet been translated and independently reviewed.', home: 'Home', mission: 'Mission and scope', governance: 'Governance architecture', research: 'Research and publications', learning: 'Professional development', cooperation: 'International cooperation', legal: 'Legal readiness and sustainability', ethics: 'Ethics and transparency', researchDesk: 'Research & Data Desk', projectGovernance: 'Project governance' },
+  fa: { title: 'مؤسسه جهانی بانکداری', eyebrow: 'توسعه نهادی', intro: 'هویت پژوهشی و حرفه‌ای پیشنهادی در چارچوب پروژه Awesome Banking.', status: 'چارچوب دیجیتال پیشنهادی · فاقد شخصیت حقوقی مستقل', notice: 'متن کامل اسناد نهادی در حال حاضر به زبان انگلیسی منتشر شده است. مسیر فارسی فقط عنوان‌ها و اطلاعات وضعیت را بومی‌سازی می‌کند و ترجمه رسمی اسناد هنوز انجام و بازبینی نشده است.', home: 'خانه', mission: 'مأموریت و دامنه فعالیت', governance: 'معماری حاکمیت', research: 'پژوهش و انتشارات', learning: 'توسعه حرفه‌ای', cooperation: 'همکاری بین‌المللی', legal: 'آمادگی حقوقی و پایداری', ethics: 'اخلاق و شفافیت', researchDesk: 'میز پژوهش و داده', projectGovernance: 'حاکمیت پروژه' },
+  ar: { title: 'المعهد العالمي للمصارف', eyebrow: 'التطوير المؤسسي', intro: 'هوية بحثية ومهنية مقترحة ضمن مشروع Awesome Banking.', status: 'إطار رقمي مقترح · ليس كياناً قانونياً مسجلاً', notice: 'الإطار المؤسسي الكامل منشور حالياً باللغة الإنجليزية. توفر المسارات الأخرى عناوين ومعلومات حالة محلية؛ ولم تُترجم وثائق السياسات ترجمة معتمدة بعد.', home: 'الرئيسية', mission: 'الرسالة والنطاق', governance: 'هيكل الحوكمة', research: 'البحث والمنشورات', learning: 'التطوير المهني', cooperation: 'التعاون الدولي', legal: 'الجاهزية القانونية والاستدامة', ethics: 'الأخلاقيات والشفافية', researchDesk: 'مكتب البحث والبيانات', projectGovernance: 'حوكمة المشروع' },
+  'zh-cn': { title: '全球银行业研究院', eyebrow: '机构发展', intro: 'Awesome Banking 项目内拟议的研究与专业知识品牌。', status: '拟议数字框架 · 尚未依法注册为机构', notice: '完整机构框架目前以英文发布。其他语言页面提供本地化导航和状态说明；政策文件尚未完成经审校的正式翻译。', home: '首页', mission: '使命与范围', governance: '治理架构', research: '研究与出版', learning: '专业发展', cooperation: '国际合作', legal: '法律准备与可持续性', ethics: '伦理与透明度', researchDesk: '研究与数据中心', projectGovernance: '项目治理' },
+  es: { title: 'Instituto Global de Banca', eyebrow: 'DESARROLLO INSTITUCIONAL', intro: 'Identidad propuesta de investigación y conocimiento profesional dentro de Awesome Banking.', status: 'Marco digital propuesto · No es una entidad legal constituida', notice: 'El marco institucional completo se publica actualmente en inglés. Las demás rutas ofrecen navegación y estado localizados; los documentos de política aún no cuentan con traducción revisada.', home: 'Inicio', mission: 'Misión y alcance', governance: 'Arquitectura de gobernanza', research: 'Investigación y publicaciones', learning: 'Desarrollo profesional', cooperation: 'Cooperación internacional', legal: 'Preparación legal y sostenibilidad', ethics: 'Ética y transparencia', researchDesk: 'Centro de investigación y datos', projectGovernance: 'Gobernanza del proyecto' },
+  hi: { title: 'वैश्विक बैंकिंग संस्थान', eyebrow: 'संस्थागत विकास', intro: 'Awesome Banking के अंतर्गत प्रस्तावित शोध और पेशेवर ज्ञान पहचान।', status: 'प्रस्तावित डिजिटल ढाँचा · कानूनी रूप से पंजीकृत संस्था नहीं', notice: 'पूरा संस्थागत ढाँचा फिलहाल अंग्रेज़ी में प्रकाशित है। अन्य भाषा मार्ग स्थानीय नेविगेशन और स्थिति देते हैं; नीतिगत दस्तावेज़ों का सत्यापित अनुवाद अभी उपलब्ध नहीं है।', home: 'मुखपृष्ठ', mission: 'मिशन और दायरा', governance: 'शासन संरचना', research: 'शोध और प्रकाशन', learning: 'पेशेवर विकास', cooperation: 'अंतरराष्ट्रीय सहयोग', legal: 'कानूनी तैयारी और स्थिरता', ethics: 'नैतिकता और पारदर्शिता', researchDesk: 'शोध और डेटा केंद्र', projectGovernance: 'परियोजना शासन' },
+  fr: { title: 'Institut bancaire mondial', eyebrow: 'DÉVELOPPEMENT INSTITUTIONNEL', intro: 'Identité proposée de recherche et de savoir professionnel au sein d’Awesome Banking.', status: 'Cadre numérique proposé · Aucune entité juridique constituée', notice: 'Le cadre institutionnel complet est actuellement publié en anglais. Les autres parcours localisent la navigation et le statut ; les documents de politique ne disposent pas encore d’une traduction révisée.', home: 'Accueil', mission: 'Mission et périmètre', governance: 'Architecture de gouvernance', research: 'Recherche et publications', learning: 'Développement professionnel', cooperation: 'Coopération internationale', legal: 'Préparation juridique et durabilité', ethics: 'Éthique et transparence', researchDesk: 'Espace recherche et données', projectGovernance: 'Gouvernance du projet' }
+};
+const t = copy[locale] ?? copy.en;
+const sections = [
+  { title: t.mission, text: 'Advance accessible, independent and evidence-led knowledge about banking and financial systems through research, education, professional development and international knowledge exchange.' },
+  { title: t.governance, text: 'A proposed separation of governing authority, executive management, research advice, industry advice, ethics review and editorial responsibility. No institutional board or council is currently appointed.' },
+  { title: t.research, text: 'Research priorities, transparent methods, source provenance, publication metadata, review labels, corrections and retractions. Editorial review is not automatically academic peer review.' },
+  { title: t.learning, text: 'Open educational resources and voluntary competency frameworks may be developed. No professional licence, accredited qualification or international recognition is claimed.' },
+  { title: t.cooperation, text: 'A documented pathway for exploratory contact, proposals and agreements. No organisation is represented as a partner without verifiable authorization.' },
+  { title: t.legal, text: 'Legal form, incorporation, tax, fundraising and cross-border obligations require a selected primary jurisdiction and qualified local advice. No incorporation action is authorized.' },
+  { title: t.ethics, text: 'Proposed safeguards for research integrity, conflicts of interest, sponsor disclosure, privacy, complaints, corrections, accessibility and financial transparency.' }
+];
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro}>
+  <SiteHeader locale={locale} homeLabel={t.home} aboutLabel="About" languageLabel="Language" />
+  <main id="main-content" class="institute-page">
+    <header class="institute-hero">
+      <a href={base + locale + '/'}>{t.home}</a>
+      <p class="eyebrow">{t.eyebrow}</p>
+      <h1>{t.title}</h1>
+      <p class="intro">{t.intro}</p>
+      <p class="status">{t.status}</p>
+    </header>
+    <section class="institute-notice" aria-label="Translation and status notice">
+      <strong>Institutional status and language notice</strong>
+      <p>{t.notice}</p>
+      <p><strong>Current legal status:</strong> Awesome Banking remains an independently maintained digital knowledge project. No separate Global Banking Institute or Global Banking Association is represented as incorporated, accredited, regulated or officially recognized.</p>
+    </section>
+    <section class="institute-content">
+      <div class="section-heading"><span>01 / FRAMEWORK</span><h2>Institutional framework</h2><p>Proposed architecture for a future research-led institution. All institutional bodies and services below remain proposed until separately approved and operational.</p></div>
+      <div class="institute-grid">
+        {sections.map((section, index) => <article><span>{String(index + 1).padStart(2, '0')}</span><h3>{section.title}</h3><p>{section.text}</p><small>PROPOSED · NOT YET OPERATIONAL</small></article>)}
+      </div>
+    </section>
+    <section class="institute-links">
+      <a href={base + locale + '/research/'}><span>Research</span><strong>{t.researchDesk}</strong></a>
+      <a href={base + locale + '/governance/'}><span>Existing project operations</span><strong>{t.projectGovernance}</strong></a>
+      <a href="https://github.com/saeedvarvaee/awesome-banking/tree/main/docs/institutional"><span>Source documentation</span><strong>Institutional framework documents</strong></a>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+.institute-page{min-height:100vh;background:#f4f6f8;color:#142238}.institute-hero{padding:clamp(3rem,8vw,6rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#0d1728;color:#f5f7fa}.institute-hero>a{color:#e0bd76;text-decoration:none}.eyebrow{margin-top:3rem;color:#e0bd76;font:.72rem var(--font-mono);letter-spacing:.16em}.institute-hero h1{max-width:950px;margin:.6rem 0;font-size:clamp(2.5rem,6vw,5rem);line-height:1.08}.intro{max-width:780px;color:#c6cfdb;font-size:1.1rem;line-height:1.8}.status{display:inline-block;margin-top:1.2rem;padding:.65rem .9rem;border:1px solid #8f7545;color:#f0d69e;font-size:.8rem}.institute-notice{max-width:1120px;margin:2rem auto;padding:1.2rem 1.4rem;border-inline-start:4px solid #b38b46;background:#fff;color:#354256;line-height:1.8}.institute-notice p{margin:.5rem 0 0}.institute-content{max-width:1200px;margin:auto;padding:2rem var(--page-gutter) 4rem}.section-heading{margin-bottom:1.5rem}.section-heading>span{color:#8b6a32;font:.7rem var(--font-mono);letter-spacing:.14em}.section-heading h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:.5rem 0}.section-heading p{max-width:850px;color:#657184;line-height:1.8}.institute-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.institute-grid article{padding:1.3rem;border:1px solid #dfe4ea;background:#fff}.institute-grid article>span{color:#9b783d;font: .75rem var(--font-mono)}.institute-grid h3{margin:.6rem 0;font-size:1.1rem}.institute-grid p{color:#59677a;line-height:1.8}.institute-grid small{color:#80612e;font-size:.65rem;letter-spacing:.08em}.institute-links{max-width:1200px;margin:auto;padding:0 var(--page-gutter) 4rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}.institute-links a{padding:1rem;border:1px solid #dfe4ea;background:#fff;color:#15243a;text-decoration:none}.institute-links span{display:block;color:#8b6a32;font-size:.7rem;margin-bottom:.5rem}.institute-links strong{font-size:.9rem}@media(max-width:720px){.institute-grid,.institute-links{grid-template-columns:1fr}.institute-notice{margin:1rem}}
+</style>
