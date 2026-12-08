@@ -175,7 +175,7 @@ const editorialNotice = {
     const cards = [...document.querySelectorAll<HTMLElement>('.knowledge-card')];
     const empty = document.querySelector<HTMLElement>('#search-empty');
     const results = document.querySelector<HTMLElement>('#search-results');
-    const normalize = (value: string) => value.toLocaleLowerCase().normalize('NFKD').replace(/[\u064a\u0649\u06cc]/g, 'ی').replace(/[\u0643\u06a9]/g, 'ک').replace(/[\u064b-\u065f\u0670\u0640\u0300-\u036f]/g, '').replace(/[\u200c\u200d]/g, ' ').replace(/\s+/g, ' ').trim();
+    const normalize = (value: string) => value.toLocaleLowerCase().normalize('NFKD').replace(/[\u0622\u0623\u0625\u0671]/g, 'ا').replace(/[\u064a\u0649\u06cc]/g, 'ی').replace(/[\u0643\u06a9]/g, 'ک').replace(/[\u064b-\u065f\u0670\u0640\u0300-\u036f]/g, '').replace(/[\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
     search?.addEventListener('input', () => {
       const query = normalize(search.value);
       let visible = 0;
