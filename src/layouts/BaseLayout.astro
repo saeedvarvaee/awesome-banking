@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import '../styles/responsive.css';
-import { getHtmlLanguageTag, getLocaleDirection, locales } from '../data/locales';
+import { getHtmlLanguageTag, getLocale, getLocaleDirection, locales } from '../data/locales';
 import TranslationAssist from '../components/TranslationAssist.astro';
 
 interface Props {
@@ -22,9 +22,8 @@ const htmlLang = getHtmlLanguageTag(currentLocale);
 const htmlDir = getLocaleDirection(currentLocale);
 const websiteId = (siteUrl.endsWith('/') ? siteUrl.slice(0, -1) : siteUrl) + '#website';
 const socialImage = new URL(import.meta.env.BASE_URL + 'social-preview.png', Astro.site).toString();
-const ogLocaleMap: Record<string, string> = { en: 'en_US', fa: 'fa_IR', ar: 'ar_SA', 'zh-cn': 'zh_CN', es: 'es_ES', hi: 'hi_IN', fr: 'fr_FR' };
-const ogLocale = ogLocaleMap[currentLocale] ?? 'en_US';
-const alternateOgLocales = locales.filter((locale) => locale.code !== currentLocale).map((locale) => ogLocaleMap[locale.code]).filter(Boolean);
+const ogLocale = getLocale(currentLocale)?.openGraphLocale ?? 'en_US';
+const alternateOgLocales = locales.filter((locale) => locale.code !== currentLocale).map((locale) => locale.openGraphLocale);
 const structuredData = JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [
