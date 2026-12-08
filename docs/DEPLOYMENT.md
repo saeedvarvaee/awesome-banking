@@ -71,13 +71,18 @@ The required validation sequence is:
 
 The output validation expects these routes:
 
-| Route | Language | Direction |
-| --- | --- | --- |
-| `/` | English language selector | LTR |
-| `/en/` | English | LTR |
-| `/fa/` | Persian | RTL |
-| `/ar/` | Arabic | RTL |
-| `/zh-cn/` | Simplified Chinese | LTR |
+| Route | Language | HTML language | Direction |
+| --- | --- | --- | --- |
+| `/` | English language selector | English | LTR |
+| `/en/` | English | `en` | LTR |
+| `/fa/` | Persian | `fa` | RTL |
+| `/ar/` | Arabic | `ar` | RTL |
+| `/zh-cn/` | Simplified Chinese | `zh-CN` | LTR |
+| `/es/` | Spanish | `es` | LTR |
+| `/hi/` | Hindi | `hi` | LTR |
+| `/fr/` | French | `fr` | LTR |
+
+The canonical source for route codes, HTML language tags, Open Graph locales and direction is `src/data/locales.ts`.
 
 Each generated page must include a non-empty title and meta description, a correct canonical URL, alternate links for all supported locales, and an `x-default` alternate link. Internal links and local assets referenced by HTML attributes must resolve inside the GitHub Pages base path.
 
