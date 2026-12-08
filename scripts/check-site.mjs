@@ -48,6 +48,8 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/institution-registers/index.html'),
   ...locales.map((locale) => locale + '/governance/index.html'),
   ...locales.map((locale) => locale + '/updates/index.html'),
+  ...locales.map((locale) => locale + '/institute/index.html'),
+  ...locales.flatMap((locale) => ['about','governance','research-council','research-agenda','publications','professional-development','cooperation','country-chapters','events','membership','ethics','transparency','legal-readiness','funding','contact'].map((section) => locale + '/institute/' + section + '/index.html')),
 ];
 const knowledgePath = path.join(projectRoot, 'src/data/knowledge.ts');
 const knowledgeText = await readFile(knowledgePath, 'utf8');
