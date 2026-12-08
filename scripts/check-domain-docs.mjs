@@ -101,7 +101,7 @@ for (let index = 0; index < 35; index += 1) {
     : '';
   const translationLocales = localeRegistry.map((locale) => [
     locale.nativeLabel,
-    locale.code === 'zh-cn' ? 'zh-CN' : locale.code,
+    locale.htmlLang,
   ]);
   const canonicalSourceUrl = 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/' + expectedFile;
   if (!translationBlock) {
