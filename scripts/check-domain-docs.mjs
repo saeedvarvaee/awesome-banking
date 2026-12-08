@@ -124,10 +124,10 @@ for (let index = 0; index < 35; index += 1) {
   if (!hasNumberedHeading) failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
 }
 
-const readmes = [
-  ['en', 'README.md'], ['fa', 'README.fa.md'], ['ar', 'README.ar.md'],
-  ['zh-cn', 'README.zh-CN.md'], ['es', 'README.es.md'], ['hi', 'README.hi.md'], ['fr', 'README.fr.md'],
-];
+const readmes = (await loadLocaleRegistry()).map(({ code }) => [
+  code,
+  code === 'en' ? 'README.md' : code === 'zh-cn' ? 'README.zh-CN.md' : 'README.' + code + '.md',
+]);
 for (const [locale, filename] of readmes) {
   const source = await readFile(path.join(root, filename), 'utf8');
   const rows = source.split('\n').map((line) => {
