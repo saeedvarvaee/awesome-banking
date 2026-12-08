@@ -1,8 +1,9 @@
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const root = path.resolve('dist');
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const locales = (await loadLocaleRegistry()).map((locale) => locale.code);
 const failures = [];
 const warnings = [];
 const totals = {

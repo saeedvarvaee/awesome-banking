@@ -37,7 +37,8 @@
     "check:translation-bridge": "node scripts/check-translation-bridge.mjs",
     "resolve:book-covers": "python scripts/resolve-book-covers.py",
     "security:audit": "npm audit --audit-level=high",
-    "test:browser": "node scripts/test-live-site.mjs"
+    "test:browser": "node scripts/test-live-site.mjs",
+    "check:capabilities": "node scripts/check-capability-status.mjs"
   },
   "dependencies": {
     "astro": "7.4.14"
