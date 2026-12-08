@@ -2,7 +2,8 @@ import type { APIRoute } from 'astro';
 import { categories } from '../data/knowledge';
 import { locales } from '../data/locales';
 import { researchSections } from '../data/research-practice';
-import { directoryProfiles, countries } from '../data/global-banking-directory';
+import { directoryProfiles } from '../data/global-banking-directory';
+import { countryGeography } from '../data/country-geography';
 
 const site = 'https://saeedvarvaee.github.io';
 const base = site + '/awesome-banking';
@@ -43,7 +44,7 @@ const urls = [
     categories.map((category) => base + '/' + locale.code + '/knowledge/' + category.id + '/'),
   ),
   ...locales.flatMap((locale) => directoryProfiles.map((entry) => base + '/' + locale.code + '/directory/' + entry.id + '/')),
-  ...locales.flatMap((locale) => countries.map((country) => base + '/' + locale.code + '/directory/countries/' + country.code + '/')),
+  ...locales.flatMap((locale) => countryGeography.map((country) => base + '/' + locale.code + '/directory/countries/' + country.code + '/')),
 ];
 
 const uniqueUrls = [...new Set(urls)];
