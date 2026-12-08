@@ -24,7 +24,7 @@ const amlFieldGuideTitles = {
   hi: 'धन शोधन-रोधी, ग्राहक पहचान और वित्तीय अपराध: पेशेवर मार्गदर्शिका',
   fr: 'Lutte contre le blanchiment, KYC et criminalité financière : guide professionnel',
 };
-const requiredReadmes = ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.md', 'README.es.md', 'README.hi.md', 'README.fr.md'];
+const requiredReadmes = localeRegistry.map(({ code }) => code === 'en' ? 'README.md' : code === 'zh-cn' ? 'README.zh-CN.md' : 'README.' + code + '.md');
 if (!(await exists(path.join(distRoot, 'sitemap.xml')))) failures.push('Missing SEO asset: dist/sitemap.xml');
 for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, readme)))) failures.push('Missing language README: ' + readme);
 
