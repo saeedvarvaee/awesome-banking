@@ -88,6 +88,9 @@ jobs:
       - name: Validate institutional governance, source policies and all localized routes
         run: npm run check:institutional
 
+      - name: Validate product capability claims against repository evidence and generated routes
+        run: npm run check:capabilities
+
       - name: Validate README language navigation parity
         run: npm run check:readmes
 
@@ -150,6 +153,8 @@ jobs:
           node --check scripts/lib/markdown-processing.mjs &&
           node --check scripts/lib/localization-processing.mjs &&
           node --check scripts/check-translation-bridge.mjs
+          node --check scripts/check-capability-status.mjs
+          node --check scripts/lib/locale-registry.mjs
 
       - name: Validate every generated route, sitemap URL and internal asset/link
         run: npm run test:site

@@ -1,8 +1,9 @@
 import { access, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const root = path.resolve('.');
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const locales = (await loadLocaleRegistry()).map((locale) => locale.code);
 const slugs = ['about','governance','research-council','research-agenda','publications','professional-development','cooperation','country-chapters','events','membership','ethics','transparency','legal-readiness','funding','contact'];
 const failures = [];
 const requiredDocs = ['README.md','INSTITUTIONAL_CHARTER.md','GOVERNANCE_FRAMEWORK.md','RESEARCH_AND_PUBLICATIONS.md','PUBLICATION_STANDARD.md','PROFESSIONAL_DEVELOPMENT.md','INTERNATIONAL_COOPERATION.md','MEMBERSHIP_AND_EVENTS.md','LEGAL_AND_FINANCIAL_READINESS.md','ETHICS_AND_TRANSPARENCY.md'];
