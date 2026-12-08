@@ -158,6 +158,55 @@ A multilingual terminology collection covering financial crime, AML/CFT, anti-co
 - **Banking Corruption and Governance:** corporate governance → conflicts of interest → procurement and lending controls → whistleblowing → board and executive accountability.
 - **AI and Financial Crime Analytics:** data quality → anomaly detection → graph analytics → model validation and explainability → human review and governance.
 
+
+## Primary-source case archive — initial verified records
+
+The following records are starting points for structured case studies. They identify what the cited primary documents establish and what they do not establish. They are not interchangeable legal outcomes.
+
+### Danske Bank — Estonian non-resident portfolio
+
+**Documented subject:** governance and control weaknesses relating to the Estonian branch and its non-resident customer portfolio. Danske Bank's own externally led investigation described deficiencies in governance and controls and acknowledged that the branch had been misused for suspicious transactions. The Danish Financial Supervisory Authority's 3 May 2018 decision concerned management and governance at group level; it issued eight orders and eight reprimands. The Danish authority expressly distinguished its remit from supervision of AML measures in the Estonian branch, which belonged to Estonian authorities.
+
+**Status discipline:** supervisory decision and bank-commissioned investigation findings. Do not present every customer transaction as adjudicated criminal conduct or infer an individual conviction from these documents.
+
+**Primary sources:** [Danish FSA decision, 3 May 2018](https://www.dfsa.dk/supervision/rulings/2018/decision-concerning-danske-banks-management-and-control-in-the-estonian-money-laundering-case) · [Danish FSA supervision report](https://www.dfsa.dk/news/2019/jan/statement-on-supervision-of-danske-bank-as-regards-the-estonia-case) · [Danske Bank investigation archive and report](https://danskebank.com/investigations)
+
+### Wells Fargo — unauthorized customer accounts and sales practices
+
+**Documented subject:** the CFPB's 8 September 2016 consent order describes deposit and credit-card accounts and related services opened or activated without customers' knowledge or consent. The OCC separately assessed a civil money penalty and required restitution and enterprise-wide corrective controls, citing unsafe or unsound sales practices and weaknesses in enterprise risk management.
+
+**Status discipline:** administrative consent orders and supervisory enforcement. Describe the agencies' findings and the orders' terms precisely. Do not treat every affected account as a separate criminal conviction.
+
+**Primary sources:** [CFPB consent order, 2016-CFPB-0015](https://files.consumerfinance.gov/f/documents/092016_cfpb_WFBconsentorder.pdf) · [CFPB enforcement record](https://www.consumerfinance.gov/enforcement/actions/wells-fargo-bank-2016/) · [OCC enforcement announcement](https://www.occ.gov/news-issuances/news-releases/2016/nr-occ-2016-106.html)
+
+### 1MDB — cross-border asset recovery and civil forfeiture
+
+**Documented subject:** US Department of Justice civil forfeiture proceedings sought recovery of assets alleged to have been acquired with funds misappropriated from 1MDB. In June 2024, DOJ announced an agreement resolving two civil forfeiture cases and cooperation for transfer of certain assets to Malaysia. Later DOJ asset-recovery announcements describe further forfeiture orders in proceedings tied to the alleged scheme.
+
+**Status discipline:** distinguish civil forfeiture allegations, negotiated resolutions, forfeiture orders and any separate criminal proceedings. A civil asset recovery announcement is not, by itself, a criminal judgment against every person or entity named in the underlying allegations.
+
+**Primary sources:** [US DOJ, 26 June 2024 asset-recovery agreement](https://www.justice.gov/archives/opa/pr/justice-department-recover-over-100-million-additional-funds-linked-1mdb-scheme) · [US DOJ, 27 May 2026 forfeiture order](https://www.justice.gov/opa/pr/justice-department-recovers-over-6m-additional-funds-linked-1mdb-scheme)
+
+### Deutsche Bank — Russian mirror-trading enforcement
+
+**Documented subject:** the New York State Department of Financial Services announced a January 2017 consent order and civil penalty concerning AML compliance failures associated with mirror trading through Moscow, London and New York operations. The regulator described missed opportunities to detect, investigate and stop the activity and required an independent monitor. The SEC-filed document reproduces the order's description and terms.
+
+**Status discipline:** regulatory consent order and findings under the cited supervisory framework. Keep the scope of the order, named legal entities and jurisdiction explicit; do not generalize the finding to every Deutsche Bank business line or period.
+
+**Primary sources:** [New York DFS enforcement announcement](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr1701301) · [SEC-filed order document](https://www.sec.gov/Archives/edgar/data/1018490/000084265720000007/primary_doc.xml)
+
+### Barclays — LIBOR and Euribor benchmark misconduct
+
+**Documented subject:** the US Commodity Futures Trading Commission's 27 June 2012 order found attempted manipulation and false reporting concerning LIBOR and Euribor submissions, including conduct related to derivatives positions and submissions intended to protect the bank's reputation during the financial crisis. The order imposed a civil monetary penalty and required corrective measures and improved controls.
+
+**Status discipline:** CFTC administrative order settling charges and making findings within its regulatory proceeding. Do not collapse the order's findings into a claim that every trader, employee or related market participant was criminally convicted.
+
+**Primary source:** [CFTC Release 6289-12 and order summary](https://www.cftc.gov/PressRoom/PressReleases/6289-12)
+
+### Required structure for subsequent full case files
+
+Each expanded dossier must include institutional background, jurisdiction and period, a sourced timeline, the specific conduct described by each primary record, relevant financial mechanisms, control and governance findings, investigative process, regulatory or judicial outcome, remediation, lessons for banks, prevention controls, source dates and research limitations. Every procedural statement must link to the document that supports it.
+
 ## Evidence, case-status and editorial standards
 
 Use primary sources first: court judgments and filings, regulator decisions, official investigation reports, FIU and government publications, supervisory standards and original institutional records. Use peer-reviewed research and established investigative reporting as supporting material, with their evidential role stated.
