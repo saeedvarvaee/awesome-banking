@@ -551,8 +551,401 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
 .library-cta > div > .section-overline { color:#76551f !important; }
 .canonical-topic { color:#526174 !important; }
 
+
+/* Knowledge Hub spatial glass system — semantic hue is derived from the canonical category order. */
+.knowledge-page {
+  --hub-ink: #091321;
+  --hub-glass: rgba(255,255,255,.72);
+  --hub-line: rgba(27,49,78,.13);
+}
+.knowledge-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 82% 18%,rgba(77,157,224,.23),transparent 32%),
+    radial-gradient(ellipse at 12% 86%,rgba(214,168,95,.16),transparent 35%),
+    linear-gradient(128deg,#070d18 0%,#101d30 54%,#172b43 100%);
+}
+.knowledge-hero::after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:1.25rem;
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:26px;
+  pointer-events:none;
+}
+.knowledge-hero-inner { position:relative; z-index:1; }
+.knowledge-stats div {
+  min-width:116px;
+  padding:1rem 1.15rem;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:15px;
+  background:linear-gradient(145deg,rgba(255,255,255,.10),rgba(255,255,255,.035));
+  box-shadow:inset 0 1px rgba(255,255,255,.12),0 12px 32px rgba(0,0,0,.12);
+  backdrop-filter:blur(12px);
+}
+.knowledge-content { padding-block:clamp(3.5rem,6vw,5.5rem); }
+.knowledge-toolbar { align-items:center; }
+.knowledge-toolbar>div { position:relative; padding-inline-start:1rem; }
+.knowledge-toolbar>div::before {
+  content:"";
+  position:absolute;
+  inset-block:.2rem .35rem;
+  inset-inline-start:0;
+  width:3px;
+  border-radius:99px;
+  background:linear-gradient(180deg,#d6a85f,#4d9de0);
+}
+.knowledge-grid { grid-template-columns:repeat( auto-fit,minmax(min(100%,285px),1fr)); gap:1rem; }
+.knowledge-card {
+  --domain-accent:hsl(var(--domain-hue,210deg) 72% 48%);
+  position:relative;
+  isolation:isolate;
+  min-height:285px;
+  overflow:hidden;
+  padding:1.35rem;
+  border:1px solid color-mix(in srgb,var(--domain-accent) 25%,#dbe2ec);
+  border-radius:18px;
+  background:
+    radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--domain-accent) 13%,transparent),transparent 52%),
+    linear-gradient(145deg,rgba(255,255,255,.98),rgba(245,248,252,.94));
+  box-shadow:0 8px 22px rgba(15,30,52,.055),inset 0 1px rgba(255,255,255,.96);
+  transform:perspective(1000px) translateZ(0);
+  transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease,background .24s ease;
+}
+.knowledge-card::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset-inline-end:-42px;
+  inset-block-start:-48px;
+  width:145px;
+  height:145px;
+  border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--domain-accent) 18%,transparent),transparent 70%);
+  opacity:.72;
+  transition:transform .3s ease,opacity .3s ease;
+}
+.knowledge-card::after {
+  content:"";
+  position:absolute;
+  inset-inline-start:0;
+  inset-block:1rem;
+  width:3px;
+  border-radius:0 99px 99px 0;
+  background:var(--domain-accent);
+  opacity:.72;
+}
+.knowledge-card:hover {
+  transform:perspective(1000px) translateY(-5px) rotateX(1deg);
+  border-color:color-mix(in srgb,var(--domain-accent) 55%,#fff);
+  box-shadow:0 22px 44px rgba(10,25,48,.13),0 0 0 1px color-mix(in srgb,var(--domain-accent) 15%,transparent),inset 0 1px #fff;
+}
+.knowledge-card:hover::before { transform:scale(1.25);opacity:1; }
+.knowledge-card-index {
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  color:var(--domain-accent)!important;
+  font:700 .78rem var(--font-mono);
+  letter-spacing:.1em;
+}
+.knowledge-card-symbol {
+  display:grid;
+  width:2.1rem;
+  height:2.1rem;
+  place-items:center;
+  border:1px solid color-mix(in srgb,var(--domain-accent) 35%,transparent);
+  border-radius:10px;
+  background:color-mix(in srgb,var(--domain-accent) 9%,white);
+  color:var(--domain-accent);
+  font-size:.9rem;
+}
+.knowledge-card h3 { max-width:30ch; margin:1.1rem 0 .6rem; font-size:clamp(1rem,1.5vw,1.15rem); line-height:1.42; overflow-wrap:anywhere; }
+.knowledge-card p { color:#536174; line-height:1.75; }
+.knowledge-card-topics { color:#68778b; }
+.knowledge-card-link { margin-top:1.2rem; color:var(--domain-accent); }
+.knowledge-results { margin:.9rem 0 0; color:#68778b; font:600 .72rem var(--font-mono); }
+.knowledge-card[hidden] { display:none; }
+.resource-overview {
+  position:relative;
+  width:100%;
+  padding-inline:max(var(--page-gutter),calc((100% - var(--content-width))/2));
+  border-block:1px solid rgba(91,121,158,.22);
+  background:linear-gradient(135deg,#eef3f8 0%,#f8fafc 48%,#edf2f7 100%);
+}
+.resource-overview::before {
+  content:"02";
+  position:absolute;
+  inset-inline-end:max(var(--page-gutter),calc((100% - var(--content-width))/2));
+  inset-block-start:2.5rem;
+  color:rgba(38,73,112,.07);
+  font:700 clamp(4rem,9vw,8rem)/1 var(--font-mono);
+  pointer-events:none;
+}
+.resource-overview>div:first-child { position:relative; z-index:1; }
+.resource-overview .section-kicker { color:#2b6b9f; }
+.resource-type-grid a {
+  border:1px solid rgba(54,93,137,.18);
+  border-radius:12px;
+  background:rgba(255,255,255,.78);
+  box-shadow:0 6px 18px rgba(18,40,67,.045),inset 0 1px white;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.resource-type-grid a:hover { transform:translateY(-2px);border-color:rgba(54,116,177,.45);box-shadow:0 12px 25px rgba(18,40,67,.09); }
+.knowledge-bookshelf {
+  position:relative;
+  overflow:hidden;
+  border-block:1px solid rgba(214,168,95,.22);
+  background:
+    radial-gradient(ellipse at 85% 45%,rgba(214,168,95,.17),transparent 36%),
+    linear-gradient(120deg,#091321,#172b43 72%,#202d3e);
+}
+.knowledge-bookshelf-copy,.knowledge-bookshelf-art { position:relative;z-index:1; }
+.knowledge-bookshelf-art {
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;
+  background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));
+  box-shadow:inset 0 1px rgba(255,255,255,.14),0 22px 55px rgba(0,0,0,.2);
+  backdrop-filter:blur(14px);
+}
+.knowledge-bookshelf-copy>a { border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.16); }
+.audience-pathway-card { border-radius:14px; }
+@media(max-width:760px) {
+  .knowledge-hero::after { inset:.55rem;border-radius:17px; }
+  .knowledge-stats { gap:.65rem; }
+  .knowledge-stats div { min-width:calc(50% - .4rem);flex:1;padding:.8rem; }
+  .knowledge-toolbar { align-items:stretch;flex-direction:column;gap:1.1rem; }
+  .knowledge-search { width:100%; }
+  .knowledge-card { min-height:250px;padding:1.1rem;border-radius:15px; }
+  .resource-overview { padding-inline:var(--page-gutter); }
+  .knowledge-bookshelf { padding-inline:var(--page-gutter); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .knowledge-card,.knowledge-card::before,.resource-type-grid a { transition:none; }
+  .knowledge-card:hover,.resource-type-grid a:hover { transform:none; }
+}
+
+/* Domain pages inherit a hue from their canonical category position. */
+.category-page {
+  --domain-accent:hsl(var(--domain-hue,210deg) 72% 48%);
+  background:linear-gradient(180deg,#f2f5f9 0%,#fbfcfe 36rem,#f4f6f9 100%);
+}
+.category-hero {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:0 0 26px 26px;
+  background:
+    radial-gradient(ellipse at 88% 18%,color-mix(in srgb,var(--domain-accent) 27%,transparent),transparent 35%),
+    radial-gradient(ellipse at 12% 100%,rgba(214,168,95,.12),transparent 36%),
+    linear-gradient(125deg,#08111f,#13253b 68%,#1b3048);
+  box-shadow:0 20px 55px rgba(8,20,38,.16),inset 0 1px rgba(255,255,255,.12);
+}
+.category-hero::after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:1rem;
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:18px;
+  pointer-events:none;
+}
+.category-hero .eyebrow { color:color-mix(in srgb,var(--domain-accent) 65%,#e6d5b3); }
+.category-hero h1 { max-width:1000px;overflow-wrap:anywhere; }
+.category-count {
+  padding:.65rem .9rem;
+  border:1px solid color-mix(in srgb,var(--domain-accent) 40%,rgba(255,255,255,.1));
+  border-radius:999px;
+  background:rgba(255,255,255,.08);
+  color:#f4d99e;
+  backdrop-filter:blur(12px);
+}
+.terminology-section,.category-body,.field-guide,.project-library,.source-domain-reference,.related-fields,.glossary-guide,.careers-full-guide,.open-source-guide {
+  position:relative;
+  isolation:isolate;
+  border-block-end:1px solid rgba(36,62,91,.12);
+}
+.terminology-section,.category-body,.field-guide,.source-domain-reference,.related-fields {
+  background:linear-gradient(145deg,rgba(255,255,255,.93),rgba(242,246,251,.94));
+}
+.terminology-section::before,.field-guide::before,.source-domain-reference::before,.related-fields::before {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset-inline-end:0;
+  inset-block-start:0;
+  width:min(36vw,420px);
+  height:100%;
+  background:radial-gradient(ellipse at 100% 0%,color-mix(in srgb,var(--domain-accent) 9%,transparent),transparent 68%);
+  pointer-events:none;
+}
+.terminology-inner,.field-guide-inner,.related-fields-inner,.source-domain-reference-inner {
+  position:relative;
+  z-index:1;
+}
+.terminology-heading {
+  padding-bottom:1.1rem;
+  border-bottom:1px solid rgba(38,67,101,.16);
+}
+.terminology-heading .section-kicker,.field-guide .section-kicker,.related-fields .section-kicker { color:var(--domain-accent); }
+.terminology-count {
+  border:1px solid color-mix(in srgb,var(--domain-accent) 28%,#dce4ed);
+  border-radius:14px;
+  background:linear-gradient(145deg,#fff,color-mix(in srgb,var(--domain-accent) 5%,#f4f7fa));
+  box-shadow:0 8px 20px rgba(20,42,70,.06),inset 0 1px #fff;
+}
+.terminology-table-shell {
+  border:1px solid rgba(40,67,99,.16);
+  border-radius:15px;
+  background:rgba(255,255,255,.82);
+  box-shadow:0 10px 26px rgba(20,42,70,.06),inset 0 1px #fff;
+}
+.terminology-table th { background:color-mix(in srgb,var(--domain-accent) 8%,#edf2f7); }
+.category-body { gap:clamp(1.25rem,3vw,2.5rem); }
+.category-topics,.category-resources {
+  min-width:0;
+  padding:clamp(1rem,2vw,1.5rem);
+  border:1px solid rgba(39,67,101,.15);
+  border-radius:17px;
+  background:rgba(255,255,255,.82);
+  box-shadow:0 12px 30px rgba(20,42,70,.055),inset 0 1px white;
+}
+.category-topics .section-kicker,.category-resources .section-kicker { color:var(--domain-accent); }
+.category-topics h2,.category-resources h2 { line-height:1.2;overflow-wrap:anywhere; }
+.category-topics li { border-color:rgba(40,67,99,.12); }
+.category-resources .resource-library-controls,.category-resources .resource-filter-list { border-color:rgba(40,67,99,.15); }
+.field-guide,.related-fields { background:linear-gradient(135deg,#eef3f8,#f9fbfd); }
+.guide-focus,.guide-example,.guide-grid article,.domain-card-grid article,.learning-sequence-grid article,.learning-resource-card,.practical-exercises-grid article {
+  border:1px solid rgba(39,67,101,.15);
+  border-radius:13px;
+  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(246,249,252,.92));
+  box-shadow:0 8px 22px rgba(20,42,70,.045),inset 0 1px white;
+}
+.domain-library,.monetary-directory,.blockchain-library,.supervisory-directory {
+  padding:1.35rem;
+  border:1px solid rgba(39,67,101,.14);
+  border-radius:15px;
+  background:rgba(255,255,255,.48);
+}
+.related-fields-grid a {
+  border:1px solid color-mix(in srgb,var(--domain-accent) 22%,#dce4ed);
+  border-radius:11px;
+  background:linear-gradient(145deg,#fff,color-mix(in srgb,var(--domain-accent) 4%,#f7f9fc));
+  box-shadow:0 7px 18px rgba(20,42,70,.045);
+  transition:transform .2s ease,border-color .2s ease;
+}
+.related-fields-grid a:hover { transform:translateY(-2px);border-color:color-mix(in srgb,var(--domain-accent) 55%,#dce4ed); }
+.project-library {
+  border-block:1px solid rgba(255,255,255,.12);
+  background:
+    radial-gradient(ellipse at 85% 12%,color-mix(in srgb,var(--domain-accent) 19%,transparent),transparent 36%),
+    linear-gradient(130deg,#091321,#172b43);
+}
+.project-card {
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:15px;
+  box-shadow:0 14px 35px rgba(0,0,0,.15),inset 0 1px rgba(255,255,255,.08);
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.project-card:hover { transform:translateY(-3px);border-color:color-mix(in srgb,var(--domain-accent) 55%,white); }
+.source-domain-reference { background:linear-gradient(145deg,#eef3f8,#f8fafc); }
+.source-domain-details { border-color:rgba(39,67,101,.17);border-radius:15px;box-shadow:0 10px 28px rgba(20,42,70,.06); }
+@media(max-width:760px) {
+  .category-hero { border-radius:0 0 18px 18px; }
+  .category-body { grid-template-columns:1fr; }
+  .category-topics,.category-resources { padding:1rem;border-radius:13px; }
+  .terminology-section,.field-guide,.related-fields,.source-domain-reference { padding-inline:var(--page-gutter); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .related-fields-grid a,.project-card { transition:none; }
+  .related-fields-grid a:hover,.project-card:hover { transform:none; }
+}
+
+
+/* Semantic accent mapping for the 35 canonical knowledge domains. */
+.knowledge-card[data-domain="banking-fundamentals"],.category-page[data-domain="banking-fundamentals"]{--domain-hue:215deg}
+.knowledge-card[data-domain="central-banking"],.category-page[data-domain="central-banking"]{--domain-hue:225deg}
+.knowledge-card[data-domain="commercial-retail-banking"],.category-page[data-domain="commercial-retail-banking"]{--domain-hue:190deg}
+.knowledge-card[data-domain="corporate-investment-banking"],.category-page[data-domain="corporate-investment-banking"]{--domain-hue:42deg}
+.knowledge-card[data-domain="islamic-banking"],.category-page[data-domain="islamic-banking"]{--domain-hue:145deg}
+.knowledge-card[data-domain="banking-accounting"],.category-page[data-domain="banking-accounting"]{--domain-hue:215deg}
+.knowledge-card[data-domain="regulation-supervision"],.category-page[data-domain="regulation-supervision"]{--domain-hue:245deg}
+.knowledge-card[data-domain="risk-management"],.category-page[data-domain="risk-management"]{--domain-hue:275deg}
+.knowledge-card[data-domain="treasury-alm"],.category-page[data-domain="treasury-alm"]{--domain-hue:175deg}
+.knowledge-card[data-domain="financial-markets"],.category-page[data-domain="financial-markets"]{--domain-hue:205deg}
+.knowledge-card[data-domain="payments-infrastructure"],.category-page[data-domain="payments-infrastructure"]{--domain-hue:185deg}
+.knowledge-card[data-domain="digital-banking"],.category-page[data-domain="digital-banking"]{--domain-hue:195deg}
+.knowledge-card[data-domain="fintech"],.category-page[data-domain="fintech"]{--domain-hue:290deg}
+.knowledge-card[data-domain="open-banking"],.category-page[data-domain="open-banking"]{--domain-hue:188deg}
+.knowledge-card[data-domain="core-banking"],.category-page[data-domain="core-banking"]{--domain-hue:212deg}
+.knowledge-card[data-domain="ai-banking"],.category-page[data-domain="ai-banking"]{--domain-hue:265deg}
+.knowledge-card[data-domain="banking-data-analytics"],.category-page[data-domain="banking-data-analytics"]{--domain-hue:220deg}
+.knowledge-card[data-domain="blockchain-tokenization"],.category-page[data-domain="blockchain-tokenization"]{--domain-hue:185deg}
+.knowledge-card[data-domain="aml-kyc"],.category-page[data-domain="aml-kyc"]{--domain-hue:38deg}
+.knowledge-card[data-domain="cyber-resilience"],.category-page[data-domain="cyber-resilience"]{--domain-hue:155deg}
+.knowledge-card[data-domain="trade-finance"],.category-page[data-domain="trade-finance"]{--domain-hue:25deg}
+.knowledge-card[data-domain="sustainable-finance"],.category-page[data-domain="sustainable-finance"]{--domain-hue:135deg}
+.knowledge-card[data-domain="financial-inclusion"],.category-page[data-domain="financial-inclusion"]{--domain-hue:170deg}
+.knowledge-card[data-domain="banking-research"],.category-page[data-domain="banking-research"]{--domain-hue:270deg}
+.knowledge-card[data-domain="banking-software"],.category-page[data-domain="banking-software"]{--domain-hue:210deg}
+.knowledge-card[data-domain="financial-datasets"],.category-page[data-domain="financial-datasets"]{--domain-hue:190deg}
+.knowledge-card[data-domain="developer-resources"],.category-page[data-domain="developer-resources"]{--domain-hue:205deg}
+.knowledge-card[data-domain="books"],.category-page[data-domain="books"]{--domain-hue:42deg}
+.knowledge-card[data-domain="courses"],.category-page[data-domain="courses"]{--domain-hue:275deg}
+.knowledge-card[data-domain="media"],.category-page[data-domain="media"]{--domain-hue:305deg}
+.knowledge-card[data-domain="associations"],.category-page[data-domain="associations"]{--domain-hue:220deg}
+.knowledge-card[data-domain="careers"],.category-page[data-domain="careers"]{--domain-hue:45deg}
+.knowledge-card[data-domain="regional-banking"],.category-page[data-domain="regional-banking"]{--domain-hue:175deg}
+.knowledge-card[data-domain="glossaries"],.category-page[data-domain="glossaries"]{--domain-hue:260deg}
+.knowledge-card[data-domain="open-source"],.category-page[data-domain="open-source"]{--domain-hue:145deg}
+
+
+/* Domain 28 has a dedicated route, so give its bookshelf page the same semantic token. */
+.books-page[data-domain="books"] {
+  --domain-hue: 42deg;
+  --domain-accent: hsl(var(--domain-hue) 72% 48%);
+}
+.books-page[data-domain="books"] .books-hero {
+  background:
+    radial-gradient(ellipse at 84% 20%, color-mix(in srgb,var(--domain-accent) 22%,transparent),transparent 32%),
+    radial-gradient(ellipse at 12% 88%,rgba(77,157,224,.13),transparent 34%),
+    linear-gradient(125deg,#080d17,#15253b);
+}
+.books-page[data-domain="books"] .books-featured {
+  background:linear-gradient(145deg,#f7f8fa,#eef2f6);
+}
+.books-page[data-domain="books"] .book-card {
+  overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--domain-accent) 22%,#dfe4ea);
+  border-radius:14px;
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(247,249,252,.94));
+  box-shadow:0 8px 22px rgba(15,30,52,.055),inset 0 1px #fff;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.books-page[data-domain="books"] .book-card:hover {
+  transform:translateY(-4px);
+  border-color:color-mix(in srgb,var(--domain-accent) 52%,#fff);
+  box-shadow:0 18px 38px rgba(15,30,52,.12),inset 0 1px #fff;
+}
+.books-page[data-domain="books"] .cover-link {
+  background:linear-gradient(145deg,color-mix(in srgb,var(--domain-accent) 8%,#eef1f5),#e8edf3);
+}
+.books-page[data-domain="books"] .book-meta>span,
+.books-page[data-domain="books"] .book-access { color:#76551f; }
+.books-page[data-domain="books"] .catalogue-group>h3 {
+  border-color:color-mix(in srgb,var(--domain-accent) 24%,#dfe4eb);
+}
+@media(prefers-reduced-motion:reduce) {
+  .books-page[data-domain="books"] .book-card { transition:none; }
+  .books-page[data-domain="books"] .book-card:hover { transform:none; }
+}
+
 /* Careers guide headings sit on a light editorial surface. Keep their text
-   dark enough for WCAG 2.2 AA even when older scoped component rules load later. */
+dark enough for WCAG 2.2 AA even when older scoped component rules load later. */
 .careers-full-guide .careers-markdown-content h4 {
   color: #243247 !important;
 }
