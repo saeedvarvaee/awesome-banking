@@ -15,7 +15,7 @@ for (const slug of slugs) if (!source.includes("slug:'"+slug+"'")) failures.push
 for (const locale of locales) if (!source.includes(locale+':{') && !source.includes("'"+locale+"':{")) failures.push('Missing localized institutional dictionary: '+locale);
 const docs = await Promise.all(requiredDocs.map(file=>readFile(path.join(root,'docs/institutional',file),'utf8')));
 const combined = docs.join('\n').toLowerCase();
-for (const term of ['conflict of interest','peer review','correction','retraction','fundraising','cross-border','membership','country chapter','sponsorship','public benefit']) {
+for (const term of ['conflicts of interest','peer review','correction','retraction','fundraising','cross-border','membership','country chapter','sponsorship','public benefit']) {
   if (!combined.includes(term)) failures.push('Institutional documents do not cover: '+term);
 }
 const dist = path.join(root,'dist');
