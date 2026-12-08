@@ -37,7 +37,7 @@ The repository is organized into 35 independent knowledge guides. The full text 
 
 [Explore the multilingual Global Banking Directory](https://saeedvarvaee.github.io/awesome-banking/en/directory/) for structured country, banking-institution and international-organization discovery. The directory landing page includes an interactive WebGL globe, local geographic boundaries, country-level profile indicators, multilingual aliases and combined search filters.
 
-The current structured sample contains 20 country profiles, 11 banking-institution profiles and 8 organization profiles. The globe displays 177 Natural Earth geographic features, which are a cartographic layer rather than a claim of 177 researched banking profiles. Country and institutional coverage remains selective and every profile retains explicit source and verification limitations. See [directory methodology and coverage](docs/GLOBAL_BANKING_DIRECTORY.md) and [geographic data provenance](docs/data-sources/GLOBAL_GEO_BOUNDARIES.md).
+The geographic index contains 249 ISO 3166-1 country and territory records, with 20 enriched banking-country profiles, 11 institution profiles and 8 organization profiles. The remaining 229 country pages are explicitly marked as geography-only and banking research pending. The globe uses 177 Natural Earth polygon features plus 249 country label points; map coverage is not evidence of institutional coverage. See [directory methodology and coverage](docs/GLOBAL_BANKING_DIRECTORY.md), [country geography provenance](docs/data-sources/COUNTRY_GEOGRAPHY.md) and [polygon data provenance](docs/data-sources/GLOBAL_GEO_BOUNDARIES.md).
 
 ## The 35 knowledge domains
 
