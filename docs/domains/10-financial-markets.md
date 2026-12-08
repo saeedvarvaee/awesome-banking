@@ -190,6 +190,32 @@ Start with market participants and legal claims, then learn instrument cash flow
 - [FRED](https://fred.stlouisfed.org/)
 - [ECB Data Portal](https://data.ecb.europa.eu/)
 
+### Market infrastructure, non-bank leverage and private-credit interconnections — 9 December 2026
+
+Market risk cannot be assessed from price volatility alone. The ability to trade, finance, clear, margin and settle a position depends on market depth, collateral eligibility, counterparty capacity, legal enforceability and the resilience of financial market infrastructures (FMIs). Under stress, these channels can reinforce one another: falling prices increase margin calls; higher haircuts reduce secured funding; forced sales weaken market depth; and settlement or liquidity pressures transmit stress to other participants.
+
+**Financial Market Infrastructures.** The CPMI-IOSCO Principles for Financial Market Infrastructures (PFMI) provide the international baseline for payment systems, central securities depositories, securities settlement systems, central counterparties and trade repositories. The principles address legal basis, governance, comprehensive risk management, credit and liquidity risk, collateral, margin, settlement finality, default management, custody, investment and operational risk. They apply to the relevant FMI, not as a single universal rulebook for every market participant. Banks should translate them into participant due diligence, settlement-bank controls, collateral operations, default-management readiness and oversight of FMI dependencies.
+
+**Private credit and NBFI links.** The FSB's May 2026 private-credit report highlights interconnected exposures between private-credit funds, banks, insurers and private-equity firms, alongside valuation opacity, leverage, liquidity mismatch and data limitations. The FSB's 2025 NBFI monitoring work and leverage recommendations reinforce the need to identify exposures that sit outside traditional bank balance sheets but remain connected through repo, derivatives, prime brokerage, fund finance, deposits and common collateral. These reports do not establish that all private-credit or NBFI activity is unsafe; they identify vulnerabilities and monitoring priorities.
+
+**Market-structure stress analysis**
+- Separate market liquidity (the ability to transact without material price impact) from funding liquidity (the ability to obtain cash or financing when due).
+- Treat quoted prices, evaluated prices, executable bids and liquidation values as different evidence classes. Preserve source, size, timestamp and market conditions.
+- Stress repo haircuts, initial and variation margin, collateral concentration, settlement fails and market depth together rather than as independent shocks.
+- Map the full trade lifecycle: execution, confirmation, clearing, margin, settlement, custody, corporate actions and accounting.
+- Assess private-market valuation lag, redemption restrictions, capital-call mechanics, secondary-market discounts and leverage at the fund and investor levels.
+- Identify critical FMI dependencies, single points of failure, settlement-bank concentration and cross-currency liquidity needs.
+
+**Primary sources**
+- [CPMI-IOSCO — Principles for Financial Market Infrastructures](https://www.bis.org/committees/cpmi/pfmi/overview) — international standards and key considerations for FMI risk management.
+- [FSB — Report on Vulnerabilities in Private Credit (6 May 2026)](https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/) — bank, insurer and private-equity interconnections.
+- [FSB — Leverage in Nonbank Financial Intermediation: Final report (9 July 2025)](https://www.fsb.org/2025/07/leverage-in-nonbank-financial-intermediation-final-report/) — leverage monitoring and policy recommendations.
+- [FSB — Global Monitoring Report on Nonbank Financial Intermediation 2025](https://www.fsb.org/2025/12/global-monitoring-report-on-nonbank-financial-intermediation-2025/) — scale, vulnerabilities and cross-sector links.
+- [IOSCO — Objectives and Principles of Securities Regulation](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD154.pdf) — core securities-regulation objectives and principles.
+
+**Analytical boundary:** Market infrastructure standards, securities regulation, bank prudential rules and contractual market conventions are related but distinct. Confirm the responsible authority, legal entity, jurisdiction and rule version before describing an obligation as binding.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
