@@ -471,8 +471,8 @@
         ]
       },
       "aml-kyc": {
-        "title": "AML، KYC و جرایم مالی",
-        "description": "یک مرجع حرفه ای به ارزیابی ریسک جرایم مالی، تضمین هویت مشتری، CDD و EDD، مالکیت ذینفع، PEP ها، تحریم ها، نظارت بر معاملات، تحقیقات، اطلاعات مالی، دارایی های مجازی، شویی مبتنی بر تجارت، چارچوب های نظارتی و فناوری انطباق.",
+        "title": "جرائم مالی، سلامت نظام بانکی و مبارزه با فساد",
+        "description": "مرجع بین‌المللی برای شناخت جرائم مالی، پول‌شویی، فساد و رشوه در بانک‌ها، سوءاستفاده در تسهیلات، دست‌کاری بازار، تقلب داخلی، شفافیت مالکیت ذی‌نفعانه، جرائم مالی مبتنی بر تجارت، حسابداری قضایی، اطلاعات مالی، کشف مبتنی بر هوش مصنوعی، گزارشگری تخلف، اجرای مقررات و تقویت سلامت نظام بانکی.",
         "topics": [
           "AML، CFT و تامین مالی ضد اشاعه (CPF)",
           "توصیه های FATF، ارزیابی های متقابل و نظارت مبتنی بر ریسک",
@@ -1342,8 +1342,8 @@
         ]
       },
       "aml-kyc": {
-        "title": "مكافحة غسل الأموال، اعرف عميلك والجرائم المالية",
-        "description": "مرجع احترافي لتقييم مخاطر الجرائم المالية، وضمان هوية العميل، والعناية الواجبة والعناية الواجبة، والملكية المستفيدة، والأشخاص السياسيين السياسيين، والعقوبات، ومراقبة المعاملات، والتحقيقات، والاستخبارات المالية، والأصول الافتراضية، وغسل الأموال القائم على التجارة، والأطر التنظيمية، وتكنولوجيا الامتثال.",
+        "title": "الجرائم المالية ونزاهة القطاع المصرفي ومكافحة الفساد",
+        "description": "منصة معرفية دولية لفهم الجرائم المالية وغسل الأموال والفساد والرشوة في البنوك وإساءة استخدام الإقراض والتلاعب بالأسواق والاحتيال الداخلي وشفافية الملكية المستفيدة والجرائم المالية القائمة على التجارة والمحاسبة الجنائية والاستخبارات المالية والكشف بالذكاء الاصطناعي والإبلاغ عن المخالفات والإنفاذ التنظيمي وتعزيز نزاهة المؤسسات المصرفية.",
         "topics": [
           "مكافحة غسل الأموال وتمويل الإرهاب وتمويل مكافحة انتشار الأسلحة (CPF)",
           "توصيات مجموعة العمل المالي والتقييمات المتبادلة والإشراف على أساس المخاطر",
@@ -2213,8 +2213,8 @@
         ]
       },
       "aml-kyc": {
-        "title": "AML、KYC 和金融犯罪",
-        "description": "金融犯罪风险评估、客户身份保证、CDD 和 EDD、实益所有权、PEP、制裁、交易监控、调查、金融情报、虚拟资产、贸易洗钱、监管框架和合规技术的专业参考。",
+        "title": "金融犯罪、银行诚信与反腐败",
+        "description": "面向国际读者的知识平台，系统介绍金融犯罪、洗钱、银行腐败与贿赂、贷款滥用、市场操纵、内部舞弊、受益所有权透明度、贸易金融犯罪、法务会计、金融情报、人工智能检测、举报机制、监管执法以及银行机构诚信建设。",
         "topics": [
           "反洗钱、反恐融资和反扩散融资 (CPF)",
           "FATF 建议、相互评估和基于风险的监督",
@@ -3084,8 +3084,8 @@
         ]
       },
       "aml-kyc": {
-        "title": "AML, KYC y delitos financieros",
-        "description": "Una referencia profesional en evaluación de riesgos de delitos financieros, garantía de identidad del cliente, CDD y EDD, beneficiarios reales, PEP, sanciones, monitoreo de transacciones, investigaciones, inteligencia financiera, activos virtuales, lavado de dinero basado en el comercio, marcos regulatorios y tecnología de cumplimiento.",
+        "title": "Delitos financieros, integridad bancaria y lucha contra la corrupción",
+        "description": "Un centro internacional de conocimiento para comprender los delitos financieros, el blanqueo de capitales, la corrupción y el soborno bancarios, los abusos en la concesión de crédito, la manipulación de mercados, el fraude interno, la transparencia de la titularidad real, los delitos financieros comerciales, la contabilidad forense, la inteligencia financiera, la detección mediante IA, la denuncia de irregularidades, la aplicación regulatoria y la integridad bancaria.",
         "topics": [
           "ALD, CFT y financiación contra la proliferación (CPF)",
           "Recomendaciones del GAFI, evaluaciones mutuas y supervisión basada en riesgos",
@@ -3955,8 +3955,8 @@
         ]
       },
       "aml-kyc": {
-        "title": "एएमएल, केवाईसी और वित्तीय अपराध",
-        "description": "वित्तीय-अपराध जोखिम मूल्यांकन, ग्राहक पहचान आश्वासन, सीडीडी और ईडीडी, लाभकारी स्वामित्व, पीईपी, प्रतिबंध, लेनदेन निगरानी, ​​जांच, वित्तीय खुफिया, आभासी संपत्ति, व्यापार-आधारित लॉन्ड्रिंग, नियामक ढांचे और अनुपालन प्रौद्योगिकी का एक पेशेवर संदर्भ।",
+        "title": "वित्तीय अपराध, बैंकिंग की अखंडता और भ्रष्टाचार-रोधी उपाय",
+        "description": "वित्तीय अपराध, धन शोधन, बैंकिंग में भ्रष्टाचार और रिश्वतखोरी, ऋण देने में दुरुपयोग, बाजार में हेरफेर, आंतरिक धोखाधड़ी, लाभकारी स्वामित्व की पारदर्शिता, व्यापार-आधारित वित्तीय अपराध, फॉरेंसिक लेखांकन, वित्तीय खुफिया, एआई-आधारित पहचान, व्हिसलब्लोइंग, नियामकीय प्रवर्तन और बैंकिंग संस्थानों की अखंडता को समझने के लिए एक अंतरराष्ट्रीय ज्ञान केंद्र।",
         "topics": [
           "एएमएल, सीएफटी और प्रति-प्रसार वित्तपोषण (सीपीएफ)",
           "FATF सिफ़ारिशें, आपसी मूल्यांकन और जोखिम-आधारित पर्यवेक्षण",
@@ -4826,8 +4826,8 @@
         ]
       },
       "aml-kyc": {
-        "title": "AML, KYC et criminalité financière",
-        "description": "Une référence professionnelle en matière d'évaluation des risques de criminalité financière, de garantie de l'identité des clients, de CDD et EDD, de propriété effective, de PPE, de sanctions, de surveillance des transactions, d'enquêtes, de renseignements financiers, d'actifs virtuels, de blanchiment d'argent commercial, de cadres réglementaires et de technologies de conformité.",
+        "title": "Criminalité financière, intégrité bancaire et lutte contre la corruption",
+        "description": "Un centre international de connaissances consacré à la criminalité financière, au blanchiment de capitaux, à la corruption et aux pots-de-vin dans le secteur bancaire, aux abus en matière de crédit, aux manipulations de marché, à la fraude interne, à la transparence des bénéficiaires effectifs, à la criminalité financière liée au commerce, à la comptabilité judiciaire, au renseignement financier, à la détection par l’IA, aux dispositifs d’alerte, aux mesures réglementaires et à l’intégrité bancaire.",
         "topics": [
           "Financement de la LBC, du FT et de la contre-prolifération (CPF)",
           "Recommandations du GAFI, évaluations mutuelles et surveillance basée sur les risques",
@@ -9329,7 +9329,7 @@
       "ai-banking": "793346e32aa2c9e3",
       "banking-data-analytics": "755b634367a802ef",
       "blockchain-tokenization": "d700511c6dcff3ef",
-      "aml-kyc": "bb614fe7f88c8193",
+      "aml-kyc": "b750bd15d68d1b6f",
       "cyber-resilience": "65dcee64255f1798",
       "trade-finance": "9ee20a3bc3fe30c0",
       "sustainable-finance": "2a723eefdcf29ec5",
