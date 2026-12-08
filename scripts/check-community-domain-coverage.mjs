@@ -53,6 +53,27 @@ if (!community.includes('localizedCategoryTitle(category, locale)') ||
 if (!community.includes('export const getCommunityResearchThemes = getCommunityDomains')) {
   failures.push('Research themes must share the canonical domain identity and ordering.');
 }
+const eventSourceBlock = community.match(/export const communityEventSources = \[([\\s\\S]*?)\\n\\] as const;/)?.[1] ?? '';
+const eventSourceRecords = [...eventSourceBlock.matchAll(/\\{ id: '([^']+)', name: '([^']+)', scope: '(public|mixed)', url: '(https:\\/\\/[^']+)' \\}/g)];
+const eventSourceIds = eventSourceRecords.map((match) => match[1]);
+if (eventSourceRecords.length < 8) {
+  failures.push('At least eight reviewed official event-discovery sources are required.');
+}
+if (new Set(eventSourceIds).size !== eventSourceIds.length) {
+  failures.push('Official event-discovery source IDs must be unique.');
+}
+if (eventSourceRecords.some((match) => !match[4].startsWith('https://'))) {
+  failures.push('Official event-discovery sources must use HTTPS URLs.');
+}
+if (!page.includes('communityEventSources.map((source)') ||
+    !page.includes('target="_blank" rel="noopener noreferrer"')) {
+  failures.push('Official event sources must be rendered as safe external links.');
+}
+const eventCopyBlock = page.match(/const eventSourceCopy = \\{([\\s\\S]*?)\\n\\}\\[locale\\];/)?.[1] ?? '';
+const eventCopyLocales = [...eventCopyBlock.matchAll(/^\\s*['"]?([a-z-]+)['"]?\\s*:/gm)].map((match) => match[1]);
+for (const locale of [...localeSource.matchAll(/code:\\s*'([^']+)'/g)].map((match) => match[1])) {
+  if (!eventCopyLocales.includes(locale)) failures.push('Event source labels are missing locale: ' + locale + '.');
+}
 if (!categoryLocales.includes('export function localizedCategoryTitle') ||
     !categoryLocales.includes('export function localizedCategoryDescription') ||
     !categoryLocales.includes('export function localizedCategoryTopics')) {
