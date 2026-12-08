@@ -200,7 +200,7 @@ The table records technologies verified in the current repository. It does not l
 | Hosting | GitHub Pages | Static artifact deployed from `main` |
 | External-link monitoring | Scheduled Node.js script | `scripts/check-resource-links.mjs`; HTTP reachability only |
 
-No dedicated Pagefind, Vitest, Playwright, axe-core, Prettier or ESLint dependency is declared in the current package manifest. These tools are not part of the shipped baseline. Introduce one only when a concrete testing or product need justifies its maintenance cost and the repository is updated to use it.
+The current package manifest declares `@axe-core/playwright` and `playwright-core` as development dependencies. `scripts/test-live-site.mjs` uses these packages for sitemap-driven live browser checks, including axe scans, and the `test:browser` script invokes it. However, the reusable `quality-gate.yml` workflow inspected on 2026-12-08 does not invoke `npm run test:browser`; its `test:site` command runs generated-output checks, including the static HTML audit in `scripts/check-accessibility.mjs`. A separate live-browser workflow is proposed in open PR #263 but is not present in the inspected main revision. Dependency presence and a runnable script therefore do not establish required CI coverage. Pagefind, Vitest, Prettier and ESLint are not declared in the current package manifest. Introduce additional tooling only when a concrete need justifies its maintenance cost and the repository is updated to use it.
 
 ### 5.2 Framework selection rules
 

@@ -138,6 +138,11 @@ const renderInlineMarkdown = (value: string) => {
   html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
   return html;
 };
+const careerHeadingId = (value: string) => 'career-' + value.toLowerCase().replace(/^\s*\d+(?:\.\d+)*\.?\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const careerSections = careersMarkdown.split('\n').flatMap((line) => {
+  const match = line.trim().match(/^##\s+(\d+)\.\s+(.+)$/);
+  return match && match[1] !== '32' ? [{ number: match[1].padStart(2, '0'), title: match[2], id: careerHeadingId(match[2]) }] : [];
+});
 const renderCareersMarkdown = (markdown: string) => {
   const lines = markdown.replace(/\r/g, '').split('\n');
   const output: string[] = [];
@@ -149,7 +154,7 @@ const renderCareersMarkdown = (markdown: string) => {
     const heading = line.match(/^(#{1,4})\s+(.+)$/);
     if (heading) {
       const level = Math.min(heading[1].length + 1, 6);
-      output.push('<h' + level + '>' + renderInlineMarkdown(heading[2]) + '</h' + level + '>');
+      output.push('<h' + level + ' id=\"' + careerHeadingId(heading[2]) + '\">' + renderInlineMarkdown(heading[2]) + '</h' + level + '>');
       i++; continue;
     }
     if (line.startsWith('|') && i + 1 < lines.length && /^\s*\|?\s*:?-{3,}/.test(lines[i + 1])) {
@@ -404,7 +409,15 @@ const accessLabels = {
       <div class="field-guide-inner">
         <p class="section-kicker">{locale === 'fa' ? 'راهنمای تخصصی · حوزه ۳۲' : 'FIELD GUIDE · DOMAIN 32'}</p>
         <h2 id="careers-full-guide-title">{locale === 'fa' ? 'راهنمای مسیرهای شغلی و توسعه حرفه‌ای در بانکداری' : 'Banking careers and professional development'}</h2>
-        <p class="careers-guide-intro">{locale === 'fa' ? 'ساختار این صفحه بازطراحی شده تا مسیرهای شغلی، مهارت‌ها، جدول‌های مقایسه، پروژه‌های نمونه و منابع حرفه‌ای در بخش‌های روشن و قابل مرور قرار بگیرند. متن تخصصی مرجع به انگلیسی نگه داشته شده تا اصطلاحات و نام استانداردها دچار ترجمه نادقیق نشوند.' : 'Explore banking career tracks, role expectations, skills, portfolio projects, qualifications and professional resources in one structured guide.'}</p>
+        <p class="careers-guide-intro">{locale === 'fa' ? 'راهنمای جامع حوزه ۳۲ بر اساس سند مرجع مخزن. ساختار زیر، خانواده‌های شغلی، مهارت‌ها، مسیر پیشرفت، نمونه‌کارها و منابع را بدون حذف محتوای تخصصی مرتب می‌کند. متن تخصصی مرجع به انگلیسی حفظ شده است.' : 'Explore the complete Domain 32 source: career families, competencies, progression, portfolio evidence and professional resources. The full specialist source remains intact.'}</p>
+        <div class="careers-overview-stats" aria-label={locale === 'fa' ? 'نمای کلی راهنمای مشاغل' : 'Careers guide overview'}>
+          <div><strong>{careerTrackCount.toString().padStart(2, '0')}</strong><span>{locale === 'fa' ? 'مسیر شغلی تخصصی' : 'career tracks'}</span></div>
+          <div><strong>{careerSections.length.toString().padStart(2, '0')}</strong><span>{locale === 'fa' ? 'بخش راهنما' : 'guide sections'}</span></div>
+          <div><strong>32</strong><span>{locale === 'fa' ? 'دامنه مرجع' : 'source domain'}</span></div>
+        </div>
+        <nav class="careers-section-nav" aria-label={locale === 'fa' ? 'فهرست بخش‌های راهنمای مشاغل' : 'Careers guide sections'}>
+          {careerSections.map((item) => <a href={'#' + item.id}><span>{item.number}</span>{item.title}</a>)}
+        </nav>
         {locale !== 'en' && locale !== 'fa' ? <p class="localized-guide-note-inline">{guideCopy.languageNote}</p> : null}
         <div class="careers-markdown-content" dir="ltr" lang="en" set:html={careersGuideHtml} />
         <p class="careers-source-link"><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/32-careers.md" target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مشاهده سند مرجع در مخزن GitHub' : 'View the source document on GitHub'} ↗</a></p>
@@ -1346,5 +1359,44 @@ const accessLabels = {
 
 
 .canonical-topic{display:block;margin:.15rem 0 .45rem;color:#778397;font-size:.78rem;line-height:1.45;font-weight:400;overflow-wrap:anywhere}
+
+  /* Domain 32 career experience: source-preserving navigation and premium layered surfaces. */
+  .careers-full-guide{margin-top:0;padding:clamp(3.2rem,7vw,5.8rem) max(var(--page-gutter),calc((100% - var(--content-width))/2));background:radial-gradient(ellipse at 88% 0,rgba(39,111,153,.2),transparent 36%),linear-gradient(145deg,#081321,#101e31 65%,#0b1728);color:#edf3fa}
+  .careers-full-guide .field-guide-inner{max-width:1180px}
+  .careers-full-guide .section-kicker{color:#dfbd79}
+  .careers-full-guide h2{max-width:900px;margin:.55rem 0 1rem;color:#f1f5fa;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.18;letter-spacing:-.04em}
+  .careers-guide-intro{max-width:82ch;margin:0 0 1.6rem;color:#bdcad9;font-size:.98rem;line-height:1.9}
+  .careers-overview-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;max-width:760px;margin:1.6rem 0}
+  .careers-overview-stats>div{display:flex;align-items:center;gap:.8rem;padding:.85rem 1rem;border:1px solid rgba(193,213,236,.2);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.08),0 10px 24px rgba(0,0,0,.16);backdrop-filter:blur(12px)}
+  .careers-overview-stats strong{color:#f0d69b;font:800 1.5rem var(--font-mono)}
+  .careers-overview-stats span{color:#c0ccda;font-size:.75rem;line-height:1.5}
+  .careers-section-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:1.8rem 0 2.2rem}
+  .careers-section-nav a{display:flex;align-items:flex-start;gap:.7rem;min-width:0;padding:.75rem .85rem;border:1px solid rgba(166,193,222,.18);border-radius:10px;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025));color:#dce6f1;font-size:.78rem;line-height:1.55;text-decoration:none;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+  .careers-section-nav a:hover{border-color:rgba(218,185,119,.62);background:rgba(218,185,119,.08);transform:translateY(-2px)}
+  .careers-section-nav a span{display:grid;place-items:center;flex:0 0 1.8rem;width:1.8rem;height:1.8rem;border:1px solid rgba(218,185,119,.45);border-radius:6px;background:linear-gradient(145deg,#34445a,#172438);box-shadow:0 3px 0 #080f1b;color:#f0d69b;font:750 .68rem var(--font-mono)}
+  :global(.careers-markdown-content){max-width:100%;padding:clamp(1.2rem,3vw,2.4rem);border:1px solid rgba(166,193,222,.2);border-radius:17px;background:linear-gradient(150deg,rgba(24,41,61,.98),rgba(13,26,42,.98));box-shadow:0 22px 50px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.07);color:#e5edf6;line-height:1.9;overflow-wrap:anywhere}
+  :global(.careers-markdown-content h2){margin:2.4rem 0 1rem;padding-top:1.35rem;border-top:1px solid rgba(178,201,228,.2);color:#f3d99f;font-size:clamp(1.2rem,2.4vw,1.65rem);line-height:1.45}
+  :global(.careers-markdown-content h2:first-child){margin-top:0;padding-top:0;border-top:0}
+  :global(.careers-markdown-content h3){margin:2rem 0 .8rem;padding:.8rem 1rem;border-inline-start:3px solid #d5b16c;border-radius:0 9px 9px 0;background:linear-gradient(90deg,rgba(213,177,108,.12),rgba(255,255,255,.025));color:#f0f4f8;font-size:1.08rem;line-height:1.55}
+  :global(.careers-markdown-content h4){margin:1.35rem 0 .6rem;color:#c8d9e9;font-size:1rem;line-height:1.5}
+  :global(.careers-markdown-content p),:global(.careers-markdown-content li){color:#bdcad9;font-size:.9rem;line-height:1.9}
+  :global(.careers-markdown-content p){margin:.65rem 0 1rem}
+  :global(.careers-markdown-content ul),:global(.careers-markdown-content ol){padding-inline-start:1.5rem;margin:.7rem 0 1.25rem}
+  :global(.careers-markdown-content li+li){margin-top:.45rem}
+  :global(.careers-markdown-content a){color:#e3c47f;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
+  :global(.careers-markdown-content strong){color:#f0f4f8}
+  :global(.careers-markdown-content blockquote){margin:1.2rem 0;padding:.8rem 1rem;border-inline-start:3px solid #c5a15d;background:rgba(255,255,255,.045);color:#c8d4e2}
+  .careers-table-wrap{max-width:100%;overflow-x:auto;margin:1.2rem 0 1.7rem;border:1px solid rgba(166,193,222,.2);border-radius:10px}
+  .careers-table{width:100%;min-width:620px;border-collapse:collapse;font-size:.84rem}
+  .careers-table th,.careers-table td{padding:.8rem .9rem;border-bottom:1px solid rgba(166,193,222,.15);text-align:start;vertical-align:top;color:#c5d1df}
+  .careers-table th{background:#26384e;color:#f1d99e;font-weight:700}
+  .careers-table tr:last-child td{border-bottom:0}
+  :global(.careers-markdown-content hr){border:0;border-top:1px solid rgba(166,193,222,.2);margin:2rem 0}
+  .careers-source-link{margin-top:1.5rem;font-size:.85rem;font-weight:700}
+  .careers-source-link a{color:#e3c47f;text-decoration:none}
+  .careers-markdown-content [id]{scroll-margin-top:2rem}
+  @media(max-width:650px){.careers-overview-stats{grid-template-columns:1fr}.careers-section-nav{grid-template-columns:1fr}:global(.careers-markdown-content){padding:1rem}}
+  @media(prefers-reduced-motion:reduce){.careers-section-nav a{transition:none}.careers-section-nav a:hover{transform:none}}
+
 </style>
 
