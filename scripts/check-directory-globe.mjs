@@ -143,6 +143,7 @@ if (!component.includes('keydown') || !component.includes('tabindex="0"')) failu
 if (!component.includes('new IntersectionObserver') || !component.includes('loadGeography')) failures.push('Geographic geometry is not lazy-loaded near the viewport.');
 if (!component.includes('data-labels={JSON.stringify(labels)}')) failures.push('Globe localization labels are not shared with the client script.');
 if (!component.includes('best<13')) failures.push('Point-only country marker selection is missing.');
+if (!component.includes("strokeStyle='#e8c17c'") || !component.includes("strokeStyle='#4d9de0'") || !component.includes('{labels.selected}')) failures.push('Central-bank, selected-country and geographic marker semantics are not distinguishable.');
 if (!component.includes('pagehide') || !component.includes('cancelAnimationFrame')) failures.push('Globe lifecycle cleanup is missing.');
 if (!page.includes("countryGeography, getDirectoryRegion") || !page.includes('directoryCountries.map')) failures.push('Directory index does not render all geography records.');
 if (!page.includes('countrySearchAliases') || !page.includes('institutionSearchAliases') || !page.includes('const distance=')) failures.push('Multilingual aliases or typo-tolerant search implementation is missing.');
