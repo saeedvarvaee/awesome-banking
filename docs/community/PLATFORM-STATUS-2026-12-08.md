@@ -13,6 +13,7 @@
 - Derived the research collaboration theme catalogue from the same 35 canonical domain IDs and ordering. Every theme is labelled proposed; this does not create or imply an active research project.
 - Added 245 localized static domain-community routes (35 canonical domains × seven locales) with domain overview, subtopics, proposed research context, discussion/event unavailable states and governance guidance.
 - Added all 245 domain-community routes to the multilingual sitemap.
+- Added a multilingual directory of eight official event-discovery sources (BIS, IMF, World Bank Group, ECB, Bank of England, Federal Reserve, FATF and OECD), each linked to its primary event page and checked on 2026-12-08. This is a source directory, not an automated event aggregator; no individual event records are fabricated.
 - Added localized search copy in all seven existing locales.
 - Added client-side search across domain names, descriptions and topic labels, including Unicode normalization and common Persian/Arabic character normalization.
 - Preserved GitHub Pages base-path-safe knowledge links.
