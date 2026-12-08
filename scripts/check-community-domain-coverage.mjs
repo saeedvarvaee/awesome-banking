@@ -23,6 +23,20 @@ if (canonicalIds.length !== 35) {
 if (new Set(canonicalIds).size !== canonicalIds.length) {
   failures.push('Canonical category IDs must be unique.');
 }
+const regionBlock = community.match(/export const communityRegions = \[([\s\S]*?)\n\] as const;/)?.[1] ?? '';
+const regionRecords = [...regionBlock.matchAll(/\{ id: '([^']+)', names: \{([^}]+)\} \}/g)];
+if (regionRecords.length !== 7) {
+  failures.push('Expected seven regional discovery frameworks; found ' + regionRecords.length + '.');
+}
+for (const [, regionId, names] of regionRecords) {
+  for (const locale of ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
+    const key = locale === 'zh-cn' ? "'zh-cn'" : locale;
+    if (!new RegExp('(?:^|, )' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\if (!community.includes("import { categories } from './knowledge'")) {') + ':').test(names)) {
+      failures.push('Region ' + regionId + ' is missing localized name for ' + locale + '.');
+    }
+  }
+}
+
 if (!community.includes("import { categories } from './knowledge'")) {
   failures.push('Community must import the canonical categories export.');
 }
