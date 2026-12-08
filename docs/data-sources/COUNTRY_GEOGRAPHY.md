@@ -10,6 +10,7 @@ The directory's baseline country and territory index is stored in `src/data/coun
 - Source licence: the upstream repository documents its Natural Earth country geometry, names, label points and area data as public domain. Its own contributions are placed under CC0 1.0. See the upstream [LICENSE](https://github.com/benyki/geo-data/blob/main/LICENSE).
 - Imported source commit: `f8b9a39befe10f13477422b5ee14a961e8e107ea`
 - Retrieved for this repository: 2026-12-08
+- Localized display-name source: [marcbachmann/localized-countries](https://github.com/marcbachmann/localized-countries), package version 1.0.2 at commit `83a474d1f506931b1a7012813cafdec098e8e3ca`. The package declares the ISC licence in its `package.json`.
 - Local source of truth: `src/data/country-geography.ts`
 
 The upstream file contains 250 records. The `XK` / `XKX` Kosovo map alias is excluded because it is not an ISO 3166-1 assignment. The remaining 249 alpha-2 codes were cross-checked against the [datasets/country-list](https://github.com/datasets/country-list) ISO 3166-1 snapshot, which lists 249 entities as of May 2026. That cross-check dataset is not copied into this repository. ISO's [official ISO 3166 page](https://www.iso.org/iso-3166-country-codes.html) and Online Browsing Platform remain authoritative for current code assignments and updates.
@@ -21,11 +22,12 @@ Each record contains:
 - ISO alpha-2, alpha-3 and zero-padded numeric code attributes carried by the Natural Earth reference dataset
 - Natural Earth display name
 - Native/local display name where available
-- French and Spanish display names where available
+- Persian, Arabic, Simplified Chinese, Spanish, French and Hindi display names from the localized-countries reference package
+- French and Spanish labels are sourced from the localized-countries package rather than the original Natural Earth fields
 - Continent and subregion labels
 - Natural Earth country label-point latitude and longitude
 
-The source attributes are used as discovery metadata and are not promoted to fully verified official nomenclature. Natural Earth labels, ISO code attributes and regional groupings must be checked against the current ISO Maintenance Agency register and relevant national sources before being treated as authoritative legal or administrative data.
+The source attributes and localized labels are used as discovery metadata and are not promoted to fully verified official nomenclature. The localized-countries translations are community-maintained display labels for search and localization, not certified legal names or official translations issued by national authorities. Natural Earth labels, ISO code attributes and regional groupings must be checked against the current ISO Maintenance Agency register and relevant national sources before being treated as authoritative legal or administrative data.
 
 Capital cities, currencies, currency symbols, telephone codes, time zones, population values and national monetary arrangements are deliberately not imported from this source. Those fields need separately documented, field-specific sources and verification dates. A country label point is not a capital, central-bank office or regulator location.
 
