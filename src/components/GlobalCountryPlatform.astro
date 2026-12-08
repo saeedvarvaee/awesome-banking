@@ -107,7 +107,6 @@ if (root) {
   const countryExtraByIso2=new Map<string,any>();
   const translationKey:Record<string,string>={fa:'fas',ar:'ara','zh-cn':'zho',es:'spa',hi:'hin',fr:'fra'};
   const regionColors:Record<string,string>={'AFR':'rgba(91,164,139,.34)','EAS':'rgba(83,150,210,.34)','ECS':'rgba(141,119,203,.34)','LCN':'rgba(211,143,83,.34)','MEA':'rgba(194,118,135,.34)','NAC':'rgba(99,157,196,.34)','SAS':'rgba(197,166,91,.34)'};
-  const regionByIso=new Map<string,string>();
   function renderProfile(c:any){
     active=c;el('[data-profile-flag]').textContent=flag(c);el('[data-profile-name]').textContent=localized(c);
     el('[data-profile-region]').textContent=c.name+(countryExtraByIso2.get(c.iso2Code)?.independent===false?' · Non-independent territory / area (REST Countries classification)':countryExtraByIso2.get(c.iso2Code)?.independent===true?' · Independent entity (REST Countries classification)':' · World Bank economy; status not classified');
@@ -139,7 +138,6 @@ if (root) {
       const res=await fetch(api+'/country?format=json&per_page=400');if(!res.ok)throw Error('World Bank country endpoint '+res.status);
       const data=await res.json();if(!Array.isArray(data?.[1]))throw Error('Unexpected country response');
       countries.push(...data[1].filter((c:any)=>c.region?.id!=='NA'&&c.id&&c.name));
-      countries.forEach(c=>regionByIso.set(c.id,c.region?.id||''));
       fillFilter('[data-region-filter]',[...new Set(countries.map(c=>c.region?.value))]);fillFilter('[data-income-filter]',[...new Set(countries.map(c=>c.incomeLevel?.value))]);
       renderCountries();setStatus(countries.length+' economies loaded');el('[data-last-updated]').textContent='Country metadata retrieved: '+new Date().toLocaleString(locale);
       loadGlobe();
