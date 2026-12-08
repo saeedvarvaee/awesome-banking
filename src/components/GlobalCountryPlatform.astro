@@ -103,7 +103,7 @@ if (root) {
     el('[data-profile-income]').textContent=c.incomeLevel?.value||'—';el('[data-profile-population]').textContent='—';
     el('[data-profile-currency]').textContent='—';el('[data-profile-iso]').textContent=(c.iso2Code||'—')+' / '+(c.id||'—');
     el<HTMLButtonElement>('[data-add-profile]').disabled=false;
-    if(c.iso2Code) fetch(api+'/country/'+c.id+'/indicator/SP.POP.TOTL?format=json&per_page=1').then(r=>r.json()).then(j=>{const v=j?.[1]?.find((x:any)=>x.value!=null);if(active?.id===c.id)el('[data-profile-population]').textContent=v?fmt(v.value)+' ('+v.date+')':'Not reported';}).catch(()=>{});
+    if(c.iso2Code) fetch(api+'/country/'+c.id+'/indicator/SP.POP.TOTL?format=json&mrnev=1').then(r=>r.json()).then(j=>{const v=j?.[1]?.find((x:any)=>x.value!=null);if(active?.id===c.id)el('[data-profile-population]').textContent=v?fmt(v.value)+' ('+v.date+')':'Not reported';}).catch(()=>{});
     if(currencyCache.has(c.iso2Code)){el('[data-profile-currency]').textContent=currencyCache.get(c.iso2Code)!;}else fetch('https://restcountries.com/v3.1/alpha/'+(c.iso2Code||'')+'?fields=currencies').then(r=>r.ok?r.json():[]).then(j=>{const x=Array.isArray(j)?j[0]:j;if(x?.currencies){const vals=Object.entries(x.currencies).map(([k,v]:any)=>k+' '+(v.name||'')).join(', ');currencyCache.set(c.iso2Code,vals);if(active?.id===c.id)el('[data-profile-currency]').textContent=vals||'—';}}).catch(()=>{if(active?.id===c.id)el('[data-profile-currency]').textContent='Not available'});
     el('[data-globe-selection]').textContent=localized(c)+' · '+c.id;
   }
