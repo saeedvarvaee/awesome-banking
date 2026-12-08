@@ -1,0 +1,7 @@
+loan_id,borrower_id,approval_date,amount,currency,annual_rate,collateral_value,approver_id,status
+L001,E001,2025-11-12,450000,EUR,5.2,620000,AP03,active
+L002,E002,2025-11-14,720000,EUR,3.1,900000,AP03,active
+L003,E003,2025-12-01,380000,EUR,5.8,400000,AP07,active
+L004,E004,2025-12-03,910000,EUR,2.9,1200000,AP03,restructured
+L005,E005,2025-12-19,250000,EUR,6.0,330000,AP09,active
+L006,E006,2026-01-04,640000,EUR,3.0,850000,AP03,active
