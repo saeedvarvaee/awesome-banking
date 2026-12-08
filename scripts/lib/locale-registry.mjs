@@ -54,6 +54,10 @@ export function parseLocaleRegistry(source, fileName = 'src/data/locales.ts') {
     if (!['ltr', 'rtl'].includes(locale.direction)) throw new Error('Invalid text direction for locale: ' + locale.code);
   }
   if (!codes.has('en')) throw new Error('Canonical locale registry must include English (en).');
+  const requiredCodes = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+  if (requiredCodes.some((code) => !codes.has(code)) || codes.size !== requiredCodes.length) {
+    throw new Error('Canonical locale registry must contain exactly the seven supported locale codes: ' + requiredCodes.join(', '));
+  }
   if (value.filter((locale) => locale.direction === 'rtl').map((locale) => locale.code).sort().join(',') !== 'ar,fa') {
     throw new Error('RTL locale direction must explicitly cover Persian (fa) and Arabic (ar).');
   }
