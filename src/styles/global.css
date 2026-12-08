@@ -667,7 +667,7 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
 .knowledge-card p { color:#536174; line-height:1.75; }
 .knowledge-card-topics { color:#68778b; }
 .knowledge-card-link { margin-top:1.2rem; color:var(--domain-accent); }
-.knowledge-results { margin:.9rem 0 0; color:#586779; font:600 .72rem var(--font-mono); }
+.knowledge-results { margin:.9rem 0 0; color:#536174; font:600 .72rem var(--font-mono); }
 .knowledge-card[hidden] { display:none; }
 .resource-overview {
   position:relative;
