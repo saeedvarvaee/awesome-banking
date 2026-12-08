@@ -73,9 +73,6 @@ jobs:
       - name: Validate editorial governance and public update logs
         run: npm run check:governance
 
-      - name: Validate institutional governance, source policies and all localized routes
-        run: npm run check:institutional
-
       - name: Validate comparison tools and standards guides
         run: npm run check:comparison
 
@@ -87,6 +84,9 @@ jobs:
 
       - name: Build static site
         run: npm run build
+
+      - name: Validate institutional governance, source policies and all localized routes
+        run: npm run check:institutional
 
       - name: Validate README language navigation parity
         run: npm run check:readmes
