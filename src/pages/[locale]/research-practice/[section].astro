@@ -86,23 +86,28 @@ const relatedDomains = {
 </style>
 
 <script lang="ts">
-  const researchSearch = document.querySelector<HTMLInputElement>('#rp-search');
-  const researchCategory = document.querySelector<HTMLSelectElement>('#rp-category');
-  const researchRecords = [...document.querySelectorAll<HTMLElement>('[data-rp-record]')];
-  const researchEmpty = document.querySelector<HTMLElement>('#rp-empty');
+  const researchSearch = document.querySelector('#rp-search');
+  const researchCategory = document.querySelector('#rp-category');
+  const researchRecords = Array.from(document.querySelectorAll('[data-rp-record]'));
+  const researchEmpty = document.querySelector('#rp-empty');
 
   const filterResearchRecords = () => {
-    const term = (researchSearch?.value ?? '').trim().toLocaleLowerCase();
-    const category = researchCategory?.value ?? '';
+    const term = researchSearch instanceof HTMLInputElement
+      ? researchSearch.value.trim().toLocaleLowerCase()
+      : '';
+    const category = researchCategory instanceof HTMLSelectElement
+      ? researchCategory.value
+      : '';
     let visible = 0;
     for (const record of researchRecords) {
+      if (!(record instanceof HTMLElement)) continue;
       const matchesText = !term || (record.textContent ?? '').toLocaleLowerCase().includes(term);
       const matchesCategory = !category || record.dataset.category === category;
       const show = matchesText && matchesCategory;
       record.hidden = !show;
       if (show) visible += 1;
     }
-    if (researchEmpty) researchEmpty.hidden = visible > 0;
+    if (researchEmpty instanceof HTMLElement) researchEmpty.hidden = visible > 0;
   };
 
   researchSearch?.addEventListener('input', filterResearchRecords);
