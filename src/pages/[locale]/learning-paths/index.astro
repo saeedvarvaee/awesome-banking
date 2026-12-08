@@ -2,28 +2,658 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { locales } from '../../../data/locales';
-export function getStaticPaths(){ return locales.map((locale)=>({params:{locale:locale.code}})); }
-const locale=Astro.params.locale ?? 'en';
-const copy={
-en:{title:'Banking Learning Paths',intro:'Sequenced curricula for banking students and professional roles, with prerequisites, outcomes and applied work.',home:'Home',about:'About',language:'Language',open:'Open the complete curriculum',student:'Student pathways',roles:'Professional pathways',note:'Curricula are educational maps, not accredited qualifications or guaranteed career outcomes.'},
-fa:{title:'مسیرهای یادگیری بانکداری',intro:'برنامه‌های مرحله‌بندی‌شده برای دانشجویان بانکداری و نقش‌های حرفه‌ای، همراه با پیش‌نیاز، خروجی یادگیری و تمرین عملی.',home:'خانه',about:'درباره پروژه',language:'زبان',open:'مطالعه برنامه کامل',student:'مسیرهای دانشجویی',roles:'مسیرهای حرفه‌ای',note:'این برنامه‌ها نقشه آموزشی هستند و مدرک معتبر یا تضمین شغلی محسوب نمی‌شوند.'},
-ar:{title:'مسارات تعلم الخدمات المصرفية',intro:'مناهج متدرجة لطلاب المصارف والأدوار المهنية، مع المتطلبات والنتائج والتطبيق العملي.',home:'الرئيسية',about:'عن المشروع',language:'اللغة',open:'افتح المنهج الكامل',student:'مسارات الطلاب',roles:'المسارات المهنية',note:'هذه المسارات تعليمية وليست مؤهلات معتمدة أو ضماناً وظيفياً.'},
-'zh-cn':{title:'银行业学习路径',intro:'面向银行专业学生和从业岗位的分阶段课程，包含先修知识、学习成果和实践任务。',home:'首页',about:'关于项目',language:'语言',open:'查看完整课程',student:'学生路径',roles:'专业岗位路径',note:'这些课程路径仅供学习参考，不代表认证资格或就业保证。'},
-es:{title:'Itinerarios de aprendizaje bancario',intro:'Programas secuenciados para estudiantes y profesionales de banca, con requisitos previos, resultados y práctica.',home:'Inicio',about:'Acerca del proyecto',language:'Idioma',open:'Abrir el currículo completo',student:'Rutas para estudiantes',roles:'Rutas profesionales',note:'Son mapas educativos, no titulaciones acreditadas ni garantías de empleo.'},
-hi:{title:'बैंकिंग सीखने के मार्ग',intro:'बैंकिंग छात्रों और पेशेवर भूमिकाओं के लिए क्रमबद्ध पाठ्यक्रम, पूर्वापेक्षाओं, परिणामों और व्यावहारिक कार्य सहित।',home:'मुखपृष्ठ',about:'परियोजना के बारे में',language:'भाषा',open:'पूरा पाठ्यक्रम खोलें',student:'छात्र मार्ग',roles:'पेशेवर भूमिका मार्ग',note:'ये शैक्षिक मार्गदर्शिकाएँ हैं, मान्यता प्राप्त योग्यता या नौकरी की गारंटी नहीं।'},
-fr:{title:'Parcours d’apprentissage bancaire',intro:'Des programmes progressifs pour les étudiants et les professionnels, avec prérequis, objectifs et exercices pratiques.',home:'Accueil',about:'À propos',language:'Langue',open:'Ouvrir le programme complet',student:'Parcours étudiants',roles:'Parcours professionnels',note:'Ces parcours sont pédagogiques et ne constituent ni un diplôme accrédité ni une garantie d’emploi.'}
-}[locale] ?? {title:'Banking Learning Paths',intro:'Structured banking curricula.',home:'Home',about:'About',language:'Language',open:'Open curriculum',student:'Students',roles:'Professional roles',note:'Educational guidance only.'};
-const groups=[
-{title:copy.student,items:[['Banking management undergraduate','Economics, accounting, bank products, balance sheets and financial analysis.'],['Finance and economics student','Monetary policy, financial markets, research methods and official macro-financial data.'],['Banking technology and data student','Banking architecture, data engineering, APIs and reproducible analysis.']]},
-{title:copy.roles,items:[['Treasury analyst / dealer','Liquidity, funding, collateral, market risk and dealing controls.'],['ALM / IRRBB specialist','Repricing gaps, NII/EVE sensitivity, deposit behaviour and structural hedging.'],['Credit risk analyst','PD, LGD, EAD, expected credit loss, migration and portfolio stress.'],['Bank resolution and deposit-insurance analyst','Recovery, resolution tools, critical functions, depositor eligibility and payout.'],['Trade-finance analyst / operations','Documentary credits, guarantees, collections, reimbursement and TBML controls.'],['Islamic banking product / Shariah governance','Contract structures, asset ownership, risk allocation, accounting and governance.'],['AML / financial-crime analyst','CDD, beneficial ownership, sanctions, monitoring and investigations.'],['Banking data analyst / researcher','Official data, series metadata, comparability, revisions and reproducibility.'],['FinTech / banking product manager','Customer journeys, funds flow, ledgers, APIs, risk and operational controls.']]}
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = Astro.params.locale ?? 'en';
+const isFa = locale === 'fa';
+const base = import.meta.env.BASE_URL;
+const copy = isFa ? {
+  title: 'نقشه راه یادگیری بانکداری و فناوری مالی',
+  intro: 'از مبانی دانشگاهی تا تخصص حرفه‌ای و رهبری. هر مسیر با پیش‌نیاز، مراحل شماره‌گذاری‌شده، تمرین عملی و منابع موجود در مخزن طراحی شده است.',
+  home: 'خانه', about: 'درباره پروژه', language: 'زبان',
+  student: 'مسیرهای دانشجویی', professional: 'مسیرهای حرفه‌ای',
+  all: 'همه مسیرها', students: 'دانشجویی', pros: 'حرفه‌ای',
+  stages: ['مبانی و زبان مشترک', 'تخصص و کاربرد', 'پیشرفته و خروجی حرفه‌ای'],
+  audience: 'مخاطب', prerequisites: 'پیش‌نیازها', objectives: 'هدف‌های یادگیری',
+  duration: 'زمان تخمینی', project: 'پروژه پایانی و خروجی نمونه‌کار',
+  tools: 'ابزارها و مهارت‌ها', careers: 'مسیرهای شغلی مرتبط',
+  resources: 'منابع مرتبط در Awesome Banking', next: 'گام بعدی',
+  estimate: 'برآورد آموزشی است، نه زمان تضمین‌شده',
+  criteria: 'معیار عبور: توانایی توضیح مفهوم، بازتولید روش، مستندسازی فرض‌ها و بیان محدودیت‌ها.',
+  careerLink: 'کاوش مسیرهای شغلی', note: 'این نقشه‌ها محتوای آموزشی و پیشنهاد تحریریه هستند. تکمیل آن‌ها مدرک دانشگاهی، مجوز حرفه‌ای یا تضمین استخدام ایجاد نمی‌کند. منابع و الزامات مقرراتی را متناسب با کشور هدف بررسی کنید.',
+  searchLabel: 'جست‌وجوی مسیرها', source: 'مبنای طراحی',
+} : {
+  title: 'Banking & Financial Technology Learning Paths',
+  intro: 'From academic foundations to professional specialisation and leadership. Each pathway includes prerequisites, numbered stages, applied work and resources already present in the repository.',
+  home: 'Home', about: 'About', language: 'Language',
+  student: 'Student pathways', professional: 'Professional pathways',
+  all: 'All pathways', students: 'Students', pros: 'Professionals',
+  stages: ['Foundations and shared language', 'Specialisation and application', 'Advanced practice and professional output'],
+  audience: 'Audience', prerequisites: 'Prerequisites', objectives: 'Learning objectives',
+  duration: 'Estimated duration', project: 'Capstone and portfolio output',
+  tools: 'Tools and skills', careers: 'Related careers',
+  resources: 'Related Awesome Banking resources', next: 'Next step',
+  estimate: 'An educational estimate, not a guaranteed duration',
+  criteria: 'Completion evidence: explain the concept, reproduce the method, document assumptions and state limitations.',
+  careerLink: 'Explore banking careers', note: 'These roadmaps are educational guidance and editorial recommendations. Completing them does not confer an academic degree, professional licence or guaranteed employment. Check resources and regulatory requirements for the target jurisdiction.',
+  searchLabel: 'Search pathways', source: 'Design basis',
+};
+
+const paths = [
+  {
+    id: 'banking-management', group: 'student', accent: 'gold', number: '01',
+    title: 'مدیریت امور بانکی' , enTitle: 'Banking Management',
+    audience: 'دانشجویان مدیریت امور بانکی و رشته‌های نزدیک',
+    enAudience: 'Banking management undergraduates and adjacent business students',
+    prerequisites: 'اقتصاد مقدماتی، حسابداری پایه و ریاضیات بازرگانی',
+    enPrerequisites: 'Introductory economics, basic accounting and business mathematics',
+    objectives: 'درک ترازنامه بانک، خلق اعتبار، منابع و مصارف، سرمایه، سودآوری و چرخه عملیاتی سپرده و تسهیلات',
+    enObjectives: 'Explain bank balance sheets, credit creation, funding, capital, profitability and deposit/loan operations',
+    duration: '۱۲ تا ۱۶ هفته', enDuration: '12–16 weeks',
+    stages: [
+      { fa: 'مبانی بانک و اقتصاد پولی', en: 'Banking and monetary foundations', nodes: [
+        ['مبانی بانکداری و مدل کسب‌وکار بانک', 'نقش بانک، واسطه‌گری مالی، ترازنامه و منابع درآمدی را توضیح دهید.', 'Banking fundamentals, intermediation, balance sheets and revenue models.', '01-banking-fundamentals'],
+        ['بانک مرکزی و سیاست پولی', 'ارتباط نرخ سیاستی، نقدینگی، اعتبار و ثبات مالی را ترسیم کنید.', 'Connect policy rates, liquidity, credit conditions and financial stability.', '02-central-banking']
+      ]},
+      { fa: 'محاسبه و تحلیل عملکرد', en: 'Measurement and performance analysis', nodes: [
+        ['بانکداری تجاری و خرد', 'چرخه سپرده، تسهیلات، اعتبارسنجی و خدمات مشتری را بررسی کنید.', 'Study deposits, lending, credit assessment and customer operations.', '03-commercial-retail-banking'],
+        ['حسابداری و صورت‌های مالی بانک', 'صورت سود و زیان و ترازنامه را بخوانید و نسبت‌ها را با تعریف یکسان محاسبه کنید.', 'Read bank statements and calculate consistently defined performance ratios.', '06-banking-accounting']
+      ]},
+      { fa: 'تحلیل مستقل و پژوهش', en: 'Independent analysis and research', nodes: [
+        ['مدیریت ریسک و کیفیت دارایی', 'ریسک اعتباری، نقدینگی و کفایت سرمایه را از هم تفکیک کنید.', 'Distinguish credit, liquidity and capital risks.', '08-risk-management'],
+        ['پژوهش بانکی و گزارش تحلیلی', 'سه بانک را با داده‌های گزارش‌شده مقایسه و محدودیت‌ها را ثبت کنید.', 'Compare three banks using published data and document comparability limits.', '24-banking-research']
+      ]}
+    ],
+    project: 'تحلیل تطبیقی سه بانک با NIM، ROA، ROE، نسبت هزینه به درآمد، NPL و نسبت سرمایه. تعریف، دوره گزارش و منبع هر شاخص باید مشخص باشد.',
+    enProject: 'Compare three banks using NIM, ROA, ROE, cost-to-income, NPL and capital ratios. Define every metric, reporting period and source.',
+    tools: 'Excel، صورت‌های مالی، داده‌های رسمی، نگارش گزارش مدیریتی',
+    enTools: 'Excel, financial statements, official datasets and management writing',
+    careers: 'تحلیلگر بانکی، کارشناس اعتبارات، برنامه‌ریزی و بودجه، تحلیلگر عملکرد',
+    enCareers: 'Banking analyst, credit officer, planning and budgeting, performance analyst',
+    resources: ['01-banking-fundamentals','02-central-banking','03-commercial-retail-banking','06-banking-accounting','08-risk-management','24-banking-research']
+  },
+  {
+    id: 'finance-economics', group: 'student', accent: 'cyan', number: '02',
+    title: 'مالی و اقتصاد', enTitle: 'Finance & Economics',
+    audience: 'دانشجویان اقتصاد، مدیریت مالی و علوم اقتصادی',
+    enAudience: 'Economics, finance and business students',
+    prerequisites: 'اقتصاد خرد و کلان مقدماتی، آمار توصیفی و جبر پایه',
+    enPrerequisites: 'Introductory micro/macro economics, descriptive statistics and basic algebra',
+    objectives: 'پیوند سیاست پولی، نرخ بهره، بازار سرمایه، چرخه اعتباری و ثبات مالی را تحلیل کنید.',
+    enObjectives: 'Analyse the links between monetary policy, interest rates, capital markets, credit cycles and financial stability.',
+    duration: '۱۴ تا ۱۸ هفته', enDuration: '14–18 weeks',
+    stages: [
+      {fa:'اقتصاد پولی و نظام مالی',en:'Monetary economics and financial system',nodes:[
+        ['اقتصاد پولی و بانک مرکزی','ابزارهای سیاست پولی و کانال انتقال را توضیح دهید.','Explain monetary policy tools and transmission channels.','02-central-banking'],
+        ['ساختار بازارهای مالی','بازار پول، اوراق بدهی، سهام و ارز را از نظر کارکرد مقایسه کنید.','Compare money, debt, equity and FX markets by function.','10-financial-markets']
+      ]},
+      {fa:'تحلیل و داده',en:'Analysis and data',nodes:[
+        ['روش تحقیق و استدلال اقتصادی','پرسش پژوهش، فرضیه، متغیر و محدودیت استنباط را تعریف کنید.','Define a research question, hypothesis, variables and inference limits.','24-banking-research'],
+        ['داده‌های مالی و کلان','شناسه سری، واحد، تناوب، پوشش و بازنگری داده را ثبت کنید.','Record series identifiers, units, frequency, coverage and revisions.','26-financial-datasets']
+      ]},
+      {fa:'ریسک و سیاست‌گذاری',en:'Risk and policy',nodes:[
+        ['ریسک مالی و چرخه اعتباری','ریسک بازار، اعتبار و نقدینگی را در سناریوهای کلان بررسی کنید.','Assess market, credit and liquidity risk under macro scenarios.','08-risk-management'],
+        ['تحلیل سیاست و ثبات مالی','یادداشت سیاستی مستند با تفکیک داده، فرض و تفسیر بنویسید.','Write an evidence-led policy note separating data, assumptions and interpretation.','07-regulation-supervision']
+      ]}
+    ],
+    project:'یک نمودار کلان‌مالی بازتولیدپذیر با منبع رسمی، شناسه سری، واحد، تناوب، تاریخ دریافت و منطق تبدیل داده.',
+    enProject:'Produce a reproducible macro-financial chart with official source, series key, unit, frequency, retrieval date and transformation logic.',
+    tools:'Excel، آمار، Python یا R در سطح مقدماتی، منابع بانک مرکزی و نهادهای آماری',
+    enTools:'Excel, statistics, introductory Python or R, central-bank and official statistical sources',
+    careers:'تحلیلگر اقتصادی، تحلیلگر بازار، پژوهشگر مالی، تحلیلگر ثبات مالی',
+    enCareers:'Economist, markets analyst, financial researcher, financial-stability analyst',
+    resources:['02-central-banking','10-financial-markets','24-banking-research','26-financial-datasets','08-risk-management']
+  },
+  {
+    id:'fintech-innovation',group:'student',accent:'violet',number:'03',
+    title:'فین‌تک و نوآوری مالی',enTitle:'FinTech & Financial Innovation',
+    audience:'دانشجویان مالی، مدیریت، کارآفرینی و علاقه‌مندان به طراحی محصولات مالی',
+    enAudience:'Finance, management and entrepreneurship students exploring financial products',
+    prerequisites:'آشنایی با محصولات بانکی، منطق کسب‌وکار و مفاهیم پایه فناوری',
+    enPrerequisites:'Familiarity with banking products, business models and basic technology concepts',
+    objectives:'مسئله مشتری را به محصول مالی قابل اجرا با جریان وجوه، دفترکل، کنترل و معیار موفقیت تبدیل کنید.',
+    enObjectives:'Translate a customer problem into a viable financial product with funds flow, ledger events, controls and success metrics.',
+    duration:'۱۰ تا ۱۴ هفته',enDuration:'10–14 weeks',
+    stages:[
+      {fa:'شناخت صنعت و محصول',en:'Industry and product foundations',nodes:[
+        ['ساختار بانکداری و زنجیره ارزش','بازیگران، کانال‌ها، محصولات و درآمدهای بانک را ترسیم کنید.','Map banking actors, channels, products and revenue streams.','03-commercial-retail-banking'],
+        ['مدل‌های کسب‌وکار فین‌تک','PayTech، LendTech، WealthTech و RegTech را از منظر مسئله و درآمد مقایسه کنید.','Compare PayTech, LendTech, WealthTech and RegTech by problem and economics.','13-fintech']
+      ]},
+      {fa:'زیرساخت و مقررات',en:'Infrastructure and regulation',nodes:[
+        ['بانکداری دیجیتال و تجربه مشتری','جریان کاربر، نقاط شکست و شاخص‌های محصول را مستند کنید.','Document user journeys, failure points and product metrics.','12-digital-banking'],
+        ['بانکداری باز و API','رضایت، احراز هویت، دامنه دسترسی و چرخه API را مدل کنید.','Model consent, authentication, access scopes and API lifecycle.','14-open-banking']
+      ]},
+      {fa:'طراحی و اعتبارسنجی',en:'Design and validation',nodes:[
+        ['ریسک و کنترل محصول','کنترل‌های تقلب، حریم خصوصی، انطباق و تداوم خدمت را تعریف کنید.','Define fraud, privacy, compliance and service-continuity controls.','08-risk-management'],
+        ['ساخت نمونه اولیه و سنجش','نمونه اولیه، فرضیه ارزش و معیارهای پذیرش را تدوین کنید.','Build a prototype and specify value hypotheses and acceptance metrics.','25-banking-software']
+      ]}
+    ],
+    project:'یک Product Brief شامل مسئله، پرسونای مستند، سفر مشتری، جریان وجوه، رویدادهای دفترکل، APIها، کنترل‌ها و KPIها.',
+    enProject:'Create a product brief covering problem, evidence-based persona, journey, funds flow, ledger events, APIs, controls and KPIs.',
+    tools:'نقشه سفر مشتری، Figma یا ابزار مشابه، نمودار جریان، مستندسازی API و تحلیل محصول',
+    enTools:'Journey mapping, Figma or equivalent, flow diagrams, API documentation and product analytics',
+    careers:'مدیر محصول فین‌تک، تحلیلگر کسب‌وکار، مدیر تحول دیجیتال، تحلیلگر نوآوری',
+    enCareers:'FinTech product manager, business analyst, digital transformation manager, innovation analyst',
+    resources:['13-fintech','12-digital-banking','14-open-banking','08-risk-management','25-banking-software']
+  },
+  {
+    id:'banking-technology',group:'professional',accent:'cyan',number:'04',
+    title:'فناوری و مهندسی بانکداری',enTitle:'Banking Technology & Software',
+    audience:'دانشجویان کامپیوتر، توسعه‌دهندگان و تحلیلگران سامانه‌های بانکی',
+    enAudience:'Computer science students, developers and banking systems analysts',
+    prerequisites:'مبانی برنامه‌نویسی، پایگاه داده، شبکه و مفاهیم کسب‌وکار بانکی',
+    enPrerequisites:'Programming, databases, networking and basic banking-domain knowledge',
+    objectives:'معماری هسته بانکی، دفترکل، پرداخت، API، یکپارچگی، امنیت و تاب‌آوری را درک و مستند کنید.',
+    enObjectives:'Understand and document core banking, ledgers, payments, APIs, integration, security and resilience.',
+    duration:'۱۶ تا ۲۲ هفته',enDuration:'16–22 weeks',
+    stages:[
+      {fa:'دامنه بانکی و معماری',en:'Banking domain and architecture',nodes:[
+        ['مبانی عملیات بانکی','رویدادهای سپرده، تسهیلات، تسویه و دفترکل را دنبال کنید.','Trace deposit, lending, settlement and ledger events.','01-banking-fundamentals'],
+        ['معماری سامانه‌های بانکی','هسته بانکی، کانال، لایه یکپارچگی و سامانه داده را تفکیک کنید.','Separate core banking, channels, integration and data-platform layers.','25-banking-software']
+      ]},
+      {fa:'داده و اتصال',en:'Data and integration',nodes:[
+        ['پایگاه داده و داده بانکی','مدل داده، کلیدها، کیفیت و سازگاری تراکنش را بررسی کنید.','Study data models, keys, quality and transaction consistency.','17-banking-data-analytics'],
+        ['API و بانکداری باز','قرارداد API، احراز هویت، نسخه‌بندی و مدیریت خطا را طراحی کنید.','Design API contracts, authentication, versioning and error handling.','14-open-banking']
+      ]},
+      {fa:'امنیت و عملیات',en:'Security and operations',nodes:[
+        ['امنیت سایبری و کنترل دسترسی','تهدیدها، حداقل دسترسی، ثبت رویداد و پاسخ به رخداد را مدل کنید.','Model threats, least privilege, audit logs and incident response.','20-cyber-resilience'],
+        ['تاب‌آوری عملیاتی و بازیابی','وابستگی‌های حیاتی، RTO/RPO و سناریوهای اختلال را مستند کنید.','Document critical dependencies, RTO/RPO and disruption scenarios.','20-cyber-resilience']
+      ]}
+    ],
+    project:'یک معماری مرجع کوچک برای پرداخت آزمایشی شامل نمودار اجزا، قرارداد API، رویدادهای دفترکل، کنترل امنیتی و سناریوی خطا.',
+    enProject:'Design a small reference architecture for a synthetic payment flow: components, API contract, ledger events, security controls and failure scenarios.',
+    tools:'Git، SQL، زبان برنامه‌نویسی منتخب، REST API، نمودار معماری، تست و مستندسازی',
+    enTools:'Git, SQL, a chosen programming language, REST APIs, architecture diagrams, testing and documentation',
+    careers:'مهندس نرم‌افزار بانکی، معمار راهکار، مهندس یکپارچگی، تحلیلگر سامانه',
+    enCareers:'Banking software engineer, solution architect, integration engineer, systems analyst',
+    resources:['25-banking-software','17-banking-data-analytics','14-open-banking','20-cyber-resilience','27-developer-resources']
+  },
+  {
+    id:'data-ai',group:'professional',accent:'violet',number:'05',
+    title:'تحلیل داده و هوش مصنوعی',enTitle:'Data Analytics & Artificial Intelligence',
+    audience:'تحلیلگران داده، کارشناسان ریسک، پژوهشگران و علاقه‌مندان به AI در بانکداری',
+    enAudience:'Data analysts, risk professionals, researchers and AI practitioners in banking',
+    prerequisites:'Excel، آمار توصیفی، منطق داده و آشنایی مقدماتی با SQL',
+    enPrerequisites:'Excel, descriptive statistics, data reasoning and introductory SQL',
+    objectives:'داده بانکی را اعتبارسنجی کنید، تحلیل بازتولیدپذیر بسازید و ریسک مدل و حاکمیت AI را لحاظ کنید.',
+    enObjectives:'Validate banking data, build reproducible analysis and account for model risk and AI governance.',
+    duration:'۱۴ تا ۲۰ هفته',enDuration:'14–20 weeks',
+    stages:[
+      {fa:'مبانی داده',en:'Data foundations',nodes:[
+        ['ساختار داده بانکی','شناسه، دانه‌بندی، کیفیت، داده گمشده و محرمانگی را بشناسید.','Understand identifiers, grain, quality, missingness and confidentiality.','17-banking-data-analytics'],
+        ['مجموعه‌داده‌های مالی','داده رسمی را دریافت و فراداده و محدودیت آن را ثبت کنید.','Retrieve official data and document metadata and limitations.','26-financial-datasets']
+      ]},
+      {fa:'تحلیل و مدل‌سازی',en:'Analytics and modelling',nodes:[
+        ['SQL و تحلیل اکتشافی','پرس‌وجوی قابل تکرار و کنترل کیفیت داده بنویسید.','Write reproducible queries and data-quality checks.','27-developer-resources'],
+        ['مبانی یادگیری ماشین','تقسیم داده، نشت اطلاعات، معیارها و اعتبارسنجی را تمرین کنید.','Practise data splits, leakage prevention, metrics and validation.','16-ai-banking']
+      ]},
+      {fa:'کاربرد مسئولانه',en:'Responsible application',nodes:[
+        ['کاربرد AI در بانک','موارد استفاده، محدودیت، توضیح‌پذیری و نظارت انسانی را ارزیابی کنید.','Assess use cases, limitations, explainability and human oversight.','16-ai-banking'],
+        ['ریسک مدل و کنترل','مستند مدل، آزمون پایداری و کنترل چرخه عمر را تهیه کنید.','Prepare model documentation, robustness tests and lifecycle controls.','08-risk-management']
+      ]}
+    ],
+    project:'داشبورد یا مدل آزمایشی روی داده عمومی یا مصنوعی، همراه با فرهنگ داده، روش اعتبارسنجی، Model Card و محدودیت‌های استفاده.',
+    enProject:'Build a dashboard or experimental model on public or synthetic data with a data dictionary, validation method, model card and use limitations.',
+    tools:'SQL، Python یا R، Excel، Power BI یا Tableau، Git و مستندسازی مدل',
+    enTools:'SQL, Python or R, Excel, Power BI or Tableau, Git and model documentation',
+    careers:'تحلیلگر داده بانکی، دانشمند داده، تحلیلگر مدل، متخصص AI و حاکمیت داده',
+    enCareers:'Banking data analyst, data scientist, model analyst, AI and data-governance specialist',
+    resources:['17-banking-data-analytics','26-financial-datasets','16-ai-banking','08-risk-management','27-developer-resources']
+  },
+  {
+    id:'risk-compliance-aml',group:'professional',accent:'gold',number:'06',
+    title:'مدیریت ریسک، انطباق و مبارزه با پول‌شویی',enTitle:'Risk, Compliance & AML',
+    audience:'کارشناسان ریسک، تطبیق، حسابرسی، مبارزه با جرایم مالی و دانشجویان مرتبط',
+    enAudience:'Risk, compliance, audit and financial-crime professionals and relevant students',
+    prerequisites:'مبانی بانکداری، صورت‌های مالی، آشنایی با مقررات و آمار پایه',
+    enPrerequisites:'Banking fundamentals, financial statements, regulatory awareness and basic statistics',
+    objectives:'ریسک‌های اصلی بانک را طبقه‌بندی کنید و کنترل، پایش، مستندسازی و ارجاع پرونده را بفهمید.',
+    enObjectives:'Classify core banking risks and understand controls, monitoring, documentation and case escalation.',
+    duration:'۱۲ تا ۱۸ هفته',enDuration:'12–18 weeks',
+    stages:[
+      {fa:'چارچوب ریسک و مقررات',en:'Risk and regulatory foundations',nodes:[
+        ['مبانی مدیریت ریسک بانکی','ریسک اعتباری، بازار، نقدینگی و عملیاتی را تفکیک کنید.','Distinguish credit, market, liquidity and operational risk.','08-risk-management'],
+        ['نظارت و مقررات بانکی','نقش نهاد ناظر، الزامات و تفاوت حوزه‌های قضایی را بررسی کنید.','Study supervisory roles, requirements and jurisdictional differences.','07-regulation-supervision']
+      ]},
+      {fa:'کنترل و جرایم مالی',en:'Controls and financial crime',nodes:[
+        ['AML و KYC','CDD، مالک ذی‌نفع، تحریم و پایش تراکنش را مدل کنید.','Model CDD, beneficial ownership, sanctions and transaction monitoring.','19-aml-kyc'],
+        ['ریسک عملیاتی و سایبری','کنترل داخلی، رخداد، برون‌سپاری و تاب‌آوری را بررسی کنید.','Review internal controls, incidents, outsourcing and resilience.','20-cyber-resilience']
+      ]},
+      {fa:'تحلیل و گزارش‌دهی',en:'Analysis and reporting',nodes:[
+        ['تحلیل داده ریسک','شاخص ریسک، کیفیت داده و سناریو را مستند کنید.','Document risk indicators, data quality and scenarios.','17-banking-data-analytics'],
+        ['پژوهش مقرراتی','یادداشت مقایسه‌ای مبتنی بر متن رسمی و تاریخ اجرا تهیه کنید.','Prepare a comparative note based on official texts and effective dates.','24-banking-research']
+      ]}
+    ],
+    project:'پرونده شبیه‌سازی‌شده AML با داده ساختگی شامل منطق هشدار، شواهد، توضیح‌های جایگزین، تصمیم ارجاع و ردپای حسابرسی.',
+    enProject:'Create a synthetic AML case with alert rationale, evidence, alternative explanations, escalation decision and audit trail.',
+    tools:'چارچوب‌های ریسک، Excel، SQL، منابع رسمی مقررات، مستندسازی کنترل',
+    enTools:'Risk frameworks, Excel, SQL, official regulatory sources and control documentation',
+    careers:'تحلیلگر ریسک، کارشناس AML، افسر تطبیق، حسابرس داخلی، تحلیلگر جرایم مالی',
+    enCareers:'Risk analyst, AML analyst, compliance officer, internal auditor, financial-crime analyst',
+    resources:['08-risk-management','07-regulation-supervision','19-aml-kyc','20-cyber-resilience','17-banking-data-analytics']
+  },
+  {
+    id:'investment-corporate-finance',group:'professional',accent:'gold',number:'07',
+    title:'بانکداری سرمایه‌گذاری و مالی شرکتی',enTitle:'Investment Banking & Corporate Finance',
+    audience:'دانشجویان مالی، تحلیلگران شرکتی و علاقه‌مندان به تأمین مالی و معاملات',
+    enAudience:'Finance students, corporate analysts and transaction-finance practitioners',
+    prerequisites:'حسابداری، ارزش زمانی پول، Excel و آشنایی با صورت‌های مالی',
+    enPrerequisites:'Accounting, time value of money, Excel and financial-statement literacy',
+    objectives:'شرکت و پروژه را تحلیل، ارزش‌گذاری و از نظر ساختار تأمین مالی ارزیابی کنید.',
+    enObjectives:'Analyse companies and projects, perform valuation and assess financing structures.',
+    duration:'۱۴ تا ۲۰ هفته',enDuration:'14–20 weeks',
+    stages:[
+      {fa:'حسابداری و تحلیل شرکت',en:'Accounting and company analysis',nodes:[
+        ['صورت‌های مالی و کیفیت سود','جریان نقد، سرمایه در گردش، بدهی و کیفیت سود را تحلیل کنید.','Analyse cash flow, working capital, debt and earnings quality.','06-banking-accounting'],
+        ['بانکداری شرکتی و اعتبارات','ساختار تسهیلات، وثایق و توان بازپرداخت را بررسی کنید.','Assess facilities, collateral and repayment capacity.','04-corporate-investment-banking']
+      ]},
+      {fa:'ارزش‌گذاری و بازار',en:'Valuation and markets',nodes:[
+        ['بازار سرمایه و ابزارها','ابزارهای بدهی و سهام و منطق قیمت‌گذاری را بشناسید.','Understand debt/equity instruments and pricing logic.','10-financial-markets'],
+        ['مدل‌سازی مالی و ارزش‌گذاری','مدل جریان نقد تنزیل‌شده و تحلیل حساسیت بسازید.','Build a discounted cash-flow model and sensitivity analysis.','04-corporate-investment-banking']
+      ]},
+      {fa:'معامله و تصمیم',en:'Transactions and decisions',nodes:[
+        ['ساختار سرمایه و تأمین مالی','هزینه سرمایه، اهرم و سناریوهای تأمین مالی را مقایسه کنید.','Compare cost of capital, leverage and financing scenarios.','04-corporate-investment-banking'],
+        ['ریسک و یادداشت سرمایه‌گذاری','ریسک‌های معامله و فرض‌های ارزش‌گذاری را مستند کنید.','Document transaction risks and valuation assumptions.','08-risk-management']
+      ]}
+    ],
+    project:'مدل مالی و یادداشت سرمایه‌گذاری یک شرکت بورسی با فرض‌های شفاف، DCF، تحلیل حساسیت و تفکیک داده گزارش‌شده از برآورد.',
+    enProject:'Create a public-company financial model and investment memo with transparent assumptions, DCF, sensitivity analysis and clear separation of reported data from estimates.',
+    tools:'Excel، صورت‌های مالی، DCF، تحلیل حساسیت، ارائه سرمایه‌گذاری',
+    enTools:'Excel, financial statements, DCF, sensitivity analysis and investment presentations',
+    careers:'تحلیلگر سرمایه‌گذاری، تحلیلگر مالی شرکتی، کارشناس اعتبار شرکتی، تحلیلگر M&A',
+    enCareers:'Investment analyst, corporate finance analyst, corporate credit analyst, M&A analyst',
+    resources:['04-corporate-investment-banking','06-banking-accounting','10-financial-markets','08-risk-management']
+  },
+  {
+    id:'digital-banking-payments',group:'professional',accent:'cyan',number:'08',
+    title:'بانکداری دیجیتال و نظام‌های پرداخت',enTitle:'Digital Banking & Payment Systems',
+    audience:'کارشناسان پرداخت، مدیران محصول دیجیتال، عملیات بانکی و تحلیلگران کسب‌وکار',
+    enAudience:'Payments professionals, digital product managers, banking operations and business analysts',
+    prerequisites:'شناخت محصولات بانکی، جریان تراکنش و مفاهیم پایه فناوری',
+    enPrerequisites:'Banking product knowledge, transaction flows and basic technology concepts',
+    objectives:'چرخه پرداخت، تسویه، مغایرت‌گیری، تجربه دیجیتال و کنترل‌های عملیاتی را طراحی و تحلیل کنید.',
+    enObjectives:'Design and analyse payment lifecycles, settlement, reconciliation, digital journeys and operational controls.',
+    duration:'۱۰ تا ۱۵ هفته',enDuration:'10–15 weeks',
+    stages:[
+      {fa:'محصول و کانال دیجیتال',en:'Digital products and channels',nodes:[
+        ['بانکداری دیجیتال','کانال، سفر مشتری، دسترس‌پذیری و شاخص‌های کیفیت خدمت را بررسی کنید.','Review channels, customer journeys, accessibility and service-quality metrics.','12-digital-banking'],
+        ['زیرساخت پرداخت','مبدأ، پذیرنده، سوئیچ، تسویه و نقش‌های شبکه را ترسیم کنید.','Map originator, acquirer, switch, settlement and network roles.','11-payments-infrastructure']
+      ]},
+      {fa:'یکپارچگی و کنترل',en:'Integration and controls',nodes:[
+        ['API و بانکداری باز','نقاط اتصال، رضایت و احراز هویت را مشخص کنید.','Specify integration points, consent and authentication.','14-open-banking'],
+        ['تقلب و ریسک عملیاتی','خطا، برگشت، مغایرت، تقلب و مدیریت استثنا را تحلیل کنید.','Analyse errors, reversals, reconciliation breaks, fraud and exceptions.','08-risk-management']
+      ]},
+      {fa:'طراحی عملیاتی',en:'Operational design',nodes:[
+        ['تاب‌آوری خدمت پرداخت','وابستگی‌های حیاتی و سناریوهای اختلال را مدل کنید.','Model critical dependencies and disruption scenarios.','20-cyber-resilience'],
+        ['طراحی محصول و سنجش','معیارهای موفقیت و کنترل‌های پس از عرضه را تعریف کنید.','Define success metrics and post-launch controls.','13-fintech']
+      ]}
+    ],
+    project:'نقشه چرخه پرداخت با رویدادهای تراکنش، نقاط تسویه، مغایرت‌گیری، سناریوهای خطا و شاخص‌های عملیاتی.',
+    enProject:'Map a payment lifecycle with transaction events, settlement points, reconciliation, failure scenarios and operational metrics.',
+    tools:'نمودار فرایند، API، SQL، تحلیل محصول و داشبورد عملیاتی',
+    enTools:'Process mapping, APIs, SQL, product analysis and operational dashboards',
+    careers:'تحلیلگر پرداخت، مدیر محصول بانکداری دیجیتال، کارشناس عملیات، تحلیلگر تقلب',
+    enCareers:'Payments analyst, digital banking product manager, operations specialist, fraud analyst',
+    resources:['11-payments-infrastructure','12-digital-banking','14-open-banking','13-fintech','20-cyber-resilience']
+  },
+  {
+    id:'blockchain-tokenization-rwa',group:'professional',accent:'violet',number:'09',
+    title:'بلاکچین، توکنیزاسیون و دارایی‌های واقعی',enTitle:'Blockchain, Tokenization & RWA',
+    audience:'علاقه‌مندان به زیرساخت مالی نوین، بازار سرمایه، بانکداری و توسعه محصول',
+    enAudience:'Professionals in financial infrastructure, capital markets, banking and product development',
+    prerequisites:'مبانی مالی، بازار سرمایه، دفترکل و آشنایی مقدماتی با مفاهیم نرم‌افزار',
+    enPrerequisites:'Finance, capital markets, ledgers and introductory software concepts',
+    objectives:'توکنیزاسیون را از نظر حقوق دارایی، ثبت مالکیت، تسویه، نگه‌داری، ریسک و انطباق تحلیل کنید.',
+    enObjectives:'Analyse tokenisation through asset rights, ownership records, settlement, custody, risk and compliance.',
+    duration:'۱۲ تا ۱۸ هفته',enDuration:'12–18 weeks',
+    stages:[
+      {fa:'مبانی دفترکل و توکن',en:'Ledger and token foundations',nodes:[
+        ['مبانی بلاکچین و دفترکل توزیع‌شده','اجماع، تراکنش، کلید و محدودیت‌های معماری را توضیح دهید.','Explain consensus, transactions, keys and architectural limitations.','15-blockchain'],
+        ['ساختار دارایی و حقوق مالکیت','دارایی پایه، مالکیت حقوقی و ادعای اقتصادی را تفکیک کنید.','Distinguish underlying assets, legal title and economic claims.','22-sustainable-finance']
+      ]},
+      {fa:'زیرساخت و مقررات',en:'Infrastructure and regulation',nodes:[
+        ['توکنیزاسیون اوراق و دارایی','چرخه صدور، انتقال، نگه‌داری و بازخرید را مدل کنید.','Model issuance, transfer, custody and redemption.','15-blockchain'],
+        ['تسویه و پول بانکی دیجیتال','نقش سپرده توکنیزه‌شده، پول بانک مرکزی و تسویه را مقایسه کنید.','Compare tokenised deposits, central-bank money and settlement roles.','11-payments-infrastructure']
+      ]},
+      {fa:'ارزیابی و نمونه اولیه',en:'Assessment and prototyping',nodes:[
+        ['ریسک، حقوق و انطباق','ریسک متولی، نقدشوندگی، حاکمیت و حوزه قضایی را بررسی کنید.','Assess custody, liquidity, governance and jurisdictional risks.','07-regulation-supervision'],
+        ['طراحی نمونه اولیه RWA','مدل دارایی، ذی‌نفعان، جریان وجوه و محدودیت‌های نمونه را مستند کنید.','Document asset model, stakeholders, funds flow and prototype limitations.','25-banking-software']
+      ]}
+    ],
+    project:'ارزیابی آمادگی توکنیزاسیون یک دارایی فرضی شامل ساختار حقوقی، داده دارایی، نقش متولی، جریان تسویه، ریسک و فرض‌های مدل کسب‌وکار.',
+    enProject:'Assess a hypothetical asset for tokenisation, documenting legal structure, asset data, custodian role, settlement flow, risks and business-model assumptions.',
+    tools:'نمودار چرخه عمر دارایی، مدل‌سازی جریان وجوه، مفاهیم قرارداد هوشمند و تحلیل ریسک',
+    enTools:'Asset-lifecycle diagrams, funds-flow modelling, smart-contract concepts and risk analysis',
+    careers:'تحلیلگر دارایی دیجیتال، مدیر محصول توکنیزاسیون، تحلیلگر زیرساخت مالی، پژوهشگر RWA',
+    enCareers:'Digital-asset analyst, tokenisation product manager, financial-infrastructure analyst, RWA researcher',
+    resources:['15-blockchain','11-payments-infrastructure','07-regulation-supervision','25-banking-software']
+  },
+  {
+    id:'banking-leadership',group:'professional',accent:'gold',number:'10',
+    title:'رهبری و توسعه مدیران بانکی',enTitle:'Banking Leadership & Executive Development',
+    audience:'مدیران میانی، سرپرستان، کارشناسان ارشد و مدیران آینده صنعت مالی',
+    enAudience:'Middle managers, team leads, senior specialists and future financial-services executives',
+    prerequisites:'تجربه یا شناخت عملی از یک حوزه بانکی و توانایی تحلیل عملکرد',
+    enPrerequisites:'Experience or working knowledge in a banking function and performance analysis',
+    objectives:'استراتژی، ریسک، سرمایه، تجربه مشتری، فناوری و سرمایه انسانی را در تصمیم‌های مدیریتی یکپارچه کنید.',
+    enObjectives:'Integrate strategy, risk, capital, customer outcomes, technology and people in management decisions.',
+    duration:'۱۲ تا ۱۶ هفته',enDuration:'12–16 weeks',
+    stages:[
+      {fa:'درک کلان سازمان',en:'Institution-wide understanding',nodes:[
+        ['مدل کسب‌وکار و ترازنامه','محرک‌های سودآوری، سرمایه و نقدینگی را به هم پیوند دهید.','Connect profitability, capital and liquidity drivers.','01-banking-fundamentals'],
+        ['راهبری و نظارت','مسئولیت هیئت‌مدیره، مدیریت ارشد و نهاد ناظر را تفکیک کنید.','Distinguish board, executive-management and supervisory responsibilities.','07-regulation-supervision']
+      ]},
+      {fa:'تصمیم‌گیری و تحول',en:'Decision-making and transformation',nodes:[
+        ['استراتژی و مدیریت ریسک','ریسک‌پذیری، سناریو و اولویت‌های راهبردی را مستند کنید.','Document risk appetite, scenarios and strategic priorities.','08-risk-management'],
+        ['تحول دیجیتال و فناوری','وابستگی فناوری، امنیت و پیامد عملیاتی تحول را ارزیابی کنید.','Assess technology dependencies, security and operational implications of transformation.','12-digital-banking']
+      ]},
+      {fa:'اجرا و پاسخ‌گویی',en:'Execution and accountability',nodes:[
+        ['مدیریت عملکرد و داده','KPI، شاخص‌های هشدار و کیفیت داده مدیریتی را تعریف کنید.','Define KPIs, early-warning indicators and management-data quality.','17-banking-data-analytics'],
+        ['رهبری، کنترل و فرهنگ','سازوکار پاسخ‌گویی، کنترل و توسعه تیم را طراحی کنید.','Design accountability, control and team-development mechanisms.','20-cyber-resilience']
+      ]}
+    ],
+    project:'یادداشت راهبردی یک صفحه‌ای برای یک بانک فرضی شامل مسئله، گزینه‌ها، ریسک‌ها، KPIها، مالک اقدام و سازوکار پایش.',
+    enProject:'Write a one-page strategy memo for a hypothetical bank covering the problem, options, risks, KPIs, accountable owners and monitoring.',
+    tools:'تحلیل استراتژی، داشبورد KPI، مدیریت ریسک، ارائه مدیریتی و طراحی سازمان',
+    enTools:'Strategy analysis, KPI dashboards, risk management, executive communication and organisational design',
+    careers:'مدیر شعبه یا واحد، مدیر ریسک، مدیر محصول، مدیر تحول، مدیر ارشد اجرایی',
+    enCareers:'Branch or function manager, risk manager, product director, transformation lead, executive',
+    resources:['01-banking-fundamentals','07-regulation-supervision','08-risk-management','12-digital-banking','17-banking-data-analytics']
+  },
+  {
+    id:'career-transition',group:'professional',accent:'cyan',number:'11',
+    title:'تغییر مسیر شغلی و ارتقای مهارت',enTitle:'Career Transition & Professional Upskilling',
+    audience:'افرادی که از رشته یا صنعت دیگر وارد بانکداری و فین‌تک می‌شوند یا نقش خود را تغییر می‌دهند',
+    enAudience:'People entering banking from another field or moving into a new financial-services role',
+    prerequisites:'مهارت پایه در حوزه فعلی، آمادگی برای یادگیری مفاهیم بانکی و شناخت بازار کار هدف',
+    enPrerequisites:'Foundational skills in your current field, willingness to learn banking and awareness of the target job market',
+    objectives:'مهارت‌های قابل انتقال را به نیاز واقعی نقش هدف تبدیل و با نمونه‌کار قابل ارزیابی اثبات کنید.',
+    enObjectives:'Translate transferable skills into target-role requirements and demonstrate them through assessable work samples.',
+    duration:'۸ تا ۱۲ هفته برای یک مسیر هدف محدود',enDuration:'8–12 weeks for one focused target track',
+    stages:[
+      {fa:'شناخت نقش هدف',en:'Target-role discovery',nodes:[
+        ['شناخت حوزه‌های بانکداری','نقش‌های تجاری، عملیات، ریسک و فناوری را مقایسه کنید.','Compare commercial, operations, risk and technology roles.','32-careers'],
+        ['تحلیل آگهی‌های شغلی','وظایف پرتکرار، ابزارها و شرایط ضروری را از آگهی‌ها استخراج کنید.','Extract recurring tasks, tools and essential requirements from job descriptions.','32-careers']
+      ]},
+      {fa:'بستن شکاف مهارتی',en:'Closing skill gaps',nodes:[
+        ['مبانی بانک و مقررات','مفاهیم پایه و الزامات حوزه قضایی هدف را بیاموزید.','Learn banking fundamentals and target-jurisdiction requirements.','01-banking-fundamentals'],
+        ['ابزار و مهارت تخصصی','فقط ابزارهای مرتبط با خروجی واقعی نقش را انتخاب کنید.','Select tools tied to the actual work products of the role.','27-developer-resources']
+      ]},
+      {fa:'اثبات توانمندی',en:'Demonstrating capability',nodes:[
+        ['ساخت نمونه‌کار امن','با داده عمومی یا مصنوعی یک خروجی قابل بازبینی بسازید.','Create a reviewable work sample using public or synthetic data.','26-financial-datasets'],
+        ['آمادگی مصاحبه و شبکه‌سازی','روش حل مسئله، محدودیت‌ها و سهم شخصی خود را روشن توضیح دهید.','Explain problem-solving, limitations and your own contribution clearly.','31-associations']
+      ]}
+    ],
+    project:'یک نمونه‌کار مرتبط با شغل هدف و یک یادداشت کوتاه که مسئله، منبع، روش، فرض‌ها، محدودیت و نتیجه را توضیح دهد.',
+    enProject:'Produce one target-role work sample and a short note covering problem, source, method, assumptions, limitations and result.',
+    tools:'تحلیل آگهی شغلی، رزومه مبتنی بر شواهد، نمونه‌کار، مصاحبه ساختاریافته',
+    enTools:'Job-description analysis, evidence-based CV, portfolio work and structured interview practice',
+    careers:'بسته به مسیر هدف: عملیات، اعتبارات، ریسک، داده، محصول، انطباق یا فناوری',
+    enCareers:'Depending on target track: operations, credit, risk, data, product, compliance or technology',
+    resources:['32-careers','01-banking-fundamentals','27-developer-resources','26-financial-datasets','31-associations']
+  },
+  {
+    id:'research-academic',group:'student',accent:'violet',number:'12',
+    title:'پژوهش و توسعه علمی',enTitle:'Research & Academic Development',
+    audience:'دانشجویان تحصیلات تکمیلی، پژوهشگران و علاقه‌مندان به اقتصاد و بانکداری',
+    enAudience:'Graduate students, researchers and learners in economics and banking',
+    prerequisites:'روش تحقیق مقدماتی، آمار پایه و توانایی خواندن منابع تخصصی',
+    enPrerequisites:'Introductory research methods, basic statistics and ability to read specialist sources',
+    objectives:'پرسش پژوهشی روشن، مرور ادبیات قابل ردیابی، داده معتبر و تحلیل بازتولیدپذیر تولید کنید.',
+    enObjectives:'Develop a clear research question, traceable literature review, reliable data and reproducible analysis.',
+    duration:'۱۲ تا ۲۰ هفته',enDuration:'12–20 weeks',
+    stages:[
+      {fa:'صورت‌بندی مسئله',en:'Research framing',nodes:[
+        ['شناخت حوزه پژوهش بانکی','مسئله را به یک پرسش محدود و قابل آزمون تبدیل کنید.','Turn a broad banking topic into a focused, testable question.','24-banking-research'],
+        ['روش و طراحی پژوهش','واحد تحلیل، متغیرها، روش و محدودیت شناسایی را مشخص کنید.','Specify unit of analysis, variables, method and identification limits.','24-banking-research']
+      ]},
+      {fa:'منابع و داده',en:'Sources and data',nodes:[
+        ['منابع علمی و نهادی','منبع اولیه، مقاله داوری‌شده و گزارش نهادی را تفکیک کنید.','Distinguish primary sources, peer-reviewed research and institutional reports.','24-banking-research'],
+        ['داده و بازتولیدپذیری','منبع، نسخه، فراداده، پاک‌سازی و کد تحلیل را ثبت کنید.','Record source, version, metadata, cleaning and analysis code.','26-financial-datasets']
+      ]},
+      {fa:'تحلیل و انتشار',en:'Analysis and communication',nodes:[
+        ['تحلیل و تفسیر نتایج','پایداری، حساسیت، سوگیری و توضیح‌های جایگزین را بررسی کنید.','Examine robustness, sensitivity, bias and alternative explanations.','17-banking-data-analytics'],
+        ['نگارش و ارتباط علمی','یافته‌ها را با محدودیت و ارجاع دقیق برای مخاطب تخصصی بنویسید.','Write findings with limitations and precise citations for specialist readers.','24-banking-research']
+      ]}
+    ],
+    project:'پروپوزال یا مقاله کوتاه با پرسش مشخص، مرور ادبیات، داده قابل ردیابی، روش، آزمون حساسیت و بخش محدودیت‌ها.',
+    enProject:'Produce a proposal or short paper with a focused question, literature review, traceable data, method, sensitivity checks and limitations.',
+    tools:'مدیریت منابع، Excel یا R/Python، پایگاه داده علمی، نگارش و ارجاع‌دهی',
+    enTools:'Reference management, Excel or R/Python, academic databases, writing and citation practice',
+    careers:'پژوهشگر بانکی، تحلیلگر سیاست، اقتصاددان، تحلیلگر ثبات مالی، پژوهشگر دانشگاهی',
+    enCareers:'Banking researcher, policy analyst, economist, financial-stability analyst, academic researcher',
+    resources:['24-banking-research','26-financial-datasets','17-banking-data-analytics','07-regulation-supervision']
+  }
 ];
+
+const titleOf = (path) => isFa ? path.title : path.enTitle;
+const audienceOf = (path) => isFa ? path.audience : path.enAudience;
+const prerequisitesOf = (path) => isFa ? path.prerequisites : path.enPrerequisites;
+const objectivesOf = (path) => isFa ? path.objectives : path.enObjectives;
+const durationOf = (path) => isFa ? path.duration : path.enDuration;
+const projectOf = (path) => isFa ? path.project : path.enProject;
+const toolsOf = (path) => isFa ? path.tools : path.enTools;
+const careersOf = (path) => isFa ? path.careers : path.enCareers;
+const nodeTitle = (node) => isFa ? node[0] : node[0];
+const nodeText = (node) => isFa ? node[1] : node[2];
+const stageTitle = (stage) => isFa ? stage.fa : stage.en;
+const categoryLabel = (group) => group === 'student' ? copy.students : copy.pros;
 ---
-<BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} dir={locale==='fa'||locale==='ar'?'rtl':'ltr'} title={copy.title+' | Awesome Banking'} description={copy.intro}>
-<SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language}/>
-<main id="main-content" class="learning-page"><header><a href={import.meta.env.BASE_URL + locale + '/'}>{copy.home}</a><p class="eyebrow">AWESOME BANKING / CURRICULUM</p><h1>{copy.title}</h1><p>{copy.intro}</p></header>
-{groups.map((group)=><section><h2>{group.title}</h2><div class="learning-grid">{group.items.map((item)=><article><h3>{item[0]}</h3><p>{item[1]}</p></article>)}</div></section>)}
-<aside><p>{copy.note}</p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/LEARNING_PATHS.md" target="_blank" rel="noopener noreferrer">{copy.open} ↗</a></aside></main>
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={locale === 'fa' || locale === 'ar' ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro} canonicalPath={base + locale + '/learning-paths/'}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main id="main-content" class="learning-page">
+    <header class="learning-hero">
+      <div class="learning-hero-inner">
+        <a class="learning-home" href={base + locale + '/'}>{copy.home}</a>
+        <p class="learning-eyebrow">AWESOME BANKING <span>/</span> LEARNING ARCHITECTURE</p>
+        <h1>{copy.title}</h1>
+        <p class="learning-lead">{copy.intro}</p>
+        <div class="learning-hero-meta">
+          <span><strong>12</strong> {isFa ? 'مسیر ساختاریافته' : 'structured pathways'}</span>
+          <span><strong>3</strong> {isFa ? 'مرحله در هر مسیر' : 'stages per pathway'}</span>
+          <span><strong>72</strong> {isFa ? 'گره یادگیری شماره‌دار' : 'numbered learning nodes'}</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="pathway-intro" aria-labelledby="pathway-intro-title">
+      <div><p class="section-kicker">01 / SELECT A DIRECTION</p><h2 id="pathway-intro-title">{isFa ? 'از نقطه شروع درست وارد شو' : 'Choose a starting point'}</h2><p>{isFa ? 'مسیرها بر اساس مخاطب و خروجی نهایی دسته‌بندی شده‌اند. هر گره یک موضوع قابل مطالعه یا تمرین است، نه نشانگر پیشرفت ذخیره‌شده.' : 'Pathways are grouped by audience and intended output. Each node is a topic to study or practise, not a saved progress indicator.'}</p></div>
+      <nav class="pathway-filters" aria-label={copy.all}>
+        <button type="button" class="is-active" data-filter="all" aria-pressed="true">{copy.all}</button>
+        <button type="button" data-filter="student" aria-pressed="false">{copy.student}</button>
+        <button type="button" data-filter="professional" aria-pressed="false">{copy.professional}</button>
+      </nav>
+    </section>
+
+    <section class="pathway-catalogue" aria-label={copy.all}>
+      <div class="pathway-group-label"><span>01</span><h2>{copy.student}</h2><span>{isFa ? 'برای ساخت بنیان علمی و مهارتی' : 'Build academic and practical foundations'}</span></div>
+      <div class="pathway-grid">
+        {paths.filter((path) => path.group === 'student').map((path) => (
+          <article class:list={['pathway-card', 'accent-' + path.accent]} data-pathway-group={path.group} id={'path-' + path.id}>
+            <div class="pathway-card-top"><span class="pathway-index">{path.number}</span><span class="pathway-type">{categoryLabel(path.group)}</span></div>
+            <h3>{titleOf(path)}</h3>
+            <p class="pathway-summary">{objectivesOf(path)}</p>
+            <div class="pathway-facts">
+              <div><span>{copy.audience}</span><p>{audienceOf(path)}</p></div>
+              <div><span>{copy.prerequisites}</span><p>{prerequisitesOf(path)}</p></div>
+              <div><span>{copy.duration}</span><p>{durationOf(path)} <small>· {copy.estimate}</small></p></div>
+            </div>
+            <div class="roadmap-stages">
+              {path.stages.map((stage, stageIndex) => (
+                <section class="roadmap-stage" aria-label={stageTitle(stage)}>
+                  <div class="stage-heading"><span>{String(stageIndex + 1).padStart(2, '0')}</span><h4>{stageTitle(stage)}</h4></div>
+                  <div class="stage-nodes">
+                    {stage.nodes.map((node, nodeIndex) => (
+                      <details class="roadmap-node">
+                        <summary><span class="node-number">{String(stageIndex * 2 + nodeIndex + 1).padStart(2, '0')}</span><span class="node-label">{nodeTitle(node)}</span><span class="node-toggle" aria-hidden="true">+</span></summary>
+                        <p>{nodeText(node)}</p>
+                        <a href={base + locale + '/knowledge/' + node[3].replace(/^\d+-/, '') + '/'}>{isFa ? 'مطالعه حوزه مرتبط' : 'Open related knowledge domain'} <span aria-hidden="true">↗</span></a>
+                      </details>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+            <div class="pathway-outcomes">
+              <div><span>{copy.project}</span><p>{projectOf(path)}</p></div>
+              <div><span>{copy.tools}</span><p>{toolsOf(path)}</p></div>
+              <div><span>{copy.careers}</span><p>{careersOf(path)}</p></div>
+            </div>
+            <div class="pathway-resources"><span>{copy.resources}</span><div>{path.resources.map((resource) => <a href={base + locale + '/knowledge/' + resource.replace(/^\d+-/, '') + '/'}>{resource.replace(/^\d+-/, '').replaceAll('-', ' ')}</a>)}</div></div>
+            <p class="pathway-criteria">{copy.criteria}</p>
+          </article>
+        ))}
+      </div>
+      <div class="pathway-group-label professional-label"><span>02</span><h2>{copy.professional}</h2><span>{isFa ? 'برای تخصص، تغییر نقش و رهبری' : 'Specialise, transition and lead'}</span></div>
+      <div class="pathway-grid">
+        {paths.filter((path) => path.group === 'professional').map((path) => (
+          <article class:list={['pathway-card', 'accent-' + path.accent]} data-pathway-group={path.group} id={'path-' + path.id}>
+            <div class="pathway-card-top"><span class="pathway-index">{path.number}</span><span class="pathway-type">{categoryLabel(path.group)}</span></div>
+            <h3>{titleOf(path)}</h3>
+            <p class="pathway-summary">{objectivesOf(path)}</p>
+            <div class="pathway-facts">
+              <div><span>{copy.audience}</span><p>{audienceOf(path)}</p></div>
+              <div><span>{copy.prerequisites}</span><p>{prerequisitesOf(path)}</p></div>
+              <div><span>{copy.duration}</span><p>{durationOf(path)} <small>· {copy.estimate}</small></p></div>
+            </div>
+            <div class="roadmap-stages">
+              {path.stages.map((stage, stageIndex) => (
+                <section class="roadmap-stage" aria-label={stageTitle(stage)}>
+                  <div class="stage-heading"><span>{String(stageIndex + 1).padStart(2, '0')}</span><h4>{stageTitle(stage)}</h4></div>
+                  <div class="stage-nodes">
+                    {stage.nodes.map((node, nodeIndex) => (
+                      <details class="roadmap-node">
+                        <summary><span class="node-number">{String(stageIndex * 2 + nodeIndex + 1).padStart(2, '0')}</span><span class="node-label">{nodeTitle(node)}</span><span class="node-toggle" aria-hidden="true">+</span></summary>
+                        <p>{nodeText(node)}</p>
+                        <a href={base + locale + '/knowledge/' + node[3].replace(/^\d+-/, '') + '/'}>{isFa ? 'مطالعه حوزه مرتبط' : 'Open related knowledge domain'} <span aria-hidden="true">↗</span></a>
+                      </details>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+            <div class="pathway-outcomes">
+              <div><span>{copy.project}</span><p>{projectOf(path)}</p></div>
+              <div><span>{copy.tools}</span><p>{toolsOf(path)}</p></div>
+              <div><span>{copy.careers}</span><p>{careersOf(path)}</p></div>
+            </div>
+            <div class="pathway-resources"><span>{copy.resources}</span><div>{path.resources.map((resource) => <a href={base + locale + '/knowledge/' + resource.replace(/^\d+-/, '') + '/'}>{resource.replace(/^\d+-/, '').replaceAll('-', ' ')}</a>)}</div></div>
+            <p class="pathway-criteria">{copy.criteria}</p>
+          </article>
+        ))}
+      </div>
+      <p class="pathway-empty" hidden>{isFa ? 'مسیر دیگری در این دسته وجود ندارد.' : 'No pathways in this category.'}</p>
+    </section>
+
+    <section class="pathway-footer">
+      <div><p class="section-kicker">02 / CONNECT LEARNING TO WORK</p><h2>{isFa ? 'یادگیری را به نقش شغلی وصل کن' : 'Connect learning to real work'}</h2><p>{isFa ? 'برای شناخت وظایف، مهارت‌ها، نمونه‌کارها و مسیرهای پیشرفت، راهنمای مشاغل بانکی را ببین.' : 'Use the banking careers guide to explore responsibilities, competencies, portfolio evidence and progression.'}</p></div>
+      <a href={base + locale + '/knowledge/careers/'}>{copy.careerLink} <span aria-hidden="true">↗</span></a>
+    </section>
+    <aside class="learning-disclaimer"><p>{copy.note}</p><a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/LEARNING_PATHS.md" target="_blank" rel="noopener noreferrer">{copy.source} · docs/LEARNING_PATHS.md ↗</a></aside>
+  </main>
+  <script>
+    const filterButtons = [...document.querySelectorAll<HTMLButtonElement>('.pathway-filters button')];
+    const pathwayCards = [...document.querySelectorAll<HTMLElement>('.pathway-card')];
+    const groupLabels = [...document.querySelectorAll<HTMLElement>('.pathway-group-label')];
+    const emptyState = document.querySelector<HTMLElement>('.pathway-empty');
+    for (const button of filterButtons) {
+      button.addEventListener('click', () => {
+        const selected = button.dataset.filter ?? 'all';
+        let visible = 0;
+        for (const card of pathwayCards) {
+          const show = selected === 'all' || card.dataset.pathwayGroup === selected;
+          card.hidden = !show;
+          if (show) visible += 1;
+        }
+        for (const label of groupLabels) {
+          label.hidden = selected !== 'all' && label.classList.contains('professional-label') !== (selected === 'professional');
+        }
+        if (emptyState) emptyState.hidden = visible > 0;
+        for (const item of filterButtons) {
+          const active = item === button;
+          item.classList.toggle('is-active', active);
+          item.setAttribute('aria-pressed', String(active));
+        }
+      });
+    }
+  </script>
+  <style>
+    .learning-page{--learning-ink:#eaf0f8;--learning-muted:#a9b8cc;--learning-gold:#d8b56d;--learning-line:rgba(170,195,224,.18);background:#080f1b;color:#eaf0f8;padding-bottom:3.5rem}
+    .learning-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 12%,rgba(37,104,153,.27),transparent 38%),radial-gradient(ellipse at 10% 85%,rgba(135,97,42,.16),transparent 34%),linear-gradient(135deg,#0b1423,#101e31 58%,#0a1524);border-bottom:1px solid rgba(214,184,119,.25)}
+    .learning-hero:after{position:absolute;inset:0;content:"";pointer-events:none;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.025) 50%,transparent 60%)}
+    .learning-hero-inner{position:relative;z-index:1;width:min(100% - 2 * var(--page-gutter),var(--content-width));margin:auto;padding:clamp(3.5rem,8vw,7rem) 0 3rem}
+    .learning-home{color:#e5c887;text-decoration:none;font-size:.85rem}
+    .learning-eyebrow,.section-kicker{color:#d6b36a;font:600 .7rem var(--font-mono);letter-spacing:.13em}
+    .learning-eyebrow{margin:3rem 0 1rem}
+    .learning-eyebrow span{padding-inline:.5rem;color:#73859c}
+    .learning-hero h1{max-width:1000px;margin:0;font-size:clamp(2.2rem,5.8vw,4.7rem);line-height:1.12;letter-spacing:-.045em}
+    .learning-lead{max-width:800px;margin:1.4rem 0 2rem;color:#c1cede;font-size:clamp(1rem,1.6vw,1.16rem);line-height:1.95}
+    .learning-hero-meta{display:flex;flex-wrap:wrap;gap:.7rem}
+    .learning-hero-meta span{padding:.7rem 1rem;border:1px solid rgba(215,189,133,.23);border-radius:12px;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.025));color:#bac7d8;font-size:.78rem;backdrop-filter:blur(12px)}
+    .learning-hero-meta strong{margin-inline-end:.35rem;color:#f2d99f;font:700 1.1rem var(--font-mono)}
+    .pathway-intro{display:flex;align-items:end;justify-content:space-between;gap:2rem;width:min(100% - 2 * var(--page-gutter),var(--content-width));margin:0 auto;padding:3.4rem 0 1.5rem}
+    .pathway-intro>div{max-width:700px}.pathway-intro h2,.pathway-footer h2{margin:.35rem 0 .55rem;font-size:clamp(1.55rem,3vw,2.25rem);letter-spacing:-.025em}
+    .pathway-intro p:last-child,.pathway-footer p:last-child{margin:0;color:var(--learning-muted);line-height:1.8}
+    .pathway-filters{display:flex;flex-wrap:wrap;gap:.45rem}
+    .pathway-filters button{min-height:42px;padding:.6rem .9rem;border:1px solid #34445a;border-radius:10px;background:#111f31;color:#c3d0df;cursor:pointer}
+    .pathway-filters button:hover,.pathway-filters button.is-active{border-color:#c6a35f;background:linear-gradient(140deg,rgba(207,170,95,.2),rgba(66,155,191,.12));color:#f3dfb4}
+    .pathway-catalogue{width:min(100% - 2 * var(--page-gutter),var(--content-width));margin:auto}
+    .pathway-group-label{display:flex;align-items:center;gap:.8rem;margin:2rem 0 1rem;padding-bottom:.85rem;border-bottom:1px solid var(--learning-line)}
+    .pathway-group-label>span:first-child{display:grid;place-items:center;width:2.25rem;height:2.25rem;border:1px solid rgba(215,183,116,.38);border-radius:9px;background:linear-gradient(145deg,#26364a,#111d2d);box-shadow:0 5px 14px #030811;color:#f0d391;font:700 .75rem var(--font-mono)}
+    .pathway-group-label h2{margin:0;font-size:1.35rem}.pathway-group-label>span:last-child{margin-inline-start:auto;color:#8394aa;font-size:.8rem}
+    .pathway-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+    .pathway-card{--path-accent:#d6b36a;position:relative;min-width:0;padding:clamp(1rem,2vw,1.5rem);border:1px solid rgba(165,189,216,.2);border-radius:18px;background:linear-gradient(145deg,rgba(25,41,61,.96),rgba(12,24,39,.98));box-shadow:0 18px 42px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.07);overflow:hidden}
+    .pathway-card:before{position:absolute;inset:0 0 auto;height:2px;content:"";background:linear-gradient(90deg,transparent,var(--path-accent),transparent);opacity:.8}
+    .accent-cyan{--path-accent:#5cc6d9}.accent-violet{--path-accent:#a99af5}.accent-gold{--path-accent:#d6b36a}
+    .pathway-card-top{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .pathway-index{display:grid;place-items:center;width:2.65rem;height:2.65rem;border:1px solid color-mix(in srgb,var(--path-accent),transparent 40%);border-radius:10px;background:linear-gradient(145deg,color-mix(in srgb,var(--path-accent),#fff 13%),color-mix(in srgb,var(--path-accent),#0b1422 76%));box-shadow:0 7px 0 color-mix(in srgb,var(--path-accent),#000 75%),0 13px 22px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.4);color:#07111f;font:800 .85rem var(--font-mono);transform:translateY(-2px)}
+    .pathway-type{padding:.3rem .6rem;border:1px solid var(--learning-line);border-radius:999px;color:#aebdd0;font-size:.7rem}
+    .pathway-card h3{margin:1.1rem 0 .5rem;font-size:1.32rem;line-height:1.45}
+    .pathway-summary{margin:0 0 1.1rem;color:#b7c5d6;font-size:.87rem;line-height:1.8}
+    .pathway-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:1rem 0 1.4rem}
+    .pathway-facts>div{min-width:0;padding:.8rem;border:1px solid rgba(170,195,224,.13);border-radius:11px;background:rgba(255,255,255,.035)}
+    .pathway-facts>div:last-child{grid-column:1/-1}
+    .pathway-facts span,.pathway-outcomes>div>span,.pathway-resources>span{display:block;color:var(--path-accent);font-size:.7rem;font-weight:700}
+    .pathway-facts p,.pathway-outcomes p{margin:.3rem 0 0;color:#d1dbe7;font-size:.8rem;line-height:1.7}
+    .pathway-facts small{color:#8193a8;font-size:.68rem}
+    .roadmap-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;align-items:start}
+    .roadmap-stage{position:relative;min-width:0;padding:.65rem;border:1px solid rgba(170,195,224,.15);border-radius:12px;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}
+    .roadmap-stage:not(:last-child):after{position:absolute;z-index:2;top:1.18rem;inset-inline-end:-.56rem;content:"";width:.55rem;height:2px;background:var(--path-accent)}
+    .stage-heading{display:flex;align-items:center;gap:.45rem;min-height:2rem;margin-bottom:.6rem}
+    .stage-heading>span{display:grid;place-items:center;flex:0 0 1.65rem;width:1.65rem;height:1.65rem;border-radius:6px;background:rgba(255,255,255,.09);color:var(--path-accent);font:700 .66rem var(--font-mono)}
+    .stage-heading h4{margin:0;color:#e2eaf3;font-size:.72rem;line-height:1.45}
+    .stage-nodes{display:grid;gap:.5rem}
+    .roadmap-node{min-width:0;border:1px solid rgba(170,195,224,.14);border-radius:9px;background:rgba(4,12,22,.42)}
+    .roadmap-node summary{display:grid;grid-template-columns:1.85rem minmax(0,1fr) 1rem;align-items:center;gap:.45rem;min-height:3.15rem;padding:.5rem;cursor:pointer;list-style:none}
+    .roadmap-node summary::-webkit-details-marker{display:none}
+    .node-number{display:grid;place-items:center;width:1.8rem;height:1.8rem;border:1px solid color-mix(in srgb,var(--path-accent),transparent 36%);border-radius:6px;background:linear-gradient(145deg,color-mix(in srgb,var(--path-accent),#fff 8%),color-mix(in srgb,var(--path-accent),#081321 72%));box-shadow:0 3px 0 color-mix(in srgb,var(--path-accent),#000 76%),inset 0 1px rgba(255,255,255,.4);color:#07111d;font:800 .65rem var(--font-mono)}
+    .node-label{color:#e4ebf3;font-size:.72rem;font-weight:650;line-height:1.5}
+    .node-toggle{color:var(--path-accent);font-size:1rem}
+    .roadmap-node[open] .node-toggle{transform:rotate(45deg)}
+    .roadmap-node>p{margin:0;padding:.1rem .65rem .6rem;color:#aebdd0;font-size:.72rem;line-height:1.7}
+    .roadmap-node>a{display:inline-flex;gap:.35rem;margin:0 .65rem .65rem;color:var(--path-accent);font-size:.68rem;font-weight:700;text-decoration:none}
+    .pathway-outcomes{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1rem}
+    .pathway-outcomes>div{padding:.8rem;border-inline-start:2px solid color-mix(in srgb,var(--path-accent),transparent 20%);background:rgba(255,255,255,.035)}
+    .pathway-outcomes>div:first-child{grid-column:1/-1}
+    .pathway-resources{margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--learning-line)}
+    .pathway-resources>div{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+    .pathway-resources a{padding:.35rem .55rem;border:1px solid rgba(112,168,210,.22);border-radius:7px;background:rgba(68,145,193,.08);color:#b9d5e8;font-size:.67rem;text-decoration:none}
+    .pathway-resources a:hover{border-color:var(--path-accent);color:#fff}
+    .pathway-criteria{margin:.85rem 0 0;color:#91a3b8;font-size:.7rem;line-height:1.7}
+    .pathway-footer{display:flex;align-items:center;justify-content:space-between;gap:2rem;width:min(100% - 2 * var(--page-gutter),var(--content-width));margin:3rem auto 1.5rem;padding:2rem;border:1px solid rgba(216,181,109,.28);border-radius:16px;background:linear-gradient(125deg,rgba(216,181,109,.1),rgba(69,143,189,.08))}
+    .pathway-footer>div{max-width:700px}.pathway-footer>a{flex:0 0 auto;padding:.8rem 1rem;border-radius:9px;background:#d6b36a;color:#101827;font-size:.83rem;font-weight:750;text-decoration:none}
+    .learning-disclaimer{width:min(100% - 2 * var(--page-gutter),var(--content-width));margin:0 auto;padding:1.2rem 1.3rem;border:1px solid rgba(170,195,224,.16);border-radius:12px;background:rgba(255,255,255,.035)}
+    .learning-disclaimer p{margin:0;color:#aebdd0;font-size:.78rem;line-height:1.8}
+    .learning-disclaimer a{display:inline-block;margin-top:.7rem;color:#d7bc83;font-size:.75rem}
+    .pathway-empty{padding:2rem;border:1px dashed #61728a;border-radius:12px;text-align:center;color:#c1cede}
+    .pathway-card[hidden],.pathway-group-label[hidden]{display:none}
+    .roadmap-node summary:focus-visible,.pathway-filters button:focus-visible{outline:3px solid #f0ce83;outline-offset:3px}
+    @media(max-width:1120px){.pathway-grid{grid-template-columns:1fr}.roadmap-stages{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:760px){.pathway-intro{align-items:flex-start;flex-direction:column}.pathway-group-label{align-items:flex-start;flex-wrap:wrap}.pathway-group-label>span:last-child{margin-inline-start:0}.pathway-footer{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.roadmap-stages{grid-template-columns:1fr;gap:.7rem}.roadmap-stage:not(:last-child):after{top:auto;bottom:-.72rem;inset-inline-end:auto;inset-inline-start:1.5rem;width:2px;height:.72rem}.pathway-facts,.pathway-outcomes{grid-template-columns:1fr}.pathway-facts>div:last-child,.pathway-outcomes>div:first-child{grid-column:auto}.pathway-footer{padding:1.2rem}.learning-hero-meta{display:grid;grid-template-columns:1fr 1fr}}
+    @media(prefers-reduced-motion:reduce){.pathway-card,.pathway-filters button{transition:none}}
+  </style>
 </BaseLayout>
-<style>
-.learning-page{min-height:100vh;background:#f5f7f9;color:#111c2c;padding-bottom:4rem}.learning-page>header{padding:5rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:#101b2c;color:#f5f7fa}.learning-page header>a{color:#d6b36a;text-decoration:none}.eyebrow{margin-top:3rem;color:#d6b36a;font:.7rem var(--font-mono);letter-spacing:.15em}.learning-page h1{font-size:clamp(2.5rem,6vw,5rem);margin:.5rem 0}.learning-page header>p:last-child{max-width:760px;color:#c1cad7;line-height:1.9}.learning-page section{padding:3rem max(var(--page-gutter),calc((100% - var(--content-width))/2))}.learning-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.learning-grid article{padding:1.4rem;background:white;border:1px solid #e1e6ed}.learning-grid h3{margin:0 0 .7rem}.learning-grid p{margin:0;color:#657184;line-height:1.8;font-size:.9rem}.learning-page aside{margin:0 max(var(--page-gutter),calc((100% - var(--content-width))/2));padding:1.5rem;background:#fff;border-inline-start:3px solid #c9a96b}.learning-page aside p{color:#657184}.learning-page aside a{color:#795c25;font-weight:650}
-</style>
