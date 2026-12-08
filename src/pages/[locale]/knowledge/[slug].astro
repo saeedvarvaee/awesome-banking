@@ -25,6 +25,7 @@ export function getStaticPaths() {
 const { category } = Astro.props;
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
+const htmlLang = locales.find((item) => item.code === locale)?.htmlLang ?? 'en';
 const localizedTopics = localizedCategoryTopics(category, locale);
 const base = import.meta.env.BASE_URL;
 const pageTranslationUrl = `https://translate.google.com/translate?sl=en&tl=${locale}&u=${encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/en/knowledge/' + category.id + '/')}`;
@@ -1110,7 +1111,7 @@ const accessLabels = {
         <p class="source-domain-reference-note">{sourceReferenceCopy.note}</p>
         <details class="source-domain-details">
           <summary>{sourceReferenceCopy.summary}</summary>
-          <div class="source-domain-content" dir={category.id === 'aml-kyc' ? (rtl ? 'rtl' : 'ltr') : 'ltr'} lang={locale}>
+          <div class="source-domain-content" dir={category.id === 'aml-kyc' ? (rtl ? 'rtl' : 'ltr') : 'ltr'} lang={htmlLang}>
             <DomainMarkdownContent />
           </div>
         </details>
