@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import { parseLocaleRegistry } from './locale-registry.mjs';
 
 const valid = `export const locales = [
-  { code: 'en', label: 'English', nativeLabel: 'English', direction: 'ltr' },
-  { code: 'fa', label: 'Persian', nativeLabel: 'فارسی', direction: 'rtl' },
-  { code: 'ar', label: 'Arabic', nativeLabel: 'العربية', direction: 'rtl' },
-  { code: 'zh-cn', label: 'Simplified Chinese', nativeLabel: '简体中文', direction: 'ltr' },
-  { code: 'es', label: 'Spanish', nativeLabel: 'Español', direction: 'ltr' },
-  { code: 'hi', label: 'Hindi', nativeLabel: 'हिन्दी', direction: 'ltr' },
-  { code: 'fr', label: 'French', nativeLabel: 'Français', direction: 'ltr' },
+  { code: 'en', htmlLang: 'en', openGraphLocale: 'en_US', label: 'English', nativeLabel: 'English', direction: 'ltr' },
+  { code: 'fa', htmlLang: 'fa', openGraphLocale: 'fa_IR', label: 'Persian', nativeLabel: 'فارسی', direction: 'rtl' },
+  { code: 'ar', htmlLang: 'ar', openGraphLocale: 'ar_SA', label: 'Arabic', nativeLabel: 'العربية', direction: 'rtl' },
+  { code: 'zh-cn', htmlLang: 'zh-CN', openGraphLocale: 'zh_CN', label: 'Simplified Chinese', nativeLabel: '简体中文', direction: 'ltr' },
+  { code: 'es', htmlLang: 'es', openGraphLocale: 'es_ES', label: 'Spanish', nativeLabel: 'Español', direction: 'ltr' },
+  { code: 'hi', htmlLang: 'hi', openGraphLocale: 'hi_IN', label: 'Hindi', nativeLabel: 'हिन्दी', direction: 'ltr' },
+  { code: 'fr', htmlLang: 'fr', openGraphLocale: 'fr_FR', label: 'French', nativeLabel: 'Français', direction: 'ltr' },
 ] as const;`;
 
 test('parses the seven supported locales from a literal TypeScript registry', () => {
