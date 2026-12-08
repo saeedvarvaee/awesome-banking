@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { categories } from '../../../data/knowledge';
+import { locales } from '../../../data/locales';
+import {
+  localizedCategoryDescription,
+  localizedCategoryTitle,
+  localizedCategoryTopics,
+} from '../../../data/category-locales';
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => categories.map((category) => ({
+    params: { locale: locale.code, domain: category.id },
+    props: { category },
+  })));
+}
+
+const { category } = Astro.props;
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const title = localizedCategoryTitle(category, locale);
+const description = localizedCategoryDescription(category, locale);
+const topics = localizedCategoryTopics(category, locale);
+const base = import.meta.env.BASE_URL;
+const messages = {
+  en: { community: 'Domain Community', back: 'All communities', knowledge: 'Open knowledge domain', research: 'Research hub', overview: 'Domain overview', topics: 'Core subtopics', discussions: 'Public discussions', researchTitle: 'Research collaboration', events: 'Events and expert sessions', guidelines: 'Participation standards', publicStatus: 'Public information framework', discussionsEmpty: 'Member-authenticated discussions are not enabled in this deployment.', researchEmpty: 'This domain is a proposed research theme. No active project, research team or collaborator is implied.', eventsEmpty: 'No verified public event is currently listed for this domain.', guidelinesText: 'Use attributable sources, distinguish evidence from opinion, disclose relevant conflicts, respect copyright and protect confidential banking, customer and personal information.', count: 'subtopics', unavailable: 'Not enabled' },
+  fa: { community: 'جامعه تخصصی حوزه', back: 'همه حوزه‌های جامعه', knowledge: 'مشاهده حوزه در مرکز دانش', research: 'مرکز پژوهش', overview: 'معرفی حوزه', topics: 'زیرموضوعات اصلی', discussions: 'گفت‌وگوهای عمومی', researchTitle: 'همکاری پژوهشی', events: 'رویدادها و نشست‌های تخصصی', guidelines: 'استانداردهای مشارکت', publicStatus: 'چارچوب اطلاعات عمومی', discussionsEmpty: 'گفت‌وگوهای نیازمند ورود اعضا در این نسخه فعال نیستند.', researchEmpty: 'این حوزه یک موضوع پیشنهادی برای پژوهش است. وجود پروژه، تیم یا همکار فعال ادعا نمی‌شود.', eventsEmpty: 'در حال حاضر رویداد عمومی تأییدشده‌ای برای این حوزه ثبت نشده است.', guidelinesText: 'از منابع قابل ارجاع استفاده کنید، شواهد را از نظر شخصی جدا نگه دارید، تعارض منافع مرتبط را اعلام کنید، حقوق نشر را رعایت کنید و از اطلاعات محرمانه بانکی، مشتریان و اشخاص محافظت کنید.', count: 'زیرموضوع', unavailable: 'فعال نیست' },
+  ar: { community: 'مجتمع المجال التخصصي', back: 'جميع المجتمعات', knowledge: 'افتح مجال المعرفة', research: 'مركز البحث', overview: 'نظرة عامة على المجال', topics: 'الموضوعات الفرعية الأساسية', discussions: 'النقاشات العامة', researchTitle: 'التعاون البحثي', events: 'الفعاليات والجلسات المتخصصة', guidelines: 'معايير المشاركة', publicStatus: 'إطار المعلومات العامة', discussionsEmpty: 'النقاشات التي تتطلب تسجيل الأعضاء غير مفعّلة في هذا الإصدار.', researchEmpty: 'هذا المجال موضوع بحث مقترح. ولا يعني ذلك وجود مشروع أو فريق أو متعاونين نشطين.', eventsEmpty: 'لا توجد حالياً فعاليات عامة موثقة لهذا المجال.', guidelinesText: 'استخدم مصادر قابلة للإسناد، وافصل الأدلة عن الرأي، وافصح عن تضارب المصالح، واحترم حقوق النشر، واحمِ المعلومات المصرفية ومعلومات العملاء والأفراد السرية.', count: 'موضوعات فرعية', unavailable: 'غير مفعّل' },
+  'zh-cn': { community: '领域社区', back: '全部社区领域', knowledge: '查看知识领域', research: '研究中心', overview: '领域概览', topics: '核心子主题', discussions: '公开讨论', researchTitle: '研究协作', events: '活动与专家会议', guidelines: '参与规范', publicStatus: '公开信息框架', discussionsEmpty: '此部署尚未启用需要成员身份验证的讨论功能。', researchEmpty: '此领域是拟议研究主题，不代表已有活跃项目、研究团队或合作者。', eventsEmpty: '目前没有列出该领域经过核实的公开活动。', guidelinesText: '使用可追溯的来源，区分证据与观点，披露相关利益冲突，尊重版权，并保护银行、客户及个人机密信息。', count: '个子主题', unavailable: '尚未启用' },
+  es: { community: 'Comunidad del dominio', back: 'Todas las comunidades', knowledge: 'Abrir dominio de conocimiento', research: 'Centro de investigación', overview: 'Descripción del dominio', topics: 'Subtemas principales', discussions: 'Debates públicos', researchTitle: 'Colaboración en investigación', events: 'Eventos y sesiones expertas', guidelines: 'Normas de participación', publicStatus: 'Marco de información pública', discussionsEmpty: 'Los debates que requieren autenticación de miembros no están habilitados en este despliegue.', researchEmpty: 'Este dominio es un tema de investigación propuesto. No implica que exista un proyecto, equipo o colaborador activo.', eventsEmpty: 'Actualmente no hay eventos públicos verificados para este dominio.', guidelinesText: 'Utilice fuentes atribuibles, distinga la evidencia de la opinión, declare los conflictos pertinentes, respete los derechos de autor y proteja la información bancaria, de clientes y personal confidencial.', count: 'subtemas', unavailable: 'No disponible' },
+  hi: { community: 'डोमेन समुदाय', back: 'सभी समुदाय', knowledge: 'ज्ञान डोमेन खोलें', research: 'शोध केंद्र', overview: 'डोमेन परिचय', topics: 'मुख्य उपविषय', discussions: 'सार्वजनिक चर्चाएँ', researchTitle: 'शोध सहयोग', events: 'कार्यक्रम और विशेषज्ञ सत्र', guidelines: 'भागीदारी मानक', publicStatus: 'सार्वजनिक जानकारी ढाँचा', discussionsEmpty: 'इस परिनियोजन में सदस्य-प्रमाणित चर्चाएँ सक्षम नहीं हैं।', researchEmpty: 'यह डोमेन प्रस्तावित शोध विषय है। इससे किसी सक्रिय परियोजना, टीम या सहयोगी का संकेत नहीं मिलता।', eventsEmpty: 'इस डोमेन के लिए अभी कोई सत्यापित सार्वजनिक कार्यक्रम सूचीबद्ध नहीं है।', guidelinesText: 'स्रोतों का स्पष्ट उल्लेख करें, साक्ष्य और राय में अंतर रखें, हितों के टकराव बताएँ, कॉपीराइट का सम्मान करें और गोपनीय बैंकिंग, ग्राहक तथा व्यक्तिगत जानकारी सुरक्षित रखें।', count: 'उपविषय', unavailable: 'सक्षम नहीं' },
+  fr: { community: 'Communauté du domaine', back: 'Toutes les communautés', knowledge: 'Ouvrir le domaine de connaissances', research: 'Centre de recherche', overview: 'Présentation du domaine', topics: 'Sous-thèmes principaux', discussions: 'Discussions publiques', researchTitle: 'Collaboration scientifique', events: 'Événements et sessions d’experts', guidelines: 'Règles de participation', publicStatus: 'Cadre d’information publique', discussionsEmpty: 'Les discussions nécessitant une authentification des membres ne sont pas activées dans ce déploiement.', researchEmpty: 'Ce domaine est un thème de recherche proposé. Aucun projet, équipe ou collaborateur actif n’est sous-entendu.', eventsEmpty: 'Aucun événement public vérifié n’est actuellement répertorié pour ce domaine.', guidelinesText: 'Citez des sources vérifiables, distinguez les faits des opinions, déclarez les conflits d’intérêts pertinents, respectez le droit d’auteur et protégez les informations bancaires, clients et personnelles confidentielles.', count: 'sous-thèmes', unavailable: 'Non activé' },
+}[locale];
+---
+<BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={messages.community + ': ' + title + ' | Awesome Banking'} description={description}>
+  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'होम' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'حول' : locale === 'zh-cn' ? '关于' : locale === 'es' ? 'Acerca de' : locale === 'hi' ? 'परिचय' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
+  <main id="main-content" class="community-domain-page">
+    <section class="domain-hero">
+      <div class="domain-hero-inner">
+        <p class="eyebrow">AWESOME BANKING / COMMUNITY / {category.id.toUpperCase()}</p>
+        <p class="status">{messages.publicStatus}</p>
+        <h1>{title}</h1>
+        <p class="lead">{description}</p>
+        <div class="actions">
+          <a class="primary" href={base + locale + '/knowledge/' + category.id + '/'}>{messages.knowledge}</a>
+          <a class="secondary" href={base + locale + '/community/'}>{messages.back}</a>
+          <a class="secondary" href={base + locale + '/research/'}>{messages.research}</a>
+        </div>
+      </div>
+    </section>
+    <div class="domain-shell">
+      <section class="domain-section" id="overview">
+        <div class="section-label">01 / {messages.overview}</div>
+        <div class="section-content"><h2>{messages.overview}</h2><p>{description}</p></div>
+      </section>
+      <section class="domain-section" id="topics">
+        <div class="section-label">02 / {messages.topics}</div>
+        <div class="section-content">
+          <h2>{messages.topics}</h2>
+          <p>{topics.length} {messages.count}</p>
+          <ol class="topic-list">{topics.map((topic, index) => <li><span>{String(index + 1).padStart(2, '0')}</span><strong>{topic}</strong></li>)}</ol>
+        </div>
+      </section>
+      <section class="domain-section" id="discussions">
+        <div class="section-label">03 / {messages.discussions}</div>
+        <div class="section-content"><h2>{messages.discussions}</h2><div class="empty-state"><strong>{messages.unavailable}</strong><p>{messages.discussionsEmpty}</p></div></div>
+      </section>
+      <section class="domain-section" id="research">
+        <div class="section-label">04 / {messages.researchTitle}</div>
+        <div class="section-content"><h2>{messages.researchTitle}</h2><div class="empty-state proposed"><strong>{messages.unavailable}</strong><p>{messages.researchEmpty}</p></div></div>
+      </section>
+      <section class="domain-section" id="events">
+        <div class="section-label">05 / {messages.events}</div>
+        <div class="section-content"><h2>{messages.events}</h2><div class="empty-state"><strong>{messages.unavailable}</strong><p>{messages.eventsEmpty}</p></div></div>
+      </section>
+      <section class="domain-section" id="guidelines">
+        <div class="section-label">06 / {messages.guidelines}</div>
+        <div class="section-content"><h2>{messages.guidelines}</h2><p>{messages.guidelinesText}</p></div>
+      </section>
+    </div>
+  </main>
+</BaseLayout>
+<style>
+  .community-domain-page{min-height:100vh;background:#070B14;color:#F5F7FA}
+  .domain-hero{background:radial-gradient(ellipse at 82% 16%,rgba(214,168,95,.18),transparent 34%),linear-gradient(118deg,#080B12,#101827 58%,#1b2a40)}
+  .domain-hero-inner,.domain-shell{width:min(100% - 2 * var(--page-gutter),var(--content-width));margin-inline:auto}
+  .domain-hero-inner{padding-block:clamp(4rem,8vw,7rem)}
+  .eyebrow,.section-label{color:#D6A85F;font:600 .72rem/1.5 var(--font-mono);letter-spacing:.12em}
+  .status{display:inline-flex;margin:1.2rem 0;padding:.45rem .7rem;border:1px solid rgba(214,168,95,.35);border-radius:99px;color:#E7D7B8;font-size:.76rem}
+  .domain-hero h1{max-width:900px;margin:0;font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;letter-spacing:-.045em}
+  .lead{max-width:820px;margin:1.5rem 0 0;color:#C4CFDD;font-size:1.08rem;line-height:1.9}
+  .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+  .actions a{display:inline-flex;min-height:44px;align-items:center;justify-content:center;padding:.65rem 1rem;border:1px solid #D6A85F;border-radius:9px;text-decoration:none;font-weight:650}
+  .primary{color:#101827;background:#D6A85F}.secondary{color:#F5F7FA;background:rgba(13,20,34,.5)}
+  .domain-section{display:grid;grid-template-columns:minmax(140px,.65fr) minmax(0,2fr);gap:clamp(2rem,6vw,6rem);padding-block:clamp(3rem,6vw,5rem);border-bottom:1px solid rgba(168,180,197,.17)}
+  .section-content h2{margin:0;color:#F5F7FA;font-size:clamp(1.6rem,3.5vw,2.4rem);letter-spacing:-.035em}
+  .section-content>p{max-width:780px;color:#A8B4C5;line-height:1.85}
+  .topic-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 1rem;margin:1.5rem 0 0;padding:0;list-style:none;counter-reset:topics}
+  .topic-list li{display:grid;grid-template-columns:2rem 1fr;gap:.7rem;align-items:start;padding:.85rem;border:1px solid rgba(168,180,197,.15);border-radius:10px;background:linear-gradient(145deg,rgba(19,30,48,.9),rgba(13,20,34,.8))}
+  .topic-list li span{color:#D6A85F;font:.72rem var(--font-mono)}
+  .topic-list li strong{color:#E8EDF4;font-size:.88rem;font-weight:550;line-height:1.6}
+  .empty-state{margin-top:1.3rem;padding:1.4rem;border:1px dashed rgba(168,180,197,.32);border-radius:12px;background:rgba(19,30,48,.55)}
+  .empty-state strong{color:#D6A85F;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+  .empty-state p{margin:.6rem 0 0;color:#A8B4C5;line-height:1.8}
+  .empty-state.proposed{border-color:rgba(214,168,95,.35)}
+  @media(max-width:760px){.domain-section{grid-template-columns:1fr;gap:1rem}.topic-list{grid-template-columns:1fr}.domain-hero-inner{padding-block:4rem}}
+  @media(prefers-reduced-motion:reduce){.community-domain-page *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
