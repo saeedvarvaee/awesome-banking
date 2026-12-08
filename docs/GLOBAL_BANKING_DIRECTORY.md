@@ -45,6 +45,24 @@ The initial country code evidence points to ISO's official country-code referenc
 
 The initial batch is marked **Needs Review**. It has no fabricated `lastVerified` dates. A URL passing an HTTP check does not promote a record to Verified. Editorial review must inspect the page, establish what each source supports, record a review date, and update the status only for claims actually checked.
 
+## Relationship provenance and temporal history
+
+Every relationship is a first-class record with a stable ID, source entity, target entity, relation type, source-reference IDs, verification state, registry recording date and an editorial note. A relationship is not verified merely because both endpoint entities exist.
+
+Temporal fields have distinct meanings:
+
+- `recordedAt` is when this relationship record entered the repository registry. It is not the date the legal or institutional relationship began.
+- `validFrom` is the evidence-backed start of the relationship's effective period, when known.
+- `validTo` is the evidence-backed end of the effective period, when known. Validity intervals use the half-open convention `[validFrom, validTo)`.
+- `lastVerified` is the date an editor checked the relationship claim against the cited evidence. It is not a legal effective date.
+- `supersededBy` points to a successor relationship record when a prior relationship has been replaced.
+
+Do not infer `validFrom` or `validTo` from a website's publication date, a registry ingestion date, a current institution name or an unverified secondary source. A historical relationship requires a supported end date. Superseded records remain in the registry rather than being silently overwritten.
+
+For a given source, target and relation type, temporal versions must not overlap. A successor reference must resolve to an existing relationship with the same relation type and target. Supersession cycles are invalid. Historical records do not count as active relationships when reconciling the current country registry.
+
+The initial 11 candidate central-bank associations have `recordedAt: 2026-12-08`, no inferred validity dates and no `lastVerified` date. Their verification state remains `Needs Review` until claim-specific primary evidence establishes the mandate and jurisdiction.
+
 ## Privacy and editorial controls
 
 Only role-relevant, publicly documented professional information may be considered for a person profile. The directory must not collect private contact details, home addresses, sensitive personal data, personal phone numbers or private email addresses. Professional photographs require a documented reuse licence or clear permission; otherwise no image is published.
@@ -77,7 +95,7 @@ npm run build
 npm run test:site
 ```
 
-The directory validator checks unique IDs, country-code shape, country-to-central-bank references, typed categories, HTTPS URLs, source-reference integrity, conservative verification states, person-review guardrails, generated routes, search controls and sitemap coverage. The repository's existing quality gate continues to run its broader regression, accessibility, localization, browser and security checks.
+The directory validator checks unique IDs, country-code shape, country-to-central-bank references, typed categories, HTTPS URLs, source-reference integrity, conservative verification states, relationship validity intervals and supersession chains, person-review guardrails, generated routes, search controls and sitemap coverage. The repository's existing quality gate continues to run its broader regression, accessibility, localization, browser and security checks.
 
 ## Coverage and known limitations
 
