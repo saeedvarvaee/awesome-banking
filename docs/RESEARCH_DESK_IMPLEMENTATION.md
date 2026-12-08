@@ -14,7 +14,8 @@ The component reads existing canonical repository data rather than creating a se
 - `src/data/knowledge.ts`: 35-domain taxonomy and curated resources.
 - `src/data/research-publications.json`: structured publication records.
 - `src/data/institution-directories.ts`: first-party institutional registers.
-- `src/data/monetary-institutions.ts`: national monetary-authority directory. During CI link auditing, the Central Bank of Jordan's former `/EN/` landing URL returned 404; it was updated to the institution's current `/default/en` home page. This is a narrowly scoped release-blocker correction, not a redesign of the directory.
+- `src/data/monetary-institutions.ts`: national monetary-authority directory.
+- `src/data/researchers.ts`: typed researcher records, selected works, scholarly identifiers, optional portrait attribution and field-level source provenance. During CI link auditing, the Central Bank of Jordan's former `/EN/` landing URL returned 404; it was updated to the institution's current `/default/en` home page. This is a narrowly scoped release-blocker correction, not a redesign of the directory.
 
 The research workspace presents 25 banking research domains selected from the existing 35-domain taxonomy. This is a view over the taxonomy, not a new domain system.
 
@@ -32,7 +33,7 @@ Controls are native HTML elements with labels, keyboard focus styles, tab-to-pan
 
 ## Researcher directory status
 
-The researcher panel is a deliberately small, source-linked seed set, not a claim to have completed the requested 100-person directory. The current records include Claudio Borio and Hyun Song Shin. Their institutional biographies were checked for current-role accuracy on 2026-12-08:
+The researcher panel is a deliberately small, typed and source-linked seed set, not a claim to have completed the requested 100-person directory. The current records include Claudio Borio and Hyun Song Shin. Their institutional biographies and selected works were checked on 2026-12-08:
 
 - Claudio Borio is labelled as former Head of the BIS Monetary and Economic Department.
 - Hyun Song Shin is labelled as Governor of the Bank of Korea, not as a current BIS employee.
@@ -42,7 +43,7 @@ Portraits are not embedded. Initial-based placeholders avoid incorrect image att
 ## Known limitations
 
 - The researcher directory is not yet near the 100-profile target.
-- Researcher records are currently a compact presentation seed rather than a complete typed profile schema.
+- The typed researcher schema currently contains two verified seed records and is not yet a 100-person directory.
 - Publication, dataset and institutional metadata are discovery metadata; users must check the issuing source before formal citation or reuse.
 - The current filters are client-side and apply to the records rendered in each active tab. Domain metadata is available for the curated resource catalogue, datasets and the two seed researcher profiles; publication records currently support text and publication-year filtering. Filters are not a cross-catalogue search API.
 - Geographic research coverage and collaboration networks are not visualized because reliable coordinates and relationship data have not been established.
