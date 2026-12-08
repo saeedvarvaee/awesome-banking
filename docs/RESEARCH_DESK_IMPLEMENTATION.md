@@ -14,6 +14,7 @@ The component reads existing canonical repository data rather than creating a se
 - `src/data/knowledge.ts`: 35-domain taxonomy and curated resources.
 - `src/data/research-publications.json`: structured publication records.
 - `src/data/institution-directories.ts`: first-party institutional registers.
+- `src/data/monetary-institutions.ts`: national monetary-authority directory. During CI link auditing, the Central Bank of Jordan's former `/EN/` landing URL returned 404; it was updated to the institution's current `/default/en` home page. This is a narrowly scoped release-blocker correction, not a redesign of the directory.
 
 The research workspace presents 25 banking research domains selected from the existing 35-domain taxonomy. This is a view over the taxonomy, not a new domain system.
 
