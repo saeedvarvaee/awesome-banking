@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "referenceDate": "2026-12-08",
+  "deploymentModel": "static-first",
+  "productionBackend": {
+    "status": "not-configured",
+    "runtime": null,
+    "database": null,
+    "identityProvider": null,
+    "emailProvider": null,
+    "objectStorage": null,
+    "monitoring": null
+  },
+  "capabilities": [
+    {
+      "id": "public-knowledge-hub",
+      "area": "knowledge",
+      "status": "implemented-static",
+      "description": "Public knowledge pages and localized editorial catalogues are generated as static assets.",
+      "evidence": [
+        "astro.config.mjs",
+        "src/data/knowledge.ts",
+        "src/pages/[locale]/knowledge/index.astro"
+      ]
+    },
+    {
+      "id": "research-catalogue",
+      "area": "research",
+      "status": "implemented-static",
+      "description": "Research themes, publication records and source metadata are published as static editorial content.",
+      "evidence": [
+        "src/data/research-publications.json",
+        "docs/research/RESEARCH_METHODOLOGY.md"
+      ]
+    },
+    {
+      "id": "research-editorial-workflow",
+      "area": "research",
+      "status": "implemented-git-review",
+      "description": "Repository contributions are reviewed through Git and pull requests; no persistent public submission service is enabled.",
+      "evidence": [
+        "CONTRIBUTING.md",
+        "docs/research/EDITORIAL_RESEARCH_POLICY.md"
+      ]
+    },
+    {
+      "id": "global-banking-directory",
+      "area": "directory",
+      "status": "implemented-static",
+      "description": "Structured country, institution and organization records are generated into public directory routes.",
+      "evidence": [
+        "src/data/global-banking-directory.ts",
+        "scripts/check-global-banking-directory.mjs"
+      ]
+    },
+    {
+      "id": "community-overview",
+      "area": "community",
+      "status": "implemented-static",
+      "description": "Seven-locale informational community page with topic taxonomy, regional framework and explicit unavailable states.",
+      "evidence": [
+        "src/pages/[locale]/community/index.astro",
+        "src/data/community.ts",
+        "docs/community/ARCHITECTURE.md"
+      ]
+    },
+    {
+      "id": "community-identity-and-profiles",
+      "area": "community",
+      "status": "proposed",
+      "description": "Registration, authentication, account recovery, persistent profiles and privacy controls are not implemented.",
+      "evidence": [
+        "docs/community/ARCHITECTURE.md",
+        "docs/community/SECURITY-PRIVACY-AND-OPERATIONS.md"
+      ]
+    },
+    {
+      "id": "community-groups-and-discussions",
+      "area": "community",
+      "status": "proposed",
+      "description": "Persistent groups, discussions, messaging, bookmarks and professional connections are not implemented.",
+      "evidence": [
+        "docs/community/ARCHITECTURE.md",
+        "docs/community/GOVERNANCE.md"
+      ]
+    },
+    {
+      "id": "membership-review",
+      "area": "community",
+      "status": "proposed",
+      "description": "Membership applications, verification, approval, renewal, suspension and appeals are policy concepts only.",
+      "evidence": [
+        "docs/community/RELEASE-STATUS.md",
+        "docs/institutional/MEMBERSHIP_AND_EVENTS.md"
+      ]
+    },
+    {
+      "id": "events-registration",
+      "area": "events",
+      "status": "proposed",
+      "description": "Event publication may use verified static editorial records; registration, attendance and capacity workflows are not implemented.",
+      "evidence": [
+        "docs/institutional/MEMBERSHIP_AND_EVENTS.md",
+        "docs/community/RELEASE-STATUS.md"
+      ]
+    },
+    {
+      "id": "moderation-and-appeals",
+      "area": "community",
+      "status": "proposed",
+      "description": "Reporting, blocking, moderation queues, sanctions and appeals have no deployed service.",
+      "evidence": [
+        "docs/community/GOVERNANCE.md",
+        "docs/community/SECURITY-PRIVACY-AND-OPERATIONS.md"
+      ]
+    },
+    {
+      "id": "institute-framework",
+      "area": "institute",
+      "status": "implemented-static",
+      "description": "Seven-locale informational institutional framework and proposed governance documents are published as static content.",
+      "evidence": [
+        "src/pages/[locale]/institute/index.astro",
+        "src/data/institute.ts",
+        "docs/institutional/README.md"
+      ]
+    },
+    {
+      "id": "legal-institutional-status",
+      "area": "institute",
+      "status": "not-claimed",
+      "description": "No separate legal registration, accreditation, regulatory authority, appointed council or formal partnership is claimed.",
+      "evidence": [
+        "docs/institutional/README.md",
+        "docs/institutional/INSTITUTIONAL_CHARTER.md"
+      ]
+    },
+    {
+      "id": "institute-governance-workflows",
+      "area": "institute",
+      "status": "proposed",
+      "description": "Committee appointments, institutional membership decisions, controlled document approval and audit workflows are not implemented.",
+      "evidence": [
+        "docs/institutional/GOVERNANCE_FRAMEWORK.md",
+        "docs/institutional/MEMBERSHIP_AND_EVENTS.md"
+      ]
+    },
+    {
+      "id": "persistent-backend",
+      "area": "platform",
+      "status": "deferred",
+      "description": "A backend is deferred until accountable ownership, privacy and retention policies, service providers, deployment, security and recovery requirements are approved.",
+      "evidence": [
+        "docs/architecture/decisions/0001-static-public-core-and-modular-backend-boundary.md",
+        "docs/community/SECURITY-PRIVACY-AND-OPERATIONS.md"
+      ]
+    }
+  ]
+}
