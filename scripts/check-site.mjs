@@ -85,6 +85,7 @@ if (!researchArray || researchArray.elements.length < 8) {
 const property = (node, name) => ts.isObjectLiteralExpression(node) ? node.properties.find((item) => ts.isPropertyAssignment(item) && item.name && (ts.isIdentifier(item.name) || ts.isStringLiteral(item.name)) && item.name.text === name)?.initializer : undefined;
 const stringValue = (node) => node && ts.isStringLiteral(node) ? node.text : null;
 const sectionSlugs = [];
+const researchRecordCounts = new Map();
 const researchIds = [];
 let researchSourceCount = 0;
 for (const sectionNode of researchArray.elements) {
@@ -96,6 +97,7 @@ for (const sectionNode of researchArray.elements) {
     process.exit(1);
   }
   sectionSlugs.push(slug);
+  researchRecordCounts.set(slug, itemsNode.elements.length);
   for (const itemNode of itemsNode.elements) {
     const id = stringValue(property(itemNode, 'id'));
     const question = stringValue(property(itemNode, 'question'));
@@ -231,6 +233,20 @@ async function walk(directory) {
 
 if (!(await exists(distRoot))) { console.error('dist/ does not exist. Run npm run build first.'); process.exit(1); }
 for (const page of requiredPages) if (!(await exists(path.join(distRoot, page)))) failures.push('Missing required route: dist/' + page);
+
+let checkedResearchPages = 0;
+for (const locale of locales) {
+  for (const slug of sectionSlugs) {
+    const page = path.join(distRoot, locale, 'research-practice', slug, 'index.html');
+    if (!(await exists(page))) continue;
+    const html = await readFile(page, 'utf8');
+    if (!html.includes('id="rp-search"') || !html.includes('id="rp-category"')) failures.push('Research search and category filters are missing on ' + locale + '/research-practice/' + slug + '/.');
+    const renderedRecords = (html.match(/data-rp-record/g) ?? []).length;
+    if (renderedRecords !== researchRecordCounts.get(slug)) failures.push('Research record count mismatch on ' + locale + '/research-practice/' + slug + '/: expected ' + researchRecordCounts.get(slug) + ', found ' + renderedRecords + '.');
+    if (!html.includes('class="rp-related"')) failures.push('Related Phase 01 knowledge links are missing on ' + locale + '/research-practice/' + slug + '/.');
+    checkedResearchPages += 1;
+  }
+}
 
 const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
@@ -396,5 +412,5 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Research & Practice integrity passed: ' + sectionSlugs.length + ' sections, ' + researchIds.length + ' records and ' + researchSourceCount + ' source references.');
+console.log('Research & Practice integrity passed: ' + sectionSlugs.length + ' sections, ' + researchIds.length + ' records, ' + researchSourceCount + ' source references and ' + checkedResearchPages + ' localized research pages with filters and related links.');
 console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
