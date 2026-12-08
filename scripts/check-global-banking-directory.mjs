@@ -155,8 +155,20 @@ for (const relationship of relationships) {
   if (relationship.sourceId === relationship.targetId) failures.push('Self-referencing relationship: ' + relationship.id);
   if (!validRelationshipTypes.has(relationship.type)) failures.push('Invalid relationship type: ' + relationship.id);
   if (!validStatuses.has(relationship.verificationStatus)) failures.push('Invalid or missing relationship verification status: ' + relationship.id);
-  if (relationship.lastVerified !== undefined && !validDate(relationship.lastVerified)) {
-    failures.push('Invalid relationship lastVerified date: ' + relationship.id);
+  if (!validDate(relationship.recordedAt)) failures.push('Relationship requires a valid registry-recorded date: ' + relationship.id);
+  for (const field of ['validFrom', 'validTo', 'lastVerified']) {
+    if (relationship[field] !== undefined && !validDate(relationship[field])) {
+      failures.push('Invalid relationship ' + field + ' date: ' + relationship.id);
+    }
+  }
+  if (relationship.validFrom && relationship.validTo && relationship.validFrom >= relationship.validTo) {
+    failures.push('Relationship validity interval must have validTo after validFrom: ' + relationship.id);
+  }
+  if (relationship.verificationStatus === 'historical' && !relationship.validTo) {
+    failures.push('Historical relationship requires an end date: ' + relationship.id);
+  }
+  if (relationship.supersededBy !== undefined && (typeof relationship.supersededBy !== 'string' || relationship.supersededBy === relationship.id)) {
+    failures.push('Invalid relationship supersession reference: ' + relationship.id);
   }
   if (relationship.verificationStatus === 'verified' && !relationship.lastVerified) {
     failures.push('Verified relationship requires a dated verification event: ' + relationship.id);
@@ -164,8 +176,18 @@ for (const relationship of relationships) {
   validateSourceReferences(relationship.sourceReferenceIds, 'relationship ' + relationship.id);
 
   const tuple = [relationship.sourceId, relationship.targetId, relationship.type].join('|');
-  if (relationshipTuples.has(tuple)) failures.push('Duplicate relationship tuple: ' + tuple);
-  relationshipTuples.add(tuple);
+  const versions = relationshipTuples.get(tuple) ?? [];
+  for (const previous of versions) {
+    const previousStart = previous.validFrom ?? '0000-01-01';
+    const previousEnd = previous.validTo ?? '9999-12-31';
+    const currentStart = relationship.validFrom ?? '0000-01-01';
+    const currentEnd = relationship.validTo ?? '9999-12-31';
+    if (currentStart < previousEnd && previousStart < currentEnd) {
+      failures.push('Overlapping temporal versions for relationship tuple: ' + tuple);
+    }
+  }
+  versions.push(relationship);
+  relationshipTuples.set(tuple, versions);
 
   if (relationship.type === 'central-bank-of') {
     const bank = bankById.get(relationship.sourceId);
@@ -178,7 +200,7 @@ for (const relationship of relationships) {
       failures.push('Central-bank relationship must connect a known institution to a known country: ' + relationship.id);
     } else {
       if (bank[2] !== countryCode) failures.push('Central-bank relationship jurisdiction mismatch: ' + relationship.id);
-      if (country.centralBankId !== relationship.sourceId) failures.push('Central-bank relationship disagrees with country registry: ' + relationship.id);
+      if (!relationship.validTo && relationship.verificationStatus !== 'historical' && country.centralBankId !== relationship.sourceId) failures.push('Current central-bank relationship disagrees with country registry: ' + relationship.id);
     }
   }
 
@@ -193,25 +215,51 @@ for (const relationship of relationships) {
   }
 }
 
+const relationshipById = new Map(relationships.map(relationship => [relationship.id, relationship]));
+for (const relationship of relationships) {
+  if (relationship.supersededBy) {
+    const successor = relationshipById.get(relationship.supersededBy);
+    if (!successor) failures.push('Unknown superseding relationship ID: ' + relationship.id);
+    else {
+      if (!relationship.validTo) failures.push('Superseded relationship requires validTo: ' + relationship.id);
+      if (successor.type !== relationship.type || successor.targetId !== relationship.targetId) {
+        failures.push('Superseding relationship must preserve relationship type and target: ' + relationship.id);
+      }
+    }
+  }
+  const visited = new Set([relationship.id]);
+  let cursor = relationship;
+  while (cursor.supersededBy && relationshipById.has(cursor.supersededBy)) {
+    cursor = relationshipById.get(cursor.supersededBy);
+    if (visited.has(cursor.id)) {
+      failures.push('Relationship supersession cycle detected: ' + relationship.id);
+      break;
+    }
+    visited.add(cursor.id);
+  }
+}
+
+const activeCentralBankRelationships = relationships.filter(relationship =>
+  relationship.type === 'central-bank-of' && !relationship.validTo && relationship.verificationStatus !== 'historical',
+);
 for (const country of countries) {
   if (country.centralBankId) {
-    const matches = relationships.filter(relationship =>
-      relationship.type === 'central-bank-of'
-      && relationship.sourceId === country.centralBankId
+    const matches = activeCentralBankRelationships.filter(relationship =>
+      relationship.sourceId === country.centralBankId
       && relationship.targetId === 'country-' + country.code,
     );
-    if (matches.length !== 1) failures.push('Country must have exactly one matching central-bank relationship: ' + country.code);
-  } else if (relationships.some(relationship =>
-    relationship.type === 'central-bank-of' && relationship.targetId === 'country-' + country.code,
+    if (matches.length !== 1) failures.push('Country must have exactly one active matching central-bank relationship: ' + country.code);
+  } else if (activeCentralBankRelationships.some(relationship =>
+    relationship.targetId === 'country-' + country.code,
   )) {
-    failures.push('Country without centralBankId cannot have a central-bank relationship: ' + country.code);
+    failures.push('Country without centralBankId cannot have an active central-bank relationship: ' + country.code);
   }
 }
 
 if (countries.length !== 20) failures.push('Expected 20 country profiles; found ' + countries.length + '.');
 if (banks.length < 10) failures.push('Institution seed coverage unexpectedly small: ' + banks.length + '.');
 if (organizations.length < 6) failures.push('Organization seed coverage unexpectedly small: ' + organizations.length + '.');
-if (relationships.length !== countries.filter(country => country.centralBankId).length) {
+if (activeCentralBankRelationships.length !== countries.filter(country => country.centralBankId).length) {
   failures.push('Relationship registry must account for every country with a central-bank reference.');
 }
 if (!source.includes('humanReviewRequired:true') || !source.includes('publicationApproved:false')) {
@@ -265,7 +313,7 @@ console.log(
   + organizations.length + ' organizations, '
   + countries.length + ' country profiles, '
   + sources.length + ' source records, '
-  + relationships.length + ' relationships, '
+  + relationships.length + ' relationship records (' + activeCentralBankRelationships.length + ' active), '
   + profiles.length + ' entity profiles and '
   + locales.length + ' localized route sets. '
   + 'Unique IDs, ISO alpha-2 syntax, entity references, relationship provenance and verification states, '
