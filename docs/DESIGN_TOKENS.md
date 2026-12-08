@@ -839,7 +839,7 @@ The first shared token foundation is implemented in `src/styles/tokens.css`. It 
 - A Tailwind v4 `@theme` bridge for the existing public color and font utility names.
 - Backward-compatible aliases for the CSS variables already consumed by the existing stylesheets.
 
-The implementation deliberately preserves the existing light appearance and the previous `--color-link` value. The token foundation is additive; existing page-family CSS has not been mass-rewritten to new names in this change.
+The implementation deliberately preserves the existing light appearance and the previous `--color-link` value. The token foundation is additive. The global document and header foundation now consumes semantic surface, text, typography, and accent tokens; existing page-family CSS has not been mass-rewritten to new names in this change.
 
 ### Explicitly not yet complete
 
