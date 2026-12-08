@@ -1,12 +1,14 @@
 import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
 const localePath = new URL('../src/data/category-locales.ts', import.meta.url);
 const source = await readFile(sourcePath, 'utf8');
 const localeSource = await readFile(localePath, 'utf8');
 const failures = [];
-const expectedLocales = ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const localeRegistry = await loadLocaleRegistry();
+const expectedLocales = localeRegistry.map(({ code }) => code).filter((code) => code !== 'en');
 const expectedScripts = {
   fa: /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u,
   ar: /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/u,
@@ -48,7 +50,15 @@ function variable(sourceText, name, fileName) {
 const categories = variable(source, 'categories', 'knowledge.ts');
 const localized = variable(localeSource, 'content', 'category-locales.ts');
 if (!Array.isArray(categories) || categories.length !== 35) failures.push('Canonical category registry must contain exactly 35 records.');
+if (!expectedLocales.length) failures.push('The canonical locale registry must contain at least one non-English locale.');
+const localizedLocales = Object.keys(localized ?? {}).sort();
+const registeredLocales = [...expectedLocales].sort();
+for (const locale of localizedLocales) {
+  if (!registeredLocales.includes(locale)) failures.push('Localized category data exists for an unregistered locale: ' + locale);
+}
 for (const locale of expectedLocales) {
+  const writingSystem = expectedScripts[locale];
+  if (!writingSystem) failures.push('No writing-system validation pattern is configured for locale ' + locale + '.');
   const block = localized?.[locale];
   for (const field of ['titles', 'descriptions']) {
     if (!Array.isArray(block?.[field])) {
@@ -63,8 +73,10 @@ for (const locale of expectedLocales) {
       if (field === 'titles' && typeof value === 'string' && value === categories[index]?.title) failures.push('Category title is identical to English source: ' + locale + '/' + id);
       if (field === 'descriptions' && typeof value === 'string') {
         if (value === categories[index]?.description) failures.push('Category description is identical to English source: ' + locale + '/' + id);
-        const count = scriptCount(value, expectedScripts[locale]);
-        if (count < 18) failures.push('Category description has too few characters in the expected writing system (' + count + '): ' + locale + '/' + id);
+        if (writingSystem) {
+          const count = scriptCount(value, writingSystem);
+          if (count < 18) failures.push('Category description has too few characters in the expected writing system (' + count + '): ' + locale + '/' + id);
+        }
       }
     });
   }
@@ -85,4 +97,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Final category localization integrity passed: 35 categories × six localized editions, with non-empty titles/descriptions, expected writing-system checks, English-source separation and cross-locale duplicate detection. This does not certify semantic accuracy or native-speaker quality.');
+console.log('Final category localization integrity passed: 35 categories × ' + expectedLocales.length + ' localized editions, with non-empty titles/descriptions, writing-system checks, English-source separation and cross-locale duplicate detection. This does not certify semantic accuracy or native-speaker quality.');
