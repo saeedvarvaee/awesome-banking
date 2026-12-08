@@ -100,8 +100,7 @@ if (root) {
   const flag=(c:any)=>/^[A-Z]{2}$/.test(c.iso2Code||'')?String.fromCodePoint(...c.iso2Code.toUpperCase().split('').map((x:string)=>127397+x.charCodeAt(0))):'◎';
   const localized=(c:any)=>{const extra=countryExtraByIso2.get(c.iso2Code);const translated=extra?.translations?.[translationKey[locale]]?.common;if(translated)return translated;try{return c.iso2Code?new Intl.DisplayNames([locale],{type:'region'}).of(c.iso2Code.toUpperCase())||c.name:c.name}catch{return c.name}};
   const setStatus=(s:string)=>{el('[data-state]').textContent=s};
-  const regionName=(r:string)=>r||'—';
-  const countryUrl=(codes:string)=>api+'/country/'+codes+'/indicator/';
+    const countryUrl=(codes:string)=>api+'/country/'+codes+'/indicator/';
   const safe=(s:any)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
   const countryForFeature=(d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3'];return countries.find(c=>c.id===code)||countries.find(c=>normalize(c.name)===normalize(d.properties?.name||''));};
   const currencyCache=new Map<string,string>();
@@ -175,7 +174,7 @@ if (root) {
       comparisonRows=ids.map(id=>{const c=selected.get(id),v=by.get(id);return{country:localized(c),code:c.iso2Code,iso3:id,indicator:code,year,value:v?.value??null,unit:v?.unit||'',source:'World Bank'}});
       const x=indicators.find(i=>i.id===code);el('[data-indicator-meta]').textContent=x?.name+' · '+code+' · '+(x?.unit||'Unit not specified')+' · source: '+(x?.source?.value||'World Bank');
       el('[data-comparison-results]').innerHTML='<table><thead><tr><th>Country</th><th>ISO</th><th>Year</th><th>Value</th><th>Unit</th></tr></thead><tbody>'+comparisonRows.map(v=>'<tr><td>'+safe(v.country)+'</td><td>'+safe(v.iso3)+'</td><td>'+v.year+'</td><td class="'+(v.value==null?'missing':'')+'">'+(v.value==null?safe(m.notReported):fmt(v.value))+'</td><td>'+safe(v.unit||x?.unit||'Not specified')+'</td></tr>').join('')+'</tbody></table>';
-      el<HTMLButtonElement>('[data-export-csv]').disabled=false;el('[data-comparison-status]').textContent='Observation year '+year+' · missing values remain missing · '+records.length+' records returned';
+      el<HTMLButtonElement>('[data-export-csv]').disabled=false;el('[data-comparison-status]').textContent=m.year+' '+year+' · '+m.notReported+' values remain missing · '+records.length+' '+m.results;
     }catch(e){el('[data-comparison-status]').textContent='World Bank observations unavailable: '+String(e)}
   }
   function exportCsv(){if(!comparisonRows.length)return;const head=['country','iso2','iso3','indicator_code','year','value','unit','source'];const rows=comparisonRows.map(x=>[x.country,x.code,x.iso3,x.indicator,x.year,x.value??'',x.unit,'World Bank']);const csv=[head,...rows].map(row=>row.map((v:any)=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='country-indicator-comparison.csv';a.click();URL.revokeObjectURL(a.href)}
