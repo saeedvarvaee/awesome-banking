@@ -17,19 +17,19 @@ test('parses the seven supported locales from a literal TypeScript registry', ()
 });
 
 test('rejects duplicate locale codes', () => {
-  assert.throws(() => parseLocaleRegistry(valid.replace("{ code: 'ar'", "{ code: 'fa'")), /duplicate code/);
+  assert.throws(() => parseLocaleRegistry(valid.replace("{ code: 'ar', htmlLang: 'ar'", "{ code: 'fa', htmlLang: 'ar'")), /duplicate code/);
 });
 
 test('rejects missing RTL coverage', () => {
-  assert.throws(() => parseLocaleRegistry(valid.replace("{ code: 'fa', label: 'Persian', nativeLabel: 'فارسی', direction: 'rtl' }", "{ code: 'fa', label: 'Persian', nativeLabel: 'فارسی', direction: 'ltr' }")), /RTL locale direction/);
+  assert.throws(() => parseLocaleRegistry(valid.replace("{ code: 'fa', htmlLang: 'fa', openGraphLocale: 'fa_IR', label: 'Persian', nativeLabel: 'فارسی', direction: 'rtl' }", "{ code: 'fa', htmlLang: 'fa', openGraphLocale: 'fa_IR', label: 'Persian', nativeLabel: 'فارسی', direction: 'ltr' }")), /RTL locale direction/);
 });
 
 test('rejects a registry without English', () => {
-  assert.throws(() => parseLocaleRegistry(valid.replace("  { code: 'en', label: 'English', nativeLabel: 'English', direction: 'ltr' },\n", '')), /include English/);
+  assert.throws(() => parseLocaleRegistry(valid.replace("  { code: 'en', htmlLang: 'en', openGraphLocale: 'en_US', label: 'English', nativeLabel: 'English', direction: 'ltr' },\n", '')), /include English/);
 });
 
 test('rejects a registry missing a supported locale', () => {
-  assert.throws(() => parseLocaleRegistry(valid.replace("  { code: 'fr', label: 'French', nativeLabel: 'Français', direction: 'ltr' },\n", '')), /exactly the seven supported locale codes/);
+  assert.throws(() => parseLocaleRegistry(valid.replace("  { code: 'fr', htmlLang: 'fr', openGraphLocale: 'fr_FR', label: 'French', nativeLabel: 'Français', direction: 'ltr' },\n", '')), /exactly the seven supported locale codes/);
 });
 
 test('rejects invalid HTML language tags', () => {
