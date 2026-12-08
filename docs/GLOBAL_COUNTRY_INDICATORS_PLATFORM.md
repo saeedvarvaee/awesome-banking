@@ -43,7 +43,7 @@ The implementation is static-first: the Astro page is generated at build time an
 
 - Provider: Frankfurter, `https://api.frankfurter.dev/v1/`.
 - Currency list: `/currencies`.
-- Latest rate: `/latest?from={ISO4217}&to={ISO4217}`.
+- Latest rate: `/latest?base={ISO4217}&symbols={ISO4217}`.
 - The calculator multiplies the returned reference rate by the entered amount. It displays the provider observation date and identifies the result as a Frankfurter / ECB reference-data rate.
 - Rates are reference observations, not live executable bid/ask prices. Unsupported pairs and provider errors are reported without substituting another source.
 - Frankfurter v1 is documented as deprecated in favor of v2 but remains supported. The current implementation uses the documented v1 response contract for stability. A v2 migration should be separately tested against its changed response schema before release.
