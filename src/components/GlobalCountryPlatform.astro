@@ -83,7 +83,7 @@ if (root) {
   const api='https://api.worldbank.org/v2';
   const countries: any[]=[];
   const selected = new Map<string,any>();
-  let active: any=null, indicators:any[]=[], comparisonRows:any[]=[];
+  let active: any=null, indicators:any[]=[], comparisonRows:any[]=[], indicatorsLoaded=false, indicatorsLoading=false, currenciesLoaded=false;
   const normalize=(s:string)=>s.normalize('NFKD').replace(/[\u064A\u0649]/g,'ي').replace(/[\u0643]/g,'ك').replace(/[\u200c\u200f\u0640]/g,'').replace(/[\u06f0-\u06f9]/g,c=>String(c.charCodeAt(0)-0x06f0)).replace(/[\u0660-\u0669]/g,c=>String(c.charCodeAt(0)-0x0660)).toLocaleLowerCase();
   const fmt=(n:any)=>n==null?'—':new Intl.NumberFormat(locale==='fa'?'fa-IR':locale==='ar'?'ar':locale,{maximumFractionDigits:2}).format(Number(n));
   const flag=(c:any)=>/^[A-Z]{2}$/.test(c.iso2Code||'')?String.fromCodePoint(...c.iso2Code.toUpperCase().split('').map((x:string)=>127397+x.charCodeAt(0))):'◎';
@@ -137,14 +137,15 @@ if (root) {
     }catch(e){setStatus('Country source unavailable');el('[data-country-list]').innerHTML='<p class="gcp-empty">World Bank country metadata could not be loaded. '+safe(e)+'</p>'}
   }
   async function loadIndicators(){
+    if(indicatorsLoaded||indicatorsLoading)return;indicatorsLoading=true;el('[data-indicator-meta]').textContent='Loading the full World Bank indicator catalogue…';
     try{
       const res=await fetch(api+'/indicator?format=json&per_page=20000&page=1');if(!res.ok)throw Error('Indicator catalogue '+res.status);
-      const data=await res.json();indicators=data?.[1]||[];
+      const data=await res.json();indicators=data?.[1]||[];indicatorsLoaded=true;
       renderIndicatorOptions(indicators.slice(0,250));
       el('[data-indicator-search]').addEventListener('input',()=>{const q=normalize(el<HTMLInputElement>('[data-indicator-search]').value);const hits=indicators.filter(x=>normalize(x.name+' '+x.id+' '+(x.sourceNote||'')).includes(q)).slice(0,250);renderIndicatorOptions(hits)});
       el('[data-indicator]').addEventListener('change',showIndicatorMeta);
       showIndicatorMeta();setStatus(countries.length+' economies · '+indicators.length+' indicators');
-    }catch(e){setStatus('Indicator catalogue unavailable');el('[data-indicator-meta]').textContent='The full World Bank indicator catalogue could not be loaded. '+String(e)}
+    }catch(e){setStatus('Indicator catalogue unavailable');el('[data-indicator-meta]').textContent='The full World Bank indicator catalogue could not be loaded. '+String(e)}finally{indicatorsLoading=false}
   }
   function renderIndicatorOptions(items:any[]){const select=el<HTMLSelectElement>('[data-indicator]');select.innerHTML='';items.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.name+' — '+x.id;select.append(o)});if(items.length)showIndicatorMeta()}
   function showIndicatorMeta(){
@@ -179,6 +180,7 @@ if (root) {
     }catch(e){const fallback=el('[data-globe] .gcp-globe-fallback');if(fallback)fallback.textContent='Globe unavailable in this browser session. Country directory and comparisons remain available.';console.warn('Globe load failed',e)}
   }
   async function loadCurrencies(){
+    if(currenciesLoaded)return;currenciesLoaded=true;
     try{const res=await fetch('https://api.frankfurter.dev/v1/currencies');if(!res.ok)throw Error('Currency list unavailable');const data=await res.json();const codes=Object.keys(data).sort();for(const selector of ['[data-fx-from]','[data-fx-to]']){const s=el<HTMLSelectElement>(selector);s.innerHTML='';codes.forEach(code=>{const o=document.createElement('option');o.value=code;o.textContent=code+' · '+data[code];s.append(o)})}el<HTMLSelectElement>('[data-fx-from]').value='USD';el<HTMLSelectElement>('[data-fx-to]').value='EUR';await convert()}
     catch(e){el('[data-fx-result]').textContent='Currency provider unavailable: '+String(e)}
   }
@@ -189,10 +191,17 @@ if (root) {
     try{const res=await fetch('https://api.frankfurter.dev/v1/latest?amount='+encodeURIComponent(String(amount))+'&from='+encodeURIComponent(from)+'&to='+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const value=d.rates?.[to];el('[data-fx-result]').textContent=value==null?'No rate published for this currency pair':fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter / ECB reference data'}
     catch(e){el('[data-fx-result]').textContent='Reference rate unavailable: '+String(e)}
   }
+  el('[data-indicator-search]').addEventListener('focus',loadIndicators,{once:true});
+  el('[data-indicator]').addEventListener('focus',loadIndicators,{once:true});
+  el('[data-convert]').addEventListener('focus',loadCurrencies,{once:true});
+  el('[data-fx-amount]').addEventListener('focus',loadCurrencies,{once:true});
+  el('[data-fx-from]').addEventListener('focus',loadCurrencies,{once:true});
+  el('[data-fx-to]').addEventListener('focus',loadCurrencies,{once:true});
+  el('[data-year]').value=String(new Date().getFullYear()-2);
   el('[data-country-search]').addEventListener('input',renderCountries);el('[data-region-filter]').addEventListener('change',renderCountries);el('[data-income-filter]').addEventListener('change',renderCountries);
   el('[data-clear-country-filters]').addEventListener('click',()=>{el<HTMLInputElement>('[data-country-search]').value='';el<HTMLSelectElement>('[data-region-filter]').value='';el<HTMLSelectElement>('[data-income-filter]').value='';renderCountries()});
   el('[data-add-profile]').addEventListener('click',()=>{if(active)addCountry(active)});
   el('[data-run-comparison]').addEventListener('click',runComparison);el('[data-export-csv]').addEventListener('click',exportCsv);el('[data-convert]').addEventListener('click',convert);
-  loadCountries();loadIndicators();loadCurrencies();
+  loadCountries();
 }
 </script>
