@@ -108,3 +108,19 @@ export const communityCapabilities = {
   backendRequired: ['Authentication','Member profiles and privacy controls','Role enforcement','Private groups and messaging','Event registration','Research submissions','Moderation and appeals','Mentorship matching']
 } as const;
 
+
+
+/**
+ * Official event discovery entry points reviewed on 2026-12-08.
+ * These are source links, not imported event records or endorsements.
+ */
+export const communityEventSources = [
+  { id: 'bis', name: 'Bank for International Settlements', scope: 'mixed', url: 'https://www.bis.org/media/events' },
+  { id: 'imf-live', name: 'International Monetary Fund — IMF Live', scope: 'public', url: 'https://www.imf.org/en/live' },
+  { id: 'world-bank', name: 'World Bank Group — Events', scope: 'public', url: 'https://www.worldbank.org/en/events/all' },
+  { id: 'ecb', name: 'European Central Bank — Conferences & Seminars', scope: 'public', url: 'https://www.ecb.europa.eu/press/conferences/html/index.en.html' },
+  { id: 'bank-of-england', name: 'Bank of England — Upcoming Events', scope: 'public', url: 'https://www.bankofengland.co.uk/events/upcoming-events' },
+  { id: 'federal-reserve', name: 'Federal Reserve — Calendar', scope: 'public', url: 'https://www.federalreserve.gov/newsevents/calendar.htm' },
+  { id: 'fatf', name: 'Financial Action Task Force — Event Calendar', scope: 'mixed', url: 'https://www.fatf-gafi.org/en/calendars/events.html' },
+  { id: 'oecd', name: 'OECD — Events', scope: 'public', url: 'https://www.oecd.org/en/events.html' },
+] as const;
