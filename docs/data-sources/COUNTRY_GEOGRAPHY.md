@@ -12,7 +12,7 @@ The directory's baseline country and territory index is stored in `src/data/coun
 - Retrieved for this repository: 2026-12-08
 - Local source of truth: `src/data/country-geography.ts`
 
-The upstream file contains 250 records. The `XK` / `XKX` Kosovo map alias is excluded because it is not an ISO 3166-1 assignment. The remaining 249 alpha-2 codes were cross-checked against the `datasets/country-list` ISO 3166-1 snapshot, which lists 249 entities as of May 2026. That cross-check dataset is not copied into this repository. ISO's [official ISO 3166 page](https://www.iso.org/iso-3166-country-codes.html) and Online Browsing Platform remain authoritative for current code assignments and updates.
+The upstream file contains 250 records. The `XK` / `XKX` Kosovo map alias is excluded because it is not an ISO 3166-1 assignment. The remaining 249 alpha-2 codes were cross-checked against the [datasets/country-list](https://github.com/datasets/country-list) ISO 3166-1 snapshot, which lists 249 entities as of May 2026. That cross-check dataset is not copied into this repository. ISO's [official ISO 3166 page](https://www.iso.org/iso-3166-country-codes.html) and Online Browsing Platform remain authoritative for current code assignments and updates.
 
 ## Imported fields
 
