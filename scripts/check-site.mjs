@@ -47,6 +47,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/datasets/index.html'),
   ...locales.map((locale) => locale + '/specialist-banking/index.html'),
   ...locales.map((locale) => locale + '/institution-registers/index.html'),
+  ...locales.map((locale) => locale + '/directory/index.html'),
   ...locales.map((locale) => locale + '/governance/index.html'),
   ...locales.map((locale) => locale + '/updates/index.html'),
 ];
@@ -85,6 +86,28 @@ if (!researchArray || researchArray.elements.length < 8) {
 }
 const property = (node, name) => ts.isObjectLiteralExpression(node) ? node.properties.find((item) => ts.isPropertyAssignment(item) && item.name && (ts.isIdentifier(item.name) || ts.isStringLiteral(item.name)) && item.name.text === name)?.initializer : undefined;
 const stringValue = (node) => node && ts.isStringLiteral(node) ? node.text : null;
+
+const directoryPath = path.join(projectRoot, 'src/data/global-banking-directory.ts');
+const directoryText = await readFile(directoryPath, 'utf8');
+const directoryAst = ts.createSourceFile(directoryPath, directoryText, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+const findDirectoryArray = (name) => {
+  let result;
+  function visit(node) {
+    if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === name && node.initializer && ts.isArrayLiteralExpression(node.initializer)) result = node.initializer;
+    ts.forEachChild(node, visit);
+  }
+  visit(directoryAst);
+  if (!result) throw new Error('Could not read ' + name + ' array from src/data/global-banking-directory.ts.');
+  return result;
+};
+const directoryCountryCodes = findDirectoryArray('countries').elements
+  .map((element) => stringValue(property(element, 'code')))
+  .filter(Boolean);
+const directoryProfileIds = ['bankSeeds', 'organizationSeeds'].flatMap((name) =>
+  findDirectoryArray(name).elements
+    .map((element) => ts.isArrayLiteralExpression(element) ? stringValue(element.elements[0]) : null)
+    .filter(Boolean),
+);
 const sectionSlugs = [];
 const researchRecordCounts = new Map();
 const researchIds = [];
@@ -256,7 +279,7 @@ if (await exists(sitemapPath)) {
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const localizedRoutePaths = [
     '', 'api-guides/', 'books/', 'comparisons/', 'community/', 'datasets/', 'governance/',
-    'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
+    'institution-registers/', 'directory/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
     'research/publications/', 'research-practice/', ...sectionSlugs.map((slug) => 'research-practice/' + slug + '/'), 'resources/', 'roadmap/', 'software/',
     'specialist-banking/', 'updates/',
   ];
@@ -265,6 +288,8 @@ if (await exists(sitemapPath)) {
     ...locales.flatMap((locale) => [
       ...localizedRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
       ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/knowledge/' + id + '/'),
+      ...directoryProfileIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/directory/' + id + '/'),
+      ...directoryCountryCodes.map((code) => siteOrigin.origin + basePath + '/' + locale + '/directory/countries/' + code + '/'),
     ]),
   ]);
   const actualUrls = new Set(locations);
