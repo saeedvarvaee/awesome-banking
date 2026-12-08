@@ -77,6 +77,7 @@ for (const [index, country] of geography.entries()) {
   if (!/^[A-Z]{3}$/.test(country.alpha3 ?? '')) failures.push('Invalid alpha-3 attribute at geography row ' + index + '.');
   if (!/^\d{3}$/.test(country.numericCode ?? '')) failures.push('Invalid zero-padded numeric code at geography row ' + index + '.');
   if (!country.name?.trim()) failures.push('Missing Natural Earth display name at geography row ' + index + '.');
+  for (const field of ['nameFa', 'nameAr', 'nameZh', 'nameEs', 'nameFr', 'nameHi']) if (!country[field]?.trim()) failures.push('Missing localized country display name (' + field + ') for ' + country.code + '.');
   if (!Number.isFinite(country.labelLat) || Math.abs(country.labelLat) > 90 || !Number.isFinite(country.labelLng) || Math.abs(country.labelLng) > 180) failures.push('Invalid country label point at geography row ' + index + '.');
   if (geographyByCode.has(country.code)) failures.push('Duplicate ISO alpha-2 geography code: ' + country.code);
   if (alpha3Codes.has(country.alpha3)) failures.push('Duplicate alpha-3 geography code: ' + country.alpha3);
@@ -123,6 +124,7 @@ for (const [code, alpha3] of Object.entries(alpha3Aliases)) {
 
 if (!component.includes("getContext('webgl'") || !component.includes('directory-globe-overlay')) failures.push('Interactive globe must use WebGL with a geographic overlay.');
 if (!component.includes('countryGeography.map') || !component.includes('profile.lng') || !component.includes('profile.lat')) failures.push('All 249 country label points must be connected to the globe.');
+if (!component.includes('nameFa: geo.nameFa') || !component.includes('nameAr: geo.nameAr') || !component.includes('nameZh: geo.nameZh')) failures.push('Localized country names are not connected to the globe profile panel.');
 if (!component.includes('fallback.hidden = false') || !component.includes('createRadialGradient')) failures.push('A non-WebGL fallback is required.');
 if (!component.includes('pointerdown') || !component.includes('wheel') || !component.includes('directory:country-focus')) failures.push('Globe rotation, zoom and country focus interactions are incomplete.');
 if (!component.includes('targetYaw') || !component.includes('delta*.085')) failures.push('Animated camera focus transitions are missing.');
@@ -133,12 +135,15 @@ if (!component.includes('best<13')) failures.push('Point-only country marker sel
 if (!component.includes('pagehide') || !component.includes('cancelAnimationFrame')) failures.push('Globe lifecycle cleanup is missing.');
 if (!page.includes("countryGeography, getDirectoryRegion") || !page.includes('directoryCountries.map')) failures.push('Directory index does not render all geography records.');
 if (!page.includes('countrySearchAliases') || !page.includes('institutionSearchAliases') || !page.includes('const distance=')) failures.push('Multilingual aliases or typo-tolerant search implementation is missing.');
+if (!page.includes('country.nameFa') || !page.includes('country.nameAr') || !page.includes('country.nameZh') || !page.includes('country.nameHi')) failures.push('Country search does not index all localized name fields.');
 if (!page.includes('id="dir-clear"') || !page.includes('id="dir-active-filters"')) failures.push('Filter reset or active-filter feedback is missing.');
-if (!countryPage.includes('countryGeography.map') || !countryPage.includes('source-natural-earth-country-geography')) failures.push('Country profile routes do not cover geography-only entities with source attribution.');
+if (!countryPage.includes('countryGeography.map') || !countryPage.includes('source-natural-earth-country-geography') || !countryPage.includes('source-localized-country-names')) failures.push('Country profile routes do not cover geography-only entities with source attribution.');
+if (!countryPage.includes('geography.nameFa') || !countryPage.includes('geography.nameAr') || !countryPage.includes('geography.nameZh') || !countryPage.includes('geography.nameHi')) failures.push('Country profiles do not expose the localized country names.');
 if (!sitemapSource.includes('countryGeography.map')) failures.push('Sitemap does not include all geography country routes.');
 if (!registry.includes('source-natural-earth-country-geography')) failures.push('Natural Earth geography source is not registered in the canonical directory sources.');
+if (!registry.includes('source-localized-country-names')) failures.push('Localized country-name source is not registered in the canonical directory sources.');
 if (!boundaryAttribution.includes('PDDL 1.0') || !boundaryAttribution.includes('Natural Earth')) failures.push('Polygon data attribution and licence disclosure are incomplete.');
-if (!geographyAttribution.includes('249 country/territory reference records') || !geographyAttribution.includes('CC0 1.0') || !geographyAttribution.includes('XK')) failures.push('Country geography provenance, licence or Kosovo exclusion is undocumented.');
+if (!geographyAttribution.includes('249 country/territory reference records') || !geographyAttribution.includes('CC0 1.0') || !geographyAttribution.includes('ISC') || !geographyAttribution.includes('XK')) failures.push('Country geography and localized-name provenance, licence or Kosovo exclusion is undocumented.');
 if (!directoryDocs.includes('249 country/territory reference records') || !directoryDocs.includes('229 geography-only')) failures.push('Directory methodology does not disclose geography and banking-profile coverage separately.');
 if (!readme.includes('249 country and territory reference records') || !readme.includes('229 country pages')) failures.push('README directory summary is out of sync with the geography baseline.');
 
