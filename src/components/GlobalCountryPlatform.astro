@@ -138,12 +138,12 @@ if (root) {
     try{
       const res=await fetch(api+'/country?format=json&per_page=400');if(!res.ok)throw Error('World Bank country endpoint '+res.status);
       const data=await res.json();if(!Array.isArray(data?.[1]))throw Error('Unexpected country response');
-      try{const extraRes=await fetch('https://restcountries.com/v3.1/all?fields=cca2,cca3,name,translations,currencies,subregion,independent,status');if(extraRes.ok){const extra=await extraRes.json();extra.forEach((x:any)=>{if(x.cca2)countryExtraByIso2.set(x.cca2,x)})}}catch(e){console.warn('Localized country and currency metadata unavailable',e)}
       countries.push(...data[1].filter((c:any)=>c.region?.id!=='NA'&&c.id&&c.name));
       countries.forEach(c=>regionByIso.set(c.id,c.region?.id||''));
       fillFilter('[data-region-filter]',[...new Set(countries.map(c=>c.region?.value))]);fillFilter('[data-income-filter]',[...new Set(countries.map(c=>c.incomeLevel?.value))]);
       renderCountries();setStatus(countries.length+' economies loaded');el('[data-last-updated]').textContent='Country metadata retrieved: '+new Date().toLocaleString(locale);
       loadGlobe();
+      fetch('https://restcountries.com/v3.1/all?fields=cca2,cca3,name,translations,currencies,subregion,independent,status').then(r=>r.ok?r.json():[]).then(extra=>{extra.forEach((x:any)=>{if(x.cca2)countryExtraByIso2.set(x.cca2,x)});renderCountries();if(active)renderProfile(active)}).catch(e=>console.warn('Localized country and currency metadata unavailable',e));
     }catch(e){setStatus('Country source unavailable');el('[data-country-list]').innerHTML='<p class="gcp-empty">World Bank country metadata could not be loaded. '+safe(e)+'</p>'}
   }
   async function loadIndicators(){
