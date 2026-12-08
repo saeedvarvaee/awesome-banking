@@ -14,6 +14,7 @@ const localePrefix = base + locale + '/';
 const currentPath = Astro.url.pathname;
 const routeSuffix = currentPath.startsWith(localePrefix) ? currentPath.slice(localePrefix.length) : '';
 const knowledgeLabel = locale === 'fa' ? 'مرکز دانش' : locale === 'ar' ? 'مركز المعرفة' : locale === 'zh-cn' ? '知识中心' : locale === 'es' ? 'Centro de conocimiento' : locale === 'hi' ? 'ज्ञान केंद्र' : locale === 'fr' ? 'Centre de connaissances' : 'Knowledge Hub';
+const communityLabel = locale === 'fa' ? 'جامعه جهانی' : locale === 'ar' ? 'المجتمع العالمي' : locale === 'zh-cn' ? '全球社区' : locale === 'es' ? 'Comunidad global' : locale === 'hi' ? 'वैश्विक समुदाय' : locale === 'fr' ? 'Communauté mondiale' : 'Community';
 const resourcesLabel = locale === 'fa' ? 'منابع' : locale === 'ar' ? 'المصادر' : locale === 'zh-cn' ? '资源' : locale === 'es' ? 'Recursos' : locale === 'hi' ? 'संसाधन' : locale === 'fr' ? 'Ressources' : 'Resources';
 const researchLabel = locale === 'fa' ? 'پژوهش و داده' : locale === 'ar' ? 'البحث والبيانات' : locale === 'zh-cn' ? '研究与数据' : locale === 'es' ? 'Investigación y datos' : locale === 'hi' ? 'शोध और डेटा' : locale === 'fr' ? 'Recherche et données' : 'Research & Data';
 const roadmapLabel = locale === 'fa' ? 'نقشه راه' : locale === 'ar' ? 'خارطة الطريق' : locale === 'zh-cn' ? '路线图' : locale === 'es' ? 'Hoja de ruta' : locale === 'hi' ? 'रोडमैप' : locale === 'fr' ? 'Feuille de route' : 'Roadmap';
@@ -33,6 +34,7 @@ const navigationLabel = locale === 'fa' ? 'پیمایش اصلی' : locale === '
       <a href={base + locale + '/'}>{homeLabel}</a>
       <a href={base + locale + '/knowledge/'}>{knowledgeLabel}</a>
       <a href={base + locale + '/search/'}>{searchLabel}</a>
+      <a href={base + locale + '/community/'}>{communityLabel}</a>
       <a href={base + locale + '/resources/'}>{resourcesLabel}</a>
       <a href={base + locale + '/research/'}>{researchLabel}</a>
       <a href={base + locale + '/roadmap/'}>{roadmapLabel}</a>
