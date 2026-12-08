@@ -27,7 +27,7 @@ The repository's canonical category validator reads `src/data/knowledge.ts` and 
 
 - All work is isolated on this branch, created from `main`.
 - Do not merge, close, retarget or push to any existing pull request.
-- PR #289 is an open, independent capability-register and locale-validation candidate based on an earlier main SHA. Do not edit its branch or assume its changes are present.
+- Open PRs #287, #288 and #289 are based on the older main SHA `7d54aa6e313edeb190233db9ee75e0cccb87986c` and also touch `src/pages/[locale]/community/index.astro`. Their current diffs share a small contribution-link contrast hunk; the newer main baseline used by this branch (`6403449e6b5c589daadf1f5ea7e1bf3001965aaa`) already contains that hunk. PR #289 additionally changes shared validation/configuration files and `docs/community/RELEASE-STATUS.md`. Do not edit their branches or assume their changes are present. Keep this PR draft until all overlapping branches are reconciled against current main and the final diff is checked.
 - Keep edits within `src/pages/[locale]/community/`, `src/components/community/`, `src/data/community.ts` only when required for compatibility, `src/styles/community.css` or another Community-scoped stylesheet, `docs/community/`, and `supabase/migrations/community/`.
 - Avoid shared layouts, global CSS, locale registries, global package configuration, site-wide navigation, domain content, and other feature routes unless a documented interface dependency makes a change unavoidable.
 - Before any shared-file change, inspect its current main version and all overlapping open PRs.
