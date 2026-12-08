@@ -43,6 +43,10 @@ The remote source contract was inspected after the edits:
 
 This is source inspection, not execution of the Node test script, Astro build, TypeScript checks, browser tests, axe, security tests or GitHub Actions. Those remain pending until CI is run on the exact branch head. No local working tree is available through the GitHub API, so local uncommitted changes on the owner's machine were not inspected.
 
+## Pull-request coordination
+
+PR #293 is based on current `main` at `6403449e6b5c589daadf1f5ea7e1bf3001965aaa`. Open PRs #287, #288 and #289 were based on the older `7d54aa6e313edeb190233db9ee75e0cccb87986c` and also modify the Community route. Their currently observed overlap is a contribution-link contrast CSS hunk already present in this branch's base. PR #289 also changes shared validation/configuration files and the Community release-status document, none of which this branch edits. Keep #293 in draft and re-check the final diff after those candidates are reconciled. No existing PR was changed.
+
 ## Backend gate
 
 The accepted repository ADR 0001 explicitly defers production backend deployment until an operational owner, privacy/data-processing decision, identity and email configuration, security review, backup/restore plan and independent deployment target are approved. This branch does not silently override that decision. Supabase is the provisional pilot candidate documented in `IMPLEMENTATION-PLAN-2026-12-08.md`; no project has been created and no service is connected.
