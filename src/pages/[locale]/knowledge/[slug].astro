@@ -100,7 +100,12 @@ const categoryNumber = String(categories.findIndex((item) => item.id === categor
 const domainMarkdownModules = import.meta.glob('../../../../docs/domains/*.md', { eager: true });
 const domainMarkdownPath = `../../../../docs/domains/${categoryNumber}-${category.id}.md`;
 const domainMarkdownModule = domainMarkdownModules[domainMarkdownPath] as { Content?: any } | undefined;
-const DomainMarkdownContent = domainMarkdownModule?.Content;
+const localizedDomainMarkdownModules = import.meta.glob('../../../../docs/domain-locales/19-*.md', { eager: true });
+const localizedDomainMarkdownPath = `../../../../docs/domain-locales/19-${locale}.md`;
+const localizedDomainMarkdownModule = localizedDomainMarkdownModules[localizedDomainMarkdownPath] as { Content?: any } | undefined;
+const DomainMarkdownContent = category.id === 'aml-kyc' && locale !== 'en'
+  ? localizedDomainMarkdownModule?.Content ?? domainMarkdownModule?.Content
+  : domainMarkdownModule?.Content;
 const hasSourceDomainDocument = Boolean(DomainMarkdownContent) && !['careers', 'glossaries', 'open-source'].includes(category.id);
 const sourceReferenceCopy = {
   en: { kicker: 'CANONICAL DOMAIN DOCUMENT', title: 'Complete source reference', summary: 'Expand the complete domain document', note: 'The full editorial source is included here, including its detailed topics, reference links, tables and implementation notes.' },
@@ -1105,11 +1110,11 @@ const accessLabels = {
         <p class="source-domain-reference-note">{sourceReferenceCopy.note}</p>
         <details class="source-domain-details">
           <summary>{sourceReferenceCopy.summary}</summary>
-          <div class="source-domain-content" dir="ltr" lang="en">
+          <div class="source-domain-content" dir={category.id === 'aml-kyc' ? (rtl ? 'rtl' : 'ltr') : 'ltr'} lang={locale}>
             <DomainMarkdownContent />
           </div>
         </details>
-        <p class="source-domain-source-link"><a href={`https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/${categoryNumber}-${category.id}.md`} target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مشاهده فایل اصلی در GitHub' : locale === 'ar' ? 'عرض الملف الأصلي على GitHub' : locale === 'zh-cn' ? '在 GitHub 查看原始文件' : locale === 'es' ? 'Ver el archivo original en GitHub' : locale === 'hi' ? 'GitHub पर मूल फ़ाइल देखें' : locale === 'fr' ? 'Voir le fichier source sur GitHub' : 'View the original Markdown file on GitHub'} ↗</a></p>
+        <p class="source-domain-source-link"><a href={`https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/${categoryNumber}-${category.id}.md`} target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'مشاهده سند مرجع انگلیسی در GitHub' : locale === 'ar' ? 'عرض المرجع الإنجليزي على GitHub' : locale === 'zh-cn' ? '在 GitHub 查看英文规范文档' : locale === 'es' ? 'Ver la referencia inglesa en GitHub' : locale === 'hi' ? 'GitHub पर अंग्रेज़ी संदर्भ देखें' : locale === 'fr' ? 'Voir la référence anglaise sur GitHub' : 'View the canonical English source on GitHub'} ↗</a>{category.id === 'aml-kyc' && locale !== 'en' ? <> · <a href={`https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domain-locales/19-${locale}.md`} target="_blank" rel="noopener noreferrer">{locale === 'fa' ? 'سند فارسی' : locale === 'ar' ? 'الدليل العربي' : locale === 'zh-cn' ? '中文指南' : locale === 'es' ? 'Guía en español' : locale === 'hi' ? 'हिंदी मार्गदर्शिका' : 'Guide en français'} ↗</a></> : null}</p>
       </div>
     </section>
   ) : null}
@@ -1466,6 +1471,60 @@ const accessLabels = {
   :global(.careers-markdown-content hr){
     border-top-color:#c5cdd7;
   }
+
+
+/* Domain 19: bright editorial identity with restrained dimensional glass surfaces. */
+.category-page[data-domain="aml-kyc"] .category-hero{
+  position:relative;isolation:isolate;overflow:hidden;min-height:440px;
+  color:#101827;background:
+    radial-gradient(ellipse at 82% 18%,rgba(37,99,235,.10),transparent 30%),
+    radial-gradient(ellipse at 72% 82%,rgba(6,182,212,.09),transparent 28%),
+    linear-gradient(135deg,#fff 0%,#f7f9fc 58%,#edf3fb 100%);
+  border-bottom:1px solid #e1e7ef;
+}
+.category-page[data-domain="aml-kyc"] .category-hero::before{
+  content:"";position:absolute;z-index:-1;inset-block:12%;inset-inline-end:7%;width:min(34vw,390px);aspect-ratio:1;
+  border:1px solid rgba(37,99,235,.18);border-radius:34% 66% 58% 42% / 42% 38% 62% 58%;
+  background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(219,234,254,.35) 48%,rgba(207,250,254,.24));
+  box-shadow:inset 0 1px 2px rgba(255,255,255,.95),0 28px 70px rgba(30,64,175,.10);
+  backdrop-filter:blur(16px);transform:rotate(-12deg);
+}
+.category-page[data-domain="aml-kyc"] .category-hero::after{
+  content:"";position:absolute;z-index:-1;inset-block:24%;inset-inline-end:15%;width:min(19vw,210px);aspect-ratio:1;
+  border:1px solid rgba(197,154,69,.38);border-radius:22px;
+  background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(255,255,255,.38));
+  box-shadow:0 18px 48px rgba(16,24,39,.10),inset 0 1px rgba(255,255,255,.95);
+  transform:rotate(18deg);backdrop-filter:blur(12px);
+}
+.category-page[data-domain="aml-kyc"] .category-hero .eyebrow{color:#76551f}
+.category-page[data-domain="aml-kyc"] .category-hero h1{position:relative;z-index:1;max-width:780px;color:#101827;text-shadow:none}
+.category-page[data-domain="aml-kyc"] .category-hero>p:not(.eyebrow){position:relative;z-index:1;max-width:740px;color:#526174}
+.category-page[data-domain="aml-kyc"] .category-hero .back-link,
+.category-page[data-domain="aml-kyc"] .category-hero .text-link{position:relative;z-index:1;color:#76551f}
+.category-page[data-domain="aml-kyc"] .guide-grid article,
+.category-page[data-domain="aml-kyc"] .guide-focus,
+.category-page[data-domain="aml-kyc"] .guide-example,
+.category-page[data-domain="aml-kyc"] .domain-card-grid article,
+.category-page[data-domain="aml-kyc"] .learning-sequence-grid article,
+.category-page[data-domain="aml-kyc"] .practical-exercises-grid article{
+  border:1px solid rgba(148,163,184,.28);border-radius:14px;
+  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(248,250,252,.86));
+  box-shadow:0 10px 28px rgba(15,23,42,.045),inset 0 1px rgba(255,255,255,.9);
+}
+.category-page[data-domain="aml-kyc"] .source-domain-reference{background:linear-gradient(180deg,#f7f9fc,#eef3f8)}
+.category-page[data-domain="aml-kyc"] .source-domain-details{border-radius:14px;box-shadow:0 12px 34px rgba(15,23,42,.055)}
+.category-page[data-domain="aml-kyc"] .source-domain-content{background:#fff;color:#172438}
+.category-page[data-domain="aml-kyc"] .source-domain-content[dir="rtl"]{text-align:start;font-family:"Vazirmatn","Noto Sans Arabic",Tahoma,sans-serif}
+.category-page[data-domain="aml-kyc"] .source-domain-content[lang="zh-CN"]{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+@media(max-width:700px){
+ .category-page[data-domain="aml-kyc"] .category-hero{min-height:400px}
+ .category-page[data-domain="aml-kyc"] .category-hero::before{inset-inline-end:-12%;inset-block:48%;width:58vw;opacity:.65}
+ .category-page[data-domain="aml-kyc"] .category-hero::after{inset-inline-end:10%;inset-block:60%;width:30vw;opacity:.7}
+}
+@media(prefers-reduced-motion:reduce){
+ .category-page[data-domain="aml-kyc"] .category-hero::before,
+ .category-page[data-domain="aml-kyc"] .category-hero::after{transform:none}
+}
 
 </style>
 
