@@ -51,32 +51,34 @@ const regions = communityRegions.map((item) => ({...item,name:item.names[locale]
 <footer class="community-footer"><span>AWESOME BANKING / GLOBAL COMMUNITY</span><span>{t.foot}</span></footer>
 </BaseLayout>
 <script>
-  const searchInput = document.querySelector('[data-community-search]');
-  const filterItems = Array.from(document.querySelectorAll('[data-community-filter-item]'));
-  const emptyState = document.querySelector('[data-community-search-empty]');
+  const searchInput = document.querySelector<HTMLInputElement>('[data-community-search]');
+  const filterItems = Array.from(document.querySelectorAll<HTMLElement>('[data-community-filter-item]'));
+  const emptyState = document.querySelector<HTMLElement>('[data-community-search-empty]');
 
-  const normalizeCommunityText = (value) => value
+  const normalizeCommunityText = (value: string) => value
     .normalize('NFKC')
     .toLocaleLowerCase()
     .replace(/[يى]/g, 'ی')
     .replace(/ك/g, 'ک')
     .replace(/[ًٌٍَُِّْـ]/g, '')
-    .replace(/\\s+/g, ' ')
+    .replace(/\s+/g, ' ')
     .trim();
 
-  searchInput?.addEventListener('input', (event) => {
-    const query = normalizeCommunityText(event.currentTarget.value);
-    let visible = 0;
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      const query = normalizeCommunityText(searchInput.value);
+      let visible = 0;
 
-    filterItems.forEach((item) => {
-      const content = normalizeCommunityText(item.getAttribute('data-community-search-text') || '');
-      const matches = !query || content.includes(query);
-      item.hidden = !matches;
-      if (matches) visible += 1;
+      filterItems.forEach((item) => {
+        const content = normalizeCommunityText(item.getAttribute('data-community-search-text') || '');
+        const matches = !query || content.includes(query);
+        item.hidden = !matches;
+        if (matches) visible += 1;
+      });
+
+      if (emptyState) emptyState.hidden = visible !== 0;
     });
-
-    if (emptyState) emptyState.hidden = visible !== 0;
-  });
+  }
 </script>
 <style>
 .community-hero{position:relative;overflow:hidden;min-height:470px;display:flex;align-items:center;color:#F8FAFC;background:radial-gradient(ellipse at 78% 18%,rgba(214,168,95,.17),transparent 34%),linear-gradient(118deg,#080B12 0%,#101827 58%,#1b2a40 100%)}
