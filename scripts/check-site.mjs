@@ -362,10 +362,11 @@ for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');
   const relative = path.relative(distRoot, filePath);
   const routeLocale = locales.includes(relative.split(path.sep)[0]) ? relative.split(path.sep)[0] : 'en';
-  const expectedHtmlLang = routeLocale === 'zh-cn' ? 'zh-CN' : routeLocale;
+  const localeDefinition = localeRegistry.find((locale) => locale.code === routeLocale);
+  const expectedHtmlLang = localeDefinition?.code === 'zh-cn' ? 'zh-CN' : localeDefinition?.code ?? 'en';
   const htmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1];
   const htmlDir = html.match(/<html\b[^>]*\bdir="([^"]+)"/i)?.[1];
-  const expectedDir = routeLocale === 'fa' || routeLocale === 'ar' ? 'rtl' : 'ltr';
+  const expectedDir = localeDefinition?.direction ?? 'ltr';
   if (htmlLang !== expectedHtmlLang) failures.push('Incorrect HTML language tag in ' + relative + ': expected ' + expectedHtmlLang + ', found ' + (htmlLang ?? '(missing)') + '.');
   if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
   if (relative.endsWith(path.join('knowledge', 'aml-kyc', 'field-guide', 'index.html')) && !html.includes(amlFieldGuideTitles[routeLocale])) failures.push('AML/KYC field-guide heading is not localized for ' + routeLocale + ' in ' + relative + '.');
