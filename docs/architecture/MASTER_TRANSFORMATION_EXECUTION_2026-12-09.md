@@ -212,6 +212,39 @@ Do not merge PRs #258, #250, #206 or other broad overlapping branches as indepen
 PR #271 is a smaller, distinct search-localization change by changed-file inventory, but its behavior and base-branch freshness still require review before merge.
 
 
+
+## 10. Execution update — 2026-12-09, after PR #313 merge
+
+The baseline branch was merged into `main` as PR #313. The resulting current main commit at the start of the next engineering batch is:
+
+- Main SHA: `fab1fc75b16940734212d41487ad602b5a1da0b6`
+- Merge commit message: `docs(architecture): establish master platform transformation execution baseline (#313)`
+- PR #313: merged.
+- Repository quality gate on the PR head `cc7f3d379a3e97e8a4dd4c2981a9d0208fb214ed`: passed.
+- Architecture contracts on that PR head: passed.
+- Citation validation and CodeQL on that PR head: passed.
+- Browser accessibility, Lighthouse and external-link audits were still running in the observed snapshot; no pass is inferred for those checks.
+
+### Current open-PR freshness
+
+A fresh metadata read of the 17 open PRs found that none uses the current main SHA `fab1fc75b16940734212d41487ad602b5a1da0b6` as its base SHA. Their base commits range from `2eda9b8d821e686d7ed29b31257ed3e8aaf7a47c` through `d9f0dbb27a9752514f3baf113f989fd94ecd374e`. Treat all 17 as requiring a current-main reconciliation check before merge; a different base SHA alone does not prove a code conflict.
+
+PR #271 received an additional focused comparison: its only application-code change, `src/pages/[locale]/search/index.astro`, is byte-for-byte identical to the current main version. Its audit document remains a separate contribution and has not been declared redundant or discarded. This is a concrete example of why PR reconciliation must compare current file content and preserve useful documentation rather than simply close stale branches.
+
+### New evidence batch
+
+PR #314 is based directly on the current main SHA above. It extends the existing post-build `test:site` validator to emit one record per canonical domain/locale route and archives the result as a 90-day workflow artifact.
+
+The report's expected matrix is 35 × 7 = 245. A combination is marked complete only when the generated route exists and the HTML language, direction, domain navigation, source-document marker, terminology section/row count and domain-specific filter are present. This is structural route evidence only; it does not certify translation accuracy, editorial completeness, accessibility conformance or live deployment.
+
+### Updated execution order
+
+1. Complete PR #314 CI and inspect the generated coverage artifact.
+2. Reconcile the 17 older PRs against current main, beginning with their unique non-overlapping work and checking the full patch plus comments.
+3. Rebuild accepted changes as small current-main integration branches; close superseded PRs only after preserving any unique content.
+4. Use the resulting stable source to plan the next design-system and component-architecture batch.
+
+
 ---
 
 **Evidence boundary:** This document records repository-source inspection and GitHub metadata at the stated base commit. It does not claim that a local production build, complete test suite, all browser journeys, manual accessibility review or independent live-site verification has been executed in this session.
