@@ -86,3 +86,28 @@ This is a curated initial sample, not a comprehensive global directory. Commerci
 Descriptions are currently maintained in English. Interface labels are localized across seven languages. The UI explicitly discloses this boundary; machine-translated biographies are not treated as verified translations. Country coverage and institutional mandates are not inferred beyond the source scope.
 
 The current initial batch is intentionally conservative. It should grow through reviewed, source-backed contributions rather than by importing large unverified name lists.
+
+
+## Interactive geographic discovery
+
+The directory landing page now includes an interactive WebGL globe backed by the locally bundled `public/data/world-countries-110m.geojson` asset. The globe uses the browser WebGL API directly for its shaded sphere and a synchronized 2D canvas overlay for Natural Earth country and area outlines. This avoids a new UI framework, a third-party runtime CDN, a paid map API or a mandatory network call for map tiles.
+
+The globe supports pointer/touch rotation, wheel zoom, country selection, country-level profile indicators, a selected-geography panel, and synchronization with the country filter. It falls back to a lightweight 2D sphere when WebGL is unavailable. Animation frames and WebGL resources are released on page navigation.
+
+The bundled geographic snapshot contains 177 Natural Earth 1:110m features and is approximately 417 KiB. It is a low-resolution cartographic layer, not a country census. It contains 174 valid alpha-2 attributes. The existing structured registry still contains 20 country profiles, 11 institutional profiles and 8 organization profiles. Nineteen of the twenty current country profiles have a matching polygon in this low-resolution layer. Singapore is not represented at this scale because of its small geographic footprint. The Singapore profile remains searchable and directly accessible from the country index.
+
+A hollow map marker indicates that the canonical registry contains a country-level central-bank association. It does not represent the physical location of the institution, a verified legal mandate, or an exact office coordinate. No institutional connection arcs are drawn while relationship claims remain under substantive review. The map retains Natural Earth features with no assigned ISO code for geographic context, but does not invent identifiers or country profile routes for them.
+
+The search index includes English, Persian and Arabic aliases for the current country sample, common central-bank abbreviations, alpha-2/alpha-3 search tokens, Unicode normalization and bounded edit-distance matching for practical typo tolerance. Filters combine entity type, region and country. The search and map remain static-first and use no external search API.
+
+The map does not contain institutional logos or official flag image assets. Where an ISO alpha-2 value exists, the interface uses a Unicode regional-indicator flag as a compact identifier. A missing official logo is not replaced by a fabricated emblem.
+
+## Geographic source and limitations
+
+See [Global geographic boundary data provenance](data-sources/GLOBAL_GEO_BOUNDARIES.md) for the imported dataset, licence and attribution. Natural Earth geometry represents de facto cartographic boundaries and is not a legal statement about sovereignty or disputed borders. The Natural Earth map attributes are not a substitute for the ISO Maintenance Agency's current country-code register.
+
+The geographic checker is `scripts/check-directory-globe.mjs` and is included in `npm run test:directory`. It validates the pinned feature count, geometry types and coordinates, duplicate map identifiers, profile-to-map matching, WebGL/fallback controls, interaction hooks, cleanup hooks and attribution. These checks establish structural consistency only. They do not verify political boundaries, institutional mandates, official logos, country currencies or the completeness of the banking directory.
+
+## Remaining coverage work
+
+The current release is still a selective institutional directory. It does not yet provide all ISO 3166-1 countries and territories as fully researched country profiles, complete alpha-2/alpha-3 and localized official names, capitals, currency and monetary arrangements, or complete national/regional regulator, deposit-insurance, FIU, securities, insurance and payment-infrastructure profiles. These records require a separately reviewed authoritative data-enrichment process. A map polygon or a country name is not evidence of a central bank or regulator. The current country sample must not be presented as comprehensive global coverage.
