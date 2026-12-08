@@ -14,14 +14,14 @@ const required = [
   ['component', component, "region?.id!=='NA'"],
   ['component', component, "mrnev=1"],
   ['component', component, "ISO3166-1-Alpha-3"],
-  ['component', component, 'https://api.frankfurter.dev/v1/latest?base='],
+  ['component', component, 'https://api.frankfurter.dev/v2/rate/'],
   ['component', component, '&symbols='],
   ['component', component, 'data-global-country-platform'],
   ['component', component, 'data-export-csv'],
   ['component', component, 'polygonLabel'],
   ['docs', docs, 'not a complete ISO 3166 country-and-territory registry'],
   ['docs', docs, 'Null observations are rendered as missing'],
-  ['docs', docs, 'Frankfurter v1 is documented as deprecated'],
+  ['docs', docs, 'Frankfurter v2 blends reference rates from multiple central banks and official institutions'],
 ];
 for (const [file, source, value] of required) {
   if (!source.includes(value)) throw new Error(file + ': missing required contract: ' + value);
