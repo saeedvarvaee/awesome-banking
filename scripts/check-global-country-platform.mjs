@@ -8,7 +8,7 @@ const docs = read('docs/GLOBAL_COUNTRY_INDICATORS_PLATFORM.md');
 const required = [
   ['page', page, "import GlobalCountryPlatform from '../../../components/GlobalCountryPlatform.astro'"],
   ['page', page, '<GlobalCountryPlatform locale={locale} />'],
-  ['component', component, 'https://api.worldbank.org/v2/country?format=json&per_page=400'],
+  ['component', component, "api+'/country?format=json&per_page=400'"],
   ['component', component, "api+'/indicator?format=json&per_page=20000&page=1'"],
   ['component', component, "api+'/country?format=json&per_page=400'"],
   ['component', component, "region?.id!=='NA'"],
@@ -20,7 +20,7 @@ const required = [
   ['component', component, 'data-export-csv'],
   ['component', component, 'polygonLabel'],
   ['docs', docs, 'not a complete ISO 3166 country-and-territory registry'],
-  ['docs', docs, 'Missing observations are rendered as missing'],
+  ['docs', docs, 'Null observations are rendered as missing'],
   ['docs', docs, 'Frankfurter v1 is documented as deprecated'],
 ];
 for (const [file, source, value] of required) {
