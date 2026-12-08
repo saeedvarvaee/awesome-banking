@@ -13,6 +13,7 @@ export const localizedRoutePaths = [
   'api-guides/',
   'books/',
   'comparisons/',
+  'community/',
   'datasets/',
   'governance/',
   'institution-registers/',
