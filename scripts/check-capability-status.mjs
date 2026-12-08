@@ -57,7 +57,7 @@ if (!astroConfig.includes("output: 'static'") && !astroConfig.includes('output: 
 if (packageJson.scripts?.['check:capabilities'] !== 'node scripts/check-capability-status.mjs') {
   failures.push('package.json must expose the capability status validator.');
 }
-if (!communityPage.includes('member accounts and private interactions are not enabled') ||
+if (!communityPage.toLowerCase().includes('member accounts and private interactions are not enabled') ||
     !communityPage.includes('حساب کاربری و تعامل خصوصی در وب‌سایت ایستا فعال نیست')) {
   failures.push('Community page must explicitly disclose unavailable identity and private interaction in English and Persian.');
 }
