@@ -1,0 +1,50 @@
+name: Community domain coverage
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'src/data/knowledge.ts'
+      - 'src/data/community.ts'
+      - 'src/data/category-locales.ts'
+      - 'src/data/locales.ts'
+      - 'src/pages/[locale]/community/**'
+      - 'scripts/check-community-domain-coverage.mjs'
+      - '.github/workflows/community-contracts.yml'
+  push:
+    branches:
+      - main
+    paths:
+      - 'src/data/knowledge.ts'
+      - 'src/data/community.ts'
+      - 'src/data/category-locales.ts'
+      - 'src/data/locales.ts'
+      - 'src/pages/[locale]/community/**'
+      - 'scripts/check-community-domain-coverage.mjs'
+      - '.github/workflows/community-contracts.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: community-contracts-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  domain-coverage:
+    name: Verify canonical Community domains and locales
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version-file: .nvmrc
+
+      - name: Validate canonical Community coverage
+        run: node scripts/check-community-domain-coverage.mjs
