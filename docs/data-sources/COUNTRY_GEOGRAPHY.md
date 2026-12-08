@@ -1,0 +1,64 @@
+# Country geography reference data
+
+The directory's baseline country and territory index is stored in `src/data/country-geography.ts`. It contains 249 ISO 3166-1 alpha-2 entities, with a small geographic reference record for each entry.
+
+## Source and licence
+
+- Source repository: [benyki/geo-data](https://github.com/benyki/geo-data)
+- Source file: [world/countries.json](https://github.com/benyki/geo-data/blob/main/world/countries.json)
+- Source provenance: [PROVENANCE.md](https://github.com/benyki/geo-data/blob/main/PROVENANCE.md)
+- Source licence: the upstream repository documents its Natural Earth country geometry, names, label points and area data as public domain. Its own contributions are placed under CC0 1.0. See the upstream [LICENSE](https://github.com/benyki/geo-data/blob/main/LICENSE).
+- Imported source commit: `f4d27ae448ce18638079376f0b7aa11abbf30f67`
+- Retrieved for this repository: 2026-12-08
+- Local source of truth: `src/data/country-geography.ts`
+
+The upstream file contains 250 records. The `XK` / `XKX` Kosovo map alias is excluded because it is not an ISO 3166-1 assignment. The remaining 249 alpha-2 codes were cross-checked against the `datasets/country-list` ISO 3166-1 snapshot, which lists 249 entities as of May 2026. That cross-check dataset is not copied into this repository. ISO's [official ISO 3166 page](https://www.iso.org/iso-3166-country-codes.html) and Online Browsing Platform remain authoritative for current code assignments and updates.
+
+## Imported fields
+
+Each record contains:
+
+- ISO alpha-2, alpha-3 and zero-padded numeric code attributes carried by the Natural Earth reference dataset
+- Natural Earth display name
+- Native/local display name where available
+- French and Spanish display names where available
+- Continent and subregion labels
+- Natural Earth country label-point latitude and longitude
+
+The source attributes are used as discovery metadata and are not promoted to fully verified official nomenclature. Natural Earth labels, ISO code attributes and regional groupings must be checked against the current ISO Maintenance Agency register and relevant national sources before being treated as authoritative legal or administrative data.
+
+Capital cities, currencies, currency symbols, telephone codes, time zones, population values and national monetary arrangements are deliberately not imported from this source. Those fields need separately documented, field-specific sources and verification dates. A country label point is not a capital, central-bank office or regulator location.
+
+## Relationship to the banking registry
+
+The geography dataset and the banking registry serve different purposes:
+
+- `country-geography.ts` is the single source for the 249-entry country/territory discovery index, ISO attributes, regional labels and map label points.
+- `global-banking-directory.ts` remains the canonical source for researched banking country profiles, institution profiles, organization profiles, source records and institutional relationships.
+- The 20 country records in the banking registry enrich matching geography records. The other 229 pages are explicitly marked **geographic record only** and **banking research pending**.
+- Absence of a central-bank or regulator record is not evidence that an institution does not exist.
+- All 249 geography records receive localized country-profile routes in each of the seven supported site languages. The profile content is not represented as a full translation of official national information.
+
+## Map coverage
+
+The globe uses two compatible Natural Earth layers:
+
+- 177 low-resolution 1:110m polygon features in `public/data/world-countries-110m.geojson`, 174 of which carry valid alpha-2 attributes.
+- 249 1:10m country label points from `country-geography.ts`.
+
+The point layer allows small territories and countries omitted from the low-resolution polygon layer, including Singapore, to remain discoverable and selectable. A point-only marker means the globe uses a country label point because a suitable polygon is absent at 1:110m resolution. It does not imply that the country has no geographic boundary.
+
+The map's country label points are cartographic reference points. They must never be interpreted as institution coordinates or legal boundary evidence.
+
+## Update and validation policy
+
+The imported data is a pinned snapshot, not a live ISO feed. A future refresh must:
+
+1. Check current ISO 3166-1 assignments and change notices through the official ISO Online Browsing Platform.
+2. Reconcile additions, deletions, name changes and reserved or exceptional code elements without inventing codes.
+3. Confirm Natural Earth source version and public-domain provenance.
+4. Review region/subregion changes and country label points.
+5. Preserve the distinction between geographic records and researched banking profiles.
+6. Update the source commit, retrieval date and validation evidence.
+
+The directory globe checker validates 249 unique geography records, ISO-shaped identifiers, numeric codes, label-point coordinates, 20 banking-profile overlays, polygon coverage, point-only coverage, localized route generation and sitemap inclusion. These checks prove structural integrity, not legal sovereignty, current official naming or the existence and mandate of a financial institution.
