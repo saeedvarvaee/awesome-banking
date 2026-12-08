@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+import { researchNavigation } from '../../../data/research-practice';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const base = import.meta.env.BASE_URL;
+const copy = {
+  en: { title: 'Banking Research & Practice', intro: 'Move from banking concepts to evidence-based analysis of institutions, business models, technology programmes, operational failures and country systems.', home: 'Home', about: 'About', language: 'Language', kicker: 'PHASE 02 / APPLIED BANKING INTELLIGENCE', evidence: 'Editorial and evidence rules', note: 'Research content is currently authored in English. Interface labels are localized; article translation is not implied. Every claim should be read with its source, reporting period and limitations.', cases: 'Published case studies', models: 'Business models analysed', topics: 'Research sections', source: 'Source-backed records', browse: 'Explore section', languageNote: 'Content language: English' },
+  fa: { title: 'پژوهش و کاربرد بانکداری', intro: 'از تعریف مفاهیم بانکی به تحلیل مستند نهادها، مدل‌های کسب‌وکار، برنامه‌های فناوری، شکست‌های عملیاتی و نظام‌های بانکی کشورها بروید.', home: 'خانه', about: 'درباره پروژه', language: 'زبان', kicker: 'مرحله دوم / هوشمندی کاربردی بانکداری', evidence: 'قواعد تحریریه و شواهد', note: 'محتوای پژوهشی فعلاً به زبان انگلیسی نوشته شده است. برچسب‌های رابط کاربری بومی‌سازی شده‌اند، اما این به معنای ترجمه مقاله‌ها نیست. هر ادعا را همراه با منبع، دوره گزارش‌دهی و محدودیت‌های آن بخوانید.', cases: 'مطالعات موردی منتشرشده', models: 'مدل‌های کسب‌وکار تحلیل‌شده', topics: 'بخش‌های پژوهشی', source: 'مدخل‌های مستند به منبع', browse: 'مشاهده بخش', languageNote: 'زبان محتوا: انگلیسی' },
+  ar: { title: 'البحث والممارسة المصرفية', intro: 'انتقل من المفاهيم المصرفية إلى تحليل موثق للمؤسسات ونماذج الأعمال وبرامج التقنية والإخفاقات التشغيلية والأنظمة المصرفية الوطنية.', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', kicker: 'المرحلة الثانية / ذكاء مصرفي تطبيقي', evidence: 'قواعد التحرير والأدلة', note: 'المحتوى البحثي مكتوب حالياً باللغة الإنجليزية. تمت ترجمة عناصر الواجهة فقط، ولا يعني ذلك ترجمة المقالات. اقرأ كل ادعاء مع مصدره وفترة بياناته وحدوده.', cases: 'دراسات حالة منشورة', models: 'نماذج أعمال محللة', topics: 'أقسام البحث', source: 'سجلات موثقة بالمصادر', browse: 'استكشف القسم', languageNote: 'لغة المحتوى: الإنجليزية' },
+  'zh-cn': { title: '银行研究与实践', intro: '从银行概念延伸到对机构、商业模式、技术项目、运营失败和国家银行体系的循证分析。', home: '首页', about: '关于项目', language: '语言', kicker: '第二阶段 / 应用型银行情报', evidence: '编辑与证据规则', note: '研究内容目前以英文撰写。界面标签已本地化，但这不代表文章已翻译。请结合来源、报告期间和局限性阅读每项主张。', cases: '已发布案例研究', models: '已分析商业模式', topics: '研究栏目', source: '有来源支持的记录', browse: '浏览栏目', languageNote: '内容语言：英语' },
+  es: { title: 'Investigación y práctica bancaria', intro: 'Pase de los conceptos bancarios al análisis basado en evidencia de instituciones, modelos de negocio, programas tecnológicos, fallos operativos y sistemas nacionales.', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma', kicker: 'FASE 02 / INTELIGENCIA BANCARIA APLICADA', evidence: 'Reglas editoriales y de evidencia', note: 'El contenido de investigación está redactado actualmente en inglés. La interfaz está localizada, pero los artículos no se consideran traducidos. Consulte cada afirmación junto con su fuente, periodo y limitaciones.', cases: 'Estudios de caso publicados', models: 'Modelos de negocio analizados', topics: 'Secciones de investigación', source: 'Registros respaldados por fuentes', browse: 'Explorar sección', languageNote: 'Idioma del contenido: inglés' },
+  hi: { title: 'बैंकिंग शोध और व्यवहार', intro: 'बैंकिंग अवधारणाओं से आगे बढ़कर संस्थानों, व्यवसाय मॉडल, प्रौद्योगिकी कार्यक्रमों, परिचालन विफलताओं और राष्ट्रीय बैंकिंग प्रणालियों का साक्ष्य-आधारित विश्लेषण करें।', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', kicker: 'चरण 02 / अनुप्रयुक्त बैंकिंग इंटेलिजेंस', evidence: 'संपादकीय और साक्ष्य नियम', note: 'शोध सामग्री फिलहाल अंग्रेज़ी में लिखी गई है। इंटरफ़ेस स्थानीयकृत है, लेकिन लेखों का अनुवाद नहीं माना जाना चाहिए। हर दावे को उसके स्रोत, रिपोर्टिंग अवधि और सीमाओं के साथ पढ़ें।', cases: 'प्रकाशित केस स्टडी', models: 'विश्लेषित व्यवसाय मॉडल', topics: 'शोध अनुभाग', source: 'स्रोत-समर्थित रिकॉर्ड', browse: 'अनुभाग देखें', languageNote: 'सामग्री की भाषा: अंग्रेज़ी' },
+  fr: { title: 'Recherche et pratique bancaires', intro: 'Passez des concepts bancaires à une analyse fondée sur des preuves des institutions, modèles économiques, programmes technologiques, défaillances opérationnelles et systèmes nationaux.', home: 'Accueil', about: 'À propos', language: 'Langue', kicker: 'PHASE 02 / INTELLIGENCE BANCAIRE APPLIQUÉE', evidence: 'Règles éditoriales et preuves', note: 'Le contenu de recherche est actuellement rédigé en anglais. Les libellés de l’interface sont localisés, mais les articles ne sont pas présentés comme traduits. Consultez chaque affirmation avec sa source, sa période et ses limites.', cases: 'Études de cas publiées', models: 'Modèles économiques analysés', topics: 'Sections de recherche', source: 'Dossiers étayés par des sources', browse: 'Explorer la section', languageNote: 'Langue du contenu : anglais' }
+}[locale];
+
+const counts = { cases: 3, models: 4, topics: researchNavigation.length, sources: 25 };
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main id="main-content" class="research-practice">
+    <section class="rp-hero">
+      <p class="rp-kicker">{copy.kicker}</p>
+      <h1>{copy.title}</h1>
+      <p class="rp-intro">{copy.intro}</p>
+      <div class="rp-stats">
+        <div><strong>{counts.cases}</strong><span>{copy.cases}</span></div>
+        <div><strong>{counts.models}</strong><span>{copy.models}</span></div>
+        <div><strong>{counts.topics}</strong><span>{copy.topics}</span></div>
+        <div><strong>{counts.sources}+</strong><span>{copy.source}</span></div>
+      </div>
+    </section>
+    <section class="rp-section" aria-labelledby="rp-sections-title">
+      <div class="rp-section-heading"><p class="rp-eyebrow">01 / RESEARCH PROGRAMMES</p><h2 id="rp-sections-title">{copy.topics}</h2></div>
+      <div class="rp-grid">
+        {researchNavigation.map((item, index) => (
+          <a class="rp-card" href={base + locale + '/research-practice/' + item.slug + '/'}>
+            <span class="rp-number">{String(index + 1).padStart(2, '0')}</span>
+            <h3>{item.title}</h3>
+            <p>{item.short}</p>
+            <strong>{copy.browse} ↗</strong>
+          </a>
+        ))}
+      </div>
+    </section>
+    <section class="rp-note">
+      <h2>{copy.evidence}</h2>
+      <p>{copy.note}</p>
+      <p class="rp-language">{copy.languageNote}</p>
+      <a href={base + 'en/governance/'}>Editorial governance ↗</a>
+      <a href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/PHASE_02_RESEARCH_METHODOLOGY.md">Research methodology ↗</a>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+.research-practice{color:#17263a}.rp-hero{padding:clamp(2.8rem,7vw,5.5rem) var(--page-gutter);background:linear-gradient(135deg,#0b1220,#17283d);color:#f7f8fa}.rp-hero,.rp-section,.rp-note{max-width:1240px;margin-inline:auto}.rp-kicker,.rp-eyebrow{font:600 .7rem var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:#c6a66a}.rp-hero h1{max-width:850px;margin:.9rem 0;font-size:clamp(2.2rem,5vw,4rem);line-height:1.08}.rp-intro{max-width:780px;color:#d6deea;line-height:1.9}.rp-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:2.5rem;background:#34465a;border:1px solid #34465a}.rp-stats div{display:grid;gap:.35rem;padding:1rem;background:#111d2d}.rp-stats strong{font-size:1.7rem;color:#e5c98e}.rp-stats span{font-size:.76rem;color:#cbd5e1}.rp-section{padding:3rem var(--page-gutter)}.rp-section-heading h2,.rp-note h2{font-size:1.7rem}.rp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.rp-card{display:block;padding:1.5rem;border:1px solid #dce3eb;background:#fff;color:#17263a;text-decoration:none;transition:border-color .2s,transform .2s}.rp-card:hover{border-color:#b89658;transform:translateY(-2px)}.rp-number{color:#9a7840;font:600 .7rem var(--font-mono)}.rp-card h3{font-size:1.2rem;margin:.8rem 0 .4rem}.rp-card p{color:#66758a;line-height:1.7}.rp-card strong{display:inline-block;margin-top:.5rem;color:#795c25;font-size:.8rem}.rp-note{padding:2rem var(--page-gutter) 4rem;border-top:1px solid #dce3eb}.rp-note p{max-width:900px;line-height:1.85;color:#5d6b7d}.rp-note a{display:inline-block;margin:1rem 1.2rem 0 0;color:#765a29}.rp-language{font-weight:700}
+@media(max-width:760px){.rp-grid{grid-template-columns:1fr}.rp-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-hero{padding-block:2.8rem}}
+</style>

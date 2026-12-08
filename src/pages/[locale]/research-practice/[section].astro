@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../../components/SiteHeader.astro';
+import { locales } from '../../../../data/locales';
+import { researchSections, researchNavigation, evidenceGuide } from '../../../../data/research-practice';
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => researchSections.map((section) => ({
+    params: { locale: locale.code, section: section.slug },
+    props: { section }
+  })));
+}
+
+const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
+const rtl = locale === 'fa' || locale === 'ar';
+const section = Astro.props.section;
+const base = import.meta.env.BASE_URL;
+const copy = {
+ en:{home:'Home',about:'About',language:'Language',back:'Research & Practice',question:'Research question',context:'Institutional and market context',analysis:'Analysis',outcomes:'Documented outcomes',limits:'Limitations and interpretation',lessons:'Transferable lessons',sources:'Primary references',status:'Evidence status',period:'Reporting period',category:'Research category',evidence:'Evidence class',sourceNote:'Source classification indicates the type of evidence, not a quality score or endorsement.',content:'Content language: English'},
+ fa:{home:'خانه',about:'درباره پروژه',language:'زبان',back:'پژوهش و کاربرد',question:'پرسش پژوهش',context:'زمینه نهادی و بازار',analysis:'تحلیل',outcomes:'نتایج مستند',limits:'محدودیت‌ها و تفسیر',lessons:'درس‌های قابل انتقال',sources:'منابع اولیه',status:'وضعیت شواهد',period:'دوره گزارش‌دهی',category:'دسته پژوهش',evidence:'طبقه شواهد',sourceNote:'طبقه‌بندی منبع نوع مدرک را نشان می‌دهد، نه امتیاز کیفیت یا تأیید محتوا.',content:'زبان محتوا: انگلیسی'},
+ ar:{home:'الرئيسية',about:'عن المشروع',language:'اللغة',back:'البحث والممارسة',question:'سؤال البحث',context:'السياق المؤسسي والسوقي',analysis:'التحليل',outcomes:'النتائج الموثقة',limits:'القيود والتفسير',lessons:'الدروس القابلة للتطبيق',sources:'المراجع الأولية',status:'حالة الأدلة',period:'فترة التقرير',category:'فئة البحث',evidence:'تصنيف الأدلة',sourceNote:'يشير تصنيف المصدر إلى نوع الدليل وليس إلى درجة جودة أو تأييد.',content:'لغة المحتوى: الإنجليزية'},
+ 'zh-cn':{home:'首页',about:'关于项目',language:'语言',back:'研究与实践',question:'研究问题',context:'机构与市场背景',analysis:'分析',outcomes:'有记录的结果',limits:'局限与解释',lessons:'可迁移的经验',sources:'主要参考资料',status:'证据状态',period:'报告期间',category:'研究类别',evidence:'证据等级',sourceNote:'来源分类表示证据类型，不代表质量评分或背书。',content:'内容语言：英语'},
+ es:{home:'Inicio',about:'Acerca del proyecto',language:'Idioma',back:'Investigación y práctica',question:'Pregunta de investigación',context:'Contexto institucional y de mercado',analysis:'Análisis',outcomes:'Resultados documentados',limits:'Limitaciones e interpretación',lessons:'Lecciones transferibles',sources:'Referencias primarias',status:'Estado de la evidencia',period:'Periodo del informe',category:'Categoría de investigación',evidence:'Clase de evidencia',sourceNote:'La clasificación indica el tipo de evidencia, no una puntuación de calidad ni un aval.',content:'Idioma del contenido: inglés'},
+ hi:{home:'मुखपृष्ठ',about:'परियोजना के बारे में',language:'भाषा',back:'शोध और व्यवहार',question:'शोध प्रश्न',context:'संस्थागत और बाज़ार संदर्भ',analysis:'विश्लेषण',outcomes:'दस्तावेज़ित परिणाम',limits:'सीमाएँ और व्याख्या',lessons:'लागू किए जा सकने वाले सबक',sources:'प्राथमिक संदर्भ',status:'साक्ष्य की स्थिति',period:'रिपोर्टिंग अवधि',category:'शोध श्रेणी',evidence:'साक्ष्य वर्ग',sourceNote:'स्रोत वर्ग साक्ष्य का प्रकार बताता है, गुणवत्ता स्कोर या समर्थन नहीं।',content:'सामग्री की भाषा: अंग्रेज़ी'},
+ fr:{home:'Accueil',about:'À propos',language:'Langue',back:'Recherche et pratique',question:'Question de recherche',context:'Contexte institutionnel et de marché',analysis:'Analyse',outcomes:'Résultats documentés',limits:'Limites et interprétation',lessons:'Enseignements transférables',sources:'Références primaires',status:'État des preuves',period:'Période de référence',category:'Catégorie de recherche',evidence:'Classe de preuve',sourceNote:'La classification indique le type de preuve, pas une note de qualité ni une approbation.',content:'Langue du contenu : anglais'}
+}[locale];
+const nav = researchNavigation;
+const evidenceNames = {A:'Official primary documentation',B:'Peer-reviewed academic research',C:'Independent institutional research',D:'Credible industry analysis',E:'Secondary commentary'};
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={section.title + ' | Banking Research & Practice'} description={section.description}>
+  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
+  <main id="main-content" class="rp-detail">
+    <nav class="rp-breadcrumb" aria-label="Breadcrumb"><a href={base + locale + '/research-practice/'}>{copy.back}</a><span aria-hidden="true">/</span><span>{section.title}</span></nav>
+    <header class="rp-detail-hero"><p class="rp-eyebrow">BANKING RESEARCH & PRACTICE / {section.slug.toUpperCase()}</p><h1>{section.title}</h1><p>{section.description}</p><p class="rp-language">{copy.content}</p></header>
+    <nav class="rp-subnav" aria-label="Research sections">{nav.map((item) => <a class:list={{active:item.slug===section.slug}} aria-current={item.slug===section.slug?'page':undefined} href={base + locale + '/research-practice/' + item.slug + '/'}>{item.short}</a>)}</nav>
+    <div class="rp-records">
+      {section.items.map((item, index) => (
+        <article class="rp-record">
+          <div class="rp-record-head"><span class="rp-record-number">{String(index + 1).padStart(2,'0')}</span><div><p class="rp-meta">{item.category}</p><h2>{item.title}</h2></div></div>
+          <div class="rp-tags"><span>{copy.status}: {item.status}</span><span>{copy.period}: {item.period}</span></div>
+          <section><h3>{copy.question}</h3><p>{item.question}</p></section>
+          <section><h3>{copy.context}</h3><p>{item.context}</p></section>
+          <section><h3>{copy.analysis}</h3><ul>{item.analysis.map((point)=><li>{point}</li>)}</ul></section>
+          <section><h3>{copy.outcomes}</h3><ul>{item.outcomes.map((point)=><li>{point}</li>)}</ul></section>
+          <section><h3>{copy.limits}</h3><ul>{item.limitations.map((point)=><li>{point}</li>)}</ul></section>
+          <section><h3>{copy.lessons}</h3><ul>{item.lessons.map((point)=><li>{point}</li>)}</ul></section>
+          <section class="rp-sources"><h3>{copy.sources}</h3><ol>{item.sources.map((source)=><li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a><span>{source.publisher} · {source.published} · {copy.evidence}: {source.evidence} — {evidenceNames[source.evidence]}</span></li>)}</ol></section>
+        </article>
+      ))}
+    </div>
+    <aside class="rp-evidence"><h2>{copy.evidence}</h2><p>{copy.sourceNote}</p><ul>{evidenceGuide.map((entry)=><li><strong>{entry.code} — {entry.label}.</strong> {entry.detail}</li>)}</ul></aside>
+  </main>
+</BaseLayout>
+<style>
+.rp-detail{max-width:1240px;margin:auto;color:#18283b}.rp-breadcrumb{display:flex;gap:.65rem;align-items:center;padding:1.2rem var(--page-gutter);font-size:.8rem;color:#68778a}.rp-breadcrumb a,.rp-subnav a{color:#765b2e}.rp-detail-hero{padding:2.6rem var(--page-gutter) 2rem;background:#101b2b;color:#f6f8fb}.rp-eyebrow{font:600 .68rem var(--font-mono);letter-spacing:.13em;color:#c5a56a}.rp-detail-hero h1{font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.12;margin:.7rem 0}.rp-detail-hero>p:not(.rp-eyebrow){max-width:850px;color:#d0d9e5;line-height:1.8}.rp-language{font-size:.78rem;font-weight:700}.rp-subnav{display:flex;gap:.55rem;flex-wrap:wrap;padding:1.1rem var(--page-gutter);border-bottom:1px solid #dce3eb}.rp-subnav a{padding:.5rem .7rem;border:1px solid #dce3eb;text-decoration:none;font-size:.76rem}.rp-subnav a.active{background:#17283d;color:#fff;border-color:#17283d}.rp-records{padding:1.4rem var(--page-gutter)}.rp-record{padding:2rem 0;border-bottom:1px solid #dce3eb}.rp-record-head{display:flex;gap:1rem;align-items:flex-start}.rp-record-number{font:600 .8rem var(--font-mono);color:#9b7a43;padding-top:.35rem}.rp-meta{font-size:.72rem;color:#8a6a34;text-transform:uppercase;letter-spacing:.08em}.rp-record h2{font-size:clamp(1.35rem,3vw,2rem);margin:.25rem 0 1rem}.rp-tags{display:flex;gap:.6rem;flex-wrap:wrap;margin:.5rem 0 1.3rem}.rp-tags span{padding:.4rem .6rem;background:#f1f4f7;color:#526175;font-size:.72rem;line-height:1.5}.rp-record section{max-width:1000px;margin:1.25rem 0}.rp-record section h3,.rp-evidence h2{font-size:1rem;color:#23364d}.rp-record p,.rp-record li,.rp-evidence li{font-size:.9rem;line-height:1.85;color:#4d5c70}.rp-record ul,.rp-evidence ul{padding-inline-start:1.3rem}.rp-sources ol{padding-inline-start:1.3rem}.rp-sources li{margin:.7rem 0}.rp-sources a{color:#765b2e;font-weight:650}.rp-sources li span{display:block;font-size:.74rem;color:#718095}.rp-evidence{margin:1rem var(--page-gutter) 3rem;padding:1.5rem;border:1px solid #dce3eb;background:#f8fafc}.rp-evidence p{color:#5c6b7e;line-height:1.8}
+@media(max-width:700px){.rp-record{padding:1.5rem 0}.rp-tags{display:grid}.rp-record p,.rp-record li{font-size:.86rem}}
+</style>

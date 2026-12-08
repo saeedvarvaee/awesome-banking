@@ -86,6 +86,9 @@ const groups = [
         <span>02 / SOFTWARE</span><h2>{catalogueLinks.software}</h2><p>{catalogueLinks.softwareDetail}</p><strong>{catalogueLinks.open} ↗</strong>
       </a>
     </section>
+      <a class="research-feature" href={import.meta.env.BASE_URL + locale + '/research-practice/'}>
+        <span>03 / APPLIED RESEARCH</span><h2>{locale === 'fa' ? 'پژوهش و کاربرد بانکداری' : locale === 'ar' ? 'البحث والممارسة المصرفية' : locale === 'zh-cn' ? '银行研究与实践' : locale === 'es' ? 'Investigación y práctica bancaria' : locale === 'hi' ? 'बैंकिंग शोध और व्यवहार' : locale === 'fr' ? 'Recherche et pratique bancaires' : 'Banking Research & Practice'}</h2><p>{locale === 'fa' ? 'مطالعات موردی بانک‌ها، تحلیل مدل‌های کسب‌وکار، تحول دیجیتال، فناوری‌های نوظهور و درس‌آموخته‌های شکست‌های عملیاتی.' : 'Evidence-based bank case studies, business-model analysis, digital transformation, emerging technologies and lessons from operational failures.'}</p><strong>{locale === 'fa' ? 'ورود به پژوهش کاربردی' : 'Explore research & practice'} ↗</strong>
+      </a>
     <section class="library-content">
       {groups.map((group) => (
         <div class="resource-group">
