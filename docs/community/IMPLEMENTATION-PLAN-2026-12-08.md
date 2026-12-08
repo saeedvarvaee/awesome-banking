@@ -49,7 +49,7 @@ The GitHub integration exposes remote repository state and file operations; it d
 The existing accepted ADR 0001 says not to introduce a production backend until there is a named operational owner, approved data-processing boundary, privacy jurisdiction, identity/email configuration, security review, backup/restore plan and deployment target. This work must respect that decision. A schema prototype or client SDK is not a deployed backend.
 
 Current options:
-- **Supabase:** best fit for a future pilot because PostgreSQL, Auth, Storage, Realtime, RLS and Edge Functions reduce integration work. Its Free plan currently documents two active projects, 500 MB database per project, 50,000 MAU, 1 GB storage, 5 GB egress and automatic pausing after one week of inactivity. The billing documentation also lists 2 million Realtime messages and 200 peak connections on Free. No production continuity or permanent zero-cost guarantee is implied.
+- **Supabase:** best fit for a future pilot because PostgreSQL, Auth, Storage, Realtime, RLS and Edge Functions reduce integration work. Its Free plan currently documents two active projects, 500 MB database per project, 50,000 MAU, 1 GB storage, 5 GB egress and automatic pausing after one week of low activity. The billing documentation also lists 2 million Realtime messages and 200 peak connections on Free. Free has no automatic backups, only one day of API/database log retention and no uptime SLA. That makes it a candidate for a controlled pilot, not a critical production service without independently tested exports, backups and recovery. No production continuity or permanent zero-cost guarantee is implied.
 - **Appwrite Cloud:** credible alternative with Auth, database, storage, functions and realtime. Its Free plan allows two projects; reaching quotas can disable API access, account creation, function execution, realtime subscriptions or uploads until limits reset. This creates abrupt feature-degradation risk.
 - **Cloudflare Workers + D1:** strongest cost-control and static-site alignment for a custom API. Current Free limits include 100,000 Worker requests/day, 10 ms CPU per invocation, 5 million D1 rows read/day, 100,000 rows written/day and 5 GB D1 storage. Exceeding daily D1 limits causes query failures until reset. It requires custom implementation of authentication, sessions, authorization, email workflows, uploads and moderation.
 - **PocketBase:** exclude from the shortlist for now. The former `pocketbase/pocketbase` GitHub repository was archived on 2026-10-26 and its README says the project moved. The documentation also warns that backward compatibility is not guaranteed before v1.0 and does not recommend it for production-critical applications. Reconsider only after the successor repository, release process, security policy and migration path have been independently verified.
@@ -85,6 +85,9 @@ Run existing repository checks plus Community-specific tests for all seven route
 
 - Supabase billing: https://supabase.com/docs/guides/platform/billing-on-supabase
 - Supabase pricing: https://supabase.com/pricing
+- Supabase free-project pausing: https://supabase.com/docs/guides/platform/free-project-pausing
+- Supabase billing and quota documentation: https://supabase.com/docs/guides/platform/billing-on-supabase
+- Appwrite Cloud Free plan and quota behavior: https://appwrite.io/docs/advanced/billing/free
 - Appwrite Free plan: https://appwrite.io/docs/advanced/billing/free
 - Appwrite pricing: https://appwrite.io/pricing
 - Cloudflare Workers limits: https://developers.cloudflare.com/workers/platform/limits/
