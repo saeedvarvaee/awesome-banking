@@ -317,6 +317,36 @@ A bank-wide risk discipline connecting strategy, governance, risk appetite, expo
 
 **Analytical discipline:** Risk measures are not interchangeable. Accounting ECL, regulatory expected loss, economic capital, VaR, expected shortfall and stress loss have different purposes, horizons, assumptions and governance. Always identify the jurisdiction, regulatory framework, portfolio perimeter, data date, confidence level, horizon, model version and limitations. Scenarios are conditional analyses, not predictions. Supervisory guidance must be read with its current version, implementation date and local adoption.
 
+### Interconnected risk from private credit and non-bank financial intermediation — 9 December 2026
+
+A bank-wide risk inventory that stops at the regulated bank's legal perimeter can miss material channels of loss and liquidity pressure. Private-credit funds, insurers, pension funds, hedge funds and other non-bank financial intermediaries (NBFIs) may be linked to banks through committed and drawn lending, subscription lines, warehouse facilities, repo, derivatives, prime brokerage, deposits, fund finance, asset servicing and common collateral. The bank may therefore face indirect exposures to a borrower or market even when the ultimate credit asset is held outside the bank.
+
+The Financial Stability Board's May 2026 report on private-credit vulnerabilities describes a market estimated at USD 1.5–2.0 trillion at end-2024 and highlights deeper interconnections with banks, insurers and private-equity firms. It identifies concerns around borrower credit quality, valuation opacity, leverage, liquidity mismatches, concentration, cross-border links and data gaps. The estimate is a dated market-size assessment, not a current valuation or a measure of bank exposure. The FSB's 2025 leverage report separately recommends more effective identification and monitoring of NBFI leverage, risk-sensitive policy measures and cross-border cooperation.
+
+**Risk transmission channels to map**
+- **Credit and counterparty risk:** direct loans, subscription facilities, NAV facilities, derivatives, guarantees, repo and unsettled trades.
+- **Collateral and wrong-way risk:** collateral values may fall at the same time that a leveraged fund's ability to meet margin calls weakens.
+- **Funding and liquidity risk:** redemptions, investor capital calls, repo haircuts, margin requirements and bank credit-line drawdowns may occur together.
+- **Valuation and model risk:** infrequent marks, model-based valuations and limited transaction data can delay recognition of deteriorating credit quality.
+- **Concentration and contagion:** several funds may depend on the same lenders, asset managers, borrowers, custodians, clearing members or liquidity providers.
+- **Data and perimeter risk:** legal-entity, fund, collateral and look-through data may be incomplete, inconsistent or reported with a lag.
+
+**Practical controls and stress tests**
+- Maintain a consolidated counterparty and connected-group view across funds, managers, special-purpose vehicles, borrowers and collateral.
+- Capture both funded exposures and contingent commitments, including undrawn facilities, margin obligations and potential close-out costs.
+- Stress a combined scenario: asset-price decline, collateral haircut increase, investor outflows, borrower downgrade, funding-market closure and simultaneous facility drawdown.
+- Challenge valuation frequency, stale marks, model inputs, independent price verification and the availability of secondary-market exit prices.
+- Set limits by counterparty, manager, strategy, asset class, geography, leverage, maturity, collateral type and liquidity horizon.
+- Report material data gaps as risk exposures in their own right. Do not infer low risk from missing look-through information.
+
+**Primary sources**
+- [FSB — Report on Vulnerabilities in Private Credit (6 May 2026)](https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/) — market structure, bank interconnections, valuation and liquidity vulnerabilities.
+- [FSB — Leverage in Nonbank Financial Intermediation: Final report (9 July 2025)](https://www.fsb.org/2025/07/leverage-in-nonbank-financial-intermediation-final-report/) — recommendations for monitoring and addressing NBFI leverage.
+- [FSB — Global Monitoring Report on Nonbank Financial Intermediation 2025](https://www.fsb.org/2025/12/global-monitoring-report-on-nonbank-financial-intermediation-2025/) — cross-jurisdictional sector monitoring and bank-NBFI linkages.
+
+**Analytical boundary:** NBFIs are heterogeneous. Do not apply a bank's prudential ratios or regulatory perimeter mechanically to a fund, insurer or asset manager. Identify the entity, activity, leverage measure, funding structure and relevant national regime before drawing conclusions.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Related project cross-references

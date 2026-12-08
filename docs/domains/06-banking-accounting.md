@@ -222,6 +222,27 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 
 **Analytical discipline:** IFRS 9 and US CECL are not identical. Accounting capital is not regulatory capital. NPL, default, forbearance and coverage definitions differ. State jurisdiction, reporting framework, period, consolidation scope and metric definition. Resource availability and effective dates can change; confirm them with the original publisher. Educational material only, not accounting, audit, investment or regulatory advice.
 
+### Current reporting developments and implementation watchlist — 9 December 2026
+
+**IFRS 18 transition is now a near-term bank-reporting programme.** IFRS 18 replaces IAS 1 for annual reporting periods beginning on or after 1 January 2027, with early application permitted. It introduces defined subtotals in the statement of profit or loss, including operating profit and profit before financing and income taxes, and requires disclosures for management-defined performance measures (MPMs) used in public communications. The transition is retrospective, so comparative-period mapping, chart-of-accounts design, consolidation rules, disclosure controls and investor-communication inventories should be tested before the first mandatory reporting period. Banks must assess the standard's requirements in light of their main business activities and the specific presentation rules for financing activities. Do not assume that a bank's operating-profit subtotal will be directly comparable with a non-financial company's subtotal.
+
+**IFRS 9 impairment remains principles-based, not a mechanical PD-times-LGD exercise.** The IASB completed its post-implementation review of IFRS 9 impairment in July 2024 and concluded that the requirements are working as intended. It identified targeted areas for possible clarification or further work, including modifications, derecognition, write-offs and credit-risk disclosures. This does not replace the existing three-stage model. Analysts should continue to examine significant increase in credit risk (SICR), reasonable and supportable forward-looking information, scenario weights, model overlays, cure policies, write-off timing and the difference between accounting ECL and prudential expected loss.
+
+**Practical implementation checks**
+- Build an IFRS 18 gap register covering reporting lines, MPMs, comparative information, management commentary, consolidation and XBRL taxonomy changes.
+- Reconcile the bank's published alternative performance measures to the new MPM disclosure requirements. Record why each measure is used and how it is calculated.
+- Re-run peer comparisons after normalising presentation changes. A change in reported subtotal is not automatically a change in underlying economics.
+- Preserve model lineage for ECL: source data, segmentation, PD/LGD/EAD, scenario design, discounting, overlays, validation, approvals and post-model monitoring.
+- Keep accounting impairment, regulatory capital treatment, supervisory asset classification and internal risk measures in separate but reconciled views.
+
+**Primary sources**
+- [IFRS 18 — Presentation and Disclosure in Financial Statements](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/) — standard overview, scope and effective date.
+- [IFRS 18 issued standard — effective date and transition](https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2025/issued/part-a/ifrs-18-presentation-and-disclosure-in-financial-statements.pdf) — authoritative text, including retrospective transition requirements.
+- [IASB post-implementation review of IFRS 9 impairment](https://www.ifrs.org/projects/completed-projects/2024/post-implementation-review-of-ifrs-9-impairment/) — completed review and areas identified for targeted follow-up.
+
+**Status discipline:** IFRS 18's effective date is a standard-level requirement, but local endorsement, adoption and filing rules vary. Verify the applicable jurisdiction and reporting framework. This watchlist is not a substitute for the issued standard or local accounting advice.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
