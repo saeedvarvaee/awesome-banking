@@ -4,7 +4,11 @@ Review date: 2026-12-05
 
 The comparison pages are static Astro routes with browser-side retrieval from public publisher APIs. No credentials, customer data or server-side proxy are required for the current public-data use cases.
 
-## 1. Global country indicators workspace\n\nThe expanded seven-language country directory, interactive Globe.gl view, searchable World Bank indicator catalogue and Frankfurter reference-rate calculator are documented in [Global Country Indicators Platform](GLOBAL_COUNTRY_INDICATORS_PLATFORM.md). That document distinguishes the shipped browser-side capabilities from the remaining analytical roadmap and records source coverage limits.\n\n## 2. Country comparison
+## 1. Global country indicators workspace
+
+The expanded seven-language country directory, interactive Globe.gl view, searchable World Bank indicator catalogue and Frankfurter reference-rate calculator are documented in [Global Country Indicators Platform](GLOBAL_COUNTRY_INDICATORS_PLATFORM.md). That document distinguishes the shipped browser-side capabilities from the remaining analytical roadmap and records source coverage limits.
+
+## 2. Country comparison
 
 ### Source and endpoint
 
