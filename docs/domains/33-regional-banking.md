@@ -14,7 +14,7 @@ A country-by-country reference to central banks, banking supervisors, financial 
 
 ## Global geographic map
 
-![United Nations geographical subregions of the world](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/United_Nations_geographical_subregions_en.svg/1600px-United_Nations_geographical_subregions_en.svg.png)
+![United Nations geographical subregions of the world](https://upload.wikimedia.org/wikipedia/commons/b/b5/United_Nations_geographical_subregions_en.svg)
 
 *UN geographical subregions. This directory groups them into practical banking research regions. Geographic grouping does not imply a shared currency, regulator or legal system.*
 

@@ -2810,7 +2810,7 @@ Vendor names are a discovery list, not a quality ranking. Product portfolios, ow
 - [Currencycloud](https://www.currencycloud.com/) — cross-border payment infrastructure.
 
 **Card issuing, acquiring and processing**
-- [Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
+- [Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/en/home), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
 
 **Standards and schemes**
 - [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [The Clearing House](https://www.theclearinghouse.org/), [EPC](https://www.europeanpaymentscouncil.eu/), [Nachа](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/committees/cpmi/overview).

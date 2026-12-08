@@ -339,7 +339,7 @@ The market is fragmented by geography, data coverage, regulated permissions, use
 - [Yapily](https://www.yapily.com/)
 - [GoCardless](https://gocardless.com/)
 - [Trustly](https://www.trustly.com/)
-- [Worldline](https://worldline.com/)
+- [Worldline](https://worldline.com/en/home)
 - [Nuvei](https://www.nuvei.com/)
 
 ### Data enrichment, identity, fraud and decisioning

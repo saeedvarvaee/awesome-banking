@@ -295,7 +295,7 @@ This domain helps readers identify who defines a term, in which context, under w
 
 These resources are useful for learning and quick orientation. Where their explanations differ from a regulator, accounting standard setter or legal text, the primary source should prevail.
 
-- [Investopedia](https://www.investopedia.com/) — broad educational explanations of financial and investment concepts.
+- [Investopedia](https://www.investopedia.com/financial-term-dictionary-4769738) — broad educational explanations of financial and investment concepts.
 - [CFA Institute](https://www.cfainstitute.org/) — investment management, ethics, portfolio construction and financial analysis.
 - [GARP](https://www.garp.org/) — risk management and financial risk terminology.
 - [PRMIA](https://prmia.org/) — professional risk management resources.
