@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { locales } from '../../../data/locales';
-import { communityRegions, getCommunityDomains } from '../../../data/community';
+import { communityRegions, getCommunityDomains, getCommunityResearchThemes } from '../../../data/community';
 export function getStaticPaths() { return locales.map((item) => ({ params: { locale: item.code } })); }
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
@@ -26,7 +26,7 @@ fr:{title:'Communauté bancaire mondiale',intro:'Relier les connaissances bancai
 };
 const t = messages[locale];
 const topics = getCommunityDomains(locale);
-const researchThemes = topics;
+const researchThemes = getCommunityResearchThemes(locale);
 const regions = communityRegions.map((item) => ({...item,name:item.names[locale]}));
 ---
 <BaseLayout lang={locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro} skipLabel={t.skip}>
