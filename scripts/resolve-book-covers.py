@@ -48,6 +48,8 @@ IMAGE_SIGNATURES = (
     (b"RIFF", ".webp"),
 )
 CURATED_OVERRIDES = {
+    # Cambridge University Press paperback cover, matched to ISBN 9781108447973.
+    "9781108447973": ("https://books.google.com/books/content?id=vtjZvQEACAAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books / Cambridge University Press"),
     # Publisher-hosted covers verified against the exact title/author record.
     "9789351425656": ("https://himpub.com/wp-content/uploads/2023/02/BI1081.jpeg", "Himalaya Publishing House"),
     "9789351426318": ("https://himpub.com/wp-content/uploads/2023/02/BI1304.jpeg", "Himalaya Publishing House"),
