@@ -18,9 +18,8 @@
       "status": "implemented-static",
       "description": "Public knowledge pages and localized editorial catalogues are generated as static assets.",
       "evidence": [
-        "astro.config.mjs",
         "src/data/knowledge.ts",
-        "src/pages/[locale]/knowledge/index.astro"
+        "docs/architecture/implementation-status-2026-12-08.md"
       ]
     },
     {
@@ -30,7 +29,7 @@
       "description": "Research themes, publication records and source metadata are published as static editorial content.",
       "evidence": [
         "src/data/research-publications.json",
-        "docs/research/RESEARCH_METHODOLOGY.md"
+        "src/data/knowledge.ts"
       ]
     },
     {
@@ -39,8 +38,8 @@
       "status": "implemented-git-review",
       "description": "Repository contributions are reviewed through Git and pull requests; no persistent public submission service is enabled.",
       "evidence": [
-        "CONTRIBUTING.md",
-        "docs/research/EDITORIAL_RESEARCH_POLICY.md"
+        "docs/architecture/README.md",
+        "src/data/knowledge.ts"
       ]
     },
     {
@@ -132,7 +131,7 @@
       "description": "No separate legal registration, accreditation, regulatory authority, appointed council or formal partnership is claimed.",
       "evidence": [
         "docs/institutional/README.md",
-        "docs/institutional/INSTITUTIONAL_CHARTER.md"
+        "docs/institutional/MEMBERSHIP_AND_EVENTS.md"
       ]
     },
     {
@@ -141,7 +140,7 @@
       "status": "proposed",
       "description": "Committee appointments, institutional membership decisions, controlled document approval and audit workflows are not implemented.",
       "evidence": [
-        "docs/institutional/GOVERNANCE_FRAMEWORK.md",
+        "docs/institutional/README.md",
         "docs/institutional/MEMBERSHIP_AND_EVENTS.md"
       ]
     },
