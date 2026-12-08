@@ -67,7 +67,7 @@ function literal(node) {
 }
 const geography = geographyNode ? geographyNode.elements.map(literal) : [];
 if (!geographyNode) failures.push('Missing literal countryGeography array.');
-if (geography.length !== 249) failures.push('Expected 249 ISO 3166-1 geography records; found ' + geography.length + '.');
+if (geography.length !== 249) failures.push('Expected 249 country/territory reference records aligned to the May 2026 ISO 3166-1 snapshot; found ' + geography.length + '.');
 
 const geographyByCode = new Map();
 const alpha3Codes = new Set();
@@ -110,7 +110,7 @@ for (const [index, feature] of features.entries()) {
 }
 if (mapAlpha2.size !== 174) failures.push('Expected 174 valid ISO alpha-2 attributes in the 1:110m polygon layer; found ' + mapAlpha2.size + '.');
 const pointOnlyCodes = geography.filter((country) => !mapAlpha2.has(country.code));
-if (pointOnlyCodes.length !== 75) failures.push('Expected 75 point-only ISO entities at 1:110m resolution; found ' + pointOnlyCodes.length + '.');
+if (pointOnlyCodes.length !== 75) failures.push('Expected 75 point-only country/territory records at 1:110m resolution; found ' + pointOnlyCodes.length + '.');
 
 const profileCodes = [...registry.matchAll(/\{code:'([A-Z]{2})'/g)].map((match) => match[1]);
 if (profileCodes.length !== 20) failures.push('Expected 20 enriched banking-country profiles; found ' + profileCodes.length + '.');
@@ -175,4 +175,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Directory globe validation passed: ' + geography.length + ' ISO geography records, ' + profileCodes.length + ' enriched banking-country profiles, ' + pointOnlyCodes.length + ' point-only entities, ' + features.length + ' polygon features (' + mapAlpha2.size + ' valid polygon ISO attributes), ' + routeChecks + ' localized country routes, sitemap parity, WebGL/fallback, keyboard/pointer interaction, camera transitions, cleanup and provenance checked.');
+console.log('Directory globe validation passed: ' + geography.length + ' country/territory reference records, ' + profileCodes.length + ' enriched banking-country profiles, ' + pointOnlyCodes.length + ' point-only country/territory records, ' + features.length + ' polygon features (' + mapAlpha2.size + ' valid polygon ISO attributes), ' + routeChecks + ' localized country routes, sitemap parity, WebGL/fallback, keyboard/pointer interaction, camera transitions, cleanup and provenance checked.');
