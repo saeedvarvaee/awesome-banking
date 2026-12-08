@@ -36,6 +36,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/resources/index.html'),
   ...locales.map((locale) => locale + '/research/index.html'),
   ...locales.map((locale) => locale + '/research/publications/index.html'),
+  ...locales.map((locale) => locale + '/community/index.html'),
   ...locales.map((locale) => locale + '/api-guides/index.html'),
   ...locales.map((locale) => locale + '/books/index.html'),
   ...locales.map((locale) => locale + '/comparisons/index.html'),
