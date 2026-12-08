@@ -145,7 +145,7 @@ const editorialNotice = {
           </a>
         ))}
       </div>
-      <p class="knowledge-results" id="search-results" aria-live="polite">{categories.length} fields</p>
+      <p class="knowledge-results" id="search-results" data-results-label={locale === 'fa' ? 'حوزه' : locale === 'ar' ? 'مجال' : locale === 'zh-cn' ? '个领域' : locale === 'es' ? 'áreas' : locale === 'hi' ? 'क्षेत्र' : locale === 'fr' ? 'domaines' : 'fields'} aria-live="polite">{categories.length} {locale === 'fa' ? 'حوزه' : locale === 'ar' ? 'مجال' : locale === 'zh-cn' ? '个领域' : locale === 'es' ? 'áreas' : locale === 'hi' ? 'क्षेत्र' : locale === 'fr' ? 'domaines' : 'fields'}</p>
       <p class="knowledge-empty" id="search-empty" hidden>{locale === 'es' ? 'No hay áreas coincidentes. Pruebe otro término.' : locale === 'hi' ? 'कोई मेल खाता क्षेत्र नहीं मिला। कोई व्यापक शब्द आज़माएँ।' : locale === 'fr' ? 'Aucun domaine correspondant. Essayez un terme plus général.' : 'No matching fields. Try a broader term.'}</p>
     </section>
     <section class="resource-overview">
@@ -185,7 +185,7 @@ const editorialNotice = {
         if (match) visible += 1;
       }
       if (empty) empty.hidden = visible > 0;
-      if (results) results.textContent = `${visible} / ${cards.length} fields`;
+      if (results) results.textContent = `${visible} / ${cards.length} ${results.dataset.resultsLabel ?? 'fields'}`;
     });
   </script>
   <style>
