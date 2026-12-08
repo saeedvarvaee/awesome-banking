@@ -10,6 +10,7 @@ on:
       - 'src/data/category-locales.ts'
       - 'src/data/locales.ts'
       - 'src/pages/**/community/**'
+      - 'src/pages/sitemap.xml.ts'
       - 'scripts/check-community-domain-coverage.mjs'
       - '.github/workflows/community-contracts.yml'
   push:
