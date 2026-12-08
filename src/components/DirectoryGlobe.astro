@@ -1,4 +1,5 @@
 ---
+import { countries, institutions } from '../data/global-banking-directory';
 interface Props { locale: string; base: string; }
 const { locale, base } = Astro.props;
 const labels = {
@@ -97,7 +98,7 @@ for (const root of roots) {
   overlay.addEventListener('pointerdown',onDown);overlay.addEventListener('pointermove',onMove);overlay.addEventListener('pointerup',onUp);overlay.addEventListener('pointercancel',onCancel);overlay.addEventListener('wheel',onWheel,{passive:false});overlay.addEventListener('keydown',onKeyDown);root.addEventListener('directory:country-focus',onFocus);
   const onClear=()=>{selected=null;draw();panel!.replaceChildren();const h=document.createElement('h3');h.textContent=root.dataset.selectLabel??'Select a country on the globe';const p=document.createElement('p');p.textContent=copy.noProfile;panel!.append(h,p);clearButton!.hidden=true;};
   clearButton?.addEventListener('click',onClear);
-  const animate=()=>{if(!visible)return;if(!dragging){yaw+=.00045;draw();}raf=requestAnimationFrame(animate);};
+  const animate=()=>{if(!visible)return;if(!dragging){yaw+=.000035;draw();}raf=requestAnimationFrame(animate);};
   const onVisibilityChange=()=>{visible=document.visibilityState==='visible';if(visible&&!raf)raf=requestAnimationFrame(animate);else if(!visible&&raf){cancelAnimationFrame(raf);raf=0;}};
   document.addEventListener('visibilitychange',onVisibilityChange);
   window.addEventListener('resize',resize);
