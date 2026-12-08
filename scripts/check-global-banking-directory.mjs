@@ -145,7 +145,7 @@ for (const source of sources) {
   }
 }
 
-const relationshipTuples = new Set();
+const relationshipTuples = new Map();
 for (const relationship of relationships) {
   if (typeof relationship.id !== 'string' || !relationship.id || typeof relationship.sourceId !== 'string' || !relationship.sourceId || typeof relationship.targetId !== 'string' || !relationship.targetId || typeof relationship.note !== 'string' || !relationship.note.trim()) {
     failures.push('Incomplete relationship record: ' + (relationship.id ?? '(unknown)'));
