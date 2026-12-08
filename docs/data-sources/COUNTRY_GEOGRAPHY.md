@@ -1,6 +1,6 @@
 # Country geography reference data
 
-The directory's baseline country and territory index is stored in `src/data/country-geography.ts`. It contains 249 ISO 3166-1 alpha-2 entities, with a small geographic reference record for each entry.
+The directory's baseline country and territory index is stored in `src/data/country-geography.ts`. It contains 249 country/territory reference records aligned to the May 2026 ISO 3166-1 alpha-2 snapshot, with a small geographic record for each entry. This is a pinned reference baseline, not a live or current-as-of-today ISO export.
 
 ## Source and licence
 
