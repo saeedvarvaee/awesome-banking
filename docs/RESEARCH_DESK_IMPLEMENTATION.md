@@ -28,7 +28,7 @@ The network illustration is explicitly illustrative. It does not encode real geo
 
 The existing Astro route continues to generate all seven locale paths. Interface copy is provided for English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French. Persian and Arabic use the route's existing RTL direction. Original researcher, institution and publication names are retained.
 
-Controls are native HTML elements with labels, keyboard focus styles and tab semantics. The responsive layout collapses to fewer columns on narrow screens and honors reduced-motion preferences. The illustration is decorative and does not carry research data.
+Controls are native HTML elements with labels, keyboard focus styles, tab-to-panel relationships, and arrow/Home/End keyboard navigation. Search normalization applies Unicode compatibility normalization and common Arabic/Persian character and diacritic normalization. The responsive layout collapses to fewer columns on narrow screens and honors reduced-motion preferences. The illustration is decorative and does not carry research data.
 
 ## Researcher directory status
 
@@ -44,7 +44,7 @@ Portraits are not embedded. Initial-based placeholders avoid incorrect image att
 - The researcher directory is not yet near the 100-profile target.
 - Researcher records are currently a compact presentation seed rather than a complete typed profile schema.
 - Publication, dataset and institutional metadata are discovery metadata; users must check the issuing source before formal citation or reuse.
-- The current filters are client-side and apply to the records rendered in each active tab. They are not a cross-catalogue search API.
+- The current filters are client-side and apply to the records rendered in each active tab. Domain metadata is available for the curated resource catalogue, datasets and the two seed researcher profiles; publication records currently support text and publication-year filtering. Filters are not a cross-catalogue search API.
 - Geographic research coverage and collaboration networks are not visualized because reliable coordinates and relationship data have not been established.
 - No production build, browser test, Lighthouse audit or screen-reader test is claimed by this document.
 
