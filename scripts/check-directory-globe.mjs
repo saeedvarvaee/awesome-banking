@@ -112,8 +112,15 @@ if (mapAlpha2.size !== 174) failures.push('Expected 174 valid ISO alpha-2 attrib
 const pointOnlyCodes = geography.filter((country) => !mapAlpha2.has(country.code));
 if (pointOnlyCodes.length !== 75) failures.push('Expected 75 point-only country/territory records at 1:110m resolution; found ' + pointOnlyCodes.length + '.');
 
-const profileCodes = [...registry.matchAll(/\{code:'([A-Z]{2})'/g)].map((match) => match[1]);
-if (profileCodes.length !== 20) failures.push('Expected 20 enriched banking-country profiles; found ' + profileCodes.length + '.');
+const countryRegistryStart = registry.indexOf('export const countries:CountryProfile[]=');
+const countryRegistryEnd = registry.indexOf('type BankSeed', countryRegistryStart);
+const countryRegistryBlock = registry.slice(countryRegistryStart, countryRegistryEnd);
+const profileCodes = [...countryRegistryBlock.matchAll(/\{code:'([A-Z]{2})'/g)].map((match) => match[1]);
+const centralBankAssociationCount = [...countryRegistryBlock.matchAll(/centralBankId:'institution-/g)].length;
+const pendingCountryCount = [...countryRegistryBlock.matchAll(/coverageStatus:'not-yet-profiled'/g)].length;
+if (profileCodes.length !== 20) failures.push('Expected 20 country registry entries; found ' + profileCodes.length + '.');
+if (centralBankAssociationCount !== 11) failures.push('Expected 11 country-level central-bank association records; found ' + centralBankAssociationCount + '.');
+if (pendingCountryCount !== 9) failures.push('Expected 9 country registry entries awaiting research; found ' + pendingCountryCount + '.');
 for (const code of profileCodes) if (!geographyByCode.has(code)) failures.push('Banking country profile has no geography record: ' + code);
 const alpha3Block = page.match(/const countryAlpha3:Record<string,string>=\{([^}]*)\}/);
 const alpha3Aliases = alpha3Block ? Object.fromEntries([...alpha3Block[1].matchAll(/([A-Z]{2}):'([A-Z]{3})'/g)].map((match) => [match[1], match[2]])) : {};
@@ -176,4 +183,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Directory globe validation passed: ' + geography.length + ' country/territory reference records, ' + profileCodes.length + ' enriched banking-country profiles, ' + pointOnlyCodes.length + ' point-only country/territory records, ' + features.length + ' polygon features (' + mapAlpha2.size + ' valid polygon ISO attributes), ' + routeChecks + ' localized country routes, sitemap parity, WebGL/fallback, keyboard/pointer interaction, camera transitions, cleanup and provenance checked.');
+console.log('Directory globe validation passed: ' + geography.length + ' country/territory reference records, ' + profileCodes.length + ' country registry entries (' + centralBankAssociationCount + ' central-bank association records, ' + pendingCountryCount + ' awaiting research), ' + pointOnlyCodes.length + ' point-only country/territory records, ' + features.length + ' polygon features (' + mapAlpha2.size + ' valid polygon ISO attributes), ' + routeChecks + ' localized country routes, sitemap parity, WebGL/fallback, keyboard/pointer interaction, camera transitions, cleanup and provenance checked.');
