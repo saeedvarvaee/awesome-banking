@@ -109,6 +109,9 @@ jobs:
       - name: Validate official institution register directory
         run: npm run test:institutions
 
+      - name: Validate Global Banking Directory data, relationships and generated routes
+        run: npm run test:directory
+
       - name: Validate open-source project catalogue and README category synchronization
         run: npm run check:projects
 
