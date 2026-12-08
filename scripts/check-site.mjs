@@ -3,6 +3,7 @@ import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ts from 'typescript';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const distRoot = path.join(projectRoot, 'dist');
@@ -12,7 +13,8 @@ const failures = [];
 let checkedLinks = 0;
 let checkedSeoDocuments = 0;
 
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const localeRegistry = await loadLocaleRegistry();
+const locales = localeRegistry.map((locale) => locale.code);
 const amlFieldGuideTitles = {
   en: 'AML, KYC and Financial Crime: Professional Field Guide',
   fa: 'راهنمای تخصصی مبارزه با پول‌شویی، احراز هویت و جرایم مالی',
@@ -22,7 +24,7 @@ const amlFieldGuideTitles = {
   hi: 'धन शोधन-रोधी, ग्राहक पहचान और वित्तीय अपराध: पेशेवर मार्गदर्शिका',
   fr: 'Lutte contre le blanchiment, KYC et criminalité financière : guide professionnel',
 };
-const requiredReadmes = ['README.md', 'README.fa.md', 'README.ar.md', 'README.zh-CN.md', 'README.es.md', 'README.hi.md', 'README.fr.md'];
+const requiredReadmes = localeRegistry.map(({ code }) => code === 'en' ? 'README.md' : code === 'zh-cn' ? 'README.zh-CN.md' : 'README.' + code + '.md');
 if (!(await exists(path.join(distRoot, 'sitemap.xml')))) failures.push('Missing SEO asset: dist/sitemap.xml');
 for (const readme of requiredReadmes) if (!(await exists(path.join(projectRoot, readme)))) failures.push('Missing language README: ' + readme);
 
@@ -366,10 +368,11 @@ for (const filePath of htmlFiles) {
   const html = await readFile(filePath, 'utf8');
   const relative = path.relative(distRoot, filePath);
   const routeLocale = locales.includes(relative.split(path.sep)[0]) ? relative.split(path.sep)[0] : 'en';
-  const expectedHtmlLang = routeLocale === 'zh-cn' ? 'zh-CN' : routeLocale;
+  const localeDefinition = localeRegistry.find((locale) => locale.code === routeLocale);
+  const expectedHtmlLang = localeDefinition?.htmlLang ?? 'en';
   const htmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1];
   const htmlDir = html.match(/<html\b[^>]*\bdir="([^"]+)"/i)?.[1];
-  const expectedDir = routeLocale === 'fa' || routeLocale === 'ar' ? 'rtl' : 'ltr';
+  const expectedDir = localeDefinition?.direction ?? 'ltr';
   if (htmlLang !== expectedHtmlLang) failures.push('Incorrect HTML language tag in ' + relative + ': expected ' + expectedHtmlLang + ', found ' + (htmlLang ?? '(missing)') + '.');
   if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
   if (relative.endsWith(path.join('knowledge', 'aml-kyc', 'field-guide', 'index.html')) && !html.includes(amlFieldGuideTitles[routeLocale])) failures.push('AML/KYC field-guide heading is not localized for ' + routeLocale + ' in ' + relative + '.');

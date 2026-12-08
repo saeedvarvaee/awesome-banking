@@ -687,7 +687,7 @@ Canvas-based charts require a separate accessible equivalent because their visua
 
 ## 13. Language, localization, and bidirectional content
 
-Awesome Banking supports English, Persian, Arabic, and Simplified Chinese. Internationalization is an accessibility requirement because language and direction affect pronunciation, reading order, navigation, and comprehension.
+Awesome Banking supports English, Persian, Arabic, Simplified Chinese, Spanish, Hindi and French. Internationalization is an accessibility requirement because language and direction affect pronunciation, reading order, navigation, and comprehension. The canonical locale registry defines each route code, HTML language tag, Open Graph locale and text direction.
 
 ### 13.1 Language metadata
 
