@@ -10,7 +10,7 @@ const origin = base.origin;
 const basePath = base.pathname.endsWith('/') ? base.pathname : base.pathname + '/';
 const expectedLocales = new Map((await loadLocaleRegistry()).map((locale) => [
   locale.code,
-  { lang: locale.code === 'zh-cn' ? 'zh-CN' : locale.code, dir: locale.direction },
+  { lang: locale.htmlLang, dir: locale.direction },
 ]));
 const sampleSuffixes = new Set([
   '',
