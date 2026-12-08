@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { categories } from '../data/knowledge';
 import { locales } from '../data/locales';
+import { researchSections } from '../data/research-practice';
 
 const site = 'https://saeedvarvaee.github.io';
 const base = site + '/awesome-banking';
@@ -21,6 +22,8 @@ export const localizedRoutePaths = [
   'localization-review/',
   'research/',
   'research/publications/',
+  'research-practice/',
+  ...researchSections.map((section) => 'research-practice/' + section.slug + '/'),
   'resources/',
   'roadmap/',
   'software/',
