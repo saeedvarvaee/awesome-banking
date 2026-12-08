@@ -824,3 +824,29 @@ This document establishes the initial design-token contract for Awesome Banking.
 The Brand Guidelines define the identity and editorial principles. This document defines how those principles become reusable implementation values. The Accessibility specification defines the conformance and testing requirements that those values and components must satisfy.
 
 As the website develops, implementation details may be refined. Changes must preserve the system's core requirements: clarity, institutional credibility, accessibility, multilingual support, consistency, and long-term maintainability.
+
+
+---
+
+## 17. Repository implementation snapshot — 2026-12-09
+
+The first shared token foundation is implemented in `src/styles/tokens.css`. It includes:
+
+- Brand primitive colors and semantic surface, text, border, action, focus, and status roles.
+- Locale-aware font-family roles for Latin, RTL, and CJK content, plus a monospace stack.
+- Shared type sizes, line heights, weights, and reading measures.
+- A 4 px spacing scale, radius scale, border widths, shadows, motion timings, z-index roles, and layout primitives.
+- A Tailwind v4 `@theme` bridge for the existing public color and font utility names.
+- Backward-compatible aliases for the CSS variables already consumed by the existing stylesheets.
+
+The implementation deliberately preserves the existing light appearance and the previous `--color-link` value. The token foundation is additive; existing page-family CSS has not been mass-rewritten to new names in this change.
+
+### Explicitly not yet complete
+
+- A dark theme is not enabled. The semantic structure makes future theme mapping possible, but dark-surface combinations have not been comprehensively implemented or contrast-tested.
+- Local font files and subset loading are not added by this change. The font stacks provide fallbacks only.
+- Existing component styles still contain raw color, spacing, and typography values. Migration must be incremental and evidence-led.
+- A full foreground/background contrast matrix and manual assistive-technology review remain release tasks.
+- Component-specific tokens should be added only when repeated, verified component needs justify them.
+
+The token contract has automated regression tests in `scripts/lib/design-tokens.test.mjs`, executed by the repository's existing `npm run test:unit` command. Passing those tests verifies token presence and compatibility contracts, not full visual conformance or WCAG compliance.
