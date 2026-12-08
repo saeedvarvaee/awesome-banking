@@ -1,34 +1,38 @@
 # Professional Development and Voluntary Competency Frameworks
 
-**Status:** Proposed design; no accreditation or professional certification authority is claimed.  
-**Version:** 0.1.0 | **Prepared:** 2026-12-08
+**Status:** Proposed design; no accreditation or professional certification authority is claimed.
+**Version:** 0.2.0 | **Prepared:** 2026-12-08
 
 ## Purpose and boundaries
+
 The proposed programme may provide structured learning and open competency maps. It must not imply professional licensing, regulatory approval, university credit, academic accreditation or international recognition.
 
 A certificate of attendance or completion records participation in a defined activity. It is not a professional licence and does not prove occupational competence unless a disclosed assessment supports that limited claim.
 
-## Programme concepts
-| Programme | Indicative outcomes | Possible evidence |
-|---|---|---|
-| Banking Fundamentals | Explain bank balance sheets, income, funding, lending, payments and risks | Applied case and examination |
-| Digital Banking | Assess channels, customer journeys, platform economics and operating models | Service blueprint |
-| Banking Technology | Explain core systems, APIs, data architecture, cloud and integration | Architecture critique |
-| Banking Risk Management | Identify credit, market, liquidity, operational and conduct risks | Risk register and scenario |
-| Financial Innovation | Evaluate business models, value propositions and control trade-offs | Innovation assessment |
-| AI in Banking | Explain model lifecycle, governance, validation and human oversight | Model-risk case |
-| Blockchain and Tokenization | Distinguish DLT, token claims, custody, settlement and legal rights | Design and risk review |
-| Banking Research | Formulate questions, assess evidence, design methods and disclose limits | Reproducible research brief |
-| Banking Leadership | Evaluate strategy, governance, change and execution | Strategy memo |
+## Proposed programme specifications
 
-These are programme concepts, not courses currently available.
+These are curriculum concepts, not currently available courses. Hours are planning ranges and must be validated against actual learner effort before advertising.
+
+| Programme | Indicative outcomes and curriculum | Prerequisites | Indicative hours | Evidence |
+|---|---|---|---:|---|
+| Banking Fundamentals | Balance sheets, funding, lending, payments, income and core risks | None | 12–18 | Applied case and examination |
+| Digital Banking | Channels, customer journeys, platform economics, operating models and service design | Banking fundamentals recommended | 12–18 | Service blueprint |
+| Banking Technology | Core systems, APIs, data architecture, cloud, cybersecurity and integration | Basic digital literacy | 15–24 | Architecture critique |
+| Banking Risk Management | Credit, market, liquidity, operational, conduct risk, controls and scenarios | Banking fundamentals | 18–24 | Risk register and scenario |
+| Financial Innovation | Value propositions, business models, product governance and control trade-offs | Introductory finance | 12–18 | Innovation assessment |
+| AI in Banking | Data quality, model lifecycle, validation, explainability, human oversight and model risk | Basic data literacy | 12–20 | Model-risk case |
+| Blockchain and Tokenization | DLT, token claims, custody, settlement, legal rights, smart-contract and operational risk | Introductory finance and technology | 12–20 | Design and risk review |
+| Banking Research | Research questions, evidence, methods, reproducibility, ethics and limitations | Basic research literacy | 15–24 | Reproducible research brief |
+| Banking Leadership | Strategy, governance, organisational change, execution and accountability | Relevant experience | 12–18 | Strategy memo |
 
 ## Programme specification
+
 Before advertising a course, publish target audience, prerequisites, measurable outcomes, syllabus, learning hours, delivery format, instructor qualifications, materials, assessment, pass criteria, accessibility, fee and refund terms, certificate wording, data handling, complaints route and version.
 
 Learning hours must reflect actual learner effort. Instructor qualifications must be checked. Guest speakers are not automatically instructors or endorsers.
 
 ## Framework classifications
+
 - Educational framework: curriculum map or learning guide.
 - Voluntary professional framework: non-mandatory competency and evidence description.
 - Industry recommendation: proposal after documented consultation; not binding.
@@ -39,8 +43,13 @@ Learning hours must reflect actual learner effort. Instructor qualifications mus
 Publication alone creates none of the latter three statuses.
 
 ## Assessment and certificate controls
+
 Assessment must map to stated outcomes and use documented criteria. High-stakes assessment requires proportionate integrity controls, accommodations, appeals and moderation. A quiz alone does not establish broad professional competence.
 
 Permitted certificate wording identifies activity, provider, participant, completion date, evidenced hours, assessment type and verification method. Avoid licensed, accredited, certified professional or internationally recognised unless the authority and scope are documented.
 
 Do not issue certificates, collect fees or accept enrolments under a future institute identity until provider, contracts, consumer terms, tax, instructors, privacy and refund processes are ready.
+
+## Quality assurance and review
+
+Each programme should have a named academic owner, version, review date, learning-outcome map, assessment blueprint, instructor eligibility criteria, learner feedback, complaints and appeal process, accessibility review and withdrawal procedure. Review after material regulatory or technological change and at least every two years once operational.
