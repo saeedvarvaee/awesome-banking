@@ -441,7 +441,7 @@ const durationOf = (path: LearningPath) => isFa ? path.duration : path.enDuratio
 const projectOf = (path: LearningPath) => isFa ? path.project : path.enProject;
 const toolsOf = (path: LearningPath) => isFa ? path.tools : path.enTools;
 const careersOf = (path: LearningPath) => isFa ? path.careers : path.enCareers;
-const nodeTitle = (node: LearningNode) => isFa ? node[0] : node[3].replace(/^\\d+-/, '').replaceAll('-', ' ').replace(/\\b\\w/g, (letter) => letter.toUpperCase());
+const nodeTitle = (node: LearningNode) => isFa ? node[0] : node[3].split('-').slice(1).map((part) => part.charAt(0).toUpperCase() + part.slice(1)).join(' ');
 const nodeText = (node: LearningNode) => isFa ? node[1] : node[2];
 const stageTitle = (stage: LearningStage) => isFa ? stage.fa : stage.en;
 const categoryLabel = (group: 'student' | 'professional') => group === 'student' ? copy.students : copy.pros;
