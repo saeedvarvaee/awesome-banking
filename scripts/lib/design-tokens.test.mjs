@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
 const css = readFileSync(new URL('../../src/styles/tokens.css', import.meta.url), 'utf8');
+const globalCss = readFileSync(new URL('../../src/styles/global.css', import.meta.url), 'utf8');
 
 const hasToken = (name) => new RegExp('(^|\\n)\\s*--' + name + '\\s*:', 'm').test(css);
 const tokenValue = (name) => {
@@ -59,5 +60,18 @@ test('shared typography, spacing, shape, motion and layout scales are present', 
 test('Tailwind theme bridge keeps the existing public color utilities', () => {
   for (const name of ['color-ink', 'color-slate', 'color-panel', 'color-paper', 'color-warm', 'color-gold', 'color-muted', 'color-border', 'color-link']) {
     assert.equal(hasToken(name), true, 'Missing @theme color: --' + name);
+  }
+});
+
+test('global document foundation consumes semantic tokens', () => {
+  for (const contract of [
+    'background: var(--color-surface-canvas)',
+    'color: var(--color-text-primary)',
+    'font-family: var(--font-sans)',
+    'line-height: var(--type-line-body)',
+    'background: var(--color-surface-primary)',
+    'color: var(--color-action-accent)',
+  ]) {
+    assert.equal(globalCss.includes(contract), true, 'Global styles must consume ' + contract);
   }
 });
