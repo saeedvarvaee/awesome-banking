@@ -53,7 +53,7 @@ const locale = Astro.props.locale ?? 'en';
       <div class="gcp-fx-result" data-fx-result aria-live="polite">—</div>
       <p class="gcp-disclaimer" data-i18n="fxNote">These are published reference rates, not live executable market prices. The provider's latest available business-day observation date is displayed.</p>
     </section>
-    <footer class="gcp-footnotes"><span>Sources: <a href="https://api.worldbank.org/v2/" target="_blank" rel="noopener noreferrer">World Bank Indicators API v2</a> · <a href="https://www.worldbank.org/en/about/unit/ country-classifications" target="_blank" rel="noopener noreferrer">World Bank country classifications</a> · <a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter API</a> · <a href="https://github.com/deldesierto/geo-countries" target="_blank" rel="noopener noreferrer">GeoJSON country boundaries</a></span><span data-last-updated>Provider observations are shown with their own dates.</span></footer>
+    <footer class="gcp-footnotes"><span>Sources: <a href="https://api.worldbank.org/v2/" target="_blank" rel="noopener noreferrer">World Bank Indicators API v2</a> · <a href="https://www.worldbank.org/en/about/unit/country-classifications" target="_blank" rel="noopener noreferrer">World Bank country classifications</a> · <a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer">Frankfurter API</a> · <a href="https://github.com/deldesierto/geo-countries" target="_blank" rel="noopener noreferrer">GeoJSON country boundaries</a></span><span data-last-updated>Provider observations are shown with their own dates.</span></footer>
   </div>
 </section>
 
@@ -93,6 +93,9 @@ if (root) {
   const countryUrl=(codes:string)=>api+'/country/'+codes+'/indicator/';
   const safe=(s:any)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
   const knownTerritories=new Set(['HKG','MAC','PRI','XKX','PSE']);
+  const currencyCache=new Map<string,string>();
+  const regionColors:Record<string,string>={'AFR':'rgba(91,164,139,.34)','EAS':'rgba(83,150,210,.34)','ECS':'rgba(141,119,203,.34)','LCN':'rgba(211,143,83,.34)','MEA':'rgba(194,118,135,.34)','NAC':'rgba(99,157,196,.34)','SAS':'rgba(197,166,91,.34)'};
+  const regionByIso=new Map<string,string>();
   function renderProfile(c:any){
     active=c;el('[data-profile-flag]').textContent=flag(c);el('[data-profile-name]').textContent=localized(c);
     el('[data-profile-region]').textContent=c.name+(knownTerritories.has(c.id)?' · Territory / special administrative economy':' · World Bank economy');
@@ -101,7 +104,7 @@ if (root) {
     el('[data-profile-currency]').textContent='—';el('[data-profile-iso]').textContent=(c.iso2Code||'—')+' / '+(c.id||'—');
     el<HTMLButtonElement>('[data-add-profile]').disabled=false;
     if(c.iso2Code) fetch(api+'/country/'+c.id+'/indicator/SP.POP.TOTL?format=json&per_page=1').then(r=>r.json()).then(j=>{const v=j?.[1]?.find((x:any)=>x.value!=null);if(active?.id===c.id)el('[data-profile-population]').textContent=v?fmt(v.value)+' ('+v.date+')':'Not reported';}).catch(()=>{});
-    fetch('https://restcountries.com/v3.1/alpha/'+(c.iso2Code||'')).then(r=>r.ok?r.json():[]).then(j=>{const x=j?.[0];if(active?.id===c.id&&x?.currencies){const vals=Object.entries(x.currencies).map(([k,v]:any)=>k+' '+(v.name||'')).join(', ');el('[data-profile-currency]').textContent=vals||'—';}}).catch(()=>{});
+    if(currencyCache.has(c.iso2Code)){el('[data-profile-currency]').textContent=currencyCache.get(c.iso2Code)!;}else fetch('https://restcountries.com/v3.1/alpha/'+(c.iso2Code||'')+'?fields=currencies').then(r=>r.ok?r.json():[]).then(j=>{const x=Array.isArray(j)?j[0]:j;if(x?.currencies){const vals=Object.entries(x.currencies).map(([k,v]:any)=>k+' '+(v.name||'')).join(', ');currencyCache.set(c.iso2Code,vals);if(active?.id===c.id)el('[data-profile-currency]').textContent=vals||'—';}}).catch(()=>{if(active?.id===c.id)el('[data-profile-currency]').textContent='Not available'});
     el('[data-globe-selection]').textContent=localized(c)+' · '+c.id;
   }
   function renderSelected(){
@@ -115,7 +118,7 @@ if (root) {
     const found=countries.filter(c=>c.region?.id!=='NA'&&(!r||c.region?.value===r)&&(!i||c.incomeLevel?.value===i)&&(!q||normalize([c.name,localized(c),c.id,c.iso2Code,c.capitalCity].join(' ')).includes(q))).sort((a,b)=>localized(a).localeCompare(localized(b),locale));
     el('[data-country-count]').textContent=fmt(found.length)+' / '+fmt(countries.length);
     el('[data-country-summary]').textContent=fmt(found.length)+' results · '+fmt(countries.length)+' World Bank economies';
-    el('[data-country-list]').innerHTML=found.slice(0,300).map(c=>'<button type="button" class="gcp-country-row" data-country="'+safe(c.id)+'" aria-pressed="'+selected.has(c.id)+'"><span class="gcp-country-flag">'+safe(flag(c))+'</span><span class="gcp-country-name">'+safe(localized(c))+'</span><small>'+safe(c.iso2Code||c.id)+'</small></button>').join('')||'<p class="gcp-empty">No matching economies. Clear or change filters.</p>';
+    el('[data-country-list]').innerHTML=found.slice(0,300).map(c=>'<button type="button" class="gcp-country-row" data-country="'+safe(c.id)+'" aria-pressed="'+selected.has(c.id)+'"><span class="gcp-country-flag">'+safe(flag(c))+'</span><span class="gcp-country-name">'+safe(localized(c))+'</span><small>'+safe((c.iso2Code||'—')+' / '+c.id)+'</small></button>').join('')||'<p class="gcp-empty">No matching economies. Clear or change filters.</p>';
     root.querySelectorAll<HTMLButtonElement>('[data-country]').forEach(b=>b.addEventListener('click',()=>{const c=countries.find(x=>x.id===b.dataset.country);if(c){renderProfile(c);addCountry(c)}}));
   }
   function fillFilter(selector:string,values:string[]){const select=el<HTMLSelectElement>(selector);for(const v of values.filter(Boolean).sort()){const o=document.createElement('option');o.value=v;o.textContent=v;select.append(o)}}
@@ -124,6 +127,7 @@ if (root) {
       const res=await fetch(api+'/country?format=json&per_page=400');if(!res.ok)throw Error('World Bank country endpoint '+res.status);
       const data=await res.json();if(!Array.isArray(data?.[1]))throw Error('Unexpected country response');
       countries.push(...data[1].filter((c:any)=>c.region?.id!=='NA'&&c.id&&c.name));
+      countries.forEach(c=>regionByIso.set(c.id,c.region?.id||''));
       fillFilter('[data-region-filter]',[...new Set(countries.map(c=>c.region?.value))]);fillFilter('[data-income-filter]',[...new Set(countries.map(c=>c.incomeLevel?.value))]);
       renderCountries();setStatus(countries.length+' economies loaded');
       loadGlobe();
@@ -162,9 +166,9 @@ if (root) {
   function exportCsv(){if(!comparisonRows.length)return;const head=['country','iso2','iso3','indicator_code','year','value','unit','source'];const rows=comparisonRows.map(x=>[x.country,x.code,x.iso3,x.indicator,x.year,x.value??'',x.unit,'World Bank']);const csv=[head,...rows].map(row=>row.map((v:any)=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='country-indicator-comparison.csv';a.click();URL.revokeObjectURL(a.href)}
   async function loadGlobe(){
     const host=el<HTMLElement>('[data-globe]');try{
-      const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ 'https://esm.sh/globe.gl@2.45.0'),fetch('https://raw.githubusercontent.com/deldesierto/geo-countries/master/data/countries.geojson')]);
+      const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ 'https://esm.sh/globe.gl@2.45.0'),fetch('https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson')]);
       if(!geoRes.ok)throw Error('Country boundaries unavailable');const geo=await geoRes.json();const Globe=(mod as any).default||mod;
-      const globe=Globe()(host).width(host.clientWidth).height(host.clientHeight).backgroundColor('rgba(0,0,0,0)').globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg').bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png').showAtmosphere(true).atmosphereColor('#6faeea').atmosphereAltitude(.17).polygonsData(geo.features||[]).polygonAltitude(.008).polygonCapColor((d:any)=>{const code=d.properties?.ISO_A3||d.properties?.ADM0_A3;return selected.has(code)?'rgba(214,173,104,.72)':'rgba(83,150,210,.23)'}).polygonSideColor(()=>'rgba(90,145,200,.12)').polygonStrokeColor(()=>'rgba(177,204,232,.55)').onPolygonClick((d:any)=>{const code=d.properties?.ISO_A3||d.properties?.ADM0_A3;const c=countries.find(x=>x.id===code);if(c){renderProfile(c);addCountry(c)}}).onPolygonHover((d:any)=>{host.style.cursor=d?'pointer':'grab'});
+      const globe=Globe()(host).width(host.clientWidth).height(host.clientHeight).backgroundColor('rgba(0,0,0,0)').globeImageUrl('https://unpkg.com/three-globe/example/img/earth-night.jpg').bumpImageUrl('https://unpkg.com/three-globe/example/img/earth-topology.png').showAtmosphere(true).atmosphereColor('#6faeea').atmosphereAltitude(.17).polygonsData(geo.features||[]).polygonAltitude(.008).polygonCapColor((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3']||d.properties?.ADM0_A3;return selected.has(code)?'rgba(214,173,104,.78)':regionColors[regionByIso.get(code)||'']||'rgba(83,150,210,.20)'}).polygonLabel((d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3'];const c=countries.find(x=>x.id===code);return c?'<b>'+safe(localized(c))+'</b><br/>'+safe(c.region?.value||''):'<b>'+safe(d.properties?.name||'')+'</b>'}).polygonSideColor(()=>'rgba(90,145,200,.12)').polygonStrokeColor(()=>'rgba(177,204,232,.55)').onPolygonClick((d:any)=>{const code=d.properties?.ISO_A3||d.properties?.ADM0_A3;const c=countries.find(x=>x.id===code);if(c){renderProfile(c);addCountry(c)}}).onPolygonHover((d:any)=>{host.style.cursor=d?'pointer':'grab'});
       globe.controls().autoRotate=true;globe.controls().autoRotateSpeed=.28;globe.controls().enableDamping=true;
       el('[data-globe]').querySelector('.gcp-globe-fallback')?.remove();
       el('[data-reset-globe]').addEventListener('click',()=>{globe.pointOfView({lat:18,lng:0,altitude:2.4},900)});
