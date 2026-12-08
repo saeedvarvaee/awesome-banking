@@ -190,14 +190,14 @@ if (root) {
   }
   async function loadCurrencies(){
     if(currenciesLoaded)return;currenciesLoaded=true;
-    try{const res=await fetch('https://api.frankfurter.dev/v1/currencies');if(!res.ok)throw Error('Currency list unavailable');const data=await res.json();const codes=Object.keys(data).sort();for(const selector of ['[data-fx-from]','[data-fx-to]']){const s=el<HTMLSelectElement>(selector);s.innerHTML='';codes.forEach(code=>{const o=document.createElement('option');o.value=code;o.textContent=code+' · '+data[code];s.append(o)})}el<HTMLSelectElement>('[data-fx-from]').value='USD';el<HTMLSelectElement>('[data-fx-to]').value='EUR';await convert()}
+    try{const res=await fetch('https://api.frankfurter.dev/v2/currencies');if(!res.ok)throw Error('Currency list unavailable');const data=await res.json();const currencies=(Array.isArray(data)?data:[]).filter((x:any)=>x.iso_code).sort((a:any,b:any)=>a.iso_code.localeCompare(b.iso_code));for(const selector of ['[data-fx-from]','[data-fx-to]']){const s=el<HTMLSelectElement>(selector);s.innerHTML='';currencies.forEach((currency:any)=>{const o=document.createElement('option');o.value=currency.iso_code;o.textContent=currency.iso_code+' · '+(currency.name||currency.iso_code);s.append(o)})}el<HTMLSelectElement>('[data-fx-from]').value='USD';el<HTMLSelectElement>('[data-fx-to]').value='EUR';await convert()}
     catch(e){currenciesLoaded=false;el('[data-fx-result]').textContent=m.currencyError+': '+String(e)}
   }
   async function convert(){
     const amount=Number(el<HTMLInputElement>('[data-fx-amount]').value),from=el<HTMLSelectElement>('[data-fx-from]').value,to=el<HTMLSelectElement>('[data-fx-to]').value;
     if(!Number.isFinite(amount)||amount<0){el('[data-fx-result]').textContent=m.amountError;return}
     if(from===to){el('[data-fx-result]').textContent=fmt(amount)+' '+to+' · same currency';return}
-    try{const res=await fetch('https://api.frankfurter.dev/v1/latest?base='+encodeURIComponent(from)+'&symbols='+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const rate=d.rates?.[to];const value=rate==null?null:amount*rate;el('[data-fx-result]').textContent=value==null?m.noRate:fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter / ECB reference data (rate '+fmt(rate)+')'}
+    try{const res=await fetch('https://api.frankfurter.dev/v2/rate/'+encodeURIComponent(from)+'/'+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const rate=d.rate;const value=rate==null?null:amount*rate;el('[data-fx-result]').textContent=value==null?m.noRate:fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter blended reference rate (rate '+fmt(rate)+')'}
     catch(e){el('[data-fx-result]').textContent='Reference rate unavailable: '+String(e)}
   }
   el('[data-indicator-search]').addEventListener('focus',loadIndicators);
