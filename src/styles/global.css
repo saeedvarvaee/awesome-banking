@@ -943,3 +943,9 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
   .books-page[data-domain="books"] .book-card { transition:none; }
   .books-page[data-domain="books"] .book-card:hover { transform:none; }
 }
+
+/* Careers guide headings sit on a light editorial surface. Keep their text
+dark enough for WCAG 2.2 AA even when older scoped component rules load later. */
+.careers-full-guide .careers-markdown-content h4 {
+  color: #243247 !important;
+}

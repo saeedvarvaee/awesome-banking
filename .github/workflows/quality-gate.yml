@@ -76,6 +76,9 @@ jobs:
       - name: Validate comparison tools and standards guides
         run: npm run check:comparison
 
+      - name: Validate global country platform contracts
+        run: npm run check:global-country-platform
+
       - name: Run Astro type checks
         run: npm run check
 
@@ -143,6 +146,7 @@ jobs:
           node --check scripts/check-domain-docs.mjs &&
           node --check scripts/check-catalogues.mjs &&
           node --check scripts/check-comparison-guides.mjs &&
+          node --check scripts/check-global-country-platform.mjs &&
           node --check scripts/check-governance.mjs &&
           node --check scripts/check-institutional-framework.mjs &&
           node --check scripts/check-site.mjs &&

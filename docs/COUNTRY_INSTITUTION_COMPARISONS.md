@@ -4,7 +4,11 @@ Review date: 2026-12-05
 
 The comparison pages are static Astro routes with browser-side retrieval from public publisher APIs. No credentials, customer data or server-side proxy are required for the current public-data use cases.
 
-## 1. Country comparison
+## 1. Global country indicators workspace
+
+The expanded seven-language country directory, interactive Globe.gl view, searchable World Bank indicator catalogue and Frankfurter reference-rate calculator are documented in [Global Country Indicators Platform](GLOBAL_COUNTRY_INDICATORS_PLATFORM.md). That document distinguishes the shipped browser-side capabilities from the remaining analytical roadmap and records source coverage limits.
+
+## 2. Country comparison
 
 ### Source and endpoint
 
@@ -31,7 +35,7 @@ The indicator code and unit are visible in the result. The user selects one obse
 
 GDP in current US dollars is not PPP-adjusted and is not a measure of household welfare. GDP growth, inflation, credit-to-GDP, branch density and account ownership measure different constructs and must not be combined into an unqualified score.
 
-## 2. Institution-level financial comparison
+## 3. Institution-level financial comparison
 
 ### Source and endpoint
 
@@ -57,7 +61,7 @@ The page is deliberately limited to FDIC-insured US institutions. It does not cl
 
 The FDIC API documentation currently states that users are not required to register for a key for every query, while also offering key registration. This page sends no API key. Recheck current access policy and rate limits before production or high-volume use.
 
-## 3. Global institutional register comparison
+## 4. Global institutional register comparison
 
 The page also compares the repository's curated official institution-register directory. It uses records from `src/data/institution-directories.ts` and displays:
 
@@ -71,7 +75,7 @@ The page also compares the repository's curated official institution-register di
 
 This view compares directory records and access characteristics. It is not a consolidated register of licensed entities and does not certify an institution's current licence, legal status or permitted activities. Confirm those facts directly with the competent authority.
 
-## 4. Runtime behavior and failure handling
+## 5. Runtime behavior and failure handling
 
 - All requests are HTTPS GET requests to the named publishers.
 - User selections are bounded: 2–8 economies, up to 4 FDIC banks, and up to 3 institution registers.
@@ -83,7 +87,7 @@ This view compares directory records and access characteristics. It is not a con
 - No API credentials, user accounts or sensitive data are stored in the repository.
 - The pages do not claim that an API is always available. Publisher uptime, CORS policy, rate limits and response schemas can change.
 
-## 5. Analytical limitations
+## 6. Analytical limitations
 
 - Country indicators differ in definition, source, coverage and revision schedule.
 - A country-year value is only comparable after checking the provider's metadata and methodology.
@@ -92,7 +96,7 @@ This view compares directory records and access characteristics. It is not a con
 - Official register directory metadata does not substitute for checking the legal entity's current status at the competent authority.
 - These tools are descriptive research aids, not credit ratings, investment advice, legal opinions or supervisory assessments.
 
-## 6. Primary references
+## 7. Primary references
 
 - World Bank Indicators API: https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation
 - World Bank indicator metadata: https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries

@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { locales } from '../../../data/locales';
 import { institutionDirectories } from '../../../data/institution-directories';
+import GlobalCountryPlatform from '../../../components/GlobalCountryPlatform.astro';
 
 export function getStaticPaths() {
   return locales.map((item) => ({ params: { locale: item.code } }));
@@ -12,7 +13,7 @@ const locale = Astro.params.locale ?? 'en';
 const rtl = locale === 'fa' || locale === 'ar';
 const copy = {
   en: {
-    title: 'Country & Institution Comparisons',
+    title: 'Country Indicators Comparison',
     intro: 'Explore comparable country indicators from the World Bank and compare US insured-bank balance-sheet snapshots from the FDIC. Every result retains its source, identifier, unit and observation period.',
     home: 'Home', about: 'About', language: 'Language',
     countryTitle: 'Country indicator comparison', countryIntro: 'Select two to eight economies, one documented World Bank indicator and a single observation year. The comparison uses the same indicator and year for every selected economy.',
@@ -34,7 +35,7 @@ const copy = {
     translate: 'Automatic translation is a convenience; original publisher definitions take precedence.'
   },
   fa: {
-    title: 'مقایسه کشورها و نهادهای مالی',
+    title: 'مقایسه شاخص‌های کشورها',
     intro: 'شاخص‌های قابل مقایسه کشورها را از بانک جهانی بررسی کنید و صورت وضعیت مالی بانک‌های بیمه‌شده آمریکا را بر پایه داده‌های FDIC مقایسه کنید. هر نتیجه همراه با منبع، شناسه، واحد و دوره مشاهده نمایش داده می‌شود.',
     home: 'خانه', about: 'درباره پروژه', language: 'زبان',
     countryTitle: 'مقایسه شاخص‌های کشورها', countryIntro: 'دو تا هشت اقتصاد، یک شاخص مستند بانک جهانی و یک سال مشاهده انتخاب کنید. برای همه کشورها از همان شاخص و همان سال استفاده می‌شود.',
@@ -56,7 +57,7 @@ const copy = {
     translate: 'ترجمه خودکار صرفاً برای سهولت است و تعریف اصلی ناشر اولویت دارد.'
   },
   ar: {
-    title: 'مقارنة البلدان والمؤسسات المالية',
+    title: 'مقارنة مؤشرات الدول',
     intro: 'استكشف مؤشرات البلدان من البنك الدولي وقارن لقطات الميزانيات للبنوك الأمريكية المؤمّنة وفق بيانات FDIC. يحتفظ كل ناتج بالمصدر والمعرّف والوحدة وفترة الرصد.',
     home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة',
     countryTitle: 'مقارنة مؤشرات البلدان', countryIntro: 'اختر اقتصادين إلى ثمانية اقتصادات ومؤشراً موثقاً من البنك الدولي وسنة رصد واحدة. يُستخدم المؤشر والسنة نفسيهما لجميع الاقتصادات.',
@@ -78,7 +79,7 @@ const copy = {
     translate: 'الترجمة الآلية للتيسير فقط؛ وتظل تعريفات الناشر الأصلية هي المرجع.'
   },
   'zh-cn': {
-    title: '国家与金融机构比较',
+    title: '国家指标比较',
     intro: '使用世界银行公开指标比较经济体，并依据 FDIC 数据比较美国受保存款机构的资产负债表快照。每项结果均保留来源、标识符、单位和观测期。',
     home: '首页', about: '关于项目', language: '语言',
     countryTitle: '国家指标比较', countryIntro: '选择 2 至 8 个经济体、一个有文档依据的世界银行指标和同一个观测年份。所有经济体使用相同指标和年份。',
@@ -100,7 +101,7 @@ const copy = {
     translate: '自动翻译仅供阅读便利；技术解释以发布机构原始定义为准。'
   },
   es: {
-    title: 'Comparación de países e instituciones',
+    title: 'Comparación de indicadores por país',
     intro: 'Explore indicadores comparables de países del Banco Mundial y compare balances de bancos estadounidenses asegurados mediante datos de la FDIC. Cada resultado conserva su fuente, identificador, unidad y período de observación.',
     home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma',
     countryTitle: 'Comparación de indicadores nacionales', countryIntro: 'Seleccione entre dos y ocho economías, un indicador documentado del Banco Mundial y un único año de observación. Todas las economías utilizan el mismo indicador y año.',
@@ -122,7 +123,7 @@ const copy = {
     translate: 'La traducción automática es una ayuda; prevalecen las definiciones originales del editor.'
   },
   hi: {
-    title: 'देश और वित्तीय संस्थान तुलना',
+    title: 'देशों के संकेतकों की तुलना',
     intro: 'विश्व बैंक के सार्वजनिक संकेतकों से देशों की तुलना करें और FDIC डेटा के आधार पर अमेरिका के बीमित बैंकों की बैलेंस-शीट तुलना देखें। हर परिणाम में स्रोत, पहचानकर्ता, इकाई और अवलोकन अवधि शामिल है।',
     home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा',
     countryTitle: 'देश संकेतक तुलना', countryIntro: 'दो से आठ अर्थव्यवस्थाएँ, विश्व बैंक का एक दस्तावेज़ित संकेतक और एक ही अवलोकन वर्ष चुनें। सभी अर्थव्यवस्थाओं के लिए वही संकेतक और वर्ष उपयोग होगा।',
@@ -144,7 +145,7 @@ const copy = {
     translate: 'स्वचालित अनुवाद सुविधा के लिए है; मूल प्रकाशक परिभाषाएँ ही प्राथमिक हैं।'
   },
   fr: {
-    title: 'Comparaison des pays et des institutions',
+    title: 'Comparaison des indicateurs des pays',
     intro: 'Explorez les indicateurs comparables des pays de la Banque mondiale et comparez les bilans des banques américaines assurées à partir des données FDIC. Chaque résultat conserve sa source, son identifiant, son unité et sa période d’observation.',
     home: 'Accueil', about: 'À propos', language: 'Langue',
     countryTitle: 'Comparaison des indicateurs nationaux', countryIntro: 'Sélectionnez de deux à huit économies, un indicateur documenté de la Banque mondiale et une seule année d’observation. Le même indicateur et la même année sont utilisés pour toutes les économies.',
@@ -192,6 +193,8 @@ const indicators = [
         </div>
       </div>
     </section>
+
+    <GlobalCountryPlatform locale={locale} />
 
     <section class="comparison-section" aria-labelledby="country-compare-title">
       <div class="comparison-container">
