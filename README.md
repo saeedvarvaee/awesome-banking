@@ -20,7 +20,7 @@
 
 **Languages:** English · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
-[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Country & Institution Comparisons](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [API & Standards Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) · [Editorial Governance](https://saeedvarvaee.github.io/awesome-banking/en/governance/) · [Release & Data Updates](https://saeedvarvaee.github.io/awesome-banking/en/updates/)
+[Explore the Website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open Knowledge Hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse Resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Research & Data](https://saeedvarvaee.github.io/awesome-banking/en/research/) · [Institution Registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/) · [Country Indicators Comparison](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [API & Standards Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Development Roadmap](https://saeedvarvaee.github.io/awesome-banking/en/roadmap/) · [Editorial Governance](https://saeedvarvaee.github.io/awesome-banking/en/governance/) · [Release & Data Updates](https://saeedvarvaee.github.io/awesome-banking/en/updates/)
 
 </div>
 
@@ -233,7 +233,7 @@ The public [development roadmap](https://saeedvarvaee.github.io/awesome-banking/
 - [Research & Publication Index](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/) · DOI, publisher, authorship, publication dates, document types and subject filters.
 - [Banking Software Comparison](https://saeedvarvaee.github.io/awesome-banking/en/software/) · SPDX license metadata, repository activity, release records, deployment models and architecture roles.
 - [Research index methodology](docs/RESEARCH_PUBLICATION_INDEX.md) · [Software comparison methodology](docs/SOFTWARE_COMPARISON_CATALOG.md)
-- [Country & Institution Comparison Workspace](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [Comparison methodology](docs/COUNTRY_INSTITUTION_COMPARISONS.md)
+- [Country Indicators Comparison](https://saeedvarvaee.github.io/awesome-banking/en/comparisons/) · [Global country platform methodology](docs/GLOBAL_COUNTRY_INDICATORS_PLATFORM.md) · [Institution comparison methodology](docs/COUNTRY_INSTITUTION_COMPARISONS.md)
 - [API & Standards Implementation Guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/) · [Versioned standards and API guide](docs/API_STANDARDS_IMPLEMENTATION_GUIDES.md)
 - [Open Banking and Open Finance — global field guide](docs/OPEN_BANKING_OPEN_FINANCE.md) · consent architecture, regulation, API security, business models and cross-border interoperability.
 
