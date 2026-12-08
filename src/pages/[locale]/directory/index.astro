@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
+import DirectoryGlobe from '../../../components/DirectoryGlobe.astro';
 import { locales } from '../../../data/locales';
 import { countries, directoryProfiles } from '../../../data/global-banking-directory';
 export function getStaticPaths(){return locales.map(locale=>({params:{locale:locale.code}}));}
@@ -21,6 +22,7 @@ const sortedProfiles=[...directoryProfiles].sort((a,b)=>a.name.localeCompare(b.n
 <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language}/>
 <main id="main-content" class="directory-page">
 <header class="directory-hero"><div class="directory-wrap"><p class="eyebrow">AWESOME BANKING / PHASE 03</p><h1>{copy.title}</h1><p>{copy.intro}</p><div class="stats"><span><b>{directoryProfiles.filter(x=>x.entityType==='institution').length}</b>{copy.institution}</span><span><b>{directoryProfiles.filter(x=>x.entityType==='organization').length}</b>{copy.organization}</span><span><b>{countries.length}</b>{copy.countries}</span></div></div></header>
+<DirectoryGlobe locale={locale} base={base}/>
 <section class="directory-wrap section"><div class="section-head"><div><p class="eyebrow">DISCOVER THE ECOSYSTEM</p><h2>{copy.search}</h2></div><span class="tag">{copy.coverage}</span></div>
 <div class="filters">
 <label>{copy.search}<input id="dir-query" type="search" autocomplete="off" placeholder={copy.search}/></label>
