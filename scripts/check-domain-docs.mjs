@@ -2,6 +2,7 @@ import { access, readdir, readFile } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
@@ -97,10 +98,10 @@ for (let index = 0; index < 35; index += 1) {
   const translationBlock = translationStartIndex === 0 && translationEndIndex > translationStartIndex
     ? source.slice(translationStartIndex, translationEndIndex + translationEnd.length)
     : '';
-  const translationLocales = [
-    ['English', 'en'], ['فارسی', 'fa'], ['العربية', 'ar'],
-    ['简体中文', 'zh-CN'], ['Español', 'es'], ['हिन्दी', 'hi'], ['Français', 'fr'],
-  ];
+  const translationLocales = (await loadLocaleRegistry()).map((locale) => [
+    locale.nativeLabel,
+    locale.code === 'zh-cn' ? 'zh-CN' : locale.code,
+  ]);
   const canonicalSourceUrl = 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/' + expectedFile;
   if (!translationBlock) {
     failures.push('Missing top-of-file Google Translate block in docs/domains/' + expectedFile + '.');
