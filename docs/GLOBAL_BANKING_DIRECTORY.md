@@ -1,0 +1,88 @@
+# Global Banking Directory — Phase 03
+
+**Status:** Initial structured discovery release, pending CI and editorial source review  
+**Canonical implementation:** `src/data/global-banking-directory.ts`  
+**Localized route namespace:** `/[locale]/directory/`  
+**Locales:** `en`, `fa`, `ar`, `zh-cn`, `es`, `hi`, `fr`
+
+## Purpose and boundary
+
+The directory is a static-first, evidence-aware index of institutions, financial organizations and country-level banking context. It is additive to the existing knowledge hub, research layer and official institution-register index. It does not replace national licensing registers, the existing institution-register discovery catalogue, or any regulator's own legal records.
+
+The initial batch contains 11 institutional profiles, 8 organization profiles and 20 country profiles. Country coverage is explicitly selective. Eleven country profiles have a central-bank relationship; the remaining nine are marked not yet profiled. No commercial-bank census, digital-bank census, executive directory or researcher directory is claimed.
+
+No personal profiles are published in this initial release. A typed person-profile contract exists with mandatory human review and a publication approval gate. A public source URL alone is never sufficient to publish a person or assert a current position.
+
+## Routes
+
+- `/[locale]/directory/` — searchable and filterable index.
+- `/[locale]/directory/[slug]/` — institution and organization profiles.
+- `/[locale]/directory/countries/[code]/` — country profiles using ISO 3166-1 alpha-2 codes.
+
+All seven locale route sets are statically generated. The global navigation and XML sitemap include the directory and its profile routes. Canonical entity IDs do not change with locale. Persian and Arabic use the existing RTL layout behavior.
+
+## Entity and relationship model
+
+The registry separates:
+- `CountryProfile`
+- `InstitutionProfile`
+- `OrganizationProfile`
+- `PersonProfile`
+- `DirectorySource`
+- `DirectoryRelationship`
+
+Institution and organization profiles have distinct categories and typed fields. Country-to-institution relationships use stable IDs and a typed `central-bank-of` relation. They are not inferred from display-name matching. Sources are referenced by stable source IDs.
+
+The initial country code evidence points to ISO's official country-code reference. Institution and organization evidence points to each entity's official website. Each source record states the narrow claim it supports. The current official-site references are discovery evidence only; they do not substantiate every profile statement.
+
+## Verification semantics
+
+- **Verified:** the material claims in the published record have been checked against current authoritative evidence and the scope of that review is recorded.
+- **Partially Verified:** only explicitly identified claims have been checked; unreviewed fields remain clearly distinguished.
+- **Historical:** the record describes a former entity, role or status with a dated historical scope.
+- **Needs Review:** a record is structurally complete enough to display but has not passed substantive editorial source review.
+- **Unverified:** evidence is absent, inadequate or contradictory.
+
+The initial batch is marked **Needs Review**. It has no fabricated `lastVerified` dates. A URL passing an HTTP check does not promote a record to Verified. Editorial review must inspect the page, establish what each source supports, record a review date, and update the status only for claims actually checked.
+
+## Privacy and editorial controls
+
+Only role-relevant, publicly documented professional information may be considered for a person profile. The directory must not collect private contact details, home addresses, sensitive personal data, personal phone numbers or private email addresses. Professional photographs require a documented reuse licence or clear permission; otherwise no image is published.
+
+Person records require:
+1. An authoritative institutional biography, official appointment notice or equivalent primary evidence.
+2. Exact identity disambiguation.
+3. Dated evidence for every current title and institutional affiliation.
+4. Human editorial review and explicit approval before publication.
+5. A correction and removal route.
+
+No automated scraping of restricted services or personal profiles is permitted. No unmoderated public submission system is provided. Inclusion is not endorsement, certification, a judgement of influence or a recommendation.
+
+## Corrections and removal
+
+Use the repository's **Directory correction / removal** issue form. Include the exact profile URL, the disputed field, a public source supporting the correction, and whether the request concerns inaccurate, outdated or personal information. Do not include private or sensitive personal data in an issue. A maintainer reviews the request before changing or removing a record. Security-sensitive or personal-data removal requests should avoid unnecessary public disclosure and be escalated to repository maintainers.
+
+## Contribution and quality gate
+
+Use the **Directory entry proposal** issue form for new institutional and organizational records. Every proposal must include an official website, a stable entity identifier proposal, category, jurisdiction or geographic scope, a concise neutral description, limitations and first-party source evidence. Duplicate IDs and broken relationships are rejected by the automated checker.
+
+Person proposals are not published by automation. They require human review and the evidence standard above. Contributions retain Git attribution and are reviewed through pull requests.
+
+Run locally:
+
+```sh
+npm run test:directory
+npm run check
+npm run build
+npm run test:site
+```
+
+The directory validator checks unique IDs, country-code shape, country-to-central-bank references, typed categories, HTTPS URLs, source-reference integrity, conservative verification states, person-review guardrails, generated routes, search controls and sitemap coverage. The repository's existing quality gate continues to run its broader regression, accessibility, localization, browser and security checks.
+
+## Coverage and known limitations
+
+This is a curated initial sample, not a comprehensive global directory. Commercial banks, digital banks, investment banks, development banks, non-bank financial institutions, most national regulators, professional associations, universities, research centers, technology vendors, executives, researchers and experts remain to be researched and added.
+
+Descriptions are currently maintained in English. Interface labels are localized across seven languages. The UI explicitly discloses this boundary; machine-translated biographies are not treated as verified translations. Country coverage and institutional mandates are not inferred beyond the source scope.
+
+The current initial batch is intentionally conservative. It should grow through reviewed, source-backed contributions rather than by importing large unverified name lists.

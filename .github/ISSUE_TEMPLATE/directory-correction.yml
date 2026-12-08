@@ -1,0 +1,47 @@
+name: Directory correction or removal request
+description: Report an inaccurate, outdated or privacy-sensitive directory entry.
+title: "[Directory correction] "
+labels: ["directory", "editorial-review"]
+body:
+  - type: input
+    id: profile
+    attributes:
+      label: Directory profile URL
+      description: Link to the exact country, institution or organization profile.
+      placeholder: https://saeedvarvaee.github.io/awesome-banking/en/directory/...
+    validations:
+      required: true
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type
+      options:
+        - Incorrect factual information
+        - Outdated information
+        - Broken or incorrect source
+        - Duplicate record
+        - Privacy or personal-data concern
+        - Removal request
+    validations:
+      required: true
+  - type: textarea
+    id: field
+    attributes:
+      label: Field and issue
+      description: Identify the exact field and explain what is inaccurate. Do not include private or sensitive personal data.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Public supporting source
+      description: Prefer an official institutional, regulatory or legal source.
+    validations:
+      required: false
+  - type: textarea
+    id: resolution
+    attributes:
+      label: Requested correction
+      description: State the proposed correction or explain the removal request.
+    validations:
+      required: true
