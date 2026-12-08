@@ -43,7 +43,7 @@ const profileData = countryGeography.map((geo) => {
     <div class="directory-globe-legend"><span><i class="legend-profile"></i>{labels.banking}</span><span><i class="legend-boundary"></i>{labels.boundary}</span><span><i class="legend-country-point"></i>{labels.point}</span></div>
   </div>
   <div class="directory-globe-layout">
-    <div class="directory-globe-stage" data-directory-globe data-base={base} data-locale={locale} data-profiles={JSON.stringify(profileData)} data-select-label={labels.select} data-error-label={labels.error} data-count-label={labels.count}>
+    <div class="directory-globe-stage" data-directory-globe data-base={base} data-locale={locale} data-profiles={JSON.stringify(profileData)} data-labels={JSON.stringify(labels)} data-select-label={labels.select} data-error-label={labels.error} data-count-label={labels.count}>
       <canvas class="directory-globe-webgl" aria-hidden="true"></canvas>
       <canvas class="directory-globe-overlay" role="application" tabindex="0" aria-label={labels.select}></canvas>
       <div class="directory-globe-loading" data-globe-loading role="status">{labels.loading}</div>
@@ -64,7 +64,6 @@ for (const root of roots) {
   root.dataset.initialized = 'true';
   const webglCanvas = root.querySelector<HTMLCanvasElement>('.directory-globe-webgl');
   const overlay = root.querySelector<HTMLCanvasElement>('.directory-globe-overlay');
-  const stage = root;
   const loading = root.querySelector<HTMLElement>('[data-globe-loading]');
   const fallback = root.querySelector<HTMLElement>('[data-globe-fallback]');
   const count = root.querySelector<HTMLElement>('[data-globe-count]');
@@ -73,18 +72,10 @@ for (const root of roots) {
   if (!webglCanvas || !overlay || !panel) continue;
   const ctx = overlay.getContext('2d');
   if (!ctx) { if (loading) loading.textContent = 'Canvas is unavailable.'; continue; }
-  const labelsByLocale: Record<string, Record<string,string>> = {
-    en:{select:'Select a country on the globe',noProfile:'No structured banking profile has been researched for this geography yet.',profile:'Open country profile',central:'Central-bank record',pending:'Institutional relationship requires source review',region:'Geographic region',code:'ISO alpha-2 attribute',close:'Clear selection'},
-    fa:{select:'یک کشور را روی کره انتخاب کنید',noProfile:'برای این محدوده هنوز پروفایل بانکی ساختاریافته و پژوهش‌شده ثبت نشده است.',profile:'مشاهده پروفایل کشور',central:'رکورد بانک مرکزی',pending:'رابطه نهادی هنوز به بررسی منبع نیاز دارد',region:'منطقه جغرافیایی',code:'ویژگی کد ISO دوحرفی',close:'پاک‌کردن انتخاب'},
-    ar:{select:'اختر بلداً على الكرة الأرضية',noProfile:'لا يوجد ملف مصرفي منظم ومدروس لهذه المنطقة حتى الآن.',profile:'فتح ملف البلد',central:'سجل البنك المركزي',pending:'تحتاج العلاقة المؤسسية إلى مراجعة المصدر',region:'المنطقة الجغرافية',code:'خاصية رمز ISO الثنائي',close:'مسح الاختيار'},
-    'zh-cn':{select:'在地球上选择一个国家',noProfile:'该地区尚无经过研究的结构化银行业档案。',profile:'打开国家档案',central:'中央银行记录',pending:'机构关系仍需来源核验',region:'地理区域',code:'ISO 两位代码属性',close:'清除选择'},
-    es:{select:'Selecciona un país en el globo',noProfile:'Todavía no existe un perfil bancario estructurado e investigado para esta zona.',profile:'Abrir perfil del país',central:'Registro del banco central',pending:'La relación institucional requiere revisión de fuentes',region:'Región geográfica',code:'Atributo ISO alfa-2',close:'Borrar selección'},
-    hi:{select:'ग्लोब पर देश चुनें',noProfile:'इस क्षेत्र के लिए अभी शोध-आधारित बैंकिंग प्रोफ़ाइल उपलब्ध नहीं है।',profile:'देश प्रोफ़ाइल खोलें',central:'केंद्रीय बैंक रिकॉर्ड',pending:'संस्थागत संबंध के लिए स्रोत समीक्षा आवश्यक है',region:'भौगोलिक क्षेत्र',code:'ISO alpha-2 विशेषता',close:'चयन हटाएँ'},
-    fr:{select:'Sélectionnez un pays sur le globe',noProfile:'Aucun profil bancaire structuré et documenté n’existe encore pour cette zone.',profile:'Ouvrir le profil du pays',central:'Fiche de banque centrale',pending:'La relation institutionnelle doit être vérifiée à la source',region:'Région géographique',code:'Attribut ISO alpha-2',close:'Effacer la sélection'}
-  };
-  const copy = labelsByLocale[root.dataset.locale ?? 'en'] ?? labelsByLocale.en;
+  const copy = JSON.parse(root.dataset.labels ?? '{}') as Record<string,string>;
   const profiles = JSON.parse(root.dataset.profiles ?? '[]') as Array<{code:string;alpha3:string;numericCode:string;name:string;region:string;continent:string|null;subregion:string|null;nativeName:string|null;nameFr:string|null;nameEs:string|null;lat:number;lng:number;centralBankId:string|null;coverageStatus:string;verificationStatus:string;institutionName:string|null;institutionWebsite:string|null}>;
   const profileByCode = new Map(profiles.map((item) => [item.code, item]));
+  let observer: IntersectionObserver | null = null;
   const base = root.dataset.base ?? '/';
   const locale = root.dataset.locale ?? 'en';
   const gl = webglCanvas.getContext('webgl', {alpha:true,antialias:true,powerPreference:'low-power'});
@@ -123,10 +114,10 @@ const selectedPanel=(feature:any)=>{selected=feature;draw();const props=feature.
   const onVisibilityChange=()=>{visible=document.visibilityState==='visible';if(visible&&!raf)raf=requestAnimationFrame(animate);else if(!visible&&raf){cancelAnimationFrame(raf);raf=0;}};
   document.addEventListener('visibilitychange',onVisibilityChange);
   window.addEventListener('resize',resize);
-  const onPageHide=()=>{cancelAnimationFrame(raf);overlay.removeEventListener('pointerdown',onDown);overlay.removeEventListener('pointermove',onMove);overlay.removeEventListener('pointerup',onUp);overlay.removeEventListener('pointercancel',onCancel);overlay.removeEventListener('wheel',onWheel);overlay.removeEventListener('keydown',onKeyDown);root.removeEventListener('directory:country-focus',onFocus);document.removeEventListener('visibilitychange',onVisibilityChange);window.removeEventListener('resize',resize);clearButton?.removeEventListener('click',onClear);if(gl){const typed=webglCanvas as HTMLCanvasElement & {__glProgram?:WebGLProgram;__glBuffer?:WebGLBuffer};if(typed.__glBuffer)gl.deleteBuffer(typed.__glBuffer);if(typed.__glProgram)gl.deleteProgram(typed.__glProgram);}};
+  const onPageHide=()=>{observer?.disconnect();cancelAnimationFrame(raf);overlay.removeEventListener('pointerdown',onDown);overlay.removeEventListener('pointermove',onMove);overlay.removeEventListener('pointerup',onUp);overlay.removeEventListener('pointercancel',onCancel);overlay.removeEventListener('wheel',onWheel);overlay.removeEventListener('keydown',onKeyDown);root.removeEventListener('directory:country-focus',onFocus);document.removeEventListener('visibilitychange',onVisibilityChange);window.removeEventListener('resize',resize);clearButton?.removeEventListener('click',onClear);if(gl){const typed=webglCanvas as HTMLCanvasElement & {__glProgram?:WebGLProgram;__glBuffer?:WebGLBuffer};if(typed.__glBuffer)gl.deleteBuffer(typed.__glBuffer);if(typed.__glProgram)gl.deleteProgram(typed.__glProgram);}};
   window.addEventListener('pagehide',onPageHide,{once:true});
-  resize();
-  fetch(base+'data/world-countries-110m.geojson',{credentials:'same-origin'}).then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).then(data=>{features=Array.isArray(data.features)?data.features:[];if(count)count.textContent=(root.dataset.countLabel??'Boundaries / ISO profiles')+': '+features.length+' / '+profiles.length; if(loading)loading.hidden=true;draw();if(features.length)raf=requestAnimationFrame(animate);}).catch(()=>{if(loading)loading.textContent=root.dataset.errorLabel??'Geographic data could not be loaded.';if(fallback)fallback.hidden=false;});
+  const loadGeography=()=>{resize();fetch(base+'data/world-countries-110m.geojson',{credentials:'same-origin'}).then(response=>{if(!response.ok)throw new Error('HTTP '+response.status);return response.json();}).then(data=>{features=Array.isArray(data.features)?data.features:[];if(count)count.textContent=(root.dataset.countLabel??'Boundaries / country records')+': '+features.length+' / '+profiles.length;if(loading)loading.hidden=true;draw();if(features.length)raf=requestAnimationFrame(animate);}).catch(()=>{if(loading)loading.textContent=root.dataset.errorLabel??'Geographic data could not be loaded.';if(fallback)fallback.hidden=false;});};
+  if('IntersectionObserver' in window){observer=new IntersectionObserver((entries)=>{if(entries.some(entry=>entry.isIntersecting)){observer?.disconnect();loadGeography();}},{rootMargin:'220px'});observer.observe(root);}else loadGeography();
 }
 </script>
 <style>
