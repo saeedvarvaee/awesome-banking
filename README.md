@@ -35,7 +35,11 @@ This is more than a link collection. The repository gives each subject a place i
 
 **Knowledge → Research → Data → Regulation → Technology → Practical development**
 
-## Explore the knowledge architecture
+## Explore the ecosystem
+
+The project is organized as a connected set of subject guides, research catalogues, public data references, technical resources and learning pathways.
+
+## The 35 knowledge domains
 
 The 35 guides are grouped below for navigation. Their numbered titles and Markdown destinations remain canonical. Each guide is also published as a localized knowledge page on the website.
 
@@ -92,7 +96,7 @@ The 35 guides are grouped below for navigation. Their numbered titles and Markdo
 34. [Glossaries and Reference Libraries](docs/domains/34-glossaries.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/glossaries/)
 35. [Open-Source Communities](docs/domains/35-open-source.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-source/)
 
-## Explore the platform
+## Main project resources
 
 The public website is generated as a static Astro site. The following destinations are represented in the current repository navigation and documentation.
 
@@ -107,7 +111,7 @@ The public website is generated as a static Astro site. The following destinatio
 
 The Community and Institute pages are informational, static pages. They do not provide account creation, member profiles, private messaging, event registration, legal incorporation, accreditation or formal institutional membership. See the [capability register](docs/product/CAPABILITY_REGISTER.md) for the exact status boundaries.
 
-## Research, data and software catalogues
+## Research and software catalogues
 
 - **Research and publications.** A structured index of bibliographic records with authors, publication dates, document types, publishers, DOI or institutional references, and subject classifications. See the [catalogue](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/) and [methodology](docs/RESEARCH_PUBLICATION_INDEX.md).
 - **Banking software.** A comparison catalogue covering project purpose, repository metadata, SPDX license identifiers, activity signals, releases, deployment models and architecture roles. The current source registry contains 140 records across 132 distinct repositories. See the [catalogue](https://saeedvarvaee.github.io/awesome-banking/en/software/) and [methodology](docs/SOFTWARE_COMPARISON_CATALOG.md).
@@ -119,12 +123,12 @@ Catalogue records are curated snapshots, not live guarantees about external syst
 
 ## Who should start where
 
-- **Students and educators:** begin with [Banking Fundamentals](docs/domains/01-banking-fundamentals.md), then use the [learning paths](docs/LEARNING_PATHS.md) to follow a subject sequence with prerequisites and applied exercises.
+- **Students and educators:** begin with [Banking Fundamentals](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-fundamentals/), then use the [learning paths](docs/LEARNING_PATHS.md) to follow a subject sequence with prerequisites and applied exercises.
 - **Banking professionals:** use the relevant domain guide, then compare the underlying regulator, standard, institution and specialist references.
-- **Researchers and analysts:** start with [Research and Publications](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/), [Financial Data and Datasets](docs/domains/26-financial-datasets.md) and the [dataset metadata methodology](docs/DATASET_METADATA_CATALOG.md).
-- **FinTech founders and product teams:** explore [FinTech](docs/domains/13-fintech.md), [Open Banking](docs/domains/14-open-banking.md), [Payments](docs/domains/11-payments-infrastructure.md) and the [software catalogue](https://saeedvarvaee.github.io/awesome-banking/en/software/).
-- **Software engineers:** begin with [Developer Resources and APIs](docs/domains/27-developer-resources.md), [Banking Technology and Software](docs/domains/25-banking-software.md) and the [API implementation guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/).
-- **Institutions and policy researchers:** use [Regulation and Supervision](docs/domains/07-regulation-supervision.md), [Banking in Different Regions](docs/domains/33-regional-banking.md) and the [institution registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/).
+- **Researchers and analysts:** start with [Research and Publications](https://saeedvarvaee.github.io/awesome-banking/en/research/publications/), [Financial Data and Datasets](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-datasets/) and the [dataset metadata methodology](docs/DATASET_METADATA_CATALOG.md).
+- **FinTech founders and product teams:** explore [FinTech](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/), [Open Banking](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-banking/), [Payments](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/payments-infrastructure/) and the [software catalogue](https://saeedvarvaee.github.io/awesome-banking/en/software/).
+- **Software engineers:** begin with [Developer Resources and APIs](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/developer-resources/), [Banking Technology and Software](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-software/) and the [API implementation guides](https://saeedvarvaee.github.io/awesome-banking/en/api-guides/).
+- **Institutions and policy researchers:** use [Regulation and Supervision](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/regulation-supervision/), [Banking in Different Regions](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/regional-banking/) and the [institution registers](https://saeedvarvaee.github.io/awesome-banking/en/institution-registers/).
 
 ## Seven-language access
 
@@ -142,7 +146,9 @@ The repository publishes seven README editions and uses the same seven locale co
 
 English is the canonical editorial source. Locale availability and automated coverage do not establish translation accuracy. Topic names and resource display titles include machine-generated translations that still require native-speaker editorial review. Professional or certified translation is not claimed. See the [localization and translation policy](docs/LOCALIZATION_AND_TRANSLATION_POLICY.md).
 
-## Curation, evidence and editorial independence
+## CURATION METHODOLOGY
+
+### Evidence, transparency and editorial independence
 
 Resources are selected and maintained using a consistent set of editorial principles:
 
