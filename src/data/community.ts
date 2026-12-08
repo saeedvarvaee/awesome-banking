@@ -37,7 +37,15 @@ export function getCommunityDomains(locale: string): CommunityDomain[] {
 /** Research themes intentionally share the same canonical 35-domain identity. */
 export const getCommunityResearchThemes = getCommunityDomains;
 
-export const communityRegions = [{"id":"europe","names":{"en":"Europe","fa":"اروپا","ar":"أوروبا","zh-cn":"欧洲","es":"Europa","hi":"यूरोप","fr":"Europe"}},{"id":"north-america","names":{"en":"North America","fa":"آمریکای شمالی","ar":"أمريكا الشمالية","zh-cn":"北美洲","es":"América del Norte","hi":"उत्तरी अमेरिका","fr":"Amérique du Nord"}},{"id":"asia-pacific","names":{"en":"Asia-Pacific","fa":"آسیا-اقیانوسیه","ar":"آسيا والمحيط الهادئ","zh-cn":"亚太地区","es":"Asia-Pacífico","hi":"एशिया-प्रशांत","fr":"Asie-Pacifique"}},{"id":"middle-east","names":{"en":"Middle East","fa":"خاورمیانه","ar":"الشرق الأوسط","zh-cn":"中东","es":"Oriente Medio","hi":"मध्य पूर्व","fr":"Moyen-Orient"}},{"id":"africa","names":{"en":"Africa","fa":"آفریقا","ar":"أفريقيا","zh-cn":"非洲","es":"África","hi":"अफ्रीका","fr":"Afrique"}},{"id":"latin-america","names":{"en":"Latin America","fa":"آمریکای لاتین","ar":"أمريكا اللاتينية","zh-cn":"拉丁美洲","es":"América Latina","hi":"लैटिन अमेरिका","fr":"Amérique latine"}}] as const;
+export const communityRegions = [
+  { id: 'africa', names: { en: 'Africa', fa: 'آفریقا', ar: 'أفريقيا', 'zh-cn': '非洲', es: 'África', hi: 'अफ्रीका', fr: 'Afrique' } },
+  { id: 'east-asia-pacific', names: { en: 'East Asia & Pacific', fa: 'شرق آسیا و اقیانوسیه', ar: 'شرق آسيا والمحيط الهادئ', 'zh-cn': '东亚和太平洋地区', es: 'Asia Oriental y el Pacífico', hi: 'पूर्वी एशिया और प्रशांत', fr: 'Asie de l’Est et Pacifique' } },
+  { id: 'europe-central-asia', names: { en: 'Europe & Central Asia', fa: 'اروپا و آسیای مرکزی', ar: 'أوروبا وآسيا الوسطى', 'zh-cn': '欧洲和中亚', es: 'Europa y Asia Central', hi: 'यूरोप और मध्य एशिया', fr: 'Europe et Asie centrale' } },
+  { id: 'latin-america-caribbean', names: { en: 'Latin America & Caribbean', fa: 'آمریکای لاتین و کارائیب', ar: 'أمريكا اللاتينية والكاريبي', 'zh-cn': '拉丁美洲和加勒比地区', es: 'América Latina y el Caribe', hi: 'लैटिन अमेरिका और कैरिबियन', fr: 'Amérique latine et Caraïbes' } },
+  { id: 'middle-east-north-africa', names: { en: 'Middle East & North Africa', fa: 'خاورمیانه و شمال آفریقا', ar: 'الشرق الأوسط وشمال أفريقيا', 'zh-cn': '中东和北非', es: 'Oriente Medio y Norte de África', hi: 'मध्य पूर्व और उत्तरी अफ्रीका', fr: 'Moyen-Orient et Afrique du Nord' } },
+  { id: 'north-america', names: { en: 'North America', fa: 'آمریکای شمالی', ar: 'أمريكا الشمالية', 'zh-cn': '北美洲', es: 'América del Norte', hi: 'उत्तरी अमेरिका', fr: 'Amérique du Nord' } },
+  { id: 'south-asia', names: { en: 'South Asia', fa: 'آسیای جنوبی', ar: 'جنوب آسيا', 'zh-cn': '南亚', es: 'Asia Meridional', hi: 'दक्षिण एशिया', fr: 'Asie du Sud' } },
+] as const;
 
 
 export type CommunityRole = 'visitor' | 'member' | 'verified-professional' | 'contributor' | 'moderator' | 'research-editor' | 'country-ambassador' | 'administrator';
