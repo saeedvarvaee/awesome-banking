@@ -6,19 +6,19 @@
 
 ## 1. One locale registry
 
-`src/data/locales.ts` is the single authoritative registry for locale code, display label, native label and text direction. Application components and repository validators must derive supported locale lists from this file rather than maintaining independent arrays.
+`src/data/locales.ts` is the single authoritative registry for route code, HTML language tag, Open Graph locale, display label, native label and text direction. Application components and repository validators must derive supported locale lists from this file rather than maintaining independent arrays.
 
 Stable route codes are:
 
-| Locale code | Language | HTML language | Direction |
-|---|---|---|---|
-| `en` | English | `en` | LTR |
-| `fa` | Persian | `fa` | RTL |
-| `ar` | Arabic | `ar` | RTL |
-| `zh-cn` | Simplified Chinese | `zh-CN` | LTR |
-| `es` | Spanish | `es` | LTR |
-| `hi` | Hindi | `hi` | LTR |
-| `fr` | French | `fr` | LTR |
+| Locale code | Language | HTML language | Open Graph locale | Direction |
+|---|---|---|---|---|
+| `en` | English | `en` | `en_US` | LTR |
+| `fa` | Persian | `fa` | `fa_IR` | RTL |
+| `ar` | Arabic | `ar` | `ar_SA` | RTL |
+| `zh-cn` | Simplified Chinese | `zh-CN` | `zh_CN` | LTR |
+| `es` | Spanish | `es` | `es_ES` | LTR |
+| `hi` | Hindi | `hi` | `hi_IN` | LTR |
+| `fr` | French | `fr` | `fr_FR` | LTR |
 
 The public URL code `zh-cn` is intentionally distinct from the BCP-47-style HTML and translation target label `zh-CN`. Do not silently rename existing routes.
 
