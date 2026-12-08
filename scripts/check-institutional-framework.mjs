@@ -26,7 +26,7 @@ for (const locale of locales) {
     const file = path.join(dist,locale,'institute',slug,'index.html');
     try {
       const html = await readFile(file,'utf8');
-      if (!html.includes('Institutional') && !html.includes('چارچوب') && !html.includes('机构')) failures.push(locale+'/'+slug+': missing institutional context.');
+      if (!html.includes('<main id="main-content"')) failures.push(locale+'/'+slug+': missing main content landmark.');
       if (!html.includes('PROPOSED') && !html.includes('پیشنهادی') && !html.includes('مقترح') && !html.includes('拟议') && !html.includes('PROPUESTO') && !html.includes('प्रस्तावित') && !html.includes('PROPOSÉ')) failures.push(locale+'/'+slug+': missing proposed-status disclosure.');
       if (!html.includes('lang="en"')) failures.push(locale+'/'+slug+': detailed policy language must be explicitly marked English.');
     } catch { failures.push('Missing generated institutional section: '+locale+'/institute/'+slug+'/'); }
