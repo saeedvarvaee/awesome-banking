@@ -278,7 +278,7 @@ if (await exists(sitemapPath)) {
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const localizedRoutePaths = [
     '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
-    'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
+    'institution-registers/', 'directory/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
     'research/publications/', 'research-practice/', ...sectionSlugs.map((slug) => 'research-practice/' + slug + '/'), 'resources/', 'roadmap/', 'software/',
     'specialist-banking/', 'updates/',
   ];
