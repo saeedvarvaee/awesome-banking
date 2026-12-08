@@ -1,7 +1,8 @@
 Phase 04 — Release Status and Acceptance Ledger
 
 Branch: feature/phase-04-global-banking-community
-Baseline: main at eae8498830eedcc56fecb06e4589edb651e706e3
+Initial branch point: main at eae8498830eedcc56fecb06e4589edb651e706e3
+Synchronized main: b26cb96add3e2733eb2fb25085c6af20ac027e8d (Phase 02 merged)
 Production deployment: unchanged by this branch.
 
 ## Delivered in this branch
