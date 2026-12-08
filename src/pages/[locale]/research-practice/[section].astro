@@ -37,14 +37,14 @@ const navLabels = {
 const evidenceNames = {A:'Official primary documentation',B:'Peer-reviewed academic research',C:'Independent institutional research',D:'Credible industry analysis',E:'Secondary commentary'};
 const categories = [...new Set(section.items.map((item) => item.category))];
 const relatedDomains = {
- 'case-studies':['03-commercial-retail-banking','12-digital-banking','24-banking-research'],
- 'business-models':['01-banking-fundamentals','03-commercial-retail-banking','04-corporate-investment-banking','05-islamic-banking'],
- 'digital-transformation':['12-digital-banking','14-open-banking','15-core-banking','20-cyber-resilience'],
- 'emerging-technology':['11-payments-infrastructure','16-ai-banking','18-blockchain-tokenization','20-cyber-resilience'],
- 'failure-lessons':['08-risk-management','12-digital-banking','20-cyber-resilience'],
- benchmarking:['24-banking-research','26-financial-datasets','33-regional-banking'],
- 'country-profiles':['07-regulation-supervision','24-banking-research','33-regional-banking'],
- 'practice-guides':['08-risk-management','09-treasury-alm','19-aml-kyc']
+ 'case-studies':['commercial-retail-banking','digital-banking','banking-research'],
+ 'business-models':['banking-fundamentals','commercial-retail-banking','corporate-investment-banking','islamic-banking'],
+ 'digital-transformation':['digital-banking','open-banking','core-banking','cyber-resilience'],
+ 'emerging-technology':['payments-infrastructure','ai-banking','blockchain-tokenization','cyber-resilience'],
+ 'failure-lessons':['risk-management','digital-banking','cyber-resilience'],
+ benchmarking:['banking-research','financial-datasets','regional-banking'],
+ 'country-profiles':['regulation-supervision','banking-research','regional-banking'],
+ 'practice-guides':['risk-management','treasury-alm','aml-kyc']
 }[section.slug] ?? [];
 
 ---
@@ -85,7 +85,7 @@ const relatedDomains = {
 @media(max-width:700px){.rp-record{padding:1.5rem 0}.rp-tags{display:grid}.rp-record p,.rp-record li{font-size:.86rem}.rp-filters{grid-template-columns:1fr}}
 </style>
 
-<script>
+<script lang="ts">
   const researchSearch = document.querySelector<HTMLInputElement>('#rp-search');
   const researchCategory = document.querySelector<HTMLSelectElement>('#rp-category');
   const researchRecords = [...document.querySelectorAll<HTMLElement>('[data-rp-record]')];
