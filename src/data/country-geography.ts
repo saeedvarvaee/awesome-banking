@@ -2,6 +2,7 @@
  * Geographic reference layer of 249 records aligned to the May 2026 ISO 3166-1 alpha-2 snapshot.
  * Natural Earth 10m Admin-0 reference snapshot via benyki/geo-data at commit f8b9a39befe10f13477422b5ee14a961e8e107ea.
  * Localized display labels (fa/ar/zh/es/fr/hi) from localized-countries 1.0.2 at commit 83a474d1f506931b1a7012813cafdec098e8e3ca (ISC).
+ * Alpha-2 membership cross-check against datasets/country-list at commit d0fa82f93a758e937658d0766b79fa037b66730b (May 2026 snapshot).
  * Kosovo's XK/XKX map alias is excluded because it is not an ISO 3166-1 assignment.
  * Display names and localized labels are discovery metadata, not official legal nomenclature.
  */
