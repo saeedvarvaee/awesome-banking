@@ -1,11 +1,12 @@
 import { readFile } from 'node:fs/promises';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const [locales, layout, component] = await Promise.all([
   readFile(new URL('../src/data/locales.ts', import.meta.url), 'utf8'),
   readFile(new URL('../src/layouts/BaseLayout.astro', import.meta.url), 'utf8'),
   readFile(new URL('../src/components/TranslationAssist.astro', import.meta.url), 'utf8'),
 ]);
-const required = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const required = (await loadLocaleRegistry()).map((locale) => locale.code);
 const failures = [];
 for (const locale of required) {
   if (!locales.includes(`code: '${locale}'`)) failures.push(`Locale registry is missing ${locale}.`);
