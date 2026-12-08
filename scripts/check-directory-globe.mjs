@@ -121,6 +121,10 @@ const pendingCountryCount = [...countryRegistryBlock.matchAll(/coverageStatus:'n
 if (profileCodes.length !== 20) failures.push('Expected 20 country registry entries; found ' + profileCodes.length + '.');
 if (centralBankAssociationCount !== 11) failures.push('Expected 11 country-level central-bank association records; found ' + centralBankAssociationCount + '.');
 if (pendingCountryCount !== 9) failures.push('Expected 9 country registry entries awaiting research; found ' + pendingCountryCount + '.');
+const geographyOnlyCount = geography.length - profileCodes.length;
+const withoutCentralBankAssociationCount = geography.length - centralBankAssociationCount;
+if (geographyOnlyCount !== 229) failures.push('Expected 229 geography-only country records; found ' + geographyOnlyCount + '.');
+if (withoutCentralBankAssociationCount !== 238) failures.push('Expected 238 records without a central-bank association entry; found ' + withoutCentralBankAssociationCount + '.');
 for (const code of profileCodes) if (!geographyByCode.has(code)) failures.push('Banking country profile has no geography record: ' + code);
 const alpha3Block = page.match(/const countryAlpha3:Record<string,string>=\{([^}]*)\}/);
 const alpha3Aliases = alpha3Block ? Object.fromEntries([...alpha3Block[1].matchAll(/([A-Z]{2}):'([A-Z]{3})'/g)].map((match) => [match[1], match[2]])) : {};
@@ -183,4 +187,4 @@ if (failures.length) {
   for (const failure of failures) console.error('- ' + failure);
   process.exit(1);
 }
-console.log('Directory globe validation passed: ' + geography.length + ' country/territory reference records, ' + profileCodes.length + ' country registry entries (' + centralBankAssociationCount + ' central-bank association records, ' + pendingCountryCount + ' awaiting research), ' + pointOnlyCodes.length + ' point-only country/territory records, ' + features.length + ' polygon features (' + mapAlpha2.size + ' valid polygon ISO attributes), ' + routeChecks + ' localized country routes, sitemap parity, WebGL/fallback, keyboard/pointer interaction, camera transitions, cleanup and provenance checked.');
+console.log('Directory globe validation passed: ' + geography.length + ' country/territory reference records, ' + profileCodes.length + ' country registry entries (' + centralBankAssociationCount + ' central-bank association records, ' + pendingCountryCount + ' awaiting research), ' + geographyOnlyCount + ' geography-only, ' + withoutCentralBankAssociationCount + ' without a central-bank association, ' + pointOnlyCodes.length + ' point-only country/territory records, ' + features.length + ' polygon features (' + mapAlpha2.size + ' valid polygon ISO attributes), ' + routeChecks + ' localized country routes, sitemap parity, WebGL/fallback, keyboard/pointer interaction, camera transitions, cleanup and provenance checked.');
