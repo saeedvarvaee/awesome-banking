@@ -18,7 +18,7 @@ interface Props {
 const { lang, title, description, skipLabel = 'Skip to content', canonicalPath, noindex = false } = Astro.props;
 const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site).toString();
-const currentLocale = lang.toLowerCase();
+const currentLocale = getLocale(lang.toLowerCase())?.code ?? 'en';
 const htmlLang = getHtmlLanguageTag(currentLocale);
 const htmlDir = getLocaleDirection(currentLocale);
 const websiteId = (siteUrl.endsWith('/') ? siteUrl.slice(0, -1) : siteUrl) + '#website';
