@@ -132,7 +132,7 @@ if (root) {
       countries.push(...data[1].filter((c:any)=>c.region?.id!=='NA'&&c.id&&c.name));
       countries.forEach(c=>regionByIso.set(c.id,c.region?.id||''));
       fillFilter('[data-region-filter]',[...new Set(countries.map(c=>c.region?.value))]);fillFilter('[data-income-filter]',[...new Set(countries.map(c=>c.incomeLevel?.value))]);
-      renderCountries();setStatus(countries.length+' economies loaded');
+      renderCountries();setStatus(countries.length+' economies loaded');el('[data-last-updated]').textContent='Country metadata retrieved: '+new Date().toLocaleString(locale);
       loadGlobe();
     }catch(e){setStatus('Country source unavailable');el('[data-country-list]').innerHTML='<p class="gcp-empty">World Bank country metadata could not be loaded. '+safe(e)+'</p>'}
   }
@@ -144,7 +144,7 @@ if (root) {
       renderIndicatorOptions(indicators.slice(0,250));
       el('[data-indicator-search]').addEventListener('input',()=>{const q=normalize(el<HTMLInputElement>('[data-indicator-search]').value);const hits=indicators.filter(x=>normalize(x.name+' '+x.id+' '+(x.sourceNote||'')).includes(q)).slice(0,250);renderIndicatorOptions(hits)});
       el('[data-indicator]').addEventListener('change',showIndicatorMeta);
-      showIndicatorMeta();setStatus(countries.length+' economies · '+indicators.length+' indicators');
+      showIndicatorMeta();setStatus(countries.length+' economies · '+indicators.length+' indicators');el('[data-last-updated]').textContent='Indicator catalogue retrieved: '+new Date().toLocaleString(locale);
     }catch(e){setStatus('Indicator catalogue unavailable');el('[data-indicator-meta]').textContent='The full World Bank indicator catalogue could not be loaded. '+String(e)}finally{indicatorsLoading=false}
   }
   function renderIndicatorOptions(items:any[]){const select=el<HTMLSelectElement>('[data-indicator]');select.innerHTML='';items.forEach(x=>{const o=document.createElement('option');o.value=x.id;o.textContent=x.name+' — '+x.id;select.append(o)});if(items.length)showIndicatorMeta()}
