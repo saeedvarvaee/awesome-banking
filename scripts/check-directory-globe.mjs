@@ -53,14 +53,17 @@ for (const [index, feature] of features.entries()) {
 }
 
 const profileCodes = [...registry.matchAll(/\{code:'([A-Z]{2})'/g)].map((match) => match[1]);
+if (alpha2.size !== 174) failures.push('Expected 174 valid ISO alpha-2 attributes in the pinned map layer; found ' + alpha2.size + '.');
 const missingGeometry = profileCodes.filter((code) => !alpha2.has(code));
 if (missingGeometry.length !== 1 || missingGeometry[0] !== 'SG') failures.push('Unexpected profile-to-map geometry mismatch: ' + missingGeometry.join(', '));
 if (!component.includes("getContext('webgl'") || !component.includes('directory-globe-overlay')) failures.push('Interactive globe must use WebGL with a geographic overlay.');
 if (!component.includes('fallback.hidden = false') || !component.includes('createRadialGradient')) failures.push('A non-WebGL fallback is required.');
 if (!component.includes('pointerdown') || !component.includes('wheel') || !component.includes('directory:country-focus')) failures.push('Globe rotation, zoom and country focus interactions are incomplete.');
+if (!component.includes('keydown') || !component.includes('tabindex="0"')) failures.push('Keyboard-accessible globe controls are missing.');
 if (!component.includes('pagehide') || !component.includes('cancelAnimationFrame')) failures.push('Globe lifecycle cleanup is missing.');
 if (!page.includes('<DirectoryGlobe locale={locale} base={base}/>')) failures.push('Directory landing route does not render the globe component.');
 if (!page.includes('countrySearchAliases') || !page.includes('institutionSearchAliases') || !page.includes('const distance=')) failures.push('Multilingual aliases or typo-tolerant search implementation is missing.');
+if (!page.includes('id="dir-clear"') || !page.includes('id="dir-active-filters"')) failures.push('Filter reset or active-filter feedback is missing.');
 if (!attribution.includes('PDDL 1.0') || !attribution.includes('Natural Earth')) failures.push('Geographic data attribution and licence disclosure are incomplete.');
 
 if (failures.length) {
