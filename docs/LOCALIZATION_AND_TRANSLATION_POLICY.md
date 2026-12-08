@@ -52,7 +52,7 @@ Persian and Arabic routes use `dir="rtl"`. Layout and spacing must prefer logica
 
 Review mixed-script content, numbers, currency, URLs, email addresses, code, tables, breadcrumbs, navigation, form controls, dialogs, icons and charts. Do not mirror brand marks, directional symbols or charts mechanically. Focus order must follow meaningful reading order.
 
-The canonical registry declares direction. Route-level code should derive direction from that registry or use a shared helper rather than duplicating locale-to-direction logic.
+The canonical registry declares direction. The shared `BaseLayout` resolves the rendered HTML `lang` and `dir` from this registry. Legacy page-level `dir` props remain accepted for compatibility but are not authoritative.
 
 ## 5. Metadata and route consistency
 
