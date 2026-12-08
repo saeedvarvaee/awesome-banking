@@ -46,6 +46,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/datasets/index.html'),
   ...locales.map((locale) => locale + '/specialist-banking/index.html'),
   ...locales.map((locale) => locale + '/institution-registers/index.html'),
+  ...locales.map((locale) => locale + '/directory/index.html'),
   ...locales.map((locale) => locale + '/governance/index.html'),
   ...locales.map((locale) => locale + '/updates/index.html'),
 ];
