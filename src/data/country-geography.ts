@@ -1,9 +1,9 @@
 /**
  * Geographic reference layer of 249 records aligned to the May 2026 ISO 3166-1 alpha-2 snapshot.
- * Source: Natural Earth 10m Admin-0 reference data via benyki/geo-data,
- * snapshot commit f8b9a39befe10f13477422b5ee14a961e8e107ea (retrieved 2026-12-08).
+ * Natural Earth 10m Admin-0 reference snapshot via benyki/geo-data at commit f8b9a39befe10f13477422b5ee14a961e8e107ea.
+ * Localized display labels (fa/ar/zh/es/fr/hi) from localized-countries 1.0.2 at commit 83a474d1f506931b1a7012813cafdec098e8e3ca (ISC).
  * Kosovo's XK/XKX map alias is excluded because it is not an ISO 3166-1 assignment.
- * Names and regional labels are Natural Earth display metadata, not legal nomenclature.
+ * Display names and localized labels are discovery metadata, not official legal nomenclature.
  */
 export interface CountryGeography {
   code: string;
@@ -11,8 +11,12 @@ export interface CountryGeography {
   numericCode: string;
   name: string;
   nativeName: string | null;
-  nameFr: string | null;
-  nameEs: string | null;
+  nameFa: string;
+  nameAr: string;
+  nameZh: string;
+  nameEs: string;
+  nameFr: string;
+  nameHi: string;
   continent: string | null;
   subregion: string | null;
   labelLat: number;
@@ -31,7 +35,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 34.164262,
-    "labelLng": 66.496586
+    "labelLng": 66.496586,
+    "nameFa": "افغانستان",
+    "nameAr": "أفغانستان",
+    "nameZh": "阿富汗",
+    "nameHi": "अफ़गानिस्तान"
   },
   {
     "code": "AX",
@@ -39,12 +47,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "248",
     "name": "Aland Islands",
     "nativeName": "Åland",
-    "nameFr": "Åland",
-    "nameEs": "Åland",
+    "nameFr": "Îles Åland",
+    "nameEs": "Islas Aland",
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 60.156467,
-    "labelLng": 19.869671
+    "labelLng": 19.869671,
+    "nameFa": "جزایر آلاند",
+    "nameAr": "جزر آلاند",
+    "nameZh": "奥兰群岛",
+    "nameHi": "एलैंड द्वीपसमूह"
   },
   {
     "code": "AL",
@@ -57,7 +69,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 40.654855,
-    "labelLng": 20.11384
+    "labelLng": 20.11384,
+    "nameFa": "آلبانی",
+    "nameAr": "ألبانيا",
+    "nameZh": "阿尔巴尼亚",
+    "nameHi": "अल्बानिया"
   },
   {
     "code": "DZ",
@@ -70,7 +86,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 27.397406,
-    "labelLng": 2.808241
+    "labelLng": 2.808241,
+    "nameFa": "الجزایر",
+    "nameAr": "الجزائر",
+    "nameZh": "阿尔及利亚",
+    "nameHi": "अल्जीरिया"
   },
   {
     "code": "AS",
@@ -79,11 +99,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "American Samoa",
     "nativeName": "American Samoa",
     "nameFr": "Samoa américaines",
-    "nameEs": "Samoa Estadounidense",
+    "nameEs": "Samoa Americana",
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -14.32671,
-    "labelLng": -170.747153
+    "labelLng": -170.747153,
+    "nameFa": "ساموآی امریکا",
+    "nameAr": "ساموا الأمريكية",
+    "nameZh": "美属萨摩亚",
+    "nameHi": "अमेरिकी समोआ"
   },
   {
     "code": "AD",
@@ -96,7 +120,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 42.547643,
-    "labelLng": 1.539409
+    "labelLng": 1.539409,
+    "nameFa": "آندورا",
+    "nameAr": "أندورا",
+    "nameZh": "安道尔",
+    "nameHi": "एंडोरा"
   },
   {
     "code": "AO",
@@ -109,7 +137,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": -12.182762,
-    "labelLng": 17.984249
+    "labelLng": 17.984249,
+    "nameFa": "آنگولا",
+    "nameAr": "أنغولا",
+    "nameZh": "安哥拉",
+    "nameHi": "अंगोला"
   },
   {
     "code": "AI",
@@ -122,7 +154,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 18.242979,
-    "labelLng": -63.026361
+    "labelLng": -63.026361,
+    "nameFa": "آنگویلا",
+    "nameAr": "أنغويلا",
+    "nameZh": "安圭拉",
+    "nameHi": "एंग्विला"
   },
   {
     "code": "AQ",
@@ -135,7 +171,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Polar",
     "subregion": null,
     "labelLat": -79.843222,
-    "labelLng": 35.885455
+    "labelLng": 35.885455,
+    "nameFa": "جنوبگان",
+    "nameAr": "أنتاركتيكا",
+    "nameZh": "南极洲",
+    "nameHi": "अंटार्कटिका"
   },
   {
     "code": "AG",
@@ -148,7 +188,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 17.352249,
-    "labelLng": -61.790612
+    "labelLng": -61.790612,
+    "nameFa": "آنتیگوا و باربودا",
+    "nameAr": "أنتيغوا وبربودا",
+    "nameZh": "安提瓜和巴布达",
+    "nameHi": "एंटिगुआ और बरबुडा"
   },
   {
     "code": "AR",
@@ -161,7 +205,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -33.501159,
-    "labelLng": -64.173331
+    "labelLng": -64.173331,
+    "nameFa": "آرژانتین",
+    "nameAr": "الأرجنتين",
+    "nameZh": "阿根廷",
+    "nameHi": "अर्जेंटीना"
   },
   {
     "code": "AM",
@@ -174,7 +222,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 40.459077,
-    "labelLng": 44.800564
+    "labelLng": 44.800564,
+    "nameFa": "ارمنستان",
+    "nameAr": "أرمينيا",
+    "nameZh": "亚美尼亚",
+    "nameHi": "आर्मेनिया"
   },
   {
     "code": "AW",
@@ -187,7 +239,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 12.5174,
-    "labelLng": -69.972795
+    "labelLng": -69.972795,
+    "nameFa": "آروبا",
+    "nameAr": "أروبا",
+    "nameZh": "阿鲁巴",
+    "nameHi": "अरूबा"
   },
   {
     "code": "AU",
@@ -200,7 +256,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Australia and New Zealand",
     "labelLat": -24.129522,
-    "labelLng": 134.04972
+    "labelLng": 134.04972,
+    "nameFa": "استرالیا",
+    "nameAr": "أستراليا",
+    "nameZh": "澳大利亚",
+    "nameHi": "ऑस्ट्रेलिया"
   },
   {
     "code": "AT",
@@ -213,7 +273,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 47.518859,
-    "labelLng": 14.130515
+    "labelLng": 14.130515,
+    "nameFa": "اتریش",
+    "nameAr": "النمسا",
+    "nameZh": "奥地利",
+    "nameHi": "ऑस्ट्रिया"
   },
   {
     "code": "AZ",
@@ -226,7 +290,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 40.402387,
-    "labelLng": 47.210994
+    "labelLng": 47.210994,
+    "nameFa": "جمهوری آذربایجان",
+    "nameAr": "أذربيجان",
+    "nameZh": "阿塞拜疆",
+    "nameHi": "अज़रबैजान"
   },
   {
     "code": "BH",
@@ -239,7 +307,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 26.055972,
-    "labelLng": 50.554816
+    "labelLng": 50.554816,
+    "nameFa": "بحرین",
+    "nameAr": "البحرين",
+    "nameZh": "巴林",
+    "nameHi": "बहरीन"
   },
   {
     "code": "BD",
@@ -252,7 +324,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 24.214956,
-    "labelLng": 89.684963
+    "labelLng": 89.684963,
+    "nameFa": "بنگلادش",
+    "nameAr": "بنغلاديش",
+    "nameZh": "孟加拉国",
+    "nameHi": "बांग्लादेश"
   },
   {
     "code": "BB",
@@ -265,7 +341,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 13.163709,
-    "labelLng": -59.568966
+    "labelLng": -59.568966,
+    "nameFa": "باربادوس",
+    "nameAr": "بربادوس",
+    "nameZh": "巴巴多斯",
+    "nameHi": "बारबाडोस"
   },
   {
     "code": "BY",
@@ -278,7 +358,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 53.821888,
-    "labelLng": 28.417701
+    "labelLng": 28.417701,
+    "nameFa": "بلاروس",
+    "nameAr": "بيلاروس",
+    "nameZh": "白俄罗斯",
+    "nameHi": "बेलारूस"
   },
   {
     "code": "BE",
@@ -291,7 +375,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 50.785392,
-    "labelLng": 4.800448
+    "labelLng": 4.800448,
+    "nameFa": "بلژیک",
+    "nameAr": "بلجيكا",
+    "nameZh": "比利时",
+    "nameHi": "बेल्जियम"
   },
   {
     "code": "BZ",
@@ -304,7 +392,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 17.202068,
-    "labelLng": -88.712962
+    "labelLng": -88.712962,
+    "nameFa": "بلیز",
+    "nameAr": "بليز",
+    "nameZh": "伯利兹",
+    "nameHi": "बेलीज़"
   },
   {
     "code": "BJ",
@@ -317,7 +409,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 10.324775,
-    "labelLng": 2.352018
+    "labelLng": 2.352018,
+    "nameFa": "بنین",
+    "nameAr": "بنين",
+    "nameZh": "贝宁",
+    "nameHi": "बेनिन"
   },
   {
     "code": "BM",
@@ -330,7 +426,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Northern America",
     "labelLat": 32.296592,
-    "labelLng": -64.763573
+    "labelLng": -64.763573,
+    "nameFa": "برمودا",
+    "nameAr": "برمودا",
+    "nameZh": "百慕大",
+    "nameHi": "बरमूडा"
   },
   {
     "code": "BT",
@@ -343,7 +443,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 27.536685,
-    "labelLng": 90.040294
+    "labelLng": 90.040294,
+    "nameFa": "بوتان",
+    "nameAr": "بوتان",
+    "nameZh": "不丹",
+    "nameHi": "भूटान"
   },
   {
     "code": "BO",
@@ -356,7 +460,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -16.666015,
-    "labelLng": -64.593433
+    "labelLng": -64.593433,
+    "nameFa": "بولیوی",
+    "nameAr": "بوليفيا",
+    "nameZh": "玻利维亚",
+    "nameHi": "बोलीविया"
   },
   {
     "code": "BQ",
@@ -364,12 +472,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "535",
     "name": "Bonaire, Sint Eustatius and Saba",
     "nativeName": "Caribisch Nederland",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Pays-Bas caribéens",
+    "nameEs": "Caribe neerlandés",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "جزایر کارائیب هلند",
+    "nameAr": "هولندا الكاريبية",
+    "nameZh": "荷属加勒比区",
+    "nameHi": "कैरिबियन नीदरलैंड"
   },
   {
     "code": "BA",
@@ -382,7 +494,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 44.091051,
-    "labelLng": 18.06841
+    "labelLng": 18.06841,
+    "nameFa": "بوسنی و هرزگوین",
+    "nameAr": "البوسنة والهرسك",
+    "nameZh": "波斯尼亚和黑塞哥维那",
+    "nameHi": "बोस्निया और हर्ज़ेगोविना"
   },
   {
     "code": "BW",
@@ -395,7 +511,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Southern Africa",
     "labelLat": -22.102634,
-    "labelLng": 24.179216
+    "labelLng": 24.179216,
+    "nameFa": "بوتسوانا",
+    "nameAr": "بوتسوانا",
+    "nameZh": "博茨瓦纳",
+    "nameHi": "बोत्स्वाना"
   },
   {
     "code": "BV",
@@ -403,12 +523,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "074",
     "name": "Bouvet Island",
     "nativeName": "Bouvetøya",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Île Bouvet",
+    "nameEs": "Isla Bouvet",
     "continent": null,
     "subregion": null,
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "جزیرهٔ بووه",
+    "nameAr": "جزيرة بوفيه",
+    "nameZh": "布韦岛",
+    "nameHi": "बोवेत द्वीप"
   },
   {
     "code": "BR",
@@ -421,7 +545,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -12.098687,
-    "labelLng": -49.55945
+    "labelLng": -49.55945,
+    "nameFa": "برزیل",
+    "nameAr": "البرازيل",
+    "nameZh": "巴西",
+    "nameHi": "ब्राज़ील"
   },
   {
     "code": "IO",
@@ -434,7 +562,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -6.190826,
-    "labelLng": 71.348349
+    "labelLng": 71.348349,
+    "nameFa": "قلمرو بریتانیا در اقیانوس هند",
+    "nameAr": "الإقليم البريطاني في المحيط الهندي",
+    "nameZh": "英属印度洋领地",
+    "nameHi": "ब्रिटिश हिंद महासागरीय क्षेत्र"
   },
   {
     "code": "BN",
@@ -447,7 +579,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 4.448298,
-    "labelLng": 114.551943
+    "labelLng": 114.551943,
+    "nameFa": "برونئی",
+    "nameAr": "بروناي",
+    "nameZh": "文莱",
+    "nameHi": "ब्रूनेई"
   },
   {
     "code": "BG",
@@ -460,7 +596,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 42.508785,
-    "labelLng": 25.15709
+    "labelLng": 25.15709,
+    "nameFa": "بلغارستان",
+    "nameAr": "بلغاريا",
+    "nameZh": "保加利亚",
+    "nameHi": "बुल्गारिया"
   },
   {
     "code": "BF",
@@ -473,7 +613,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 12.673048,
-    "labelLng": -1.36388
+    "labelLng": -1.36388,
+    "nameFa": "بورکینافاسو",
+    "nameAr": "بوركينا فاسو",
+    "nameZh": "布基纳法索",
+    "nameHi": "बुर्किना फ़ासो"
   },
   {
     "code": "BI",
@@ -486,7 +630,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -3.332836,
-    "labelLng": 29.917086
+    "labelLng": 29.917086,
+    "nameFa": "بوروندی",
+    "nameAr": "بوروندي",
+    "nameZh": "布隆迪",
+    "nameHi": "बुरुंडी"
   },
   {
     "code": "KH",
@@ -499,7 +647,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 12.647584,
-    "labelLng": 104.50487
+    "labelLng": 104.50487,
+    "nameFa": "کامبوج",
+    "nameAr": "كمبوديا",
+    "nameZh": "柬埔寨",
+    "nameHi": "कंबोडिया"
   },
   {
     "code": "CM",
@@ -512,7 +664,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 4.585041,
-    "labelLng": 12.473488
+    "labelLng": 12.473488,
+    "nameFa": "کامرون",
+    "nameAr": "الكاميرون",
+    "nameZh": "喀麦隆",
+    "nameHi": "कैमरून"
   },
   {
     "code": "CA",
@@ -525,7 +681,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Northern America",
     "labelLat": 60.324287,
-    "labelLng": -101.9107
+    "labelLng": -101.9107,
+    "nameFa": "کانادا",
+    "nameAr": "كندا",
+    "nameZh": "加拿大",
+    "nameHi": "कनाडा"
   },
   {
     "code": "CV",
@@ -538,7 +698,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 15.074761,
-    "labelLng": -23.639434
+    "labelLng": -23.639434,
+    "nameFa": "کیپ‌ورد",
+    "nameAr": "الرأس الأخضر",
+    "nameZh": "佛得角",
+    "nameHi": "केप वर्ड"
   },
   {
     "code": "KY",
@@ -546,12 +710,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "136",
     "name": "Cayman Islands",
     "nativeName": "Cayman Islands",
-    "nameFr": "îles Caïmans",
+    "nameFr": "Îles Caïmans",
     "nameEs": "Islas Caimán",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 19.319862,
-    "labelLng": -81.24055
+    "labelLng": -81.24055,
+    "nameFa": "جزایر کِیمن",
+    "nameAr": "جزر كايمان",
+    "nameZh": "开曼群岛",
+    "nameHi": "कैमेन द्वीपसमूह"
   },
   {
     "code": "CF",
@@ -564,7 +732,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 6.989681,
-    "labelLng": 20.906897
+    "labelLng": 20.906897,
+    "nameFa": "جمهوری افریقای مرکزی",
+    "nameAr": "جمهورية أفريقيا الوسطى",
+    "nameZh": "中非共和国",
+    "nameHi": "मध्य अफ़्रीकी गणराज्य"
   },
   {
     "code": "TD",
@@ -577,7 +749,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 15.142959,
-    "labelLng": 18.645041
+    "labelLng": 18.645041,
+    "nameFa": "چاد",
+    "nameAr": "تشاد",
+    "nameZh": "乍得",
+    "nameHi": "चाड"
   },
   {
     "code": "CL",
@@ -590,7 +766,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -38.151771,
-    "labelLng": -72.318871
+    "labelLng": -72.318871,
+    "nameFa": "شیلی",
+    "nameAr": "تشيلي",
+    "nameZh": "智利",
+    "nameHi": "चिली"
   },
   {
     "code": "CN",
@@ -598,12 +778,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "156",
     "name": "China",
     "nativeName": "中国",
-    "nameFr": "République populaire de Chine",
+    "nameFr": "Chine",
     "nameEs": "China",
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 32.498178,
-    "labelLng": 106.337289
+    "labelLng": 106.337289,
+    "nameFa": "چین",
+    "nameAr": "الصين",
+    "nameZh": "中国",
+    "nameHi": "चीन"
   },
   {
     "code": "CX",
@@ -611,12 +795,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "162",
     "name": "Christmas Island",
     "nativeName": "Christmas Island",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Île Christmas",
+    "nameEs": "Isla de Navidad",
     "continent": "Oceania",
     "subregion": "Australia and New Zealand",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "جزیرهٔ کریسمس",
+    "nameAr": "جزيرة كريسماس",
+    "nameZh": "圣诞岛",
+    "nameHi": "क्रिसमस द्वीप"
   },
   {
     "code": "CC",
@@ -624,12 +812,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "166",
     "name": "Cocos [Keeling] Islands",
     "nativeName": "Cocos (Keeling) Islands",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Îles Cocos",
+    "nameEs": "Islas Cocos",
     "continent": "Oceania",
     "subregion": "Australia and New Zealand",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "جزایر کوکوس",
+    "nameAr": "جزر كوكوس (كيلينغ)",
+    "nameZh": "科科斯（基林）群岛",
+    "nameHi": "कोकोस (कीलिंग) द्वीपसमूह"
   },
   {
     "code": "CO",
@@ -642,7 +834,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": 3.373111,
-    "labelLng": -73.174347
+    "labelLng": -73.174347,
+    "nameFa": "کلمبیا",
+    "nameAr": "كولومبيا",
+    "nameZh": "哥伦比亚",
+    "nameHi": "कोलंबिया"
   },
   {
     "code": "KM",
@@ -655,7 +851,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -11.727683,
-    "labelLng": 43.318094
+    "labelLng": 43.318094,
+    "nameFa": "کومور",
+    "nameAr": "جزر القمر",
+    "nameZh": "科摩罗",
+    "nameHi": "कोमोरोस"
   },
   {
     "code": "CG",
@@ -663,12 +863,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "178",
     "name": "Congo [Republic]",
     "nativeName": "République du Congo",
-    "nameFr": "République du Congo",
-    "nameEs": "República del Congo",
+    "nameFr": "Congo-Brazzaville",
+    "nameEs": "Congo",
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 0.142331,
-    "labelLng": 15.9005
+    "labelLng": 15.9005,
+    "nameFa": "کنگو - برازویل",
+    "nameAr": "الكونغو - برازافيل",
+    "nameZh": "刚果（布）",
+    "nameHi": "कांगो – ब्राज़ाविल"
   },
   {
     "code": "CK",
@@ -681,7 +885,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -21.215993,
-    "labelLng": -159.785675
+    "labelLng": -159.785675,
+    "nameFa": "جزایر کوک",
+    "nameAr": "جزر كوك",
+    "nameZh": "库克群岛",
+    "nameHi": "कुक द्वीपसमूह"
   },
   {
     "code": "CR",
@@ -694,7 +902,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 10.0651,
-    "labelLng": -84.077922
+    "labelLng": -84.077922,
+    "nameFa": "کاستاریکا",
+    "nameAr": "كوستاريكا",
+    "nameZh": "哥斯达黎加",
+    "nameHi": "कोस्टारिका"
   },
   {
     "code": "CI",
@@ -702,12 +914,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "384",
     "name": "Côte d'Ivoire",
     "nativeName": null,
-    "nameFr": "Côte d'Ivoire",
-    "nameEs": "Costa de Marfil",
+    "nameFr": "Côte d’Ivoire",
+    "nameEs": "Côte d’Ivoire",
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 7.49139,
-    "labelLng": -5.568618
+    "labelLng": -5.568618,
+    "nameFa": "ساحل عاج",
+    "nameAr": "ساحل العاج",
+    "nameZh": "科特迪瓦",
+    "nameHi": "कोत दिवुआर"
   },
   {
     "code": "HR",
@@ -720,7 +936,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 45.805799,
-    "labelLng": 16.37241
+    "labelLng": 16.37241,
+    "nameFa": "کرواسی",
+    "nameAr": "كرواتيا",
+    "nameZh": "克罗地亚",
+    "nameHi": "क्रोएशिया"
   },
   {
     "code": "CU",
@@ -733,7 +953,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 21.334024,
-    "labelLng": -77.975855
+    "labelLng": -77.975855,
+    "nameFa": "کوبا",
+    "nameAr": "كوبا",
+    "nameZh": "古巴",
+    "nameHi": "क्यूबा"
   },
   {
     "code": "CW",
@@ -746,7 +970,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 12.145039,
-    "labelLng": -68.920578
+    "labelLng": -68.920578,
+    "nameFa": "کوراسائو",
+    "nameAr": "كوراساو",
+    "nameZh": "库拉索",
+    "nameHi": "कुरासाओ"
   },
   {
     "code": "CY",
@@ -759,7 +987,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 34.913329,
-    "labelLng": 33.084182
+    "labelLng": 33.084182,
+    "nameFa": "قبرس",
+    "nameAr": "قبرص",
+    "nameZh": "塞浦路斯",
+    "nameHi": "साइप्रस"
   },
   {
     "code": "CZ",
@@ -768,11 +1000,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Czech Republic",
     "nativeName": "Česká republika",
     "nameFr": "Tchéquie",
-    "nameEs": "República Checa",
+    "nameEs": "Chequia",
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 49.882364,
-    "labelLng": 15.377555
+    "labelLng": 15.377555,
+    "nameFa": "چک",
+    "nameAr": "التشيك",
+    "nameZh": "捷克",
+    "nameHi": "चेकिया"
   },
   {
     "code": "CD",
@@ -780,12 +1016,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "180",
     "name": "Congo [DRC]",
     "nativeName": "République démocratique du Congo",
-    "nameFr": "République démocratique du Congo",
+    "nameFr": "Congo-Kinshasa",
     "nameEs": "República Democrática del Congo",
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": -1.858167,
-    "labelLng": 23.458829
+    "labelLng": 23.458829,
+    "nameFa": "کنگو - کینشاسا",
+    "nameAr": "الكونغو - كينشاسا",
+    "nameZh": "刚果（金）",
+    "nameHi": "कांगो - किंशासा"
   },
   {
     "code": "DK",
@@ -798,7 +1038,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 55.966965,
-    "labelLng": 9.018163
+    "labelLng": 9.018163,
+    "nameFa": "دانمارک",
+    "nameAr": "الدانمرك",
+    "nameZh": "丹麦",
+    "nameHi": "डेनमार्क"
   },
   {
     "code": "DJ",
@@ -811,7 +1055,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 11.976343,
-    "labelLng": 42.498825
+    "labelLng": 42.498825,
+    "nameFa": "جیبوتی",
+    "nameAr": "جيبوتي",
+    "nameZh": "吉布提",
+    "nameHi": "जिबूती"
   },
   {
     "code": "DM",
@@ -824,7 +1072,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 15.458829,
-    "labelLng": -61.344958
+    "labelLng": -61.344958,
+    "nameFa": "دومینیکا",
+    "nameAr": "دومينيكا",
+    "nameZh": "多米尼克",
+    "nameHi": "डोमिनिका"
   },
   {
     "code": "DO",
@@ -837,7 +1089,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 19.104137,
-    "labelLng": -70.653998
+    "labelLng": -70.653998,
+    "nameFa": "جمهوری دومینیکن",
+    "nameAr": "جمهورية الدومينيكان",
+    "nameZh": "多米尼加共和国",
+    "nameHi": "डोमिनिकन गणराज्य"
   },
   {
     "code": "TL",
@@ -846,11 +1102,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Timor-Leste",
     "nativeName": "Timor-Leste",
     "nameFr": "Timor oriental",
-    "nameEs": "Timor Oriental",
+    "nameEs": "Timor-Leste",
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": -8.803705,
-    "labelLng": 125.854679
+    "labelLng": 125.854679,
+    "nameFa": "تیمور-لسته",
+    "nameAr": "تيمور - ليشتي",
+    "nameZh": "东帝汶",
+    "nameHi": "तिमोर-लेस्त"
   },
   {
     "code": "EC",
@@ -863,7 +1123,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -1.259076,
-    "labelLng": -78.188375
+    "labelLng": -78.188375,
+    "nameFa": "اکوادور",
+    "nameAr": "الإكوادور",
+    "nameZh": "厄瓜多尔",
+    "nameHi": "इक्वाडोर"
   },
   {
     "code": "EG",
@@ -876,7 +1140,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 26.186173,
-    "labelLng": 29.445837
+    "labelLng": 29.445837,
+    "nameFa": "مصر",
+    "nameAr": "مصر",
+    "nameZh": "埃及",
+    "nameHi": "मिस्र"
   },
   {
     "code": "SV",
@@ -889,7 +1157,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 13.685371,
-    "labelLng": -88.890124
+    "labelLng": -88.890124,
+    "nameFa": "السالوادور",
+    "nameAr": "السلفادور",
+    "nameZh": "萨尔瓦多",
+    "nameHi": "अल सल्वाडोर"
   },
   {
     "code": "GQ",
@@ -902,7 +1174,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 2.333,
-    "labelLng": 8.9902
+    "labelLng": 8.9902,
+    "nameFa": "گینهٔ استوایی",
+    "nameAr": "غينيا الاستوائية",
+    "nameZh": "赤道几内亚",
+    "nameHi": "इक्वेटोरियल गिनी"
   },
   {
     "code": "ER",
@@ -915,7 +1191,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 15.787401,
-    "labelLng": 38.285566
+    "labelLng": 38.285566,
+    "nameFa": "اریتره",
+    "nameAr": "إريتريا",
+    "nameZh": "厄立特里亚",
+    "nameHi": "इरिट्रिया"
   },
   {
     "code": "EE",
@@ -928,7 +1208,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 58.724865,
-    "labelLng": 25.867126
+    "labelLng": 25.867126,
+    "nameFa": "استونی",
+    "nameAr": "إستونيا",
+    "nameZh": "爱沙尼亚",
+    "nameHi": "एस्टोनिया"
   },
   {
     "code": "ET",
@@ -941,7 +1225,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 8.032795,
-    "labelLng": 39.0886
+    "labelLng": 39.0886,
+    "nameFa": "اتیوپی",
+    "nameAr": "إثيوبيا",
+    "nameZh": "埃塞俄比亚",
+    "nameHi": "इथियोपिया"
   },
   {
     "code": "FK",
@@ -949,12 +1237,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "238",
     "name": "Falkland Islands [Islas Malvinas]",
     "nativeName": "Falkland Islands",
-    "nameFr": "îles Malouines",
+    "nameFr": "Îles Malouines",
     "nameEs": "Islas Malvinas",
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -51.608913,
-    "labelLng": -58.738602
+    "labelLng": -58.738602,
+    "nameFa": "جزایر فالکلند",
+    "nameAr": "جزر فوكلاند",
+    "nameZh": "福克兰群岛",
+    "nameHi": "फ़ॉकलैंड द्वीपसमूह"
   },
   {
     "code": "FO",
@@ -962,12 +1254,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "234",
     "name": "Faroe Islands",
     "nativeName": "Føroyar",
-    "nameFr": "îles Féroé",
+    "nameFr": "Îles Féroé",
     "nameEs": "Islas Feroe",
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 62.185604,
-    "labelLng": -7.058429
+    "labelLng": -7.058429,
+    "nameFa": "جزایر فارو",
+    "nameAr": "جزر فارو",
+    "nameZh": "法罗群岛",
+    "nameHi": "फ़ेरो द्वीपसमूह"
   },
   {
     "code": "FJ",
@@ -980,7 +1276,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Melanesia",
     "labelLat": -17.826099,
-    "labelLng": 177.975427
+    "labelLng": 177.975427,
+    "nameFa": "فیجی",
+    "nameAr": "فيجي",
+    "nameZh": "斐济",
+    "nameHi": "फ़िजी"
   },
   {
     "code": "FI",
@@ -993,7 +1293,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 63.252361,
-    "labelLng": 27.276449
+    "labelLng": 27.276449,
+    "nameFa": "فنلاند",
+    "nameAr": "فنلندا",
+    "nameZh": "芬兰",
+    "nameHi": "फ़िनलैंड"
   },
   {
     "code": "FR",
@@ -1006,7 +1310,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 46.696113,
-    "labelLng": 2.552275
+    "labelLng": 2.552275,
+    "nameFa": "فرانسه",
+    "nameAr": "فرنسا",
+    "nameZh": "法国",
+    "nameHi": "फ़्रांस"
   },
   {
     "code": "GF",
@@ -1014,12 +1322,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "254",
     "name": "French Guiana",
     "nativeName": "Guyane française",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Guyane française",
+    "nameEs": "Guayana Francesa",
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "گویان فرانسه",
+    "nameAr": "غويانا الفرنسية",
+    "nameZh": "法属圭亚那",
+    "nameHi": "फ़्रेंच गुयाना"
   },
   {
     "code": "PF",
@@ -1032,7 +1344,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -17.628081,
-    "labelLng": -149.46157
+    "labelLng": -149.46157,
+    "nameFa": "پلی‌نزی فرانسه",
+    "nameAr": "بولينيزيا الفرنسية",
+    "nameZh": "法属波利尼西亚",
+    "nameHi": "फ़्रेंच पोलिनेशिया"
   },
   {
     "code": "TF",
@@ -1040,12 +1356,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "260",
     "name": "French Southern Territories",
     "nativeName": "Territoire des Terres australes et antarctiques fr",
-    "nameFr": "Terres australes et antarctiques françaises",
-    "nameEs": "Tierras Australes y Antárticas Francesas",
+    "nameFr": "Terres australes françaises",
+    "nameEs": "Territorios Australes Franceses",
     "continent": "Africa",
     "subregion": "Southern Africa",
     "labelLat": -49.303721,
-    "labelLng": 69.122136
+    "labelLng": 69.122136,
+    "nameFa": "سرزمین‌های جنوبی فرانسه",
+    "nameAr": "الأقاليم الجنوبية الفرنسية",
+    "nameZh": "法属南部领地",
+    "nameHi": "फ़्रांसीसी दक्षिणी क्षेत्र"
   },
   {
     "code": "GA",
@@ -1058,7 +1378,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": -0.437739,
-    "labelLng": 11.835939
+    "labelLng": 11.835939,
+    "nameFa": "گابن",
+    "nameAr": "الغابون",
+    "nameZh": "加蓬",
+    "nameHi": "गैबॉन"
   },
   {
     "code": "GM",
@@ -1071,7 +1395,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 13.641721,
-    "labelLng": -14.998318
+    "labelLng": -14.998318,
+    "nameFa": "گامبیا",
+    "nameAr": "غامبيا",
+    "nameZh": "冈比亚",
+    "nameHi": "गाम्बिया"
   },
   {
     "code": "GE",
@@ -1084,7 +1412,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 41.870087,
-    "labelLng": 43.735724
+    "labelLng": 43.735724,
+    "nameFa": "گرجستان",
+    "nameAr": "جورجيا",
+    "nameZh": "格鲁吉亚",
+    "nameHi": "जॉर्जिया"
   },
   {
     "code": "DE",
@@ -1097,7 +1429,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 50.961733,
-    "labelLng": 9.678348
+    "labelLng": 9.678348,
+    "nameFa": "آلمان",
+    "nameAr": "ألمانيا",
+    "nameZh": "德国",
+    "nameHi": "जर्मनी"
   },
   {
     "code": "GH",
@@ -1110,7 +1446,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 7.717639,
-    "labelLng": -1.036941
+    "labelLng": -1.036941,
+    "nameFa": "غنا",
+    "nameAr": "غانا",
+    "nameZh": "加纳",
+    "nameHi": "घाना"
   },
   {
     "code": "GI",
@@ -1123,7 +1463,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 36.129426,
-    "labelLng": -5.3467
+    "labelLng": -5.3467,
+    "nameFa": "جبل‌الطارق",
+    "nameAr": "جبل طارق",
+    "nameZh": "直布罗陀",
+    "nameHi": "जिब्राल्टर"
   },
   {
     "code": "GR",
@@ -1136,7 +1480,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 39.492763,
-    "labelLng": 21.72568
+    "labelLng": 21.72568,
+    "nameFa": "یونان",
+    "nameAr": "اليونان",
+    "nameZh": "希腊",
+    "nameHi": "यूनान"
   },
   {
     "code": "GL",
@@ -1149,7 +1497,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Northern America",
     "labelLat": 74.319387,
-    "labelLng": -39.335251
+    "labelLng": -39.335251,
+    "nameFa": "گرینلند",
+    "nameAr": "غرينلاند",
+    "nameZh": "格陵兰",
+    "nameHi": "ग्रीनलैंड"
   },
   {
     "code": "GD",
@@ -1162,7 +1514,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 12.113156,
-    "labelLng": -61.680461
+    "labelLng": -61.680461,
+    "nameFa": "گرنادا",
+    "nameAr": "غرينادا",
+    "nameZh": "格林纳达",
+    "nameHi": "ग्रेनाडा"
   },
   {
     "code": "GP",
@@ -1170,12 +1526,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "312",
     "name": "Guadeloupe",
     "nativeName": "Guadeloupe",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Guadeloupe",
+    "nameEs": "Guadalupe",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "گوادلوپ",
+    "nameAr": "غوادلوب",
+    "nameZh": "瓜德罗普",
+    "nameHi": "ग्वाडेलूप"
   },
   {
     "code": "GU",
@@ -1188,7 +1548,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": 13.354173,
-    "labelLng": 144.703614
+    "labelLng": 144.703614,
+    "nameFa": "گوام",
+    "nameAr": "غوام",
+    "nameZh": "关岛",
+    "nameHi": "गुआम"
   },
   {
     "code": "GT",
@@ -1201,7 +1565,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 14.982133,
-    "labelLng": -90.497134
+    "labelLng": -90.497134,
+    "nameFa": "گواتمالا",
+    "nameAr": "غواتيمالا",
+    "nameZh": "危地马拉",
+    "nameHi": "ग्वाटेमाला"
   },
   {
     "code": "GG",
@@ -1210,11 +1578,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Guernsey",
     "nativeName": "Guernsey",
     "nameFr": "Guernesey",
-    "nameEs": "Guernsey",
+    "nameEs": "Guernesey",
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 49.463533,
-    "labelLng": -2.561736
+    "labelLng": -2.561736,
+    "nameFa": "گرنزی",
+    "nameAr": "غيرنزي",
+    "nameZh": "根西岛",
+    "nameHi": "गर्नसी"
   },
   {
     "code": "GN",
@@ -1227,7 +1599,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 10.618516,
-    "labelLng": -10.016402
+    "labelLng": -10.016402,
+    "nameFa": "گینه",
+    "nameAr": "غينيا",
+    "nameZh": "几内亚",
+    "nameHi": "गिनी"
   },
   {
     "code": "GW",
@@ -1240,7 +1616,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 12.163712,
-    "labelLng": -14.52413
+    "labelLng": -14.52413,
+    "nameFa": "گینهٔ بیسائو",
+    "nameAr": "غينيا بيساو",
+    "nameZh": "几内亚比绍",
+    "nameHi": "गिनी-बिसाउ"
   },
   {
     "code": "GY",
@@ -1253,7 +1633,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": 5.124317,
-    "labelLng": -58.942643
+    "labelLng": -58.942643,
+    "nameFa": "گویان",
+    "nameAr": "غيانا",
+    "nameZh": "圭亚那",
+    "nameHi": "गुयाना"
   },
   {
     "code": "HT",
@@ -1266,7 +1650,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 19.263784,
-    "labelLng": -72.224051
+    "labelLng": -72.224051,
+    "nameFa": "هائیتی",
+    "nameAr": "هايتي",
+    "nameZh": "海地",
+    "nameHi": "हैती"
   },
   {
     "code": "HM",
@@ -1274,12 +1662,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "334",
     "name": "Heard Island and McDonald Islands",
     "nativeName": "Heard Island and McDonald Islands",
-    "nameFr": "îles Heard-et-MacDonald",
+    "nameFr": "Îles Heard-et-MacDonald",
     "nameEs": "Islas Heard y McDonald",
     "continent": null,
     "subregion": null,
     "labelLat": -53.103462,
-    "labelLng": 73.50521
+    "labelLng": 73.50521,
+    "nameFa": "هرد و جزایر مک‌دونالد",
+    "nameAr": "جزيرة هيرد وجزر ماكدونالد",
+    "nameZh": "赫德岛和麦克唐纳群岛",
+    "nameHi": "हर्ड द्वीप और मैकडोनॉल्ड द्वीपसमूह"
   },
   {
     "code": "HN",
@@ -1292,7 +1684,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 14.794801,
-    "labelLng": -86.887604
+    "labelLng": -86.887604,
+    "nameFa": "هندوراس",
+    "nameAr": "هندوراس",
+    "nameZh": "洪都拉斯",
+    "nameHi": "होंडूरास"
   },
   {
     "code": "HK",
@@ -1300,12 +1696,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "344",
     "name": "Hong Kong",
     "nativeName": "香港",
-    "nameFr": "Hong Kong",
-    "nameEs": "Hong Kong",
+    "nameFr": "R.A.S. chinoise de Hong Kong",
+    "nameEs": "RAE de Hong Kong (China)",
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 22.448829,
-    "labelLng": 114.097769
+    "labelLng": 114.097769,
+    "nameFa": "هنگ‌کنگ، منطقهٔ ویژهٔ اداری چین",
+    "nameAr": "هونغ كونغ الصينية (منطقة إدارية خاصة)",
+    "nameZh": "中国香港特别行政区",
+    "nameHi": "हाँग काँग (चीन विशेष प्रशासनिक क्षेत्र)"
   },
   {
     "code": "HU",
@@ -1318,7 +1718,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 47.086841,
-    "labelLng": 19.447867
+    "labelLng": 19.447867,
+    "nameFa": "مجارستان",
+    "nameAr": "هنغاريا",
+    "nameZh": "匈牙利",
+    "nameHi": "हंगरी"
   },
   {
     "code": "IS",
@@ -1331,7 +1735,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 64.779286,
-    "labelLng": -18.673711
+    "labelLng": -18.673711,
+    "nameFa": "ایسلند",
+    "nameAr": "آيسلندا",
+    "nameZh": "冰岛",
+    "nameHi": "आइसलैंड"
   },
   {
     "code": "IN",
@@ -1344,7 +1752,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 22.686852,
-    "labelLng": 79.358105
+    "labelLng": 79.358105,
+    "nameFa": "هند",
+    "nameAr": "الهند",
+    "nameZh": "印度",
+    "nameHi": "भारत"
   },
   {
     "code": "ID",
@@ -1357,7 +1769,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": -0.954404,
-    "labelLng": 101.892949
+    "labelLng": 101.892949,
+    "nameFa": "اندونزی",
+    "nameAr": "إندونيسيا",
+    "nameZh": "印度尼西亚",
+    "nameHi": "इंडोनेशिया"
   },
   {
     "code": "IR",
@@ -1370,7 +1786,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 32.166225,
-    "labelLng": 54.931495
+    "labelLng": 54.931495,
+    "nameFa": "ایران",
+    "nameAr": "إيران",
+    "nameZh": "伊朗",
+    "nameHi": "ईरान"
   },
   {
     "code": "IQ",
@@ -1383,7 +1803,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 33.09403,
-    "labelLng": 43.26181
+    "labelLng": 43.26181,
+    "nameFa": "عراق",
+    "nameAr": "العراق",
+    "nameZh": "伊拉克",
+    "nameHi": "इराक"
   },
   {
     "code": "IE",
@@ -1396,7 +1820,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 53.078726,
-    "labelLng": -7.798588
+    "labelLng": -7.798588,
+    "nameFa": "ایرلند",
+    "nameAr": "أيرلندا",
+    "nameZh": "爱尔兰",
+    "nameHi": "आयरलैंड"
   },
   {
     "code": "IL",
@@ -1409,7 +1837,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 30.911148,
-    "labelLng": 34.847915
+    "labelLng": 34.847915,
+    "nameFa": "اسرائیل",
+    "nameAr": "إسرائيل",
+    "nameZh": "以色列",
+    "nameHi": "इज़राइल"
   },
   {
     "code": "IT",
@@ -1422,7 +1854,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 44.732482,
-    "labelLng": 11.076907
+    "labelLng": 11.076907,
+    "nameFa": "ایتالیا",
+    "nameAr": "إيطاليا",
+    "nameZh": "意大利",
+    "nameHi": "इटली"
   },
   {
     "code": "JM",
@@ -1435,7 +1871,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 18.137124,
-    "labelLng": -77.318767
+    "labelLng": -77.318767,
+    "nameFa": "جامائیکا",
+    "nameAr": "جامايكا",
+    "nameZh": "牙买加",
+    "nameHi": "जमैका"
   },
   {
     "code": "JP",
@@ -1448,7 +1888,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 36.142538,
-    "labelLng": 138.44217
+    "labelLng": 138.44217,
+    "nameFa": "ژاپن",
+    "nameAr": "اليابان",
+    "nameZh": "日本",
+    "nameHi": "जापान"
   },
   {
     "code": "JE",
@@ -1461,7 +1905,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 49.220808,
-    "labelLng": -2.090146
+    "labelLng": -2.090146,
+    "nameFa": "جرزی",
+    "nameAr": "جيرسي",
+    "nameZh": "泽西岛",
+    "nameHi": "जर्सी"
   },
   {
     "code": "JO",
@@ -1474,7 +1922,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 30.805025,
-    "labelLng": 36.375991
+    "labelLng": 36.375991,
+    "nameFa": "اردن",
+    "nameAr": "الأردن",
+    "nameZh": "约旦",
+    "nameHi": "जॉर्डन"
   },
   {
     "code": "KZ",
@@ -1487,7 +1939,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Central Asia",
     "labelLat": 49.054149,
-    "labelLng": 68.685548
+    "labelLng": 68.685548,
+    "nameFa": "قزاقستان",
+    "nameAr": "كازاخستان",
+    "nameZh": "哈萨克斯坦",
+    "nameHi": "कज़ाखस्तान"
   },
   {
     "code": "KE",
@@ -1500,7 +1956,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 0.549043,
-    "labelLng": 37.907632
+    "labelLng": 37.907632,
+    "nameFa": "کنیا",
+    "nameAr": "كينيا",
+    "nameZh": "肯尼亚",
+    "nameHi": "केन्या"
   },
   {
     "code": "KI",
@@ -1513,7 +1973,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": 1.820437,
-    "labelLng": -157.384577
+    "labelLng": -157.384577,
+    "nameFa": "کیریباتی",
+    "nameAr": "كيريباتي",
+    "nameZh": "基里巴斯",
+    "nameHi": "किरिबाती"
   },
   {
     "code": "KW",
@@ -1526,7 +1990,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 29.413628,
-    "labelLng": 47.313999
+    "labelLng": 47.313999,
+    "nameFa": "کویت",
+    "nameAr": "الكويت",
+    "nameZh": "科威特",
+    "nameHi": "कुवैत"
   },
   {
     "code": "KG",
@@ -1534,12 +2002,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "417",
     "name": "Kyrgyzstan",
     "nativeName": "Кыргызстан",
-    "nameFr": "Kirghizistan",
+    "nameFr": "Kirghizstan",
     "nameEs": "Kirguistán",
     "continent": "Asia",
     "subregion": "Central Asia",
     "labelLat": 41.66854,
-    "labelLng": 74.532637
+    "labelLng": 74.532637,
+    "nameFa": "قرقیزستان",
+    "nameAr": "قيرغيزستان",
+    "nameZh": "吉尔吉斯斯坦",
+    "nameHi": "किर्गिज़स्तान"
   },
   {
     "code": "LA",
@@ -1552,7 +2024,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 19.431821,
-    "labelLng": 102.533912
+    "labelLng": 102.533912,
+    "nameFa": "لائوس",
+    "nameAr": "لاوس",
+    "nameZh": "老挝",
+    "nameHi": "लाओस"
   },
   {
     "code": "LV",
@@ -1565,7 +2041,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 57.066872,
-    "labelLng": 25.458723
+    "labelLng": 25.458723,
+    "nameFa": "لتونی",
+    "nameAr": "لاتفيا",
+    "nameZh": "拉脱维亚",
+    "nameHi": "लातविया"
   },
   {
     "code": "LB",
@@ -1578,7 +2058,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 34.133368,
-    "labelLng": 35.992892
+    "labelLng": 35.992892,
+    "nameFa": "لبنان",
+    "nameAr": "لبنان",
+    "nameZh": "黎巴嫩",
+    "nameHi": "लेबनान"
   },
   {
     "code": "LS",
@@ -1591,7 +2075,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Southern Africa",
     "labelLat": -29.480158,
-    "labelLng": 28.246639
+    "labelLng": 28.246639,
+    "nameFa": "لسوتو",
+    "nameAr": "ليسوتو",
+    "nameZh": "莱索托",
+    "nameHi": "लेसोथो"
   },
   {
     "code": "LR",
@@ -1604,7 +2092,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 6.447177,
-    "labelLng": -9.460379
+    "labelLng": -9.460379,
+    "nameFa": "لیبریا",
+    "nameAr": "ليبيريا",
+    "nameZh": "利比里亚",
+    "nameHi": "लाइबेरिया"
   },
   {
     "code": "LY",
@@ -1617,7 +2109,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 26.638944,
-    "labelLng": 18.011015
+    "labelLng": 18.011015,
+    "nameFa": "لیبی",
+    "nameAr": "ليبيا",
+    "nameZh": "利比亚",
+    "nameHi": "लीबिया"
   },
   {
     "code": "LI",
@@ -1630,7 +2126,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 47.111405,
-    "labelLng": 9.559439
+    "labelLng": 9.559439,
+    "nameFa": "لیختن‌اشتاین",
+    "nameAr": "ليختنشتاين",
+    "nameZh": "列支敦士登",
+    "nameHi": "लिचेंस्टीन"
   },
   {
     "code": "LT",
@@ -1643,7 +2143,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 55.103703,
-    "labelLng": 24.089932
+    "labelLng": 24.089932,
+    "nameFa": "لیتوانی",
+    "nameAr": "ليتوانيا",
+    "nameZh": "立陶宛",
+    "nameHi": "लिथुआनिया"
   },
   {
     "code": "LU",
@@ -1656,7 +2160,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 49.733732,
-    "labelLng": 6.07762
+    "labelLng": 6.07762,
+    "nameFa": "لوکزامبورگ",
+    "nameAr": "لوكسمبورغ",
+    "nameZh": "卢森堡",
+    "nameHi": "लग्ज़मबर्ग"
   },
   {
     "code": "MO",
@@ -1664,12 +2172,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "446",
     "name": "Macau",
     "nativeName": "澳門",
-    "nameFr": "Macao",
-    "nameEs": "Macao",
+    "nameFr": "R.A.S. chinoise de Macao",
+    "nameEs": "RAE de Macao (China)",
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 22.129735,
-    "labelLng": 113.556038
+    "labelLng": 113.556038,
+    "nameFa": "ماکائو، منطقهٔ ویژهٔ اداری چین",
+    "nameAr": "منطقة ماكاو الإدارية الخاصة",
+    "nameZh": "中国澳门特别行政区",
+    "nameHi": "मकाऊ (विशेष प्रशासनिक क्षेत्र चीन)"
   },
   {
     "code": "MG",
@@ -1682,7 +2194,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -18.628288,
-    "labelLng": 46.704241
+    "labelLng": 46.704241,
+    "nameFa": "ماداگاسکار",
+    "nameAr": "مدغشقر",
+    "nameZh": "马达加斯加",
+    "nameHi": "मेडागास्कर"
   },
   {
     "code": "MW",
@@ -1695,7 +2211,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -13.386737,
-    "labelLng": 33.608082
+    "labelLng": 33.608082,
+    "nameFa": "مالاوی",
+    "nameAr": "ملاوي",
+    "nameZh": "马拉维",
+    "nameHi": "मलावी"
   },
   {
     "code": "MY",
@@ -1708,7 +2228,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 2.528667,
-    "labelLng": 113.83708
+    "labelLng": 113.83708,
+    "nameFa": "مالزی",
+    "nameAr": "ماليزيا",
+    "nameZh": "马来西亚",
+    "nameHi": "मलेशिया"
   },
   {
     "code": "MV",
@@ -1721,7 +2245,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 4.174441,
-    "labelLng": 73.507554
+    "labelLng": 73.507554,
+    "nameFa": "مالدیو",
+    "nameAr": "جزر المالديف",
+    "nameZh": "马尔代夫",
+    "nameHi": "मालदीव"
   },
   {
     "code": "ML",
@@ -1730,11 +2258,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Mali",
     "nativeName": "Mali",
     "nameFr": "Mali",
-    "nameEs": "Malí",
+    "nameEs": "Mali",
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 18.692713,
-    "labelLng": -2.038455
+    "labelLng": -2.038455,
+    "nameFa": "مالی",
+    "nameAr": "مالي",
+    "nameZh": "马里",
+    "nameHi": "माली"
   },
   {
     "code": "MT",
@@ -1747,7 +2279,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 35.892886,
-    "labelLng": 14.433005
+    "labelLng": 14.433005,
+    "nameFa": "مالت",
+    "nameAr": "مالطا",
+    "nameZh": "马耳他",
+    "nameHi": "माल्टा"
   },
   {
     "code": "IM",
@@ -1755,12 +2291,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "833",
     "name": "Isle of Man",
     "nativeName": "Isle of Man",
-    "nameFr": "île de Man",
+    "nameFr": "Île de Man",
     "nameEs": "Isla de Man",
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 54.220833,
-    "labelLng": -4.530069
+    "labelLng": -4.530069,
+    "nameFa": "جزیرهٔ من",
+    "nameAr": "جزيرة مان",
+    "nameZh": "马恩岛",
+    "nameHi": "आइल ऑफ़ मैन"
   },
   {
     "code": "MH",
@@ -1773,7 +2313,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": 7.082568,
-    "labelLng": 171.193609
+    "labelLng": 171.193609,
+    "nameFa": "جزایر مارشال",
+    "nameAr": "جزر مارشال",
+    "nameZh": "马绍尔群岛",
+    "nameHi": "मार्शल द्वीपसमूह"
   },
   {
     "code": "MQ",
@@ -1781,12 +2325,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "474",
     "name": "Martinique",
     "nativeName": "Martinique",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Martinique",
+    "nameEs": "Martinica",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "مارتینیک",
+    "nameAr": "جزر المارتينيك",
+    "nameZh": "马提尼克",
+    "nameHi": "मार्टीनिक"
   },
   {
     "code": "MR",
@@ -1799,7 +2347,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 19.587062,
-    "labelLng": -9.740299
+    "labelLng": -9.740299,
+    "nameFa": "موریتانی",
+    "nameAr": "موريتانيا",
+    "nameZh": "毛里塔尼亚",
+    "nameHi": "मॉरिटानिया"
   },
   {
     "code": "MU",
@@ -1812,7 +2364,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -20.299506,
-    "labelLng": 57.565848
+    "labelLng": 57.565848,
+    "nameFa": "موریس",
+    "nameAr": "موريشيوس",
+    "nameZh": "毛里求斯",
+    "nameHi": "मॉरीशस"
   },
   {
     "code": "YT",
@@ -1820,12 +2376,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "175",
     "name": "Mayotte",
     "nativeName": "Mayotte",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Mayotte",
+    "nameEs": "Mayotte",
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "مایوت",
+    "nameAr": "مايوت",
+    "nameZh": "马约特",
+    "nameHi": "मायोते"
   },
   {
     "code": "MX",
@@ -1838,7 +2398,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 23.919988,
-    "labelLng": -102.289448
+    "labelLng": -102.289448,
+    "nameFa": "مکزیک",
+    "nameAr": "المكسيك",
+    "nameZh": "墨西哥",
+    "nameHi": "मैक्सिको"
   },
   {
     "code": "FM",
@@ -1846,12 +2410,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "583",
     "name": "Micronesia",
     "nativeName": "Micronesia",
-    "nameFr": "États fédérés de Micronésie",
-    "nameEs": "Estados Federados de Micronesia",
+    "nameFr": "Micronésie",
+    "nameEs": "Micronesia",
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": 6.887553,
-    "labelLng": 158.234019
+    "labelLng": 158.234019,
+    "nameFa": "میکرونزی",
+    "nameAr": "ميكرونيزيا",
+    "nameZh": "密克罗尼西亚",
+    "nameHi": "माइक्रोनेशिया"
   },
   {
     "code": "MD",
@@ -1864,7 +2432,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 47.434999,
-    "labelLng": 28.487904
+    "labelLng": 28.487904,
+    "nameFa": "مولداوی",
+    "nameAr": "مولدوفا",
+    "nameZh": "摩尔多瓦",
+    "nameHi": "मॉल्डोवा"
   },
   {
     "code": "MC",
@@ -1877,7 +2449,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 43.739652,
-    "labelLng": 7.398291
+    "labelLng": 7.398291,
+    "nameFa": "موناکو",
+    "nameAr": "موناكو",
+    "nameZh": "摩纳哥",
+    "nameHi": "मोनाको"
   },
   {
     "code": "MN",
@@ -1890,7 +2466,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 45.997488,
-    "labelLng": 104.150405
+    "labelLng": 104.150405,
+    "nameFa": "مغولستان",
+    "nameAr": "منغوليا",
+    "nameZh": "蒙古",
+    "nameHi": "मंगोलिया"
   },
   {
     "code": "ME",
@@ -1903,7 +2483,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 42.803101,
-    "labelLng": 19.143727
+    "labelLng": 19.143727,
+    "nameFa": "مونته‌نگرو",
+    "nameAr": "الجبل الأسود",
+    "nameZh": "黑山",
+    "nameHi": "मोंटेनेग्रो"
   },
   {
     "code": "MS",
@@ -1916,7 +2500,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 16.73717,
-    "labelLng": -62.188252
+    "labelLng": -62.188252,
+    "nameFa": "مونت‌سرات",
+    "nameAr": "مونتسرات",
+    "nameZh": "蒙特塞拉特",
+    "nameHi": "मोंटसेरात"
   },
   {
     "code": "MA",
@@ -1929,7 +2517,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 31.650723,
-    "labelLng": -7.187296
+    "labelLng": -7.187296,
+    "nameFa": "مراکش",
+    "nameAr": "المغرب",
+    "nameZh": "摩洛哥",
+    "nameHi": "मोरक्को"
   },
   {
     "code": "MZ",
@@ -1942,7 +2534,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -13.94323,
-    "labelLng": 37.83789
+    "labelLng": 37.83789,
+    "nameFa": "موزامبیک",
+    "nameAr": "موزمبيق",
+    "nameZh": "莫桑比克",
+    "nameHi": "मोज़ांबिक"
   },
   {
     "code": "MM",
@@ -1950,12 +2546,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "104",
     "name": "Myanmar [Burma]",
     "nativeName": "မြန်မာ",
-    "nameFr": "Birmanie",
-    "nameEs": "Birmania",
+    "nameFr": "Myanmar (Birmanie)",
+    "nameEs": "Myanmar (Birmania)",
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 21.573855,
-    "labelLng": 95.804497
+    "labelLng": 95.804497,
+    "nameFa": "میانمار (برمه)",
+    "nameAr": "ميانمار (بورما)",
+    "nameZh": "缅甸",
+    "nameHi": "म्यांमार (बर्मा)"
   },
   {
     "code": "NA",
@@ -1968,7 +2568,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Southern Africa",
     "labelLat": -20.575298,
-    "labelLng": 17.108166
+    "labelLng": 17.108166,
+    "nameFa": "نامیبیا",
+    "nameAr": "ناميبيا",
+    "nameZh": "纳米比亚",
+    "nameHi": "नामीबिया"
   },
   {
     "code": "NR",
@@ -1981,7 +2585,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": -0.520261,
-    "labelLng": 166.932644
+    "labelLng": 166.932644,
+    "nameFa": "نائورو",
+    "nameAr": "ناورو",
+    "nameZh": "瑙鲁",
+    "nameHi": "नाउरु"
   },
   {
     "code": "NP",
@@ -1994,7 +2602,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 28.297925,
-    "labelLng": 83.639914
+    "labelLng": 83.639914,
+    "nameFa": "نپال",
+    "nameAr": "نيبال",
+    "nameZh": "尼泊尔",
+    "nameHi": "नेपाल"
   },
   {
     "code": "NL",
@@ -2007,7 +2619,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 52.422211,
-    "labelLng": 5.61144
+    "labelLng": 5.61144,
+    "nameFa": "هلند",
+    "nameAr": "هولندا",
+    "nameZh": "荷兰",
+    "nameHi": "नीदरलैंड"
   },
   {
     "code": "NC",
@@ -2020,7 +2636,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Melanesia",
     "labelLat": -21.064697,
-    "labelLng": 165.084004
+    "labelLng": 165.084004,
+    "nameFa": "کالدونیای جدید",
+    "nameAr": "كاليدونيا الجديدة",
+    "nameZh": "新喀里多尼亚",
+    "nameHi": "न्यू कैलेडोनिया"
   },
   {
     "code": "NZ",
@@ -2033,7 +2653,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Australia and New Zealand",
     "labelLat": -39.759,
-    "labelLng": 172.787
+    "labelLng": 172.787,
+    "nameFa": "نیوزیلند",
+    "nameAr": "نيوزيلندا",
+    "nameZh": "新西兰",
+    "nameHi": "न्यूज़ीलैंड"
   },
   {
     "code": "NI",
@@ -2046,7 +2670,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 12.670697,
-    "labelLng": -85.069347
+    "labelLng": -85.069347,
+    "nameFa": "نیکاراگوئه",
+    "nameAr": "نيكاراغوا",
+    "nameZh": "尼加拉瓜",
+    "nameHi": "निकारागुआ"
   },
   {
     "code": "NE",
@@ -2059,7 +2687,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 17.446195,
-    "labelLng": 9.504356
+    "labelLng": 9.504356,
+    "nameFa": "نیجر",
+    "nameAr": "النيجر",
+    "nameZh": "尼日尔",
+    "nameHi": "नाइजर"
   },
   {
     "code": "NG",
@@ -2072,7 +2704,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 9.439799,
-    "labelLng": 7.50322
+    "labelLng": 7.50322,
+    "nameFa": "نیجریه",
+    "nameAr": "نيجيريا",
+    "nameZh": "尼日利亚",
+    "nameHi": "नाइजीरिया"
   },
   {
     "code": "NU",
@@ -2085,7 +2721,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -19.045956,
-    "labelLng": -169.862565
+    "labelLng": -169.862565,
+    "nameFa": "نیوئه",
+    "nameAr": "نيوي",
+    "nameZh": "纽埃",
+    "nameHi": "नीयू"
   },
   {
     "code": "NF",
@@ -2098,7 +2738,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Australia and New Zealand",
     "labelLat": -29.033042,
-    "labelLng": 167.954531
+    "labelLng": 167.954531,
+    "nameFa": "جزیرهٔ نورفولک",
+    "nameAr": "جزيرة نورفولك",
+    "nameZh": "诺福克岛",
+    "nameHi": "नॉरफ़ॉक द्वीप"
   },
   {
     "code": "KP",
@@ -2111,7 +2755,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 39.885252,
-    "labelLng": 126.444516
+    "labelLng": 126.444516,
+    "nameFa": "کرهٔ شمالی",
+    "nameAr": "كوريا الشمالية",
+    "nameZh": "朝鲜",
+    "nameHi": "उत्तर कोरिया"
   },
   {
     "code": "MK",
@@ -2124,7 +2772,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 41.558223,
-    "labelLng": 21.555839
+    "labelLng": 21.555839,
+    "nameFa": "مقدونیهٔ شمالی",
+    "nameAr": "مقدونيا الشمالية",
+    "nameZh": "北马其顿",
+    "nameHi": "उत्तरी मकदूनिया"
   },
   {
     "code": "MP",
@@ -2132,12 +2784,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "580",
     "name": "Northern Mariana Islands",
     "nativeName": "Northern Mariana Islands",
-    "nameFr": "îles Mariannes du Nord",
+    "nameFr": "Îles Mariannes du Nord",
     "nameEs": "Islas Marianas del Norte",
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": 15.188188,
-    "labelLng": 145.734397
+    "labelLng": 145.734397,
+    "nameFa": "جزایر ماریانای شمالی",
+    "nameAr": "جزر ماريانا الشمالية",
+    "nameZh": "北马里亚纳群岛",
+    "nameHi": "उत्तरी मारियाना द्वीपसमूह"
   },
   {
     "code": "NO",
@@ -2150,7 +2806,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 61.357092,
-    "labelLng": 9.679975
+    "labelLng": 9.679975,
+    "nameFa": "نروژ",
+    "nameAr": "النرويج",
+    "nameZh": "挪威",
+    "nameHi": "नॉर्वे"
   },
   {
     "code": "OM",
@@ -2163,7 +2823,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 22.120427,
-    "labelLng": 57.336553
+    "labelLng": 57.336553,
+    "nameFa": "عمان",
+    "nameAr": "عُمان",
+    "nameZh": "阿曼",
+    "nameHi": "ओमान"
   },
   {
     "code": "PK",
@@ -2176,7 +2840,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 29.328389,
-    "labelLng": 68.545632
+    "labelLng": 68.545632,
+    "nameFa": "پاکستان",
+    "nameAr": "باكستان",
+    "nameZh": "巴基斯坦",
+    "nameHi": "पाकिस्तान"
   },
   {
     "code": "PW",
@@ -2189,7 +2857,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Micronesia",
     "labelLat": 7.518252,
-    "labelLng": 134.580157
+    "labelLng": 134.580157,
+    "nameFa": "پالائو",
+    "nameAr": "بالاو",
+    "nameZh": "帕劳",
+    "nameHi": "पलाऊ"
   },
   {
     "code": "PS",
@@ -2197,12 +2869,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "275",
     "name": "Palestinian Territories",
     "nativeName": "فلسطين",
-    "nameFr": "Palestine",
-    "nameEs": "Palestina",
+    "nameFr": "Territoires palestiniens",
+    "nameEs": "Territorios Palestinos",
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 32.047431,
-    "labelLng": 35.291341
+    "labelLng": 35.291341,
+    "nameFa": "سرزمین‌های فلسطینی",
+    "nameAr": "الأراضي الفلسطينية",
+    "nameZh": "巴勒斯坦领土",
+    "nameHi": "फ़िलिस्तीनी क्षेत्र"
   },
   {
     "code": "PA",
@@ -2215,7 +2891,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Central America",
     "labelLat": 8.72198,
-    "labelLng": -80.352106
+    "labelLng": -80.352106,
+    "nameFa": "پاناما",
+    "nameAr": "بنما",
+    "nameZh": "巴拿马",
+    "nameHi": "पनामा"
   },
   {
     "code": "PG",
@@ -2228,7 +2908,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Melanesia",
     "labelLat": -5.695285,
-    "labelLng": 143.910216
+    "labelLng": 143.910216,
+    "nameFa": "پاپوا گینهٔ نو",
+    "nameAr": "بابوا غينيا الجديدة",
+    "nameZh": "巴布亚新几内亚",
+    "nameHi": "पापुआ न्यू गिनी"
   },
   {
     "code": "PY",
@@ -2241,7 +2925,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -21.674509,
-    "labelLng": -60.146394
+    "labelLng": -60.146394,
+    "nameFa": "پاراگوئه",
+    "nameAr": "باراغواي",
+    "nameZh": "巴拉圭",
+    "nameHi": "पराग्वे"
   },
   {
     "code": "PE",
@@ -2254,7 +2942,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -12.976679,
-    "labelLng": -72.90016
+    "labelLng": -72.90016,
+    "nameFa": "پرو",
+    "nameAr": "بيرو",
+    "nameZh": "秘鲁",
+    "nameHi": "पेरू"
   },
   {
     "code": "PH",
@@ -2267,7 +2959,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 11.198,
-    "labelLng": 122.465
+    "labelLng": 122.465,
+    "nameFa": "فیلیپین",
+    "nameAr": "الفلبين",
+    "nameZh": "菲律宾",
+    "nameHi": "फ़िलिपींस"
   },
   {
     "code": "PN",
@@ -2275,12 +2971,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "612",
     "name": "Pitcairn Islands",
     "nativeName": "Pitcairn Islands",
-    "nameFr": "Iles Pitcairn",
+    "nameFr": "Îles Pitcairn",
     "nameEs": "Islas Pitcairn",
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -24.364576,
-    "labelLng": -128.317536
+    "labelLng": -128.317536,
+    "nameFa": "جزایر پیت‌کرن",
+    "nameAr": "جزر بيتكيرن",
+    "nameZh": "皮特凯恩群岛",
+    "nameHi": "पिटकैर्न द्वीपसमूह"
   },
   {
     "code": "PL",
@@ -2293,7 +2993,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 51.990316,
-    "labelLng": 19.490468
+    "labelLng": 19.490468,
+    "nameFa": "لهستان",
+    "nameAr": "بولندا",
+    "nameZh": "波兰",
+    "nameHi": "पोलैंड"
   },
   {
     "code": "PT",
@@ -2306,7 +3010,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 39.606675,
-    "labelLng": -8.271754
+    "labelLng": -8.271754,
+    "nameFa": "پرتغال",
+    "nameAr": "البرتغال",
+    "nameZh": "葡萄牙",
+    "nameHi": "पुर्तगाल"
   },
   {
     "code": "PR",
@@ -2319,7 +3027,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 18.234668,
-    "labelLng": -66.481065
+    "labelLng": -66.481065,
+    "nameFa": "پورتوریکو",
+    "nameAr": "بورتوريكو",
+    "nameZh": "波多黎各",
+    "nameHi": "पोर्टो रिको"
   },
   {
     "code": "QA",
@@ -2332,7 +3044,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 25.237383,
-    "labelLng": 51.143509
+    "labelLng": 51.143509,
+    "nameFa": "قطر",
+    "nameAr": "قطر",
+    "nameZh": "卡塔尔",
+    "nameHi": "क़तर"
   },
   {
     "code": "RE",
@@ -2340,12 +3056,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "638",
     "name": "Réunion",
     "nativeName": "La Réunion",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "La Réunion",
+    "nameEs": "Reunión",
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "رئونیون",
+    "nameAr": "روينيون",
+    "nameZh": "留尼汪",
+    "nameHi": "रियूनियन"
   },
   {
     "code": "RO",
@@ -2354,11 +3074,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Romania",
     "nativeName": "România",
     "nameFr": "Roumanie",
-    "nameEs": "Rumania",
+    "nameEs": "Rumanía",
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 45.733237,
-    "labelLng": 24.972624
+    "labelLng": 24.972624,
+    "nameFa": "رومانی",
+    "nameAr": "رومانيا",
+    "nameZh": "罗马尼亚",
+    "nameHi": "रोमानिया"
   },
   {
     "code": "RU",
@@ -2371,7 +3095,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 58.249357,
-    "labelLng": 44.686469
+    "labelLng": 44.686469,
+    "nameFa": "روسیه",
+    "nameAr": "روسيا",
+    "nameZh": "俄罗斯",
+    "nameHi": "रूस"
   },
   {
     "code": "RW",
@@ -2384,7 +3112,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -1.897196,
-    "labelLng": 30.103894
+    "labelLng": 30.103894,
+    "nameFa": "رواندا",
+    "nameAr": "رواندا",
+    "nameZh": "卢旺达",
+    "nameHi": "रवांडा"
   },
   {
     "code": "SH",
@@ -2393,11 +3125,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Saint Helena",
     "nativeName": "Saint Helena",
     "nameFr": "Sainte-Hélène",
-    "nameEs": "Isla Santa Elena",
+    "nameEs": "Santa Elena",
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": -15.950487,
-    "labelLng": -5.71262
+    "labelLng": -5.71262,
+    "nameFa": "سنت هلن",
+    "nameAr": "سانت هيلينا",
+    "nameZh": "圣赫勒拿",
+    "nameHi": "सेंट हेलेना"
   },
   {
     "code": "KN",
@@ -2410,7 +3146,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 17.336558,
-    "labelLng": -62.757975
+    "labelLng": -62.757975,
+    "nameFa": "سنت کیتس و نویس",
+    "nameAr": "سانت كيتس ونيفيس",
+    "nameZh": "圣基茨和尼维斯",
+    "nameHi": "सेंट किट्स और नेविस"
   },
   {
     "code": "LC",
@@ -2423,7 +3163,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 13.892371,
-    "labelLng": -60.980094
+    "labelLng": -60.980094,
+    "nameFa": "سنت لوسیا",
+    "nameAr": "سانت لوسيا",
+    "nameZh": "圣卢西亚",
+    "nameHi": "सेंट लूसिया"
   },
   {
     "code": "PM",
@@ -2436,7 +3180,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Northern America",
     "labelLat": 47.040344,
-    "labelLng": -56.332352
+    "labelLng": -56.332352,
+    "nameFa": "سن پیر و میکلن",
+    "nameAr": "سان بيير ومكويلون",
+    "nameZh": "圣皮埃尔和密克隆群岛",
+    "nameHi": "सेंट पिएरे और मिक्वेलान"
   },
   {
     "code": "VC",
@@ -2444,12 +3192,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "670",
     "name": "Saint Vincent and the Grenadines",
     "nativeName": "Saint Vincent and the Grenadines",
-    "nameFr": "Saint-Vincent-et-les-Grenadines",
+    "nameFr": "Saint-Vincent-et-les Grenadines",
     "nameEs": "San Vicente y las Granadinas",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 13.0879,
-    "labelLng": -61.3359
+    "labelLng": -61.3359,
+    "nameFa": "سنت وینسنت و گرنادین",
+    "nameAr": "سانت فنسنت وجزر غرينادين",
+    "nameZh": "圣文森特和格林纳丁斯",
+    "nameHi": "सेंट विंसेंट और ग्रेनाडाइंस"
   },
   {
     "code": "BL",
@@ -2462,7 +3214,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 17.901987,
-    "labelLng": -62.833193
+    "labelLng": -62.833193,
+    "nameFa": "سن بارتلمی",
+    "nameAr": "سان بارتليمي",
+    "nameZh": "圣巴泰勒米",
+    "nameHi": "सेंट बार्थेलेमी"
   },
   {
     "code": "MF",
@@ -2475,7 +3231,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 18.081302,
-    "labelLng": -63.049399
+    "labelLng": -63.049399,
+    "nameFa": "سنت مارتین",
+    "nameAr": "سان مارتن",
+    "nameZh": "法属圣马丁",
+    "nameHi": "सेंट मार्टिन"
   },
   {
     "code": "WS",
@@ -2488,7 +3248,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -13.639139,
-    "labelLng": -172.438241
+    "labelLng": -172.438241,
+    "nameFa": "ساموآ",
+    "nameAr": "ساموا",
+    "nameZh": "萨摩亚",
+    "nameHi": "समोआ"
   },
   {
     "code": "SM",
@@ -2501,7 +3265,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 43.933916,
-    "labelLng": 12.441206
+    "labelLng": 12.441206,
+    "nameFa": "سان‌مارینو",
+    "nameAr": "سان مارينو",
+    "nameZh": "圣马力诺",
+    "nameHi": "सैन मेरीनो"
   },
   {
     "code": "ST",
@@ -2514,7 +3282,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 0.9709,
-    "labelLng": 7.021
+    "labelLng": 7.021,
+    "nameFa": "سائوتومه و پرینسیپ",
+    "nameAr": "ساو تومي وبرينسيبي",
+    "nameZh": "圣多美和普林西比",
+    "nameHi": "साओ टोम और प्रिंसिपे"
   },
   {
     "code": "SA",
@@ -2523,11 +3295,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Saudi Arabia",
     "nativeName": "المملكة العربية السعودية",
     "nameFr": "Arabie saoudite",
-    "nameEs": "Arabia Saudita",
+    "nameEs": "Arabia Saudí",
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 23.806908,
-    "labelLng": 44.6996
+    "labelLng": 44.6996,
+    "nameFa": "عربستان سعودی",
+    "nameAr": "المملكة العربية السعودية",
+    "nameZh": "沙特阿拉伯",
+    "nameHi": "सऊदी अरब"
   },
   {
     "code": "SN",
@@ -2540,7 +3316,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 15.138125,
-    "labelLng": -14.778586
+    "labelLng": -14.778586,
+    "nameFa": "سنگال",
+    "nameAr": "السنغال",
+    "nameZh": "塞内加尔",
+    "nameHi": "सेनेगल"
   },
   {
     "code": "RS",
@@ -2553,7 +3333,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 44.189919,
-    "labelLng": 20.787989
+    "labelLng": 20.787989,
+    "nameFa": "صربستان",
+    "nameAr": "صربيا",
+    "nameZh": "塞尔维亚",
+    "nameHi": "सर्बिया"
   },
   {
     "code": "SC",
@@ -2566,7 +3350,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -4.676659,
-    "labelLng": 55.480175
+    "labelLng": 55.480175,
+    "nameFa": "سیشل",
+    "nameAr": "سيشل",
+    "nameZh": "塞舌尔",
+    "nameHi": "सेशेल्स"
   },
   {
     "code": "SL",
@@ -2579,7 +3367,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 8.617449,
-    "labelLng": -11.763677
+    "labelLng": -11.763677,
+    "nameFa": "سیرالئون",
+    "nameAr": "سيراليون",
+    "nameZh": "塞拉利昂",
+    "nameHi": "सिएरा लियोन"
   },
   {
     "code": "SG",
@@ -2592,7 +3384,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 1.366587,
-    "labelLng": 103.816925
+    "labelLng": 103.816925,
+    "nameFa": "سنگاپور",
+    "nameAr": "سنغافورة",
+    "nameZh": "新加坡",
+    "nameHi": "सिंगापुर"
   },
   {
     "code": "SX",
@@ -2600,12 +3396,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "534",
     "name": "Sint Maarten (Dutch part)",
     "nativeName": "Sint Maarten",
-    "nameFr": "Saint-Martin",
-    "nameEs": "San Martín",
+    "nameFr": "Saint-Martin (partie néerlandaise)",
+    "nameEs": "Sint Maarten",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 18.04088,
-    "labelLng": -63.070133
+    "labelLng": -63.070133,
+    "nameFa": "سنت مارتن",
+    "nameAr": "سانت مارتن",
+    "nameZh": "荷属圣马丁",
+    "nameHi": "सिंट मार्टिन"
   },
   {
     "code": "SK",
@@ -2618,7 +3418,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 48.734044,
-    "labelLng": 19.049868
+    "labelLng": 19.049868,
+    "nameFa": "اسلواکی",
+    "nameAr": "سلوفاكيا",
+    "nameZh": "斯洛伐克",
+    "nameHi": "स्लोवाकिया"
   },
   {
     "code": "SI",
@@ -2631,7 +3435,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 46.06076,
-    "labelLng": 14.915312
+    "labelLng": 14.915312,
+    "nameFa": "اسلوونی",
+    "nameAr": "سلوفينيا",
+    "nameZh": "斯洛文尼亚",
+    "nameHi": "स्लोवेनिया"
   },
   {
     "code": "SB",
@@ -2644,7 +3452,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Melanesia",
     "labelLat": -8.029548,
-    "labelLng": 159.170468
+    "labelLng": 159.170468,
+    "nameFa": "جزایر سلیمان",
+    "nameAr": "جزر سليمان",
+    "nameZh": "所罗门群岛",
+    "nameHi": "सोलोमन द्वीपसमूह"
   },
   {
     "code": "SO",
@@ -2657,7 +3469,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 3.568925,
-    "labelLng": 45.19238
+    "labelLng": 45.19238,
+    "nameFa": "سومالی",
+    "nameAr": "الصومال",
+    "nameZh": "索马里",
+    "nameHi": "सोमालिया"
   },
   {
     "code": "ZA",
@@ -2670,7 +3486,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Southern Africa",
     "labelLat": -29.708776,
-    "labelLng": 23.665734
+    "labelLng": 23.665734,
+    "nameFa": "افریقای جنوبی",
+    "nameAr": "جنوب أفريقيا",
+    "nameZh": "南非",
+    "nameHi": "दक्षिण अफ़्रीका"
   },
   {
     "code": "GS",
@@ -2679,11 +3499,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "South Georgia and the South Sandwich Islands",
     "nativeName": "South Georgia",
     "nameFr": "Géorgie du Sud-et-les Îles Sandwich du Sud",
-    "nameEs": "Islas Georgias del Sur y Sandwich del Sur",
+    "nameEs": "Islas Georgia del Sur y Sandwich del Sur",
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -55.683402,
-    "labelLng": -31.063179
+    "labelLng": -31.063179,
+    "nameFa": "جورجیای جنوبی و جزایر ساندویچ جنوبی",
+    "nameAr": "جورجيا الجنوبية وجزر ساندويتش الجنوبية",
+    "nameZh": "南乔治亚和南桑威奇群岛",
+    "nameHi": "दक्षिण जॉर्जिया और दक्षिण सैंडविच द्वीपसमूह"
   },
   {
     "code": "KR",
@@ -2696,7 +3520,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 36.384924,
-    "labelLng": 128.129504
+    "labelLng": 128.129504,
+    "nameFa": "کرهٔ جنوبی",
+    "nameAr": "كوريا الجنوبية",
+    "nameZh": "韩国",
+    "nameHi": "दक्षिण कोरिया"
   },
   {
     "code": "SS",
@@ -2709,7 +3537,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Middle Africa",
     "labelLat": 7.230477,
-    "labelLng": 30.390151
+    "labelLng": 30.390151,
+    "nameFa": "سودان جنوبی",
+    "nameAr": "جنوب السودان",
+    "nameZh": "南苏丹",
+    "nameHi": "दक्षिण सूडान"
   },
   {
     "code": "ES",
@@ -2722,7 +3554,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 40.090953,
-    "labelLng": -3.464718
+    "labelLng": -3.464718,
+    "nameFa": "اسپانیا",
+    "nameAr": "إسبانيا",
+    "nameZh": "西班牙",
+    "nameHi": "स्पेन"
   },
   {
     "code": "LK",
@@ -2735,7 +3571,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Southern Asia",
     "labelLat": 7.581097,
-    "labelLng": 80.704823
+    "labelLng": 80.704823,
+    "nameFa": "سری‌لانکا",
+    "nameAr": "سريلانكا",
+    "nameZh": "斯里兰卡",
+    "nameHi": "श्रीलंका"
   },
   {
     "code": "SD",
@@ -2748,7 +3588,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 16.330746,
-    "labelLng": 29.260657
+    "labelLng": 29.260657,
+    "nameFa": "سودان",
+    "nameAr": "السودان",
+    "nameZh": "苏丹",
+    "nameHi": "सूडान"
   },
   {
     "code": "SR",
@@ -2761,7 +3605,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": 4.143987,
-    "labelLng": -55.91094
+    "labelLng": -55.91094,
+    "nameFa": "سورینام",
+    "nameAr": "سورينام",
+    "nameZh": "苏里南",
+    "nameHi": "सूरीनाम"
   },
   {
     "code": "SJ",
@@ -2769,12 +3617,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "744",
     "name": "Svalbard and Jan Mayen",
     "nativeName": "Svalbard og Jan Mayen",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Svalbard et Jan Mayen",
+    "nameEs": "Svalbard y Jan Mayen",
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "سوالبارد و یان ماین",
+    "nameAr": "سفالبارد وجان ماين",
+    "nameZh": "斯瓦尔巴和扬马延",
+    "nameHi": "स्वालबार्ड और जान मायेन"
   },
   {
     "code": "SZ",
@@ -2783,11 +3635,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Swaziland",
     "nativeName": "Swaziland",
     "nameFr": "Eswatini",
-    "nameEs": "Suazilandia",
+    "nameEs": "Esuatini",
     "continent": "Africa",
     "subregion": "Southern Africa",
     "labelLat": -26.533676,
-    "labelLng": 31.467264
+    "labelLng": 31.467264,
+    "nameFa": "اسواتینی",
+    "nameAr": "إسواتيني",
+    "nameZh": "斯威士兰",
+    "nameHi": "एस्वाटिनी"
   },
   {
     "code": "SE",
@@ -2800,7 +3656,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 65.85918,
-    "labelLng": 19.01705
+    "labelLng": 19.01705,
+    "nameFa": "سوئد",
+    "nameAr": "السويد",
+    "nameZh": "瑞典",
+    "nameHi": "स्वीडन"
   },
   {
     "code": "CH",
@@ -2813,7 +3673,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Western Europe",
     "labelLat": 46.719114,
-    "labelLng": 7.463965
+    "labelLng": 7.463965,
+    "nameFa": "سوئیس",
+    "nameAr": "سويسرا",
+    "nameZh": "瑞士",
+    "nameHi": "स्विट्ज़रलैंड"
   },
   {
     "code": "SY",
@@ -2826,7 +3690,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 35.006636,
-    "labelLng": 38.277783
+    "labelLng": 38.277783,
+    "nameFa": "سوریه",
+    "nameAr": "سوريا",
+    "nameZh": "叙利亚",
+    "nameHi": "सीरिया"
   },
   {
     "code": "TW",
@@ -2835,11 +3703,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Taiwan",
     "nativeName": "臺灣",
     "nameFr": "Taïwan",
-    "nameEs": "República de China",
+    "nameEs": "Taiwán",
     "continent": "Asia",
     "subregion": "Eastern Asia",
     "labelLat": 23.652408,
-    "labelLng": 120.868204
+    "labelLng": 120.868204,
+    "nameFa": "تایوان",
+    "nameAr": "تايوان",
+    "nameZh": "台湾",
+    "nameHi": "ताइवान"
   },
   {
     "code": "TJ",
@@ -2852,7 +3724,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Central Asia",
     "labelLat": 38.199835,
-    "labelLng": 72.587276
+    "labelLng": 72.587276,
+    "nameFa": "تاجیکستان",
+    "nameAr": "طاجيكستان",
+    "nameZh": "塔吉克斯坦",
+    "nameHi": "ताजिकिस्तान"
   },
   {
     "code": "TZ",
@@ -2865,7 +3741,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -6.051866,
-    "labelLng": 34.959183
+    "labelLng": 34.959183,
+    "nameFa": "تانزانیا",
+    "nameAr": "تنزانيا",
+    "nameZh": "坦桑尼亚",
+    "nameHi": "तंज़ानिया"
   },
   {
     "code": "TH",
@@ -2878,7 +3758,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 15.45974,
-    "labelLng": 101.073198
+    "labelLng": 101.073198,
+    "nameFa": "تایلند",
+    "nameAr": "تايلاند",
+    "nameZh": "泰国",
+    "nameHi": "थाईलैंड"
   },
   {
     "code": "BS",
@@ -2891,7 +3775,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 26.401789,
-    "labelLng": -77.146688
+    "labelLng": -77.146688,
+    "nameFa": "باهاما",
+    "nameAr": "جزر البهاما",
+    "nameZh": "巴哈马",
+    "nameHi": "बहामास"
   },
   {
     "code": "TG",
@@ -2904,7 +3792,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Western Africa",
     "labelLat": 8.80722,
-    "labelLng": 1.058113
+    "labelLng": 1.058113,
+    "nameFa": "توگو",
+    "nameAr": "توغو",
+    "nameZh": "多哥",
+    "nameHi": "टोगो"
   },
   {
     "code": "TK",
@@ -2912,12 +3804,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "772",
     "name": "Tokelau",
     "nativeName": "Tokelau",
-    "nameFr": null,
-    "nameEs": null,
+    "nameFr": "Tokelau",
+    "nameEs": "Tokelau",
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": 0,
-    "labelLng": 0
+    "labelLng": 0,
+    "nameFa": "توکلائو",
+    "nameAr": "توكيلاو",
+    "nameZh": "托克劳",
+    "nameHi": "तोकेलाउ"
   },
   {
     "code": "TO",
@@ -2930,7 +3826,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -21.210026,
-    "labelLng": -175.163014
+    "labelLng": -175.163014,
+    "nameFa": "تونگا",
+    "nameAr": "تونغا",
+    "nameZh": "汤加",
+    "nameHi": "टोंगा"
   },
   {
     "code": "TT",
@@ -2943,7 +3843,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 10.9989,
-    "labelLng": -60.9184
+    "labelLng": -60.9184,
+    "nameFa": "ترینیداد و توباگو",
+    "nameAr": "ترينيداد وتوباغو",
+    "nameZh": "特立尼达和多巴哥",
+    "nameHi": "त्रिनिदाद और टोबैगो"
   },
   {
     "code": "TN",
@@ -2956,7 +3860,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 33.687263,
-    "labelLng": 9.007881
+    "labelLng": 9.007881,
+    "nameFa": "تونس",
+    "nameAr": "تونس",
+    "nameZh": "突尼斯",
+    "nameHi": "ट्यूनीशिया"
   },
   {
     "code": "TR",
@@ -2969,7 +3877,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 39.345388,
-    "labelLng": 34.508268
+    "labelLng": 34.508268,
+    "nameFa": "ترکیه",
+    "nameAr": "تركيا",
+    "nameZh": "土耳其",
+    "nameHi": "तुर्किये"
   },
   {
     "code": "TM",
@@ -2982,7 +3894,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Central Asia",
     "labelLat": 39.855246,
-    "labelLng": 58.676647
+    "labelLng": 58.676647,
+    "nameFa": "ترکمنستان",
+    "nameAr": "تركمانستان",
+    "nameZh": "土库曼斯坦",
+    "nameHi": "तुर्कमेनिस्तान"
   },
   {
     "code": "TC",
@@ -2990,12 +3906,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "796",
     "name": "Turks and Caicos Islands",
     "nativeName": "Turks and Caicos Islands",
-    "nameFr": "îles Turques-et-Caïques",
+    "nameFr": "Îles Turques-et-Caïques",
     "nameEs": "Islas Turcas y Caicos",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 21.81663,
-    "labelLng": -71.752704
+    "labelLng": -71.752704,
+    "nameFa": "جزایر تورکس و کایکوس",
+    "nameAr": "جزر توركس وكايكوس",
+    "nameZh": "特克斯和凯科斯群岛",
+    "nameHi": "तुर्क और कैकोज़ द्वीपसमूह"
   },
   {
     "code": "TV",
@@ -3008,7 +3928,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -8.513717,
-    "labelLng": 179.209587
+    "labelLng": 179.209587,
+    "nameFa": "تووالو",
+    "nameAr": "توفالو",
+    "nameZh": "图瓦卢",
+    "nameHi": "तुवालू"
   },
   {
     "code": "UG",
@@ -3021,7 +3945,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": 1.972589,
-    "labelLng": 32.948555
+    "labelLng": 32.948555,
+    "nameFa": "اوگاندا",
+    "nameAr": "أوغندا",
+    "nameZh": "乌干达",
+    "nameHi": "युगांडा"
   },
   {
     "code": "UA",
@@ -3034,7 +3962,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Eastern Europe",
     "labelLat": 49.724739,
-    "labelLng": 32.140865
+    "labelLng": 32.140865,
+    "nameFa": "اوکراین",
+    "nameAr": "أوكرانيا",
+    "nameZh": "乌克兰",
+    "nameHi": "यूक्रेन"
   },
   {
     "code": "AE",
@@ -3047,7 +3979,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 23.466285,
-    "labelLng": 54.547256
+    "labelLng": 54.547256,
+    "nameFa": "امارات متحدهٔ عربی",
+    "nameAr": "الإمارات العربية المتحدة",
+    "nameZh": "阿拉伯联合酋长国",
+    "nameHi": "संयुक्त अरब अमीरात"
   },
   {
     "code": "GB",
@@ -3060,7 +3996,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Europe",
     "subregion": "Northern Europe",
     "labelLat": 54.402739,
-    "labelLng": -2.116346
+    "labelLng": -2.116346,
+    "nameFa": "بریتانیا",
+    "nameAr": "المملكة المتحدة",
+    "nameZh": "英国",
+    "nameHi": "यूनाइटेड किंगडम"
   },
   {
     "code": "US",
@@ -3073,7 +4013,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "Northern America",
     "labelLat": 39.538479,
-    "labelLng": -97.482602
+    "labelLng": -97.482602,
+    "nameFa": "ایالات متحده",
+    "nameAr": "الولايات المتحدة",
+    "nameZh": "美国",
+    "nameHi": "संयुक्त राज्य"
   },
   {
     "code": "UM",
@@ -3082,11 +4026,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "U.S. Minor Outlying Islands",
     "nativeName": "United States Minor Outlying Islands",
     "nameFr": "Îles mineures éloignées des États-Unis",
-    "nameEs": "Islas ultramarinas de Estados Unidos",
+    "nameEs": "Islas menores alejadas de EE. UU.",
     "continent": "Americas",
     "subregion": "Northern America",
     "labelLat": 19.285663,
-    "labelLng": 166.644535
+    "labelLng": 166.644535,
+    "nameFa": "جزایر دورافتادهٔ ایالات متحده",
+    "nameAr": "جزر الولايات المتحدة النائية",
+    "nameZh": "美国本土外小岛屿",
+    "nameHi": "यू॰एस॰ आउटलाइंग द्वीपसमूह"
   },
   {
     "code": "UY",
@@ -3099,7 +4047,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": -32.961127,
-    "labelLng": -55.966942
+    "labelLng": -55.966942,
+    "nameFa": "اروگوئه",
+    "nameAr": "أورغواي",
+    "nameZh": "乌拉圭",
+    "nameHi": "उरूग्वे"
   },
   {
     "code": "UZ",
@@ -3112,7 +4064,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Central Asia",
     "labelLat": 41.693603,
-    "labelLng": 64.005429
+    "labelLng": 64.005429,
+    "nameFa": "ازبکستان",
+    "nameAr": "أوزبكستان",
+    "nameZh": "乌兹别克斯坦",
+    "nameHi": "उज़्बेकिस्तान"
   },
   {
     "code": "VU",
@@ -3125,7 +4081,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Melanesia",
     "labelLat": -15.37153,
-    "labelLng": 166.908762
+    "labelLng": 166.908762,
+    "nameFa": "وانواتو",
+    "nameAr": "فانواتو",
+    "nameZh": "瓦努阿图",
+    "nameHi": "वनुआतू"
   },
   {
     "code": "VA",
@@ -3133,12 +4093,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "336",
     "name": "Vatican City",
     "nativeName": "Vaticano",
-    "nameFr": "Cité du Vatican",
+    "nameFr": "État de la Cité du Vatican",
     "nameEs": "Ciudad del Vaticano",
     "continent": "Europe",
     "subregion": "Southern Europe",
     "labelLat": 41.903323,
-    "labelLng": 12.453418
+    "labelLng": 12.453418,
+    "nameFa": "واتیکان",
+    "nameAr": "الفاتيكان",
+    "nameZh": "梵蒂冈",
+    "nameHi": "वेटिकन सिटी"
   },
   {
     "code": "VE",
@@ -3151,7 +4115,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Americas",
     "subregion": "South America",
     "labelLat": 7.182476,
-    "labelLng": -64.599381
+    "labelLng": -64.599381,
+    "nameFa": "ونزوئلا",
+    "nameAr": "فنزويلا",
+    "nameZh": "委内瑞拉",
+    "nameHi": "वेनेज़ुएला"
   },
   {
     "code": "VN",
@@ -3164,7 +4132,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "South-Eastern Asia",
     "labelLat": 21.715416,
-    "labelLng": 105.387292
+    "labelLng": 105.387292,
+    "nameFa": "ویتنام",
+    "nameAr": "فيتنام",
+    "nameZh": "越南",
+    "nameHi": "वियतनाम"
   },
   {
     "code": "VG",
@@ -3172,12 +4144,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "092",
     "name": "British Virgin Islands",
     "nativeName": "British Virgin Islands",
-    "nameFr": "îles Vierges britanniques",
+    "nameFr": "Îles Vierges britanniques",
     "nameEs": "Islas Vírgenes Británicas",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 18.426606,
-    "labelLng": -64.63661
+    "labelLng": -64.63661,
+    "nameFa": "جزایر ویرجین بریتانیا",
+    "nameAr": "جزر فيرجن البريطانية",
+    "nameZh": "英属维尔京群岛",
+    "nameHi": "ब्रिटिश वर्जिन द्वीपसमूह"
   },
   {
     "code": "VI",
@@ -3185,12 +4161,16 @@ export const countryGeography: CountryGeography[] = [
     "numericCode": "850",
     "name": "U.S. Virgin Islands",
     "nativeName": "United States Virgin Islands",
-    "nameFr": "îles Vierges des États-Unis",
-    "nameEs": "Islas Vírgenes de los Estados Unidos",
+    "nameFr": "Îles Vierges des États-Unis",
+    "nameEs": "Islas Vírgenes de EE. UU.",
     "continent": "Americas",
     "subregion": "Caribbean",
     "labelLat": 17.746706,
-    "labelLng": -64.779172
+    "labelLng": -64.779172,
+    "nameFa": "جزایر ویرجین ایالات متحده",
+    "nameAr": "جزر فيرجن الأمريكية",
+    "nameZh": "美属维尔京群岛",
+    "nameHi": "यू॰एस॰ वर्जिन द्वीपसमूह"
   },
   {
     "code": "WF",
@@ -3203,7 +4183,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Oceania",
     "subregion": "Polynesia",
     "labelLat": -14.286415,
-    "labelLng": -178.137436
+    "labelLng": -178.137436,
+    "nameFa": "والیس و فوتونا",
+    "nameAr": "جزر والس وفوتونا",
+    "nameZh": "瓦利斯和富图纳",
+    "nameHi": "वालिस और फ़्यूचूना"
   },
   {
     "code": "EH",
@@ -3212,11 +4196,15 @@ export const countryGeography: CountryGeography[] = [
     "name": "Western Sahara",
     "nativeName": "الصحراء الغربية",
     "nameFr": "Sahara occidental",
-    "nameEs": "Sahara Occidental",
+    "nameEs": "Sáhara Occidental",
     "continent": "Africa",
     "subregion": "Northern Africa",
     "labelLat": 23.967592,
-    "labelLng": -12.630304
+    "labelLng": -12.630304,
+    "nameFa": "صحرای غربی",
+    "nameAr": "الصحراء الغربية",
+    "nameZh": "西撒哈拉",
+    "nameHi": "पश्चिमी सहारा"
   },
   {
     "code": "YE",
@@ -3229,7 +4217,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Asia",
     "subregion": "Western Asia",
     "labelLat": 15.328226,
-    "labelLng": 45.874383
+    "labelLng": 45.874383,
+    "nameFa": "یمن",
+    "nameAr": "اليمن",
+    "nameZh": "也门",
+    "nameHi": "यमन"
   },
   {
     "code": "ZM",
@@ -3242,7 +4234,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -14.660804,
-    "labelLng": 26.395298
+    "labelLng": 26.395298,
+    "nameFa": "زامبیا",
+    "nameAr": "زامبيا",
+    "nameZh": "赞比亚",
+    "nameHi": "ज़ाम्बिया"
   },
   {
     "code": "ZW",
@@ -3255,7 +4251,11 @@ export const countryGeography: CountryGeography[] = [
     "continent": "Africa",
     "subregion": "Eastern Africa",
     "labelLat": -18.91164,
-    "labelLng": 29.925444
+    "labelLng": 29.925444,
+    "nameFa": "زیمبابوه",
+    "nameAr": "زيمبابوي",
+    "nameZh": "津巴布韦",
+    "nameHi": "ज़िम्बाब्वे"
   }
 ];
 
