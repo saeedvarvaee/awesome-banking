@@ -864,3 +864,41 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
   .related-fields-grid a,.project-card { transition:none; }
   .related-fields-grid a:hover,.project-card:hover { transform:none; }
 }
+
+
+/* Semantic accent mapping for the 35 canonical knowledge domains. */
+.knowledge-card[data-domain="banking-fundamentals"],.category-page[data-domain="banking-fundamentals"]{--domain-hue:215deg}
+.knowledge-card[data-domain="central-banking"],.category-page[data-domain="central-banking"]{--domain-hue:225deg}
+.knowledge-card[data-domain="commercial-retail-banking"],.category-page[data-domain="commercial-retail-banking"]{--domain-hue:190deg}
+.knowledge-card[data-domain="corporate-investment-banking"],.category-page[data-domain="corporate-investment-banking"]{--domain-hue:42deg}
+.knowledge-card[data-domain="islamic-banking"],.category-page[data-domain="islamic-banking"]{--domain-hue:145deg}
+.knowledge-card[data-domain="banking-accounting"],.category-page[data-domain="banking-accounting"]{--domain-hue:215deg}
+.knowledge-card[data-domain="regulation-supervision"],.category-page[data-domain="regulation-supervision"]{--domain-hue:245deg}
+.knowledge-card[data-domain="risk-management"],.category-page[data-domain="risk-management"]{--domain-hue:275deg}
+.knowledge-card[data-domain="treasury-alm"],.category-page[data-domain="treasury-alm"]{--domain-hue:175deg}
+.knowledge-card[data-domain="financial-markets"],.category-page[data-domain="financial-markets"]{--domain-hue:205deg}
+.knowledge-card[data-domain="payments-infrastructure"],.category-page[data-domain="payments-infrastructure"]{--domain-hue:185deg}
+.knowledge-card[data-domain="digital-banking"],.category-page[data-domain="digital-banking"]{--domain-hue:195deg}
+.knowledge-card[data-domain="fintech"],.category-page[data-domain="fintech"]{--domain-hue:290deg}
+.knowledge-card[data-domain="open-banking"],.category-page[data-domain="open-banking"]{--domain-hue:188deg}
+.knowledge-card[data-domain="core-banking"],.category-page[data-domain="core-banking"]{--domain-hue:212deg}
+.knowledge-card[data-domain="ai-banking"],.category-page[data-domain="ai-banking"]{--domain-hue:265deg}
+.knowledge-card[data-domain="banking-data-analytics"],.category-page[data-domain="banking-data-analytics"]{--domain-hue:220deg}
+.knowledge-card[data-domain="blockchain-tokenization"],.category-page[data-domain="blockchain-tokenization"]{--domain-hue:185deg}
+.knowledge-card[data-domain="aml-kyc"],.category-page[data-domain="aml-kyc"]{--domain-hue:38deg}
+.knowledge-card[data-domain="cyber-resilience"],.category-page[data-domain="cyber-resilience"]{--domain-hue:155deg}
+.knowledge-card[data-domain="trade-finance"],.category-page[data-domain="trade-finance"]{--domain-hue:25deg}
+.knowledge-card[data-domain="sustainable-finance"],.category-page[data-domain="sustainable-finance"]{--domain-hue:135deg}
+.knowledge-card[data-domain="financial-inclusion"],.category-page[data-domain="financial-inclusion"]{--domain-hue:170deg}
+.knowledge-card[data-domain="banking-research"],.category-page[data-domain="banking-research"]{--domain-hue:270deg}
+.knowledge-card[data-domain="banking-software"],.category-page[data-domain="banking-software"]{--domain-hue:210deg}
+.knowledge-card[data-domain="financial-datasets"],.category-page[data-domain="financial-datasets"]{--domain-hue:190deg}
+.knowledge-card[data-domain="developer-resources"],.category-page[data-domain="developer-resources"]{--domain-hue:205deg}
+.knowledge-card[data-domain="books"],.category-page[data-domain="books"]{--domain-hue:42deg}
+.knowledge-card[data-domain="courses"],.category-page[data-domain="courses"]{--domain-hue:275deg}
+.knowledge-card[data-domain="media"],.category-page[data-domain="media"]{--domain-hue:305deg}
+.knowledge-card[data-domain="associations"],.category-page[data-domain="associations"]{--domain-hue:220deg}
+.knowledge-card[data-domain="careers"],.category-page[data-domain="careers"]{--domain-hue:45deg}
+.knowledge-card[data-domain="regional-banking"],.category-page[data-domain="regional-banking"]{--domain-hue:175deg}
+.knowledge-card[data-domain="glossaries"],.category-page[data-domain="glossaries"]{--domain-hue:260deg}
+.knowledge-card[data-domain="open-source"],.category-page[data-domain="open-source"]{--domain-hue:145deg}
