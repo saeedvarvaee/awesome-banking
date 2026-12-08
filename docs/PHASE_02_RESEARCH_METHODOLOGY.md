@@ -131,6 +131,14 @@ This is a coherent foundation, not comprehensive global coverage. No country ran
 
 Contributors should submit a research question, defined scope, source list, evidence classification, reporting period, analytical method, limitations and author details. Claims must be traceable to the cited source. Sponsored content and conflicts of interest must be disclosed.
 
+Reusable templates are maintained in `docs/templates/`:
+- `CASE_STUDY.md`
+- `BUSINESS_MODEL_ANALYSIS.md`
+- `TECHNOLOGY_ASSESSMENT.md`
+- `COUNTRY_PROFILE.md`
+- `RESEARCH_REPORT.md`
+- `PRACTICE_GUIDE.md`
+
 Suggested templates:
 
 - Case study: institution, strategic context, initiative, economics, outcomes, limitations and lessons.
