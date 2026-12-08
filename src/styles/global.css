@@ -902,3 +902,44 @@ img:not([width][height]) { aspect-ratio: auto 16 / 9; }
 .knowledge-card[data-domain="regional-banking"],.category-page[data-domain="regional-banking"]{--domain-hue:175deg}
 .knowledge-card[data-domain="glossaries"],.category-page[data-domain="glossaries"]{--domain-hue:260deg}
 .knowledge-card[data-domain="open-source"],.category-page[data-domain="open-source"]{--domain-hue:145deg}
+
+
+/* Domain 28 has a dedicated route, so give its bookshelf page the same semantic token. */
+.books-page[data-domain="books"] {
+  --domain-hue: 42deg;
+  --domain-accent: hsl(var(--domain-hue) 72% 48%);
+}
+.books-page[data-domain="books"] .books-hero {
+  background:
+    radial-gradient(ellipse at 84% 20%, color-mix(in srgb,var(--domain-accent) 22%,transparent),transparent 32%),
+    radial-gradient(ellipse at 12% 88%,rgba(77,157,224,.13),transparent 34%),
+    linear-gradient(125deg,#080d17,#15253b);
+}
+.books-page[data-domain="books"] .books-featured {
+  background:linear-gradient(145deg,#f7f8fa,#eef2f6);
+}
+.books-page[data-domain="books"] .book-card {
+  overflow:hidden;
+  border:1px solid color-mix(in srgb,var(--domain-accent) 22%,#dfe4ea);
+  border-radius:14px;
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(247,249,252,.94));
+  box-shadow:0 8px 22px rgba(15,30,52,.055),inset 0 1px #fff;
+  transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.books-page[data-domain="books"] .book-card:hover {
+  transform:translateY(-4px);
+  border-color:color-mix(in srgb,var(--domain-accent) 52%,#fff);
+  box-shadow:0 18px 38px rgba(15,30,52,.12),inset 0 1px #fff;
+}
+.books-page[data-domain="books"] .cover-link {
+  background:linear-gradient(145deg,color-mix(in srgb,var(--domain-accent) 8%,#eef1f5),#e8edf3);
+}
+.books-page[data-domain="books"] .book-meta>span,
+.books-page[data-domain="books"] .book-access { color:#76551f; }
+.books-page[data-domain="books"] .catalogue-group>h3 {
+  border-color:color-mix(in srgb,var(--domain-accent) 24%,#dfe4eb);
+}
+@media(prefers-reduced-motion:reduce) {
+  .books-page[data-domain="books"] .book-card { transition:none; }
+  .books-page[data-domain="books"] .book-card:hover { transform:none; }
+}
