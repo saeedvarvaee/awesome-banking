@@ -377,7 +377,7 @@ const accessLabels = {
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={localizedCategoryTitle(category, locale) + ' | Awesome Banking'} description={localizedCategoryDescription(category, locale)}>
   <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'मुखपृष्ठ' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'عن المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
-  <main id="main-content" class="category-page">
+  <main id="main-content" class="category-page" style={`--domain-hue: ${Math.round((categories.findIndex((item) => item.id === category.id)) * 360 / categories.length)}deg`} data-domain={category.id}>
     <DomainNavigation locale={locale} categoryId={category.id} />
     <div class="category-hero">
       <a class="back-link" href={base + locale + '/knowledge/'}>← {copy.back}</a>
