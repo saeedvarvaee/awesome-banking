@@ -41,7 +41,7 @@ The project is organized as a connected set of subject guides, research catalogu
 
 ## The 35 knowledge domains
 
-The 35 guides are grouped below for navigation. Their numbered titles and Markdown destinations remain canonical. Each guide is also published as a localized knowledge page on the website.
+The 35 guides are presented in canonical numerical order. Each numbered Markdown guide is paired with its corresponding English website route. Localized editions use the matching locale and category slug.
 
 ### 1. Banking foundations and institutions
 
@@ -58,25 +58,25 @@ The 35 guides are grouped below for navigation. Their numbered titles and Markdo
 08. [Banking Risk Management](docs/domains/08-risk-management.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/risk-management/)
 09. [Treasury, ALM and Liquidity Management](docs/domains/09-treasury-alm.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/treasury-alm/)
 10. [Financial Markets and Capital Markets](docs/domains/10-financial-markets.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-markets/)
-19. [AML, KYC and Financial Crime](docs/domains/19-aml-kyc.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/)
-21. [Trade Finance and International Banking](docs/domains/21-trade-finance.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
-22. [Sustainable and Green Finance](docs/domains/22-sustainable-finance.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/)
-23. [Financial Inclusion and Development Finance](docs/domains/23-financial-inclusion.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/)
 
-### 3. Banking operations and infrastructure
+### 3. Payments, banking infrastructure and digital channels
 
 11. [Payments and Financial Infrastructure](docs/domains/11-payments-infrastructure.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/payments-infrastructure/)
-15. [Core Banking Systems](docs/domains/15-core-banking.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/)
-20. [Cybersecurity and Operational Resilience](docs/domains/20-cyber-resilience.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/cyber-resilience/)
-
-### 4. FinTech and emerging technologies
-
 12. [Digital Banking and Neobanks](docs/domains/12-digital-banking.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/digital-banking/)
 13. [FinTech Ecosystem](docs/domains/13-fintech.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/fintech/)
 14. [Open Banking and Open Finance](docs/domains/14-open-banking.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/open-banking/)
+15. [Core Banking Systems](docs/domains/15-core-banking.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/core-banking/)
+
+### 4. Emerging technologies, financial crime and specialist finance
+
 16. [Artificial Intelligence in Banking](docs/domains/16-ai-banking.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/ai-banking/)
 17. [Banking Data and Analytics](docs/domains/17-banking-data-analytics.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/banking-data-analytics/)
 18. [Blockchain, Digital Assets and Tokenization](docs/domains/18-blockchain-tokenization.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/blockchain-tokenization/)
+19. [AML, KYC and Financial Crime](docs/domains/19-aml-kyc.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/aml-kyc/)
+20. [Cybersecurity and Operational Resilience](docs/domains/20-cyber-resilience.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/cyber-resilience/)
+21. [Trade Finance and International Banking](docs/domains/21-trade-finance.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/trade-finance/)
+22. [Sustainable and Green Finance](docs/domains/22-sustainable-finance.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/sustainable-finance/)
+23. [Financial Inclusion and Development Finance](docs/domains/23-financial-inclusion.md) · [Web](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/financial-inclusion/)
 
 ### 5. Research, data and developer resources
 
