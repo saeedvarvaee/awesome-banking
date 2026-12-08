@@ -30,8 +30,14 @@ if (regionRecords.length !== 7) {
 }
 for (const [, regionId, names] of regionRecords) {
   for (const locale of ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
-    const key = locale === 'zh-cn' ? "'zh-cn'" : locale;
-    if (!new RegExp('(?:^|, )' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\if (!community.includes("import { categories } from './knowledge'")) {') + ':').test(names)) {
+    const key = locale === 'zh-cn' ? "'zh-cn':" : locale + ':';
+    if (!names.includes(key)) {
+      failures.push('Region ' + regionId + ' is missing localized name for ' + locale + '.');
+    }
+  }
+}
+
+if (!community.includes("import { categories } from './knowledge'")) {') + ':').test(names)) {
       failures.push('Region ' + regionId + ' is missing localized name for ' + locale + '.');
     }
   }
