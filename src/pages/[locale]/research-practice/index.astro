@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../components/SiteHeader.astro';
 import { locales } from '../../../data/locales';
-import { researchNavigation } from '../../../data/research-practice';
+import { researchNavigation, researchSections } from '../../../data/research-practice';
 
 export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
@@ -21,7 +21,7 @@ const copy = {
   fr: { title: 'Recherche et pratique bancaires', intro: 'Passez des concepts bancaires à une analyse fondée sur des preuves des institutions, modèles économiques, programmes technologiques, défaillances opérationnelles et systèmes nationaux.', home: 'Accueil', about: 'À propos', language: 'Langue', kicker: 'PHASE 02 / INTELLIGENCE BANCAIRE APPLIQUÉE', evidence: 'Règles éditoriales et preuves', note: 'Le contenu de recherche est actuellement rédigé en anglais. Les libellés de l’interface sont localisés, mais les articles ne sont pas présentés comme traduits. Consultez chaque affirmation avec sa source, sa période et ses limites.', cases: 'Études de cas publiées', models: 'Modèles économiques analysés', topics: 'Sections de recherche', source: 'Dossiers étayés par des sources', browse: 'Explorer la section', languageNote: 'Langue du contenu : anglais' }
 }[locale];
 
-const counts = { cases: 3, models: 4, topics: researchNavigation.length, sources: 25 };
+const counts = { cases: researchSections.find((item) => item.slug === 'case-studies')?.items.length ?? 0, models: researchSections.find((item) => item.slug === 'business-models')?.items.length ?? 0, topics: researchSections.length, sources: researchSections.reduce((total, section) => total + section.items.reduce((count, item) => count + item.sources.length, 0), 0) };
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
