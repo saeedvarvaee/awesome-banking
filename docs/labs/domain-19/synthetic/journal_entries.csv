@@ -1,0 +1,7 @@
+entry_id,account_code,debit,credit,posting_date,user_role,description
+JE001,6100,4800,0,2025-12-31,finance_analyst,year-end service accrual
+JE002,2200,0,4800,2025-12-31,finance_analyst,year-end service accrual
+JE003,7900,95000,0,2025-12-31,senior_accountant,manual adjustment
+JE004,2300,0,95000,2025-12-31,senior_accountant,manual adjustment
+JE005,6100,1250,0,2026-01-02,finance_analyst,invoice correction
+JE006,2200,0,1250,2026-01-02,finance_analyst,invoice correction

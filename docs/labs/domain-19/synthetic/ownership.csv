@@ -1,0 +1,8 @@
+entity_id,related_entity_id,relationship_type,ownership_percent,effective_date
+E001,E010,shareholder,60,2024-06-01
+E010,E020,shareholder,55,2024-06-01
+E002,E010,common_director,,2025-02-10
+E003,E030,shareholder,80,2024-03-15
+E004,E020,common_address,,2025-07-01
+E005,E040,shareholder,35,2025-01-20
+E006,E040,common_director,,2025-01-20
