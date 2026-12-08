@@ -98,7 +98,7 @@ Payment technology covers initiation, validation, authentication, screening, rou
 [SWIFT](https://www.swift.com/), [ACI Worldwide](https://www.aciworldwide.com/), [Volante Technologies](https://www.volantetech.com/), [Form3](https://www.form3.tech/), [Bottomline](https://www.bottomline.com/), [Finastra](https://www.finastra.com/), [FIS](https://www.fisglobal.com/), [Fiserv](https://www.fiserv.com/), [Moov](https://moov.io/), [Modern Treasury](https://www.moderntreasury.com/) and [Currencycloud](https://www.currencycloud.com/).
 
 ### Cards and processing
-[Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
+[Marqeta](https://www.marqeta.com/), [Thredd](https://www.thredd.com/), [Paymentology](https://paymentology.com/), [i2c](https://www.i2cinc.com/), [Enfuce](https://enfuce.com/), [Adyen](https://www.adyen.com/), [Worldline](https://worldline.com/en/home), [Nexi](https://www.nexigroup.com/) and [Global Payments](https://www.globalpayments.com/).
 
 ### Standards and schemes
 [ISO 20022](https://www.iso20022.org/), [SWIFT Standards](https://www.swift.com/standards), [EMVCo](https://www.emvco.com/), [PCI Security Standards Council](https://www.pcisecuritystandards.org/), [European Payments Council](https://www.europeanpaymentscouncil.eu/), [Nacha](https://www.nacha.org/) and [BIS CPMI](https://www.bis.org/committees/cpmi/overview).
