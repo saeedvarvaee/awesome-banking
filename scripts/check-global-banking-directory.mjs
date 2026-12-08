@@ -1,6 +1,7 @@
 import { readFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 import ts from 'typescript';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -73,7 +74,7 @@ for(const c of countries.filter(x=>x.centralBankId)){
 if(!source.includes("verificationStatus:'needs-review'"))failures.push('Initial records must remain Needs Review until a substantive source review is recorded.');
 if(!source.includes('humanReviewRequired:true')||!source.includes('publicationApproved:false'))failures.push('Person profile model must enforce human review before publication.');
 if(!source.includes("type:'central-bank-of'"))failures.push('Explicit typed relationship model is missing.');
-const locales=['en','fa','ar','zh-cn','es','hi','fr'];
+const locales=(await loadLocaleRegistry()).map((locale)=>locale.code);
 const profiles=[...banks.map(x=>x[0]),...orgs.map(x=>x[0])];
 const base='/awesome-banking';
 for(const locale of locales){
