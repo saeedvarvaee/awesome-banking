@@ -86,7 +86,7 @@ if (root) {
   let active: any=null, indicators:any[]=[], comparisonRows:any[]=[];
   const normalize=(s:string)=>s.normalize('NFKD').replace(/[\u064A\u0649]/g,'ي').replace(/[\u0643]/g,'ك').replace(/[\u200c\u200f\u0640]/g,'').replace(/[\u06f0-\u06f9]/g,c=>String(c.charCodeAt(0)-0x06f0)).replace(/[\u0660-\u0669]/g,c=>String(c.charCodeAt(0)-0x0660)).toLocaleLowerCase();
   const fmt=(n:any)=>n==null?'—':new Intl.NumberFormat(locale==='fa'?'fa-IR':locale==='ar'?'ar':locale,{maximumFractionDigits:2}).format(Number(n));
-  const flag=(c:any)=>c.iso2Code?String.fromCodePoint(...c.iso2Code.toUpperCase().split('').map((x:string)=>127397+x.charCodeAt(0))):'◎';
+  const flag=(c:any)=>/^[A-Z]{2}$/.test(c.iso2Code||'')?String.fromCodePoint(...c.iso2Code.toUpperCase().split('').map((x:string)=>127397+x.charCodeAt(0))):'◎';
   const localized=(c:any)=>{const extra=countryExtraByIso2.get(c.iso2Code);const translated=extra?.translations?.[translationKey[locale]]?.common;if(translated)return translated;try{return c.iso2Code?new Intl.DisplayNames([locale],{type:'region'}).of(c.iso2Code.toUpperCase())||c.name:c.name}catch{return c.name}};
   const setStatus=(s:string)=>{el('[data-state]').textContent=s};
   const regionName=(r:string)=>r||'—';
@@ -100,7 +100,7 @@ if (root) {
   const regionByIso=new Map<string,string>();
   function renderProfile(c:any){
     active=c;el('[data-profile-flag]').textContent=flag(c);el('[data-profile-name]').textContent=localized(c);
-    el('[data-profile-region]').textContent=c.name+(knownTerritories.has(c.id)?' · Territory / special administrative economy':' · World Bank economy');
+    el('[data-profile-region]').textContent=c.name+(countryExtraByIso2.get(c.iso2Code)?.independent===false?' · Non-independent territory / area (REST Countries classification)':countryExtraByIso2.get(c.iso2Code)?.independent===true?' · Independent entity (REST Countries classification)':' · World Bank economy; status not classified');
     el('[data-profile-capital]').textContent=c.capitalCity||'—';el('[data-profile-subregion]').textContent=[c.region?.value,countryExtraByIso2.get(c.iso2Code)?.subregion].filter(Boolean).join(' / ')||'—';
     el('[data-profile-income]').textContent=c.incomeLevel?.value||'—';el('[data-profile-population]').textContent='—';
     el('[data-profile-currency]').textContent='—';el('[data-profile-iso]').textContent=(c.iso2Code||'—')+' / '+(c.id||'—');
@@ -128,7 +128,7 @@ if (root) {
     try{
       const res=await fetch(api+'/country?format=json&per_page=400');if(!res.ok)throw Error('World Bank country endpoint '+res.status);
       const data=await res.json();if(!Array.isArray(data?.[1]))throw Error('Unexpected country response');
-      try{const extraRes=await fetch('https://restcountries.com/v3.1/all?fields=cca2,cca3,name,translations,currencies,subregion');if(extraRes.ok){const extra=await extraRes.json();extra.forEach((x:any)=>{if(x.cca2)countryExtraByIso2.set(x.cca2,x)})}}catch(e){console.warn('Localized country and currency metadata unavailable',e)}
+      try{const extraRes=await fetch('https://restcountries.com/v3.1/all?fields=cca2,cca3,name,translations,currencies,subregion,independent,status');if(extraRes.ok){const extra=await extraRes.json();extra.forEach((x:any)=>{if(x.cca2)countryExtraByIso2.set(x.cca2,x)})}}catch(e){console.warn('Localized country and currency metadata unavailable',e)}
       countries.push(...data[1].filter((c:any)=>c.region?.id!=='NA'&&c.id&&c.name));
       countries.forEach(c=>regionByIso.set(c.id,c.region?.id||''));
       fillFilter('[data-region-filter]',[...new Set(countries.map(c=>c.region?.value))]);fillFilter('[data-income-filter]',[...new Set(countries.map(c=>c.incomeLevel?.value))]);
