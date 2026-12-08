@@ -28,7 +28,11 @@ jobs:
         uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4
         with:
           languages: javascript-typescript
-          queries: security-extended,security-and-quality
+          # security-and-quality already includes security-extended.
+          queries: security-and-quality
+          # Use a dedicated fine-grained PAT for CodeQL's read-side API calls
+          # when configured; SARIF upload continues to use the required GITHUB_TOKEN.
+          token: ${{ secrets.CODEQL_API_TOKEN || github.token }}
 
       - name: Build source for analysis
         uses: github/codeql-action/autobuild@915412ff23e8b7659517e607487dbeae018f2934 # v4
