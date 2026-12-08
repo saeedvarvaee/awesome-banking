@@ -14,8 +14,10 @@ const sitemapSourcePath = path.join(root, 'src/pages/sitemap.xml.ts');
 const registryPath = path.join(root, 'src/data/global-banking-directory.ts');
 const boundaryAttributionPath = path.join(root, 'docs/data-sources/GLOBAL_GEO_BOUNDARIES.md');
 const geographyAttributionPath = path.join(root, 'docs/data-sources/COUNTRY_GEOGRAPHY.md');
+const directoryDocsPath = path.join(root, 'docs/GLOBAL_BANKING_DIRECTORY.md');
+const readmePath = path.join(root, 'README.md');
 
-const [geoText, geographySource, component, page, countryPage, sitemapSource, registry, boundaryAttribution, geographyAttribution, fileStats] = await Promise.all([
+const [geoText, geographySource, component, page, countryPage, sitemapSource, registry, boundaryAttribution, geographyAttribution, directoryDocs, readme, fileStats] = await Promise.all([
   readFile(geoPath, 'utf8'),
   readFile(geographyPath, 'utf8'),
   readFile(componentPath, 'utf8'),
@@ -25,6 +27,8 @@ const [geoText, geographySource, component, page, countryPage, sitemapSource, re
   readFile(registryPath, 'utf8'),
   readFile(boundaryAttributionPath, 'utf8'),
   readFile(geographyAttributionPath, 'utf8'),
+  readFile(directoryDocsPath, 'utf8'),
+  readFile(readmePath, 'utf8'),
   stat(geoPath),
 ]);
 
@@ -123,6 +127,8 @@ if (!component.includes('fallback.hidden = false') || !component.includes('creat
 if (!component.includes('pointerdown') || !component.includes('wheel') || !component.includes('directory:country-focus')) failures.push('Globe rotation, zoom and country focus interactions are incomplete.');
 if (!component.includes('targetYaw') || !component.includes('delta*.085')) failures.push('Animated camera focus transitions are missing.');
 if (!component.includes('keydown') || !component.includes('tabindex="0"')) failures.push('Keyboard-accessible globe controls are missing.');
+if (!component.includes('new IntersectionObserver') || !component.includes('loadGeography')) failures.push('Geographic geometry is not lazy-loaded near the viewport.');
+if (!component.includes('data-labels={JSON.stringify(labels)}')) failures.push('Globe localization labels are not shared with the client script.');
 if (!component.includes('best<13')) failures.push('Point-only country marker selection is missing.');
 if (!component.includes('pagehide') || !component.includes('cancelAnimationFrame')) failures.push('Globe lifecycle cleanup is missing.');
 if (!page.includes("countryGeography, getDirectoryRegion") || !page.includes('directoryCountries.map')) failures.push('Directory index does not render all geography records.');
@@ -132,7 +138,9 @@ if (!countryPage.includes('countryGeography.map') || !countryPage.includes('sour
 if (!sitemapSource.includes('countryGeography.map')) failures.push('Sitemap does not include all geography country routes.');
 if (!registry.includes('source-natural-earth-country-geography')) failures.push('Natural Earth geography source is not registered in the canonical directory sources.');
 if (!boundaryAttribution.includes('PDDL 1.0') || !boundaryAttribution.includes('Natural Earth')) failures.push('Polygon data attribution and licence disclosure are incomplete.');
-if (!geographyAttribution.includes('249 ISO 3166-1') || !geographyAttribution.includes('CC0 1.0') || !geographyAttribution.includes('XK')) failures.push('Country geography provenance, licence or Kosovo exclusion is undocumented.');
+if (!geographyAttribution.includes('249 country/territory reference records') || !geographyAttribution.includes('CC0 1.0') || !geographyAttribution.includes('XK')) failures.push('Country geography provenance, licence or Kosovo exclusion is undocumented.');
+if (!directoryDocs.includes('249 country/territory reference records') || !directoryDocs.includes('229 geography-only')) failures.push('Directory methodology does not disclose geography and banking-profile coverage separately.');
+if (!readme.includes('249 country and territory reference records') || !readme.includes('229 country pages')) failures.push('README directory summary is out of sync with the geography baseline.');
 
 const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
 const distRoot = path.join(root, 'dist');
