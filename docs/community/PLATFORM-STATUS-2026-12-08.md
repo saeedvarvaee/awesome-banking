@@ -15,7 +15,7 @@
 - Added client-side search across domain names, descriptions and topic labels, including Unicode normalization and common Persian/Arabic character normalization.
 - Preserved GitHub Pages base-path-safe knowledge links.
 - Expanded regional discovery frameworks to seven requested macro-regions, with labels in all seven locales. These are geographic frameworks, not established chapters.
-- Added `scripts/check-community-domain-coverage.mjs` as a focused deterministic source-contract check.
+- Added `scripts/check-community-domain-coverage.mjs` as a focused deterministic source-contract check and an isolated `.github/workflows/community-contracts.yml` workflow to run it on relevant pull requests and main-branch changes.
 - Applied a Community-local dark navy/gold visual layer, glass-like cards, visible focus treatment and reduced-motion handling without changing global CSS or shared layouts.
 
 ## Not implemented or operational
@@ -41,7 +41,7 @@ The remote source contract was inspected after the edits:
 - Domain and research views use the same canonical category identity.
 - Search/filter hooks and base-path-safe links are present.
 
-This is source inspection, not execution of the Node test script, Astro build, TypeScript checks, browser tests, axe, security tests or GitHub Actions. Those remain pending until CI is run on the exact branch head. No local working tree is available through the GitHub API, so local uncommitted changes on the owner's machine were not inspected.
+This is source inspection, not execution of the Node test script, Astro build, TypeScript checks, browser tests, axe, security tests or GitHub Actions. Those remain pending until CI is run on the exact branch head. The Community-specific workflow has been added but no successful run has yet been observed. No local working tree is available through the GitHub API, so local uncommitted changes on the owner's machine were not inspected.
 
 ## Pull-request coordination
 
