@@ -11,8 +11,8 @@ Every substantive report should include a stable title and identifier; authors a
 
 | Label | Minimum evidence | What it does not mean |
 |---|---|---|
-| Editorial review | Named editor or documented editorial checklist | Independent expert or academic peer review |
-| Methodological review | Review record addressing design, data, assumptions and analysis | Regulatory validation or guarantee of correctness |
+| Editorial review | Named editor or documented checklist | Independent expert or academic peer review |
+| Methodological review | Review record addressing design, data, assumptions and analysis | Regulatory validation or guarantee |
 | Expert review | Qualified expert and documented scope of feedback | Peer review unless peer-review criteria are met |
 | Peer review | Independent qualified reviewers, criteria, conflict checks, confidentiality and recorded decision | Accreditation or institutional endorsement |
 
@@ -30,16 +30,12 @@ Do not display a review label without a review record. If reviewers are anonymou
 8. Versioned publication and archival record.
 9. Post-publication correction and retraction monitoring.
 
-The accountable editor must document exceptions. Sponsors cannot approve findings or block publication of adverse results.
+Sponsors cannot approve findings or block publication of adverse results.
 
-## Data and reproducibility
+## Data, corrections and recurring reports
 
-Preserve code, definitions, data dictionaries, source snapshots and analytical decisions where lawful and proportionate. Public datasets remain subject to their licences and terms. Do not publish personal, confidential customer, bank-security or proprietary data without a documented lawful basis and safeguards. Use synthetic or aggregated data where possible.
-
-## Corrections and retractions
+Preserve code, definitions, data dictionaries, source snapshots and analytical decisions where lawful and proportionate. Public datasets remain subject to licences. Do not publish personal, confidential customer, bank-security or proprietary data without lawful basis and safeguards.
 
 A correction identifies affected version, publication date, correction date, changed passage or result, reason and whether conclusions are affected. A retraction notice explains the reason and preserves the original record with a clear status marker where lawful. Do not silently overwrite material errors.
 
-## Annual and flagship series
-
-Annual cadence is not promised. A recurring title should be announced only after the first edition, editorial owner, funding, data access, production capacity and realistic publication schedule are secured. Series names remain proposals until a real edition exists.
+Annual cadence is not promised. A recurring title should be announced only after the first edition, editorial owner, funding, data access, production capacity and schedule are secured.
