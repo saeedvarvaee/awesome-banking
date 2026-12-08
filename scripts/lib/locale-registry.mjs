@@ -51,6 +51,8 @@ export function parseLocaleRegistry(source, fileName = 'src/data/locales.ts') {
     codes.add(locale.code);
     if (typeof locale.label !== 'string' || !locale.label.trim()) throw new Error('Missing locale label: ' + locale.code);
     if (typeof locale.nativeLabel !== 'string' || !locale.nativeLabel.trim()) throw new Error('Missing native locale label: ' + locale.code);
+    if (typeof locale.htmlLang !== 'string' || !/^[a-z]{2}(?:-[A-Z]{2})?$/.test(locale.htmlLang)) throw new Error('Invalid HTML language tag: ' + locale.code);
+    if (typeof locale.openGraphLocale !== 'string' || !/^[a-z]{2}_[A-Z]{2}$/.test(locale.openGraphLocale)) throw new Error('Invalid Open Graph locale: ' + locale.code);
     if (!['ltr', 'rtl'].includes(locale.direction)) throw new Error('Invalid text direction for locale: ' + locale.code);
   }
   if (!codes.has('en')) throw new Error('Canonical locale registry must include English (en).');
