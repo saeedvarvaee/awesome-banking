@@ -20,7 +20,7 @@ This scorecard rates evidence maturity, not aspiration. A 10/10 requires operati
 | Release traceability | 7.5 | Pages deployment gated by quality gate; release evidence script | Post-deployment verification not confirmed as required |
 | Ownership | 4.5 | Maintainer-led governance and project lead named | No CODEOWNERS observed; independent reviewer pool not evidenced |
 
-**Indicative evidence-maturity average: 6.95/10.** This is an arithmetic summary of the ten displayed dimension scores, not an externally validated industry benchmark. It should not be presented as a certification.
+**Indicative evidence-maturity average: 6.75/10.** This is an arithmetic summary of the ten displayed dimension scores, not an externally validated industry benchmark. It should not be presented as a certification.
 
 ## Operational baseline
 
