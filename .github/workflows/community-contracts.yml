@@ -9,7 +9,7 @@ on:
       - 'src/data/community.ts'
       - 'src/data/category-locales.ts'
       - 'src/data/locales.ts'
-      - 'src/pages/[locale]/community/**'
+      - 'src/pages/**/community/**'
       - 'scripts/check-community-domain-coverage.mjs'
       - '.github/workflows/community-contracts.yml'
   push:
@@ -20,7 +20,7 @@ on:
       - 'src/data/community.ts'
       - 'src/data/category-locales.ts'
       - 'src/data/locales.ts'
-      - 'src/pages/[locale]/community/**'
+      - 'src/pages/**/community/**'
       - 'scripts/check-community-domain-coverage.mjs'
       - '.github/workflows/community-contracts.yml'
   workflow_dispatch:
