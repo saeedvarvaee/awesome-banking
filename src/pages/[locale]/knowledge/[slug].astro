@@ -138,7 +138,7 @@ const renderInlineMarkdown = (value: string) => {
   html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
   return html;
 };
-const careerHeadingId = (value: string) => 'career-' + value.toLowerCase().replace(/^\\s*\\d+(?:\\.\\d+)*\\.?\\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const careerHeadingId = (value: string) => 'career-' + value.toLowerCase().replace(/^\s*\d+(?:\.\d+)*\.?\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const careerSections = careersMarkdown.split('\n').flatMap((line) => {
   const match = line.trim().match(/^##\s+(\d+)\.\s+(.+)$/);
   return match && match[1] !== '32' ? [{ number: match[1].padStart(2, '0'), title: match[2], id: careerHeadingId(match[2]) }] : [];
