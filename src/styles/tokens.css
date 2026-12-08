@@ -63,7 +63,7 @@
   --color-status-danger: var(--primitive-color-danger);
 
   /* Typography */
-  --font-family-latin: Inter, "Segoe UI", Arial, sans-serif;
+  --font-family-latin: Inter, "Segoe UI", "Noto Sans", "Vazirmatn", Arial, sans-serif;
   --font-family-rtl: "Vazirmatn", "Noto Sans Arabic", Tahoma, sans-serif;
   --font-family-cjk: "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --font-family-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
