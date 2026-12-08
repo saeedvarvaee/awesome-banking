@@ -130,7 +130,7 @@ A documented international case archive. Initial research candidates include Dan
 
 ### Financial Crime Investigation Lab
 
-A practical learning environment using fictional scenarios and synthetic datasets only. Initial modules: suspicious-transaction analysis; related-party lending; beneficial-ownership mapping; corporate-network analysis; procurement-fraud indicators; financial-statement anomalies; trade-finance discrepancies; AML-alert investigation; financial-flow reconstruction; internal-control assessment.
+A practical learning environment [with ten structured exercises and synthetic datasets](../labs/domain-19/README.md). using fictional scenarios and synthetic datasets only. Initial modules: suspicious-transaction analysis; related-party lending; beneficial-ownership mapping; corporate-network analysis; procurement-fraud indicators; financial-statement anomalies; trade-finance discrepancies; AML-alert investigation; financial-flow reconstruction; internal-control assessment.
 
 Every lab exercise should state its learning objective, fictional scenario, dataset fields and provenance, task, suggested analytical method, expected deliverable, evaluation criteria, limitations and ethical/legal considerations. Statistical anomalies and model alerts are leads for human assessment, not proof of criminal activity.
 
