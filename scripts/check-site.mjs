@@ -363,7 +363,7 @@ for (const filePath of htmlFiles) {
   const relative = path.relative(distRoot, filePath);
   const routeLocale = locales.includes(relative.split(path.sep)[0]) ? relative.split(path.sep)[0] : 'en';
   const localeDefinition = localeRegistry.find((locale) => locale.code === routeLocale);
-  const expectedHtmlLang = localeDefinition?.code === 'zh-cn' ? 'zh-CN' : localeDefinition?.code ?? 'en';
+  const expectedHtmlLang = localeDefinition?.htmlLang ?? 'en';
   const htmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1];
   const htmlDir = html.match(/<html\b[^>]*\bdir="([^"]+)"/i)?.[1];
   const expectedDir = localeDefinition?.direction ?? 'ltr';
