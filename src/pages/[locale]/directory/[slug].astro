@@ -1,8 +1,8 @@
 ---
-import BaseLayout from '../../../../../layouts/BaseLayout.astro';
-import SiteHeader from '../../../../../components/SiteHeader.astro';
-import { locales } from '../../../../../data/locales';
-import { directoryProfiles, directorySourceById, countries, relationships, directoryEntityById } from '../../../../../data/global-banking-directory';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import { locales } from '../../../data/locales';
+import { directoryProfiles, directorySourceById, countries, relationships, directoryEntityById } from '../../../data/global-banking-directory';
 export function getStaticPaths(){return locales.flatMap(locale=>directoryProfiles.map(entry=>({params:{locale:locale.code,slug:entry.id}})));}
 const locale=Astro.params.locale??'en';const rtl=locale==='fa'||locale==='ar';const base=import.meta.env.BASE_URL;
 const entry=directoryProfiles.find(item=>item.id===Astro.params.slug);if(!entry)throw new Error('Unknown directory entity');
