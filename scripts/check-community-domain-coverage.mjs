@@ -1,0 +1,76 @@
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = (relativePath) => readFile(path.join(root, relativePath), 'utf8');
+const failures = [];
+
+const [knowledge, community, categoryLocales, page, localeSource] = await Promise.all([
+  read('src/data/knowledge.ts'),
+  read('src/data/community.ts'),
+  read('src/data/category-locales.ts'),
+  read('src/pages/[locale]/community/index.astro'),
+  read('src/data/locales.ts'),
+]);
+
+const categoryBlock = knowledge.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
+const canonicalIds = [...categoryBlock.matchAll(/\{\s*id:\s*'([^']+)'/g)].map((match) => match[1]);
+
+if (canonicalIds.length !== 35) {
+  failures.push('Expected exactly 35 canonical categories from src/data/knowledge.ts; found ' + canonicalIds.length + '.');
+}
+if (new Set(canonicalIds).size !== canonicalIds.length) {
+  failures.push('Canonical category IDs must be unique.');
+}
+if (!community.includes("import { categories } from './knowledge'")) {
+  failures.push('Community must import the canonical categories export.');
+}
+if (!community.includes('return categories.map((category, index) =>')) {
+  failures.push('Community domain projection must be derived from the canonical categories array.');
+}
+if (!community.includes('localizedCategoryTitle(category, locale)') ||
+    !community.includes('localizedCategoryDescription(category, locale)') ||
+    !community.includes('localizedCategoryTopics(category, locale)')) {
+  failures.push('Community must use the shared localized category title, description and topic helpers.');
+}
+if (!community.includes('export const getCommunityResearchThemes = getCommunityDomains')) {
+  failures.push('Research themes must share the canonical domain identity and ordering.');
+}
+if (!categoryLocales.includes('export function localizedCategoryTitle') ||
+    !categoryLocales.includes('export function localizedCategoryDescription') ||
+    !categoryLocales.includes('export function localizedCategoryTopics')) {
+  failures.push('Shared category localization helpers are missing.');
+}
+if (!page.includes('const topics = getCommunityDomains(locale);') ||
+    !page.includes('const researchThemes = getCommunityResearchThemes(locale);')) {
+  failures.push('The Community route must render both catalogues from canonical domain projections.');
+}
+if (!page.includes("import.meta.env.BASE_URL + locale + '/knowledge/'")) {
+  failures.push('Community domain links must respect the GitHub Pages base path.');
+}
+if (!page.includes('data-community-search') || !page.includes('data-community-filter-item')) {
+  failures.push('The public domain and research catalogues must expose the accessible search/filter hooks.');
+}
+if (!page.includes('.replace(/[يى]/g, \'ی\')') ||
+    !page.includes('.replace(/ك/g, \'ک\')')) {
+  failures.push('Search normalization must cover common Persian/Arabic character variants.');
+}
+
+const localeCodes = [...localeSource.matchAll(/code:\s*'([^']+)'/g)].map((match) => match[1]);
+const searchBlock = page.match(/const searchCopy = \{([\s\S]*?)\n\}\[locale\];/)?.[1] ?? '';
+const searchLocales = [...searchBlock.matchAll(/^\s*['"]?([a-z-]+)['"]?\s*:/gm)].map((match) => match[1]);
+for (const locale of localeCodes) {
+  if (!searchLocales.includes(locale)) failures.push('Community search copy is missing locale: ' + locale + '.');
+}
+for (const locale of ['fa', 'ar']) {
+  if (!localeCodes.includes(locale)) failures.push('Expected RTL locale ' + locale + ' in the canonical locale registry.');
+}
+
+if (failures.length) {
+  console.error('Community domain coverage check failed:');
+  for (const failure of failures) console.error('- ' + failure);
+  process.exitCode = 1;
+} else {
+  console.log('Community domain coverage check passed: 35 canonical domain IDs, shared research taxonomy, localized helpers, seven search locales and base-path-safe links.');
+}
