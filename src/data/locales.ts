@@ -13,3 +13,13 @@ export type LocaleCode = (typeof locales)[number]['code'];
 export function getLocale(code: string) {
   return locales.find((locale) => locale.code === code);
 }
+
+export function getLocaleDirection(code: string): 'ltr' | 'rtl' {
+  return getLocale(code.toLowerCase())?.direction ?? 'ltr';
+}
+
+export function getHtmlLanguageTag(code: string): string {
+  const locale = getLocale(code.toLowerCase());
+  if (!locale) return 'en';
+  return locale.code === 'zh-cn' ? 'zh-CN' : locale.code;
+}
