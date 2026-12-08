@@ -8,7 +8,7 @@ The directory's baseline country and territory index is stored in `src/data/coun
 - Source file: [world/countries.json](https://github.com/benyki/geo-data/blob/main/world/countries.json)
 - Source provenance: [PROVENANCE.md](https://github.com/benyki/geo-data/blob/main/PROVENANCE.md)
 - Source licence: the upstream repository documents its Natural Earth country geometry, names, label points and area data as public domain. Its own contributions are placed under CC0 1.0. See the upstream [LICENSE](https://github.com/benyki/geo-data/blob/main/LICENSE).
-- Imported source commit: `f4d27ae448ce18638079376f0b7aa11abbf30f67`
+- Imported source commit: `f8b9a39befe10f13477422b5ee14a961e8e107ea`
 - Retrieved for this repository: 2026-12-08
 - Local source of truth: `src/data/country-geography.ts`
 
