@@ -104,6 +104,7 @@ if (root) {
   const safe=(s:any)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
   const countryForFeature=(d:any)=>{const code=d.properties?.['ISO3166-1-Alpha-3'];return countries.find(c=>c.id===code)||countries.find(c=>normalize(c.name)===normalize(d.properties?.name||''));};
   const currencyCache=new Map<string,string>();
+  const populationCache=new Map<string,string>();
   const countryExtraByIso2=new Map<string,any>();
   const translationKey:Record<string,string>={fa:'fas',ar:'ara','zh-cn':'zho',es:'spa',hi:'hin',fr:'fra'};
   const regionColors:Record<string,string>={'AFR':'rgba(91,164,139,.34)','EAS':'rgba(83,150,210,.34)','ECS':'rgba(141,119,203,.34)','LCN':'rgba(211,143,83,.34)','MEA':'rgba(194,118,135,.34)','NAC':'rgba(99,157,196,.34)','SAS':'rgba(197,166,91,.34)'};
@@ -114,7 +115,7 @@ if (root) {
     el('[data-profile-income]').textContent=c.incomeLevel?.value||'—';el('[data-profile-population]').textContent='—';
     el('[data-profile-currency]').textContent='—';el('[data-profile-iso]').textContent=(c.iso2Code||'—')+' / '+(c.id||'—');
     el<HTMLButtonElement>('[data-add-profile]').disabled=false;
-    if(c.iso2Code) fetch(api+'/country/'+c.id+'/indicator/SP.POP.TOTL?format=json&mrnev=1').then(r=>r.json()).then(j=>{const v=j?.[1]?.find((x:any)=>x.value!=null);if(active?.id===c.id)el('[data-profile-population]').textContent=v?fmt(v.value)+' ('+v.date+')':'Not reported';}).catch(()=>{});
+    if(populationCache.has(c.id)){el('[data-profile-population]').textContent=populationCache.get(c.id)!;}else if(c.iso2Code) fetch(api+'/country/'+c.id+'/indicator/SP.POP.TOTL?format=json&mrnev=1').then(r=>r.json()).then(j=>{const v=j?.[1]?.find((x:any)=>x.value!=null),value=v?fmt(v.value)+' ('+v.date+')':'Not reported';populationCache.set(c.id,value);if(active?.id===c.id)el('[data-profile-population]').textContent=value;}).catch(()=>{if(active?.id===c.id)el('[data-profile-population]').textContent='Not available'});
     const extra=countryExtraByIso2.get(c.iso2Code);if(extra?.currencies){const vals=Object.entries(extra.currencies).map(([k,v]:any)=>k+' '+(v.name||'')).join(', ');currencyCache.set(c.iso2Code,vals);el('[data-profile-currency]').textContent=vals||'—';}else if(currencyCache.has(c.iso2Code)){el('[data-profile-currency]').textContent=currencyCache.get(c.iso2Code)!;}else el('[data-profile-currency]').textContent='Not available';
     el('[data-globe-selection]').textContent=localized(c)+' · '+c.id;
   }
