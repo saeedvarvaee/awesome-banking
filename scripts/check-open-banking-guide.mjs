@@ -1,4 +1,5 @@
 import { readFile } from 'node:fs/promises';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const files = {
   guide: await readFile('docs/OPEN_BANKING_OPEN_FINANCE.md', 'utf8'),
@@ -32,7 +33,7 @@ requireText(files.persianReadme, 'docs/OPEN_BANKING_OPEN_FINANCE.md', 'Persian R
 requireText(files.page, "category.id === 'open-banking'", 'localized knowledge page integration');
 requireText(files.page, 'OPEN_BANKING_OPEN_FINANCE.md', 'specialist guide page link');
 
-const expectedLocales = ['en', 'fa', 'ar', 'zh-CN', 'es', 'hi', 'fr'];
+const expectedLocales = (await loadLocaleRegistry()).map((locale) => locale.htmlLang);
 const links = [...files.guide.matchAll(/https:\/\/translate\.google\.com\/translate\?sl=en&tl=([^&]+)&u=/g)].map(match => match[1]);
 for (const locale of expectedLocales) {
   if (!links.includes(locale)) failures.push('Specialist guide is missing explicit English-source translation target: ' + locale);
