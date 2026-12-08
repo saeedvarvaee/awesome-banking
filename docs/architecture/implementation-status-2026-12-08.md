@@ -47,17 +47,31 @@ The successful Pages workflow is evidence that GitHub Actions published its veri
 
 ## Active pull-request reconciliation
 
-The following workstreams were observed open during the audit. Their existence is not evidence of merge or deployment.
+**Snapshot captured:** 2026-12-08, after opening PRs #286–#289.  
+**Main baseline:** `7d54aa6e313edeb190233db9ee75e0cccb87986c`.
 
-- [PR #271 — localized search results and Phase 01 audit](https://github.com/saeedvarvaee/awesome-banking/pull/271): changes the localized search page and adds the Phase 01 audit. Its scope is distinct from backend implementation.
-- [PR #262 — research and source-quality governance](https://github.com/saeedvarvaee/awesome-banking/pull/262): adds research policy, source directories, coverage reports and a dedicated validator/workflow.
-- [PR #263 — full-route browser and axe remediation](https://github.com/saeedvarvaee/awesome-banking/pull/263): adds a live browser QA workflow and updates overlapping page/style files. It is not part of the inspected main commit.
-- [PR #269 — GitHub Actions dependency updates](https://github.com/saeedvarvaee/awesome-banking/pull/269): changes the topic-locales and Lighthouse workflow files.
-- [PR #258 — consolidated release-readiness candidate](https://github.com/saeedvarvaee/awesome-banking/pull/258), [PR #250](https://github.com/saeedvarvaee/awesome-banking/pull/250), [PR #254](https://github.com/saeedvarvaee/awesome-banking/pull/254), [PR #197](https://github.com/saeedvarvaee/awesome-banking/pull/197) and [PR #184](https://github.com/saeedvarvaee/awesome-banking/pull/184) contain overlapping link, browser-QA, content and style workstreams. Changed-file inspection confirms overlap in `scripts/test-live-site.mjs`, `.github/workflows/live-browser-qa.yml`, `src/styles/global.css` and several localized routes. They must be reconciled against the current main commit, not merged as a batch.
-- [PR #257](https://github.com/saeedvarvaee/awesome-banking/pull/257), [PR #251](https://github.com/saeedvarvaee/awesome-banking/pull/251) and [PR #246](https://github.com/saeedvarvaee/awesome-banking/pull/246) share book-governance files and require one canonical implementation decision before integration.
-- [PR #256](https://github.com/saeedvarvaee/awesome-banking/pull/256), [PR #252](https://github.com/saeedvarvaee/awesome-banking/pull/252), [PR #206](https://github.com/saeedvarvaee/awesome-banking/pull/206) and [PR #190](https://github.com/saeedvarvaee/awesome-banking/pull/190) overlap on careers, topic localization, category guides and validation.
+### Current-main implementation candidates
 
-No open pull request was merged, closed, force-pushed or retargeted as part of this audit.
+- [PR #286 — research and Community contrast remediation](https://github.com/saeedvarvaee/awesome-banking/pull/286): based on the current main SHA. The first browser/axe run found five serious contrast violations on the Community secondary link in light sections. The branch now contains a context-specific dark-text correction and a fresh exact-head browser run is queued. The first exact-head Quality Gate, CodeQL and citation checks passed; the first Lighthouse run passed.
+- [PR #287 — institutional relationship provenance](https://github.com/saeedvarvaee/awesome-banking/pull/287): based on the current main SHA. The exact-head Quality Gate, CodeQL, citation validation, Lighthouse and external-link audit passed. Full-route browser/axe QA remained in progress at the snapshot. Eleven central-bank/country associations are explicitly marked `needs-review`, not verified.
+- [PR #288 — research/source-quality governance](https://github.com/saeedvarvaee/awesome-banking/pull/288): based on the current main SHA. The dedicated research-governance parity check, architecture contracts, CodeQL, citation validation, Lighthouse and external-link audit passed. The first reusable Quality Gate attempt encountered a transient `ETIMEDOUT` during artifact upload before Node/build checks ran. Only that failed job was re-run; its outcome was pending at this snapshot.
+- [PR #289 — capability register and canonical locale validation](https://github.com/saeedvarvaee/awesome-banking/pull/289): based on the current main SHA. Citation validation passed. Architecture, CodeQL, Lighthouse, external-link, browser and reusable quality checks were queued at the snapshot. This PR centralizes locale enumeration on `src/data/locales.ts` and adds route and capability-status validation.
+
+No candidate is merged or deployed by this audit. A successful individual job is not a substitute for the complete required check set.
+
+### Older and overlapping open candidates
+
+- [PR #271](https://github.com/saeedvarvaee/awesome-banking/pull/271) is a localized-search change with an older base commit (`d9f0dbb...`). Its scope is narrower and separate, but it must be retested against current main before merge.
+- [PR #263](https://github.com/saeedvarvaee/awesome-banking/pull/263) is an older full-route browser remediation candidate. It has a non-mergeable state and overlaps browser-test, workflow and global-style files. Do not merge it as a batch.
+- [PR #262](https://github.com/saeedvarvaee/awesome-banking/pull/262) is the older research-governance candidate. Its content and CI changes were reconstructed on current main in PR #288. Treat #288 as the current integration candidate; do not merge #262 in parallel.
+- [PR #258](https://github.com/saeedvarvaee/awesome-banking/pull/258), [PR #254](https://github.com/saeedvarvaee/awesome-banking/pull/254) and [PR #250](https://github.com/saeedvarvaee/awesome-banking/pull/250) overlap on broad link remediation, quality workflows, knowledge documents and browser tests. They have stale base commits and non-mergeable states. Reconcile their individual verified content changes against current source files before any replacement PR.
+- [PR #257](https://github.com/saeedvarvaee/awesome-banking/pull/257), [PR #251](https://github.com/saeedvarvaee/awesome-banking/pull/251) and [PR #246](https://github.com/saeedvarvaee/awesome-banking/pull/246) overlap on book metadata, rights governance, package scripts and quality workflows. Select one canonical implementation after comparing exact patches and current catalogue schema.
+- [PR #256](https://github.com/saeedvarvaee/awesome-banking/pull/256) and [PR #252](https://github.com/saeedvarvaee/awesome-banking/pull/252) overlap on careers, topic localization, package scripts and shared knowledge data. They are stale and non-mergeable; do not merge both.
+- [PR #197](https://github.com/saeedvarvaee/awesome-banking/pull/197), [PR #190](https://github.com/saeedvarvaee/awesome-banking/pull/190) and [PR #184](https://github.com/saeedvarvaee/awesome-banking/pull/184) are older accessibility/careers/browser candidates with overlapping files and require patch-level reconciliation, not bulk merging.
+
+### Reconciliation rule
+
+Only the current-main candidates #286–#289 are being actively advanced in this workstream. Older PRs remain open and untouched pending patch review. No stale PR was force-pushed, closed, retargeted or merged. After a current-main candidate is merged, re-evaluate the remaining candidates against the new main SHA and rerun their required workflows.
 
 ## Material gaps against the Master Engineering Transformation
 

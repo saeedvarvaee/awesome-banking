@@ -2,9 +2,11 @@ import { access, readdir, readFile } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const failures = [];
+const localeRegistry = await loadLocaleRegistry();
 let checkedMarkdownFiles = 0;
 let checkedLocalLinks = 0;
 let checkedTranslationLinks = 0;
@@ -97,10 +99,10 @@ for (let index = 0; index < 35; index += 1) {
   const translationBlock = translationStartIndex === 0 && translationEndIndex > translationStartIndex
     ? source.slice(translationStartIndex, translationEndIndex + translationEnd.length)
     : '';
-  const translationLocales = [
-    ['English', 'en'], ['فارسی', 'fa'], ['العربية', 'ar'],
-    ['简体中文', 'zh-CN'], ['Español', 'es'], ['हिन्दी', 'hi'], ['Français', 'fr'],
-  ];
+  const translationLocales = localeRegistry.map((locale) => [
+    locale.nativeLabel,
+    locale.htmlLang,
+  ]);
   const canonicalSourceUrl = 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/' + expectedFile;
   if (!translationBlock) {
     failures.push('Missing top-of-file Google Translate block in docs/domains/' + expectedFile + '.');
@@ -123,10 +125,10 @@ for (let index = 0; index < 35; index += 1) {
   if (!hasNumberedHeading) failures.push('Domain document heading does not match its number: docs/domains/' + expectedFile);
 }
 
-const readmes = [
-  ['en', 'README.md'], ['fa', 'README.fa.md'], ['ar', 'README.ar.md'],
-  ['zh-cn', 'README.zh-CN.md'], ['es', 'README.es.md'], ['hi', 'README.hi.md'], ['fr', 'README.fr.md'],
-];
+const readmes = localeRegistry.map(({ code }) => [
+  code,
+  code === 'en' ? 'README.md' : code === 'zh-cn' ? 'README.zh-CN.md' : 'README.' + code + '.md',
+]);
 for (const [locale, filename] of readmes) {
   const source = await readFile(path.join(root, filename), 'utf8');
   const rows = source.split('\n').map((line) => {

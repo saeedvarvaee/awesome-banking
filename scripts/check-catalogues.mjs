@@ -1,9 +1,10 @@
 import { readFile } from 'node:fs/promises';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const publications = JSON.parse(await readFile(new URL('../src/data/research-publications.json', import.meta.url), 'utf8'));
 const projects = JSON.parse(await readFile(new URL('../src/data/software-comparison.json', import.meta.url), 'utf8'));
 const failures = [];
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const locales = (await loadLocaleRegistry()).map((locale) => locale.code);
 const doiPattern = /^10\.\d{4,9}\/[-._;()/:A-Z0-9]+$/i;
 const allowedSubjects = new Set(['bank-liquidity','digital-banking','payments-cbdc','bank-capital-risk','data-integrity']);
 const spdx = new Set(['Apache-2.0','MIT','AGPL-3.0','GPL-3.0-only','GPL-3.0-or-later','MPL-2.0','BSD-2-Clause','BSD-3-Clause','EPL-2.0','CDDL-1.0','LGPL-3.0-only','ISC']);

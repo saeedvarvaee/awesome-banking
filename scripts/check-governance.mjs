@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const failures = [];
-const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const locales = (await loadLocaleRegistry()).map((locale) => locale.code);
 const releases = JSON.parse(await readFile(new URL('../src/data/release-notes.json', import.meta.url), 'utf8'));
 const datasetLog = JSON.parse(await readFile(new URL('../src/data/dataset-update-log.json', import.meta.url), 'utf8'));
 const governancePage = await readFile(new URL('../src/pages/[locale]/governance/index.astro', import.meta.url), 'utf8');
