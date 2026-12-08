@@ -625,12 +625,13 @@ const categoryLabel = (group: 'student' | 'professional') => group === 'student'
     .pathway-facts small{color:#8193a8;font-size:.68rem}
     .roadmap-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem;align-items:start}
     .roadmap-stage{position:relative;min-width:0;padding:.65rem;border:1px solid rgba(170,195,224,.15);border-radius:12px;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}
-    .roadmap-stage:not(:last-child):after{position:absolute;z-index:2;top:1.18rem;inset-inline-end:-.56rem;content:"";width:.55rem;height:2px;background:var(--path-accent)}
+    .roadmap-stage:not(:last-child):after{position:absolute;z-index:2;top:1.02rem;inset-inline-end:-.66rem;content:"";width:.7rem;height:.72rem;background:var(--path-accent);clip-path:polygon(0 0,100% 50%,0 100%,27% 50%)}
     .stage-heading{display:flex;align-items:center;gap:.45rem;min-height:2rem;margin-bottom:.6rem}
     .stage-heading>span{display:grid;place-items:center;flex:0 0 1.65rem;width:1.65rem;height:1.65rem;border-radius:6px;background:rgba(255,255,255,.09);color:var(--path-accent);font:700 .66rem var(--font-mono)}
     .stage-heading h4{margin:0;color:#e2eaf3;font-size:.72rem;line-height:1.45}
     .stage-nodes{display:grid;gap:.5rem}
-    .roadmap-node{min-width:0;border:1px solid rgba(170,195,224,.14);border-radius:9px;background:rgba(4,12,22,.42)}
+    .roadmap-node{position:relative;min-width:0;border:1px solid rgba(170,195,224,.14);border-radius:9px;background:rgba(4,12,22,.42)}
+    .roadmap-node:not(:last-child):after{position:absolute;z-index:1;bottom:-.78rem;inset-inline-start:50%;content:"↓";color:var(--path-accent);font-size:.72rem;line-height:1}
     .roadmap-node summary{display:grid;grid-template-columns:1.85rem minmax(0,1fr) 1rem;align-items:center;gap:.45rem;min-height:3.15rem;padding:.5rem;cursor:pointer;list-style:none}
     .roadmap-node summary::-webkit-details-marker{display:none}
     .node-number{display:grid;place-items:center;width:1.8rem;height:1.8rem;border:1px solid color-mix(in srgb,var(--path-accent),transparent 36%);border-radius:6px;background:linear-gradient(145deg,color-mix(in srgb,var(--path-accent),#fff 8%),color-mix(in srgb,var(--path-accent),#081321 72%));box-shadow:0 3px 0 color-mix(in srgb,var(--path-accent),#000 76%),inset 0 1px rgba(255,255,255,.4);color:#07111d;font:800 .65rem var(--font-mono)}
@@ -657,7 +658,7 @@ const categoryLabel = (group: 'student' | 'professional') => group === 'student'
     .roadmap-node summary:focus-visible,.pathway-filters button:focus-visible{outline:3px solid #f0ce83;outline-offset:3px}
     @media(max-width:1120px){.pathway-grid{grid-template-columns:1fr}.roadmap-stages{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:760px){.pathway-intro{align-items:flex-start;flex-direction:column}.pathway-group-label{align-items:flex-start;flex-wrap:wrap}.pathway-group-label>span:last-child{margin-inline-start:0}.pathway-footer{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){.roadmap-stages{grid-template-columns:1fr;gap:.7rem}.roadmap-stage:not(:last-child):after{top:auto;bottom:-.72rem;inset-inline-end:auto;inset-inline-start:1.5rem;width:2px;height:.72rem}.pathway-facts,.pathway-outcomes{grid-template-columns:1fr}.pathway-facts>div:last-child,.pathway-outcomes>div:first-child{grid-column:auto}.pathway-footer{padding:1.2rem}.learning-hero-meta{display:grid;grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.roadmap-stages{grid-template-columns:1fr;gap:.7rem}.roadmap-stage:not(:last-child):after{top:auto;bottom:-.62rem;inset-inline-end:auto;inset-inline-start:1.42rem;width:.65rem;height:.42rem;clip-path:polygon(0 0,100% 0,50% 100%)}.pathway-facts,.pathway-outcomes{grid-template-columns:1fr}.pathway-facts>div:last-child,.pathway-outcomes>div:first-child{grid-column:auto}.pathway-footer{padding:1.2rem}.learning-hero-meta{display:grid;grid-template-columns:1fr 1fr}}
     @media(prefers-reduced-motion:reduce){.pathway-card,.pathway-filters button{transition:none}}
   </style>
 </BaseLayout>
