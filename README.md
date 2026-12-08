@@ -181,6 +181,8 @@ A useful contribution should point to the original source, explain its relevance
 - Institution-register discovery and country-comparison views.
 - API and standards guides, learning paths and specialist banking material.
 - Automated checks for content structure, catalogues, citations, governance and generated routes.
+- [x] Establish a recurring editorial review cycle and contributor review process.
+- [x] Publish transparent release notes and dataset update logs.
 - Documented editorial review, release notes and dataset update records.
 
 **In progress**
