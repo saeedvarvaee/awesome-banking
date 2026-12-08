@@ -171,4 +171,81 @@ Corporate and Investment Banking (CIB) serves large corporates, financial instit
 
 ---
 
+
+### Corporate banking and investment banking: a functional distinction
+
+**Corporate banking** is primarily a relationship-led financing and transaction-services business. It commonly includes revolving credit, term lending, working-capital facilities, cash management, trade services, deposits, foreign exchange and interest-rate risk management. The bank earns interest, commitment and arrangement fees, transaction fees and other client-service income while retaining credit, liquidity, counterparty and operational exposures.
+
+**Investment banking** primarily supports capital raising, strategic transactions and securities-market activity. Typical mandates include debt and equity underwriting, mergers and acquisitions advice, restructuring, private placements and selected structured-finance activities. Revenue is commonly fee-based, but underwriting and market-making can create material inventory, market, settlement, conduct and reputational risks.
+
+The boundary is not uniform. Some institutions combine both businesses under a CIB division; others separate them into different legal entities or regulated subsidiaries. The correct analysis follows the mandate, instrument, balance-sheet exposure, fiduciary or advisory duty, market activity and applicable legal perimeter rather than the organisation chart.
+
+### Transaction and mandate lifecycle
+
+A corporate credit or capital-markets transaction should be traced through a controlled lifecycle:
+
+1. **Client coverage and origination:** identify a financing or strategic need, understand the group structure and establish a documented relationship rationale.
+2. **Initial screening:** assess sector, jurisdiction, sanctions, conflicts, reputational issues, eligibility and product suitability.
+3. **Due diligence:** review financial statements, cash flows, business model, management, legal structure, collateral, environmental/social matters where relevant and key counterparties.
+4. **Structuring and pricing:** choose tenor, amortisation, covenants, security, currency, hedging, underwriting commitments and distribution strategy.
+5. **Credit / risk approval:** obtain delegated approvals, limit allocation, stress analysis, legal review and independent risk challenge.
+6. **Documentation:** execute facility, security, intercreditor, subscription, engagement or transaction documents with clear conditions precedent.
+7. **Syndication / underwriting / execution:** allocate commitments, manage investor demand, pricing, disclosure, book-building and market risk.
+8. **Closing and settlement:** confirm conditions, funds flow, securities delivery, register updates, fees and operational reconciliation.
+9. **Monitoring and lifecycle events:** track covenants, ratings, collateral, utilisation, drawdowns, amendments, waivers, refinancing and defaults.
+10. **Exit and post-transaction review:** repayment, sale, maturity, restructuring or resolution; assess lessons and retained exposure.
+
+Advisory mandates and funded credit should not be combined into a single exposure measure. An undrawn revolving facility, a guarantee, a firm underwriting commitment, a derivative and a fee-only advisory mandate create different risk and capital profiles.
+
+### Core product mechanics
+
+- **Revolving credit facility (RCF):** committed liquidity that a borrower may draw, repay and redraw during the availability period, subject to conditions and covenants.
+- **Term loan:** funded debt with scheduled maturity and repayment terms. Floating or fixed-rate structures alter borrower and lender risk.
+- **Syndicated loan:** a facility provided by a group of lenders under coordinated documentation and an agent structure. Syndication distributes exposure but does not remove each lender's due-diligence obligations.
+- **Leveraged finance:** debt financing for borrowers with elevated leverage or sponsor-backed transactions. Underwriting depends on cash-flow resilience, debt capacity, enterprise value and refinancing risk.
+- **Project finance:** financing where repayment relies substantially on the cash flows of a defined project, supported by contractual, security and risk-allocation arrangements.
+- **Debt Capital Markets (DCM):** structuring and execution of debt securities, including sovereign, financial and corporate issuance.
+- **Equity Capital Markets (ECM):** equity issuance and related capital-raising execution, including IPOs, follow-ons and rights offerings.
+- **Mergers and acquisitions (M&A) advisory:** advice on strategic combinations, disposals, valuation, process and negotiation. An adviser does not necessarily finance or underwrite the transaction.
+- **Transaction banking:** payments, collections, liquidity, trade and account services for corporate and institutional clients.
+- **Custody and securities services:** safekeeping, settlement, corporate actions, tax services and asset servicing, subject to local market infrastructure.
+
+### Analytical toolkit and deal economics
+
+For a corporate borrower, begin with operating cash flow, capital expenditure, working-capital needs, debt maturities, liquidity headroom and contingent obligations. Debt capacity is not a single leverage multiple. It depends on cash-flow volatility, sector cyclicality, currency mismatch, interest-rate exposure, collateral, covenant package, refinancing access and downside recovery.
+
+Common measures include net debt / EBITDA, EBITDA / net interest expense, debt-service coverage ratio (DSCR), loan-life coverage ratio (LLCR), project-life coverage ratio (PLCR), loan-to-value, free cash flow, liquidity runway, rating migration and risk-adjusted return on capital (RAROC). Formula definitions differ. EBITDA is not cash flow, DSCR requires an explicitly defined debt-service denominator, and leverage multiples are not comparable without consistent adjustments and accounting periods.
+
+For a bond issue, assess issuer credit, maturity, seniority, security, covenants, currency, call features, benchmark yield, credit spread, issue price and investor distribution. For an equity issue, assess dilution, governance, use of proceeds, valuation methodology, market window, underwriting commitment and disclosure obligations. For M&A, distinguish enterprise value from equity value and examine purchase-price adjustments, financing certainty, synergies, integration risk and regulatory approvals.
+
+### Standards, market rules and institutional frameworks
+
+- **IOSCO Objectives and Principles of Securities Regulation:** benchmark for securities-regulator objectives, market integrity, disclosure and investor protection. Domestic law determines enforceable obligations.
+- **Basel Framework:** prudential treatment of credit, market, counterparty and operational risks, including exposures from underwriting and derivatives. National implementation and transitional rules matter.
+- **IFRS 9 and IFRS 13:** relevant to financial-instrument classification, impairment and fair-value measurement for IFRS reporters. Accounting outcomes do not automatically equal regulatory capital treatment.
+- **ISDA documentation:** standard contractual architecture for many OTC derivatives. A published template is not a substitute for executed transaction-specific documentation and legal advice.
+- **LMA documentation and guidance:** widely used loan-market documentation resources, particularly in Europe and international syndicated lending. Market conventions and local enforceability vary.
+- **ICMA principles and rulebooks:** relevant to international debt and equity securities markets, including primary-market processes and market conduct.
+- **Equator Principles:** a voluntary risk-management framework adopted by participating financial institutions for certain project-related financing. It is not a general banking regulation and applicability depends on transaction scope and signatory status.
+
+### Verifiable case-study repositories
+
+For project and infrastructure finance, the [IFC Projects Database](https://disclosures.ifc.org/) provides project-level disclosures and environmental/social information for IFC investments. It is a primary-source starting point, but the public record may not disclose all commercial terms or lender allocations.
+
+The [World Bank Projects & Operations portal](https://projects.worldbank.org/) provides project documents, financing structures, implementation reports and completion material for World Bank operations. These are development-finance transactions and should not be represented as conventional commercial-bank mandates.
+
+For securities issuance and public-company transactions, use the relevant exchange, securities regulator and issuer filings as the primary evidence. An investment bank's marketing announcement is not sufficient evidence of final pricing, allocation or realised outcome. Any case study should state whether the source documents a mandate, announcement, closing, performance result or subsequent default.
+
+### Related domains and professional progression
+
+- **03 Commercial and Retail Banking:** SME and corporate customer coverage, deposits, lending and transaction services.
+- **06 Banking Accounting and Financial Analysis:** financial-statement adjustments, credit metrics and valuation inputs.
+- **07 Banking Regulation and Supervision:** securities rules, prudential treatment, conflicts, disclosure and conduct.
+- **08 Banking Risk Management:** credit, market, counterparty, underwriting, concentration and operational risks.
+- **09 Treasury, ALM and Liquidity Management:** borrower and bank liquidity, hedging and funding.
+- **10 Financial Markets and Capital Markets:** bond, equity, FX and derivatives market structure.
+- **21 Trade Finance and International Banking:** documentary trade products, guarantees and cross-border settlement.
+
+A beginner should learn accounting, corporate finance and financial-statement analysis before modelling. Intermediate work should include credit memoranda, debt-capacity analysis, DCF and comparable-company valuation, transaction process mapping and basic debt schedules. Advanced study should add syndication, project-finance cash waterfalls, covenant modelling, derivatives documentation, securities regulation and scenario-based downside analysis.
+
 [← Previous: Commercial and Retail Banking](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md) · [Next: Islamic Banking and Finance →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/05-islamic-banking.md)
