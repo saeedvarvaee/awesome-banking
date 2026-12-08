@@ -1,0 +1,69 @@
+name: Directory entry proposal
+description: Propose a source-backed institution or organization for the Global Banking Directory.
+title: "[Directory proposal] "
+labels: ["directory", "needs-editorial-review"]
+body:
+  - type: dropdown
+    id: entity_type
+    attributes:
+      label: Entity type
+      options:
+        - Banking institution
+        - Regulator or supervisory authority
+        - International financial institution
+        - Banking association or professional organization
+        - FinTech or technology provider
+        - University or research center
+        - Financial infrastructure organization
+    validations:
+      required: true
+  - type: input
+    id: official_name
+    attributes:
+      label: Official name
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Country code or geographic scope
+      description: Use ISO 3166-1 alpha-2 for a country, or state regional/global scope.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Neutral description and category
+      description: Describe only the public institutional role or service scope. Avoid promotional claims.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary evidence URL
+      description: Official biography, mandate, register, publication or institutional page.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Known limitations and verification notes
+      description: Identify what the source does not establish and any fields needing review.
+    validations:
+      required: true
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Contributor declaration
+      options:
+        - label: I checked for duplicates and supplied public, legitimate source evidence.
+          required: true
+        - label: I understand that inclusion is not endorsement and that person profiles require separate human review.
+          required: true
