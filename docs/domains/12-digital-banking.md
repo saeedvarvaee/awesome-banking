@@ -140,6 +140,29 @@ A global professional reference to digital-only banks, challenger banks, fintech
 
 **Editorial safeguards:** A brand is not necessarily a bank. A payment wallet is not automatically a deposit account. Safeguarded e-money is not the same as an insured bank deposit. Registered users are not active customers. Gross payment volume is not revenue. Private valuation is not public market capitalisation. Every metric needs a period, currency, entity perimeter and definition.
 
+### Digital banking update — technology adoption, embedded finance and dependency risk (9 December 2026)
+
+The EBA's December 2026 Innovation Trends Factsheet provides a useful, jurisdiction-bounded snapshot of technology adoption among EU/EEA banks. It reports that 99% use AI, 96% use cloud or edge computing, 92% use general-purpose AI and 65% use AI agents. These are survey results for the EBA's EU/EEA banking population and should not be presented as global adoption rates or as evidence that every use case is production-grade.
+
+The more consequential finding for digital-bank operating models is the concentration of critical capabilities in a limited number of technology providers. The EBA's 2026 survey of 86 credit, payment and e-money institutions indicates that more than 72% of surveyed financial institutions use models from the same model developer. The factsheet also notes that 60% of AI third-party providers rely on their own cloud services. The sample is indicative rather than a census, but it illustrates how model, API and infrastructure dependencies can accumulate in the same supply chain.
+
+Embedded distribution is also becoming a material channel. The EBA reports that 40% of EU/EEA banks embed financial products in third-party digital ecosystems, while 8% have agreements with BigTechs for distribution or white-labelled offerings. This increases the importance of customer disclosure, product suitability, complaints ownership, data governance and clear allocation of operational responsibilities across the bank and its commercial partner.
+
+**Digital-bank operating controls**
+- Maintain an entity-and-product map that identifies the licensed bank, deposit-taker, account debtor, e-money issuer, distributor, ledger operator and customer-support owner.
+- Measure active and funded customers separately from registrations. Tie customer growth to cohort contribution, funding cost, fraud losses, credit losses, servicing cost and capital consumption.
+- Inventory AI systems, model developers, hosting providers, APIs, data processors and subcontractors. Record criticality, data access, concentration, substitutability and exit options.
+- Test model and cloud portability, degraded-mode operations, data export, recovery and service continuity. A contractual exit clause is not evidence that a workable exit has been rehearsed.
+- For embedded finance, document who makes the product decision, presents disclosures, obtains consent, performs KYC, safeguards funds, handles complaints and bears liability for errors.
+- Apply human review and escalation to consequential decisions. Do not equate general-purpose AI adoption with validated autonomous credit, fraud or payment decisioning.
+
+**Evidence and scope**
+The EBA factsheet is a market-monitoring publication, not a binding prudential standard. Its survey percentages describe reported adoption and development status. They do not measure effectiveness, model quality, financial return or compliance. Banks should use the findings as a peer-context signal and complete their own institution-specific risk assessment.
+
+**Primary source**
+- [EBA — Innovation Trends Factsheet 2026, published December 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Related project cross-references
