@@ -6,6 +6,7 @@ import TranslationAssist from '../components/TranslationAssist.astro';
 
 interface Props {
   lang: string;
+  /** @deprecated Document direction is resolved from the canonical locale registry. */
   dir?: 'ltr' | 'rtl';
   title: string;
   description: string;
