@@ -37,12 +37,6 @@ for (const [, regionId, names] of regionRecords) {
   }
 }
 
-if (!community.includes("import { categories } from './knowledge'")) {') + ':').test(names)) {
-      failures.push('Region ' + regionId + ' is missing localized name for ' + locale + '.');
-    }
-  }
-}
-
 if (!community.includes("import { categories } from './knowledge'")) {
   failures.push('Community must import the canonical categories export.');
 }
