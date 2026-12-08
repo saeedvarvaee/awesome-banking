@@ -6,12 +6,14 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (relativePath) => readFile(path.join(root, relativePath), 'utf8');
 const failures = [];
 
-const [knowledge, community, categoryLocales, page, localeSource] = await Promise.all([
+const [knowledge, community, categoryLocales, page, localeSource, domainPage, sitemap] = await Promise.all([
   read('src/data/knowledge.ts'),
   read('src/data/community.ts'),
   read('src/data/category-locales.ts'),
   read('src/pages/[locale]/community/index.astro'),
   read('src/data/locales.ts'),
+  read('src/pages/[locale]/community/[domain].astro'),
+  read('src/pages/sitemap.xml.ts'),
 ]);
 
 const categoryBlock = knowledge.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
@@ -60,8 +62,16 @@ if (!page.includes('const topics = getCommunityDomains(locale);') ||
     !page.includes('const researchThemes = getCommunityResearchThemes(locale);')) {
   failures.push('The Community route must render both catalogues from canonical domain projections.');
 }
-if (!page.includes("import.meta.env.BASE_URL + locale + '/knowledge/'")) {
-  failures.push('Community domain links must respect the GitHub Pages base path.');
+if (!page.includes("import.meta.env.BASE_URL + locale + '/community/'")) {
+  failures.push('Community domain cards must link to their dedicated community spaces.');
+}
+if (!domainPage.includes('params: { locale: locale.code, domain: category.id }') ||
+    !domainPage.includes('localizedCategoryTitle(category, locale)') ||
+    !domainPage.includes('localizedCategoryDescription(category, locale)')) {
+  failures.push('Dedicated domain spaces must be generated from canonical categories with localized content.');
+}
+if (!sitemap.includes("categories.map((category) => base + '/' + locale.code + '/community/' + category.id + '/')")) {
+  failures.push('Dedicated Community domain routes must be included in the multilingual sitemap.');
 }
 if (!page.includes('data-community-search') || !page.includes('data-community-filter-item')) {
   failures.push('The public domain and research catalogues must expose the accessible search/filter hooks.');
