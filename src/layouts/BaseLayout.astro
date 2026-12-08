@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import '../styles/responsive.css';
-import { locales } from '../data/locales';
+import { getHtmlLanguageTag, getLocaleDirection, locales } from '../data/locales';
 import TranslationAssist from '../components/TranslationAssist.astro';
 
 interface Props {
@@ -14,11 +14,12 @@ interface Props {
   noindex?: boolean;
 }
 
-const { lang, dir = 'ltr', title, description, skipLabel = 'Skip to content', canonicalPath, noindex = false } = Astro.props;
+const { lang, title, description, skipLabel = 'Skip to content', canonicalPath, noindex = false } = Astro.props;
 const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const siteUrl = new URL(import.meta.env.BASE_URL, Astro.site).toString();
 const currentLocale = lang.toLowerCase() === 'zh-cn' ? 'zh-cn' : lang.toLowerCase();
-const htmlLang = currentLocale === 'zh-cn' ? 'zh-CN' : currentLocale;
+const htmlLang = getHtmlLanguageTag(currentLocale);
+const htmlDir = getLocaleDirection(currentLocale);
 const websiteId = (siteUrl.endsWith('/') ? siteUrl.slice(0, -1) : siteUrl) + '#website';
 const socialImage = new URL(import.meta.env.BASE_URL + 'social-preview.png', Astro.site).toString();
 const ogLocaleMap: Record<string, string> = { en: 'en_US', fa: 'fa_IR', ar: 'ar_SA', 'zh-cn': 'zh_CN', es: 'es_ES', hi: 'hi_IN', fr: 'fr_FR' };
@@ -54,7 +55,7 @@ const alternateLocales = locales.map((locale) => ({
 const englishSourceUrl = new URL(import.meta.env.BASE_URL + 'en/' + routeSuffix, Astro.site).toString();
 ---
 <!doctype html>
-<html lang={htmlLang} dir={dir}>
+<html lang={htmlLang} dir={htmlDir}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
