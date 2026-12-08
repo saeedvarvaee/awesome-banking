@@ -6,7 +6,7 @@
 
 [← Previous: Blockchain, Digital Assets and Tokenization](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/18-blockchain-tokenization.md) · [Next: Cybersecurity and Operational Resilience →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/20-cyber-resilience.md)
 
-## 19. Financial Crime, Banking Integrity and Anti-Corruption
+## 19. AML, KYC and Financial Crime
 
 ### Core Topics
 
@@ -45,6 +45,10 @@
 - [LEI Search](https://search.gleif.org/)
 - [Open Ownership](https://www.openownership.org/)
 
+
+## Financial Crime, Banking Integrity and Anti-Corruption
+
+**Domain 19 expanded identity**
 
 ## Domain identity and editorial scope
 
