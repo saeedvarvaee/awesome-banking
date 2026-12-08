@@ -96,6 +96,31 @@ A technology provider is not automatically a regulated financial institution. Ve
 
 **Analytical rule:** distinguish funding from revenue, private valuation from public market capitalisation, transaction volume from net revenue, and a technology brand from its regulated legal entity. Date all market figures and use audited filings or primary disclosures for company metrics.
 
+### FinTech ecosystem update — adoption, tokenised settlement and financial-health outcomes (9 December 2026)
+
+The EBA's December 2026 Innovation Trends Factsheet shows that FinTech adoption is increasingly distributed across the banking value chain rather than confined to specialist start-ups. Its EU/EEA survey reports broad bank use of AI and cloud, growing experimentation with agentic systems, and wider activity in distributed-ledger technology. The factsheet reports that 44% of EU/EEA banks are using, testing or developing DLT. This combined category must not be described as 44% production deployment.
+
+Tokenised settlement assets are a separate and more specific development. The EBA reports that 28% of EU/EEA banks expect to start offering tokenised deposits in coming years, compared with 17% two years earlier. It also records 45 e-money tokens issued under MiCA since 2024, including four by banks. These figures concern different instruments and statuses: an e-money token, a tokenised bank deposit and a DLT-based representation of another asset do not create the same legal claim, issuer obligation, redemption right or prudential treatment.
+
+The value-chain shift is equally important. White-label and embedded-finance arrangements can distribute regulated products through non-bank interfaces, but the technology or distribution partner does not thereby become the licensed issuer. Each business model should be analysed by contractual role, funds flow, data control, customer disclosure, regulatory permission and responsibility for redress.
+
+The BIS Financial Stability Institute's April 2026 brief on digitalisation and financial health adds a useful consumer-outcome lens. It identifies improved access to payments, credit, savings and insurance as potential benefits, while also highlighting scams and fraud, over-indebtedness among some digital borrowers and unsuitable investment products. Growth in digital adoption is therefore not a sufficient measure of social or customer value.
+
+**FinTech diligence and market analysis**
+- Separate production use, pilot testing, development and stated future intent in every adoption statistic.
+- For tokenised products, identify the issuer, legal claim, reserve or backing asset, redemption mechanism, settlement asset, custody model, insolvency treatment and applicable regime.
+- For embedded finance, map the regulated product provider, distributor, technology provider, data recipient, customer contract and complaints owner.
+- Calculate net revenue and contribution after funding, interchange, scheme fees, fraud, credit losses, servicing, compliance and partner revenue share. Do not use TPV, GMV or assets under management as a substitute for revenue.
+- Assess third-party concentration across model developers, cloud infrastructure, identity providers, payment processors and data aggregators.
+- Measure customer outcomes alongside commercial performance: fraud losses, complaint resolution, affordability, access, service continuity and the quality of customer consent.
+
+**Primary sources**
+- [EBA — Innovation Trends Factsheet 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
+- [BIS Financial Stability Institute — Digitalisation and innovation: opportunities and risks for financial health (29 April 2026)](https://www.bis.org/publications/fsi-brief-31-digitalisation-and-innovation-opportunities-risks-financial-health)
+
+**Analytical boundary:** EBA percentages are EU/EEA survey findings and distinguish use, testing, development and expectations. The BIS FSI brief presents analytical views and does not create a binding regulatory requirement. Tokenisation and embedded-finance models must be classified by legal substance rather than marketing terminology.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools

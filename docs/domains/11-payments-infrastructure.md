@@ -346,6 +346,35 @@ Do not aggregate unlike rails or mix transaction initiation counts with settled 
 
 This guide is an educational and analytical reference, not a substitute for legal advice, scheme certification, security assessment or regulatory approval. Payment-system rules are jurisdiction-specific and change frequently. A resource listing does not imply endorsement, certification or current production readiness. Confirm the latest official law, regulator notice, scheme rulebook, technical specification and contract before implementing or operating a payment service.
 
+### Payments infrastructure update — 9 December 2026
+
+The latest CPMI work reinforces a distinction that should remain central to payment-system design: private innovation and public settlement infrastructure are complementary, not interchangeable. In its 29 October 2026 report, the CPMI examines how fast-payment systems, non-bank payment providers, tokenised deposits, stablecoins and programmable platforms affect the role of central banks and central-bank money. It highlights the continuing importance of a trusted settlement asset and par convertibility, while recognising that new arrangements can create additional credit, liquidity, operational and cyber interdependencies.
+
+**FMI risk governance has also moved beyond a narrow operational-risk lens.** The CPMI's 14 October 2026 final report provides further guidance on financial market infrastructures' management of general business risks and general business losses under the PFMI. Payment operators should connect business-risk scenarios, financial resources, loss allocation, recovery and orderly wind-down to their existing participant-default and operational-resilience arrangements. This is FMI-specific guidance, not a universal rule for every payment service provider.
+
+A separate CPMI-IOSCO cyber-resilience toolkit was published on 8 September 2026 as a consultative report. It is useful for reviewing cyber governance, incident response, recovery and FMI dependencies, but its consultative status must remain explicit until finalised.
+
+**EU instant-payment implementation watchlist.** The European Central Bank's published timeline records further deadlines under the Instant Payments Regulation for non-euro-area Member States and non-bank payment institutions. Key dates include 9 January 2027 for receiving instant euro credit transfers and equal-charge requirements in non-euro-area Member States, and 9 July 2027 for sending instant euro credit transfers and verification of payee in those Member States. Separate dates apply to electronic-money and payment institutions. These dates must be applied to the relevant provider category, currency, Member State and legal provision; they are not a global instant-payment deadline.
+
+**Agentic payment initiation is an emerging control problem, not yet a mature operating assumption.** The EBA's December 2026 innovation factsheet reports that 14% of EU/EEA banks are working on agentic-AI payment solutions, comprising 5% in use, 8% in pilot and 1% in development. Payment design should therefore distinguish a user-authorised instruction from an agent's delegated action. Controls need to bind the agent identity, mandate, transaction purpose, amount and payee; enforce limits and step-up approval; preserve a human override; and record a tamper-evident audit trail. The figures describe the EBA's EU/EEA survey, not global adoption.
+
+**Implementation checks**
+- Reassess the settlement asset, redemption path, convertibility and legal claim for each tokenised or privately issued payment instrument.
+- Map dependencies among central-bank money, commercial-bank money, e-money, tokenised deposits and stablecoins without treating them as legally equivalent.
+- Update FMI business-risk and loss-allocation scenarios, including cyber disruption, critical-provider failure and prolonged service unavailability.
+- For EU providers, maintain an obligation-by-obligation Instant Payments Regulation tracker with provider type, currency, jurisdiction, legal article, effective date and evidence of readiness.
+- For AI-assisted payments, define delegated authority, transaction ceilings, beneficiary controls, confirmation thresholds, dispute ownership and emergency suspension.
+
+**Primary sources**
+- [CPMI — The roles of central banks and central bank money in the evolving payment system (29 October 2026)](https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system)
+- [CPMI — FMIs' management of general business risks and general business losses: further guidance to the PFMI (14 October 2026)](https://www.bis.org/publications/final-report-fmis-management-general-business-risks-and-general-business-losses-further-guidance-pfmi)
+- [CPMI-IOSCO — Cyber resilience toolkit: practical considerations for FMIs (consultative report, 8 September 2026)](https://www.bis.org/publications/cpmi-iosco-cyber-resilience-toolkit-practical-considerations-fmis)
+- [ECB — Instant Payments Regulation and implementation deadlines](https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html)
+- [EBA — Innovation Trends Factsheet 2026](https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security)
+
+**Status discipline:** The CPMI-IOSCO cyber toolkit is consultative. The ECB timeline is an EU legal implementation schedule, not a substitute for checking the regulation and the national competent authority's application to a specific provider. EBA survey figures are descriptive indicators, not forecasts or universal market statistics.
+
+
 <!-- OPEN_SOURCE_PROJECTS:START -->
 
 ### Open-source projects and practical tools
