@@ -10,82 +10,19 @@ export function getStaticPaths() {
 
 const locale = (Astro.params.locale ?? 'en') as 'en' | 'fa' | 'ar' | 'zh-cn' | 'es' | 'hi' | 'fr';
 const rtl = locale === 'fa' || locale === 'ar';
-const copy = {
-  en: { title: 'Research & Data Desk', intro: 'A practical starting point for banking research, official datasets, regulatory references and financial infrastructure.', home: 'Home', about: 'About', language: 'Language', docs: 'Project research guides', data: 'Official data portals', standards: 'Standards and supervision', projects: 'Open-source infrastructure', open: 'Open source', note: 'Always read the original metadata, methodology, licensing terms and publication date before using a dataset or software project.' },
-  fa: { title: 'میز پژوهش و داده', intro: 'نقطه شروعی برای پژوهش بانکی، داده‌های رسمی، مراجع مقرراتی و زیرساخت مالی.', home: 'خانه', about: 'درباره پروژه', language: 'زبان', docs: 'راهنماهای پژوهشی پروژه', data: 'درگاه‌های رسمی داده', standards: 'استانداردها و نظارت', projects: 'زیرساخت متن‌باز', open: 'مشاهده منبع', note: 'پیش از استفاده از داده یا نرم‌افزار، فراداده، روش‌شناسی، شرایط مجوز و تاریخ انتشار منبع اصلی را بررسی کنید.' },
-  ar: { title: 'مكتب البحث والبيانات', intro: 'نقطة انطلاق عملية للبحوث المصرفية والبيانات الرسمية والمراجع التنظيمية والبنية التحتية المالية.', home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة', docs: 'أدلة البحث في المشروع', data: 'بوابات البيانات الرسمية', standards: 'المعايير والرقابة', projects: 'البنية التحتية مفتوحة المصدر', open: 'افتح المصدر', note: 'راجع البيانات الوصفية والمنهجية وشروط الترخيص وتاريخ النشر في المصدر الأصلي قبل استخدام البيانات أو البرامج.' },
-  'zh-cn': { title: '研究与数据中心', intro: '银行研究、官方数据集、监管参考资料和金融基础设施的实用入口。', home: '首页', about: '关于项目', language: '语言', docs: '项目研究指南', data: '官方数据门户', standards: '标准与监管', projects: '开源金融基础设施', open: '打开来源', note: '使用数据集或软件项目前，请先查阅原始元数据、方法说明、许可条款和发布日期。' },
-  es: { title: 'Centro de investigación y datos', intro: 'Un punto de partida práctico para investigar banca, consultar datos oficiales, normas y tecnología financiera.', home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma', docs: 'Guías de investigación del proyecto', data: 'Portales oficiales de datos', standards: 'Normas y supervisión', projects: 'Infraestructura de código abierto', open: 'Abrir fuente', note: 'Antes de utilizar datos o software, consulte los metadatos, la metodología, la licencia y la fecha de publicación de la fuente original.' },
-  hi: { title: 'शोध और डेटा केंद्र', intro: 'बैंकिंग शोध, आधिकारिक डेटासेट, नियामकीय संदर्भ और वित्तीय अवसंरचना के लिए व्यावहारिक प्रवेश बिंदु।', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', docs: 'परियोजना शोध मार्गदर्शिकाएँ', data: 'आधिकारिक डेटा पोर्टल', standards: 'मानक और पर्यवेक्षण', projects: 'ओपन-सोर्स अवसंरचना', open: 'मूल स्रोत खोलें', note: 'डेटा या सॉफ्टवेयर का उपयोग करने से पहले मूल मेटाडेटा, पद्धति, लाइसेंस शर्तें और प्रकाशन तिथि जाँचें।' },
-  fr: { title: 'Espace recherche et données', intro: 'Un point de départ pratique pour la recherche bancaire, les jeux de données officiels, les normes et les infrastructures financières.', home: 'Accueil', about: 'À propos', language: 'Langue', docs: 'Guides de recherche du projet', data: 'Portails officiels de données', standards: 'Normes et supervision', projects: 'Infrastructure open source', open: 'Ouvrir la source', note: 'Avant d’utiliser un jeu de données ou un logiciel, consultez les métadonnées, la méthodologie, la licence et la date de publication de la source originale.' },
-}[locale] ?? { title: 'Research & Data Desk', intro: 'Banking research and data references.', home: 'Home', about: 'About', language: 'Language', docs: 'Project guides', data: 'Official data portals', standards: 'Standards', projects: 'Open-source projects', open: 'Open source', note: 'Check the original source before use.' };
-
-const catalogueLinks = {
- en: { publications: 'Research & Publication Index', publicationsDetail: 'Explore DOI-linked journal articles and institutional working papers with publisher, authorship, date and document-type metadata.', software: 'Banking Software Comparison', softwareDetail: 'Compare repository license identifiers, release activity, architecture roles and deployment models.', open: 'Open catalogue' },
- fa: { publications: 'نمایه پژوهش‌ها و انتشارات', publicationsDetail: 'مقاله‌های دارای DOI و پژوهش‌های نهادی را همراه با ناشر، نویسندگان، تاریخ و نوع سند جست‌وجو کنید.', software: 'مقایسه نرم‌افزارهای بانکی', softwareDetail: 'شناسه مجوز مخزن، فعالیت انتشار، نقش معماری و مدل استقرار را مقایسه کنید.', open: 'ورود به فهرست' },
- ar: { publications: 'فهرس الأبحاث والمنشورات', publicationsDetail: 'اكتشف المقالات المرتبطة بمعرّفات DOI وأوراق المؤسسات مع بيانات الناشر والمؤلفين والتاريخ ونوع الوثيقة.', software: 'مقارنة البرمجيات المصرفية', softwareDetail: 'قارن تراخيص المستودعات ونشاط الإصدارات والأدوار المعمارية ونماذج النشر.', open: 'فتح الفهرس' },
- 'zh-cn': { publications: '研究与出版物索引', publicationsDetail: '检索带 DOI 的期刊文章和机构工作论文，并查看出版商、作者、日期和文献类型。', software: '银行软件比较目录', softwareDetail: '比较仓库许可证、版本活动、架构角色和部署模式。', open: '打开目录' },
- es: { publications: 'Índice de investigación y publicaciones', publicationsDetail: 'Consulte artículos con DOI y documentos institucionales con editorial, autores, fecha y tipo documental.', software: 'Comparador de software bancario', softwareDetail: 'Compare licencias de repositorios, actividad de versiones, funciones arquitectónicas y despliegue.', open: 'Abrir catálogo' },
- hi: { publications: 'शोध और प्रकाशन सूचकांक', publicationsDetail: 'DOI वाले जर्नल लेख और संस्थागत शोध-पत्र प्रकाशक, लेखक, तिथि और दस्तावेज़ प्रकार सहित खोजें।', software: 'बैंकिंग सॉफ्टवेयर तुलना', softwareDetail: 'रिपॉज़िटरी लाइसेंस, रिलीज़ गतिविधि, आर्किटेक्चर भूमिकाएँ और तैनाती मॉडल की तुलना करें।', open: 'सूची खोलें' },
- fr: { publications: 'Index de recherche et de publications', publicationsDetail: 'Explorez les articles avec DOI et les documents institutionnels avec éditeur, auteurs, date et type.', software: 'Comparateur de logiciels bancaires', softwareDetail: 'Comparez les licences des dépôts, l’activité des versions, les rôles architecturaux et les déploiements.', open: 'Ouvrir le catalogue' }
+const metadata = {
+  en: { title: 'Global Banking Research Desk', description: 'Discover banking scholarship, institutional research, official financial data and research methods.' , home:'Home', about:'About', language:'Language' },
+  fa: { title: 'میز پژوهش جهانی بانکداری', description: 'کشف پژوهش‌های بانکداری، مطالعات نهادی، داده‌های رسمی مالی و روش‌های پژوهش.', home:'خانه', about:'درباره پروژه', language:'زبان' },
+  ar: { title: 'مكتب البحث المصرفي العالمي', description: 'اكتشف الدراسات المصرفية والأبحاث المؤسسية والبيانات المالية الرسمية ومناهج البحث.', home:'الرئيسية', about:'عن المشروع', language:'اللغة' },
+  'zh-cn': { title: '全球银行研究工作台', description: '探索银行学术研究、机构研究、官方金融数据和研究方法。', home:'首页', about:'关于项目', language:'语言' },
+  es: { title: 'Mesa global de investigación bancaria', description: 'Descubra estudios bancarios, investigación institucional, datos financieros oficiales y métodos de investigación.', home:'Inicio', about:'Acerca del proyecto', language:'Idioma' },
+  hi: { title: 'वैश्विक बैंकिंग शोध डेस्क', description: 'बैंकिंग शोध, संस्थागत अध्ययन, आधिकारिक वित्तीय डेटा और शोध विधियाँ खोजें।', home:'मुखपृष्ठ', about:'परियोजना के बारे में', language:'भाषा' },
+  fr: { title: 'Bureau mondial de recherche bancaire', description: 'Découvrez les travaux bancaires, la recherche institutionnelle, les données financières officielles et les méthodes.', home:'Accueil', about:'À propos', language:'Langue' }
 }[locale];
-
-const practiceLinks = {
- en: { title: 'Banking Research & Practice', detail: 'Evidence-based bank case studies, business-model analysis, digital transformation, emerging technologies and lessons from operational failures.', open: 'Explore research & practice' },
- fa: { title: 'پژوهش و کاربرد بانکداری', detail: 'مطالعات موردی مستند بانک‌ها، تحلیل مدل‌های کسب‌وکار، تحول دیجیتال، فناوری‌های نوظهور و درس‌آموخته‌های شکست‌های عملیاتی.', open: 'ورود به پژوهش کاربردی' },
- ar: { title: 'البحث والممارسة المصرفية', detail: 'دراسات حالة موثقة وتحليل نماذج الأعمال والتحول الرقمي والتقنيات الناشئة ودروس الإخفاقات التشغيلية.', open: 'استكشف البحث والممارسة' },
- 'zh-cn': { title: '银行研究与实践', detail: '基于证据的银行案例、商业模式分析、数字化转型、新兴技术及运营失败经验。', open: '探索研究与实践' },
- es: { title: 'Investigación y práctica bancaria', detail: 'Estudios de caso basados en evidencia, modelos de negocio, transformación digital, tecnologías emergentes y lecciones de fallos operativos.', open: 'Explorar investigación y práctica' },
- hi: { title: 'बैंकिंग शोध और व्यवहार', detail: 'साक्ष्य-आधारित बैंक केस स्टडी, व्यवसाय मॉडल विश्लेषण, डिजिटल परिवर्तन, उभरती तकनीक और परिचालन विफलताओं से सीख।', open: 'शोध और व्यवहार देखें' },
- fr: { title: 'Recherche et pratique bancaires', detail: 'Études de cas étayées, modèles économiques, transformation numérique, technologies émergentes et enseignements des défaillances opérationnelles.', open: 'Explorer la recherche et la pratique' }
-}[locale];
-
-const groups = [
-  { title: copy.docs, items: [
-    { name: 'International benchmark', detail: 'How the project compares with specialist directories, institutional data portals and financial infrastructure projects.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/INTERNATIONAL_BENCHMARK.md' },
-    { name: 'Banking data and research guide', detail: 'Official data portals, research series, metadata and cross-country comparability cautions.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/DATA_AND_RESEARCH_SOURCES.md' },
-    { name: 'Open-source banking stack', detail: 'A role-based map of core banking, ledgers, payment orchestration, interoperability and financial data tools.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/OPEN_SOURCE_BANKING_STACK.md' },
-  ]},
-  { title: 'Academic research and discovery', items: [
-    { name: 'Banking Research and Publications handbook', detail: 'The complete Awesome Banking directory: journals, central-bank research, think tanks, academic databases, Iranian research sources, books, scholars and research methods.', url: 'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/BANKING_RESEARCH_PUBLICATIONS.md' },
-    { name: 'BIS Central Bank Research Hub', detail: 'Central-bank working-paper series indexed across monetary authorities.', url: 'https://www.bis.org/cbhub/index.htm' },
-    { name: 'RePEc / IDEAS', detail: 'Economics and finance working papers, articles, books, authors and institutions.', url: 'https://ideas.repec.org/' },
-    { name: 'OpenAlex', detail: 'Open scholarly metadata for works, authors, institutions and research topics.', url: 'https://openalex.org/' },
-    { name: 'NBER Working Papers', detail: 'Economics and finance working papers with research areas and author information.', url: 'https://www.nber.org/papers' },
-    { name: 'SSRN', detail: 'Working papers and preprints across finance, economics, law and management. Not all records are peer-reviewed.', url: 'https://www.ssrn.com/' },
-    { name: 'DOAJ', detail: 'Directory of open-access journals and article discovery.', url: 'https://doaj.org/' },
-    { name: 'Unpaywall', detail: 'Find legal open-access versions of journal articles by DOI.', url: 'https://unpaywall.org/' },
-    { name: 'Zotero', detail: 'Reference management, annotations, bibliographies and research libraries.', url: 'https://www.zotero.org/' },
-    { name: 'Monetary and Banking Research Institute', detail: 'Iran-focused monetary and banking research associated with the Central Bank of Iran.', url: 'https://www.mbri.ac.ir/' },
-  ]},
-  { title: copy.data, items: [
-    { name: 'BIS Data Portal', detail: 'International banking statistics, global liquidity, credit and debt securities.', url: 'https://data.bis.org/' },
-    { name: 'IMF Data Explorer', detail: 'Financial Soundness Indicators, Financial Access Survey and macro-financial datasets.', url: 'https://data.imf.org/en/Data-Explorer' },
-    { name: 'World Bank FinData', detail: 'Financial-system depth, access, efficiency and stability across economies.', url: 'https://data.worldbank.org/collections/findata' },
-    { name: 'Global Findex 2025', detail: 'Household-level evidence on account ownership, payments, savings and borrowing.', url: 'https://www.worldbank.org/en/publication/globalfindex/report' },
-    { name: 'ECB Data Portal', detail: 'Euro-area monetary, financial and economic statistics.', url: 'https://data.ecb.europa.eu/' },
-    { name: 'FRED', detail: 'Economic and financial time series with charting and download tools.', url: 'https://fred.stlouisfed.org/' },
-  ]},
-  { title: copy.standards, items: [
-    { name: 'Basel Framework', detail: 'Global prudential standards for internationally active banks.', url: 'https://www.bis.org/basel_framework/' },
-    { name: 'ISO 20022', detail: 'Financial-industry messaging scheme and implementation resources.', url: 'https://www.iso20022.org/' },
-    { name: 'FATF Recommendations', detail: 'International standards for AML, CFT and proliferation-financing controls.', url: 'https://www.fatf-gafi.org/en/topics/fatf-recommendations.html' },
-    { name: 'EBA Single Rulebook', detail: 'EU banking regulatory and technical standards reference.', url: 'https://www.eba.europa.eu/regulation-and-policy/single-rulebook' },
-  ]},
-  { title: copy.projects, items: [
-    { name: 'Apache Fineract', detail: 'Open-source core banking engine and technical documentation.', url: 'https://fineract.apache.org/docs/stable/' },
-    { name: 'Mojaloop', detail: 'Interoperable real-time payment ecosystem software and specifications.', url: 'https://mojaloop.io/' },
-    { name: 'Hyperswitch', detail: 'Payment orchestration software; check component-level license terms.', url: 'https://github.com/juspay/hyperswitch' },
-    { name: 'TigerBeetle', detail: 'A high-performance database designed for financial transaction workloads.', url: 'https://github.com/tigerbeetle/tigerbeetle' },
-    { name: 'OpenBB', detail: 'Open-source platform for financial data and research workflows.', url: 'https://github.com/OpenBB-finance/OpenBB' },
-  ]},
-];
 ---
-<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
-  <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
-  <main id="main-content"><ResearchDesk locale={locale} rtl={rtl} /></main>
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={metadata.title + ' | Awesome Banking'} description={metadata.description} canonicalPath={import.meta.env.BASE_URL + locale + '/research/'}>
+  <SiteHeader locale={locale} homeLabel={metadata.home} aboutLabel={metadata.about} languageLabel={metadata.language} />
+  <main id="main-content">
+    <ResearchDesk locale={locale} rtl={rtl} />
+  </main>
 </BaseLayout>
-<style>
-.research-feature-grid{max-width:1180px;margin:2rem auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.research-feature{display:block;padding:1.5rem;background:#fff;border:1px solid #e1e6ed;color:#17263a;text-decoration:none;transition:border-color .2s,transform .2s}.research-feature:hover{border-color:#c9a96b;transform:translateY(-2px)}.research-feature>span{color:#98753b;font:.68rem var(--font-mono);letter-spacing:.13em}.research-feature h2{margin:.8rem 0 .45rem;font-size:1.25rem}.research-feature p{color:#687487;font-size:.84rem;line-height:1.8}.research-feature strong{display:inline-block;margin-top:.7rem;color:#795c25;font-size:.75rem}
-@media(max-width:850px){.research-feature-grid{margin-inline:var(--page-gutter);grid-template-columns:1fr}}
-</style>
