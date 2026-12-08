@@ -42,7 +42,11 @@ const copy = isFa ? {
   searchLabel: 'Search pathways', source: 'Design basis',
 };
 
-const paths = [
+type LearningNode = [string, string, string, string];
+type LearningStage = { fa: string; en: string; nodes: LearningNode[] };
+type LearningPath = { id: string; group: 'student' | 'professional'; accent: string; number: string; title: string; enTitle: string; audience: string; enAudience: string; prerequisites: string; enPrerequisites: string; objectives: string; enObjectives: string; duration: string; enDuration: string; stages: LearningStage[]; project: string; enProject: string; tools: string; enTools: string; careers: string; enCareers: string; resources: string[] };
+
+const paths: LearningPath[] = [
   {
     id: 'banking-management', group: 'student', accent: 'gold', number: '01',
     title: 'مدیریت امور بانکی' , enTitle: 'Banking Management',
@@ -429,18 +433,18 @@ const paths = [
   }
 ];
 
-const titleOf = (path) => isFa ? path.title : path.enTitle;
-const audienceOf = (path) => isFa ? path.audience : path.enAudience;
-const prerequisitesOf = (path) => isFa ? path.prerequisites : path.enPrerequisites;
-const objectivesOf = (path) => isFa ? path.objectives : path.enObjectives;
-const durationOf = (path) => isFa ? path.duration : path.enDuration;
-const projectOf = (path) => isFa ? path.project : path.enProject;
-const toolsOf = (path) => isFa ? path.tools : path.enTools;
-const careersOf = (path) => isFa ? path.careers : path.enCareers;
-const nodeTitle = (node) => isFa ? node[0] : node[0];
-const nodeText = (node) => isFa ? node[1] : node[2];
-const stageTitle = (stage) => isFa ? stage.fa : stage.en;
-const categoryLabel = (group) => group === 'student' ? copy.students : copy.pros;
+const titleOf = (path: LearningPath) => isFa ? path.title : path.enTitle;
+const audienceOf = (path: LearningPath) => isFa ? path.audience : path.enAudience;
+const prerequisitesOf = (path: LearningPath) => isFa ? path.prerequisites : path.enPrerequisites;
+const objectivesOf = (path: LearningPath) => isFa ? path.objectives : path.enObjectives;
+const durationOf = (path: LearningPath) => isFa ? path.duration : path.enDuration;
+const projectOf = (path: LearningPath) => isFa ? path.project : path.enProject;
+const toolsOf = (path: LearningPath) => isFa ? path.tools : path.enTools;
+const careersOf = (path: LearningPath) => isFa ? path.careers : path.enCareers;
+const nodeTitle = (node: LearningNode) => isFa ? node[0] : node[3].replace(/^\\d+-/, '').replaceAll('-', ' ').replace(/\\b\\w/g, (letter) => letter.toUpperCase());
+const nodeText = (node: LearningNode) => isFa ? node[1] : node[2];
+const stageTitle = (stage: LearningStage) => isFa ? stage.fa : stage.en;
+const categoryLabel = (group: 'student' | 'professional') => group === 'student' ? copy.students : copy.pros;
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={locale === 'fa' || locale === 'ar' ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro} canonicalPath={base + locale + '/learning-paths/'}>
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
