@@ -25,6 +25,15 @@ const copy = {
  fr:{home:'Accueil',about:'À propos',language:'Langue',back:'Recherche et pratique',question:'Question de recherche',context:'Contexte institutionnel et de marché',analysis:'Analyse',outcomes:'Résultats documentés',limits:'Limites et interprétation',lessons:'Enseignements transférables',sources:'Références primaires',status:'État des preuves',period:'Période de référence',category:'Catégorie de recherche',evidence:'Classe de preuve',sourceNote:'La classification indique le type de preuve, pas une note de qualité ni une approbation.',content:'Langue du contenu : anglais'}
 }[locale];
 const nav = researchNavigation;
+const navLabels = {
+ en: {'case-studies':'Case studies','business-models':'Business models','digital-transformation':'Digital transformation','emerging-technology':'Emerging technology','failure-lessons':'Failure & lessons','benchmarking':'Benchmarking','country-profiles':'Country profiles','practice-guides':'Practice guides'},
+ fa: {'case-studies':'مطالعات موردی','business-models':'مدل‌های کسب‌وکار','digital-transformation':'تحول دیجیتال','emerging-technology':'فناوری‌های نوظهور','failure-lessons':'شکست‌ها و درس‌ها','benchmarking':'ارزیابی تطبیقی','country-profiles':'پروفایل کشورها','practice-guides':'راهنماهای کاربردی'},
+ ar: {'case-studies':'دراسات الحالة','business-models':'نماذج الأعمال','digital-transformation':'التحول الرقمي','emerging-technology':'التقنيات الناشئة','failure-lessons':'الإخفاقات والدروس','benchmarking':'المقارنة','country-profiles':'ملفات الدول','practice-guides':'أدلة عملية'},
+ 'zh-cn': {'case-studies':'案例研究','business-models':'商业模式','digital-transformation':'数字化转型','emerging-technology':'新兴技术','failure-lessons':'失败与经验','benchmarking':'基准比较','country-profiles':'国家概况','practice-guides':'实务指南'},
+ es: {'case-studies':'Casos de estudio','business-models':'Modelos de negocio','digital-transformation':'Transformación digital','emerging-technology':'Tecnologías emergentes','failure-lessons':'Fallos y lecciones','benchmarking':'Comparación','country-profiles':'Perfiles de países','practice-guides':'Guías prácticas'},
+ hi: {'case-studies':'केस स्टडी','business-models':'व्यवसाय मॉडल','digital-transformation':'डिजिटल परिवर्तन','emerging-technology':'उभरती तकनीक','failure-lessons':'विफलताएँ और सीख','benchmarking':'तुलनात्मक विश्लेषण','country-profiles':'देश प्रोफ़ाइल','practice-guides':'व्यावहारिक मार्गदर्शिका'},
+ fr: {'case-studies':'Études de cas','business-models':'Modèles économiques','digital-transformation':'Transformation numérique','emerging-technology':'Technologies émergentes','failure-lessons':'Défaillances et leçons','benchmarking':'Comparaison','country-profiles':'Profils des pays','practice-guides':'Guides pratiques'}
+}[locale];
 const evidenceNames = {A:'Official primary documentation',B:'Peer-reviewed academic research',C:'Independent institutional research',D:'Credible industry analysis',E:'Secondary commentary'};
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={section.title + ' | Banking Research & Practice'} description={section.description}>
@@ -32,7 +41,7 @@ const evidenceNames = {A:'Official primary documentation',B:'Peer-reviewed acade
   <main id="main-content" class="rp-detail">
     <nav class="rp-breadcrumb" aria-label="Breadcrumb"><a href={base + locale + '/research-practice/'}>{copy.back}</a><span aria-hidden="true">/</span><span>{section.title}</span></nav>
     <header class="rp-detail-hero"><p class="rp-eyebrow">BANKING RESEARCH & PRACTICE / {section.slug.toUpperCase()}</p><h1>{section.title}</h1><p>{section.description}</p><p class="rp-language">{copy.content}</p></header>
-    <nav class="rp-subnav" aria-label="Research sections">{nav.map((item) => <a class:list={{active:item.slug===section.slug}} aria-current={item.slug===section.slug?'page':undefined} href={base + locale + '/research-practice/' + item.slug + '/'}>{item.short}</a>)}</nav>
+    <nav class="rp-subnav" aria-label="Research sections">{nav.map((item) => <a class:list={{active:item.slug===section.slug}} aria-current={item.slug===section.slug?'page':undefined} href={base + locale + '/research-practice/' + item.slug + '/'}>{navLabels[item.slug] ?? item.short}</a>)}</nav>
     <div class="rp-records">
       {section.items.map((item, index) => (
         <article class="rp-record">

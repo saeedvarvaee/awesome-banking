@@ -21,6 +21,15 @@ const copy = {
   fr: { title: 'Recherche et pratique bancaires', intro: 'Passez des concepts bancaires à une analyse fondée sur des preuves des institutions, modèles économiques, programmes technologiques, défaillances opérationnelles et systèmes nationaux.', home: 'Accueil', about: 'À propos', language: 'Langue', kicker: 'PHASE 02 / INTELLIGENCE BANCAIRE APPLIQUÉE', evidence: 'Règles éditoriales et preuves', note: 'Le contenu de recherche est actuellement rédigé en anglais. Les libellés de l’interface sont localisés, mais les articles ne sont pas présentés comme traduits. Consultez chaque affirmation avec sa source, sa période et ses limites.', cases: 'Études de cas publiées', models: 'Modèles économiques analysés', topics: 'Sections de recherche', source: 'Dossiers étayés par des sources', browse: 'Explorer la section', languageNote: 'Langue du contenu : anglais' }
 }[locale];
 
+const navLabels = {
+ en: {'case-studies':'Global Banking Case Studies','business-models':'Banking Business Models','digital-transformation':'Digital Banking Transformation','emerging-technology':'Emerging Banking Technology','failure-lessons':'Banking Failure & Lessons','benchmarking':'Banking Benchmarking','country-profiles':'Country Banking Analysis','practice-guides':'Banking Practice Guides'},
+ fa: {'case-studies':'مطالعات موردی بانک‌ها','business-models':'مدل‌های کسب‌وکار بانکی','digital-transformation':'تحول دیجیتال بانکداری','emerging-technology':'فناوری‌های نوظهور بانکی','failure-lessons':'شکست‌ها و درس‌آموخته‌ها','benchmarking':'ارزیابی تطبیقی بانک‌ها','country-profiles':'تحلیل بانکداری کشورها','practice-guides':'راهنماهای کاربردی بانکداری'},
+ ar: {'case-studies':'دراسات حالة مصرفية','business-models':'نماذج الأعمال المصرفية','digital-transformation':'التحول الرقمي المصرفي','emerging-technology':'التقنيات المصرفية الناشئة','failure-lessons':'الإخفاقات والدروس','benchmarking':'المقارنة المصرفية','country-profiles':'تحليل الأنظمة الوطنية','practice-guides':'أدلة الممارسة المصرفية'},
+ 'zh-cn': {'case-studies':'全球银行案例研究','business-models':'银行商业模式','digital-transformation':'银行数字化转型','emerging-technology':'新兴银行技术','failure-lessons':'银行失败与经验教训','benchmarking':'银行业基准比较','country-profiles':'国家银行体系分析','practice-guides':'银行实务指南'},
+ es: {'case-studies':'Estudios de caso bancarios','business-models':'Modelos de negocio bancarios','digital-transformation':'Transformación digital bancaria','emerging-technology':'Tecnologías bancarias emergentes','failure-lessons':'Fallos y lecciones bancarias','benchmarking':'Comparación bancaria','country-profiles':'Análisis bancario por país','practice-guides':'Guías prácticas bancarias'},
+ hi: {'case-studies':'वैश्विक बैंकिंग केस स्टडी','business-models':'बैंकिंग व्यवसाय मॉडल','digital-transformation':'डिजिटल बैंकिंग परिवर्तन','emerging-technology':'उभरती बैंकिंग तकनीक','failure-lessons':'बैंकिंग विफलताएँ और सीख','benchmarking':'बैंकिंग तुलनात्मक विश्लेषण','country-profiles':'देशवार बैंकिंग विश्लेषण','practice-guides':'बैंकिंग व्यवहार मार्गदर्शिकाएँ'},
+ fr: {'case-studies':'Études de cas bancaires','business-models':'Modèles économiques bancaires','digital-transformation':'Transformation numérique bancaire','emerging-technology':'Technologies bancaires émergentes','failure-lessons':'Défaillances et enseignements','benchmarking':'Comparaison bancaire','country-profiles':'Analyse bancaire par pays','practice-guides':'Guides pratiques bancaires'}
+}[locale];
 const counts = { cases: researchSections.find((item) => item.slug === 'case-studies')?.items.length ?? 0, models: researchSections.find((item) => item.slug === 'business-models')?.items.length ?? 0, topics: researchSections.length, sources: researchSections.reduce((total, section) => total + section.items.reduce((count, item) => count + item.sources.length, 0), 0) };
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.intro}>
@@ -43,7 +52,7 @@ const counts = { cases: researchSections.find((item) => item.slug === 'case-stud
         {researchNavigation.map((item, index) => (
           <a class="rp-card" href={base + locale + '/research-practice/' + item.slug + '/'}>
             <span class="rp-number">{String(index + 1).padStart(2, '0')}</span>
-            <h3>{item.title}</h3>
+            <h3>{navLabels[item.slug] ?? item.title}</h3>
             <p>{item.short}</p>
             <strong>{copy.browse} ↗</strong>
           </a>

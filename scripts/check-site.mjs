@@ -69,6 +69,64 @@ const categoryIds = categoryArray.elements.map((element) => {
   const id = element.properties.find((property) => ts.isPropertyAssignment(property) && property.name && (ts.isIdentifier(property.name) || ts.isStringLiteral(property.name)) && property.name.text === 'id');
   return id && ts.isPropertyAssignment(id) && ts.isStringLiteral(id.initializer) ? id.initializer.text : null;
 });
+const researchPath = path.join(projectRoot, 'src/data/research-practice.ts');
+const researchText = await readFile(researchPath, 'utf8');
+const researchAst = ts.createSourceFile(researchPath, researchText, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+let researchArray;
+function findResearchArray(node) {
+  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === 'researchSections' && node.initializer && ts.isArrayLiteralExpression(node.initializer)) researchArray = node.initializer;
+  ts.forEachChild(node, findResearchArray);
+}
+findResearchArray(researchAst);
+if (!researchArray || researchArray.elements.length < 8) {
+  console.error('Research & Practice must define at least eight substantive sections.');
+  process.exit(1);
+}
+const property = (node, name) => ts.isObjectLiteralExpression(node) ? node.properties.find((item) => ts.isPropertyAssignment(item) && item.name && (ts.isIdentifier(item.name) || ts.isStringLiteral(item.name)) && item.name.text === name)?.initializer : undefined;
+const stringValue = (node) => node && ts.isStringLiteral(node) ? node.text : null;
+const sectionSlugs = [];
+const researchIds = [];
+let researchSourceCount = 0;
+for (const sectionNode of researchArray.elements) {
+  const slug = stringValue(property(sectionNode, 'slug'));
+  const title = stringValue(property(sectionNode, 'title'));
+  const itemsNode = property(sectionNode, 'items');
+  if (!slug || !title || !itemsNode || !ts.isArrayLiteralExpression(itemsNode) || itemsNode.elements.length === 0) {
+    console.error('Every research section must have a slug, title and at least one substantive record.');
+    process.exit(1);
+  }
+  sectionSlugs.push(slug);
+  for (const itemNode of itemsNode.elements) {
+    const id = stringValue(property(itemNode, 'id'));
+    const question = stringValue(property(itemNode, 'question'));
+    const context = stringValue(property(itemNode, 'context'));
+    const sourcesNode = property(itemNode, 'sources');
+    if (!id || !question || !context || !sourcesNode || !ts.isArrayLiteralExpression(sourcesNode) || sourcesNode.elements.length === 0) {
+      console.error('Research record is missing its stable ID, question, context or primary references.');
+      process.exit(1);
+    }
+    researchIds.push(id);
+    for (const sourceNode of sourcesNode.elements) {
+      const url = stringValue(property(sourceNode, 'url'));
+      const evidence = stringValue(property(sourceNode, 'evidence'));
+      const publisher = stringValue(property(sourceNode, 'publisher'));
+      const published = stringValue(property(sourceNode, 'published'));
+      if (!url?.startsWith('https://') || !['A','B','C','D','E'].includes(evidence) || !publisher || !published) {
+        console.error('Research source must have an HTTPS URL, evidence class, publisher and publication date.');
+        process.exit(1);
+      }
+      researchSourceCount += 1;
+    }
+  }
+}
+if (new Set(sectionSlugs).size !== sectionSlugs.length || new Set(researchIds).size !== researchIds.length) {
+  console.error('Research section slugs and record IDs must be unique.');
+  process.exit(1);
+}
+requiredPages.push(...locales.flatMap((locale) => [
+  locale + '/research-practice/index.html',
+  ...sectionSlugs.map((slug) => locale + '/research-practice/' + slug + '/index.html')
+]));
 if (categoryIds.some((id) => !id) || new Set(categoryIds).size !== categoryIds.length) {
   console.error('Canonical taxonomy contains a missing or duplicate category ID.');
   process.exit(1);
@@ -178,7 +236,7 @@ if (await exists(sitemapPath)) {
   const localizedRoutePaths = [
     '', 'api-guides/', 'books/', 'comparisons/', 'datasets/', 'governance/',
     'institution-registers/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
-    'research/publications/', 'resources/', 'roadmap/', 'software/',
+    'research/publications/', 'research-practice/', ...sectionSlugs.map((slug) => 'research-practice/' + slug + '/'), 'resources/', 'roadmap/', 'software/',
     'specialist-banking/', 'updates/',
   ];
   const expectedUrls = new Set([
