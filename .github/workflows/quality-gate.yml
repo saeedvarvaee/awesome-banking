@@ -149,7 +149,8 @@ jobs:
           node --check scripts/check-action-pins.mjs &&
           node --check scripts/lib/markdown-processing.mjs &&
           node --check scripts/lib/localization-processing.mjs &&
-          node --check scripts/check-translation-bridge.mjs
+          node --check scripts/check-translation-bridge.mjs &&
+          node --check scripts/check-directory-globe.mjs
 
       - name: Validate every generated route, sitemap URL and internal asset/link
         run: npm run test:site
