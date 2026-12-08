@@ -190,3 +190,29 @@ Useful data gateways include [BIS Statistics](https://data.bis.org/), [IMF Data]
 A beginner should first learn monetary aggregates, inflation measurement and the central-bank balance sheet. Intermediate study should map the operating framework and transmission channels for one jurisdiction. Advanced work can estimate policy surprises, forecast errors, pass-through, bank-lending responses or exchange-rate transmission, with explicit identification assumptions and robustness checks.
 
 [← Previous: Banking Fundamentals](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/01-banking-fundamentals.md) · [Next: Commercial and Retail Banking →](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/03-commercial-retail-banking.md)
+
+<!-- OPEN_SOURCE_PROJECTS:START -->
+
+### Open-source projects and practical tools
+
+<a id="project-047"></a>
+<details>
+<summary><strong>#047 · MIT OpenCBDC</strong> — An MIT research project exploring transaction-processing architectures for a hypothetical central-bank digital currency.</summary>
+
+<p><a href="https://github.com/mit-dci/opencbdc-tx"><img src="https://opengraph.githubassets.com/1/mit-dci/opencbdc-tx" alt="GitHub repository preview for MIT OpenCBDC" width="640" /></a></p>
+
+<p><img src="https://img.shields.io/github/stars/mit-dci/opencbdc-tx?style=flat-square&label=stars" alt="GitHub stars" /> <img src="https://img.shields.io/github/last-commit/mit-dci/opencbdc-tx?style=flat-square&label=last%20commit" alt="Last commit" /> <img src="https://img.shields.io/github/license/mit-dci/opencbdc-tx?style=flat-square" alt="Repository license" /></p>
+
+**Repository:** [mit-dci/opencbdc-tx](https://github.com/mit-dci/opencbdc-tx)
+
+**Practical banking use:** Use it to compare CBDC transaction models, throughput and privacy trade-offs in a monetary-policy research project.
+
+**Editorial status:** Research project; not a production banking system
+
+</details>
+
+### Related project cross-references
+
+- [#048 · Hyperledger Besu](#project-048)
+
+<!-- OPEN_SOURCE_PROJECTS:END -->
