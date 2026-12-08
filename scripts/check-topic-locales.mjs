@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import ts from 'typescript';
+import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
 const sourcePath = new URL('../src/data/knowledge.ts', import.meta.url);
 const localePath = new URL('../src/data/topic-locales.generated.json', import.meta.url);
@@ -53,7 +54,8 @@ if (localeData.sourceCategoryCount !== categories.length) failures.push('Generat
 if (localeData.sourceTopicCount !== totalTopics) failures.push('Generated source-topic count does not match the canonical registry.');
 if (localeData.sourceResourceCount !== resources.length) failures.push('Generated resource count does not match the canonical registry.');
 
-const expectedLocales = ['fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const localeRegistry = await loadLocaleRegistry();
+const expectedLocales = localeRegistry.map((locale) => locale.code).filter((code) => code !== 'en');
 let translatedTopicCount = 0;
 let translatedTitleCount = 0;
 for (const locale of expectedLocales) {
