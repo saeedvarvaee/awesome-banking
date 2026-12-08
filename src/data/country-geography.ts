@@ -1,5 +1,5 @@
 /**
- * Geographic reference layer for all 249 ISO 3166-1 alpha-2 entities.
+ * Geographic reference layer of 249 records aligned to the May 2026 ISO 3166-1 alpha-2 snapshot.
  * Source: Natural Earth 10m Admin-0 reference data via benyki/geo-data,
  * snapshot commit f4d27ae448ce18638079376f0b7aa11abbf30f67 (retrieved 2026-12-08).
  * Kosovo's XK/XKX map alias is excluded because it is not an ISO 3166-1 assignment.
