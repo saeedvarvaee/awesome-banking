@@ -190,7 +190,7 @@ for (const locale of locales) {
       checkedLearningCentrePages += 1;
       continue;
     }
-    const nav = html.match(/<nav\\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
+    const nav = html.match(/<nav\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
     if (!nav) failures.push('Domain navigation is missing on ' + locale + '/knowledge/' + id + '/.');
     else {
       const current = Number(nav.match(/data-domain-index="(\d+)"/)?.[1] ?? 0);
