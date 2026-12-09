@@ -27,7 +27,7 @@ INSERT INTO interest_expense VALUES ('2026-Q1', 17000);
 INSERT INTO earning_assets VALUES ('2026-Q1', 1250000);
 
 SELECT 'Net interest margin (NIM)' AS metric,
-       ROUND((income.amount - expense.amount) / assets.average_balance * 100, 4) AS value_percent
+       ROUND(100.0 * (income.amount - expense.amount) / assets.average_balance, 4) AS value_percent
 FROM interest_income income
 JOIN interest_expense expense USING (period)
 JOIN earning_assets assets USING (period);
