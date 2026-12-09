@@ -133,6 +133,7 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
           const status = credential(resource);
           const topic = classify(resource);
           const accessStatus = access(resource);
+          const accessLabel = accessStatus === 'free' ? t.free : accessStatus === 'open' ? t.openAccess : t.paid;
           const format = learningFormat(resource);
           const host = (() => { try { return new URL(resource.url).hostname.replace(/^www\./, ''); } catch { return ''; } })();
           const image = resource.imageUrl || (host ? 'https://www.google.com/s2/favicons?domain=' + host + '&sz=256' : '');
@@ -146,7 +147,7 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
               <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3>
               <p class="course-provider">{resource.publisher}</p>
               <p class="course-description">{resource.description}</p>
-              <div class="course-card-footer"><span class:list={['access-pill', accessStatus]}>{accessStatus === 'free' ? t.free : t.paid}</span><a href={resource.url} target="_blank" rel="noopener noreferrer">{t.open} ↗</a></div>
+              <div class="course-card-footer"><span class:list={['access-pill', accessStatus]}>{accessLabel}</span><a href={resource.url} target="_blank" rel="noopener noreferrer">{t.open} ↗</a></div>
             </div>
           </article>;
         })}
