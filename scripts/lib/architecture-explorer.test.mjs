@@ -28,8 +28,8 @@ test('core banking reference model includes six distinct layers in all seven loc
 test('architecture explorer labels illustrative scope and keeps standards references', () => {
   assert.match(data, /illustrative logical reference model/);
   assert.match(data, /not a deployment blueprint/);
-  assert.match(data, /https:\/\/www\.bis\.org\/cpmi\/publ\/d213\.htm/);
-  assert.match(data, /https:\/\/www\.bis\.org\/bcbs\/publ\/d516\.htm/);
+  assert.match(data, /https:\/\/www\.bis\.org\/publications\/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report/);
+  assert.match(data, /https:\/\/www\.bis\.org\/publications\/202103-guidelines-principles-operational-resilience/);
   assert.match(data, /https:\/\/www\.swift\.com\/standards\/iso-20022/);
 });
 
