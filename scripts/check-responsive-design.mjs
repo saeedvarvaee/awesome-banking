@@ -33,6 +33,10 @@ assert.match(header, /class="mobile-nav-links"/,
   'Mobile navigation links are missing.');
 assert.match(header, /aria-label=\{copy\.menu\}/,
   'Mobile menu summary must use the centralized localized accessible name.');
+assert.match(header, /standards-interoperability/,
+  'Standards explorer must be reachable through the shared site navigation.');
+assert.equal((navigationCopy.match(/standardsExplorer: '/g) ?? []).length, 7,
+  'Standards explorer navigation labels must cover all seven locales.');
 assert.match(header, /getNavigationCopy\(locale\)/,
   'Site header must consume the centralized localized navigation registry.');
 assert.match(navigationCopy, /satisfies Record<LocaleCode, NavigationCopy>/,
