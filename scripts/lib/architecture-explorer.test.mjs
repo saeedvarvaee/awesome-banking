@@ -10,14 +10,14 @@ const nav = read('src/data/navigation.ts');
 
 test('architecture explorer provides all seven canonical locale definitions', () => {
   for (const locale of ['en', 'fa', 'ar', "'zh-cn'", 'es', 'hi', 'fr']) {
-    assert.match(data, new RegExp('^\\s*' + locale.replace(/[.*+?^${}()|[\\]\\]/g, '\\$&') + ': \\{', 'm'));
+    assert.equal(data.includes(locale + ': {'), true, 'Missing locale definition: ' + locale);
   }
   assert.match(data, /satisfies Record<LocaleCode, ArchitectureExplorerCopy>/);
 });
 
-test('core banking reference model includes six distinct architecture layers', () => {
+test('core banking reference model includes six distinct layers in all seven locales', () => {
   for (const id of ['channels', 'integration', 'core', 'payments', 'controls', 'data']) {
-    assert.match(data, new RegExp("id: '" + id + "'"));
+    assert.equal((data.match(new RegExp("id: '" + id + "'", 'g')) ?? []).length, 7, 'Expected one localized layer for ' + id + ' in every locale');
   }
   assert.match(component, /copy\.layers\.slice\(0, 4\)/);
   assert.match(component, /copy\.layers\.slice\(4\)/);
@@ -41,4 +41,5 @@ test('explorer route is generated for every canonical locale and uses the existi
 test('primary navigation includes a localized architecture explorer destination', () => {
   assert.match(nav, /architectureExplorer: string/);
   assert.equal((nav.match(/architectureExplorer:/g) ?? []).length, 8);
+  assert.match(read('src/components/SiteHeader.astro'), /\/architecture-explorer\//);
 });
