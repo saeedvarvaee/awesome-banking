@@ -25,6 +25,8 @@ test('core banking reference model includes six distinct layers in all seven loc
   assert.match(component, /:global\(\[dir='rtl'\]\)/);
   assert.match(component, /var\(--color-surface-primary/);
   assert.match(component, /var\(--color-accent-gold/);
+  assert.match(component, /architecture-node__index \{ color: var\(--color-text-secondary/);
+  assert.match(component, /architecture-sources a \{ color: var\(--color-action-primary/);
 });
 
 test('architecture explorer labels illustrative scope and keeps standards references', () => {
