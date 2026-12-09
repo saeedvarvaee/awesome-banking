@@ -239,7 +239,8 @@ const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] 
   .developer-lab__security { background: rgba(165, 83, 54, .08); border: 1px solid rgba(214, 132, 95, .28); border-radius: 14px; padding: 1.25rem; }
   [dir="rtl"] .developer-lab__tracks, [dir="rtl"] .developer-lab__environments { text-align: right; }
   @media (max-width: 760px) { .developer-lab__environments, .developer-lab__tracks { grid-template-columns: 1fr; } .developer-lab__environments article:first-child { grid-column: auto; } .developer-lab__setup { grid-template-columns: 1fr; } .developer-track__summary { min-height: 0; } }
-  .developer-track pre:focus-visible, .developer-lab__config:focus-visible { outline: 3px solid #4d9de0; outline-offset: 3px; }\n  @media (prefers-reduced-motion: reduce) { .developer-lab * { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  .developer-track pre:focus-visible, .developer-lab__config:focus-visible { outline: 3px solid #4d9de0; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .developer-lab * { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 </style>
 
 <script>
