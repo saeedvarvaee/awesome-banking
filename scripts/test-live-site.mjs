@@ -338,11 +338,11 @@ async function checkCourseCatalogue(locale) {
     const initialTotal = await cards.count();
     if (initialTotal < 200) fail(url, 'course catalogue has fewer than 20 individually listed learning records: ' + initialTotal);
     const controls = {
-      format: page.locator('[data-format]'),
-      topic: page.locator('[data-topic]'),
-      provider: page.locator('[data-provider]'),
-      certificate: page.locator('[data-certificate]'),
-      access: page.locator('[data-access]'),
+      format: page.locator('select[data-format]'),
+      topic: page.locator('select[data-topic]'),
+      provider: page.locator('select[data-provider]'),
+      certificate: page.locator('select[data-certificate]'),
+      access: page.locator('select[data-access]'),
     };
     const search = page.locator('[data-search]');
     const countLabel = page.locator('[data-count]');
