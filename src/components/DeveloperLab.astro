@@ -87,15 +87,15 @@ const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] 
         </details>
         <div class="developer-track__command">
           <strong>{copy.verifyLabel}</strong>
-          <pre><code>{track.verify}</code></pre>
+          <pre tabindex="0"><code>{track.verify}</code></pre>
         </div>
         <div class="developer-track__command">
           <strong>{copy.exampleLabel}</strong>
-          <pre><code>{track.example}</code></pre>
+          <pre tabindex="0"><code>{track.example}</code></pre>
         </div>
         <div class="developer-track__sample">
           <strong>{copy.bankingLabel}: {copy.bankingUses[index]}</strong>
-          <pre><code>{track.code}</code></pre>
+          <pre tabindex="0"><code>{track.code}</code></pre>
         </div>
       </article>
     ))}
@@ -148,7 +148,7 @@ const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] 
       <p>{copy.setupText}</p>
       <a class="developer-lab__cta" href={codespacesUrl} target="_blank" rel="noopener noreferrer">{copy.setupLink}</a>
     </div>
-    <pre class="developer-lab__config"><code>{'Python 3.13\nNode.js 24 + npm\nJava JDK 21 + Maven + Gradle\nGo (stable)\nRust (stable) + Cargo\nSQLite + PostgreSQL clients\nnpm ci + toolchain verification'}</code></pre>
+    <pre class="developer-lab__config" tabindex="0"><code>{'Python 3.13\nNode.js 24 + npm\nJava JDK 21 + Maven + Gradle\nGo (stable)\nRust (stable) + Cargo\nSQLite + PostgreSQL clients\nnpm ci + toolchain verification'}</code></pre>
   </section>
 
   <section class="developer-lab__limits">
@@ -192,12 +192,12 @@ const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] 
   .developer-track { background: rgba(16, 24, 39, .82); border: 1px solid var(--lab-line); border-radius: 16px; min-width: 0; padding: 1.25rem; }
   .developer-track__header { align-items: center; display: flex; gap: 1rem; justify-content: space-between; }
   .developer-track__header > div { align-items: center; display: flex; gap: .75rem; }
-  .developer-track__number { color: #d6a85f; font-size: .78rem; font-variant-numeric: tabular-nums; }
+  .developer-track__number { color: #f2cf8a; font-size: .78rem; font-variant-numeric: tabular-nums; }
   .developer-track__kind, .developer-lab__eyebrow { color: #d6a85f; font-size: .68rem; font-weight: 700; letter-spacing: .12em; }
   .developer-track__summary { min-height: 4.8em; }
   .developer-track__prerequisite { border-top: 1px solid var(--lab-line); margin-top: .9rem !important; padding-top: .8rem; }
   .developer-track__links, .developer-lab__runtime-links { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1rem; }
-  .developer-track a, .developer-lab a { color: #e2bd7c; text-decoration: underline; text-underline-offset: 3px; }
+  .developer-track a, .developer-lab a { color: #f2cf8a; text-decoration: underline; text-underline-offset: 3px; }
   .developer-track__details { border-top: 1px solid var(--lab-line); margin-top: 1rem; padding-top: .85rem; }
   .developer-track__details summary { cursor: pointer; font-weight: 650; }
   .developer-track__details ol, .developer-lab__workflow ol { color: var(--lab-muted); line-height: 1.8; padding-inline-start: 1.4rem; }
@@ -239,7 +239,7 @@ const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] 
   .developer-lab__security { background: rgba(165, 83, 54, .08); border: 1px solid rgba(214, 132, 95, .28); border-radius: 14px; padding: 1.25rem; }
   [dir="rtl"] .developer-lab__tracks, [dir="rtl"] .developer-lab__environments { text-align: right; }
   @media (max-width: 760px) { .developer-lab__environments, .developer-lab__tracks { grid-template-columns: 1fr; } .developer-lab__environments article:first-child { grid-column: auto; } .developer-lab__setup { grid-template-columns: 1fr; } .developer-track__summary { min-height: 0; } }
-  @media (prefers-reduced-motion: reduce) { .developer-lab * { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+  .developer-track pre:focus-visible, .developer-lab__config:focus-visible { outline: 3px solid #4d9de0; outline-offset: 3px; }\n  @media (prefers-reduced-motion: reduce) { .developer-lab * { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 </style>
 
 <script>
