@@ -23,7 +23,7 @@ The entries are specialist learning routes. Inclusion does not imply that a lang
 - **R** is a statistical computing environment. CRAN is its package repository; an IDE is not the language runtime.
 - **Julia** targets numerical and scientific computing. Package and model suitability still require independent evaluation.
 - **Solidity** and **Vyper** both target the EVM but have different language designs and toolchains.
-- **Move** has network-specific implementations. Aptos CLI and Sui CLI are not interchangeable.
+- **Move** has network-specific implementations. Aptos CLI and Sui CLI are not interchangeable. Verify Aptos with `aptos --version` and compile its package with `aptos move compile`; for Sui, verify with `sui --version` and build with `sui move build`.
 - **Cairo** is designed for provable computation and is the smart-contract language of Starknet. Scarb is its package/build tool.
 
 ## Safety and execution boundaries
