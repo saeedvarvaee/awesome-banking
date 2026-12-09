@@ -1,6 +1,8 @@
 name: Lighthouse release audit
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -14,6 +16,7 @@ concurrency:
 
 jobs:
   lighthouse:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
