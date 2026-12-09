@@ -21,6 +21,8 @@ test('core banking reference model includes six distinct layers in all seven loc
   }
   assert.match(component, /copy\.layers\.slice\(0, 4\)/);
   assert.match(component, /copy\.layers\.slice\(4\)/);
+  assert.match(component, /role="group" aria-label=\{copy\.diagramTitle\}/);
+  assert.match(component, /:global\(\[dir='rtl'\]\)/);
 });
 
 test('architecture explorer labels illustrative scope and keeps standards references', () => {
