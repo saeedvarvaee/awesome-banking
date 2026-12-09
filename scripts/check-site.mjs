@@ -173,12 +173,24 @@ for (const locale of locales) {
 }
 
 let checkedDomainNavigationPages = 0;
+let checkedLearningCentrePages = 0;
 for (const locale of locales) {
   for (const [index, id] of categoryIds.entries()) {
     const pagePath = path.join(distRoot, locale, 'knowledge', id, 'index.html');
     if (!(await exists(pagePath))) continue;
     const html = await readFile(pagePath, 'utf8');
-    const nav = html.match(/<nav\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
+    if (id === 'courses') {
+      const requiredLearningMarkers = ['data-domain-source="29"', 'data-search', 'data-topic', 'data-provider', 'data-certificate', 'data-access', 'data-format', 'data-reset', 'data-grid', 'data-count'];
+      for (const marker of requiredLearningMarkers) if (!html.includes(marker)) failures.push('Learning centre is missing required control or source marker "' + marker + '" on ' + locale + '/knowledge/courses/.');
+      const learningCards = (html.match(/<article\\b[^>]*\\bdata-card\\b/g) ?? []).length;
+      if (learningCards < 200) failures.push('Learning centre has fewer than 200 independent records on ' + locale + '/knowledge/courses/: found ' + learningCards + '.');
+      const formatStats = (html.match(/class="format-stat"/g) ?? []).length;
+      if (formatStats !== 4) failures.push('Learning centre must expose four separate resource-format totals on ' + locale + '/knowledge/courses/.');
+      if (!html.includes('docs/domains/29-courses.md')) failures.push('Learning centre is missing its Domain 29 source-document link on ' + locale + '/knowledge/courses/.');
+      checkedLearningCentrePages += 1;
+      continue;
+    }
+    const nav = html.match(/<nav\\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
     if (!nav) failures.push('Domain navigation is missing on ' + locale + '/knowledge/' + id + '/.');
     else {
       const current = Number(nav.match(/data-domain-index="(\d+)"/)?.[1] ?? 0);
@@ -201,6 +213,7 @@ for (const locale of locales) {
     const pagePath = path.join(distRoot, locale, 'knowledge', id, 'index.html');
     if (!(await exists(pagePath))) continue;
     const html = await readFile(pagePath, 'utf8');
+    if (id === 'courses') continue;
     if (!html.includes('data-domain-source="' + number + '"')) failures.push('Domain ' + number + ' source document is not represented on ' + locale + '/knowledge/' + id + '/.');
     if (!html.includes('class="terminology-section"')) failures.push('Domain ' + number + ' is missing its terminology table on ' + locale + '/knowledge/' + id + '/.');
     const terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
@@ -377,7 +390,7 @@ for (const filePath of htmlFiles) {
   if (htmlDir !== expectedDir) failures.push('Incorrect document direction in ' + relative + ': expected ' + expectedDir + ', found ' + (htmlDir ?? '(missing)') + '.');
   if (relative.endsWith(path.join('knowledge', 'aml-kyc', 'field-guide', 'index.html')) && !html.includes(amlFieldGuideTitles[routeLocale])) failures.push('AML/KYC field-guide heading is not localized for ' + routeLocale + ' in ' + relative + '.');
   const localizedDomainMatch = relative.replaceAll(path.sep, '/').match(/^(fa|ar|zh-cn|es|hi|fr)\/knowledge\/([^/]+)\/index\.html$/);
-  if (localizedDomainMatch && localizedDomainMatch[2] !== 'books' && categoryIds.includes(localizedDomainMatch[2])) {
+  if (localizedDomainMatch && localizedDomainMatch[2] !== 'books' && localizedDomainMatch[2] !== 'courses' && categoryIds.includes(localizedDomainMatch[2])) {
     const link = html.match(/<a\b[^>]*class="[^"]*\bauto-translate-link\b[^"]*"[^>]*href="([^"]+)"/i)?.[1]?.replace(/&amp;/g, '&');
     if (!link) failures.push('Missing English-source translation link in ' + relative + '.');
     else {
@@ -450,4 +463,4 @@ if (failures.length) {
   process.exit(1);
 }
 console.log('Research & Practice integrity passed: ' + sectionSlugs.length + ' sections, ' + researchIds.length + ' records, ' + researchSourceCount + ' source references and ' + checkedResearchPages + ' localized research pages with filters and related links.');
-console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
+console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, ' + checkedLearningCentrePages + ' dedicated learning-centre pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
