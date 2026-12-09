@@ -84,7 +84,7 @@ if(root){
    for(const [key,val] of Object.entries({cet1Ratio:r.capital.cet1Ratio,tier1Ratio:r.capital.tier1Ratio,totalCapitalRatio:r.capital.totalCapitalRatio,lcr:r.liquidity.lcr,nsfr:r.funding.nsfr,expectedLoss:r.credit.expectedLoss,reverseStressLossThreshold:r.capital.reverseStressLossThreshold})){
     root.querySelector('[data-result="'+key+'"]').textContent=fmt(val,key!=='expectedLoss');
    }
-   const capitalTotal=Math.max(1,r.capital.cet1Ratio+(r.capital.tier1Ratio-r.capital.cet1Ratio)+(r.capital.totalCapitalRatio-r.capital.tier1Ratio));
+   const capitalSum=r.capital.totalCapitalRatio;const capitalTotal=capitalSum>0?capitalSum:1;
    const capitalBars={cet1:r.capital.cet1Ratio,at1:r.capital.tier1Ratio-r.capital.cet1Ratio,tier2:r.capital.totalCapitalRatio-r.capital.tier1Ratio};
    for(const [key,value] of Object.entries(capitalBars)){const bar=root.querySelector('[data-chart="'+key+'"]');const output=root.querySelector('[data-chart-output="'+key+'"]');bar.max=capitalTotal;bar.value=Math.max(0,value);output.textContent=(value*100).toFixed(2)+'%';}
    const liquidityMax=Math.max(1,r.liquidity.eligibleHqla,r.liquidity.netOutflows);
