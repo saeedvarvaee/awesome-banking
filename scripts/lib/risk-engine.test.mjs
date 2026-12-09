@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculateCapital, calculateLcr, calculateNsfr, calculateExpectedLoss, calculateRiskLab } from '../../src/lib/risk-engine.mjs';
+import { calculateCapital, calculateLcr, calculateNsfr, calculateExpectedLoss, calculateRiskLab, serializeRiskLabCsv } from '../../src/lib/risk-engine.mjs';
 
 const input = {
   capital: { cet1: 125, additionalTier1: 18, tier2: 22, rwa: 1200, conservationBuffer: 0.025 },
@@ -86,4 +86,17 @@ test('seven localized routes and sitemap entry are declared', async () => {
   assert.match(component, /data-field="cet1"/);
   assert.match(component, /data-export/);
   assert.ok(sitemap.includes("'risk-lab/'"));
+});
+
+test('CSV export contains every displayed scenario metric and preserves quoted labels', () => {
+  const result = calculateRiskLab(input, [{ name: 'Custom, "stress"', pdMultiplier: 2, lgdMultiplier: 1, eadMultiplier: 1, rwaIncrease: 0.1, depositRunoff: 0.2, liquidityLossShare: 0.2, inflowRetention: 0.8 }]);
+  const csv = serializeRiskLabCsv(result);
+  assert.match(csv, /"CET1 ratio"/);
+  assert.match(csv, /"LCR"/);
+  assert.match(csv, /"Stressed credit loss"/);
+  assert.match(csv, /"Stressed LCR"/);
+  assert.match(csv, /"CET1 surplus or shortfall"/);
+  assert.match(csv, /"Custom, ""stress"""/);
+  assert.equal(csv.split('\\r\\n').length, 24);
+  assert.throws(() => serializeRiskLabCsv({}));
 });
