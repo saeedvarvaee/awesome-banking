@@ -40,6 +40,12 @@ for (const locale of locales) {
     'Every track needs localized explanatory copy: ' + locale.code);
   assert.equal(copy.bankingUses.length, developerTracks.length,
     'Every track needs a localized banking use case: ' + locale.code);
+  assert.equal(copy.trackPrerequisites.length, developerTracks.length,
+    'Every track needs a localized prerequisite: ' + locale.code);
+  assert.equal(copy.installSteps.length, developerTracks.length,
+    'Every track needs localized installation guidance: ' + locale.code);
+  assert.ok(copy.installSteps.every((steps) => steps.length >= 2),
+    'Every track needs at least two localized installation steps: ' + locale.code);
   assert.ok(copy.workflowSteps.length >= 5, 'Learning path is incomplete: ' + locale.code);
 }
 
