@@ -57,15 +57,15 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
         </details>
         <div class="developer-track__command">
           <strong>{copy.verifyLabel}</strong>
-          <pre><code>{track.verify}</code></pre>
+          <pre tabindex="0"><code>{track.verify}</code></pre>
         </div>
         <div class="developer-track__command">
           <strong>{copy.exampleLabel}</strong>
-          <pre><code>{track.example}</code></pre>
+          <pre tabindex="0"><code>{track.example}</code></pre>
         </div>
         <div class="developer-track__sample">
           <strong>{copy.bankingLabel}: {copy.bankingUses[index]}</strong>
-          <pre><code>{track.code}</code></pre>
+          <pre tabindex="0"><code>{track.code}</code></pre>
         </div>
       </article>
     ))}
@@ -80,7 +80,7 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
       <p>{copy.setupText}</p>
       <a class="developer-lab__cta" href={codespacesUrl} target="_blank" rel="noopener noreferrer">{copy.setupLink}</a>
     </div>
-    <pre class="developer-lab__config"><code>{'Python 3.13\nNode.js 24 + npm\nJava JDK 21 + Maven + Gradle\nGo (stable)\nRust (stable) + Cargo\nSQLite + PostgreSQL clients\nnpm ci + toolchain verification'}</code></pre>
+    <pre class="developer-lab__config" tabindex="0"><code>{'Python 3.13\nNode.js 24 + npm\nJava JDK 21 + Maven + Gradle\nGo (stable)\nRust (stable) + Cargo\nSQLite + PostgreSQL clients\nnpm ci + toolchain verification'}</code></pre>
   </section>
 
   <section class="developer-lab__limits">
