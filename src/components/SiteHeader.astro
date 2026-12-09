@@ -20,16 +20,18 @@ const navigationItems = [
   { href: base + locale + '/knowledge/', label: copy.knowledge },
   { href: base + locale + '/architecture-explorer/', label: copy.architectureExplorer },
   { href: base + locale + '/directory/', label: copy.directory },
-  { href: base + locale + '/community/', label: copy.community },
   { href: base + locale + '/search/', label: copy.search },
   { href: base + locale + '/resources/', label: copy.resources },
   { href: base + locale + '/research/', label: copy.research },
+  { href: base + locale + '/community/', label: copy.community },
   { href: base + locale + '/institute/', label: copy.institute },
   { href: base + locale + '/roadmap/', label: copy.roadmap },
   { href: base + locale + '/comparisons/', label: copy.comparisons },
   { href: base + locale + '/api-guides/', label: copy.apiGuides },
   { href: base + locale + '/#about', label: aboutLabel },
 ];
+const primaryNavigationItems = navigationItems.slice(0, 7);
+const secondaryNavigationItems = navigationItems.slice(7);
 ---
 <header class="site-header">
   <div class="header-inner">
@@ -38,7 +40,13 @@ const navigationItems = [
       <span class="brand-name">Awesome Banking</span>
     </a>
     <nav class="primary-nav" aria-label={copy.primaryNavigation}>
-      {navigationItems.map((item) => <a href={item.href}>{item.label}</a>)}
+      {primaryNavigationItems.map((item) => <a href={item.href}>{item.label}</a>)}
+      <details class="more-navigation">
+        <summary>{copy.more}</summary>
+        <div class="more-navigation__links">
+          {secondaryNavigationItems.map((item) => <a href={item.href}>{item.label}</a>)}
+        </div>
+      </details>
     </nav>
     <details class="mobile-navigation">
       <summary aria-label={copy.menu}><span class="mobile-navigation-icon" aria-hidden="true"><span></span><span></span><span></span></span><span>{copy.menu}</span></summary>
