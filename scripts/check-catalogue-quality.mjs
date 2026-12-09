@@ -3,10 +3,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => readFile(path.join(root, file), 'utf8');
-const [knowledge, books, mirror, publicationsText, softwareText, institutions, monetary] = await Promise.all([
+const [knowledge, books, mirror, publicationsText, softwareText, institutions, additionalCourses, courseDocs] = await Promise.all([
   read('src/data/knowledge.ts'), read('src/content/bookshelf.md'), read('docs/domains/28-books.md'),
   read('src/data/research-publications.json'), read('src/data/software-comparison.json'),
-  read('src/data/institution-directories.ts'), read('src/data/monetary-institutions.ts')
+  read('src/data/institution-directories.ts'), read('src/data/additional-courses.ts'),
+  read('docs/domains/29-courses.md')
 ]);
 const publications = JSON.parse(publicationsText), software = JSON.parse(softwareText), openSourceProjects = JSON.parse(await read('src/data/open-source-projects.json'));
 const failures = [], warnings = [];
@@ -64,8 +65,8 @@ for (const item of publications.filter(item => item.doi && item.metadataUrl?.inc
     if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+': HTTP '+response.status); crossrefResults.push({ id:item.id, status:response.status, outcome:'inconclusive' }); continue; }
     const payload = await response.json(), message = payload.message ?? {}, registeredTitle = message.title?.[0] ?? '';
     const titleMatches = normalizeTitle(registeredTitle) === normalizeTitle(item.title);
-    if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id+': '+registeredTitle);
-    crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch', registeredTitle });
+    if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id);
+    crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch' });
   } catch (error) {
     warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error));
     crossrefResults.push({ id:item.id, status:null, outcome:'inconclusive' });
@@ -81,14 +82,41 @@ const projectLicenses=software.filter(item=>!item.license||!item.repo||!item.url
 if(projectLicenses.length) failures.push('Software entries missing repository/license metadata: '+projectLicenses.map(x=>x.id).join(', '));
 const resourceSection=sourceText.match(/export const resources[\s\S]*?(?=\n\];)/)?.[0]??'';
 const resourceRecords=resourceSection.split(/\n\s*\{/).slice(1);
+const baseLearningRecords = resourceRecords.filter(record =>
+  /\btype:\s*'learning'/.test(record)
+  && /\bcategories:\s*\[[^\]]*'courses'/.test(record)
+  && !/\bcategories:\s*\[[^\]]*'books'/.test(record)
+).map(record => ({
+  id: record.match(/\bid:\s*'([^']+)'/)?.[1] ?? '',
+  url: record.match(/\burl:\s*'([^']+)'/)?.[1] ?? '',
+}));
+const additionalLearningRecords = [...additionalCourses.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?url:\s*'([^']+)'[\s\S]*?\n  \},/g)]
+  .map(match => ({ id: match[1], url: match[2], source: match[0] }));
+const allLearningRecords = [...baseLearningRecords, ...additionalLearningRecords];
+const learningIdCounts = new Map();
+const learningUrlCounts = new Map();
+for (const item of allLearningRecords) {
+  learningIdCounts.set(item.id, (learningIdCounts.get(item.id) ?? 0) + 1);
+  learningUrlCounts.set(item.url, (learningUrlCounts.get(item.url) ?? 0) + 1);
+  if (!item.id || !/^https:\/\//.test(item.url)) failures.push('Learning-centre record has a missing ID or non-HTTPS destination: ' + (item.id || item.url));
+}
+const duplicateLearningIds = [...learningIdCounts].filter(([, count]) => count > 1).map(([id]) => id);
+const duplicateLearningUrls = [...learningUrlCounts].filter(([, count]) => count > 1).map(([url]) => url);
+if (duplicateLearningIds.length) failures.push('Duplicate learning-centre IDs: ' + duplicateLearningIds.join(', '));
+if (duplicateLearningUrls.length) failures.push('Duplicate learning-centre destination URLs: ' + duplicateLearningUrls.join(', '));
+const missingLearningDocLinks = additionalLearningRecords.filter(item => !courseDocs.includes('](' + item.url + ')')).map(item => item.id);
+if (missingLearningDocLinks.length) failures.push('Additional learning records missing from Domain 29 documentation: ' + missingLearningDocLinks.join(', '));
+const invalidLearningArtwork = [...additionalCourses.matchAll(/\bimageUrl:\s*'([^']+)'/g)].map(match => match[1]).filter(url => !/^https:\/\//.test(url));
+if (invalidLearningArtwork.length) failures.push('Learning-centre artwork contains non-HTTPS URLs: ' + invalidLearningArtwork.join(', '));
+
 const missingVerification=resourceRecords.filter(record=>!record.includes('lastVerified:')).length;
 const provenanceCount=(resourceRecords.filter(record=>record.includes('evidenceUrl:')).length);
 const missingPrimaryEvidence=resourceRecords.filter(record=>record.includes("sourceKind:")&&!record.includes('evidenceUrl:')).length;
 const missingProvenance=resourceRecords.filter(record=>!record.includes('sourceKind:')).length;
 if (publications.some(item=>!item.lastVerified)) warnings.push('Research publication records do not yet carry per-record lastVerified dates; publication date is not a metadata verification date.');
-const report={schemaVersion:1,auditedAt:today.toISOString(),books:{entries:records.length,rowsWithCover:records.filter(r=>r.image).length,rowsWithISBN:records.filter(r=>r.isbns.length).length,rowsWithLastVerified:records.filter(r=>r.lastVerified).length,invalidISBNs:0,duplicateTitleAuthorGroups:duplicateGroups,duplicateIsbns,duplicateImageUrlCount:records.length-new Set(records.map(r=>r.image)).size},research:{publications:publications.length,doiCount:publications.filter(x=>x.doi).length,uniqueDois:duplicateDois.size,recordsWithLastVerified:publications.filter(x=>x.lastVerified).length,crossrefChecks:crossrefResults,duplicateDois:[...duplicateDois].filter(([,n])=>n>1).map(([doi])=>doi)},software:{projects:software.length,licenseMetadataCoverage:software.length-projectLicenses.length},openSourceCatalogue:{projects:openSourceProjects.length,structuredLicenseFields:openSourceProjects.filter(item=>item.license).length,structuredAccessFields:openSourceProjects.filter(item=>item.access).length},accessRights:{booksWithPerRecordAccessLabel:records.filter(item=>item.accessLabel).length,booksTotal:records.length,researchRecordsWithAccessField:publications.filter(item=>item.access).length,researchRecordsTotal:publications.length},institutionRegisters:{registers:registerDates.length,staleOver365Days:staleRegisters.length},knowledgeResources:{provenanceEvidenceUrls:provenanceCount,resourceRecordsWithoutLastVerified:missingVerification,recordsWithSourceKindButNoEvidenceUrl:missingPrimaryEvidence,recordsWithoutProvenanceClassification:missingProvenance,staleLastVerifiedDates:staleDates.length},warnings,failures};
+const report={schemaVersion:1,auditedAt:today.toISOString(),books:{entries:records.length,rowsWithCover:records.filter(r=>r.image).length,rowsWithISBN:records.filter(r=>r.isbns.length).length,rowsWithLastVerified:records.filter(r=>r.lastVerified).length,invalidISBNs:0,duplicateTitleAuthorGroups:duplicateGroups,duplicateIsbns,duplicateImageUrlCount:records.length-new Set(records.map(r=>r.image)).size},research:{publications:publications.length,doiCount:publications.filter(x=>x.doi).length,uniqueDois:duplicateDois.size,recordsWithLastVerified:publications.filter(x=>x.lastVerified).length,crossrefChecks:crossrefResults,duplicateDois:[...duplicateDois].filter(([,n])=>n>1).map(([doi])=>doi)},software:{projects:software.length,licenseMetadataCoverage:software.length-projectLicenses.length},openSourceCatalogue:{projects:openSourceProjects.length,structuredLicenseFields:openSourceProjects.filter(item=>item.license).length,structuredAccessFields:openSourceProjects.filter(item=>item.access).length},accessRights:{booksWithPerRecordAccessLabel:records.filter(item=>item.accessLabel).length,booksTotal:records.length,researchRecordsWithAccessField:publications.filter(item=>item.access).length,researchRecordsTotal:publications.length},institutionRegisters:{registers:registerDates.length,staleOver365Days:staleRegisters.length},knowledgeResources:{provenanceEvidenceUrls:provenanceCount,resourceRecordsWithoutLastVerified:missingVerification,recordsWithSourceKindButNoEvidenceUrl:missingPrimaryEvidence,recordsWithoutProvenanceClassification:missingProvenance,staleLastVerifiedDates:staleDates.length},learningCentre:{baseRecords:baseLearningRecords.length,additionalRecords:additionalLearningRecords.length,totalRecords:allLearningRecords.length,uniqueIds:learningIdCounts.size,uniqueDestinationUrls:learningUrlCounts.size,missingDomain29Links:missingLearningDocLinks.length,artworkUrls: [...additionalCourses.matchAll(/\bimageUrl:\s*'([^']+)'/g)].length},warnings,failures};
 await mkdir(path.join(root,'reports'),{recursive:true});
 await writeFile(path.join(root,'reports/catalogue-quality-audit.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report,null,2));
-if(process.env.GITHUB_STEP_SUMMARY){const lines=['## Catalogue metadata, identifier and governance audit','','- Books: '+records.length+' illustrated records; '+report.books.rowsWithISBN+' with identifiable ISBN','- Research: '+publications.length+' records; '+report.research.doiCount+' DOI records','- Software comparison: '+software.length+' projects; license metadata present on '+report.software.licenseMetadataCoverage,'- Open-source discovery: '+openSourceProjects.length+' projects; '+report.openSourceCatalogue.structuredLicenseFields+' carry a structured in-catalogue licence field','- Book access labels: '+report.accessRights.booksWithPerRecordAccessLabel+'/'+records.length+' entries have a per-record access classification (generic catalogue policy is not a per-book rights review)','- Institution registers: '+registerDates.length+' dated records; '+staleRegisters.length+' older than '+staleAfterDays+' days','- Resource provenance evidence URLs: '+provenanceCount,'','### Limitations','- DOI syntax and URL matching do not prove DOI registration or resolve-to-record accuracy. Live Crossref/DataCite metadata comparison is handled separately.','- A source URL or publisher domain is not automatically proof that an item is a primary source. Editorial source classification remains a human review.','- A listed licence is metadata, not a legal determination of all dependencies, assets, or access terms.','- Repeated title/author pairs may be intentional cross-listings; no automatic deletion is performed.','', '### Warnings',...warnings.map(x=>'- '+x),'','### Failures',...failures.map(x=>'- '+x)];await (await import('node:fs/promises')).appendFile(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');}
+if(process.env.GITHUB_STEP_SUMMARY){const lines=['## Catalogue metadata, identifier and governance audit','','- Books: '+records.length+' illustrated records; '+report.books.rowsWithISBN+' with identifiable ISBN','- Research: '+publications.length+' records; '+report.research.doiCount+' DOI records','- Software comparison: '+software.length+' projects; license metadata present on '+report.software.licenseMetadataCoverage,'- Open-source discovery: '+openSourceProjects.length+' projects; '+report.openSourceCatalogue.structuredLicenseFields+' carry a structured in-catalogue licence field','- Book access labels: '+report.accessRights.booksWithPerRecordAccessLabel+'/'+records.length+' entries have a per-record access classification (generic catalogue policy is not a per-book rights review)','- Institution registers: '+registerDates.length+' dated records; '+staleRegisters.length+' older than '+staleAfterDays+' days','- Resource provenance evidence URLs: '+provenanceCount,'- Learning centre: '+allLearningRecords.length+' records; '+learningIdCounts.size+' unique IDs; '+learningUrlCounts.size+' unique destination URLs; '+missingLearningDocLinks.length+' missing Domain 29 links','','### Limitations','- DOI syntax and URL matching do not prove DOI registration or resolve-to-record accuracy. Live Crossref/DataCite metadata comparison is handled separately.','- A source URL or publisher domain is not automatically proof that an item is a primary source. Editorial source classification remains a human review.','- A listed licence is metadata, not a legal determination of all dependencies, assets, or access terms.','- Repeated title/author pairs may be intentional cross-listings; no automatic deletion is performed.','', '### Warnings',...warnings.map(x=>'- '+x),'','### Failures',...failures.map(x=>'- '+x)];await (await import('node:fs/promises')).appendFile(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');}
 if(failures.length) process.exitCode=1;

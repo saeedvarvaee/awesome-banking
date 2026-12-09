@@ -32,14 +32,14 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
   display: inline-flex;
   min-height: 36px;
   align-items: center;
-  color: var(--color-text-secondary);
+  color: #000;
   font-size: .9rem;
   font-weight: 600;
   cursor: pointer;
   list-style: none;
 }
 .more-navigation > summary::-webkit-details-marker { display: none; }
-.more-navigation > summary::after { content: '⌄'; margin-inline-start: .35rem; color: var(--color-text-secondary); }
+.more-navigation > summary::after { content: '⌄'; margin-inline-start: .35rem; color: #000; }
 .more-navigation > summary:focus-visible { outline: 3px solid var(--color-focus-ring); outline-offset: 3px; }
 .more-navigation__links {
   position: absolute;

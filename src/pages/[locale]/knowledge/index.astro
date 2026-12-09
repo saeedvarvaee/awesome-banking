@@ -37,49 +37,56 @@ const audienceRoutes = {
     { title: 'Researchers', text: 'Find academic publications, working papers, institutional research and data sources.', action: 'Browse research', href: 'research/publications/' },
     { title: 'Banking professionals', text: 'Move from core concepts to specialist banking frameworks, operations and supervisory material.', action: 'Explore specialist banking', href: 'specialist-banking/' },
     { title: 'Developers and technologists', text: 'Discover banking APIs, financial infrastructure, software projects and implementation references.', action: 'Open API guides', href: 'api-guides/' },
-    { title: 'Executives and analysts', text: 'Compare institutions and explore the regulatory and structural context behind financial systems.', action: 'Explore comparisons', href: 'comparisons/' }
+    { title: 'Executives and analysts', text: 'Compare institutions and explore the regulatory and structural context behind financial systems.', action: 'Explore comparisons', href: 'comparisons/' },
+    { title: 'Courses and credentials', text: 'Browse 200+ learning resources. Structured courses, job simulations, professional certificates and platform directories are clearly separated.', action: 'Open learning center', href: 'knowledge/courses/' }
   ]},
   fa: { heading: 'از کجا شروع کنید؟', intro: 'یک پایگاه دانش می‌تواند به نیازهای متفاوت پاسخ دهد. مسیری را انتخاب کنید که به هدف فعلی شما نزدیک‌تر است.', cards: [
     { title: 'دانشجویان', text: 'مبانی بانکداری، مالی و فناوری مالی را یاد بگیرید و با یک برنامه آموزشی منظم پیش بروید.', action: 'مسیرهای یادگیری', href: 'learning-paths/' },
     { title: 'پژوهشگران', text: 'مقالات علمی، گزارش‌های پژوهشی، اسناد نهادها و منابع داده را پیدا کنید.', action: 'پژوهش و انتشارات', href: 'research/publications/' },
     { title: 'متخصصان بانکی', text: 'از مفاهیم پایه به چارچوب‌های تخصصی بانکداری، عملیات و مقررات برسید.', action: 'بانکداری تخصصی', href: 'specialist-banking/' },
     { title: 'توسعه‌دهندگان و متخصصان فناوری', text: 'رابط‌های برنامه‌نویسی بانکی، زیرساخت مالی، پروژه‌های نرم‌افزاری و راهنماهای فنی را بررسی کنید.', action: 'راهنماهای API', href: 'api-guides/' },
-    { title: 'مدیران و تحلیلگران', text: 'نهادهای مالی را مقایسه کنید و ساختار و زمینه مقرراتی نظام‌های مالی را بشناسید.', action: 'مقایسه‌ها', href: 'comparisons/' }
+    { title: 'مدیران و تحلیلگران', text: 'نهادهای مالی را مقایسه کنید و ساختار و زمینه مقرراتی نظام‌های مالی را بشناسید.', action: 'مقایسه‌ها', href: 'comparisons/' },
+    { title: 'مرکز یادگیری', text: 'بیش از ۲۰۰ منبع آموزشی را با تفکیک دوره‌های مستقل، شبیه‌سازی‌های شغلی، مدارک حرفه‌ای و فهرست پلتفرم‌ها بررسی کنید.', action: 'ورود به مرکز یادگیری', href: 'knowledge/courses/' }
   ]},
   ar: { heading: 'اختر نقطة بداية مناسبة', intro: 'تخدم قاعدة المعرفة نفسها احتياجات مختلفة. ابدأ بالمسار الأقرب إلى مهمتك.', cards: [
     { title: 'الطلاب', text: 'ابنِ أساساً في المصارف والتمويل والتكنولوجيا المالية عبر منهج منظم.', action: 'مسارات التعلم', href: 'learning-paths/' },
     { title: 'الباحثون', text: 'اعثر على الأبحاث الأكاديمية وأوراق العمل والمنشورات المؤسسية ومصادر البيانات.', action: 'استكشف الأبحاث', href: 'research/publications/' },
     { title: 'المصرفيون والمتخصصون', text: 'انتقل من المفاهيم الأساسية إلى الأطر المصرفية المتخصصة والعمليات والرقابة.', action: 'المصرفية المتخصصة', href: 'specialist-banking/' },
     { title: 'المطورون والتقنيون', text: 'اكتشف واجهات المصارف والبنية المالية ومشروعات البرمجيات والمراجع التقنية.', action: 'أدلة API', href: 'api-guides/' },
-    { title: 'التنفيذيون والمحللون', text: 'قارن المؤسسات وافهم السياق التنظيمي والهيكلي للأنظمة المالية.', action: 'المقارنات', href: 'comparisons/' }
+    { title: 'التنفيذيون والمحللون', text: 'قارن المؤسسات وافهم السياق التنظيمي والهيكلي للأنظمة المالية.', action: 'المقارنات', href: 'comparisons/' },
+    { title: 'مركز التعلم', text: 'استكشف أكثر من ٢٠٠ مورد تعليمي مع فصل الدورات والمحاكاة الوظيفية والشهادات المهنية وأدلة المنصات.', action: 'افتح مركز التعلم', href: 'knowledge/courses/' }
   ]},
   'zh-cn': { heading: '选择适合的起点', intro: '同一知识库可以支持不同任务。请选择最符合当前目标的路径。', cards: [
     { title: '学生', text: '通过结构化课程建立银行、金融和金融科技基础。', action: '查看学习路径', href: 'learning-paths/' },
     { title: '研究人员', text: '查找学术论文、工作论文、机构研究和数据来源。', action: '浏览研究', href: 'research/publications/' },
     { title: '银行从业者', text: '从核心概念深入专业银行框架、运营和监管资料。', action: '专业银行业务', href: 'specialist-banking/' },
     { title: '开发者与技术人员', text: '探索银行 API、金融基础设施、软件项目和技术参考。', action: 'API 指南', href: 'api-guides/' },
-    { title: '管理者与分析师', text: '比较金融机构并了解金融体系的监管与结构背景。', action: '机构比较', href: 'comparisons/' }
+    { title: '管理者与分析师', text: '比较金融机构并了解金融体系的监管与结构背景。', action: '机构比较', href: 'comparisons/' },
+    { title: '课程与专业证书', text: '浏览 200 多项学习资源，分别查看结构化课程、岗位模拟、专业证书项目和平台目录。', action: '打开学习中心', href: 'knowledge/courses/' }
   ]},
   es: { heading: 'Elija un punto de partida útil', intro: 'Una misma base de conocimiento sirve para distintas tareas. Empiece por la ruta más cercana a su objetivo.', cards: [
     { title: 'Estudiantes', text: 'Construya fundamentos de banca, finanzas y tecnología financiera con un itinerario estructurado.', action: 'Ver rutas de aprendizaje', href: 'learning-paths/' },
     { title: 'Investigadores', text: 'Encuentre publicaciones académicas, documentos de trabajo, estudios institucionales y datos.', action: 'Explorar investigación', href: 'research/publications/' },
     { title: 'Profesionales bancarios', text: 'Pase de los conceptos básicos a marcos especializados, operaciones y supervisión.', action: 'Banca especializada', href: 'specialist-banking/' },
     { title: 'Desarrolladores y especialistas tecnológicos', text: 'Descubra API bancarias, infraestructura financiera, software y referencias técnicas.', action: 'Guías de API', href: 'api-guides/' },
-    { title: 'Directivos y analistas', text: 'Compare instituciones y explore el contexto regulatorio y estructural de los sistemas financieros.', action: 'Comparaciones', href: 'comparisons/' }
+    { title: 'Directivos y analistas', text: 'Compare instituciones y explore el contexto regulatorio y estructural de los sistemas financieros.', action: 'Comparaciones', href: 'comparisons/' },
+    { title: 'Cursos y credenciales', text: 'Explore más de 200 recursos, con cursos, simulaciones laborales, certificados profesionales y catálogos de plataformas claramente separados.', action: 'Abrir centro de aprendizaje', href: 'knowledge/courses/' }
   ]},
   hi: { heading: 'उपयोगी शुरुआत चुनें', intro: 'एक ही ज्ञान आधार अलग-अलग कामों में मदद करता है। अपने उद्देश्य के सबसे करीब वाला मार्ग चुनें।', cards: [
     { title: 'विद्यार्थी', text: 'संरचित पाठ्यक्रम के माध्यम से बैंकिंग, वित्त और वित्तीय तकनीक की बुनियाद बनाएँ।', action: 'सीखने के मार्ग', href: 'learning-paths/' },
     { title: 'शोधकर्ता', text: 'शैक्षणिक प्रकाशन, कार्यपत्र, संस्थागत शोध और डेटा स्रोत खोजें।', action: 'शोध देखें', href: 'research/publications/' },
     { title: 'बैंकिंग पेशेवर', text: 'मूल अवधारणाओं से विशेषज्ञ बैंकिंग ढाँचों, संचालन और पर्यवेक्षण तक जाएँ।', action: 'विशेषज्ञ बैंकिंग', href: 'specialist-banking/' },
     { title: 'डेवलपर और तकनीकी विशेषज्ञ', text: 'बैंकिंग API, वित्तीय अवसंरचना, सॉफ्टवेयर परियोजनाएँ और तकनीकी संदर्भ खोजें।', action: 'API मार्गदर्शिकाएँ', href: 'api-guides/' },
-    { title: 'कार्यकारी और विश्लेषक', text: 'संस्थानों की तुलना करें और वित्तीय प्रणालियों का नियामकीय तथा संरचनात्मक संदर्भ समझें।', action: 'तुलनाएँ', href: 'comparisons/' }
+    { title: 'कार्यकारी और विश्लेषक', text: 'संस्थानों की तुलना करें और वित्तीय प्रणालियों का नियामकीय तथा संरचनात्मक संदर्भ समझें।', action: 'तुलनाएँ', href: 'comparisons/' },
+    { title: 'पाठ्यक्रम और पेशेवर प्रमाणपत्र', text: '200 से अधिक शिक्षण संसाधन देखें। पाठ्यक्रम, नौकरी सिमुलेशन, पेशेवर प्रमाणपत्र और मंच सूची अलग-अलग हैं।', action: 'शिक्षण केंद्र खोलें', href: 'knowledge/courses/' }
   ]},
   fr: { heading: 'Choisir un point de départ utile', intro: 'Une même base de connaissances répond à plusieurs besoins. Commencez par le parcours le plus proche de votre objectif.', cards: [
     { title: 'Étudiants', text: 'Acquérir des bases en banque, finance et technologies financières grâce à un parcours structuré.', action: 'Voir les parcours', href: 'learning-paths/' },
     { title: 'Chercheurs', text: 'Trouver des publications académiques, documents de travail, études institutionnelles et données.', action: 'Explorer la recherche', href: 'research/publications/' },
     { title: 'Professionnels bancaires', text: 'Passer des notions fondamentales aux cadres spécialisés, aux opérations et à la supervision.', action: 'Banque spécialisée', href: 'specialist-banking/' },
     { title: 'Développeurs et spécialistes techniques', text: 'Découvrir les API bancaires, infrastructures financières, projets logiciels et références techniques.', action: 'Guides API', href: 'api-guides/' },
-    { title: 'Dirigeants et analystes', text: 'Comparer les institutions et comprendre le contexte réglementaire et structurel des systèmes financiers.', action: 'Comparaisons', href: 'comparisons/' }
+    { title: 'Dirigeants et analystes', text: 'Comparer les institutions et comprendre le contexte réglementaire et structurel des systèmes financiers.', action: 'Comparaisons', href: 'comparisons/' },
+    { title: 'Cours et certifications', text: 'Explorez plus de 200 ressources, avec une distinction entre cours, simulations professionnelles, certificats et catalogues de plateformes.', action: 'Ouvrir le centre de formation', href: 'knowledge/courses/' }
   ]}
 }[locale] ?? { heading: 'Choose a useful starting point', intro: 'Start with the route closest to your goal.', cards: [] };
 
@@ -207,7 +214,7 @@ const editorialNotice = {
     .audience-pathways-heading{max-width:760px;margin-bottom:1.35rem}
     .audience-pathways-heading h2{margin:.35rem 0 .55rem;color:#172438;font-size:clamp(1.45rem,2.7vw,2.15rem);letter-spacing:-.025em}
     .audience-pathways-heading>p:last-child{margin:0;color:#596579;line-height:1.75}
-    .audience-pathways-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem}
+    .audience-pathways-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
     .audience-pathway-card{display:flex;min-width:0;flex-direction:column;align-items:flex-start;padding:1.15rem;border:1px solid #e1e6ed;background:#fff;color:#172438;text-decoration:none;transition:border-color .18s ease,transform .18s ease}
     .audience-pathway-card:hover{border-color:#b99755;transform:translateY(-2px)}
     .audience-pathway-card:focus-visible{outline:3px solid #8a682e;outline-offset:3px}

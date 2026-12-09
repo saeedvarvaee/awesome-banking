@@ -14,9 +14,9 @@ import careersMarkdown from '../../../../docs/domains/32-careers.md?raw';
 import openSourceMarkdown from '../../../../docs/domains/35-open-source.md?raw';
 
 export function getStaticPaths() {
-  // The books domain has a dedicated route at /[locale]/knowledge/books.
-  // Exclude it here to avoid generating a duplicate route for every locale.
-  const slugGuides = categories.filter((category) => category.id !== 'books');
+  // Books and courses have dedicated routes under /[locale]/knowledge/.
+  // Exclude both slugs here to avoid duplicate static routes for every locale.
+  const slugGuides = categories.filter((category) => !['books', 'courses'].includes(category.id));
   return locales.flatMap((locale) => slugGuides.map((category) => ({
     params: { locale: locale.code, slug: category.id },
     props: { category },
