@@ -16,7 +16,7 @@ const sample={capital:{cet1:125,additionalTier1:18,tier2:22,rwa:1200,conservatio
 const result=calculateRiskLab(sample);
 const fmt=(n,p=false)=>n===null?t.undefined:p?(n*100).toFixed(2)+'%':n.toLocaleString(locale,{maximumFractionDigits:2});
 ---
-<section class="risk-lab" data-risk-lab lang={locale}>
+<section class="risk-lab" data-risk-lab data-baseline={t.baseline} data-adverse={t.adverse} data-severe={t.severe} lang={locale}>
 <p class="risk-intro">{t.intro}</p>
 <div class="risk-grid">
 <fieldset><legend>{t.capital}</legend>
@@ -75,7 +75,7 @@ if(root){
    const body=root.querySelector('[data-scenarios]');
    body.replaceChildren(...r.scenarios.map((s,i)=>{
     const row=document.createElement('tr');
-    const values=[['Baseline','Adverse','Severe'][i],fmt(s.stressedLoss),fmt(s.stressedCapitalRatio,true),fmt(s.stressedLcr,true),fmt(s.capitalHeadroom)];
+    const values=[[root.dataset.baseline,root.dataset.adverse,root.dataset.severe][i],fmt(s.stressedLoss),fmt(s.stressedCapitalRatio,true),fmt(s.stressedLcr,true),fmt(s.capitalHeadroom)];
     values.forEach((v,j)=>{const cell=document.createElement(j===0?'th':'td');if(j===0)cell.scope='row';cell.textContent=v;row.append(cell);});
     return row;
    }));
