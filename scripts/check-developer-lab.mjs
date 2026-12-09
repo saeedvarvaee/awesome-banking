@@ -58,6 +58,17 @@ for (const feature of ['python', 'node', 'java', 'go', 'rust']) {
 assert.equal(config.forwardPorts.includes(4321), true, 'Astro preview port must be forwarded.');
 assert.match(config.postCreateCommand, /post-create\.sh/);
 
+for (const [file, baseUrl] of [
+  ['.lighthouserc.json', 'https://saeedvarvaee.github.io/awesome-banking/'],
+  ['.lighthouserc-pr.json', 'http://localhost:8080/'],
+]) {
+  const lighthouse = JSON.parse(await readFile(new URL('../' + file, import.meta.url), 'utf8'));
+  for (const locale of locales) {
+    assert.ok(lighthouse.ci.collect.url.includes(baseUrl + locale.code + '/developer-lab/'),
+      'Lighthouse collection is missing developer lab route: ' + file + ' / ' + locale.code);
+  }
+}
+
 const postCreate = await readFile(new URL('../.devcontainer/post-create.sh', import.meta.url), 'utf8');
 assert.match(postCreate, /npm ci/);
 assert.match(postCreate, /check:toolchain/);
