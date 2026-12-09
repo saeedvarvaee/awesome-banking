@@ -24,7 +24,14 @@
         "http://localhost:8080/zh-cn/standards-interoperability/",
         "http://localhost:8080/es/standards-interoperability/",
         "http://localhost:8080/hi/standards-interoperability/",
-        "http://localhost:8080/fr/standards-interoperability/"
+        "http://localhost:8080/fr/standards-interoperability/",
+        "http://localhost:8080/en/developer-lab/",
+        "http://localhost:8080/fa/developer-lab/",
+        "http://localhost:8080/ar/developer-lab/",
+        "http://localhost:8080/zh-cn/developer-lab/",
+        "http://localhost:8080/es/developer-lab/",
+        "http://localhost:8080/hi/developer-lab/",
+        "http://localhost:8080/fr/developer-lab/"
       ],
       "numberOfRuns": 3,
       "settings": {
