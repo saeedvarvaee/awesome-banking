@@ -68,7 +68,7 @@ const topicLabel = (id: string) => {
 const learningFormat = (resource: (typeof allCourses)[number]) => {
   const text = (resource.title + ' ' + resource.publisher + ' ' + resource.url).toLowerCase();
   if (/forage|simulation|virtual experience/.test(text)) return 'simulation';
-  if (/cfa|frm|scr\b|fmva|professional qualification|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
+  if (/cfa|frm|scr\b|fmva|professional qualification|professional certificate|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
   if (/imf online learning|finance courses|job simulations|khan academy|financial stability institute|islamic development bank institute|global association of risk professionals|quantitative economics and finance learning|acca-x|edx finance/.test(text)) return 'catalogue';
   return 'course';
 };
