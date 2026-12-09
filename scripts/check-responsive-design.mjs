@@ -39,6 +39,12 @@ assert.match(navigationCopy, /satisfies Record<LocaleCode, NavigationCopy>/,
   'Navigation copy must cover every canonical locale.');
 assert.equal((navigationCopy.match(/menu: '/g) ?? []).length, 7,
   'Mobile menu labels must be defined for all seven locales.');
+assert.equal((navigationCopy.match(/more: '/g) ?? []).length, 7,
+  'Desktop overflow labels must be defined for all seven locales.');
+assert.match(header, /class="more-navigation"/,
+  'Desktop navigation must group secondary links in an accessible overflow disclosure.');
+assert.match(header, /primaryNavigationItems/);
+assert.match(header, /secondaryNavigationItems/);
 assert.match(header, /class="language-menu"/,
   'Language switching must remain available in the compact header.');
 assert.match(navigation, /<select data-domain-jump aria-label=\{labels\.jump\}>/,
