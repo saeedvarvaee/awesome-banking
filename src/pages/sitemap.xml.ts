@@ -16,6 +16,7 @@ export const localizedRoutePaths = [
   'standards-interoperability/',
   'knowledge/standards/',
   'developer-lab/',
+  'advanced-language-ecosystem/',
   'books/',
   'comparisons/',
   'community/',
