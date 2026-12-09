@@ -24,8 +24,8 @@ The primary path is channels → integration → core platform → payment netwo
 
 ## Evidence references
 
-- CPMI, Harmonised ISO 20022 data requirements for enhancing cross-border payments: https://www.bis.org/cpmi/publ/d213.htm
-- Basel Committee, Principles for operational resilience: https://www.bis.org/bcbs/publ/d516.htm
+- CPMI, Harmonised ISO 20022 data requirements for enhancing cross-border payments: https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report
+- Basel Committee, Principles for operational resilience: https://www.bis.org/publications/202103-guidelines-principles-operational-resilience
 - SWIFT, ISO 20022: https://www.swift.com/standards/iso-20022
 
 These sources provide context for payment messaging and operational resilience. They do not certify the full logical architecture shown.
