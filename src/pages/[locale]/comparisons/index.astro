@@ -4,6 +4,7 @@ import SiteHeader from '../../../components/SiteHeader.astro';
 import { locales } from '../../../data/locales';
 import { institutionDirectories } from '../../../data/institution-directories';
 import GlobalCountryPlatform from '../../../components/GlobalCountryPlatform.astro';
+import SectionHeading from '../../../components/primitives/SectionHeading.astro';
 
 export function getStaticPaths() {
   return locales.map((item) => ({ params: { locale: item.code } }));
@@ -198,7 +199,7 @@ const indicators = [
 
     <section class="comparison-section" aria-labelledby="country-compare-title">
       <div class="comparison-container">
-        <div class="comparison-section-heading"><p class="section-kicker">01 / COUNTRY DATA</p><h2 id="country-compare-title">{t.countryTitle}</h2><p>{t.countryIntro}</p></div>
+        <SectionHeading eyebrow="01 / COUNTRY DATA" title={t.countryTitle} description={t.countryIntro} id="country-compare-title" />
         <div class="comparison-controls">
           <label><span>{t.countries}</span><select id="country-select" multiple size="8" aria-describedby="country-help"><option>{t.countriesLoading}</option></select><small id="country-help">{t.selected} · 2–8</small></label>
           <label><span>{t.indicator}</span><select id="country-indicator">{indicators.map((item) => <option value={item.id} data-unit={item.unit} data-frequency={item.frequency}>{item.label}</option>)}</select><small id="indicator-meta">{indicators[0].id} · {indicators[0].unit}</small></label>
@@ -213,7 +214,7 @@ const indicators = [
 
     <section class="comparison-section comparison-section-alt" aria-labelledby="bank-compare-title">
       <div class="comparison-container">
-        <div class="comparison-section-heading"><p class="section-kicker">02 / INSTITUTION DATA</p><h2 id="bank-compare-title">{t.bankTitle}</h2><p>{t.bankIntro}</p></div>
+        <SectionHeading eyebrow="02 / INSTITUTION DATA" title={t.bankTitle} description={t.bankIntro} id="bank-compare-title" />
         <div class="comparison-search-row">
           <label class="comparison-search-field"><span>{t.bankSearch}</span><input id="bank-search" type="search" autocomplete="off" placeholder={t.bankSearch} /></label>
           <button id="bank-search-run" type="button">{t.search}</button>
@@ -229,7 +230,7 @@ const indicators = [
 
     <section class="comparison-section" aria-labelledby="register-compare-title">
       <div class="comparison-container">
-        <div class="comparison-section-heading"><p class="section-kicker">03 / GLOBAL INSTITUTIONAL SOURCES</p><h2 id="register-compare-title">{t.registersTitle}</h2><p>{t.registersIntro}</p></div>
+        <SectionHeading eyebrow="03 / GLOBAL INSTITUTIONAL SOURCES" title={t.registersTitle} description={t.registersIntro} id="register-compare-title" />
         <label class="register-select-field"><span>{t.registerSelect}</span><select id="register-select" multiple size="8">
           {institutionDirectories.map((entry, index) => <option value={entry.id} selected={index < 2}>{entry.authority} — {entry.title}</option>)}
         </select></label>
