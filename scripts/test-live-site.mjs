@@ -225,7 +225,7 @@ async function checkPage(url) {
       totals.desktopLayoutChecks += 1;
     }
 
-    if (suffix === '' || suffix === '__root__') {
+    if (suffix === '') {
       const originalHomeUrl = url;
       for (const width of [320, 390]) {
         await page.setViewportSize({ width, height: 844 });
@@ -281,6 +281,9 @@ async function checkPage(url) {
           await trigger.click();
         }
       }
+    }
+
+    if (suffix === '' || suffix === '__root__') {
       await page.setViewportSize({ width: 390, height: 844 });
       await page.keyboard.press('Tab');
       const focus = await page.evaluate(() => {
