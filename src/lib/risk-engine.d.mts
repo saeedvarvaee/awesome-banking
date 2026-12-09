@@ -12,5 +12,5 @@ export function calculateCapital(input:CapitalInput):CapitalResult;
 export function calculateLcr(input:LiquidityInput):LiquidityResult;
 export function calculateNsfr(input:FundingInput):FundingResult;
 export function calculateExpectedLoss(input:CreditInput):CreditResult;
-export function calculateRiskLab(input:RiskLabInput):{capital:CapitalResult;liquidity:LiquidityResult;funding:FundingResult;credit:CreditResult;scenarios:StressResult[]};
+export function calculateRiskLab(input:RiskLabInput,scenarios?:ReadonlyArray<{name:string;pdMultiplier:number;lgdMultiplier:number;eadMultiplier:number;rwaIncrease:number;depositRunoff:number;liquidityLossShare:number;inflowRetention:number}>):{capital:CapitalResult;liquidity:LiquidityResult;funding:FundingResult;credit:CreditResult;scenarios:StressResult[]};
 export const educationalScenarios:ReadonlyArray<Record<string,number|string>>;
