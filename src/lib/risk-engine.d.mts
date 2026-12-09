@@ -7,10 +7,11 @@ export interface CapitalResult { cet1Ratio:number|null; tier1Ratio:number|null; 
 export interface LiquidityResult { cappedInflows:number; netOutflows:number; lcr:number|null; }
 export interface FundingResult { nsfr:number|null; surplus:number; }
 export interface CreditResult { expectedLoss:number; pd:number; lgd:number; ead:number; }
+export interface StressScenario { name:string; pdMultiplier:number; lgdMultiplier:number; eadMultiplier:number; rwaIncrease:number; depositRunoff:number; liquidityLossShare:number; inflowRetention:number; }
 export interface StressResult { name:string; stressedLoss:number; additionalLoss:number; stressedCapitalRatio:number|null; stressedLcr:number|null; capitalHeadroom:number; }
 export function calculateCapital(input:CapitalInput):CapitalResult;
 export function calculateLcr(input:LiquidityInput):LiquidityResult;
 export function calculateNsfr(input:FundingInput):FundingResult;
 export function calculateExpectedLoss(input:CreditInput):CreditResult;
-export function calculateRiskLab(input:RiskLabInput,scenarios?:ReadonlyArray<{name:string;pdMultiplier:number;lgdMultiplier:number;eadMultiplier:number;rwaIncrease:number;depositRunoff:number;liquidityLossShare:number;inflowRetention:number}>):{capital:CapitalResult;liquidity:LiquidityResult;funding:FundingResult;credit:CreditResult;scenarios:StressResult[]};
-export const educationalScenarios:ReadonlyArray<Record<string,number|string>>;
+export function calculateRiskLab(input:RiskLabInput,scenarios?:ReadonlyArray<StressScenario>):{capital:CapitalResult;liquidity:LiquidityResult;funding:FundingResult;credit:CreditResult;scenarios:StressResult[]};
+export const educationalScenarios:ReadonlyArray<StressScenario>;
