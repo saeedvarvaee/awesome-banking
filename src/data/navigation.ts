@@ -12,6 +12,7 @@ export interface NavigationCopy {
   comparisons: string;
   apiGuides: string;
   menu: string;
+  more: string;
   search: string;
   primaryNavigation: string;
 }
@@ -29,6 +30,7 @@ const navigationCopy = {
     comparisons: 'Country Indicators Comparison',
     apiGuides: 'API Guides',
     menu: 'Menu',
+    more: 'More',
     search: 'Search',
     primaryNavigation: 'Primary navigation',
   },
@@ -44,6 +46,7 @@ const navigationCopy = {
     comparisons: 'مقایسه شاخص‌های کشورها',
     apiGuides: 'راهنمای API',
     menu: 'فهرست',
+    more: 'بیشتر',
     search: 'جست‌وجو',
     primaryNavigation: 'پیمایش اصلی',
   },
@@ -59,6 +62,7 @@ const navigationCopy = {
     comparisons: 'مقارنة مؤشرات الدول',
     apiGuides: 'أدلة API',
     menu: 'القائمة',
+    more: 'المزيد',
     search: 'بحث',
     primaryNavigation: 'التنقل الرئيسي',
   },
@@ -74,6 +78,7 @@ const navigationCopy = {
     comparisons: '国家指标比较',
     apiGuides: 'API 指南',
     menu: '菜单',
+    more: '更多',
     search: '搜索',
     primaryNavigation: '主导航',
   },
@@ -89,6 +94,7 @@ const navigationCopy = {
     comparisons: 'Comparación de indicadores por país',
     apiGuides: 'Guías API',
     menu: 'Menú',
+    more: 'Más',
     search: 'Buscar',
     primaryNavigation: 'Navegación principal',
   },
@@ -104,6 +110,7 @@ const navigationCopy = {
     comparisons: 'देशों के संकेतकों की तुलना',
     apiGuides: 'API मार्गदर्शिकाएँ',
     menu: 'मेनू',
+    more: 'अधिक',
     search: 'खोजें',
     primaryNavigation: 'मुख्य नेविगेशन',
   },
@@ -119,6 +126,7 @@ const navigationCopy = {
     comparisons: 'Comparaison des indicateurs des pays',
     apiGuides: 'Guides API',
     menu: 'Menu',
+    more: 'Plus',
     search: 'Rechercher',
     primaryNavigation: 'Navigation principale',
   },
