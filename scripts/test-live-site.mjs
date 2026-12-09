@@ -353,8 +353,11 @@ async function checkCourseCatalogue(locale) {
     const options = async control => control.locator('option').evaluateAll(nodes =>
       nodes.map(node => node.value).filter(value => value && value !== 'all'),
     );
-    for (const value of await options(controls.format)) {
+    const formatOptions = await options(controls.format);
+    const formatSummary = await page.locator('.format-stat strong').allTextContents();
+    for (const [index, value] of formatOptions.entries()) {
       await verifyFilter(controls.format, value, 'data-format', 'learning format', value === 'simulation' || value === 'course');
+      if (Number(formatSummary[index]) !== await visibleCount()) fail(url, 'format summary count does not match records for "' + value + '"');
     }
     for (const value of await options(controls.topic)) {
       await verifyFilter(controls.topic, value, 'data-topic', 'subject');
