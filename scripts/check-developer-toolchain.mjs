@@ -7,7 +7,7 @@ const checks = [
   ['javac', ['-version'], /javac\s+/],
   ['node', ['--version'], /^v\d+\./],
   ['npm', ['--version'], /^\d+\./],
-  ['npx', ['--no-install', 'tsc', '--version'], /Version\s+\d+\./],
+  ['./node_modules/.bin/tsc', ['--version'], /Version\s+\d+\./],
   ['go', ['version'], /go version go/],
   ['rustc', ['--version'], /rustc\s+/],
   ['cargo', ['--version'], /cargo\s+/],
