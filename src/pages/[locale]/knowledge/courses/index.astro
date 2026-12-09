@@ -100,8 +100,6 @@ const formatCounts = {
   credential: allCourses.filter((resource) => learningFormat(resource) === 'credential').length,
   catalogue: allCourses.filter((resource) => learningFormat(resource) === 'catalogue').length,
 };
-const topicLabel = (id: string) => topics.find((item) => item.id === id)?.label ?? id;
-const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : status === 'paid' ? t.paidBadge : status === 'conditional' ? t.conditionalBadge : t.unknownBadge;
 ---
 <BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro} canonicalPath={base + locale + '/knowledge/courses/'}>
   <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'होम' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'حول المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
