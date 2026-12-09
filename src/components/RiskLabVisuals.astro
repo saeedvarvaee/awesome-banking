@@ -1,10 +1,22 @@
 ---
-const { result, t } = Astro.props;
-const capitalValues = { cet1: result.capital.cet1Ratio, at1: result.capital.tier1Ratio === null ? 0 : result.capital.tier1Ratio - (result.capital.cet1Ratio ?? 0), tier2: result.capital.totalCapitalRatio === null ? 0 : result.capital.totalCapitalRatio - (result.capital.tier1Ratio ?? 0) };
+import { calculateRiskLab } from '../lib/risk-engine.mjs';
+interface Props {
+  result: ReturnType<typeof calculateRiskLab>;
+  t: Record<string, string>;
+}
+const { result, t } = Astro.props as Props;
+const cet1 = result.capital.cet1Ratio ?? 0;
+const tier1 = result.capital.tier1Ratio ?? 0;
+const total = result.capital.totalCapitalRatio ?? 0;
+const capitalValues = {
+  cet1,
+  at1: Math.max(0, tier1 - cet1),
+  tier2: Math.max(0, total - tier1),
+};
 const totalCapital = capitalValues.cet1 + capitalValues.at1 + capitalValues.tier2;
 const liquidityMax = Math.max(result.liquidity.eligibleHqla, result.liquidity.netOutflows, 1);
-const fmt = (value) => value === null ? '—' : Number(value).toLocaleString(undefined, { maximumFractionDigits: 2 });
-const fmtRatio = (value) => value === null ? '—' : (value * 100).toFixed(2) + '%';
+const fmt = (value: number | null): string => value === null ? '—' : Number(value).toLocaleString(undefined, { maximumFractionDigits: 2 });
+const fmtRatio = (value: number | null): string => value === null ? '—' : (value * 100).toFixed(2) + '%';
 ---
 <section class="risk-visuals" aria-label={t.ratios}>
   <article class="risk-chart">
