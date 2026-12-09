@@ -1,10 +1,10 @@
 ---
-import BaseLayout from '../../../../../layouts/BaseLayout.astro';
-import SiteHeader from '../../../../../components/SiteHeader.astro';
-import PageHero from '../../../../../components/primitives/PageHero.astro';
-import StandardsInteroperabilityExplorer from '../../../../../components/StandardsInteroperabilityExplorer.astro';
-import { locales } from '../../../../../data/locales';
-import { getStandardsExplorerCopy } from '../../../../../data/standards-interoperability';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../../components/SiteHeader.astro';
+import PageHero from '../../../../components/primitives/PageHero.astro';
+import StandardsInteroperabilityExplorer from '../../../../components/StandardsInteroperabilityExplorer.astro';
+import { locales } from '../../../../data/locales';
+import { getStandardsExplorerCopy } from '../../../../data/standards-interoperability';
 
 export function getStaticPaths() {
   return locales.map((locale) => ({ params: { locale: locale.code } }));
