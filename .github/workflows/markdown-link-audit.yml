@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - qa/markdown-link-audit-2026-12-06
+      - qa/learning-center-validation
     paths:
       - 'docs/**/*.md'
       - 'README*.md'
