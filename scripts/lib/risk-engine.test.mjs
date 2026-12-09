@@ -29,3 +29,15 @@ test('risk lab scenarios are deterministic and ordered',()=>{
  assert.deepEqual(a,b);assert.deepEqual(a.scenarios.map(x=>x.name),['Baseline','Adverse','Severe']);
  assert.ok(a.scenarios[2].stressedCapitalRatio<=a.scenarios[0].stressedCapitalRatio);
 });
+
+test('seven localized routes and sitemap entry are declared', async () => {
+ const { readFile } = await import('node:fs/promises');
+ const page = await readFile(new URL('../../src/pages/[locale]/risk-lab/index.astro', import.meta.url), 'utf8');
+ const component = await readFile(new URL('../../src/components/RiskLab.astro', import.meta.url), 'utf8');
+ const sitemap = await readFile(new URL('../../src/pages/sitemap.xml.ts', import.meta.url), 'utf8');
+ for (const locale of ['en','fa','ar','zh-cn','es','hi','fr']) assert.match(page, new RegExp("(^|\\\\n)" + locale + ":|['\\\"]" + locale + "['\\\"]:"));
+ assert.match(page, /getStaticPaths/);
+ assert.match(component, /data-field="cet1"/);
+ assert.match(component, /data-export/);
+ assert.match(sitemap, /'risk-lab\\/'/);
+});
