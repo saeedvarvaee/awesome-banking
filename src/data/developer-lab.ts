@@ -138,7 +138,7 @@ export const developerTracks: DeveloperTrack[] = [
   },
 ];
 
-const copy: Record<LocaleCode, DeveloperLabCopy> = {
+const copy: Record<LocaleCode, Omit<DeveloperLabCopy, 'languageKind' | 'databaseKind' | 'trackPrerequisites' | 'installSteps'>> = {
   en: {
     title: 'Programming Languages & Developer Lab',
     description: 'Install, configure and use the core programming languages and database tools behind modern banking, fintech, financial data and software engineering.',
@@ -476,5 +476,7 @@ const localizedSetup: Record<LocaleCode, Pick<DeveloperLabCopy, 'languageKind' |
 
 export function getDeveloperLabCopy(locale: string): DeveloperLabCopy {
   const key = locale as LocaleCode;
-  return { ...(copy[key] ?? copy.en), ...localizedSetup[key] ?? localizedSetup.en };
+  const pageCopy = copy[key] ?? copy.en;
+  const setupCopy = localizedSetup[key] ?? localizedSetup.en;
+  return { ...pageCopy, ...setupCopy };
 }
