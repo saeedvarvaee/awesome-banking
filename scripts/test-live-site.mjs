@@ -17,6 +17,7 @@ const sampleSuffixes = new Set([
   'knowledge/',
   'resources/',
   'knowledge/books/',
+  'knowledge/courses/',
   'books/',
   'comparisons/',
   'institution-registers/',
@@ -65,6 +66,7 @@ const totals = {
   languageSwitchChecks: 0,
   screenshots: 0,
   searchBehaviorChecks: 0,
+  courseFilterChecks: 0,
   pageErrors: 0,
   axeCritical: 0,
   axeSerious: 0,
@@ -313,6 +315,87 @@ await checkSearchBehavior('fa', [
   { value: 'بازل', expected: 'some' },
   { value: 'عبارت-ناموجود-۹۸۴۲', expected: 'none' },
 ]);
+async function checkCourseCatalogue(locale) {
+  const url = new URL(locale + '/knowledge/courses/', base).toString();
+  const page = await context.newPage();
+  try {
+    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!response || response.status() !== 200) {
+      fail(url, 'course catalogue route did not return HTTP 200');
+      return;
+    }
+    const cards = page.locator('[data-card]');
+    const initialTotal = await cards.count();
+    if (initialTotal < 20) fail(url, 'course catalogue has fewer than 20 individually listed learning records: ' + initialTotal);
+    const format = page.locator('[data-format]');
+    const topic = page.locator('[data-topic]');
+    const provider = page.locator('[data-provider]');
+    const certificate = page.locator('[data-certificate]');
+    const access = page.locator('[data-access]');
+    const search = page.locator('[data-search]');
+    const countLabel = page.locator('[data-count]');
+    const visibleCount = async () => page.locator('[data-card]:visible').count();
+    const assertCount = async (control, value, label) => {
+      await control.selectOption(value);
+      const visible = await visibleCount();
+      if (visible < 1) fail(url, label + ' filter returned no records for expected populated value "' + value + '"');
+      totals.courseFilterChecks += 1;
+      return visible;
+    };
+    await assertCount(format, 'simulation', 'learning-format');
+    const simulationVisible = await visibleCount();
+    const simulationTypes = await page.locator('[data-card]:visible').evaluateAll(nodes => nodes.every(node => node.getAttribute('data-format') === 'simulation'));
+    if (!simulationTypes) fail(url, 'simulation filter returned a non-simulation record');
+    await format.selectOption('course');
+    if ((await visibleCount()) < 1) fail(url, 'structured-course filter returned no records');
+    const courseTypes = await page.locator('[data-card]:visible').evaluateAll(nodes => nodes.every(node => node.getAttribute('data-format') === 'course'));
+    if (!courseTypes) fail(url, 'structured-course filter returned a non-course record');
+    totals.courseFilterChecks += 1;
+    await format.selectOption('all');
+    await assertCount(topic, 'banking', 'subject');
+    const topicValue = await page.locator('[data-card]:visible').evaluateAll(nodes => nodes.every(node => node.getAttribute('data-topic') === 'banking'));
+    if (!topicValue) fail(url, 'subject filter returned a record outside the selected subject');
+    const providerOption = await page.locator('[data-provider] option:not([value="all"])').first().getAttribute('value');
+    if (providerOption) {
+      await assertCount(provider, providerOption, 'provider');
+      const providerMatch = await page.locator('[data-card]:visible').evaluateAll((nodes, value) => nodes.every(node => node.getAttribute('data-provider') === value), providerOption);
+      if (!providerMatch) fail(url, 'provider filter returned a record from another provider');
+    } else fail(url, 'provider filter has no selectable providers');
+    await provider.selectOption('all');
+    await assertCount(certificate, 'free', 'certificate');
+    const certificateMatch = await page.locator('[data-card]:visible').evaluateAll(nodes => nodes.every(node => node.getAttribute('data-certificate') === 'free'));
+    if (!certificateMatch) fail(url, 'free-certificate filter returned a record with another certificate status');
+    await certificate.selectOption('all');
+    await assertCount(access, 'free', 'access');
+    const accessMatch = await page.locator('[data-card]:visible').evaluateAll(nodes => nodes.every(node => node.getAttribute('data-access') === 'free'));
+    if (!accessMatch) fail(url, 'free-access filter returned a record with another access status');
+    await access.selectOption('all');
+    await search.fill('Citi');
+    if ((await visibleCount()) < 1) fail(url, 'course search could not find the individually listed Citi simulation');
+    totals.courseFilterChecks += 1;
+    await search.fill('no-such-course-term-xyz-94721');
+    if ((await visibleCount()) !== 0) fail(url, 'course search did not return an empty result for a unique absent term');
+    await search.fill('');
+    await format.selectOption('all');
+    await topic.selectOption('all');
+    await provider.selectOption('all');
+    await certificate.selectOption('all');
+    await access.selectOption('all');
+    const restored = await visibleCount();
+    if (restored !== initialTotal) fail(url, 'resetting filters restored ' + restored + ' of ' + initialTotal + ' catalogue records');
+    if (!(await countLabel.innerText()).includes(String(initialTotal))) fail(url, 'live catalogue result count does not match the restored record count');
+    const bookLeak = await page.locator('[data-card]').evaluateAll(nodes => nodes.some(node => /statistical learning|textbook|book companion/i.test(node.getAttribute('data-title') ?? '')));
+    if (bookLeak) fail(url, 'book/reference record leaked into the course catalogue');
+    const invalidImages = await page.locator('[data-card] img').evaluateAll(images => images.filter(image => !image.getAttribute('src') || !image.hasAttribute('width') || !image.hasAttribute('height')).map(image => image.outerHTML));
+    if (invalidImages.length) fail(url, 'course artwork is missing a source or intrinsic dimensions: ' + invalidImages.slice(0, 3).join(' | '));
+    if (simulationVisible < 1) fail(url, 'simulation catalogue unexpectedly empty');
+  } catch (error) {
+    fail(url, 'course catalogue behavior test exception: ' + String(error?.message ?? error));
+  } finally {
+    await page.close();
+  }
+}
+for (const locale of expectedLocales.keys()) await checkCourseCatalogue(locale);
 await browser.close();
 
 const report = {
