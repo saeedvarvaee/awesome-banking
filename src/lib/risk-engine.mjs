@@ -105,3 +105,40 @@ export function calculateRiskLab(input, scenarios = educationalScenarios) {
   });
   return { capital, liquidity, funding, credit, scenarios: calculatedScenarios };
 }
+
+export function serializeRiskLabCsv(result) {
+  if (!result || typeof result !== 'object' || !result.capital || !result.liquidity || !result.funding || !result.credit || !Array.isArray(result.scenarios)) {
+    throw new TypeError('A complete risk-lab result is required for CSV export.');
+  }
+  const rows = [
+    ['section', 'scenario', 'metric', 'value', 'unit'],
+    ['capital', '', 'CET1 ratio', result.capital.cet1Ratio, 'ratio'],
+    ['capital', '', 'Tier 1 ratio', result.capital.tier1Ratio, 'ratio'],
+    ['capital', '', 'Total capital ratio', result.capital.totalCapitalRatio, 'ratio'],
+    ['capital', '', 'CET1 surplus or shortfall', result.capital.cet1Surplus, 'input currency units'],
+    ['capital', '', 'Tier 1 surplus or shortfall', result.capital.tier1Surplus, 'input currency units'],
+    ['capital', '', 'Total capital surplus or shortfall', result.capital.totalCapitalSurplus, 'input currency units'],
+    ['capital', '', 'Reverse-stress loss threshold proxy', result.capital.reverseStressLossThreshold, 'input currency units'],
+    ['liquidity', '', 'Eligible HQLA', result.liquidity.eligibleHqla, 'input currency units'],
+    ['liquidity', '', 'Capped eligible inflows', result.liquidity.cappedInflows, 'input currency units'],
+    ['liquidity', '', 'Net cash outflows', result.liquidity.netOutflows, 'input currency units'],
+    ['liquidity', '', 'LCR', result.liquidity.lcr, 'ratio'],
+    ['funding', '', 'NSFR', result.funding.nsfr, 'ratio'],
+    ['funding', '', 'ASF less RSF', result.funding.surplus, 'input currency units'],
+    ['credit', '', 'Simplified expected loss', result.credit.expectedLoss, 'input currency units'],
+    ['credit', '', 'Probability of default', result.credit.pd, 'probability'],
+    ['credit', '', 'Loss given default', result.credit.lgd, 'probability'],
+    ['credit', '', 'Exposure at default', result.credit.ead, 'input currency units'],
+    ...result.scenarios.flatMap((scenario) => [
+      ['stress', scenario.name, 'Stressed credit loss', scenario.stressedLoss, 'input currency units'],
+      ['stress', scenario.name, 'Additional credit loss', scenario.additionalLoss, 'input currency units'],
+      ['stress', scenario.name, 'Stressed CET1 ratio', scenario.stressedCapitalRatio, 'ratio'],
+      ['stress', scenario.name, 'Stressed LCR', scenario.stressedLcr, 'ratio'],
+      ['stress', scenario.name, 'CET1 surplus or shortfall', scenario.capitalHeadroom, 'input currency units'],
+    ]),
+  ];
+  return rows.map((row) => row.map((value) => {
+    const text = value === null || value === undefined ? '' : String(value);
+    return '"' + text.replaceAll('"', '""') + '"';
+  }).join(',')).join('\\r\\n');
+}
