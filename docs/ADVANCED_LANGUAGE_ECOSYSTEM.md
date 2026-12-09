@@ -26,6 +26,13 @@ The entries are specialist learning routes. Inclusion does not imply that a lang
 - **Move** has network-specific implementations. Aptos CLI and Sui CLI are not interchangeable. Verify Aptos with `aptos --version` and compile its package with `aptos move compile`; for Sui, verify with `sui --version` and build with `sui move build`.
 - **Cairo** is designed for provable computation and is the smart-contract language of Starknet. Scarb is its package/build tool.
 
+
+### Toolchain examples
+
+Scala CLI can be installed from its official installer page. On macOS or Linux, the upstream quick-start command is `curl -sSLf https://scala-cli.virtuslab.org/get | sh`; on Windows, the official guide documents WinGet. Verify with `scala-cli version`, then run a file with `scala-cli run BankingLab.scala`.
+
+For Cairo, install Scarb using the official [Scarb download and installation guide](https://docs.swmansion.com/scarb/download). The guide documents asdf, a supported installation script for macOS/Linux, and manual Windows installation. Verify with `scarb --version`, create a package with `scarb new banking_lab`, then build with `scarb build`.
+
 ## Safety and execution boundaries
 
 All sample values are synthetic. Do not place customer data, payment credentials, production endpoints, seed phrases or private keys in examples, browser sandboxes, public repositories or test logs.
