@@ -2,6 +2,7 @@
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../../components/SiteHeader.astro';
 import { resources } from '../../../../data/knowledge';
+import { additionalCourses } from '../../../../data/additional-courses';
 import { locales } from '../../../../data/locales';
 
 export function getStaticPaths() {
@@ -11,7 +12,7 @@ export function getStaticPaths() {
 const locale = (Astro.params.locale ?? 'en') as string;
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
-const allCourses = resources.filter((resource) => resource.categories.includes('courses') && resource.type === 'learning');
+const allCourses = [...resources.filter((resource) => resource.categories.includes('courses') && resource.type === 'learning'), ...additionalCourses];
 const topics = [
   { id: 'banking', label: 'Banking & Central Banking', test: /bank|central bank|monetary|financial inclusion|financial sector/i },
   { id: 'markets', label: 'Markets & Investments', test: /market|investment|portfolio|securities|trading|valuation|capital/i },
