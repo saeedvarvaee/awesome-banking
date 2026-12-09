@@ -279,6 +279,24 @@ These programmes are included for career relevance. They are not free-certificat
 | Financial markets | [ACI Financial Markets](https://www.acifma.com/) | FX, money markets and dealing |
 | Securities and wealth | [CISI](https://www.cisi.org/) | Capital markets, wealth and investment operations |
 
+### Additional individually verified online courses
+
+The following records point to individual course pages rather than platform homepages. Access and certificate labels describe the provider information reviewed on 9 December 2026 and can change. A free audit is not the same as a free verified certificate.
+
+- [BIS–IMF Supervisory and Regulatory Online Course for Banking Supervisors](https://www.imf.org/en/capacity-development/training/icdtc/courses/sroc) — IMF/BIS online training for eligible central-bank and supervisory-agency staff. Covers core supervisory principles, regulatory capital, risk weighting and prudential tools. Institutional eligibility applies; certificate terms are not stated.
+- [Macroeconomics of Climate — Climate Risks for the Financial Sector](https://www.imf.org/en/capacity-development/training/icdtc/courses/mcx-crfs) — IMF online course for public officials, covering climate-related financial information, supervisory frameworks, stress testing and central-bank operations. Access is subject to eligibility and application.
+- [Organisations and the Financial System](https://www.open.edu/openlearn/money-business/organisations-and-the-financial-system/) — Open University, free 8-hour course on organisational finance, funding sources, business financing and stock and bond issuance. The publisher page does not confirm a completion certificate.
+- [Introduction to Financial Engineering and Risk Management](https://www.coursera.org/learn/financial-engineering-intro) — Columbia University via Coursera; derivatives, securities, probability, financial modelling and risk modelling. Certificate access is subject to Coursera's paid plan or subscription terms.
+- [Economics of Money and Banking](https://www.coursera.org/learn/money-banking) — Columbia University via Coursera; financial systems, international finance, payments, liquidity, derivatives, bank balance sheets and capital markets. Certificate access is subject to paid plan or subscription terms.
+- [Understanding Financial Markets](https://www.coursera.org/learn/understanding-financial-markets) — University of Geneva via Coursera; equities, investments, risk analysis, portfolio management, banking and financial policy. Certificate access is subject to paid plan or subscription terms.
+- [Fintech: Overview of the Fintech Sector](https://www.edx.org/learn/fintech/the-university-of-texas-at-austin-fintech-overview-of-the-fintech-sector) — University of Texas at Austin via edX; financial-sector value creation, fintech models, emerging technology and regulation. Free audit; verified certificate paid.
+- [Fintech: AI and Machine Learning in the Financial Industry](https://www.edx.org/learn/economics/the-university-of-texas-at-austin-fintech-machine-learning-and-finance) — University of Texas at Austin via edX; machine learning, credit decisions, predictive models, robo-advisory and quantitative investing. Free audit; verified certificate paid.
+- [Fintech: IoT and APIs in the Financial Industry](https://www.edx.org/learn/economics/the-university-of-texas-at-austin-fintech-iot-and-apis-in-the-financial-indutry) — University of Texas at Austin via edX; APIs, open banking, insurtech, payment processing and IoT. Free audit; verified certificate paid.
+- [Introduction to FinTech](https://www.edx.org/learn/fintech/university-of-hong-kong-introduction-to-fintech) — University of Hong Kong via edX; money and payments, digital and alternative finance, blockchain, AI, big data, regulation and RegTech. Free audit; verified certificate paid.
+- [Blockchain and FinTech: Basics, Applications, and Limitations](https://www.edx.org/learn/blockchain/university-of-hong-kong-blockchain-and-fintech-basics-applications-and-limitations) — University of Hong Kong via edX; blockchain design, cryptographic foundations, distributed-ledger platforms, financial applications and limitations. Audit access; verified certificate paid.
+- [FinTech Technologies](https://www.edx.org/learn/fintech/university-of-hong-kong-fintech-technologies) — University of Hong Kong via edX; AI, machine learning, NLP, big data, insurtech, robo-advisory, green finance, blockchain, CBDCs, cybersecurity, RegTech and SupTech. Free audit; verified certificate paid. Registration restrictions apply in certain jurisdictions, including Iran.
+- [FinTech Ethics and Risks](https://www.edx.org/learn/fintech/university-of-hong-kong-fintech-ethics-and-risks) — University of Hong Kong via edX; ethics and regulation of AI, blockchain, cryptoassets, RegTech, payments, crowdfunding and P2P lending. Free audit; verified certificate paid.
+
 ### 14. Finance job simulations and practical projects
 
 Virtual simulations are useful for testing whether you can apply concepts to a realistic workflow. They are not equivalent to a job, internship, regulated qualification or professional licence.
@@ -291,6 +309,31 @@ Virtual simulations are useful for testing whether you can apply concepts to a r
 - [PwC — Forage](https://www.theforage.com/) — audit, assurance, tax, consulting and financial analysis simulations.
 - [KPMG — Forage](https://www.theforage.com/) — audit, risk, advisory and data-oriented simulations.
 - [Deloitte — Forage](https://www.theforage.com/) — consulting, analytics, risk and financial-services simulations.
+**Individually verified banking and finance simulations**
+
+These are job simulations, not academic courses or professional qualifications. The provider describes them as free and self-paced and lists a completion certificate. They are separate records because each has its own employer programme and destination page.
+
+- [Investment Banking — Citi](https://www.theforage.com/simulations/citi/investment-banking-9wcw) — company analysis, valuation, financial modelling and client recommendations.
+- [Banking & Finance — White & Case](https://www.theforage.com/simulations/white-case/banking-finance-qmbm) — bond issuance, debt programmes, equity-linked transactions and securities documentation.
+- [Private Equity and Finance — Weil](https://www.theforage.com/simulations/weil-uk/private-equity-finance-iekl) — private equity, banking and finance, restructuring and transaction analysis.
+- [Global Markets Sales and Trading Analyst — Bank of America](https://www.theforage.com/simulations/bank-of-america/sales-and-trading-analyst-i5jo) — market analysis, client strategy and sales-and-trading decisions.
+- [Demystifying Private Equity — Vista Equity Partners](https://www.theforage.com/simulations/vista-equity-partners/demystifying-private-equity-xzrs) — financial statements, diligence, investment risks and deal insights.
+- [Investment Banking — Bank of America](https://www.theforage.com/simulations/bank-of-america/investment-banking-bwp7) — company analysis, M&A screening, DCF, debt capital markets and financial modelling.
+- [Investment Management — Fidelity International](https://www.theforage.com/simulations/fidelity-international/investment-management-bqoj) — investment-management fundamentals, asset types, processes and portfolio work.
+- [Credit Analyst — Standard Chartered](https://www.theforage.com/simulations/standardchartered/banking-coverage-kr4i) — client credit review, accounting, quantitative analysis and risk assessment.
+- [Public and Private Credit — PGIM](https://www.theforage.com/simulations/pgim/fixed-income-fqv9) — credit research, fixed income, portfolio analysis and client advisory.
+- [Risk — Goldman Sachs](https://www.theforage.com/simulations/goldman-sachs/risk-ljdz) — portfolio risk assessment, quantitative analysis and risk mitigation.
+- [Internal Audit — Goldman Sachs](https://www.theforage.com/simulations/goldman-sachs/internal-audit-j8c6) — audit work, analytical thinking and risk assessment in a financial institution.
+- [PNC: Key Roles and Business Segments](https://www.theforage.com/simulations/pnc/key-roles-and-business-segments-0sqm) — bank business segments, job families and customer-facing roles.
+- [Banking at PNC: Building Career Skills](https://www.theforage.com/simulations/pnc/banking-at-pnc-building-career-skills-pd92) — relationship management, portfolio-associate work and data-driven banking decisions.
+- [Derivatives and Structured Finance Law — A&O Shearman](https://www.theforage.com/simulations/a-o-shearman/derivatives-structured-finance-law-uzq5) — legal documentation and analysis for derivatives and structured-finance transactions.
+- [Understanding the Deal Lifecycle — Vista Equity Partners](https://www.theforage.com/simulations/vista-equity-partners/understanding-the-private-equity-deal-lifecycle-at-vista-equity-partners-tlv0) — private-equity deal management, valuation and cross-functional execution.
+- [Aviation Finance and Leasing — Norton Rose Fulbright](https://www.theforage.com/simulations/norton-rose-fulbright-uk/aviation-finance-leasing-zuxj) — aircraft operating leases, conditions precedent and finance documentation.
+- [Financial Services Regulation — Herbert Smith Freehills Kramer](https://www.theforage.com/simulations/herbert-smith-freehills-kramer/financial-services-regulation-w9cf) — regulatory investigations, incident response and regulator briefings.
+- [UK ESG — White & Case](https://www.theforage.com/simulations/white-case/esg-vbzm) — ESG risk assessment and sustainability considerations in an acquisition.
+- [US Debt Finance — White & Case](https://www.theforage.com/simulations/white-case/us-debt-finance-8lst) — lender comparisons, debt-finance documentation and transaction management.
+- [Capital Markets — Latham & Watkins](https://www.theforage.com/simulations/latham-watkins/capital-markets-qn3h) — securities transactions, investment analysis and capital-markets legal work.
+
 
 ### 15. Course platforms and discovery directories
 
