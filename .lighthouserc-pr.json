@@ -31,7 +31,7 @@
         "http://localhost:8080/zh-cn/developer-lab/",
         "http://localhost:8080/es/developer-lab/",
         "http://localhost:8080/hi/developer-lab/",
-        "http://localhost:8080/fr/developer-lab/",
+        "http://localhost:8080/fr/developer-lab/"
       ],
       "numberOfRuns": 3,
       "settings": {
