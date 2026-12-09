@@ -319,6 +319,10 @@ async function checkCourseCatalogue(locale) {
   const url = new URL(locale + '/knowledge/courses/', base).toString();
   const page = await context.newPage();
   try {
+    const hubUrl = new URL(locale + '/knowledge/', base).toString();
+    const hubResponse = await page.goto(hubUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!hubResponse || hubResponse.status() !== 200) fail(hubUrl, 'knowledge hub route did not return HTTP 200');
+    if (await page.locator('a[href="' + url + '"]').count() !== 1) fail(hubUrl, 'knowledge hub does not expose exactly one learning-centre link for this locale');
     const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!response || response.status() !== 200) {
       fail(url, 'course catalogue route did not return HTTP 200');
