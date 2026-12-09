@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => readFile(path.join(root, file), 'utf8');
 const knowledge = await read('src/data/knowledge.ts');
+const additionalCourses = await read('src/data/additional-courses.ts');
 const publications = JSON.parse(await read('src/data/research-publications.json'));
 const software = JSON.parse(await read('src/data/software-comparison.json'));
 const openSourceProjects = JSON.parse(await read('src/data/open-source-projects.json'));
@@ -41,6 +42,13 @@ const entries = [];
 let knowledgeIndex = 0;
 for (const match of knowledge.matchAll(/\burl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
   entries.push({ id: 'knowledge-resource-' + (++knowledgeIndex), title: 'Knowledge resource ' + knowledgeIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'resource' });
+}
+let additionalIndex = 0;
+for (const match of additionalCourses.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?title:\s*'([^']+)'[\s\S]*?url:\s*'([^']+)'[\s\S]*?\}/g)) {
+  const [, id, title, url] = match;
+  entries.push({ id, title, url, catalogue: 'additional-learning-resources', linkType: 'resource' });
+  const image = match[0].match(/\bimageUrl:\s*'([^']+)'/);
+  if (image) entries.push({ id: id + '::image', title: title + ' — artwork', url: image[1], catalogue: 'additional-learning-artwork', linkType: 'image' });
 }
 let evidenceIndex = 0;
 for (const match of knowledge.matchAll(/\bevidenceUrl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
