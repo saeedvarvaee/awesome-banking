@@ -43,7 +43,7 @@ test('explorer route is generated for every canonical locale and uses the existi
   assert.match(page, /canonicalPath=\{import\.meta\.env\.BASE_URL \+ locale \+ '\/architecture-explorer\/'\}/);
   assert.match(page, /PageHero/);
   assert.match(page, /BankingArchitectureExplorer/);
-  assert.match(sitemap, /'architecture-explorer\\//);
+  assert.match(sitemap, /'architecture-explorer\//);
 });
 
 test('primary navigation includes a localized architecture explorer destination', () => {
