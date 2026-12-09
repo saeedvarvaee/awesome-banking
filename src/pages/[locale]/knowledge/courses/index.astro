@@ -109,7 +109,7 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
     <section class="learning-hero">
       <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
       <div class="hero-inner">
-        <a class="back-link" href={base + locale + '/knowledge/'}>← {locale === 'fa' ? 'مرکز دانش' : locale === 'ar' ? 'مركز المعرفة' : locale === 'zh-cn' ? '知识中心' : locale === 'es' ? 'Centro de conocimiento' : locale === 'hi' ? 'ज्ञान केंद्र' : locale === 'fr' ? 'Centre de connaissances' : 'Knowledge Hub'}</a>
+        <a class="back-link" href={base + locale + '/knowledge/'}>{rtl ? '→' : '←'} {ui.back}</a>
         <p class="eyebrow">{t.kicker}</p>
         <h1>{t.title}</h1>
         <p class="hero-copy">{t.intro}</p>
