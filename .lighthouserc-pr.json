@@ -17,7 +17,14 @@
         "http://localhost:8080/zh-cn/architecture-explorer/",
         "http://localhost:8080/es/architecture-explorer/",
         "http://localhost:8080/hi/architecture-explorer/",
-        "http://localhost:8080/fr/architecture-explorer/"
+        "http://localhost:8080/fr/architecture-explorer/",
+        "http://localhost:8080/en/standards-interoperability/",
+        "http://localhost:8080/fa/standards-interoperability/",
+        "http://localhost:8080/ar/standards-interoperability/",
+        "http://localhost:8080/zh-cn/standards-interoperability/",
+        "http://localhost:8080/es/standards-interoperability/",
+        "http://localhost:8080/hi/standards-interoperability/",
+        "http://localhost:8080/fr/standards-interoperability/"
       ],
       "numberOfRuns": 3,
       "settings": {
