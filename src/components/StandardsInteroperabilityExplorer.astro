@@ -17,7 +17,7 @@ const copy = getStandardsExplorerCopy(locale);
       <article class="standards-card" id={framework.id}>
         <div class="standards-card__topline">
           <span class="standards-card__index">{String(index + 1).padStart(2, '0')}</span>
-          <span class="standards-card__status">{framework.status}</span>
+          <span class="standards-card__status"><strong>{copy.statusLabel}:</strong> {framework.status}</span>
         </div>
         <h3>{framework.acronym}</h3>
         <p class="standards-card__name">{framework.name}</p>
@@ -44,7 +44,7 @@ const copy = getStandardsExplorerCopy(locale);
     </div>
     <div class="standards-table-wrap" role="region" aria-label={copy.mapHeading} tabindex="0">
       <table>
-        <thead><tr><th scope="col">{copy.scopeLabel}</th><th scope="col">{copy.roleLabel}</th><th scope="col">{copy.contributionLabel}</th><th scope="col">{copy.boundaryLabel}</th></tr></thead>
+        <thead><tr><th scope="col">{copy.concernLabel}</th><th scope="col">{copy.referenceLabel}</th><th scope="col">{copy.contributionLabel}</th><th scope="col">{copy.boundaryLabel}</th></tr></thead>
         <tbody>
           {copy.rows.map((row) => <tr><th scope="row">{row.concern}</th><td>{row.reference}</td><td>{row.contribution}</td><td>{row.boundary}</td></tr>)}
         </tbody>
