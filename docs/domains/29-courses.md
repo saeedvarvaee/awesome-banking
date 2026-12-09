@@ -333,6 +333,25 @@ These are job simulations, not academic courses or professional qualifications. 
 - [UK ESG — White & Case](https://www.theforage.com/simulations/white-case/esg-vbzm) — ESG risk assessment and sustainability considerations in an acquisition.
 - [US Debt Finance — White & Case](https://www.theforage.com/simulations/white-case/us-debt-finance-8lst) — lender comparisons, debt-finance documentation and transaction management.
 - [Capital Markets — Latham & Watkins](https://www.theforage.com/simulations/latham-watkins/capital-markets-qn3h) — securities transactions, investment analysis and capital-markets legal work.
+- [Operations — Goldman Sachs](https://www.theforage.com/simulations/goldman-sachs/operations-9vyc) — wealth-management operations, transaction support, client service, operational controls and risk escalation.
+- [The Private Bank — Bank of America](https://www.theforage.com/simulations/bank-of-america/private-bank-vblo) — private-banking client communication, meeting preparation and tailored wealth-management strategies.
+- [Overview of Financial Services and Banking — PNC](https://www.theforage.com/simulations/pnc/overview-of-financial-services-and-banking-vzpb) — financial-services sectors, banking, insurance, investments, payments, lending, risk and compliance.
+- [Sustainability in Banking — ACCA](https://www.theforage.com/simulations/acca-apac/sustainability-banking-4sca) — GHG-emissions reporting, ESG considerations, process walkthroughs and internal-audit scoping.
+- [Controllers — Goldman Sachs](https://www.theforage.com/simulations/goldman-sachs/controllers-8npc) — financial reporting, net asset valuation, data validation and reconciliation.
+- [Excel Skills for Business Finance — Forage](https://www.theforage.com/simulations/forage/sponsored-content-excel-skills-for-busi-xue7) — five-year financial forecasting, P&L, cash flow, debt modelling and Excel-based financial analysis.
+- [Forensic and Integrity Services — EY](https://www.theforage.com/simulations/ey/forensics-g8l7) — fraud investigation, evidence collection, data analysis, interviews and integrity controls.
+- [Audit — PwC US](https://www.theforage.com/simulations/pwc-us/audit-w3fr) — internal controls, audit testing, process documentation, compliance analysis and issue identification.
+- [Audit — EY](https://www.theforage.com/simulations/ey/audit-k5kl) — financial-statement assurance, audit evidence, independence and professional scepticism.
+- [Financial Services: Climate Change — Oliver Wyman](https://www.theforage.com/simulations/oliver-wyman/financial-services-climate-change-rv72) — climate-impact analysis, benchmarking and strategic implications for financial institutions.
+- [Climate and Sustainability — BCG](https://www.theforage.com/simulations/bcg/climate-sustainability-irs7) — decarbonisation targets, emissions reduction, sustainability strategy and transition-related business decisions. BCG's policy says this programme must not be presented as employment or internship experience.
+- [London Market Underwriter — London Insurance Life](https://www.theforage.com/simulations/london-insurance-life/london-market-underwriter-veo1) — commercial risk review, aviation risk, policy wording and evidence-based underwriting recommendations.
+- [London Market Claims Adjuster — London Insurance Life](https://www.theforage.com/simulations/london-insurance-life/claims-adjuster-cfim) — policy interpretation, claims investigation, claims-history analysis and client support.
+- [Actuarial Analyst — AIG](https://www.theforage.com/simulations/aig/actuarial-analyst-dcil) — actuarial data analysis, risk assessment, pricing calculations and recommendations under uncertainty.
+- [Underwriting — AIG](https://www.theforage.com/simulations/aig/underwriting-uium) — insurance underwriting, company research, customer assessment and evidence-based recommendations.
+- [Claims — AIG](https://www.theforage.com/simulations/aig/claims-u9yu) — marine-insurance policy interpretation, coverage limits, claims investigation and claim calculations.
+- [Tax — PwC US](https://www.theforage.com/simulations/pwc-us/tax-l9rj) — chart-of-accounts mapping, financial-statement classification, tax adjustments and taxable-income calculations.
+- [Operations Analyst — London Insurance Life](https://www.theforage.com/simulations/london-insurance-life/operations-analyst-klxx) — insurance data flows, data-quality exceptions, reconciliation and process improvement.
+- [London Market Claims Operations — London Insurance Life](https://www.theforage.com/simulations/london-insurance-life/claims-operations-m6eg) — claims processes, first-notice-of-loss metrics, operational bottlenecks and customer outcomes.
 
 
 ### 15. Course platforms and discovery directories
