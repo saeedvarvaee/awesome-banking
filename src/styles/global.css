@@ -39,7 +39,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
   list-style: none;
 }
 .more-navigation > summary::-webkit-details-marker { display: none; }
-.more-navigation > summary::after { content: '⌄'; margin-inline-start: .35rem; color: var(--color-accent-gold); }
+.more-navigation > summary::after { content: '⌄'; margin-inline-start: .35rem; color: var(--color-text-secondary); }
 .more-navigation > summary:focus-visible { outline: 3px solid var(--color-focus-ring); outline-offset: 3px; }
 .more-navigation__links {
   position: absolute;
