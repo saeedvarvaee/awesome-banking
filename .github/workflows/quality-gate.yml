@@ -92,7 +92,7 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_polyglot_site_audit.py' -v
 
       - name: Audit rendered pages with Python and SQLite
-        run: python scripts/polyglot-site-audit.py
+        run: python scripts/polyglot_site_audit.py
 
       - name: Upload polyglot site quality evidence
         if: always()
@@ -144,7 +144,7 @@ jobs:
 
       - name: Validate maintenance scripts
         run: >-
-          python -m py_compile scripts/resolve-book-covers.py scripts/polyglot-site-audit.py scripts/test_polyglot_site_audit.py &&
+          python -m py_compile scripts/resolve-book-covers.py scripts/polyglot_site_audit.py scripts/test_polyglot_site_audit.py &&
           node --check scripts/check-responsive-design.mjs &&
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
