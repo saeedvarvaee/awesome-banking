@@ -14,7 +14,7 @@ hi:{title:'बैंकिंग जोखिम और प्रूडेंश
 fr:{title:'Laboratoire de simulation des risques et exigences prudentielles bancaires',description:'Explorez l’adéquation des fonds propres, la liquidité, le financement stable, les pertes de crédit et des scénarios de crise synthétiques.',kicker:'ANALYSE BANCAIRE / LABORATOIRE INTERACTIF',home:'Accueil',about:'À propos',language:'Langue'}
 };
 export function getStaticPaths(){return locales.map(locale=>({params:{locale:locale.code}}));}
-const locale=Astro.params.locale??'en';const t=copy[locale]??copy.en;
+const locale=Astro.params.locale??'en';const t=(copy as Record<string, (typeof copy)['en']>)[locale]??copy.en;
 ---
 <BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} title={t.title+' | Awesome Banking'} description={t.description} canonicalPath={import.meta.env.BASE_URL+locale+'/risk-lab/'}>
 <SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language}/>
