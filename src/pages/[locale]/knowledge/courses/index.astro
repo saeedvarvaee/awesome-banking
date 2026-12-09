@@ -110,23 +110,23 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
 @media(prefers-reduced-motion:reduce){.course-card{transition:none}.course-card:hover{transform:none}}
 </style>
 <script>
-const grid = document.querySelector('[data-grid]');
+const grid = document.querySelector<HTMLElement>('[data-grid]');
 if (grid) {
-  const cards = [...grid.querySelectorAll('[data-card]')];
-  const search = document.querySelector('[data-search]');
-  const topic = document.querySelector('[data-topic]');
-  const provider = document.querySelector('[data-provider]');
-  const certificate = document.querySelector('[data-certificate]');
-  const access = document.querySelector('[data-access]');
-  const count = document.querySelector('[data-count]');
-  const footer = document.querySelector('[data-footer]');
-  const empty = document.querySelector('[data-empty]');
-  const reset = document.querySelector('[data-reset]');
+  const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-card]'));
+  const search = document.querySelector<HTMLInputElement>('[data-search]');
+  const topic = document.querySelector<HTMLSelectElement>('[data-topic]');
+  const provider = document.querySelector<HTMLSelectElement>('[data-provider]');
+  const certificate = document.querySelector<HTMLSelectElement>('[data-certificate]');
+  const access = document.querySelector<HTMLSelectElement>('[data-access]');
+  const count = document.querySelector<HTMLElement>('[data-count]');
+  const footer = document.querySelector<HTMLElement>('[data-footer]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+  const reset = document.querySelector<HTMLButtonElement>('[data-reset]');
   const apply = () => {
     const q = (search?.value ?? '').trim().toLocaleLowerCase();
     let visible = 0;
     for (const card of cards) {
-      const match = (!q || card.dataset.title.includes(q))
+      const match = (!q || (card.dataset.title ?? '').includes(q))
         && (!topic || topic.value === 'all' || card.dataset.topic === topic.value)
         && (!provider || provider.value === 'all' || card.dataset.provider === provider.value)
         && (!certificate || certificate.value === 'all' || card.dataset.certificate === certificate.value)
@@ -134,17 +134,17 @@ if (grid) {
       card.hidden = !match;
       if (match) visible++;
     }
-    const label = count?.textContent?.replace(/^\d+/, '').trim() ?? '';
+    const label = count?.textContent?.replace(/^\\d+/, '').trim() ?? '';
     if (count) count.textContent = visible + ' ' + label;
     if (footer) footer.textContent = visible + ' ' + label;
     if (empty) empty.hidden = visible !== 0;
   };
-  [search,topic,provider,certificate,access].forEach((control) => {
+  [search, topic, provider, certificate, access].forEach((control) => {
     control?.addEventListener(control === search ? 'input' : 'change', apply);
   });
   reset?.addEventListener('click', () => {
     if (search) search.value = '';
-    [topic,provider,certificate,access].forEach((control) => { if (control) control.value = 'all'; });
+    [topic, provider, certificate, access].forEach((control) => { if (control) control.value = 'all'; });
     apply();
     search?.focus();
   });
