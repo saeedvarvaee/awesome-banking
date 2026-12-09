@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => readFile(path.join(root, file), 'utf8');
 const knowledge = await read('src/data/knowledge.ts');
+const additionalCourses = await read('src/data/additional-courses.ts');
 const publications = JSON.parse(await read('src/data/research-publications.json'));
 const software = JSON.parse(await read('src/data/software-comparison.json'));
 const openSourceProjects = JSON.parse(await read('src/data/open-source-projects.json'));
@@ -38,9 +39,26 @@ function field(object, name) {
   return m?.[1] ?? m?.[2] ?? null;
 }
 const entries = [];
+const fallbackArtwork = (resourceUrl) => 'https://www.google.com/s2/favicons?domain=' + encodeURIComponent(new URL(resourceUrl).hostname) + '&sz=256';
 let knowledgeIndex = 0;
 for (const match of knowledge.matchAll(/\burl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
   entries.push({ id: 'knowledge-resource-' + (++knowledgeIndex), title: 'Knowledge resource ' + knowledgeIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'resource' });
+}
+const knowledgeResourceSection = knowledge.match(/export const resources[\s\S]*?(?=\n\];)/)?.[0] ?? '';
+for (const record of knowledgeResourceSection.split(/\n\s*\{/).slice(1)) {
+  if (!/\btype:\s*'learning'/.test(record) || !/\bcategories:\s*\[[^\]]*'courses'/.test(record) || /\bcategories:\s*\[[^\]]*'books'/.test(record)) continue;
+  const id = record.match(/\bid:\s*'([^']+)'/)?.[1] ?? 'knowledge-learning-' + (++knowledgeIndex);
+  const title = record.match(/\btitle:\s*'([^']+)'/)?.[1] ?? id;
+  const url = record.match(/\burl:\s*'([^']+)'/)?.[1];
+  if (!url || !/^https:\/\//.test(url)) continue;
+  const image = record.match(/\bimageUrl:\s*'([^']+)'/);
+  entries.push({ id: id + '::artwork', title: title + ' — provider artwork', url: image?.[1] ?? fallbackArtwork(url), catalogue: 'knowledge-learning-artwork', linkType: 'image' });
+}
+for (const match of additionalCourses.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?title:\s*'([^']+)'[\s\S]*?url:\s*'([^']+)'[\s\S]*?\}/g)) {
+  const [, id, title, url] = match;
+  entries.push({ id, title, url, catalogue: 'additional-learning-resources', linkType: 'resource' });
+  const image = match[0].match(/\bimageUrl:\s*'([^']+)'/);
+  entries.push({ id: id + '::image', title: title + ' — artwork', url: image?.[1] ?? fallbackArtwork(url), catalogue: 'additional-learning-artwork', linkType: 'image' });
 }
 let evidenceIndex = 0;
 for (const match of knowledge.matchAll(/\bevidenceUrl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
