@@ -365,6 +365,17 @@ Each item below has its own course page and is counted independently from its pa
 - [FinTech Technologies](https://www.edx.org/learn/fintech/university-of-hong-kong-fintech-technologies) — University of Hong Kong via edX; AI, machine learning, NLP, big data, insurtech, robo-advisory, green finance, blockchain, CBDCs, cybersecurity, RegTech and SupTech. Free audit; verified certificate paid. Registration restrictions apply in certain jurisdictions, including Iran.
 - [FinTech Ethics and Risks](https://www.edx.org/learn/fintech/university-of-hong-kong-fintech-ethics-and-risks) — University of Hong Kong via edX; ethics and regulation of AI, blockchain, cryptoassets, RegTech, payments, crowdfunding and P2P lending. Free audit; verified certificate paid.
 
+- [FinTech Law and Policy](https://www.coursera.org/learn/fintechlawandpolicy) — Duke University via Coursera; regulation of cryptoassets, online lending, payments, wealth technology, account aggregation, regulatory sandboxes and U.S. bank charters. Certificate access is paid.
+- [Introduction to Risk Management](https://www.coursera.org/learn/introduction-to-risk-management) — New York Institute of Finance via Coursera; financial and business risks, risk measurement, probability distributions, scenario analysis, stress testing and risk limits. Certificate access is paid.
+- [The Rise of Decentralized Finance (DeFi)](https://www.coursera.org/learn/the-rise-of-decentralized-finance-defi) — INSEAD via Coursera; DeFi, tokenisation, digital identity, blockchain's impact on financial services and regulatory considerations. Full course access and certificate are paid.
+- [Interest Rate Models](https://www.coursera.org/learn/interest-rate-models) — EPFL via Coursera; bonds, forward-rate agreements, swaps, futures, caps, floors, duration, convexity, term structures and stochastic interest-rate models. Certificate experience is paid.
+- [Bitcoin and Cryptocurrency Technologies](https://www.coursera.org/learn/cryptocurrency) — Princeton University via Coursera; free technical course on Bitcoin, cryptography, consensus, mining, security, privacy, regulation and AML. No certificate is awarded.
+- [Finance for Non-Financial Professionals](https://www.coursera.org/learn/finance-for-non-finance-managers) — University of California, Irvine via Coursera; accounting, financial statements, ratios, budgeting, valuation, NPV and IRR. Certificate access is paid.
+- [Finance for Non-Finance Professionals](https://www.coursera.org/learn/finance-for-non-finance/) — Rice University via Coursera; corporate finance, capital markets, valuation, cash-flow forecasting, risk analysis and capital budgeting. Certificate access is paid.
+- [Fundamentals of Finance](https://www.coursera.org/learn/finance-fundamentals) — University of Pennsylvania via Coursera; NPV, interest, annuities, fixed-income valuation, equity valuation and risk-return analysis. Certificate access is paid.
+- [Introduction to Financial Accounting](https://www.coursera.org/learn/wharton-accounting) — University of Pennsylvania via Coursera; accounting standards, financial statements, disclosures and financial-statement analysis. Certificate access is paid.
+- [More Introduction to Financial Accounting](https://www.coursera.org/learn/wharton-financial-accounting) — University of Pennsylvania via Coursera; company statements, tax versus financial reporting, fixed assets, depreciation, receivables and inventory accounting. Certificate access is paid.
+
 **Professional certificate programmes — not single courses**
 
 These are paid multi-course programmes. They are listed separately from individual courses and job simulations.
@@ -376,7 +387,15 @@ These are paid multi-course programmes. They are listed separately from individu
 - [Introduction to Investment Banking — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-introduction-to-investment-banking) — New York Institute of Finance via edX; six-course investment-banking programme.
 - [Fundamentals of Financial Analysis — Professional Certificate](https://www.edx.org/certificates/professional-certificate/babsonx-fundamentals-of-financial-analysis) — Babson College via edX; two-course financial-analysis programme.
 - [Financial Decision-Making for Leaders — Professional Certificate](https://www.edx.org/certificates/professional-certificate/babsonx-financial-decision-making-for-leaders) — Babson College via edX; four-course financial decision-making programme.
-- [Financial Accounting — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-financial-accounting) — New York Institute of Finance via edX; six-course financial-accounting programme.
+- [Financial Accounting — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-financial-accounting) — New York Institute of Finance via edX; six-course financial-accounting programme. 
+- [Introduction to Finance and Accounting — Specialization](https://www.coursera.org/specializations/finance-accounting) — University of Pennsylvania via Coursera; four-course programme on corporate finance, financial intermediation, bookkeeping, accounting standards and financial statements.
+- [Investment Management with Python and Machine Learning — Specialization](https://www.coursera.org/specializations/investment-management-python-machine-learning) — EDHEC Business School via Coursera; four-course programme on Python, portfolio construction, risk, machine learning and alternative financial data.
+- [Applied Blockchain for Fintech: DeFi and Tokenization — Specialization](https://www.coursera.org/specializations/applied-blockchain-for-fintech-defi-and-tokenization) — INSEAD via Coursera; three-course programme on Web3, blockchain, DeFi, tokenisation and financial infrastructure.
+- [Financial Engineering and Risk Management — Specialization](https://www.coursera.org/specializations/financialengineering) — Columbia University via Coursera; five-course programme on derivatives, portfolio optimisation, quantitative finance and risk.
+- [Investment Management — Specialization](https://www.coursera.org/specializations/investment-management) — University of Geneva via Coursera; five-course programme on markets, behavioural finance, portfolio risk, investment performance and wealth planning.
+- [Blockchain Revolution in Financial Services — Specialization](https://www.coursera.org/specializations/blockchain-financial-services) — INSEAD via Coursera; four-course programme on blockchain, cryptoassets, tokenisation, financial-services transformation and implementation planning.
+- [Risk Management — Specialization](https://www.coursera.org/specializations/risk-management) — New York Institute of Finance via Coursera; four-course programme on enterprise, credit, market and operational risk.
+
 
 ### 14. Finance job simulations and practical projects
 
