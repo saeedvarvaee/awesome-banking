@@ -50,7 +50,7 @@ The guide records specification versions separately from provider runtime API ve
 
 ### Programming Languages, Installation and Development Environments
 
-The [seven-language Developer Lab](https://saeedvarvaee.github.io/awesome-banking/en/developer-lab/) covers Python, Java, JavaScript, TypeScript, Go, Rust and SQL, with official installation references, verification commands, banking-oriented examples and a reproducible Codespaces / Dev Containers setup. See the [complete toolchain handbook](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/PROGRAMMING_LANGUAGES_AND_TOOLCHAINS.md).
+The seven-language Developer Lab covers Python, Java, JavaScript, TypeScript, Go, Rust and SQL, with official installation references, verification commands, banking-oriented examples and a reproducible Codespaces / Dev Containers setup. See the [complete toolchain handbook](../PROGRAMMING_LANGUAGES_AND_TOOLCHAINS.md).
 
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
