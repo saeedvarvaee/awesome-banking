@@ -217,6 +217,8 @@ for (const locale of locales) {
 }
 
 let checkedDomainNavigationPages = 0;
+let checkedLearningCentrePages = 0;
+let learningCentreRecords = 0;
 const domainLocaleCoverage = [];
 const domainLocaleCoverageByKey = new Map();
 for (const locale of locales) {
@@ -249,6 +251,18 @@ for (const locale of locales) {
     const html = await readFile(pagePath, 'utf8');
     coverage.actualHtmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1] ?? null;
     coverage.actualDirection = html.match(/<html\b[^>]*\bdir="([^"]+)"/i)?.[1] ?? null;
+    if (id === 'courses') {
+      const controls = ['data-search', 'data-topic', 'data-provider', 'data-certificate', 'data-access', 'data-format', 'data-reset'];
+      const missing = controls.filter((attribute) => !html.includes(attribute));
+      if (missing.length) failures.push('Learning-centre controls are missing on ' + locale + ': ' + missing.join(', '));
+      const cards = html.match(/<article\b[^>]*\bdata-card\b/g) ?? [];
+      learningCentreRecords = Math.max(learningCentreRecords, cards.length);
+      if (cards.length < 200) failures.push('Learning centre has fewer than 200 records on ' + locale + ': ' + cards.length);
+      const formatStats = html.match(/class="format-stat"/g) ?? [];
+      if (formatStats.length !== 4) failures.push('Learning centre does not separate all four resource formats on ' + locale + '.');
+      if (!html.includes('docs/domains/29-courses.md')) failures.push('Learning centre is missing its Domain 29 source-document link on ' + locale + '.');
+      checkedLearningCentrePages += 1;
+    }
     const nav = html.match(/<nav\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
     coverage.domainNavigation = Boolean(nav);
     if (!nav) failures.push('Domain navigation is missing on ' + locale + '/knowledge/' + id + '/.');
@@ -277,6 +291,16 @@ for (const locale of locales) {
     const html = await readFile(pagePath, 'utf8');
     const coverage = domainLocaleCoverageByKey.get(locale + '/' + id);
     coverage.domainSource = html.includes('data-domain-source="' + number + '"');
+    if (id === 'courses') {
+      coverage.terminologySection = html.includes('class="terminology-section"');
+      coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
+      coverage.resourceFilter = ['data-search', 'data-topic', 'data-provider', 'data-certificate', 'data-access', 'data-format', 'data-reset'].every((attribute) => html.includes(attribute));
+      if (!coverage.domainSource) failures.push('Domain 29 source document is not represented on ' + locale + '/knowledge/courses/.');
+      if (!coverage.terminologySection || coverage.terminologyRows < 4) failures.push('Learning centre terminology table is incomplete on ' + locale + '.');
+      if (!coverage.resourceFilter) failures.push('Learning centre filters are incomplete on ' + locale + '.');
+      checkedDomainSourcePages += 1;
+      continue;
+    }
     coverage.terminologySection = html.includes('class="terminology-section"');
     coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
     coverage.resourceFilter = html.includes('data-resource-filter=');
@@ -578,4 +602,4 @@ if (failures.length) {
   process.exit(1);
 }
 console.log('Research & Practice integrity passed: ' + sectionSlugs.length + ' sections, ' + researchIds.length + ' records, ' + researchSourceCount + ' source references and ' + checkedResearchPages + ' localized research pages with filters and related links.');
-console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked.');
+console.log('Site output validation passed: ' + requiredPages.length + ' required routes, ' + htmlFiles.length + ' HTML documents, ' + checkedLinks + ' local URL references, ' + checkedDomainSourcePages + ' domain-source pages, ' + checkedDomainNavigationPages + ' domain-navigation pages, and SEO metadata on ' + checkedSeoDocuments + ' pages checked; ' + checkedLearningCentrePages + ' learning-centre pages with ' + learningCentreRecords + ' records per locale validated.');
