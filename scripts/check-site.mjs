@@ -258,8 +258,8 @@ for (const locale of locales) {
       if (missing.length) failures.push('Learning-centre controls are missing on ' + locale + ': ' + missing.join(', '));
       const cards = html.match(/<article\b[^>]*\bdata-card\b/g) ?? [];
       learningCentreRecords = Math.max(learningCentreRecords, cards.length);
-      if (cards.length !== 202) failures.push('Learning centre must render exactly 202 unique catalogue records on ' + locale + ': ' + cards.length);
-      const formatExpected = { course: 114, simulation: 40, credential: 28, catalogue: 20 };
+      if (cards.length !== 223) failures.push('Learning centre must render exactly 223 unique catalogue records on ' + locale + ': ' + cards.length);
+      const formatExpected = { course: 135, simulation: 40, credential: 28, catalogue: 20 };
       for (const [format, expected] of Object.entries(formatExpected)) {
         const actual = (html.match(new RegExp('data-format="' + format + '"', 'g')) ?? []).length;
         if (actual !== expected) failures.push('Learning-centre ' + format + ' count on ' + locale + ' must be ' + expected + ', received ' + actual + '.');
