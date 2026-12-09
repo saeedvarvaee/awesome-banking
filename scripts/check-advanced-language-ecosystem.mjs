@@ -15,7 +15,7 @@ for (const track of advancedLanguageTracks) {
     'Advanced track metadata is incomplete: ' + track.id);
   assert.ok(track.verifyCommand && track.starterCommand && track.example,
     'Advanced track must include a verification command, starter command and example: ' + track.id);
-  for (const rawUrl of [track.documentationUrl, track.installationUrl]) {
+  for (const rawUrl of [track.documentationUrl, track.installationUrl, ...(track.additionalInstallationUrl ? [track.additionalInstallationUrl] : [])]) {
     const url = new URL(rawUrl);
     assert.equal(url.protocol, 'https:', 'Official references must use HTTPS.');
     assert.ok(url.hostname.length > 0, 'Reference URL must have a hostname.');
@@ -34,7 +34,7 @@ for (const locale of locales) {
   for (const group of ['enterprise', 'quantitative', 'digital-assets']) {
     assert.ok(copy.groups[group], 'Missing localized category ' + group + ' for ' + locale.code);
   }
-  for (const key of ['role', 'trackCount', 'bankingFit', 'prerequisites', 'docs', 'install', 'verify', 'starter', 'ecosystem', 'developerLab']) {
+  for (const key of ['role', 'trackCount', 'alternativeInstall', 'bankingFit', 'prerequisites', 'docs', 'install', 'verify', 'starter', 'ecosystem', 'developerLab']) {
     assert.ok(copy[key], 'Missing localized interface label ' + key + ' for ' + locale.code);
   }
   const navigation = getNavigationCopy(locale.code);
