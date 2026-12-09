@@ -159,6 +159,7 @@ def audit_site(dist: Path = DIST) -> tuple[dict[str, object], list[str]]:
 
     route_count = db.execute("SELECT COUNT(DISTINCT route) FROM rendered_pages").fetchone()[0]
     canonical_count = db.execute("SELECT COUNT(DISTINCT canonical_url) FROM rendered_pages").fetchone()[0]
+    valid_page_count = db.execute("SELECT COUNT(*) FROM rendered_pages").fetchone()[0]
     page_count = len(pages)
     report: dict[str, object] = {
         "schema_version": 1,
@@ -168,10 +169,11 @@ def audit_site(dist: Path = DIST) -> tuple[dict[str, object], list[str]]:
         "base_path": BASE_PATH,
         "locale_count": len(LOCALES),
         "page_count": page_count,
+        "valid_page_count": valid_page_count,
         "route_count": route_count,
         "canonical_url_count": canonical_count,
         "route_locale_coverage": (
-            round((page_count / (route_count * len(LOCALES))), 6) if route_count else 0
+            round((valid_page_count / (route_count * len(LOCALES))), 6) if route_count else 0
         ),
         "locale_page_counts": dict(sorted(counts.items())),
         "checks": [
