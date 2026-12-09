@@ -92,6 +92,14 @@ for (const locale of locales) {
   assert.ok(html.includes('Python') && html.includes('TypeScript') && html.includes('PostgreSQL'),
     'Expected toolchain content missing from ' + locale.code);
   assert.ok(html.includes('Codespaces'), 'Cloud development guidance missing from ' + locale.code);
+  const projects = html.match(/data-project data-project-id=/g) ?? [];
+  const projectTasks = html.match(/data-project-task=/g) ?? [];
+  assert.equal(projects.length, 7, 'Every developer track must have one practical banking project: ' + locale.code);
+  assert.equal(projectTasks.length, 28, 'Every practical project must expose four acceptance tasks: ' + locale.code);
+  assert.ok(html.includes('data-project-progress') && html.includes('data-copy-command'),
+    'Project progress and command-copy controls are missing: ' + locale.code);
+  assert.ok(html.includes('--lab-ink: #ffffff') || html.includes('color: #ffffff'),
+    'Developer Lab must use high-contrast white text: ' + locale.code);
 }
 const sitemap = await readFile(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
 for (const locale of locales) {
