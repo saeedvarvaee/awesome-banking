@@ -72,8 +72,15 @@ test('custom stress scenarios reject missing, negative, out-of-range and non-fin
   assert.throws(() => calculateRiskLab(input, [{ ...valid, name: '' }]));
 });
 
-test('extreme finite inputs cannot silently produce Infinity or NaN', () => {
-  assert.throws(() => calculateExpectedLoss({ pd: 1, lgd: 1, ead: Number.MAX_VALUE }));
+test('extreme finite inputs remain finite and arithmetic overflow is rejected', () => {
+  const maximumFiniteLoss = calculateExpectedLoss({ pd: 1, lgd: 1, ead: Number.MAX_VALUE });
+  assert.equal(maximumFiniteLoss.expectedLoss, Number.MAX_VALUE);
+  assert.throws(() => calculateCapital({
+    cet1: Number.MAX_VALUE,
+    additionalTier1: Number.MAX_VALUE,
+    tier2: 0,
+    rwa: 1,
+  }));
 });
 
 test('seven localized routes and sitemap entry are declared', async () => {
