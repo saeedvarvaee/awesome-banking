@@ -4,6 +4,9 @@ on:
   pull_request:
     branches:
       - main
+  push:
+    branches:
+      - qa/learning-center-validation-v2
   workflow_dispatch:
 
 permissions:
