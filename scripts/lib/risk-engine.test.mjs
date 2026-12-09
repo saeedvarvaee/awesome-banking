@@ -29,6 +29,7 @@ test('LCR applies the 75 percent inflow cap and handles a zero denominator', () 
   const result = calculateLcr({ eligibleHqla: 100, cashOutflows: 100, cashInflows: 90 });
   assert.equal(result.cappedInflows, 75);
   assert.equal(result.netOutflows, 25);
+  assert.equal(result.eligibleHqla, 100);
   assert.equal(result.lcr, 4);
   assert.equal(calculateLcr({ eligibleHqla: 1, cashOutflows: 0, cashInflows: 0 }).lcr, null);
 });
