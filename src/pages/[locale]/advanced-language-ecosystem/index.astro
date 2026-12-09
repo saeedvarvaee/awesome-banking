@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const locale = Astro.params.locale ?? 'en';
 const copy = getAdvancedLanguageCopy(locale);
 const destination = import.meta.env.BASE_URL + locale + '/developer-lab/';
-const canonical = new URL(import.meta.env.BASE_URL + locale + '/advanced-language-ecosystem/', Astro.site).toString();
+const canonical = new URL(import.meta.env.BASE_URL + locale + '/advanced-language-ecosystem/', 'https://saeedvarvaee.github.io').toString();
 ---
 <!doctype html>
 <html lang={locale === 'zh-cn' ? 'zh-CN' : locale}>
@@ -20,7 +20,6 @@ const canonical = new URL(import.meta.env.BASE_URL + locale + '/advanced-languag
     <meta http-equiv="refresh" content={'0;url=' + destination} />
     <title>{copy.title} | Awesome Banking</title>
     <link rel="canonical" href={canonical} />
-    <script is:inline define:vars={{ destination }}>window.location.replace(destination);</script>
   </head>
   <body>
     <main>
