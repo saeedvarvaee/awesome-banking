@@ -1,0 +1,123 @@
+---
+import { standardsFrameworks, getStandardsExplorerCopy } from '../data/standards-interoperability';
+
+interface Props { locale: string; }
+const { locale } = Astro.props;
+const copy = getStandardsExplorerCopy(locale);
+---
+<section class="standards-explorer" aria-labelledby="standards-framework-heading">
+  <header class="standards-intro">
+    <p class="standards-eyebrow">{copy.frameworkHeading}</p>
+    <h2 id="standards-framework-heading">{copy.frameworkHeading}</h2>
+    <p>{copy.frameworkIntro}</p>
+  </header>
+
+  <div class="standards-grid">
+    {standardsFrameworks.map((framework, index) => (
+      <article class="standards-card" id={framework.id}>
+        <div class="standards-card__topline">
+          <span class="standards-card__index">{String(index + 1).padStart(2, '0')}</span>
+          <span class="standards-card__status"><strong>{copy.statusLabel}:</strong> {framework.status}</span>
+        </div>
+        <h3>{framework.acronym}</h3>
+        <p class="standards-card__name">{framework.name}</p>
+        <dl>
+          <div><dt>{copy.ownerLabel}</dt><dd>{framework.owner}</dd></div>
+          <div><dt>{copy.roleLabel}</dt><dd>{framework.role}</dd></div>
+          <div><dt>{copy.scopeLabel}</dt><dd>{framework.scope}</dd></div>
+          <div><dt>{copy.contributionLabel}</dt><dd>{framework.contribution}</dd></div>
+          <div><dt>{copy.boundaryLabel}</dt><dd>{framework.boundary}</dd></div>
+          {framework.metrics ? <div><dt>{copy.metricsLabel}</dt><dd>{framework.metrics}</dd></div> : null}
+        </dl>
+        <ul class="standards-card__sources">
+          {framework.sources.map((source) => <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}
+        </ul>
+      </article>
+    ))}
+  </div>
+
+  <section class="standards-crosswalk" aria-labelledby="standards-crosswalk-heading">
+    <div class="standards-section-heading">
+      <p class="standards-eyebrow">{copy.mapHeading}</p>
+      <h2 id="standards-crosswalk-heading">{copy.mapHeading}</h2>
+      <p>{copy.mapIntro}</p>
+    </div>
+    <div class="standards-table-wrap" role="region" aria-label={copy.mapHeading} tabindex="0">
+      <table>
+        <thead><tr><th scope="col">{copy.concernLabel}</th><th scope="col">{copy.referenceLabel}</th><th scope="col">{copy.contributionLabel}</th><th scope="col">{copy.boundaryLabel}</th></tr></thead>
+        <tbody>
+          {copy.rows.map((row) => <tr><th scope="row">{row.concern}</th><td>{row.reference}</td><td>{row.contribution}</td><td>{row.boundary}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="standards-sequence" aria-labelledby="standards-sequence-heading">
+    <div class="standards-section-heading">
+      <p class="standards-eyebrow">{copy.sequenceHeading}</p>
+      <h2 id="standards-sequence-heading">{copy.sequenceHeading}</h2>
+      <p>{copy.sequenceIntro}</p>
+    </div>
+    <ol>
+      {copy.steps.map((step) => <li><h3>{step.title}</h3><p>{step.detail}</p></li>)}
+    </ol>
+  </section>
+
+  <aside class="standards-caveat">
+    <h2>{copy.caveatHeading}</h2>
+    <p>{copy.caveat}</p>
+  </aside>
+
+  <section class="standards-sources" aria-labelledby="standards-sources-heading">
+    <h2 id="standards-sources-heading">{copy.sourcesHeading}</h2>
+    <ul>
+      {standardsFrameworks.flatMap((framework) => framework.sources.map((source) => ({ ...source, framework: framework.acronym }))).map((source) => (
+        <li><span>{source.framework}</span><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>
+      ))}
+    </ul>
+  </section>
+</section>
+
+<style>
+  .standards-explorer { width: min(1160px, calc(100% - 2 * var(--page-gutter, 1.25rem))); margin: 0 auto; padding: clamp(2.5rem, 6vw, 4.5rem) 0; color: var(--color-text-primary); }
+  .standards-intro, .standards-section-heading { max-width: 820px; margin-bottom: 1.75rem; }
+  .standards-eyebrow { margin: 0 0 .55rem; color: var(--color-text-secondary); font: 650 .7rem/1.5 var(--font-mono, monospace); letter-spacing: .1em; text-transform: uppercase; }
+  .standards-intro h2, .standards-section-heading h2 { margin: 0 0 .7rem; font-size: clamp(1.65rem, 3.8vw, 2.35rem); line-height: 1.2; text-wrap: balance; }
+  .standards-intro > p:last-child, .standards-section-heading > p:last-child { color: var(--color-text-secondary); line-height: 1.8; }
+  .standards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .standards-card { min-width: 0; padding: clamp(1rem, 2.5vw, 1.5rem); border: 1px solid var(--color-border-default); border-radius: var(--radius-lg, 12px); background: var(--color-surface-primary); box-shadow: var(--shadow-sm); }
+  .standards-card__topline { display: flex; justify-content: space-between; align-items: flex-start; gap: .75rem; color: var(--color-text-secondary); font-size: .72rem; }
+  .standards-card__index { font-family: var(--font-mono, monospace); font-weight: 700; }
+  .standards-card__status { max-width: 75%; text-align: end; }
+  .standards-card h3 { margin: 1rem 0 .35rem; color: var(--color-text-primary); font-size: 1.45rem; }
+  .standards-card__name { min-height: 2.8em; margin: 0 0 1.2rem; color: var(--color-text-secondary); font-size: .9rem; line-height: 1.6; }
+  .standards-card dl { display: grid; gap: .85rem; margin: 0; }
+  .standards-card dl > div { padding-top: .75rem; border-top: 1px solid var(--color-border-default); }
+  .standards-card dt { margin-bottom: .25rem; color: var(--color-text-secondary); font-size: .72rem; font-weight: 700; }
+  .standards-card dd { margin: 0; color: var(--color-text-primary); font-size: .84rem; line-height: 1.75; }
+  .standards-card__sources { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 1.2rem 0 0; padding-inline-start: 1.1rem; font-size: .82rem; }
+  .standards-card__sources a, .standards-sources a { color: var(--color-action-primary); text-underline-offset: .2em; }
+  .standards-crosswalk, .standards-sequence { margin-top: clamp(3rem, 6vw, 5rem); }
+  .standards-table-wrap { overflow-x: auto; border: 1px solid var(--color-border-default); border-radius: var(--radius-md, 8px); background: var(--color-surface-primary); }
+  .standards-table-wrap table { width: 100%; min-width: 760px; border-collapse: collapse; text-align: start; }
+  .standards-table-wrap th, .standards-table-wrap td { padding: .9rem 1rem; border-bottom: 1px solid var(--color-border-default); vertical-align: top; font-size: .82rem; line-height: 1.7; }
+  .standards-table-wrap thead th { color: var(--color-text-primary); background: var(--color-surface-secondary); font-size: .75rem; }
+  .standards-table-wrap tbody th { min-width: 170px; color: var(--color-text-primary); font-weight: 700; }
+  .standards-table-wrap td { color: var(--color-text-secondary); }
+  .standards-table-wrap tr:last-child th, .standards-table-wrap tr:last-child td { border-bottom: 0; }
+  .standards-sequence ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin: 0; padding: 0; list-style: none; counter-reset: steps; }
+  .standards-sequence li { min-width: 0; padding: 1.15rem; border-top: 2px solid var(--color-accent-gold); background: var(--color-surface-secondary); counter-increment: steps; }
+  .standards-sequence h3 { margin: 0 0 .5rem; font-size: .98rem; line-height: 1.45; }
+  .standards-sequence p { margin: 0; color: var(--color-text-secondary); font-size: .84rem; line-height: 1.75; }
+  .standards-caveat { margin-top: 2rem; padding: 1.2rem 1.4rem; border-inline-start: 4px solid var(--color-accent-gold); background: var(--color-surface-secondary); }
+  .standards-caveat h2 { margin: 0 0 .5rem; font-size: 1rem; }
+  .standards-caveat p { margin: 0; color: var(--color-text-secondary); font-size: .86rem; line-height: 1.8; }
+  .standards-sources { margin-top: 2rem; }
+  .standards-sources h2 { font-size: 1.2rem; }
+  .standards-sources ul { display: grid; gap: .65rem; margin: 0; padding-inline-start: 1.2rem; }
+  .standards-sources li { display: flex; flex-wrap: wrap; gap: .3rem .8rem; color: var(--color-text-secondary); font-size: .84rem; }
+  .standards-sources li span { min-width: 150px; font-weight: 700; }
+  @media (max-width: 760px) { .standards-grid { grid-template-columns: 1fr; } .standards-sequence ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .standards-sequence ol { grid-template-columns: 1fr; } .standards-card__name { min-height: 0; } }
+  @media (prefers-reduced-motion: reduce) { .standards-explorer * { scroll-behavior: auto !important; } }
+</style>
