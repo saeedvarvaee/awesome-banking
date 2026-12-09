@@ -65,11 +65,22 @@ const topicLabel = (id: string) => {
   const index = topics.findIndex((item) => item.id === id);
   return (topicNames[locale as keyof typeof topicNames] ?? topicNames.en)[index] ?? id;
 };
+const catalogueIds = new Set([
+  'imf-online-learning', 'basel-learn', 'learnaml', 'accax', 'cfi-free-resources',
+  'forage-finance', 'coursera-finance', 'edx-finance', 'mit-ocw-finance', 'khan-finance',
+  'garp', 'bis-fsi', 'islamic-finance-video-learning', 'icc-academy', 'isdb-institute',
+  'aaoifi', 'quant-econ', 'microsoft-learn', 'kaggle-learn', 'icc-trade-finance',
+]);
+const credentialIds = new Set([
+  'bloomberg-bmc', 'cfa-investment-foundations', 'garp-frm', 'garp-scr',
+  'prmia-prm', 'act-treasury', 'acams-cams', 'ica-compliance',
+]);
 const learningFormat = (resource: (typeof allCourses)[number]) => {
+  if (catalogueIds.has(resource.id)) return 'catalogue';
+  if (credentialIds.has(resource.id)) return 'credential';
   const text = (resource.title + ' ' + resource.publisher + ' ' + resource.url).toLowerCase();
-  if (/forage|simulation|virtual experience/.test(text)) return 'simulation';
-  if (/cfa|frm|scr\b|fmva|professional qualification|professional certificate|specialization|specialisation|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
-  if (/imf online learning|finance courses|job simulations|khan academy|financial stability institute|islamic development bank institute|global association of risk professionals|quantitative economics and finance learning|acca-x|edx finance/.test(text)) return 'catalogue';
+  if (/theforage\\.com\\/simulations\\//.test(resource.url) || /simulation|virtual experience/.test(text)) return 'simulation';
+  if (/cfa|frm|scr\\b|fmva|professional qualification|professional certificate|specialization|specialisation|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
   return 'course';
 };
 const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : status === 'paid' ? t.paidBadge : status === 'conditional' ? t.conditionalBadge : t.unknownBadge;
