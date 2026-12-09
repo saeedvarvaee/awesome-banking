@@ -59,7 +59,7 @@ assert.match(postCreate, /sqlite3/);
 assert.match(postCreate, /postgresql-client/);
 
 const toolchainCheck = await readFile(new URL('./check-developer-toolchain.mjs', import.meta.url), 'utf8');
-for (const command of ['python3', 'java', 'javac', 'node', 'npm', 'npx', 'go', 'rustc', 'cargo', 'sqlite3', 'psql']) {
+for (const command of ['python3', 'java', 'javac', 'node', 'npm', './node_modules/.bin/tsc', 'go', 'rustc', 'cargo', 'sqlite3', 'psql']) {
   assert.ok(toolchainCheck.includes("'" + command + "'"), 'Toolchain verifier is missing ' + command);
 }
 
