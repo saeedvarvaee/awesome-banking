@@ -12,6 +12,7 @@ const base = site + '/awesome-banking';
 export const localizedRoutePaths = [
   '',
   'api-guides/',
+  'architecture-explorer/',
   'books/',
   'comparisons/',
   'community/',
