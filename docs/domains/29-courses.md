@@ -376,6 +376,25 @@ Each item below has its own course page and is counted independently from its pa
 - [Introduction to Financial Accounting](https://www.coursera.org/learn/wharton-accounting) — University of Pennsylvania via Coursera; accounting standards, financial statements, disclosures and financial-statement analysis. Certificate access is paid.
 - [More Introduction to Financial Accounting](https://www.coursera.org/learn/wharton-financial-accounting) — University of Pennsylvania via Coursera; company statements, tax versus financial reporting, fixed assets, depreciation, receivables and inventory accounting. Certificate access is paid.
 
+- [Introduction to Portfolio Construction and Analysis with Python](https://www.coursera.org/learn/introduction-portfolio-construction-python) — EDHEC Business School via Coursera; Python-based portfolio construction, risk and return estimation, optimisation and benchmarking.
+- [Advanced Portfolio Construction and Analysis with Python](https://www.coursera.org/learn/advanced-portfolio-construction-python) — EDHEC Business School via Coursera; portfolio risk, constraints, optimisation, performance evaluation and Python analytics.
+- [Python and Machine Learning for Investment Management](https://www.coursera.org/learn/python-machine-learning-for-investment-management) — EDHEC Business School via Coursera; machine learning, predictive modelling and quantitative investment workflows.
+- [Machine Learning for Asset Management with Alternative Data Sets](https://www.coursera.org/learn/machine-learning-asset-management-alternative-data) — EDHEC Business School via Coursera; alternative data, signal extraction, predictive analysis and portfolio applications.
+- [Optimization Methods in Asset Management](https://www.coursera.org/learn/financial-engineering-optimizationmethods) — Columbia University via Coursera; mean-variance portfolio construction, CAPM, VaR, CVaR, market liquidity and transaction-cost modelling.
+- [Meeting Investors' Goals](https://www.coursera.org/learn/meeting-investors-goals) — University of Geneva via Coursera; behavioural finance, investor goals, cognitive biases, market efficiency and portfolio construction.
+- [Securing Investment Returns in the Long Run](https://www.coursera.org/learn/investment-returns-long-run) — University of Geneva via Coursera; active and passive investing, performance measurement, risk-adjusted returns, sustainable finance and fintech.
+- [Planning Your Client's Wealth over a 5-year Horizon](https://www.coursera.org/learn/wealth-planning-capstone) — University of Geneva via Coursera; applied wealth planning, client objectives, asset allocation, risk and long-term investment plans.
+- [Science and Engineering of Climate Change](https://www.coursera.org/learn/science-and-engineering-of-climate-change) — EDHEC Business School via Coursera; climate science, carbon cycles, climate modelling, renewable energy and carbon-capture technologies.
+- [Economics and Policies of Climate Change](https://www.coursera.org/learn/economics-and-policies-of-climate-change) — EDHEC Business School via Coursera; climate economics, social discounting, integrated assessment models, carbon taxes and emissions trading.
+- [The Finance of Climate Change](https://www.coursera.org/learn/the-finance-of-climate-change) — EDHEC Business School via Coursera; climate-related financial risks, green bonds, carbon pricing, transition finance and central-bank concerns.
+- [Climate Aware Investing](https://www.coursera.org/learn/climate-aware-investing) — EDHEC Business School via Coursera; climate-risk exposure, security prices, investment returns, ESG and climate-aware strategies.
+- [Financial Regulation in Emerging Markets and the Rise of Fintech Companies](https://www.coursera.org/learn/financial-regulation) — University of Cape Town via Coursera; banking regulation, capital rules, fintech regulation, blockchain, AI, P2P lending and remittances.
+- [How Entrepreneurs in Emerging Markets Can Master Blockchain Technology](https://www.coursera.org/learn/entrepreneurs-blockchain-technology) — University of Cape Town via Coursera; cryptography, distributed ledgers, consensus, AI, Web3 and financial infrastructure.
+- [Building Fintech Startups in Emerging Markets](https://www.coursera.org/learn/building-fintech-startups) — University of Cape Town via Coursera; fintech entrepreneurship, design thinking, business models, fundraising, regulation and startup growth.
+- [Capstone Course: Start Up Your Fintech Future](https://www.coursera.org/learn/startup-fintech-capstone) — University of Cape Town via Coursera; applied fintech business-model canvas, customer value proposition and investor pitch.
+- [FinTech Security and Regulation (RegTech)](https://www.coursera.org/learn/regtech) — Hong Kong University of Science and Technology via Coursera; cybersecurity, data protection, financial regulation, compliance technologies and RegTech.
+- [A Systemic Approach to Financial Inclusion — Self-Paced](https://www.worldbank.org/en/olc/course/31634) — World Bank Group / CGAP Open Learning Campus; underserved customer needs, financial-system structure, digital financial services and inclusive-market design. Registration required; certificate availability not confirmed.
+
 **Professional certificate programmes — not single courses**
 
 These are paid multi-course programmes. They are listed separately from individual courses and job simulations.
@@ -395,6 +414,9 @@ These are paid multi-course programmes. They are listed separately from individu
 - [Investment Management — Specialization](https://www.coursera.org/specializations/investment-management) — University of Geneva via Coursera; five-course programme on markets, behavioural finance, portfolio risk, investment performance and wealth planning.
 - [Blockchain Revolution in Financial Services — Specialization](https://www.coursera.org/specializations/blockchain-financial-services) — INSEAD via Coursera; four-course programme on blockchain, cryptoassets, tokenisation, financial-services transformation and implementation planning.
 - [Risk Management — Specialization](https://www.coursera.org/specializations/risk-management) — New York Institute of Finance via Coursera; four-course programme on enterprise, credit, market and operational risk.
+- [Climate Change and Sustainable Investing — Specialization](https://www.coursera.org/specializations/climatechangeandsustainableinvesting) — EDHEC Business School via Coursera; four-course programme on climate science, climate economics, climate finance, climate risk and low-carbon investing.
+- [Fintech Startups in Emerging Markets — Specialization](https://www.coursera.org/specializations/fintech-startups-emerging-markets) — University of Cape Town via Coursera; four-course programme on financial regulation, blockchain, fintech entrepreneurship and an applied startup capstone.
+
 
 
 ### 14. Finance job simulations and practical projects
