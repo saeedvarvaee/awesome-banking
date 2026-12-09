@@ -8,7 +8,7 @@ export function calculateCapital({cet1,additionalTier1,tier2,rwa,conservationBuf
   if (conservationBuffer>0.1) throw new RangeError('Buffer cannot exceed 10%.');
   const tier1=cet1+additionalTier1, total=tier1+tier2;
   const targets={cet1:0.045+conservationBuffer,tier1:0.06+conservationBuffer,total:0.08+conservationBuffer};
-  return {cet1Ratio:rounded(divide(cet1,rwa)),tier1Ratio:rounded(divide(tier1,rwa)),totalCapitalRatio:rounded(divide(total,rwa)),targets,cet1Surplus:rounded(cet1-rwa*targets.cet1),tier1Surplus:rounded(tier1-rwa*targets.tier1),totalCapitalSurplus:rounded(total-rwa*targets.total)};
+  return {cet1Ratio:rounded(divide(cet1,rwa)),tier1Ratio:rounded(divide(tier1,rwa)),totalCapitalRatio:rounded(divide(total,rwa)),targets,cet1Surplus:rounded(cet1-rwa*targets.cet1),tier1Surplus:rounded(tier1-rwa*targets.tier1),totalCapitalSurplus:rounded(total-rwa*targets.total),reverseStressLossThreshold:rounded(Math.max(0,cet1-rwa*targets.cet1))};
 }
 export function calculateLcr({eligibleHqla,cashOutflows,cashInflows}) {
   for (const [k,v] of Object.entries({eligibleHqla,cashOutflows,cashInflows})) nonNegative(k,v);
