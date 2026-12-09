@@ -140,5 +140,5 @@ export function serializeRiskLabCsv(result) {
   return rows.map((row) => row.map((value) => {
     const text = value === null || value === undefined ? '' : String(value);
     return '"' + text.replaceAll('"', '""') + '"';
-  }).join(',')).join('\\r\\n');
+  }).join(',')).join('\r\n');
 }
