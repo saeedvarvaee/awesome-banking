@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import PageHero from '../../../components/primitives/PageHero.astro';
+import RiskLab from '../../../components/RiskLab.astro';
+import { locales } from '../../../data/locales';
+const copy={
+en:{title:'Banking Risk & Prudential Simulation Lab',description:'Explore capital adequacy, liquidity, stable funding, expected credit losses and synthetic stress scenarios.',kicker:'BANKING ANALYTICS / INTERACTIVE LAB',home:'Home',about:'About',language:'Language'},
+fa:{title:'آزمایشگاه شبیه‌سازی ریسک و الزامات احتیاطی بانکداری',description:'کفایت سرمایه، نقدینگی، تأمین مالی باثبات، زیان اعتباری و سناریوهای تنش را با داده‌های نمونه بررسی کنید.',kicker:'تحلیل بانکداری / آزمایشگاه تعاملی',home:'خانه',about:'درباره پروژه',language:'زبان'},
+ar:{title:'مختبر محاكاة المخاطر والمتطلبات الاحترازية المصرفية',description:'استكشف كفاية رأس المال والسيولة والتمويل المستقر وخسائر الائتمان وسيناريوهات الضغط الاصطناعية.',kicker:'تحليلات مصرفية / مختبر تفاعلي',home:'الرئيسية',about:'عن المشروع',language:'اللغة'},
+'zh-cn':{title:'银行风险与审慎监管模拟实验室',description:'使用合成数据探索资本充足率、流动性、稳定资金、预期信用损失和压力情景。',kicker:'银行分析 / 交互实验室',home:'首页',about:'关于项目',language:'语言'},
+es:{title:'Laboratorio de simulación de riesgos y prudencia bancaria',description:'Explore la adecuación de capital, liquidez, financiación estable, pérdidas crediticias y escenarios de estrés sintéticos.',kicker:'ANÁLISIS BANCARIO / LABORATORIO INTERACTIVO',home:'Inicio',about:'Acerca del proyecto',language:'Idioma'},
+hi:{title:'बैंकिंग जोखिम और प्रूडेंशियल सिमुलेशन लैब',description:'कृत्रिम डेटा के साथ पूंजी पर्याप्तता, तरलता, स्थिर वित्तपोषण, अपेक्षित ऋण हानि और तनाव परिदृश्यों का अध्ययन करें।',kicker:'बैंकिंग विश्लेषण / इंटरैक्टिव लैब',home:'मुखपृष्ठ',about:'परियोजना के बारे में',language:'भाषा'},
+fr:{title:'Laboratoire de simulation des risques et exigences prudentielles bancaires',description:'Explorez l’adéquation des fonds propres, la liquidité, le financement stable, les pertes de crédit et des scénarios de crise synthétiques.',kicker:'ANALYSE BANCAIRE / LABORATOIRE INTERACTIF',home:'Accueil',about:'À propos',language:'Langue'}
+};
+export function getStaticPaths(){return locales.map(locale=>({params:{locale:locale.code}}));}
+const locale=Astro.params.locale??'en';const t=copy[locale]??copy.en;
+---
+<BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} title={t.title+' | Awesome Banking'} description={t.description} canonicalPath={import.meta.env.BASE_URL+locale+'/risk-lab/'}>
+<SiteHeader locale={locale} homeLabel={t.home} aboutLabel={t.about} languageLabel={t.language}/>
+<main id="main-content"><PageHero eyebrow={t.kicker} title={t.title} description={t.description} tone="gradient"/><RiskLab locale={locale}/></main>
+</BaseLayout>
