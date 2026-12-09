@@ -321,6 +321,19 @@ The following records point to individual course pages rather than platform home
 - [FinTech Technologies](https://www.edx.org/learn/fintech/university-of-hong-kong-fintech-technologies) — University of Hong Kong via edX; AI, machine learning, NLP, big data, insurtech, robo-advisory, green finance, blockchain, CBDCs, cybersecurity, RegTech and SupTech. Free audit; verified certificate paid. Registration restrictions apply in certain jurisdictions, including Iran.
 - [FinTech Ethics and Risks](https://www.edx.org/learn/fintech/university-of-hong-kong-fintech-ethics-and-risks) — University of Hong Kong via edX; ethics and regulation of AI, blockchain, cryptoassets, RegTech, payments, crowdfunding and P2P lending. Free audit; verified certificate paid.
 
+**Professional certificate programmes — not single courses**
+
+These are paid multi-course programmes. They are listed separately from individual courses and job simulations.
+
+- [Introduction to Finance and Entrepreneurship — Professional Certificate](https://www.edx.org/certificates/professional-certificate/new-york-institute-finance-introduction-to-finance-entrepreneurship) — New York Institute of Finance via edX; four-course professional certificate.
+- [Risk Management — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-risk-management) — New York Institute of Finance via edX; six-course risk-management programme.
+- [Applied Corporate Finance — Professional Certificate](https://www.edx.org/certificates/professional-certificate/universityofcambridge-applied-corporate-finance) — University of Cambridge via edX; two-course applied corporate-finance programme.
+- [Stock Trading — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-stock-trading-professional-certificate) — New York Institute of Finance via edX; three-course stock-trading programme.
+- [Introduction to Investment Banking — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-introduction-to-investment-banking) — New York Institute of Finance via edX; six-course investment-banking programme.
+- [Fundamentals of Financial Analysis — Professional Certificate](https://www.edx.org/certificates/professional-certificate/babsonx-fundamentals-of-financial-analysis) — Babson College via edX; two-course financial-analysis programme.
+- [Financial Decision-Making for Leaders — Professional Certificate](https://www.edx.org/certificates/professional-certificate/babsonx-financial-decision-making-for-leaders) — Babson College via edX; four-course financial decision-making programme.
+- [Financial Accounting — Professional Certificate](https://www.edx.org/certificates/professional-certificate/nyif-financial-accounting) — New York Institute of Finance via edX; six-course financial-accounting programme.
+
 ### 14. Finance job simulations and practical projects
 
 Virtual simulations are useful for testing whether you can apply concepts to a realistic workflow. They are not equivalent to a job, internship, regulated qualification or professional licence.
