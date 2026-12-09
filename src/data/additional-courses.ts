@@ -18,7 +18,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/8eNRcRqBZM9HLvwGw/Eofm5t6uMHFSGLtuW/1684978966368/MicrosoftTeams-image%20%2818%29.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -33,7 +32,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/9hK4eiXfvszdvjn3j/hLwACtLF9vzXFpvrc/1791178640209/White_Case_Logo_Blue.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -48,7 +46,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/XTAc9sksuXvoqbPTp/3TSpykPo9WYB5kFGd/Weil%20RGB%20300dpi.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -63,7 +60,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/fMCqmt8qR4G85Puue/J6Md4cccXnq7kokNB/1693127421556/boa_homepage_hero_optimised.jpeg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -78,7 +74,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/BotenCEjm3LFxtq9A/7gEoAEL7FCYRPDpGK/1745254985806/TEMPLATE_PreviewTiles_Mockups-12.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -93,7 +88,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/fMCqmt8qR4G85Puue/J6Md4cccXnq7kokNB/1693127421556/boa_homepage_hero_optimised.jpeg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -108,7 +102,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/jWDZPYPGpsMrk2vJq/m2QvipCAMsLhdbFAy/1623912916673/Homepage%20Hero%20with%20gradient%203.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -123,7 +116,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/ZsgybEFo5RxyHxwXL/bm7b9KFGQ2XXwLaHv/1731080591188/sc-lock-up-english-grey-rgb.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -138,7 +130,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/JrSkLhpLrgo9nNxoX/L7ooHEYXh4F3BbWBr/1784677886196/Forage_Program_card_8_.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -153,7 +144,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn-assets.theforage.com/vinternships/companyassets/ETGMhLB5eCrYjcH8o/5bc847aee127613f66cd3d7a16869a549b3a11b885cc7464ac343bee7d075558-GS_QF_program.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -168,7 +158,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn-assets.theforage.com/vinternships/companyassets/ETGMhLB5eCrYjcH8o/4e77e6389fc883ce345a38ffc587fc98afcbc8916b4afd06dc95f59fc33c5c37-Goldman-Sachs_Wordmark_Black_sRGB_150dpi.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -183,7 +172,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/3W4C6QjJzfhEmi4Ay/7AatuuLaL2AvYWkxz/1787847894189/HC20315-pnc-workdayonboarding-oneday-640x360-brilliantstart.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -198,7 +186,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/3W4C6QjJzfhEmi4Ay/7AatuuLaL2AvYWkxz/1787848281424/HC20407-pnc-workdayonboarding-weektwo-640x360-day90.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -213,7 +200,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/FqphiMa64E4tj9gtD/eBhrCuGXCw6GuuwMz/1714540945178/A%26OShearman_Wordmark_Progress%20Green_RGB.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -228,7 +214,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/BotenCEjm3LFxtq9A/7gEoAEL7FCYRPDpGK/1775517719237/vista-logo.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -243,7 +228,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/EBrCj2gMfMHstTRFZ/ECzvFRaTLBvNSD3Po/1739186910265/NRF%20homepage%20image.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -258,7 +242,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/nxah4kANBvKsif7RL/wFHjafMquZsTekMEy/1779171690306/HSF%20Kramer%20-%20Financial%20Services%20Regulation%20Forage.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -273,7 +256,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/9hK4eiXfvszdvjn3j/hLwACtLF9vzXFpvrc/1791178500314/White_Case_Logo_Blue.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -288,7 +270,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/9hK4eiXfvszdvjn3j/hLwACtLF9vzXFpvrc/1791178757549/White_Case_Logo_Blue.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -303,7 +284,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/arSzXrwsjWSdYXcb7/8jk3cJwSNbiZ7G7yz/L%26WLLP_CMYK2.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -317,7 +297,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -331,7 +310,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -345,7 +323,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -359,7 +336,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -373,7 +349,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -387,7 +362,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -401,7 +375,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -415,7 +388,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -429,7 +401,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -443,7 +414,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -457,7 +427,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -471,7 +440,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -485,7 +453,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -499,7 +466,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -513,7 +479,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -527,7 +492,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -541,7 +505,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -556,7 +519,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn-assets.theforage.com/vinternships/companyassets/wNge9cjzNTXD2acrv/7357374768d889e842ac3f1d22fdd8863f4c965b680a760b850aa8d2b8621e11-GS_CSS_program.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -571,7 +533,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/fMCqmt8qR4G85Puue/J6Md4cccXnq7kokNB/1753719044704/Program+Card+Images+%2810%29.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -586,7 +547,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/3W4C6QjJzfhEmi4Ay/7AatuuLaL2AvYWkxz/1787847806835/HC20407-pnc-workdayonboarding-weektwo-640x360-6months.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -601,7 +561,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -616,7 +575,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/HgpPSsyQpzob6HEh9/2iWi8kgZ6oDkMEJpr/1788449052330/Forage+Program+card++%2819%29.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -631,7 +589,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -646,7 +603,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/CA4pBqsy4b4PdyaBP/Y3PDZbifKwLAmaeET/1679507422650/audit+hero.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -661,7 +617,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -676,7 +631,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -691,7 +645,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/fY3bMbfYA6To3yPgX/RQANQS3bpQBez8GL9/1688070322766/innovation-in-sustainability-is-driving-green-building-trends-in-the-construction-industry_3.jpeg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -706,7 +659,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/SKZxezskWgmFjRvj9/BqF6gmrmLunCkdqKM/1666105642311/BCG_MONOGRAM_RGB_GREEN.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -721,7 +673,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/neftF7ys5jPJaBTGK/uZcnBuigMxPh5CWs2/1788352107286/351.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -736,7 +687,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/neftF7ys5jPJaBTGK/uZcnBuigMxPh5CWs2/1724084939927/LIL_logo_RGB_POS%5B73%5D.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -751,7 +701,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/neftF7ys5jPJaBTGK/uZcnBuigMxPh5CWs2/1781111172883/Copy+of+TEMPLATE_PreviewTiles_Mockups-7.png',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -766,7 +715,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://cdn.theforage.com/vinternships/companyassets/neftF7ys5jPJaBTGK/uZcnBuigMxPh5CWs2/1738605734319/Lloyd%27s.png.jpg',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -781,7 +729,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -796,7 +743,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -811,7 +757,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -826,7 +771,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -840,7 +784,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -854,7 +797,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -868,7 +810,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -882,7 +823,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -896,7 +836,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -910,7 +849,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -924,7 +862,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -938,7 +875,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -952,7 +888,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -966,7 +901,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -980,7 +914,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -994,7 +927,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1008,7 +940,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1022,7 +953,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1036,7 +966,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1050,7 +979,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1064,7 +992,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1078,7 +1005,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1092,7 +1018,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1106,7 +1031,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1120,7 +1044,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1134,7 +1057,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1148,7 +1070,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1162,7 +1083,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1176,7 +1096,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1190,7 +1109,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1204,7 +1122,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1218,7 +1135,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1232,7 +1148,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1246,7 +1161,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1260,7 +1174,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1274,7 +1187,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1288,7 +1200,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1302,7 +1213,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1316,7 +1226,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1330,7 +1239,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1344,7 +1252,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1358,7 +1265,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1372,7 +1278,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1386,7 +1291,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1400,7 +1304,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1414,7 +1317,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1428,7 +1330,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1442,7 +1343,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1456,7 +1356,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1470,7 +1369,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1484,7 +1382,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1498,7 +1395,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1512,7 +1408,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1526,7 +1421,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1540,7 +1434,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1554,7 +1447,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1568,7 +1460,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1582,7 +1473,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1596,7 +1486,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1610,7 +1499,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1624,7 +1512,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1638,7 +1525,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1652,7 +1538,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1666,7 +1551,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1681,7 +1565,6 @@ export const additionalCourses: BankingResource[] = [
     access: 'open',
     imageUrl: 'https://www.google.com/s2/favicons?domain=theforage.com&sz=256',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1695,7 +1578,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1709,7 +1591,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1723,7 +1604,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1737,7 +1617,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1751,7 +1630,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'open',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1765,7 +1643,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1779,7 +1656,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1793,7 +1669,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1807,7 +1682,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1821,7 +1695,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1835,7 +1708,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1849,7 +1721,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1863,7 +1734,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1877,7 +1747,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1891,7 +1760,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1905,7 +1773,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1919,7 +1786,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1933,7 +1799,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1947,7 +1812,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1961,7 +1825,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1975,7 +1838,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -1989,7 +1851,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2003,7 +1864,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2017,7 +1877,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2031,7 +1890,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2045,7 +1903,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2059,7 +1916,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2073,7 +1929,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2087,7 +1942,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2101,7 +1955,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2115,7 +1968,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2129,7 +1981,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2143,7 +1994,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2157,7 +2007,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2171,7 +2020,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2185,7 +2033,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
   {
@@ -2199,7 +2046,6 @@ export const additionalCourses: BankingResource[] = [
     language: 'en',
     access: 'mixed',
     lastEditorialReview: '2026-12-09',
-    lastVerified: '2026-12-09',
     maintenanceStatus: 'active',
   },
 ];
