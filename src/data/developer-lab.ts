@@ -45,6 +45,10 @@ export interface DeveloperLabCopy {
   securityText: string;
   trackSummaries: string[];
   bankingUses: string[];
+  languageKind: string;
+  databaseKind: string;
+  trackPrerequisites: string[];
+  installSteps: string[][];
 }
 
 export const developerTracks: DeveloperTrack[] = [
@@ -128,7 +132,7 @@ export const developerTracks: DeveloperTrack[] = [
     docsUrl: 'https://www.postgresql.org/docs/',
     downloadUrl: 'https://www.postgresql.org/download/',
     install: ['For a full local server, install PostgreSQL using the official platform-specific packages.', 'For lightweight local exercises, install SQLite from sqlite.org.', 'Use psql for PostgreSQL or sqlite3 for a local SQLite database.'],
-    verify: 'psql --version  (PostgreSQL)  |  sqlite3 --version  (SQLite)',
+    verify: 'psql --version\nsqlite3 --version',
     example: 'sqlite3 banking-lab.db',
     code: 'CREATE TABLE account (\n  account_id TEXT PRIMARY KEY,\n  balance NUMERIC(18, 2) NOT NULL CHECK (balance >= 0)\n);\n\nINSERT INTO account VALUES (\'A-100\', 1250.00);\nSELECT account_id, balance FROM account;',
   },
@@ -376,6 +380,101 @@ const copy: Record<LocaleCode, DeveloperLabCopy> = {
   },
 };
 
+const localizedSetup: Record<LocaleCode, Pick<DeveloperLabCopy, 'languageKind' | 'databaseKind' | 'trackPrerequisites' | 'installSteps'>> = {
+  en: {
+    languageKind: 'LANGUAGE', databaseKind: 'DATABASE',
+    trackPrerequisites: ['Python interpreter and pip', 'JDK with compiler and runtime; Maven or Gradle when needed', 'Node.js runtime and npm', 'Node.js and a project-local TypeScript compiler', 'Go compiler and module toolchain', 'rustup, rustc compiler and Cargo', 'A database engine; SQL is a query language, not a standalone runtime'],
+    installSteps: [
+      ['Download the installer for your operating system from python.org.', 'On Windows, enable Add Python to PATH, then create a virtual environment with python -m venv .venv.'],
+      ['Install a supported JDK distribution.', 'Set JAVA_HOME if needed; add Maven or Gradle when the project requires a build tool.'],
+      ['Install the current Node.js LTS release or use a version manager.', 'Use npm ci to install the exact dependencies recorded in a project lockfile.'],
+      ['Install Node.js first.', 'Add TypeScript to the project with npm install --save-dev typescript.'],
+      ['Install the official package for Windows, macOS or Linux.', 'Ensure the Go installation directory is on PATH, then reopen the terminal.'],
+      ['Run the official rustup installer for your operating system.', 'On Windows, install Visual Studio C++ Build Tools if the installer requests them.'],
+      ['Install PostgreSQL for a full local database server.', 'For lightweight exercises, install SQLite and use a local database file.'],
+    ],
+  },
+  fa: {
+    languageKind: 'زبان برنامه‌نویسی', databaseKind: 'پایگاه داده',
+    trackPrerequisites: ['مفسر Python و ابزار pip', 'کیت توسعه JDK شامل کامپایلر و محیط اجرا، به‌همراه Maven یا Gradle در صورت نیاز', 'محیط اجرای Node.js و ابزار npm', 'Node.js و کامپایلر TypeScript در سطح پروژه', 'کامپایلر Go و ابزار مدیریت ماژول‌ها', 'مدیر ابزار rustup، کامپایلر rustc و ابزار Cargo', 'موتور پایگاه داده. SQL زبان پرس‌وجو است و به‌تنهایی محیط اجرا ندارد'],
+    installSteps: [
+      ['نصب‌کننده متناسب با سیستم‌عامل را از وب‌سایت رسمی Python دریافت کنید.', 'در ویندوز گزینه افزودن Python به PATH را فعال کنید و محیط مجازی بسازید: python -m venv .venv'],
+      ['یک نسخه پشتیبانی‌شده از JDK را نصب کنید.', 'در صورت نیاز JAVA_HOME را تنظیم و ابزار Maven یا Gradle را اضافه کنید.'],
+      ['نسخه LTS از Node.js را نصب کنید یا از مدیر نسخه استفاده کنید.', 'برای نصب دقیق وابستگی‌های پروژه از npm ci استفاده کنید.'],
+      ['ابتدا Node.js را نصب کنید.', 'TypeScript را به وابستگی‌های همان پروژه اضافه کنید: npm install --save-dev typescript'],
+      ['بسته رسمی Go متناسب با ویندوز، مک یا لینوکس را نصب کنید.', 'مسیر نصب Go را به PATH اضافه کنید و ترمینال را دوباره باز کنید.'],
+      ['نصب‌کننده رسمی rustup را برای سیستم‌عامل خود اجرا کنید.', 'در ویندوز، اگر نصب‌کننده درخواست کرد ابزارهای ساخت C++ ویژوال استودیو را نصب کنید.'],
+      ['برای سرور محلی کامل، PostgreSQL را نصب کنید.', 'برای تمرین‌های سبک، SQLite را نصب و از یک فایل پایگاه داده محلی استفاده کنید.'],
+    ],
+  },
+  ar: {
+    languageKind: 'لغة برمجة', databaseKind: 'قاعدة بيانات',
+    trackPrerequisites: ['مفسر Python ومدير الحزم pip', 'مجموعة JDK مع المترجم وبيئة التشغيل؛ وMaven أو Gradle عند الحاجة', 'بيئة Node.js ومدير الحزم npm', 'Node.js ومترجم TypeScript خاص بالمشروع', 'مترجم Go وأدوات الوحدات', 'مدير الأدوات rustup والمترجم rustc وCargo', 'محرك قاعدة بيانات؛ SQL لغة استعلام وليست بيئة تشغيل مستقلة'],
+    installSteps: [
+      ['نزّل أداة التثبيت المناسبة لنظام التشغيل من موقع Python الرسمي.', 'في Windows فعّل إضافة Python إلى PATH، ثم أنشئ بيئة افتراضية بالأمر python -m venv .venv.'],
+      ['ثبّت إصداراً مدعوماً من JDK.', 'اضبط JAVA_HOME عند الحاجة وأضف Maven أو Gradle إذا تطلب المشروع أداة بناء.'],
+      ['ثبّت إصدار Node.js LTS أو استخدم مدير إصدارات.', 'استخدم npm ci لتثبيت التبعيات المطابقة لملف القفل.'],
+      ['ثبّت Node.js أولاً.', 'أضف TypeScript إلى تبعيات المشروع باستخدام npm install --save-dev typescript.'],
+      ['ثبّت الحزمة الرسمية المناسبة لـ Windows أو macOS أو Linux.', 'أضف مجلد Go إلى PATH ثم أعد فتح الطرفية.'],
+      ['شغّل مثبت rustup الرسمي لنظام التشغيل.', 'في Windows ثبّت أدوات Visual Studio C++ إذا طلبها المثبت.'],
+      ['ثبّت PostgreSQL للحصول على خادم قاعدة بيانات محلي كامل.', 'للتدريبات الخفيفة ثبّت SQLite واستخدم ملف قاعدة بيانات محلياً.'],
+    ],
+  },
+  'zh-cn': {
+    languageKind: '编程语言', databaseKind: '数据库',
+    trackPrerequisites: ['Python 解释器和 pip', '包含编译器与运行时的 JDK；按需使用 Maven 或 Gradle', 'Node.js 运行时和 npm', 'Node.js 以及项目本地 TypeScript 编译器', 'Go 编译器和模块工具链', 'rustup 工具链管理器、rustc 编译器和 Cargo', '数据库引擎；SQL 是查询语言，不是独立运行时'],
+    installSteps: [
+      ['从 Python 官网下载适用于操作系统的安装程序。', 'Windows 安装时启用添加到 PATH，并使用 python -m venv .venv 创建虚拟环境。'],
+      ['安装受支持的 JDK 发行版。', '必要时设置 JAVA_HOME；项目需要时再安装 Maven 或 Gradle。'],
+      ['安装当前 Node.js LTS 版本，或使用版本管理器。', '使用 npm ci 安装锁文件中记录的精确依赖。'],
+      ['先安装 Node.js。', '使用 npm install --save-dev typescript 将 TypeScript 添加到项目。'],
+      ['从 Go 官方网站安装适用于 Windows、macOS 或 Linux 的软件包。', '将 Go 安装目录加入 PATH，然后重新打开终端。'],
+      ['运行适用于操作系统的官方 rustup 安装程序。', 'Windows 如有提示，请安装 Visual Studio C++ Build Tools。'],
+      ['如需完整本地数据库服务器，请安装 PostgreSQL。', '轻量练习可安装 SQLite 并使用本地数据库文件。'],
+    ],
+  },
+  es: {
+    languageKind: 'LENGUAJE', databaseKind: 'BASE DE DATOS',
+    trackPrerequisites: ['Intérprete de Python y pip', 'JDK con compilador y entorno de ejecución; Maven o Gradle cuando sea necesario', 'Entorno Node.js y npm', 'Node.js y compilador TypeScript instalado en el proyecto', 'Compilador Go y herramientas de módulos', 'rustup, compilador rustc y Cargo', 'Un motor de base de datos; SQL es un lenguaje de consulta, no un entorno autónomo'],
+    installSteps: [
+      ['Descargue el instalador de su sistema operativo desde el sitio oficial de Python.', 'En Windows active la opción para añadir Python a PATH y cree un entorno virtual con python -m venv .venv.'],
+      ['Instale una distribución JDK compatible.', 'Configure JAVA_HOME si hace falta y añada Maven o Gradle cuando el proyecto lo requiera.'],
+      ['Instale la versión LTS actual de Node.js o utilice un gestor de versiones.', 'Ejecute npm ci para instalar las dependencias exactas del archivo de bloqueo.'],
+      ['Instale primero Node.js.', 'Añada TypeScript al proyecto con npm install --save-dev typescript.'],
+      ['Instale el paquete oficial para Windows, macOS o Linux.', 'Añada el directorio de Go a PATH y vuelva a abrir el terminal.'],
+      ['Ejecute el instalador oficial de rustup para su sistema operativo.', 'En Windows instale Visual Studio C++ Build Tools si el instalador lo solicita.'],
+      ['Instale PostgreSQL para disponer de un servidor local completo.', 'Para ejercicios ligeros, instale SQLite y utilice un archivo de base de datos local.'],
+    ],
+  },
+  hi: {
+    languageKind: 'प्रोग्रामिंग भाषा', databaseKind: 'डेटाबेस',
+    trackPrerequisites: ['Python इंटरप्रेटर और pip', 'कंपाइलर तथा रनटाइम वाला JDK; आवश्यकता पर Maven या Gradle', 'Node.js रनटाइम और npm', 'Node.js तथा प्रोजेक्ट-स्थानीय TypeScript कंपाइलर', 'Go कंपाइलर और मॉड्यूल टूलचेन', 'rustup, rustc कंपाइलर और Cargo', 'डेटाबेस इंजन; SQL क्वेरी भाषा है, स्वतंत्र रनटाइम नहीं'],
+    installSteps: [
+      ['Python की आधिकारिक वेबसाइट से अपने ऑपरेटिंग सिस्टम का इंस्टॉलर डाउनलोड करें।', 'Windows में Add Python to PATH सक्षम करें और python -m venv .venv से वर्चुअल वातावरण बनाएँ।'],
+      ['समर्थित JDK संस्करण इंस्टॉल करें।', 'ज़रूरत होने पर JAVA_HOME सेट करें और प्रोजेक्ट के अनुसार Maven या Gradle जोड़ें।'],
+      ['Node.js का वर्तमान LTS संस्करण इंस्टॉल करें या संस्करण प्रबंधक उपयोग करें।', 'लॉकफाइल के अनुसार निर्भरताएँ इंस्टॉल करने के लिए npm ci चलाएँ।'],
+      ['पहले Node.js इंस्टॉल करें।', 'npm install --save-dev typescript से TypeScript को प्रोजेक्ट में जोड़ें।'],
+      ['Windows, macOS या Linux के लिए आधिकारिक Go पैकेज इंस्टॉल करें।', 'Go इंस्टॉलेशन फ़ोल्डर को PATH में जोड़ें और टर्मिनल दोबारा खोलें।'],
+      ['अपने ऑपरेटिंग सिस्टम के लिए आधिकारिक rustup इंस्टॉलर चलाएँ।', 'Windows पर माँगे जाने पर Visual Studio C++ Build Tools इंस्टॉल करें।'],
+      ['पूर्ण स्थानीय डेटाबेस सर्वर के लिए PostgreSQL इंस्टॉल करें।', 'हल्के अभ्यास के लिए SQLite इंस्टॉल करें और स्थानीय डेटाबेस फ़ाइल उपयोग करें।'],
+    ],
+  },
+  fr: {
+    languageKind: 'LANGAGE', databaseKind: 'BASE DE DONNÉES',
+    trackPrerequisites: ['Interpréteur Python et pip', 'JDK avec compilateur et environnement d’exécution ; Maven ou Gradle si nécessaire', 'Environnement Node.js et npm', 'Node.js et compilateur TypeScript installé dans le projet', 'Compilateur Go et outils de modules', 'rustup, compilateur rustc et Cargo', 'Un moteur de base de données ; SQL est un langage de requête, pas un environnement autonome'],
+    installSteps: [
+      ['Téléchargez l’installateur adapté à votre système depuis le site officiel de Python.', 'Sous Windows, activez l’ajout de Python au PATH et créez un environnement virtuel avec python -m venv .venv.'],
+      ['Installez une distribution JDK prise en charge.', 'Configurez JAVA_HOME si nécessaire et ajoutez Maven ou Gradle selon les besoins du projet.'],
+      ['Installez la version LTS actuelle de Node.js ou utilisez un gestionnaire de versions.', 'Lancez npm ci pour installer les dépendances exactes du fichier de verrouillage.'],
+      ['Installez d’abord Node.js.', 'Ajoutez TypeScript au projet avec npm install --save-dev typescript.'],
+      ['Installez le paquet officiel adapté à Windows, macOS ou Linux.', 'Ajoutez le répertoire Go au PATH puis rouvrez le terminal.'],
+      ['Exécutez l’installateur officiel rustup pour votre système.', 'Sous Windows, installez les outils Visual Studio C++ si l’installateur le demande.'],
+      ['Installez PostgreSQL pour disposer d’un serveur local complet.', 'Pour des exercices légers, installez SQLite et utilisez un fichier de base de données local.'],
+    ],
+  },
+};
+
 export function getDeveloperLabCopy(locale: string): DeveloperLabCopy {
-  return copy[locale as LocaleCode] ?? copy.en;
+  const key = locale as LocaleCode;
+  return { ...(copy[key] ?? copy.en), ...localizedSetup[key] ?? localizedSetup.en };
 }
