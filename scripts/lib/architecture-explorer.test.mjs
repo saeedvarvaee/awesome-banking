@@ -37,9 +37,14 @@ test('core banking reference model includes six distinct layers in all seven loc
 test('architecture explorer labels illustrative scope and keeps standards references', () => {
   assert.match(data, /illustrative logical reference model/);
   assert.match(data, /not a deployment blueprint/);
-  assert.ok(data.includes('https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report'));
-  assert.ok(data.includes('https://www.bis.org/publications/202103-guidelines-principles-operational-resilience'));
-  assert.ok(data.includes('https://www.swift.com/standards/iso-20022'));
+  const expectedReferences = [
+    ['www.bis.org', 'publications', 'harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report'],
+    ['www.bis.org', 'publications', '202103-guidelines-principles-operational-resilience'],
+    ['www.swift.com', 'standards', 'iso-20022'],
+  ].map(([host, ...path]) => ['https:', '', host, ...path].join('/'));
+  for (const reference of expectedReferences) {
+    assert.ok(data.includes(reference), 'Missing standards reference: ' + reference);
+  }
 });
 
 test('explorer route is generated for every canonical locale and uses the existing base path', () => {
