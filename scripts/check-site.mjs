@@ -162,6 +162,49 @@ requiredPages.push(...locales.flatMap((locale) => [
   locale + '/research-practice/index.html',
   ...sectionSlugs.map((slug) => locale + '/research-practice/' + slug + '/index.html')
 ]));
+const sitemapSourcePath = path.join(projectRoot, 'src/pages/sitemap.xml.ts');
+const sitemapSource = await readFile(sitemapSourcePath, 'utf8');
+const sitemapAst = ts.createSourceFile(sitemapSourcePath, sitemapSource, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+let sitemapRouteArray;
+function findSitemapRoutes(node) {
+  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === 'localizedRoutePaths' && node.initializer) {
+    let initializer = node.initializer;
+    if (ts.isAsExpression(initializer) || ts.isSatisfiesExpression(initializer)) initializer = initializer.expression;
+    if (ts.isArrayLiteralExpression(initializer)) sitemapRouteArray = initializer;
+  }
+  ts.forEachChild(node, findSitemapRoutes);
+}
+findSitemapRoutes(sitemapAst);
+if (!sitemapRouteArray) {
+  console.error('Could not read canonical localizedRoutePaths from src/pages/sitemap.xml.ts.');
+  process.exit(1);
+}
+const sitemapRouteSpreads = sitemapRouteArray.elements.filter(ts.isSpreadElement);
+if (sitemapRouteSpreads.length !== 1 ||
+    !sitemapRouteSpreads[0].expression.getText(sitemapAst).startsWith('researchSections.map')) {
+  console.error('Sitemap localizedRoutePaths must contain exactly one canonical research-section expansion.');
+  process.exit(1);
+}
+const sitemapRoutePaths = sitemapRouteArray.elements.flatMap((element) => {
+  if (ts.isStringLiteral(element)) return [element.text];
+  if (ts.isSpreadElement(element)) return sectionSlugs.map((slug) => 'research-practice/' + slug + '/');
+  console.error('Sitemap localizedRoutePaths contains an unsupported expression.');
+  process.exit(1);
+});
+const requiredArchitectureExplorerRoute = 'architecture-explorer/';
+if (!sitemapRoutePaths.includes(requiredArchitectureExplorerRoute)) {
+  console.error('Canonical sitemap is missing the required architecture explorer route: ' + requiredArchitectureExplorerRoute);
+  process.exit(1);
+}
+if (new Set(sitemapRoutePaths).size !== sitemapRoutePaths.length ||
+    sitemapRoutePaths.some((route) => route !== '' && (!route.endsWith('/') || route.startsWith('/')))) {
+  console.error('Canonical sitemap routes must be unique relative paths with trailing slashes.');
+  process.exit(1);
+}
+requiredPages.push(...locales.flatMap((locale) =>
+  sitemapRoutePaths.map((route) => locale + '/' + route + 'index.html'),
+));
+
 if (categoryIds.some((id) => !id) || new Set(categoryIds).size !== categoryIds.length) {
   console.error('Canonical taxonomy contains a missing or duplicate category ID.');
   process.exit(1);
@@ -323,16 +366,10 @@ if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
   const locations = sitemap.split('<loc>').slice(1).map((entry) => entry.split('</loc>')[0]);
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
-  const localizedRoutePaths = [
-    '', 'api-guides/', 'architecture-explorer/', 'books/', 'comparisons/', 'community/', 'datasets/', 'governance/',
-    'institution-registers/', 'directory/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
-    'research/publications/', 'research-practice/', ...sectionSlugs.map((slug) => 'research-practice/' + slug + '/'), 'resources/', 'roadmap/', 'software/',
-    'specialist-banking/', 'updates/',
-  ];
   const expectedUrls = new Set([
     siteOrigin.origin + basePath + '/',
     ...locales.flatMap((locale) => [
-      ...localizedRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
+      ...sitemapRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
       ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/knowledge/' + id + '/'),
       ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/community/' + id + '/'),
       ...directoryProfileIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/directory/' + id + '/'),

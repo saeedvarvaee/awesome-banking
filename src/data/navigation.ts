@@ -3,6 +3,8 @@ import type { LocaleCode } from './locales';
 export interface NavigationCopy {
   knowledge: string;
   architectureExplorer: string;
+  standardsExplorer: string;
+  developerLab: string;
   community: string;
   directory: string;
   resources: string;
@@ -21,6 +23,8 @@ const navigationCopy = {
   en: {
     knowledge: 'Knowledge Hub',
     architectureExplorer: 'Architecture Explorer',
+    standardsExplorer: 'Standards & Interoperability',
+    developerLab: 'Developer Lab',
     community: 'Community',
     directory: 'Directory',
     resources: 'Resources',
@@ -37,6 +41,8 @@ const navigationCopy = {
   fa: {
     knowledge: 'مرکز دانش',
     architectureExplorer: 'کاوشگر معماری بانکداری',
+    standardsExplorer: 'استانداردها و تعامل‌پذیری',
+    developerLab: 'آزمایشگاه توسعه‌دهندگان',
     community: 'جامعه جهانی',
     directory: 'فهرست جهانی بانکداری',
     resources: 'منابع',
@@ -53,6 +59,8 @@ const navigationCopy = {
   ar: {
     knowledge: 'مركز المعرفة',
     architectureExplorer: 'مستكشف البنية المصرفية',
+    standardsExplorer: 'المعايير والتشغيل البيني',
+    developerLab: 'مختبر المطورين',
     community: 'المجتمع العالمي',
     directory: 'الدليل المصرفي العالمي',
     resources: 'المصادر',
@@ -69,6 +77,8 @@ const navigationCopy = {
   'zh-cn': {
     knowledge: '知识中心',
     architectureExplorer: '银行架构探索器',
+    standardsExplorer: '银行标准与互操作性',
+    developerLab: '开发者实验室',
     community: '全球社区',
     directory: '全球银行业目录',
     resources: '资源',
@@ -85,6 +95,8 @@ const navigationCopy = {
   es: {
     knowledge: 'Centro de conocimiento',
     architectureExplorer: 'Explorador de arquitectura bancaria',
+    standardsExplorer: 'Estándares e interoperabilidad',
+    developerLab: 'Laboratorio de desarrollo',
     community: 'Comunidad global',
     directory: 'Directorio bancario',
     resources: 'Recursos',
@@ -101,6 +113,8 @@ const navigationCopy = {
   hi: {
     knowledge: 'ज्ञान केंद्र',
     architectureExplorer: 'बैंकिंग आर्किटेक्चर एक्सप्लोरर',
+    standardsExplorer: 'बैंकिंग मानक और इंटरऑपरेबिलिटी',
+    developerLab: 'डेवलपर प्रयोगशाला',
     community: 'वैश्विक समुदाय',
     directory: 'वैश्विक बैंकिंग निर्देशिका',
     resources: 'संसाधन',
@@ -117,6 +131,8 @@ const navigationCopy = {
   fr: {
     knowledge: 'Centre de connaissances',
     architectureExplorer: 'Explorateur d’architecture bancaire',
+    standardsExplorer: 'Normes et interopérabilité',
+    developerLab: 'Laboratoire développeur',
     community: 'Communauté mondiale',
     directory: 'Répertoire bancaire',
     resources: 'Ressources',
