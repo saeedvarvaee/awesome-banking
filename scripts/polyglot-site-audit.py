@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import json
-import re
 import sqlite3
 import sys
 from collections import Counter
@@ -12,7 +11,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 REPORT = ROOT / "reports" / "polyglot-site-audit.json"
 ORIGIN = "https://saeedvarvaee.github.io"
