@@ -29,13 +29,13 @@ export const educationalScenarios=[
  {name:'Adverse',pdMultiplier:1.5,lgdMultiplier:1.15,eadMultiplier:1.02,rwaIncrease:0.08,depositRunoff:0.12,liquidityLossShare:0.2,inflowRetention:0.8},
  {name:'Severe',pdMultiplier:2.2,lgdMultiplier:1.35,eadMultiplier:1.05,rwaIncrease:0.16,depositRunoff:0.25,liquidityLossShare:0.35,inflowRetention:0.55}
 ];
-export function calculateRiskLab(input) {
+export function calculateRiskLab(input, scenarios = educationalScenarios) {
  const capital=calculateCapital(input.capital),liquidity=calculateLcr(input.liquidity),funding=calculateNsfr(input.funding),credit=calculateExpectedLoss(input.credit);
- const scenarios=educationalScenarios.map(s=>{
+ const calculatedScenarios=scenarios.map(s=>{
   const stressedLoss=calculateExpectedLoss({pd:Math.min(1,input.credit.pd*s.pdMultiplier),lgd:Math.min(1,input.credit.lgd*s.lgdMultiplier),ead:input.credit.ead*s.eadMultiplier}).expectedLoss;
   const additionalLoss=Math.max(0,stressedLoss-credit.expectedLoss),stressedRwa=input.capital.rwa*(1+s.rwaIncrease),stressedCet1=Math.max(0,input.capital.cet1-additionalLoss);
   const stressedLcr=calculateLcr({eligibleHqla:Math.max(0,input.liquidity.eligibleHqla-additionalLoss*s.liquidityLossShare),cashOutflows:input.liquidity.cashOutflows*(1+s.depositRunoff),cashInflows:input.liquidity.cashInflows*s.inflowRetention}).lcr;
   return {name:s.name,stressedLoss,additionalLoss,stressedCapitalRatio:rounded(divide(stressedCet1,stressedRwa)),stressedLcr,capitalHeadroom:rounded(stressedCet1-stressedRwa*capital.targets.cet1)};
  });
- return {capital,liquidity,funding,credit,scenarios};
+ return {capital,liquidity,funding,credit,scenarios:calculatedScenarios};
 }
