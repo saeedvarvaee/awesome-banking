@@ -323,6 +323,22 @@ The following records point to individual course pages rather than platform home
 - [Digital Transformation in Financial Services — Specialization](https://www.coursera.org/specializations/digital-transformation-financial-services/) — Copenhagen Business School via Coursera; four-course programme on digital transformation in financial services.
 - [Banking, Credit and Risk Management — Specialization](https://www.coursera.org/specializations/banking-credit-risk-management) — EDUCBA via Coursera; four-course programme on commercial banking, credit appraisal, borrower analysis, risk ratings and loan operations. Paid certificate experience.
 - [Investment and Portfolio Management — Specialization](https://www.coursera.org/specializations/investment-portolio-management/) — Rice University via Coursera; multi-course programme on asset allocation, portfolio construction, risk, performance measurement and portfolio analysis.
+**Individual courses within verified Coursera specializations**
+
+Each item below has its own course page and is counted independently from its parent specialization.
+
+- [Commercial Banking and Credit Management](https://www.coursera.org/learn/commercial-banking-credit-management) — EDUCBA via Coursera; commercial-bank operations, deposits, lending, credit risk, SME finance, working capital and recovery. India-specific regulatory content.
+- [Analyze and Apply Credit Rating Processes and Models](https://www.coursera.org/learn/analyze-and-apply-credit-rating-processes-and-models) — EDUCBA via Coursera; borrower analysis, financial ratios, cash flows, credit appraisal and rating models.
+- [Credit Research and Ratings: Analyze and Assess Risk](https://www.coursera.org/learn/credit-research-ratings-analyze-assess-risk) — EDUCBA via Coursera; credit-rating processes, agency methodologies, KMV concepts, Altman Z-Score and bankruptcy assessment.
+- [Analyze and Manage the Bank Loan Lifecycle](https://www.coursera.org/learn/analyze-and-manage-the-bank-loan-lifecycle) — EDUCBA via Coursera; loan facilities, documentation, settlement, servicing, debt accounting, reconciliation and operational exceptions.
+- [Portfolio Selection and Risk Management](https://www.coursera.org/learn/portfolio-selection-risk-management) — Rice University via Coursera; risk-return trade-offs, diversification, portfolio optimisation, efficient portfolios, CAPM and asset pricing.
+- [Biases and Portfolio Selection](https://www.coursera.org/learn/biases-portfolio-selection) — Rice University via Coursera; behavioural biases, investor preferences, investment horizons and portfolio decisions.
+- [Capstone: Build a Winning Investment Portfolio](https://www.coursera.org/learn/investment-portfolio-management-capstone) — Rice University via Coursera; simulated portfolio management, performance analysis, client case studies and an investment report.
+- [Digital Competition in Financial Services](https://www.coursera.org/learn/digital-competition-financial-services) — Copenhagen Business School via Coursera; digitisation, platforms, ecosystems, regulation and competition in finance.
+- [FinTech and the Transformation in Financial Services](https://www.coursera.org/learn/fintech-transformation-financial-services) — Copenhagen Business School via Coursera; fintech domains, digital payments, payment infrastructure, money and regulation.
+- [Innovation Strategy: Developing Your FinTech Strategy](https://www.coursera.org/learn/innovation-strategy-fintech) — Copenhagen Business School via Coursera; fintech innovation strategy, business-model change and strategic responses for banks and insurers.
+- [Digital Transformation of Financial Services — Capstone Project](https://www.coursera.org/learn/digital-transformation-financial-services-project) — Copenhagen Business School via Coursera; applied digital-transformation strategy for a real financial-services company.
+
 
 
 
