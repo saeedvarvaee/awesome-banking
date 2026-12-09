@@ -15,3 +15,5 @@ export function calculateNsfr(input:FundingInput):FundingResult;
 export function calculateExpectedLoss(input:CreditInput):CreditResult;
 export function calculateRiskLab(input:RiskLabInput,scenarios?:ReadonlyArray<StressScenario>):{capital:CapitalResult;liquidity:LiquidityResult;funding:FundingResult;credit:CreditResult;scenarios:StressResult[]};
 export const educationalScenarios:ReadonlyArray<StressScenario>;
+
+export function serializeRiskLabCsv(result:{capital:CapitalResult;liquidity:LiquidityResult;funding:FundingResult;credit:CreditResult;scenarios:StressResult[]}):string;
