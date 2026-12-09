@@ -48,6 +48,10 @@ The guide records specification versions separately from provider runtime API ve
 - [WireMock](https://wiremock.org/) · [Pact](https://pact.io/) · [Schemathesis](https://schemathesis.readthedocs.io/) · [OpenAPI Generator](https://openapi-generator.tech/)
 - [k6](https://k6.io/) · [Apache JMeter](https://jmeter.apache.org/) · [OWASP ZAP](https://www.zaproxy.org/)
 
+### Programming Languages, Installation and Development Environments
+
+The [seven-language Developer Lab](https://saeedvarvaee.github.io/awesome-banking/en/developer-lab/) covers Python, Java, JavaScript, TypeScript, Go, Rust and SQL, with official installation references, verification commands, banking-oriented examples and a reproducible Codespaces / Dev Containers setup. See the [complete toolchain handbook](https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/PROGRAMMING_LANGUAGES_AND_TOOLCHAINS.md).
+
 ### Developer Platforms and Open-Source Financial Infrastructure
 - [Python](https://docs.python.org/3/) · [Java](https://dev.java/) · [TypeScript](https://www.typescriptlang.org/docs/) · [Go](https://go.dev/doc/) · [Rust](https://doc.rust-lang.org/)
 - [Docker](https://docs.docker.com/) · [Kubernetes](https://kubernetes.io/docs/) · [Terraform](https://developer.hashicorp.com/terraform/docs) · [OpenTelemetry](https://opentelemetry.io/docs/)
