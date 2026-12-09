@@ -50,7 +50,7 @@ for (const locale of locales) {
 
   const legacyRoute = new URL(locale.code + '/advanced-language-ecosystem/index.html', base);
   const legacyHtml = await readFile(legacyRoute, 'utf8');
-  assert.match(legacyHtml, /noindex,\\s*follow/i, 'Legacy route must be non-indexable: ' + locale.code);
+  assert.match(legacyHtml, /noindex,\s*follow/i, 'Legacy route must be non-indexable: ' + locale.code);
   assert.ok(legacyHtml.includes('/developer-lab/'), 'Legacy route must forward visitors to Developer Lab: ' + locale.code);
 }
 const sitemap = await readFile(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
