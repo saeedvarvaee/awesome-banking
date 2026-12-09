@@ -25,7 +25,7 @@ const fmtRatio = (value) => value === null ? '—' : (value * 100).toFixed(2) + 
   </article>
   <article class="risk-chart risk-chart--wide">
     <h3>{t.scenarios}</h3>
-    {result.scenarios.map((scenario, index) => <div class="risk-chart-row"><label for={'risk-chart-scenario-' + index}>{scenario.name}</label><progress id={'risk-chart-scenario-' + index} max="1" value={scenario.stressedCapitalRatio ?? 0} data-chart-scenario={index}></progress><output data-chart-scenario-output={index}>{fmt(scenario.stressedCapitalRatio === null ? null : scenario.stressedCapitalRatio * 100) + (scenario.stressedCapitalRatio === null ? '' : '%')}</output></div>)}
+    {result.scenarios.map((scenario, index) => <div class="risk-chart-row"><label for={'risk-chart-scenario-' + index}>{[t.baseline, t.adverse, t.severe][index] ?? scenario.name}</label><progress id={'risk-chart-scenario-' + index} max="1" value={scenario.stressedCapitalRatio ?? 0} data-chart-scenario={index}></progress><output data-chart-scenario-output={index}>{fmt(scenario.stressedCapitalRatio === null ? null : scenario.stressedCapitalRatio * 100) + (scenario.stressedCapitalRatio === null ? '' : '%')}</output></div>)}
     <p class="risk-chart-note">{t.note}</p>
   </article>
 </section>
