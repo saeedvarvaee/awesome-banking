@@ -163,6 +163,15 @@ jobs:
       - name: Validate every generated route, sitemap URL and internal asset/link
         run: npm run test:site
 
+      - name: Upload 35-domain × 7-locale generated-route coverage evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: awesome-banking-domain-locale-coverage-${{ github.run_id }}
+          path: reports/domain-locale-coverage.json
+          if-no-files-found: warn
+          retention-days: 90
+
       - name: Generate machine-readable release evidence
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
