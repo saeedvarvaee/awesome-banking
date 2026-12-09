@@ -72,7 +72,7 @@ for (const [file, baseUrl] of [
 const runnableProjects = [
   ['python/credit_risk.py', 'expected_loss', 'portfolio-risk-report.csv'],
   ['java/PaymentLedger.java', 'BigDecimal', 'debits.compareTo(credits)'],
-  ['javascript/payments_dashboard.mjs', 'writeFile', 'payments-operations-dashboard.csv'],
+  ['javascript/payments_dashboard.mjs', 'console.log(csv.trimEnd())', 'payments-operations-dashboard.csv'],
   ['typescript/open_banking.ts', 'validateAccount', 'interface Transaction'],
   ['go/reconciliation.go', 'reconciliation-exceptions.csv', 'amount-or-currency-mismatch'],
   ['rust/ledger_validator.rs', 'checked_add', 'ledger-validation-summary.json'],
