@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { access, readFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { locales } from '../src/data/locales.ts';
 import { developerTracks, getDeveloperLabCopy } from '../src/data/developer-lab.ts';
 
@@ -71,7 +71,6 @@ for (const topic of ['Python', 'Java', 'JavaScript', 'TypeScript', 'Go', 'Rust',
 const base = new URL('../dist/', import.meta.url);
 for (const locale of locales) {
   const route = new URL(locale.code + '/developer-lab/index.html', base);
-  await access(route);
   const html = await readFile(route, 'utf8');
   assert.ok(html.includes('Python') && html.includes('TypeScript') && html.includes('PostgreSQL'),
     'Expected toolchain content missing from ' + locale.code);
