@@ -28,7 +28,7 @@ const classify = (resource: (typeof allCourses)[number]) => {
 };
 const credential = (resource: (typeof allCourses)[number]) => {
   const text = resource.description.toLowerCase();
-  if (/free.{0,45}(certificate|statement|badge)|certificate.{0,45}free|free course with certificate|completion certificates/.test(text)) return 'free';
+  if (/free.{0,180}(certificate|statement|badge)|certificate.{0,45}free|free course with certificate|completion certificates/.test(text)) return 'free';
   if (/paid|payment|subscription|fee|may require payment|certificate may require/.test(text)) return 'paid';
   if (/certificate|statement of participation|digital badge/.test(text)) return 'conditional';
   return 'unknown';
@@ -113,7 +113,7 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
           const image = resource.imageUrl || (host ? 'https://www.google.com/s2/favicons?domain=' + host + '&sz=256' : '');
           return <article class="course-card" data-card data-title={(resource.title + ' ' + resource.description + ' ' + resource.publisher).toLowerCase()} data-topic={topic} data-provider={resource.publisher} data-certificate={status} data-access={accessStatus} data-format={format}>
             <div class="course-image-wrap">
-              {image ? <img src={image} alt={resource.publisher + ' logo or course artwork'} loading="lazy" referrerpolicy="no-referrer" /> : <span>{resource.publisher.slice(0,2).toUpperCase()}</span>}
+              {image ? <img src={image} alt={resource.publisher + ' logo or course artwork'} width="320" height="180" loading="lazy" decoding="async" referrerpolicy="no-referrer" /> : <span>{resource.publisher.slice(0,2).toUpperCase()}</span>}
               <span class:list={['credential-pill', status]}>{certificateLabel(status)}</span>
             </div>
             <div class="course-card-body">
