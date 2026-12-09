@@ -38,7 +38,7 @@ export function calculateLcr({ eligibleHqla, cashOutflows, cashInflows }) {
   for (const [key, value] of Object.entries({ eligibleHqla, cashOutflows, cashInflows })) nonNegative(key, value);
   const cappedInflows = Math.min(cashInflows, cashOutflows * 0.75);
   const netOutflows = Math.max(0, cashOutflows - cappedInflows);
-  return { cappedInflows: rounded(cappedInflows), netOutflows: rounded(netOutflows), lcr: rounded(divide(eligibleHqla, netOutflows)) };
+  return { eligibleHqla: rounded(eligibleHqla), cappedInflows: rounded(cappedInflows), netOutflows: rounded(netOutflows), lcr: rounded(divide(eligibleHqla, netOutflows)) };
 }
 
 export function calculateNsfr({ availableStableFunding, requiredStableFunding }) {
