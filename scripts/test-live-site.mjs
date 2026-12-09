@@ -225,6 +225,64 @@ async function checkPage(url) {
       totals.desktopLayoutChecks += 1;
     }
 
+    if (suffix === '') {
+      const originalHomeUrl = url;
+      for (const width of [320, 390]) {
+        await page.setViewportSize({ width, height: 844 });
+        const menu = page.locator('.mobile-navigation');
+        const trigger = menu.locator(':scope > summary');
+        await trigger.click();
+        const panel = menu.locator('.mobile-nav-links');
+        const links = panel.locator('a');
+        const linkCount = await links.count();
+        if (linkCount !== 16) fail(url, width + 'px mobile menu exposes ' + linkCount + ' links, expected 16');
+        const panelBox = await panel.boundingBox();
+        if (!panelBox || panelBox.x < -1 || panelBox.x + panelBox.width > width + 1) {
+          fail(url, width + 'px mobile menu panel extends beyond the viewport');
+        }
+        if (await panel.evaluate(node => node.scrollWidth > node.clientWidth + 1)) {
+          fail(url, width + 'px mobile menu has horizontal overflow');
+        }
+        for (let index = 0; index < linkCount; index += 1) {
+          const link = links.nth(index);
+          await link.scrollIntoViewIfNeeded();
+          const hit = await link.evaluate(node => {
+            const rect = node.getBoundingClientRect();
+            const x = Math.min(window.innerWidth - 1, Math.max(0, rect.left + rect.width / 2));
+            const y = Math.min(window.innerHeight - 1, Math.max(0, rect.top + rect.height / 2));
+            const top = document.elementFromPoint(x, y);
+            return {
+              inPanel: rect.left >= node.closest('.mobile-nav-links').getBoundingClientRect().left - 1
+                && rect.right <= node.closest('.mobile-nav-links').getBoundingClientRect().right + 1,
+              inViewport: rect.left >= -1 && rect.right <= window.innerWidth + 1
+                && rect.top >= -1 && rect.bottom <= window.innerHeight + 1,
+              hitTarget: Boolean(top && (top === node || node.contains(top))),
+              height: rect.height,
+            };
+          });
+          if (!hit.inPanel || !hit.inViewport || !hit.hitTarget || hit.height < 44) {
+            fail(url, width + 'px mobile menu link #' + (index + 1) + ' is clipped, obscured or too small to tap: ' + JSON.stringify(hit));
+          }
+        }
+        const apiLink = panel.locator('a[href$="/api-guides/"]');
+        if (await apiLink.count() !== 1) fail(url, width + 'px mobile menu does not expose exactly one API Guides link');
+        await apiLink.scrollIntoViewIfNeeded();
+        const apiBox = await apiLink.boundingBox();
+        if (!apiBox || apiBox.x < -1 || apiBox.x + apiBox.width > width + 1 || apiBox.y < -1 || apiBox.y + apiBox.height > 844 + 1) {
+          fail(url, width + 'px API Guides link is outside the tappable viewport');
+        }
+        if (width === 320) {
+          await apiLink.click();
+          if (!new URL(page.url()).pathname.endsWith('/api-guides/')) {
+            fail(url, 'tapping API Guides did not navigate to the API Guides route at 320px');
+          }
+          await page.goto(originalHomeUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+        } else {
+          await trigger.click();
+        }
+      }
+    }
+
     if (suffix === '' || suffix === '__root__') {
       await page.setViewportSize({ width: 390, height: 844 });
       await page.keyboard.press('Tab');
@@ -338,11 +396,11 @@ async function checkCourseCatalogue(locale) {
     const initialTotal = await cards.count();
     if (initialTotal < 200) fail(url, 'course catalogue has fewer than 20 individually listed learning records: ' + initialTotal);
     const controls = {
-      format: page.locator('[data-format]'),
-      topic: page.locator('[data-topic]'),
-      provider: page.locator('[data-provider]'),
-      certificate: page.locator('[data-certificate]'),
-      access: page.locator('[data-access]'),
+      format: page.locator('select[data-format]'),
+      topic: page.locator('select[data-topic]'),
+      provider: page.locator('select[data-provider]'),
+      certificate: page.locator('select[data-certificate]'),
+      access: page.locator('select[data-access]'),
     };
     const search = page.locator('[data-search]');
     const countLabel = page.locator('[data-count]');
