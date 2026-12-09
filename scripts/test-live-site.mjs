@@ -17,6 +17,7 @@ const sampleSuffixes = new Set([
   'knowledge/',
   'resources/',
   'knowledge/books/',
+  'knowledge/courses/',
   'books/',
   'comparisons/',
   'institution-registers/',
@@ -43,7 +44,7 @@ const urls = [...sitemap.matchAll(/<loc>([\s\S]*?)<\/loc>/gi)]
 if (urls.length < 300) throw new Error('Unexpectedly small published sitemap: ' + urls.length + ' URLs');
 const uniqueUrls = [...new Set(urls)];
 if (uniqueUrls.length !== urls.length) throw new Error('Published sitemap contains duplicate <loc> URLs');
-const debugPaths = ['/en/', '/en/architecture-explorer/', '/fa/architecture-explorer/', '/en/knowledge/', '/en/knowledge/banking-fundamentals/', '/en/knowledge/books/', '/en/datasets/', '/en/institution-registers/', '/fa/knowledge/books/', '/fa/knowledge/banking-fundamentals/'];
+const debugPaths = ['/en/', '/en/architecture-explorer/', '/fa/architecture-explorer/', '/en/knowledge/', '/en/knowledge/banking-fundamentals/', '/en/knowledge/books/', '/en/knowledge/courses/', '/fa/knowledge/courses/', '/en/datasets/', '/en/institution-registers/', '/fa/knowledge/books/', '/fa/knowledge/banking-fundamentals/'];
 const testUrls = process.env.QA_SAMPLE_ONLY === 'true' ? uniqueUrls.filter(url => debugPaths.some(suffix => new URL(url).pathname.endsWith(suffix))) : uniqueUrls;
 if (!testUrls.length) throw new Error('No URLs selected for browser QA');
 
@@ -66,6 +67,8 @@ const totals = {
   languageSwitchChecks: 0,
   screenshots: 0,
   searchBehaviorChecks: 0,
+  courseFilterChecks: 0,
+  courseLocaleChecks: 0,
   pageErrors: 0,
   axeCritical: 0,
   axeSerious: 0,
@@ -314,6 +317,105 @@ await checkSearchBehavior('fa', [
   { value: 'بازل', expected: 'some' },
   { value: 'عبارت-ناموجود-۹۸۴۲', expected: 'none' },
 ]);
+async function checkCourseCatalogue(locale) {
+  const url = new URL(locale + '/knowledge/courses/', base).toString();
+  const page = await context.newPage();
+  try {
+    const hubUrl = new URL(locale + '/knowledge/', base).toString();
+    const hubResponse = await page.goto(hubUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!hubResponse || hubResponse.status() !== 200) fail(hubUrl, 'knowledge hub route did not return HTTP 200');
+    if (await page.locator('a[href$="' + locale + '/knowledge/courses/"]').count() < 1) fail(hubUrl, 'knowledge hub does not expose a learning-centre link for this locale');
+    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!response || response.status() !== 200) {
+      fail(url, 'course catalogue route did not return HTTP 200');
+      return;
+    }
+    const expectedTerm = ({ en: 'Structured course', fa: 'دوره ساختاریافته', ar: 'دورة منظمة', 'zh-cn': '结构化课程', es: 'Curso estructurado', hi: 'संरचित पाठ्यक्रम', fr: 'Cours structuré' })[locale];
+    const localizedTerm = await page.locator('.terminology-table tbody tr:first-child').innerText();
+    if (!expectedTerm || !localizedTerm.includes(expectedTerm)) fail(url, 'terminology table is not localized for ' + locale);
+    totals.courseLocaleChecks += 1;
+    const cards = page.locator('[data-card]');
+    const initialTotal = await cards.count();
+    if (initialTotal < 200) fail(url, 'course catalogue has fewer than 20 individually listed learning records: ' + initialTotal);
+    const controls = {
+      format: page.locator('[data-format]'),
+      topic: page.locator('[data-topic]'),
+      provider: page.locator('[data-provider]'),
+      certificate: page.locator('[data-certificate]'),
+      access: page.locator('[data-access]'),
+    };
+    const search = page.locator('[data-search]');
+    const countLabel = page.locator('[data-count]');
+    const visibleCount = async () => page.locator('[data-card]:visible').count();
+    const verifyFilter = async (control, value, attribute, label, requireResults = false) => {
+      await control.selectOption(value);
+      const visible = await visibleCount();
+      if (requireResults && visible < 1) fail(url, label + ' filter returned no records for expected populated value "' + value + '"');
+      const matches = await page.locator('[data-card]:visible').evaluateAll((nodes, args) =>
+        nodes.every(node => node.getAttribute(args.attribute) === args.value),
+        { attribute, value },
+      );
+      if (!matches) fail(url, label + ' filter returned a record outside selected value "' + value + '"');
+      const announced = await countLabel.innerText();
+      if (!announced.includes(String(visible))) fail(url, label + ' filter live count does not match visible records');
+      totals.courseFilterChecks += 1;
+    };
+    const options = async control => control.locator('option').evaluateAll(nodes =>
+      nodes.map(node => node.value).filter(value => value && value !== 'all'),
+    );
+    const formatOptions = await options(controls.format);
+    const formatSummary = await page.locator('.format-stat strong').allTextContents();
+    for (const [index, value] of formatOptions.entries()) {
+      await verifyFilter(controls.format, value, 'data-format', 'learning format', value === 'simulation' || value === 'course');
+      if (Number(formatSummary[index]) !== await visibleCount()) fail(url, 'format summary count does not match records for "' + value + '"');
+    }
+    for (const value of await options(controls.topic)) {
+      await verifyFilter(controls.topic, value, 'data-topic', 'subject');
+    }
+    for (const value of await options(controls.provider)) {
+      await verifyFilter(controls.provider, value, 'data-provider', 'provider', true);
+    }
+    for (const value of await options(controls.certificate)) {
+      await verifyFilter(controls.certificate, value, 'data-certificate', 'certificate status');
+    }
+    for (const value of await options(controls.access)) {
+      await verifyFilter(controls.access, value, 'data-access', 'course access');
+    }
+    await Promise.all(Object.values(controls).map(control => control.selectOption('all')));
+    await search.fill('Citi');
+    if ((await visibleCount()) < 1) fail(url, 'course search could not find the individually listed Citi simulation');
+    totals.courseFilterChecks += 1;
+    await search.fill('no-such-course-term-xyz-94721');
+    if ((await visibleCount()) !== 0) fail(url, 'course search did not return an empty result for a unique absent term');
+    totals.courseFilterChecks += 1;
+    await controls.topic.selectOption('banking');
+    await controls.provider.selectOption((await options(controls.provider))[0]);
+    await controls.certificate.selectOption('free');
+    await controls.access.selectOption('free');
+    await controls.format.selectOption('simulation');
+    await search.fill('Citi');
+    await page.locator('[data-reset]').click();
+    const resetValues = await Promise.all(Object.values(controls).map(control => control.inputValue()));
+    if (resetValues.some(value => value !== 'all')) fail(url, 'reset button did not restore every filter to Any');
+    if (await search.inputValue() !== '') fail(url, 'reset button did not clear the search field');
+    const restored = await visibleCount();
+    if (restored !== initialTotal) fail(url, 'reset button restored ' + restored + ' of ' + initialTotal + ' catalogue records');
+    if (!(await countLabel.innerText()).includes(String(initialTotal))) fail(url, 'live catalogue result count does not match the restored record count');
+    totals.courseFilterChecks += 1;
+    const bookLeak = await cards.evaluateAll(nodes => nodes.some(node => /statistical learning|textbook|book companion/i.test(node.getAttribute('data-title') ?? '')));
+    if (bookLeak) fail(url, 'book/reference record leaked into the course catalogue');
+    const invalidImages = await page.locator('[data-card] img').evaluateAll(images =>
+      images.filter(image => !image.getAttribute('src') || !image.hasAttribute('width') || !image.hasAttribute('height')).map(image => image.outerHTML),
+    );
+    if (invalidImages.length) fail(url, 'course artwork is missing a source or intrinsic dimensions: ' + invalidImages.slice(0, 3).join(' | '));
+    if (initialTotal < 1) fail(url, 'course catalogue unexpectedly empty');
+  } catch (error) {
+    fail(url, 'course catalogue behavior test exception: ' + String(error?.message ?? error));
+  } finally {
+    await page.close();
+  }
+}
+for (const locale of expectedLocales.keys()) await checkCourseCatalogue(locale);
 await browser.close();
 
 const report = {
