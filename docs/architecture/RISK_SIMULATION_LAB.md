@@ -13,8 +13,8 @@ The Risk Lab is a static, browser-side educational calculator. It accepts synthe
 - Simplified LCR = eligible HQLA / (gross 30-day outflows − eligible inflows), with inflows capped at 75% of gross outflows. HQLA must be supplied after haircuts and composition caps. Asset eligibility and Level 1/2 limits are not calculated.
 - Simplified NSFR = user-supplied available stable funding / user-supplied required stable funding. Both inputs must already reflect applicable regulatory factors; asset and liability classifications are not implemented.
 - One-period undiscounted expected loss = PD × LGD × EAD. This is not an IFRS 9 allowance calculation and does not model staging, lifetime term structures, scenario weighting, cash-flow timing, effective-interest-rate discounting or collateral cash flows.
-- Stress scenarios expose editable adverse and severe PD multipliers, RWA shocks and deposit-runoff assumptions. The engine also accepts deterministic scenario overrides for reproducible tests. Fixed LGD, EAD, inflow-retention and HQLA-loss multipliers are disclosed in the implementation. These shocks are illustrative, not calibrated macroeconomic scenarios or supervisory tests.
-- Reverse-stress proxy: the capital-loss amount that exhausts the configured CET1 target headroom is exposed as a threshold. This is not a full reverse stress methodology. They are illustrative deterministic shocks, not calibrated macroeconomic scenarios or supervisory tests.
+- Stress scenarios expose editable adverse and severe PD multipliers, RWA shocks and deposit-runoff assumptions. The engine also accepts deterministic scenario overrides for reproducible tests. Fixed LGD, EAD, inflow-retention and HQLA-loss multipliers are disclosed in the implementation. Scenario overrides validate all multipliers as finite values between 0 and 10, RWA increases and deposit runoff between 0 and 5, and liquidity-loss share and inflow retention between 0 and 1. These shocks are illustrative, not calibrated macroeconomic scenarios or supervisory tests.
+- Reverse-stress proxy: the capital-loss amount that exhausts the configured CET1 target headroom is exposed as a threshold. This is not a full reverse stress methodology. Scenario outputs are deterministic sensitivities, not calibrated macroeconomic scenarios or supervisory tests.
 
 ## Regulatory and methodological references
 
@@ -32,7 +32,7 @@ All monetary amounts use one user-consistent unit within each calculation. The i
 
 ## Precision, validation and edge cases
 
-Pure functions reject non-finite, negative and out-of-range values. Zero denominators return null rather than infinity or a fabricated ratio. Results are rounded to six decimal places internally. CSV exports use the current calculated results.
+Pure functions reject non-finite, negative and out-of-range values. Zero denominators return null rather than infinity or a fabricated ratio. Missing, negative, out-of-range and non-finite inputs are rejected. Arithmetic overflow is rejected rather than displayed as Infinity or NaN. Results are rounded to six decimal places internally. CSV exports use the current calculated results.
 
 ## Limitations and non-claims
 
