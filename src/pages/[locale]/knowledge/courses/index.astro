@@ -12,7 +12,7 @@ export function getStaticPaths() {
 const locale = (Astro.params.locale ?? 'en') as string;
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
-const allCourses = [...resources.filter((resource) => resource.categories.includes('courses') && resource.type === 'learning'), ...additionalCourses];
+const allCourses = [...resources.filter((resource) => resource.categories.includes('courses') && resource.type === 'learning' && !resource.categories.includes('books')), ...additionalCourses];
 const topics = [
   { id: 'banking', label: 'Banking & Central Banking', test: /bank|central bank|monetary|financial inclusion|financial sector/i },
   { id: 'markets', label: 'Markets & Investments', test: /market|investment|portfolio|securities|trading|valuation|capital/i },
@@ -41,26 +41,52 @@ const access = (resource: (typeof allCourses)[number]) => {
 };
 const providers = [...new Set(allCourses.map((item) => item.publisher))].sort((a,b) => a.localeCompare(b));
 const copy = {
-  en: { kicker:'GLOBAL BANKING & FINANCE LEARNING CENTER', title:'Courses that build real financial capability.', intro:'A curated learning catalogue across banking, markets, accounting, risk, compliance, trade finance, sustainable finance and financial technology.', search:'Search course, provider or skill', all:'All courses', topic:'Subject', provider:'Platform / provider', certificate:'Certificate status', access:'Course access', any:'Any', freeCert:'Free certificate', conditional:'Conditional / varies', paidCert:'Paid certificate', unknown:'Not confirmed', freeCourse:'Free learning', mixedAccess:'Mixed / check provider', openAccess:'Open access', results:'courses found', reset:'Reset filters', open:'Open official course', free:'Free course', paid:'Paid or mixed access', freeBadge:'Free certificate', paidBadge:'Certificate may cost', conditionalBadge:'Credential varies', unknownBadge:'Credential not confirmed', note:'Credential labels reflect the currently recorded course description, not a guarantee. Confirm the provider’s live enrolment and certificate terms before starting.', empty:'No courses match the selected filters.', count:'listed learning resources', noImage:'Provider image unavailable' },
-  fa: { kicker:'مرکز جهانی یادگیری بانکداری و مالی', title:'دوره‌هایی برای ساخت مهارت واقعی مالی', intro:'کتابخانه‌ای گزینش‌شده از آموزش‌های بانکداری، بازارهای مالی، حسابداری، ریسک، انطباق، تأمین مالی تجاری، مالی پایدار و فناوری مالی.', search:'جست‌وجوی نام دوره، ارائه‌دهنده یا مهارت', all:'همه دوره‌ها', topic:'حوزه محتوایی', provider:'پلتفرم / ارائه‌دهنده', certificate:'وضعیت گواهی', access:'دسترسی به آموزش', any:'همه', freeCert:'گواهی رایگان', conditional:'مشروط یا متغیر', paidCert:'گواهی پولی', unknown:'تأییدنشده', freeCourse:'آموزش رایگان', mixedAccess:'ترکیبی / نیازمند بررسی', openAccess:'دسترسی آزاد', results:'دوره پیدا شد', reset:'پاک‌کردن فیلترها', open:'ورود به صفحه رسمی دوره', free:'آموزش رایگان', paid:'دسترسی ترکیبی یا پولی', freeBadge:'گواهی رایگان', paidBadge:'احتمال هزینه گواهی', conditionalBadge:'شرایط گواهی متغیر', unknownBadge:'گواهی تأیید نشده', note:'وضعیت گواهی بر اساس توضیحات ثبت‌شده است و تضمین دائمی نیست. پیش از شروع، شرایط ثبت‌نام و صدور گواهی را در وب‌سایت ارائه‌دهنده بررسی کنید.', empty:'دوره‌ای با این فیلترها پیدا نشد.', count:'منبع آموزشی ثبت‌شده', noImage:'تصویر ارائه‌دهنده در دسترس نیست' },
+  en: { kicker:'GLOBAL BANKING & FINANCE LEARNING CENTER', title:'Courses that build real financial capability.', intro:'A curated learning catalogue across banking, markets, accounting, risk, compliance, trade finance, sustainable finance and financial technology.', search:'Search course, provider or skill', all:'Learning catalogue', topic:'Subject', provider:'Platform / provider', certificate:'Certificate status', access:'Course access', format:'Learning format', any:'Any', freeCert:'Free certificate', conditional:'Conditional / varies', paidCert:'Paid certificate', unknown:'Not confirmed', freeCourse:'Free learning', mixedAccess:'Mixed / check provider', openAccess:'Open access', results:'items found', reset:'Reset filters', open:'Open official page', free:'Free learning', paid:'Paid or mixed access', freeBadge:'Free certificate', paidBadge:'Certificate may cost', conditionalBadge:'Credential varies', unknownBadge:'Credential not confirmed', note:'Credential labels reflect the currently recorded source description, not a guarantee. Confirm live enrolment and certificate terms before starting. Course titles and descriptions retain their publisher language.', empty:'No items match the selected filters.', count:'listed learning resources', noImage:'Provider image unavailable', course:'Structured course', simulation:'Job simulation', credential:'Professional qualification', catalogue:'Learning catalogue' },
+  fa: { kicker:'مرکز جهانی یادگیری بانکداری و مالی', title:'دوره‌هایی برای ساخت مهارت واقعی مالی', intro:'کتابخانه‌ای گزینش‌شده از آموزش‌های بانکداری، بازارهای مالی، حسابداری، ریسک، انطباق، تأمین مالی تجاری، مالی پایدار و فناوری مالی.', search:'جست‌وجوی نام دوره، ارائه‌دهنده یا مهارت', all:'کتابخانه آموزش', topic:'حوزه محتوایی', provider:'پلتفرم / ارائه‌دهنده', certificate:'وضعیت گواهی', access:'دسترسی به آموزش', format:'نوع برنامه', any:'همه', freeCert:'گواهی رایگان', conditional:'مشروط یا متغیر', paidCert:'گواهی پولی', unknown:'تأییدنشده', freeCourse:'آموزش رایگان', mixedAccess:'ترکیبی / نیازمند بررسی', openAccess:'دسترسی آزاد', results:'مورد پیدا شد', reset:'پاک‌کردن فیلترها', open:'صفحه رسمی', free:'آموزش رایگان', paid:'دسترسی ترکیبی یا پولی', freeBadge:'گواهی رایگان', paidBadge:'احتمال هزینه گواهی', conditionalBadge:'شرایط گواهی متغیر', unknownBadge:'گواهی تأیید نشده', note:'وضعیت گواهی بر اساس توضیحات ثبت‌شده است و تضمین دائمی نیست. پیش از شروع، شرایط ثبت‌نام و صدور گواهی را در وب‌سایت ارائه‌دهنده بررسی کنید. عنوان و شرح اصلی هر برنامه به زبان ناشر باقی مانده است.', empty:'موردی با این فیلترها پیدا نشد.', count:'منبع آموزشی ثبت‌شده', noImage:'تصویر ارائه‌دهنده در دسترس نیست', course:'دوره آموزشی', simulation:'شبیه‌سازی شغلی', credential:'مدرک حرفه‌ای', catalogue:'فهرست پلتفرم آموزشی' },
+  ar: { kicker:'مركز التعلم العالمي للمصارف والتمويل', title:'دورات لبناء مهارات مالية حقيقية', intro:'دليل منتقى للتعلم في المصارف والأسواق والمحاسبة والمخاطر والامتثال وتمويل التجارة والتمويل المستدام والتكنولوجيا المالية.', search:'ابحث عن دورة أو جهة أو مهارة', all:'دليل التعلم', topic:'المجال', provider:'المنصة / الجهة', certificate:'حالة الشهادة', access:'إتاحة التعلم', format:'نوع البرنامج', any:'الكل', freeCert:'شهادة مجانية', conditional:'مشروطة أو متغيرة', paidCert:'شهادة مدفوعة', unknown:'غير مؤكدة', freeCourse:'تعلم مجاني', mixedAccess:'مختلط / تحقق من الجهة', openAccess:'متاح للجميع', results:'عنصر موجود', reset:'إعادة ضبط المرشحات', open:'الصفحة الرسمية', free:'تعلم مجاني', paid:'مدفوع أو مختلط', freeBadge:'شهادة مجانية', paidBadge:'قد تتطلب الشهادة رسوماً', conditionalBadge:'تختلف شروط الاعتماد', unknownBadge:'الشهادة غير مؤكدة', note:'تعكس حالة الشهادة الوصف المسجل حالياً ولا تمثل ضماناً. تحقق من شروط التسجيل والشهادة لدى الجهة قبل البدء. تبقى عناوين البرامج وأوصافها بلغة الناشر.', empty:'لا توجد نتائج تطابق المرشحات.', count:'مصدر تعليمي مدرج', noImage:'صورة الجهة غير متاحة', course:'دورة تعليمية', simulation:'محاكاة وظيفية', credential:'مؤهل مهني', catalogue:'دليل منصات التعلم' },
+  'zh-cn': { kicker:'全球银行与金融学习中心', title:'培养真实金融能力的课程', intro:'精选银行、市场、会计、风险、合规、贸易融资、可持续金融与金融科技学习资源。', search:'搜索课程、提供方或技能', all:'学习目录', topic:'学习领域', provider:'平台 / 提供方', certificate:'证书状态', access:'课程费用', format:'项目类型', any:'全部', freeCert:'免费证书', conditional:'有条件 / 因项目而异', paidCert:'付费证书', unknown:'未确认', freeCourse:'免费学习', mixedAccess:'混合 / 请核实', openAccess:'开放访问', results:'项结果', reset:'重置筛选', open:'官方页面', free:'免费学习', paid:'付费或混合访问', freeBadge:'免费证书', paidBadge:'证书可能收费', conditionalBadge:'证书条件不一', unknownBadge:'证书未确认', note:'证书标签依据当前记录的来源说明，不构成保证。开始前请核实提供方的报名及证书条款。课程名称和介绍保留发布方原语言。', empty:'没有符合筛选条件的项目。', count:'项学习资源', noImage:'暂无提供方图片', course:'结构化课程', simulation:'岗位模拟', credential:'专业资格', catalogue:'学习平台目录' },
+  es: { kicker:'CENTRO GLOBAL DE APRENDIZAJE EN BANCA Y FINANZAS', title:'Cursos para desarrollar capacidades financieras reales', intro:'Catálogo seleccionado de aprendizaje sobre banca, mercados, contabilidad, riesgos, cumplimiento, financiación comercial, finanzas sostenibles y tecnología financiera.', search:'Buscar curso, proveedor o habilidad', all:'Catálogo de aprendizaje', topic:'Área temática', provider:'Plataforma / proveedor', certificate:'Estado del certificado', access:'Acceso al curso', format:'Tipo de programa', any:'Todos', freeCert:'Certificado gratuito', conditional:'Condicional / variable', paidCert:'Certificado de pago', unknown:'No confirmado', freeCourse:'Aprendizaje gratuito', mixedAccess:'Mixto / consultar proveedor', openAccess:'Acceso abierto', results:'resultados', reset:'Restablecer filtros', open:'Página oficial', free:'Aprendizaje gratuito', paid:'Acceso de pago o mixto', freeBadge:'Certificado gratuito', paidBadge:'El certificado puede tener coste', conditionalBadge:'Credencial variable', unknownBadge:'Credencial no confirmada', note:'Las etiquetas reflejan la descripción registrada, no una garantía. Comprueba las condiciones de inscripción y certificación con el proveedor. Los títulos y descripciones conservan el idioma del editor.', empty:'Ningún elemento coincide con los filtros.', count:'recursos de aprendizaje', noImage:'Imagen del proveedor no disponible', course:'Curso estructurado', simulation:'Simulación laboral', credential:'Cualificación profesional', catalogue:'Catálogo de aprendizaje' },
+  hi: { kicker:'वैश्विक बैंकिंग और वित्त शिक्षण केंद्र', title:'वास्तविक वित्तीय कौशल विकसित करने वाले पाठ्यक्रम', intro:'बैंकिंग, बाजार, लेखांकन, जोखिम, अनुपालन, व्यापार वित्त, सतत वित्त और वित्तीय प्रौद्योगिकी के चयनित शिक्षण संसाधन।', search:'पाठ्यक्रम, प्रदाता या कौशल खोजें', all:'शिक्षण सूची', topic:'विषय क्षेत्र', provider:'प्लेटफ़ॉर्म / प्रदाता', certificate:'प्रमाणपत्र की स्थिति', access:'पाठ्यक्रम की पहुँच', format:'कार्यक्रम का प्रकार', any:'सभी', freeCert:'मुफ़्त प्रमाणपत्र', conditional:'शर्तों के अधीन / अलग-अलग', paidCert:'सशुल्क प्रमाणपत्र', unknown:'पुष्टि नहीं', freeCourse:'मुफ़्त शिक्षण', mixedAccess:'मिश्रित / प्रदाता से जाँचें', openAccess:'खुली पहुँच', results:'परिणाम मिले', reset:'फ़िल्टर रीसेट करें', open:'आधिकारिक पृष्ठ', free:'मुफ़्त शिक्षण', paid:'सशुल्क या मिश्रित पहुँच', freeBadge:'मुफ़्त प्रमाणपत्र', paidBadge:'प्रमाणपत्र पर शुल्क हो सकता है', conditionalBadge:'प्रमाणपत्र की शर्तें अलग हैं', unknownBadge:'प्रमाणपत्र की पुष्टि नहीं', note:'प्रमाणपत्र लेबल दर्ज विवरण पर आधारित हैं, गारंटी नहीं। शुरू करने से पहले प्रदाता की नामांकन और प्रमाणपत्र शर्तें जाँचें। पाठ्यक्रम के शीर्षक और विवरण प्रदाता की मूल भाषा में हैं।', empty:'चुने गए फ़िल्टर से कोई परिणाम नहीं मिला।', count:'सूचीबद्ध शिक्षण संसाधन', noImage:'प्रदाता की छवि उपलब्ध नहीं', course:'संरचित पाठ्यक्रम', simulation:'नौकरी सिमुलेशन', credential:'पेशेवर योग्यता', catalogue:'शिक्षण मंच सूची' },
+  fr: { kicker:'CENTRE MONDIAL D’APPRENTISSAGE BANCAIRE ET FINANCIER', title:'Des cours pour développer de véritables compétences financières', intro:'Catalogue sélectionné de formations en banque, marchés, comptabilité, risques, conformité, financement du commerce, finance durable et technologies financières.', search:'Rechercher un cours, un fournisseur ou une compétence', all:'Catalogue de formation', topic:'Domaine', provider:'Plateforme / fournisseur', certificate:'Statut du certificat', access:'Accès au cours', format:'Type de programme', any:'Tous', freeCert:'Certificat gratuit', conditional:'Conditionnel / variable', paidCert:'Certificat payant', unknown:'Non confirmé', freeCourse:'Formation gratuite', mixedAccess:'Mixte / vérifier auprès du fournisseur', openAccess:'Accès libre', results:'résultats', reset:'Réinitialiser les filtres', open:'Page officielle', free:'Formation gratuite', paid:'Accès payant ou mixte', freeBadge:'Certificat gratuit', paidBadge:'Certificat potentiellement payant', conditionalBadge:'Attestation variable', unknownBadge:'Attestation non confirmée', note:'Les libellés reflètent la description actuellement enregistrée et ne constituent pas une garantie. Vérifiez les conditions d’inscription et de certification auprès du fournisseur. Les titres et descriptions conservent la langue de leur éditeur.', empty:'Aucun élément ne correspond aux filtres.', count:'ressources de formation', noImage:'Image du fournisseur indisponible', course:'Cours structuré', simulation:'Simulation professionnelle', credential:'Qualification professionnelle', catalogue:'Catalogue de plateformes' },
 };
-const t = copy[locale as 'en'|'fa'] ?? copy.en;
+const t = copy[locale as keyof typeof copy] ?? copy.en;
+const topicNames = {
+  en: ['Banking & Central Banking','Markets & Investments','Accounting & Corporate Finance','Risk, AML & Compliance','FinTech, Data & Technology','Trade & Sustainable Finance','Economics & Public Finance'],
+  fa: ['بانکداری و بانکداری مرکزی','بازارها و سرمایه‌گذاری','حسابداری و مالی شرکتی','ریسک، مبارزه با پول‌شویی و انطباق','فناوری مالی، داده و فناوری','تجارت و مالی پایدار','اقتصاد و مالیه عمومی'],
+  ar: ['المصارف والبنوك المركزية','الأسواق والاستثمار','المحاسبة وتمويل الشركات','المخاطر ومكافحة غسل الأموال والامتثال','التكنولوجيا المالية والبيانات','تمويل التجارة والتمويل المستدام','الاقتصاد والمالية العامة'],
+  'zh-cn': ['银行与中央银行','市场与投资','会计与公司金融','风险、反洗钱与合规','金融科技、数据与技术','贸易与可持续金融','经济学与公共财政'],
+  es: ['Banca y bancos centrales','Mercados e inversiones','Contabilidad y finanzas corporativas','Riesgos, AML y cumplimiento','FinTech, datos y tecnología','Comercio y finanzas sostenibles','Economía y finanzas públicas'],
+  hi: ['बैंकिंग और केंद्रीय बैंकिंग','बाजार और निवेश','लेखांकन और कॉर्पोरेट वित्त','जोखिम, AML और अनुपालन','फिनटेक, डेटा और प्रौद्योगिकी','व्यापार और सतत वित्त','अर्थशास्त्र और सार्वजनिक वित्त'],
+  fr: ['Banque et banques centrales','Marchés et investissements','Comptabilité et finance d’entreprise','Risques, LBC et conformité','FinTech, données et technologie','Commerce et finance durable','Économie et finances publiques'],
+};
+const topicLabel = (id: string) => {
+  const index = topics.findIndex((item) => item.id === id);
+  return (topicNames[locale as keyof typeof topicNames] ?? topicNames.en)[index] ?? id;
+};
+const learningFormat = (resource: (typeof allCourses)[number]) => {
+  const text = (resource.title + ' ' + resource.publisher + ' ' + resource.url).toLowerCase();
+  if (/forage|simulation|virtual experience/.test(text)) return 'simulation';
+  if (/cfa|frm|scr\b|fmva|professional qualification|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
+  if (/imf online learning|finance courses|job simulations|khan academy|financial stability institute|islamic development bank institute|global association of risk professionals|quantitative economics and finance learning|acca-x|edx finance/.test(text)) return 'catalogue';
+  return 'course';
+};
+const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : status === 'paid' ? t.paidBadge : status === 'conditional' ? t.conditionalBadge : t.unknownBadge;
 const topicLabel = (id: string) => topics.find((item) => item.id === id)?.label ?? id;
 const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : status === 'paid' ? t.paidBadge : status === 'conditional' ? t.conditionalBadge : t.unknownBadge;
 ---
-<BaseLayout lang={locale} title={locale === 'fa' ? 'مرکز یادگیری بانکداری و مالی | Awesome Banking' : 'Global Banking & Finance Learning Center | Awesome Banking'} description={t.intro} canonicalPath={base + locale + '/knowledge/courses/'}>
-  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : 'Language'} />
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} title={t.title + ' | Awesome Banking'} description={t.intro} canonicalPath={base + locale + '/knowledge/courses/'}>
+  <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'होम' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'حول المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
   <main id="main-content" class:list={['learning-center', rtl && 'is-rtl']} dir={rtl ? 'rtl' : 'ltr'}>
     <section class="learning-hero">
       <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
       <div class="hero-inner">
-        <a class="back-link" href={base + locale + '/knowledge/'}>← {locale === 'fa' ? 'مرکز دانش' : 'Knowledge Hub'}</a>
+        <a class="back-link" href={base + locale + '/knowledge/'}>← {locale === 'fa' ? 'مرکز دانش' : locale === 'ar' ? 'مركز المعرفة' : locale === 'zh-cn' ? '知识中心' : locale === 'es' ? 'Centro de conocimiento' : locale === 'hi' ? 'ज्ञान केंद्र' : locale === 'fr' ? 'Centre de connaissances' : 'Knowledge Hub'}</a>
         <p class="eyebrow">{t.kicker}</p>
         <h1>{t.title}</h1>
         <p class="hero-copy">{t.intro}</p>
         <div class="hero-stats">
           <div><strong>{allCourses.length}</strong><span>{t.count}</span></div>
-          <div><strong>{topics.length}</strong><span>{locale === 'fa' ? 'حوزه یادگیری' : 'learning fields'}</span></div>
+          <div><strong>{topics.length}</strong><span>{locale === 'fa' ? 'حوزه یادگیری' : locale === 'ar' ? 'مجالات التعلم' : locale === 'zh-cn' ? '学习领域' : locale === 'es' ? 'áreas de aprendizaje' : locale === 'hi' ? 'शिक्षण क्षेत्र' : locale === 'fr' ? 'domaines d’apprentissage' : 'learning fields'}</span></div>
           <div><strong>{providers.length}</strong><span>{locale === 'fa' ? 'ارائه‌دهنده' : 'providers'}</span></div>
         </div>
       </div>
@@ -69,10 +95,11 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
       <div class="catalogue-heading"><div><p class="eyebrow">01 / DISCOVER</p><h2>{t.all}</h2></div><span class="live-count" data-count>{allCourses.length} {t.results}</span></div>
       <div class="filter-panel">
         <label class="search-field"><span>{t.search}</span><input type="search" data-search placeholder={t.search} autocomplete="off" /></label>
-        <label><span>{t.topic}</span><select data-topic><option value="all">{t.any}</option>{topics.map((item) => <option value={item.id}>{item.label}</option>)}</select></label>
+        <label><span>{t.topic}</span><select data-topic><option value="all">{t.any}</option>{topics.map((item) => <option value={item.id}>{topicLabel(item.id)}</option>)}</select></label>
         <label><span>{t.provider}</span><select data-provider><option value="all">{t.any}</option>{providers.map((provider) => <option value={provider}>{provider}</option>)}</select></label>
         <label><span>{t.certificate}</span><select data-certificate><option value="all">{t.any}</option><option value="free">{t.freeCert}</option><option value="conditional">{t.conditional}</option><option value="paid">{t.paidCert}</option><option value="unknown">{t.unknown}</option></select></label>
         <label><span>{t.access}</span><select data-access><option value="all">{t.any}</option><option value="free">{t.freeCourse}</option><option value="mixed">{t.mixedAccess}</option><option value="open">{t.openAccess}</option></select></label>
+        <label><span>{t.format}</span><select data-format><option value="all">{t.any}</option><option value="course">{t.course}</option><option value="simulation">{t.simulation}</option><option value="credential">{t.credential}</option><option value="catalogue">{t.catalogue}</option></select></label>
         <button type="button" class="reset-button" data-reset>{t.reset}</button>
       </div>
       <p class="catalogue-note">{t.note}</p>
@@ -80,16 +107,16 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
         {allCourses.map((resource) => {
           const status = credential(resource);
           const topic = classify(resource);
-          const accessStatus = access(resource);
+          const accessStatus = access(resource);\n          const format = learningFormat(resource);
           const host = (() => { try { return new URL(resource.url).hostname.replace(/^www\./, ''); } catch { return ''; } })();
           const image = resource.imageUrl || (host ? 'https://www.google.com/s2/favicons?domain=' + host + '&sz=256' : '');
-          return <article class="course-card" data-card data-title={(resource.title + ' ' + resource.description + ' ' + resource.publisher).toLowerCase()} data-topic={topic} data-provider={resource.publisher} data-certificate={status} data-access={accessStatus}>
+          return <article class="course-card" data-card data-title={(resource.title + ' ' + resource.description + ' ' + resource.publisher).toLowerCase()} data-topic={topic} data-provider={resource.publisher} data-certificate={status} data-access={accessStatus} data-format={format}>
             <div class="course-image-wrap">
               {image ? <img src={image} alt={resource.publisher + ' logo or course artwork'} loading="lazy" referrerpolicy="no-referrer" /> : <span>{resource.publisher.slice(0,2).toUpperCase()}</span>}
               <span class:list={['credential-pill', status]}>{certificateLabel(status)}</span>
             </div>
             <div class="course-card-body">
-              <p class="course-topic">{topicLabel(topic)}</p>
+              <p class="course-topic">{topicLabel(topic)} · {t[format as keyof typeof t]}</p>
               <h3><a href={resource.url} target="_blank" rel="noopener noreferrer">{resource.title}</a></h3>
               <p class="course-provider">{resource.publisher}</p>
               <p class="course-description">{resource.description}</p>
@@ -117,7 +144,7 @@ if (grid) {
   const topic = document.querySelector<HTMLSelectElement>('[data-topic]');
   const provider = document.querySelector<HTMLSelectElement>('[data-provider]');
   const certificate = document.querySelector<HTMLSelectElement>('[data-certificate]');
-  const access = document.querySelector<HTMLSelectElement>('[data-access]');
+  const access = document.querySelector<HTMLSelectElement>('[data-access]');\n  const format = document.querySelector<HTMLSelectElement>('[data-format]');
   const count = document.querySelector<HTMLElement>('[data-count]');
   const footer = document.querySelector<HTMLElement>('[data-footer]');
   const empty = document.querySelector<HTMLElement>('[data-empty]');
@@ -130,7 +157,7 @@ if (grid) {
         && (!topic || topic.value === 'all' || card.dataset.topic === topic.value)
         && (!provider || provider.value === 'all' || card.dataset.provider === provider.value)
         && (!certificate || certificate.value === 'all' || card.dataset.certificate === certificate.value)
-        && (!access || access.value === 'all' || card.dataset.access === access.value);
+        && (!access || access.value === 'all' || card.dataset.access === access.value)\n        && (!format || format.value === 'all' || card.dataset.format === format.value);
       card.hidden = !match;
       if (match) visible++;
     }
@@ -139,12 +166,12 @@ if (grid) {
     if (footer) footer.textContent = visible + ' ' + label;
     if (empty) empty.hidden = visible !== 0;
   };
-  [search, topic, provider, certificate, access].forEach((control) => {
+  [search, topic, provider, certificate, access, format].forEach((control) => {
     control?.addEventListener(control === search ? 'input' : 'change', apply);
   });
   reset?.addEventListener('click', () => {
     if (search) search.value = '';
-    [topic, provider, certificate, access].forEach((control) => { if (control) control.value = 'all'; });
+    [topic, provider, certificate, access, format].forEach((control) => { if (control) control.value = 'all'; });
     apply();
     search?.focus();
   });
