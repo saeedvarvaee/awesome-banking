@@ -43,7 +43,7 @@ export const advancedLanguageTracks: AdvancedLanguageTrack[] = [
     installationUrl: 'https://dotnet.microsoft.com/download',
     verifyCommand: 'dotnet --info',
     starterCommand: 'dotnet new console -n BankingLab && dotnet run --project BankingLab',
-    example: 'using System;\nusing System.Decimal;\n\nvar amount = 1250.00m;\nConsole.WriteLine($"Synthetic balance: {amount:C}");',
+    example: 'using System;\n\nvar amount = 1250.00m;\nConsole.WriteLine($"Synthetic balance: {amount:C}");',
     ecosystemNote: 'C# is the language; .NET is its application platform and SDK. ASP.NET Core, Entity Framework Core and Microsoft SQL Server are distinct ecosystem components.',
   },
   {
