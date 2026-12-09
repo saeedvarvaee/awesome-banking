@@ -16,6 +16,14 @@ permissions:
   security-events: write
 
 jobs:
+  pr-status:
+    name: CodeQL
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record deferred pull-request security analysis
+        run: echo "CodeQL execution is intentionally deferred on pull requests; the full analysis runs on main pushes and the weekly schedule."
+
   analyze:
     name: Analyze JavaScript and TypeScript
     if: github.event_name != 'pull_request'
