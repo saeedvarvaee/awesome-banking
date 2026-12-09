@@ -39,7 +39,7 @@ const classify = (resource: (typeof allCourses)[number]) => {
 const credential = (resource: (typeof allCourses)[number]) => {
   const text = resource.description.toLowerCase();
   if (/paid|payment|subscription|fee|certificate may require|verified certificate requires/.test(text)) return 'paid';
-  if (/^free, self-paced[\\s\S]{0,320}(completion certificate|certificate is available|certificate available)/.test(text)
+  if (/^free, self-paced[\s\S]{0,320}(completion certificate|certificate is available|certificate available)/.test(text)
     || /free.{0,45}(statement|badge)|certificate.{0,45}free|free course with certificate|completion certificates/.test(text)) return 'free';
   if (/certificate|statement of participation|digital badge/.test(text)) return 'conditional';
   return 'unknown';
