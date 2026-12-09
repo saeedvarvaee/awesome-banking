@@ -1,7 +1,4 @@
 ---
-import BaseLayout from '../../../layouts/BaseLayout.astro';
-import SiteHeader from '../../../components/SiteHeader.astro';
-import AdvancedLanguageEcosystem from '../../../components/AdvancedLanguageEcosystem.astro';
 import { locales } from '../../../data/locales';
 import { getAdvancedLanguageCopy } from '../../../data/advanced-language-ecosystem';
 
@@ -11,24 +8,25 @@ export function getStaticPaths() {
 
 const locale = Astro.params.locale ?? 'en';
 const copy = getAdvancedLanguageCopy(locale);
-const chrome = {
-  en: { home: 'Home', about: 'About', language: 'Language' },
-  fa: { home: 'خانه', about: 'درباره پروژه', language: 'زبان' },
-  ar: { home: 'الرئيسية', about: 'عن المشروع', language: 'اللغة' },
-  'zh-cn': { home: '首页', about: '关于项目', language: '语言' },
-  es: { home: 'Inicio', about: 'Acerca del proyecto', language: 'Idioma' },
-  hi: { home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा' },
-  fr: { home: 'Accueil', about: 'À propos', language: 'Langue' },
-}[locale] ?? { home: 'Home', about: 'About', language: 'Language' };
+const destination = import.meta.env.BASE_URL + locale + '/developer-lab/';
+const canonical = new URL(import.meta.env.BASE_URL + locale + '/advanced-language-ecosystem/', Astro.site).toString();
 ---
-<BaseLayout
-  lang={locale === 'zh-cn' ? 'zh-CN' : locale}
-  title={copy.title + ' | Awesome Banking'}
-  description={copy.description}
-  canonicalPath={import.meta.env.BASE_URL + locale + '/advanced-language-ecosystem/'}
->
-  <SiteHeader locale={locale} homeLabel={chrome.home} aboutLabel={chrome.about} languageLabel={chrome.language} />
-  <main id="main-content">
-    <AdvancedLanguageEcosystem locale={locale} />
-  </main>
-</BaseLayout>
+<!doctype html>
+<html lang={locale === 'zh-cn' ? 'zh-CN' : locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,follow" />
+    <meta http-equiv="refresh" content={'0;url=' + destination} />
+    <title>{copy.title} | Awesome Banking</title>
+    <link rel="canonical" href={canonical} />
+    <script is:inline define:vars={{ destination }}>window.location.replace(destination);</script>
+  </head>
+  <body>
+    <main>
+      <h1>{copy.title}</h1>
+      <p>{copy.description}</p>
+      <p><a href={destination}>{copy.developerLab}</a></p>
+    </main>
+  </body>
+</html>
