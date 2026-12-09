@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { access, readFile } from 'node:fs/promises';
+import { readFile } from 'node:fs/promises';
 import { locales } from '../src/data/locales.ts';
 import { standardsFrameworks, getStandardsExplorerCopy } from '../src/data/standards-interoperability.ts';
 
@@ -30,7 +30,6 @@ assert.match(source, /experimental prototype/);
 const base = new URL('../dist/', import.meta.url);
 for (const locale of locales) {
   const route = new URL(locale.code + '/standards-interoperability/index.html', base);
-  await access(route);
   const html = await readFile(route, 'utf8');
   assert.ok(html.includes('ISO 20022') && html.includes('BIAN 14.0'), 'Framework content missing from ' + locale.code);
   assert.ok(html.includes('Project Aperta'), 'Aperta content missing from ' + locale.code);
