@@ -16,12 +16,51 @@ const base = import.meta.env.BASE_URL;
 const courseCategoryIndex = categories.findIndex((category) => category.id === 'courses');
 const pageTranslationUrl = 'https://translate.google.com/translate?sl=en&tl=' + locale + '&u=' + encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/en/knowledge/courses/');
 const pageTranslationLabel = ({ en: 'Translate English source content', fa: 'ترجمه ماشینی متن انگلیسی مرجع', ar: 'ترجمة آلية للمحتوى الإنجليزي الأصلي', 'zh-cn': '自动翻译英文原始内容', es: 'Traducción automática del contenido original en inglés', hi: 'अंग्रेज़ी मूल सामग्री का स्वचालित अनुवाद', fr: 'Traduction automatique du contenu source en anglais' } as Record<string, string>)[locale] ?? 'Translate English source content';
-const courseTerms = [
-  { term: 'Structured course', definition: 'A sequenced learning programme with defined content, modules or learning outcomes.' },
-  { term: 'Job simulation', definition: 'A practical, employer-designed exercise that approximates selected workplace tasks.' },
-  { term: 'Professional credential', definition: 'A certificate, qualification or specialization with issuer-specific assessment and eligibility rules.' },
-  { term: 'Learning catalogue', definition: 'A discovery directory that aggregates multiple courses or learning programmes rather than one course.' },
-];
+const courseTermsByLocale = {
+  en: [
+    { term: 'Structured course', definition: 'A sequenced learning programme with defined content, modules or learning outcomes.' },
+    { term: 'Job simulation', definition: 'A practical, employer-designed exercise that approximates selected workplace tasks.' },
+    { term: 'Professional credential', definition: 'A certificate, qualification or specialization with issuer-specific assessment and eligibility rules.' },
+    { term: 'Learning catalogue', definition: 'A discovery directory that aggregates multiple courses or learning programmes rather than one course.' },
+  ],
+  fa: [
+    { term: 'دوره ساختاریافته', definition: 'برنامه یادگیری مرحله‌بندی‌شده با محتوای مشخص، واحدهای آموزشی یا نتایج یادگیری تعریف‌شده.' },
+    { term: 'شبیه‌سازی شغلی', definition: 'تمرین عملی طراحی‌شده از سوی کارفرما که بخشی از وظایف واقعی یک موقعیت شغلی را بازسازی می‌کند.' },
+    { term: 'اعتبار حرفه‌ای', definition: 'گواهی، صلاحیت یا تخصصی که ارزیابی و شرایط دریافت آن را صادرکننده تعیین می‌کند.' },
+    { term: 'فهرست آموزشی', definition: 'فهرستی برای جست‌وجوی چند دوره یا برنامه آموزشی، نه یک دوره مستقل.' },
+  ],
+  ar: [
+    { term: 'دورة منظمة', definition: 'برنامج تعلّم متسلسل له محتوى ووحدات أو مخرجات تعليمية محددة.' },
+    { term: 'محاكاة وظيفية', definition: 'تمرين عملي تصممه جهة التوظيف لمحاكاة بعض مهام العمل الفعلية.' },
+    { term: 'اعتماد مهني', definition: 'شهادة أو مؤهل أو تخصص تحدد الجهة المصدرة متطلبات تقييمه وأهلية الحصول عليه.' },
+    { term: 'دليل تعليمي', definition: 'فهرس لاكتشاف عدة دورات أو برامج تعليمية، وليس دورة واحدة.' },
+  ],
+  'zh-cn': [
+    { term: '结构化课程', definition: '按顺序组织的学习项目，具有明确的内容、模块或学习成果。' },
+    { term: '岗位模拟', definition: '由雇主设计的实践练习，用于模拟部分真实工作任务。' },
+    { term: '专业资质', definition: '由颁发机构规定评估方式和申请条件的证书、资格或专项课程。' },
+    { term: '学习目录', definition: '用于查找多个课程或学习项目的目录，而非单一课程。' },
+  ],
+  es: [
+    { term: 'Curso estructurado', definition: 'Programa de aprendizaje secuenciado con contenidos, módulos u objetivos de aprendizaje definidos.' },
+    { term: 'Simulación laboral', definition: 'Ejercicio práctico diseñado por una empresa que reproduce tareas seleccionadas de un puesto de trabajo.' },
+    { term: 'Credencial profesional', definition: 'Certificado, cualificación o especialización cuyos criterios de evaluación y acceso define la entidad emisora.' },
+    { term: 'Catálogo formativo', definition: 'Directorio para descubrir varios cursos o programas de aprendizaje, no un curso individual.' },
+  ],
+  hi: [
+    { term: 'संरचित पाठ्यक्रम', definition: 'स्पष्ट सामग्री, मॉड्यूल या सीखने के परिणामों वाला क्रमबद्ध शिक्षण कार्यक्रम।' },
+    { term: 'नौकरी सिमुलेशन', definition: 'नियोक्ता द्वारा बनाया गया व्यावहारिक अभ्यास, जो किसी भूमिका के वास्तविक कार्यों का अनुकरण करता है।' },
+    { term: 'पेशेवर प्रमाण-पत्र', definition: 'ऐसा प्रमाणपत्र, योग्यता या विशेषज्ञता जिसकी परीक्षा और पात्रता जारीकर्ता तय करता है।' },
+    { term: 'शिक्षण सूची', definition: 'एक पाठ्यक्रम के बजाय कई पाठ्यक्रमों या शिक्षण कार्यक्रमों को खोजने की निर्देशिका।' },
+  ],
+  fr: [
+    { term: 'Cours structuré', definition: 'Programme d’apprentissage progressif avec des contenus, modules ou objectifs pédagogiques définis.' },
+    { term: 'Simulation professionnelle', definition: 'Exercice pratique conçu par un employeur pour reproduire certaines tâches réelles d’un poste.' },
+    { term: 'Certification professionnelle', definition: 'Certificat, qualification ou spécialisation dont l’évaluation et les conditions d’accès sont fixées par l’organisme émetteur.' },
+    { term: 'Catalogue de formation', definition: 'Répertoire permettant de découvrir plusieurs cours ou programmes, et non un cours unique.' },
+  ],
+};
+const courseTerms = courseTermsByLocale[locale as keyof typeof courseTermsByLocale] ?? courseTermsByLocale.en;
 const allCourses = [...resources.filter((resource) => resource.categories.includes('courses') && resource.type === 'learning' && !resource.categories.includes('books')), ...additionalCourses];
 const topics = [
   { id: 'banking', label: 'Banking & Central Banking', test: /bank|central bank|monetary|financial inclusion|financial sector/i },
@@ -63,13 +102,13 @@ const copy = {
 };
 const t = copy[locale as keyof typeof copy] ?? copy.en;
 const uiLabels = {
-  en: { back: 'Knowledge Hub', discover: 'DISCOVER', fields: 'learning fields', providers: 'providers' },
-  fa: { back: 'مرکز دانش', discover: 'کشف', fields: 'حوزه یادگیری', providers: 'ارائه‌دهندگان' },
-  ar: { back: 'مركز المعرفة', discover: 'اكتشف', fields: 'مجالات التعلم', providers: 'الجهات' },
-  'zh-cn': { back: '知识中心', discover: '探索', fields: '学习领域', providers: '提供方' },
-  es: { back: 'Centro de conocimiento', discover: 'DESCUBRIR', fields: 'áreas de aprendizaje', providers: 'proveedores' },
-  hi: { back: 'ज्ञान केंद्र', discover: 'खोजें', fields: 'शिक्षण क्षेत्र', providers: 'प्रदाता' },
-  fr: { back: 'Centre de connaissances', discover: 'DÉCOUVRIR', fields: 'domaines d’apprentissage', providers: 'fournisseurs' },
+  en: { back: 'Knowledge Hub', discover: 'DISCOVER', fields: 'learning fields', providers: 'providers', knowledgeBase: 'KNOWLEDGE BASE', termsTitle: 'Learning resource terminology', keyTerms: 'key terms', term: 'Term', definition: 'Definition', source: 'Source', table: 'Learning resource terminology table' },
+  fa: { back: 'مرکز دانش', discover: 'کشف', fields: 'حوزه یادگیری', providers: 'ارائه‌دهندگان', knowledgeBase: 'پایگاه دانش', termsTitle: 'واژگان و انواع منابع یادگیری', keyTerms: 'اصطلاح کلیدی', term: 'اصطلاح', definition: 'تعریف', source: 'منبع', table: 'جدول اصطلاحات منابع یادگیری' },
+  ar: { back: 'مركز المعرفة', discover: 'اكتشف', fields: 'مجالات التعلم', providers: 'الجهات', knowledgeBase: 'قاعدة المعرفة', termsTitle: 'مصطلحات وأنواع موارد التعلم', keyTerms: 'مصطلحات أساسية', term: 'المصطلح', definition: 'التعريف', source: 'المصدر', table: 'جدول مصطلحات موارد التعلم' },
+  'zh-cn': { back: '知识中心', discover: '探索', fields: '学习领域', providers: '提供方', knowledgeBase: '知识库', termsTitle: '学习资源术语与类型', keyTerms: '个关键术语', term: '术语', definition: '定义', source: '来源', table: '学习资源术语表' },
+  es: { back: 'Centro de conocimiento', discover: 'DESCUBRIR', fields: 'áreas de aprendizaje', providers: 'proveedores', knowledgeBase: 'BASE DE CONOCIMIENTO', termsTitle: 'Términos y tipos de recursos de aprendizaje', keyTerms: 'términos clave', term: 'Término', definition: 'Definición', source: 'Fuente', table: 'Tabla de terminología de recursos de aprendizaje' },
+  hi: { back: 'ज्ञान केंद्र', discover: 'खोजें', fields: 'शिक्षण क्षेत्र', providers: 'प्रदाता', knowledgeBase: 'ज्ञान आधार', termsTitle: 'शिक्षण संसाधनों की शब्दावली और प्रकार', keyTerms: 'मुख्य शब्द', term: 'शब्द', definition: 'परिभाषा', source: 'स्रोत', table: 'शिक्षण संसाधनों की शब्दावली तालिका' },
+  fr: { back: 'Centre de connaissances', discover: 'DÉCOUVRIR', fields: 'domaines d’apprentissage', providers: 'fournisseurs', knowledgeBase: 'BASE DE CONNAISSANCES', termsTitle: 'Terminologie et types de ressources pédagogiques', keyTerms: 'termes clés', term: 'Terme', definition: 'Définition', source: 'Source', table: 'Tableau de terminologie des ressources pédagogiques' },
 };
 const ui = uiLabels[locale as keyof typeof uiLabels] ?? uiLabels.en;
 const topicNames = {
@@ -139,9 +178,9 @@ const formatCounts = {
     </section>
     <section class="terminology-section" aria-labelledby="course-terms-title">
       <div class="terminology-inner">
-        <div class="terminology-heading"><div><p class="section-kicker">01 / KNOWLEDGE BASE</p><h2 id="course-terms-title">{locale === 'fa' ? 'واژگان و انواع منابع یادگیری' : locale === 'ar' ? 'مصطلحات وأنواع موارد التعلم' : locale === 'zh-cn' ? '学习资源术语与类型' : locale === 'es' ? 'Términos y tipos de recursos de aprendizaje' : locale === 'hi' ? 'शिक्षण संसाधनों की शब्दावली और प्रकार' : locale === 'fr' ? 'Terminologie et types de ressources pédagogiques' : 'Learning resource terminology'}</h2></div><div class="terminology-count"><strong>{courseTerms.length.toString().padStart(2, '0')}</strong><span>{locale === 'fa' ? 'اصطلاح کلیدی' : 'key terms'}</span></div></div>
-        <div class="terminology-table-shell" tabindex="0" role="region" aria-label="Learning resource terminology table">
-          <table class="terminology-table"><thead><tr><th scope="col">#</th><th scope="col">{locale === 'fa' ? 'اصطلاح' : 'Term'}</th><th scope="col">{locale === 'fa' ? 'تعریف' : 'Definition'}</th><th scope="col">{locale === 'fa' ? 'منبع' : 'Source'}</th></tr></thead><tbody>{courseTerms.map((item, index) => <tr><td class="term-index">{String(index + 1).padStart(2, '0')}</td><th scope="row">{item.term}</th><td>{item.definition}</td><td><span class="term-source">Domain 29</span></td></tr>)}</tbody></table>
+        <div class="terminology-heading"><div><p class="section-kicker">01 / {ui.knowledgeBase}</p><h2 id="course-terms-title">{ui.termsTitle}</h2></div><div class="terminology-count"><strong>{courseTerms.length.toString().padStart(2, '0')}</strong><span>{ui.keyTerms}</span></div></div>
+        <div class="terminology-table-shell" tabindex="0" role="region" aria-label={ui.table}>
+          <table class="terminology-table"><thead><tr><th scope="col">#</th><th scope="col">{ui.term}</th><th scope="col">{ui.definition}</th><th scope="col">{ui.source}</th></tr></thead><tbody>{courseTerms.map((item, index) => <tr><td class="term-index">{String(index + 1).padStart(2, '0')}</td><th scope="row">{item.term}</th><td>{item.definition}</td><td><span class="term-source">Domain 29</span></td></tr>)}</tbody></table>
         </div>
       </div>
     </section>
