@@ -27,7 +27,8 @@ const practiceCopy = {
   hi: { title: 'सिर्फ सिंटैक्स नहीं, बैंकिंग सिस्टम बनाएं', intro: 'सात व्यावहारिक परियोजनाएँ हर भाषा को बैंकिंग इंजीनियरिंग कौशल में बदलती हैं। केवल कृत्रिम डेटा का उपयोग करें। हर परियोजना का स्पष्ट परिणाम और स्वीकृति सूची है।', goal: 'परियोजना विवरण', output: 'अपेक्षित परिणाम', command: 'शुरुआती कमांड', tasks: 'स्वीकृति सूची', taskLabels: ['कृत्रिम डेटासेट बनाएं और उसके फ़ील्ड दर्ज करें।', 'मुख्य व्यावसायिक नियम लागू करें और अमान्य इनपुट संभालें।', 'सामान्य, सीमा और विफलता स्थितियों के लिए स्वचालित परीक्षण जोड़ें।', 'मान्यताओं, सीमाओं और परिणाम दोहराने की विधि का दस्तावेज़ बनाएं।'], copy: 'कमांड कॉपी करें', copied: 'कॉपी हो गया', progress: 'पूर्ण परियोजनाएँ', openTrack: 'सीखने का ट्रैक खोलें' },
   fr: { title: 'Construisez des systèmes bancaires, pas seulement de la syntaxe', intro: 'Sept projets pratiques transforment chaque langage en compétence d’ingénierie bancaire. Utilisez uniquement des données synthétiques. Chaque projet comporte un livrable et des critères d’acceptation.', goal: 'Présentation du projet', output: 'Livrable attendu', command: 'Commande de démarrage', tasks: 'Liste de validation', taskLabels: ['Définissez un jeu de données synthétiques et documentez ses champs.', 'Implémentez la règle métier principale et gérez les entrées invalides.', 'Ajoutez des tests automatisés pour les cas normaux, limites et erreurs.', 'Documentez les hypothèses, limites et étapes de reproduction.'], copy: 'Copier la commande', copied: 'Copié', progress: 'Projets terminés', openTrack: 'Ouvrir le parcours' },
 };
-const practice = practiceCopy[locale] ?? practiceCopy.en;
+const practice = practiceCopy[locale as keyof typeof practiceCopy] ?? practiceCopy.en;
+const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] ?? projectGoals.en;
 const projectGoals = {
   en: ['Build a synthetic loan portfolio, calculate arrears and risk indicators, and explain why a simple score is not a regulated credit decision.', 'Post a synthetic payment with exact decimal arithmetic, idempotency and balanced debit-credit entries.', 'Create a searchable operations view that groups synthetic payments by status, currency and settlement date.', 'Define typed account and transaction contracts, validate payloads and return explicit error states.', 'Process reconciliation batches concurrently while preserving deterministic exception reporting.', 'Validate ledger files against balancing, duplicate-reference and currency invariants.', 'Create relational banking tables and calculate net interest margin, non-performing loan ratio and concentration.'],
   fa: ['یک پرتفوی وام ساختگی بساز، معوقات و شاخص‌های ریسک را محاسبه کن و توضیح بده چرا امتیاز ساده جای تصمیم اعتباری مقرراتی را نمی‌گیرد.', 'یک پرداخت ساختگی را با محاسبات اعشاری دقیق، شناسه یکتای درخواست و ثبت بدهکار و بستانکار متوازن ثبت کن.', 'نمای عملیاتی جست‌وجوپذیری بساز که پرداخت‌های ساختگی را بر اساس وضعیت، ارز و تاریخ تسویه گروه‌بندی کند.', 'قراردادهای نوع‌دار حساب و تراکنش را تعریف کن، داده ورودی را اعتبارسنجی و خطاها را شفاف برگردان.', 'بسته‌های تطبیق را هم‌زمان پردازش کن و گزارش مغایرت قطعی و قابل تکرار بساز.', 'فایل دفترکل را از نظر توازن، شناسه تکراری و سازگاری ارز اعتبارسنجی کن.', 'جداول رابطه‌ای بانکی بساز و حاشیه سود خالص، نسبت مطالبات غیرجاری و تمرکز تسهیلات را محاسبه کن.'],
@@ -119,12 +120,12 @@ const projectGoals = {
             <a href={'#track-' + project.track}>{practice.openTrack}</a>
           </div>
           <h3>{project.title}</h3>
-          <p>{projectGoals[locale]?.[index] ?? projectGoals.en[index]}</p>
+          <p>{localizedProjectGoals[index]}</p>
           <div class="developer-project__deliverable"><span>{practice.output}</span><code>{project.output}</code></div>
           <div class="developer-project__command">
             <span>{practice.command}</span>
             <code>{project.command}</code>
-            <button type="button" data-copy-command={project.id}>{practice.copy}</button>
+            <button type="button" data-copy-command={project.id} data-copy-label={practice.copied}>{practice.copy}</button>
           </div>
           <details>
             <summary>{practice.tasks}</summary>
@@ -271,9 +272,9 @@ const projectGoals = {
       if (!command) return;
       try {
         await navigator.clipboard.writeText(command);
-        button.textContent = practice.copied;
+        button.textContent = button.dataset.copyLabel || 'Copied';
       } catch {
-        button.textContent = command;
+        button.textContent = 'Copy unavailable';
       }
     });
   }
