@@ -107,7 +107,8 @@ const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : s
         {allCourses.map((resource) => {
           const status = credential(resource);
           const topic = classify(resource);
-          const accessStatus = access(resource);\n          const format = learningFormat(resource);
+          const accessStatus = access(resource);
+          const format = learningFormat(resource);
           const host = (() => { try { return new URL(resource.url).hostname.replace(/^www\./, ''); } catch { return ''; } })();
           const image = resource.imageUrl || (host ? 'https://www.google.com/s2/favicons?domain=' + host + '&sz=256' : '');
           return <article class="course-card" data-card data-title={(resource.title + ' ' + resource.description + ' ' + resource.publisher).toLowerCase()} data-topic={topic} data-provider={resource.publisher} data-certificate={status} data-access={accessStatus} data-format={format}>
@@ -144,7 +145,8 @@ if (grid) {
   const topic = document.querySelector<HTMLSelectElement>('[data-topic]');
   const provider = document.querySelector<HTMLSelectElement>('[data-provider]');
   const certificate = document.querySelector<HTMLSelectElement>('[data-certificate]');
-  const access = document.querySelector<HTMLSelectElement>('[data-access]');\n  const format = document.querySelector<HTMLSelectElement>('[data-format]');
+  const access = document.querySelector<HTMLSelectElement>('[data-access]');
+  const format = document.querySelector<HTMLSelectElement>('[data-format]');
   const count = document.querySelector<HTMLElement>('[data-count]');
   const footer = document.querySelector<HTMLElement>('[data-footer]');
   const empty = document.querySelector<HTMLElement>('[data-empty]');
@@ -157,7 +159,8 @@ if (grid) {
         && (!topic || topic.value === 'all' || card.dataset.topic === topic.value)
         && (!provider || provider.value === 'all' || card.dataset.provider === provider.value)
         && (!certificate || certificate.value === 'all' || card.dataset.certificate === certificate.value)
-        && (!access || access.value === 'all' || card.dataset.access === access.value)\n        && (!format || format.value === 'all' || card.dataset.format === format.value);
+        && (!access || access.value === 'all' || card.dataset.access === access.value)
+        && (!format || format.value === 'all' || card.dataset.format === format.value);
       card.hidden = !match;
       if (match) visible++;
     }
