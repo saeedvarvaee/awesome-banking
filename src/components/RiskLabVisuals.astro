@@ -1,0 +1,35 @@
+---
+const { result, t } = Astro.props;
+const capitalTotal = result.capital.cet1Ratio === null ? 0 : result.capital.cet1Surplus;
+const capitalValues = { cet1: result.capital.cet1Ratio, at1: result.capital.tier1Ratio === null ? 0 : result.capital.tier1Ratio - (result.capital.cet1Ratio ?? 0), tier2: result.capital.totalCapitalRatio === null ? 0 : result.capital.totalCapitalRatio - (result.capital.tier1Ratio ?? 0) };
+const totalCapital = capitalValues.cet1 + capitalValues.at1 + capitalValues.tier2;
+const liquidityMax = Math.max(result.liquidity.netOutflows, result.liquidity.cappedInflows, 1);
+const fundingMax = Math.max(result.funding.surplus, 1);
+const fmt = (value) => value === null ? '—' : Number(value).toLocaleString(undefined, { maximumFractionDigits: 2 });
+---
+<section class="risk-visuals" aria-label={t.visuals}>
+  <article class="risk-chart">
+    <h3>{t.capital}</h3>
+    <div class="risk-chart-row"><label for="risk-chart-cet1">{t.cet1}</label><progress id="risk-chart-cet1" max={Math.max(totalCapital, 1)} value={result.capital.cet1Ratio ?? 0} data-chart="cet1"></progress><output data-chart-output="cet1">{fmt(result.capital.cet1Ratio)}</output></div>
+    <div class="risk-chart-row"><label for="risk-chart-at1">{t.at1}</label><progress id="risk-chart-at1" max={Math.max(totalCapital, 1)} value={capitalValues.at1} data-chart="at1"></progress><output data-chart-output="at1">{fmt(capitalValues.at1)}</output></div>
+    <div class="risk-chart-row"><label for="risk-chart-tier2">{t.tier2}</label><progress id="risk-chart-tier2" max={Math.max(totalCapital, 1)} value={capitalValues.tier2} data-chart="tier2"></progress><output data-chart-output="tier2">{fmt(capitalValues.tier2)}</output></div>
+  </article>
+  <article class="risk-chart">
+    <h3>{t.liquidity}</h3>
+    <div class="risk-chart-row"><label for="risk-chart-hqla">{t.hqla}</label><progress id="risk-chart-hqla" max={liquidityMax} value={result.liquidity.lcr === null ? 0 : result.liquidity.lcr * result.liquidity.netOutflows} data-chart="hqla"></progress><output data-chart-output="hqla">{fmt(result.liquidity.lcr === null ? 0 : result.liquidity.lcr * result.liquidity.netOutflows)}</output></div>
+    <div class="risk-chart-row"><label for="risk-chart-outflows">{t.outflows}</label><progress id="risk-chart-outflows" max={liquidityMax} value={result.liquidity.netOutflows} data-chart="outflows"></progress><output data-chart-output="outflows">{fmt(result.liquidity.netOutflows)}</output></div>
+  </article>
+  <article class="risk-chart">
+    <h3>{t.funding}</h3>
+    <div class="risk-chart-row"><label for="risk-chart-asf">{t.asf}</label><progress id="risk-chart-asf" max={fundingMax} value={result.funding.surplus + (result.funding.surplus < 0 ? 0 : 0)} data-chart="asf"></progress><output data-chart-output="asf">{fmt(result.funding.surplus)}</output></div>
+    <div class="risk-chart-row"><label for="risk-chart-rsf">{t.rsf}</label><progress id="risk-chart-rsf" max={fundingMax} value={result.funding.surplus >= 0 ? result.funding.surplus : 0} data-chart="rsf"></progress><output data-chart-output="rsf">{fmt(result.funding.surplus)}</output></div>
+  </article>
+  <article class="risk-chart risk-chart--wide">
+    <h3>{t.scenarios}</h3>
+    {result.scenarios.map((scenario, index) => <div class="risk-chart-row"><label for={'risk-chart-scenario-' + index}>{scenario.name}</label><progress id={'risk-chart-scenario-' + index} max="1" value={scenario.stressedCapitalRatio ?? 0} data-chart-scenario={index}></progress><output data-chart-scenario-output={index}>{fmt(scenario.stressedCapitalRatio === null ? null : scenario.stressedCapitalRatio * 100) + (scenario.stressedCapitalRatio === null ? '' : '%')}</output></div>)}
+    <p class="risk-chart-note">{t.chartNote}</p>
+  </article>
+</section>
+<style>
+.risk-visuals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.risk-chart{min-width:0;border:1px solid var(--color-border,rgba(165,181,204,.25));border-radius:12px;padding:1rem;background:var(--color-surface,rgba(20,31,48,.65));display:grid;gap:.8rem}.risk-chart h3{margin:0;color:var(--color-accent-gold,#d6a85f);font-size:1rem}.risk-chart-row{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(5rem,2fr) auto;align-items:center;gap:.7rem;font-size:.82rem}.risk-chart-row label{min-width:0}.risk-chart-row progress{width:100%;height:.7rem;accent-color:var(--color-accent-gold,#d6a85f)}.risk-chart-row output{font-variant-numeric:tabular-nums;white-space:nowrap}.risk-chart--wide{grid-column:1/-1}.risk-chart-note{margin:0;color:var(--color-muted,#aab4c3);font-size:.8rem;line-height:1.6}@media(max-width:680px){.risk-visuals{grid-template-columns:1fr}.risk-chart--wide{grid-column:auto}.risk-chart-row{grid-template-columns:minmax(6rem,1fr) minmax(4rem,1.5fr) auto}}
+</style>
