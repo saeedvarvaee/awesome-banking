@@ -41,3 +41,13 @@ test('seven localized routes and sitemap entry are declared', async () => {
  assert.match(component, /data-export/);
  assert.ok(sitemap.includes("'risk-lab/'"));
 });
+
+test('user-defined scenario multipliers change stress outcomes', () => {
+ const input={capital:{cet1:125,additionalTier1:18,tier2:22,rwa:1200,conservationBuffer:0.025},liquidity:{eligibleHqla:180,cashOutflows:240,cashInflows:70},funding:{availableStableFunding:760,requiredStableFunding:700},credit:{pd:0.025,lgd:0.42,ead:500}};
+ const scenarios=[{name:'Custom',pdMultiplier:3,lgdMultiplier:1,eadMultiplier:1,rwaIncrease:0.2,depositRunoff:0.3,liquidityLossShare:0.2,inflowRetention:0.7}];
+ const result=calculateRiskLab(input,scenarios);
+ assert.equal(result.scenarios.length,1);
+ assert.equal(result.scenarios[0].name,'Custom');
+ assert.ok(result.scenarios[0].stressedLoss>result.credit.expectedLoss);
+ assert.ok(result.scenarios[0].stressedCapitalRatio<result.capital.cet1Ratio);
+});
