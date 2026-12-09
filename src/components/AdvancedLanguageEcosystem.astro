@@ -54,6 +54,7 @@ const direction = locale === 'fa' || locale === 'ar' ? 'rtl' : 'ltr';
             <div class="track-links">
               <a href={track.documentationUrl} target="_blank" rel="noopener noreferrer">{copy.docs}</a>
               <a href={track.installationUrl} target="_blank" rel="noopener noreferrer">{copy.install}</a>
+              {track.additionalInstallationUrl && <a href={track.additionalInstallationUrl} target="_blank" rel="noopener noreferrer">{copy.alternativeInstall}</a>}
             </div>
             <div class="command-block">
               <span>{copy.verify}</span>
