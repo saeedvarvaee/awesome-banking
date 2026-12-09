@@ -79,8 +79,8 @@ const learningFormat = (resource: (typeof allCourses)[number]) => {
   if (catalogueIds.has(resource.id)) return 'catalogue';
   if (credentialIds.has(resource.id)) return 'credential';
   const text = (resource.title + ' ' + resource.publisher + ' ' + resource.url).toLowerCase();
-  if (/theforage\\.com\\/simulations\\//.test(resource.url) || /simulation|virtual experience/.test(text)) return 'simulation';
-  if (/cfa|frm|scr\\b|fmva|professional qualification|professional certificate|specialization|specialisation|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
+  if (/theforage\.com\/simulations\//.test(resource.url) || /simulation|virtual experience/.test(text)) return 'simulation';
+  if (/cfa|frm|scr\b|fmva|professional qualification|professional certificate|specialization|specialisation|qualifications|certificate programme|certificate program/.test(text)) return 'credential';
   return 'course';
 };
 const certificateLabel = (status: string) => status === 'free' ? t.freeBadge : status === 'paid' ? t.paidBadge : status === 'conditional' ? t.conditionalBadge : t.unknownBadge;
