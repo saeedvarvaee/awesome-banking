@@ -338,6 +338,18 @@ Each item below has its own course page and is counted independently from its pa
 - [FinTech and the Transformation in Financial Services](https://www.coursera.org/learn/fintech-transformation-financial-services) — Copenhagen Business School via Coursera; fintech domains, digital payments, payment infrastructure, money and regulation.
 - [Innovation Strategy: Developing Your FinTech Strategy](https://www.coursera.org/learn/innovation-strategy-fintech) — Copenhagen Business School via Coursera; fintech innovation strategy, business-model change and strategic responses for banks and insurers.
 - [Digital Transformation of Financial Services — Capstone Project](https://www.coursera.org/learn/digital-transformation-financial-services-project) — Copenhagen Business School via Coursera; applied digital-transformation strategy for a real financial-services company.
+- [Blockchain in Financial Services: Strategic Action Plan](https://www.coursera.org/learn/blockchain-strategic-action-plan) — INSEAD via Coursera; market research, opportunity selection, positioning, business-model feasibility and a peer-reviewed blockchain strategy plan.
+- [Blockchain Fundamentals for FinTech](https://www.coursera.org/learn/blockchain-fundamentals-for-fintech) — INSEAD via Coursera; Web3, digital assets, Bitcoin transactions, smart contracts, blockchain design principles and implementation challenges.
+- [Blockchain, Cryptoassets, and Decentralized Finance](https://www.coursera.org/learn/blockchain-crypto-decentralized-finance) — INSEAD via Coursera; cryptoasset categories, tokenisation, smart contracts, self-sovereign identity and DeFi.
+- [Risk Management and Financial Theory](https://www.coursera.org/learn/risk-management-financial-theory) — Duke University via Coursera; identifying and mitigating financial risks and constructing financially justified business cases.
+- [Introduction to Risk Management](https://www.coursera.org/learn/risk-management-introduction) — Corporate Finance Institute via Coursera; risk frameworks, enterprise risk, mitigation, portfolio risk and financial-services risk.
+- [Portfolio and Risk Management](https://www.coursera.org/learn/portfolio-risk-management/) — University of Geneva via Coursera; VaR, expected shortfall, Basel recommendations, portfolio allocation and hedging.
+- [Operational Risk Management: Frameworks and Strategies](https://www.coursera.org/learn/operational-risk-management) — New York Institute of Finance via Coursera; operational-risk governance, event investigation, KRIs, trend analysis and risk appetite.
+- [Market Risk Management: Frameworks and Strategies](https://www.coursera.org/learn/market-risk-management) — New York Institute of Finance via Coursera; market-risk frameworks, VaR, interest-rate risk, equity and commodity-price factors.
+- [Term-Structure and Credit Derivatives](https://www.coursera.org/learn/financial-engineering-termstructure) — Columbia University via Coursera; term structures, fixed-income derivatives, swaps, CDS, securitisation and mortgage-backed securities.
+- [Advanced Topics in Derivative Pricing](https://www.coursera.org/learn/financial-engineering-advancedtopics) — Columbia University via Coursera; option Greeks, hedging, volatility surfaces, structured credit, CDOs and derivative-portfolio risk.
+- [Computational Methods in Pricing and Model Calibration](https://www.coursera.org/learn/financial-engineering-computationalmethods) — Columbia University via Coursera; numerical option pricing, Fourier methods, Heston and Variance Gamma models, interest-rate curves and Python calibration.
+
 
 
 
