@@ -51,5 +51,7 @@ test('explorer route is generated for every canonical locale and uses the existi
 test('primary navigation includes a localized architecture explorer destination', () => {
   assert.match(nav, /architectureExplorer: string/);
   assert.equal((nav.match(/architectureExplorer:/g) ?? []).length, 8);
+  assert.equal((nav.match(/more: '/g) ?? []).length, 7);
+  assert.match(read('src/components/SiteHeader.astro'), /class="more-navigation"/);
   assert.match(read('src/components/SiteHeader.astro'), /\/architecture-explorer\//);
 });
