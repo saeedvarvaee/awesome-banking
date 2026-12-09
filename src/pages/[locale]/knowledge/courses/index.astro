@@ -219,7 +219,7 @@ if (grid) {
       card.hidden = !match;
       if (match) visible++;
     }
-    const label = count?.textContent?.replace(/^\\d+/, '').trim() ?? '';
+    const label = count?.textContent?.replace(/^\d+/, '').trim() ?? '';
     if (count) count.textContent = visible + ' ' + label;
     if (footer) footer.textContent = visible + ' ' + label;
     if (empty) empty.hidden = visible !== 0;
