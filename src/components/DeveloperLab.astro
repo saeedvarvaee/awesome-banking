@@ -42,17 +42,17 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
             <span class="developer-track__number">{String(index + 1).padStart(2, '0')}</span>
             <h3>{track.name}</h3>
           </div>
-          <span class="developer-track__kind">{track.category === 'database' ? 'DATABASE' : 'LANGUAGE'}</span>
+          <span class="developer-track__kind">{track.category === 'database' ? copy.databaseKind : copy.languageKind}</span>
         </header>
         <p class="developer-track__summary">{copy.trackSummaries[index]}</p>
-        <p class="developer-track__prerequisite"><strong>{copy.purposeLabel}:</strong> {track.prerequisite}</p>
+        <p class="developer-track__prerequisite"><strong>{copy.purposeLabel}:</strong> {copy.trackPrerequisites[index]}</p>
         <div class="developer-track__links">
           <a href={track.docsUrl} target="_blank" rel="noopener noreferrer">{copy.officialDocsLabel}</a>
           <a href={track.downloadUrl} target="_blank" rel="noopener noreferrer">{copy.downloadLabel}</a>
         </div>
         <details class="developer-track__details">
           <summary>{copy.installLabel}</summary>
-          <ol>{track.install.map((step) => <li>{step}</li>)}</ol>
+          <ol>{copy.installSteps[index].map((step) => <li>{step}</li>)}</ol>
         </details>
         <div class="developer-track__command">
           <strong>{copy.verifyLabel}</strong>
