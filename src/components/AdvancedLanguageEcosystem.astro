@@ -33,7 +33,7 @@ const direction = locale === 'fa' || locale === 'ar' ? 'rtl' : 'ltr';
       <div class="group-heading">
         <span class="group-index">{String(groups.indexOf(group.id) + 1).padStart(2, '0')}</span>
         <h2 id={'group-' + group.id}>{group.label}</h2>
-        <span class="group-count">{group.tracks.length} {locale === 'fa' ? 'مسیر' : 'tracks'}</span>
+        <span class="group-count">{group.tracks.length} {copy.trackCount}</span>
       </div>
       <div class="track-grid">
         {group.tracks.map((track) => (
