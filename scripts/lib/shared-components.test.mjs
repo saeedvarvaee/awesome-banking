@@ -19,9 +19,9 @@ test('shared page hero exposes typed, semantic content and optional metadata', (
   assert.match(hero, /<dt>\{metric.label\}<\/dt>/);
   assert.match(hero, /<dd>\{metric.value\}<\/dd>/);
   assert.match(hero, /prefers-reduced-motion/);
-  assert.match(hero, /var\\(--color-text-inverse/);
-  assert.match(hero, /var\\(--color-accent-gold/);
-  assert.match(heading, /var\\(--color-text-primary/);
+  assert.match(hero, /var\(--color-text-inverse/);
+  assert.match(hero, /var\(--color-accent-gold/);
+  assert.match(heading, /var\(--color-text-primary/);
 });
 
 test('shared section heading preserves heading IDs and optional descriptions', () => {
