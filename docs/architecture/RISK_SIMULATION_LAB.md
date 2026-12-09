@@ -13,7 +13,8 @@ The Risk Lab is a static, browser-side educational calculator. It accepts synthe
 - Simplified LCR = eligible HQLA / (gross 30-day outflows − eligible inflows), with inflows capped at 75% of gross outflows. HQLA must be supplied after haircuts and composition caps. Asset eligibility and Level 1/2 limits are not calculated.
 - Simplified NSFR = user-supplied available stable funding / user-supplied required stable funding. Both inputs must already reflect applicable regulatory factors; asset and liability classifications are not implemented.
 - One-period undiscounted expected loss = PD × LGD × EAD. This is not an IFRS 9 allowance calculation and does not model staging, lifetime term structures, scenario weighting, cash-flow timing, effective-interest-rate discounting or collateral cash flows.
-- Stress scenarios apply transparent multipliers to PD, LGD, EAD, RWA, deposit outflows and HQLA availability. They are illustrative deterministic shocks, not calibrated macroeconomic scenarios or supervisory tests.
+- Stress scenarios expose editable adverse and severe PD multipliers, RWA shocks and deposit-runoff assumptions. The engine also accepts deterministic scenario overrides for reproducible tests. Fixed LGD, EAD, inflow-retention and HQLA-loss multipliers are disclosed in the implementation. These shocks are illustrative, not calibrated macroeconomic scenarios or supervisory tests.
+- Reverse-stress proxy: the capital-loss amount that exhausts the configured CET1 target headroom is exposed as a threshold. This is not a full reverse stress methodology. They are illustrative deterministic shocks, not calibrated macroeconomic scenarios or supervisory tests.
 
 ## Regulatory and methodological references
 
