@@ -191,6 +191,11 @@ const sitemapRoutePaths = sitemapRouteArray.elements.flatMap((element) => {
   console.error('Sitemap localizedRoutePaths contains an unsupported expression.');
   process.exit(1);
 });
+const requiredArchitectureExplorerRoute = 'architecture-explorer/';
+if (!sitemapRoutePaths.includes(requiredArchitectureExplorerRoute)) {
+  console.error('Canonical sitemap is missing the required architecture explorer route: ' + requiredArchitectureExplorerRoute);
+  process.exit(1);
+}
 if (new Set(sitemapRoutePaths).size !== sitemapRoutePaths.length ||
     sitemapRoutePaths.some((route) => route !== '' && (!route.endsWith('/') || route.startsWith('/')))) {
   console.error('Canonical sitemap routes must be unique relative paths with trailing slashes.');
