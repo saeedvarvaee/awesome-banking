@@ -15,7 +15,7 @@ const text = translations[locale] ?? null;
 const t = text ?? {intro:'Edit synthetic inputs. Calculations run locally.',capital:'Capital',liquidity:'Liquidity',funding:'Funding',credit:'Credit',cet1:'CET1',at1:'AT1',tier2:'Tier 2',rwa:'RWA',buffer:'Buffer',hqla:'HQLA',outflows:'Outflows',inflows:'Inflows',asf:'ASF',rsf:'RSF',pd:'PD',lgd:'LGD',ead:'EAD',ratios:'Ratios',cet1ratio:'CET1 ratio',tier1ratio:'Tier 1 ratio',totalratio:'Total capital ratio',lcr:'LCR',nsfr:'NSFR',ecl:'Expected loss',scenarios:'Stress scenarios',scenario:'Scenario',loss:'Credit loss',stressedCapital:'Stressed CET1',stressedLcr:'Stressed LCR',headroom:'Headroom',baseline:'Baseline',adverse:'Adverse',severe:'Severe',reset:'Reset',export:'Export CSV',method:'Method and limitations',note:'Educational approximation only.',hqlaNote:'Enter HQLA after adjustments.',fundingNote:'Enter weighted ASF and RSF.',creditNote:'Simplified PD × LGD × EAD approximation.',error:'Invalid inputs.',undefined:'Not defined'};
 const sample={capital:{cet1:125,additionalTier1:18,tier2:22,rwa:1200,conservationBuffer:0.025},liquidity:{eligibleHqla:180,cashOutflows:240,cashInflows:70},funding:{availableStableFunding:760,requiredStableFunding:700},credit:{pd:0.025,lgd:0.42,ead:500}};
 const result=calculateRiskLab(sample);
-const fmt=(n,p=false)=>n===null?t.undefined:p?(n*100).toFixed(2)+'%':n.toLocaleString(locale,{maximumFractionDigits:2});
+const fmt = (n: number | null, p = false): string => n === null ? t.undefined : p ? (n * 100).toFixed(2) + '%' : n.toLocaleString(locale, { maximumFractionDigits: 2 });
 ---
 <section class="risk-lab" data-risk-lab data-baseline={t.baseline} data-adverse={t.adverse} data-severe={t.severe} lang={locale}>
 <p class="risk-intro">{t.intro}</p>
@@ -67,7 +67,7 @@ const fmt=(n,p=false)=>n===null?t.undefined:p?(n*100).toFixed(2)+'%':n.toLocaleS
 </tbody></table></div></section>
 <details class="risk-method"><summary>{t.method}</summary><p>{t.note}</p></details>
 </section>
-<script lang="ts">
+<script>
 import { calculateRiskLab, serializeRiskLabCsv } from '../lib/risk-engine.mjs';
 
 const root = document.querySelector<HTMLElement>('[data-risk-lab]');
