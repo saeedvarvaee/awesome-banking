@@ -9,6 +9,9 @@ const page = read('src/pages/[locale]/architecture-explorer/index.astro');
 const nav = read('src/data/navigation.ts');
 const sitemap = read('src/pages/sitemap.xml.ts');
 const siteIntegrity = read('scripts/check-site.mjs');
+const browserQa = read('scripts/test-live-site.mjs');
+const lighthousePr = read('.lighthouserc-pr.json');
+const lighthouseLive = read('.lighthouserc.json');
 
 test('architecture explorer provides all seven canonical locale definitions', () => {
   for (const locale of ['en', 'fa', 'ar', "'zh-cn'", 'es', 'hi', 'fr']) {
@@ -47,6 +50,15 @@ test('explorer route is generated for every canonical locale and uses the existi
   assert.match(sitemap, /'architecture-explorer\//);
   assert.match(siteIntegrity, /architecture-explorer\/index\.html/);
   assert.match(siteIntegrity, /'architecture-explorer\//);
+});
+
+test('all seven Explorer routes are included in browser and Lighthouse QA', () => {
+  for (const locale of ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
+    assert.equal(lighthousePr.includes('http://localhost:8080/' + locale + '/architecture-explorer/'), true);
+    assert.equal(lighthouseLive.includes('https://saeedvarvaee.github.io/awesome-banking/' + locale + '/architecture-explorer/'), true);
+  }
+  assert.match(browserQa, /architecture-explorer\//);
+  assert.match(browserQa, /\/en\/architecture-explorer\//);
 });
 
 test('primary navigation includes a localized architecture explorer destination', () => {
