@@ -1,5 +1,5 @@
 ---
-import { calculateRiskLab } from '../lib/risk-engine.mjs';
+import { calculateRiskLab, serializeRiskLabCsv } from '../lib/risk-engine.mjs';
 import RiskLabVisuals from './RiskLabVisuals.astro';
 const { locale } = Astro.props;
 const translations: Record<string, Record<string, string>> = {
@@ -105,8 +105,7 @@ if(root){
  root.querySelector('[data-reset]').addEventListener('click',()=>{fields.forEach(x=>x.value=sample[x.dataset.field]);recalc();});
  root.querySelector('[data-export]').addEventListener('click',()=>{
   const r=recalc();if(!r)return;
-  const rows=[['metric','value'],['cet1_ratio',r.capital.cet1Ratio],['tier1_ratio',r.capital.tier1Ratio],['total_capital_ratio',r.capital.totalCapitalRatio],['lcr',r.liquidity.lcr],['nsfr',r.funding.nsfr],['simplified_expected_loss',r.credit.expectedLoss],['reverse_stress_loss_threshold',r.capital.reverseStressLossThreshold],...r.scenarios.map(s=>[s.name+'_stressed_cet1_ratio',s.stressedCapitalRatio])];
-  const csv=rows.map(row=>row.map(v=>v===null?'':'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const csv=serializeRiskLabCsv(r);
   const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='awesome-banking-risk-lab.csv';a.click();URL.revokeObjectURL(url);
  });
 }
