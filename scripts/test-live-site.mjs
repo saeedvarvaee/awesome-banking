@@ -285,6 +285,7 @@ async function checkPage(url) {
 
     if (suffix === '' || suffix === '__root__') {
       await page.setViewportSize({ width: 390, height: 844 });
+      await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo(0, 0); });
       await page.keyboard.press('Tab');
       const focus = await page.evaluate(() => {
         const element = document.activeElement;
