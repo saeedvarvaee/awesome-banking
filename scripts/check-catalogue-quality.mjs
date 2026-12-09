@@ -3,11 +3,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => readFile(path.join(root, file), 'utf8');
-const [knowledge, books, mirror, publicationsText, softwareText, institutions, monetary, additionalCourses, courseDocs] = await Promise.all([
+const [knowledge, books, mirror, publicationsText, softwareText, institutions, additionalCourses, courseDocs] = await Promise.all([
   read('src/data/knowledge.ts'), read('src/content/bookshelf.md'), read('docs/domains/28-books.md'),
   read('src/data/research-publications.json'), read('src/data/software-comparison.json'),
-  read('src/data/institution-directories.ts'), read('src/data/monetary-institutions.ts'),
-  read('src/data/additional-courses.ts'), read('docs/domains/29-courses.md')
+  read('src/data/institution-directories.ts'), read('src/data/additional-courses.ts'),
+  read('docs/domains/29-courses.md')
 ]);
 const publications = JSON.parse(publicationsText), software = JSON.parse(softwareText), openSourceProjects = JSON.parse(await read('src/data/open-source-projects.json'));
 const failures = [], warnings = [];
@@ -66,7 +66,7 @@ for (const item of publications.filter(item => item.doi && item.metadataUrl?.inc
     const payload = await response.json(), message = payload.message ?? {}, registeredTitle = message.title?.[0] ?? '';
     const titleMatches = normalizeTitle(registeredTitle) === normalizeTitle(item.title);
     if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id+': '+registeredTitle);
-    crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch', registeredTitle });
+    crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch' });
   } catch (error) {
     warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error));
     crossrefResults.push({ id:item.id, status:null, outcome:'inconclusive' });
