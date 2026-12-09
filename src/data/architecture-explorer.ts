@@ -35,8 +35,8 @@ const copy = {
     note: 'This is an illustrative logical reference model, not a deployment blueprint or a description of any specific bank or vendor. Real institutions combine, split and distribute these responsibilities according to their products, legal entities, risk appetite and technology estate. A posting to the core ledger is not the same event as clearing or settlement on an external payment system.',
     sourcesTitle: 'Standards and institutional references',
     sources: [
-      { label: 'CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: 'Payment-message data and cross-border interoperability context.' },
-      { label: 'Basel Committee — Principles for operational resilience', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: 'Operational resilience, critical operations and dependency management.' },
+      { label: 'CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments (2026 updated report)', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: 'Payment-message data and cross-border interoperability context.' },
+      { label: 'Basel Committee — Principles for operational resilience', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: 'Operational resilience, critical operations and dependency management.' },
       { label: 'SWIFT — ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: 'Financial messaging standards and migration context.' }
     ],
     layers: [
@@ -60,8 +60,8 @@ const copy = {
     note: 'این نمودار یک مدل منطقی و آموزشی است، نه نقشه استقرار یا توصیف معماری یک بانک یا فروشنده مشخص. هر مؤسسه با توجه به محصولات، شخصیت‌های حقوقی، ریسک‌پذیری و زیرساخت فناوری خود این مسئولیت‌ها را ترکیب یا تفکیک می‌کند. ثبت سند در دفترکل بانک با پایاپای یا تسویه در یک سامانه پرداخت بیرونی یک رویداد واحد نیست.',
     sourcesTitle: 'استانداردها و منابع نهادی',
     sources: [
-      { label: 'کمیته پرداخت و زیرساخت بازار CPMI، الزامات هماهنگ داده ISO 20022 برای بهبود پرداخت‌های برون‌مرزی', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: 'زمینه داده پیام‌های پرداخت و تعامل‌پذیری برون‌مرزی.' },
-      { label: 'کمیته بال، اصول تاب‌آوری عملیاتی', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: 'تاب‌آوری عملیاتی، عملیات حیاتی و مدیریت وابستگی‌ها.' },
+      { label: 'کمیته پرداخت و زیرساخت بازار CPMI، گزارش به‌روزشده ۲۰۲۶ درباره الزامات داده ISO 20022 برای پرداخت‌های برون‌مرزی', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: 'زمینه داده پیام‌های پرداخت و تعامل‌پذیری برون‌مرزی.' },
+      { label: 'کمیته بال، اصول تاب‌آوری عملیاتی', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: 'تاب‌آوری عملیاتی، عملیات حیاتی و مدیریت وابستگی‌ها.' },
       { label: 'سوئیفت، استاندارد ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: 'استانداردهای پیام‌رسانی مالی و زمینه مهاجرت.' }
     ],
     layers: [
@@ -85,8 +85,8 @@ const copy = {
     note: 'هذا نموذج منطقي توضيحي، وليس مخطط نشر أو وصفاً لمصرف أو مورّد بعينه. تجمع المؤسسات هذه المسؤوليات أو تفصلها وفق منتجاتها وكياناتها القانونية وشهية المخاطر والبنية التقنية لديها. إن قيد المعاملة في دفتر الأستاذ الأساسي ليس هو الحدث نفسه الذي يمثله المقاصة أو التسوية في نظام دفع خارجي.',
     sourcesTitle: 'المعايير والمراجع المؤسسية',
     sources: [
-      { label: 'CPMI — متطلبات بيانات ISO 20022 المنسقة لتحسين المدفوعات عبر الحدود', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: 'بيانات رسائل الدفع وسياق التشغيل البيني عبر الحدود.' },
-      { label: 'لجنة بازل — مبادئ المرونة التشغيلية', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: 'المرونة التشغيلية والعمليات الحرجة وإدارة الاعتماديات.' },
+      { label: 'CPMI — التقرير المحدّث لعام 2026 لمتطلبات بيانات ISO 20022 للمدفوعات عبر الحدود', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: 'بيانات رسائل الدفع وسياق التشغيل البيني عبر الحدود.' },
+      { label: 'لجنة بازل — مبادئ المرونة التشغيلية', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: 'المرونة التشغيلية والعمليات الحرجة وإدارة الاعتماديات.' },
       { label: 'SWIFT — معيار ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: 'معايير الرسائل المالية وسياق الانتقال.' }
     ],
     layers: [
@@ -110,8 +110,8 @@ const copy = {
     note: '这是一个说明性的逻辑参考模型，并非部署蓝图，也不代表任何特定银行或供应商。各机构会根据产品、法律实体、风险偏好和技术环境组合或拆分这些职责。核心账簿中的记账与外部支付系统中的清算或结算并不是同一事件。',
     sourcesTitle: '标准与机构参考资料',
     sources: [
-      { label: 'CPMI — 用于改善跨境支付的协调一致 ISO 20022 数据要求', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: '支付报文数据和跨境互操作背景。' },
-      { label: '巴塞尔委员会 — 操作韧性原则', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: '操作韧性、关键运营和依赖关系管理。' },
+      { label: 'CPMI — 改善跨境支付的 ISO 20022 数据要求（2026 年更新报告）', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: '支付报文数据和跨境互操作背景。' },
+      { label: '巴塞尔委员会 — 操作韧性原则', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: '操作韧性、关键运营和依赖关系管理。' },
       { label: 'SWIFT — ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: '金融报文标准及迁移背景。' }
     ],
     layers: [
@@ -135,8 +135,8 @@ const copy = {
     note: 'Este es un modelo lógico ilustrativo, no un plano de despliegue ni una descripción de un banco o proveedor específico. Las instituciones combinan o separan estas responsabilidades según sus productos, entidades jurídicas, apetito de riesgo y entorno tecnológico. Un asiento en el libro mayor central no es el mismo evento que la compensación o liquidación en un sistema de pagos externo.',
     sourcesTitle: 'Normas y referencias institucionales',
     sources: [
-      { label: 'CPMI — Requisitos armonizados de datos ISO 20022 para mejorar los pagos transfronterizos', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: 'Datos de mensajes de pago e interoperabilidad transfronteriza.' },
-      { label: 'Comité de Basilea — Principios de resiliencia operativa', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: 'Resiliencia operativa, operaciones críticas y gestión de dependencias.' },
+      { label: 'CPMI — Requisitos armonizados de datos ISO 20022 para pagos transfronterizos (informe actualizado de 2026)', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: 'Datos de mensajes de pago e interoperabilidad transfronteriza.' },
+      { label: 'Comité de Basilea — Principios de resiliencia operativa', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: 'Resiliencia operativa, operaciones críticas y gestión de dependencias.' },
       { label: 'SWIFT — ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: 'Normas de mensajería financiera y contexto de migración.' }
     ],
     layers: [
@@ -160,8 +160,8 @@ const copy = {
     note: 'यह एक उदाहरणात्मक तार्किक संदर्भ मॉडल है, तैनाती का खाका या किसी विशिष्ट बैंक अथवा विक्रेता का विवरण नहीं। संस्थाएँ अपने उत्पादों, कानूनी इकाइयों, जोखिम-रुचि और तकनीकी ढाँचे के अनुसार इन जिम्मेदारियों को जोड़ती या अलग करती हैं। कोर लेजर में प्रविष्टि बाहरी भुगतान प्रणाली में क्लियरिंग या सेटलमेंट जैसी घटना नहीं है।',
     sourcesTitle: 'मानक और संस्थागत संदर्भ',
     sources: [
-      { label: 'CPMI — सीमा-पार भुगतान सुधार के लिए समन्वित ISO 20022 डेटा आवश्यकताएँ', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: 'भुगतान संदेश डेटा और सीमा-पार इंटरऑपरेबिलिटी का संदर्भ।' },
-      { label: 'बेसल समिति — परिचालन लचीलेपन के सिद्धांत', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: 'परिचालन लचीलापन, महत्वपूर्ण संचालन और निर्भरता प्रबंधन।' },
+      { label: 'CPMI — सीमा-पार भुगतान के लिए ISO 20022 डेटा आवश्यकताओं पर 2026 अद्यतन रिपोर्ट', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: 'भुगतान संदेश डेटा और सीमा-पार इंटरऑपरेबिलिटी का संदर्भ।' },
+      { label: 'बेसल समिति — परिचालन लचीलेपन के सिद्धांत', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: 'परिचालन लचीलापन, महत्वपूर्ण संचालन और निर्भरता प्रबंधन।' },
       { label: 'SWIFT — ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: 'वित्तीय संदेश मानक और माइग्रेशन संदर्भ।' }
     ],
     layers: [
@@ -185,8 +185,8 @@ const copy = {
     note: 'Il s’agit d’un modèle logique illustratif, et non d’un plan de déploiement ou de la description d’une banque ou d’un fournisseur particulier. Les établissements regroupent ou séparent ces responsabilités selon leurs produits, entités juridiques, appétit pour le risque et systèmes technologiques. Une écriture dans le grand livre central n’est pas le même événement que la compensation ou le règlement dans un système de paiement externe.',
     sourcesTitle: 'Normes et références institutionnelles',
     sources: [
-      { label: 'CPMI — Exigences harmonisées de données ISO 20022 pour améliorer les paiements transfrontières', url: 'https://www.bis.org/cpmi/publ/d213.htm', scope: 'Données des messages de paiement et interopérabilité transfrontière.' },
-      { label: 'Comité de Bâle — Principes de résilience opérationnelle', url: 'https://www.bis.org/bcbs/publ/d516.htm', scope: 'Résilience opérationnelle, opérations critiques et gestion des dépendances.' },
+      { label: 'CPMI — Exigences harmonisées de données ISO 20022 pour les paiements transfrontières (rapport actualisé 2026)', url: 'https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report', scope: 'Données des messages de paiement et interopérabilité transfrontière.' },
+      { label: 'Comité de Bâle — Principes de résilience opérationnelle', url: 'https://www.bis.org/publications/202103-guidelines-principles-operational-resilience', scope: 'Résilience opérationnelle, opérations critiques et gestion des dépendances.' },
       { label: 'SWIFT — ISO 20022', url: 'https://www.swift.com/standards/iso-20022', scope: 'Normes de messagerie financière et contexte de migration.' }
     ],
     layers: [
