@@ -67,7 +67,7 @@ const fmt=(n,p=false)=>n===null?t.undefined:p?(n*100).toFixed(2)+'%':n.toLocaleS
 </tbody></table></div></section>
 <details class="risk-method"><summary>{t.method}</summary><p>{t.note}</p></details>
 </section>
-<script>
+<script lang="ts">
 import { calculateRiskLab, serializeRiskLabCsv } from '../lib/risk-engine.mjs';
 
 const root = document.querySelector<HTMLElement>('[data-risk-lab]');
