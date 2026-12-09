@@ -48,13 +48,13 @@ const {
     position: relative;
     overflow: hidden;
     padding: clamp(3rem, 8vw, 6rem) max(var(--page-gutter, 1.25rem), calc((100% - var(--content-width, 1160px)) / 2));
-    color: #f5f7fa;
+    color: var(--color-text-inverse, #f5f7fa);
   }
-  .ab-page-hero--navy { background: #101b2c; }
+  .ab-page-hero--navy { background: var(--primitive-color-deep-slate, #111c2e); }
   .ab-page-hero--gradient {
     background:
-      radial-gradient(ellipse at 80% 15%, rgb(214 179 106 / 18%), transparent 35%),
-      linear-gradient(125deg, #080d17, #17263a 68%, #20344c);
+      radial-gradient(ellipse at 80% 15%, color-mix(in srgb, var(--color-accent-gold, #d6b36a) 18%, transparent), transparent 35%),
+      linear-gradient(125deg, var(--primitive-color-ink-navy, #080d17), var(--primitive-color-deep-slate, #17263a) 68%, var(--primitive-color-panel-slate, #20344c));
   }
   .ab-page-hero__inner { width: 100%; max-width: 1160px; margin-inline: auto; }
   .ab-page-hero__content { max-width: 900px; }
@@ -62,14 +62,14 @@ const {
     display: inline-flex;
     min-height: 36px;
     align-items: center;
-    color: #e1c17d;
+    color: var(--color-accent-gold, #d6b36a);
     font-size: .85rem;
     text-decoration: none;
   }
   .ab-page-hero__back:hover { text-decoration: underline; }
   .ab-page-hero__eyebrow {
     margin: .8rem 0;
-    color: #d6b36a;
+    color: var(--color-accent-gold, #d6b36a);
     font: 600 .7rem/1.5 var(--font-mono, monospace);
     letter-spacing: .14em;
     text-transform: uppercase;
@@ -86,7 +86,7 @@ const {
   .ab-page-hero__description {
     max-width: 850px;
     margin: .75rem 0 0;
-    color: #c6cfdb;
+    color: color-mix(in srgb, var(--color-text-inverse, #f5f7fa) 78%, transparent);
     font-size: 1.05rem;
     line-height: 1.85;
   }
@@ -94,8 +94,8 @@ const {
     display: inline-flex;
     margin: 1.2rem 0 0;
     padding: .6rem .85rem;
-    border: 1px solid rgb(214 179 106 / 55%);
-    color: #f0d69e;
+    border: 1px solid color-mix(in srgb, var(--color-accent-gold, #d6b36a) 55%, transparent);
+    color: var(--color-accent-gold, #d6b36a);
     font-size: .8rem;
     line-height: 1.5;
   }
@@ -107,7 +107,7 @@ const {
     padding: 0;
   }
   .ab-page-hero__metrics > div { display: flex; align-items: center; gap: .65rem; }
-  .ab-page-hero__metrics dt { color: #c4ccda; font-size: .8rem; }
+  .ab-page-hero__metrics dt { color: color-mix(in srgb, var(--color-text-inverse, #f5f7fa) 78%, transparent); font-size: .8rem; }
   .ab-page-hero__metrics dd {
     order: -1;
     margin: 0;
