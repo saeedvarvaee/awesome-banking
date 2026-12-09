@@ -214,7 +214,7 @@ async function checkPage(url) {
         else if (width !== 390) totals.mobileLayoutChecks += 1;
         if (isHome || width === 390 || width === 1440) {
           const file = screenshotName(locale + '-' + suffix, width);
-          await page.screenshot({ path: file, fullPage: false, animations: 'disabled' });
+          await page.screenshot({ path: file, fullPage: false, animations: 'disabled', timeout: 30000 });
           totals.screenshots += 1;
         }
       }
