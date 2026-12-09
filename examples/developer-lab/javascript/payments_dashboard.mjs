@@ -1,5 +1,3 @@
-import { writeFile } from 'node:fs/promises';
-
 const payments = [
   { id: 'SYN-PAY-001', status: 'settled', currency: 'EUR', amount: 125.5, settlementDate: '2026-01-03' },
   { id: 'SYN-PAY-002', status: 'pending', currency: 'USD', amount: 240, settlementDate: '2026-01-03' },
@@ -19,6 +17,5 @@ for (const payment of payments) {
 const rows = [...groups.values()].sort((a, b) => a.settlementDate.localeCompare(b.settlementDate));
 const columns = ['status', 'currency', 'settlementDate', 'count', 'amount'];
 const csv = [columns.join(','), ...rows.map(row => columns.map(column => String(row[column])).join(','))].join('\n') + '\n';
-await writeFile('payments-operations-dashboard.csv', csv, 'utf8');
-console.table(rows);
-console.log('Wrote payments-operations-dashboard.csv using synthetic payment records.');
+console.log(csv.trimEnd());
+console.error('CSV output contains ' + rows.length + ' synthetic payment groups. Redirect it to payments-operations-dashboard.csv.');
