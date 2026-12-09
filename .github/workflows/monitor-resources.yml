@@ -20,6 +20,7 @@ on:
   push:
     branches:
       - main
+      - qa/learning-center-validation
     paths:
       - '.github/workflows/monitor-resources.yml'
       - 'scripts/check-resource-links.mjs'
