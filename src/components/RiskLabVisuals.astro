@@ -9,7 +9,7 @@ const fmtRatio = (value) => value === null ? '—' : (value * 100).toFixed(2) + 
 <section class="risk-visuals" aria-label={t.ratios}>
   <article class="risk-chart">
     <h3>{t.capital}</h3>
-    <div class="risk-chart-row"><label for="risk-chart-cet1">{t.cet1}</label><progress id="risk-chart-cet1" max={Math.max(totalCapital, 1)} value={result.capital.cet1Ratio ?? 0} data-chart="cet1"></progress><output data-chart-output="cet1">{fmtRatio(result.capital.cet1Ratio)}</output></div>
+    <div class="risk-chart-row"><label for="risk-chart-cet1">{t.cet1}</label><progress id="risk-chart-cet1" max={totalCapital > 0 ? totalCapital : 1} value={result.capital.cet1Ratio ?? 0} data-chart="cet1"></progress><output data-chart-output="cet1">{fmtRatio(result.capital.cet1Ratio)}</output></div>
     <div class="risk-chart-row"><label for="risk-chart-at1">{t.at1}</label><progress id="risk-chart-at1" max={Math.max(totalCapital, 1)} value={capitalValues.at1} data-chart="at1"></progress><output data-chart-output="at1">{fmtRatio(capitalValues.at1)}</output></div>
     <div class="risk-chart-row"><label for="risk-chart-tier2">{t.tier2}</label><progress id="risk-chart-tier2" max={Math.max(totalCapital, 1)} value={capitalValues.tier2} data-chart="tier2"></progress><output data-chart-output="tier2">{fmtRatio(capitalValues.tier2)}</output></div>
   </article>
