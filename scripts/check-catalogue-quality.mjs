@@ -65,7 +65,7 @@ for (const item of publications.filter(item => item.doi && item.metadataUrl?.inc
     if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+': HTTP '+response.status); crossrefResults.push({ id:item.id, status:response.status, outcome:'inconclusive' }); continue; }
     const payload = await response.json(), message = payload.message ?? {}, registeredTitle = message.title?.[0] ?? '';
     const titleMatches = normalizeTitle(registeredTitle) === normalizeTitle(item.title);
-    if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id+': '+registeredTitle);
+    if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id);
     crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch' });
   } catch (error) {
     warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error));
