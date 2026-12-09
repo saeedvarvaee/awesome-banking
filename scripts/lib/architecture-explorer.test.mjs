@@ -8,6 +8,7 @@ const component = read('src/components/BankingArchitectureExplorer.astro');
 const page = read('src/pages/[locale]/architecture-explorer/index.astro');
 const nav = read('src/data/navigation.ts');
 const sitemap = read('src/pages/sitemap.xml.ts');
+const siteIntegrity = read('scripts/check-site.mjs');
 
 test('architecture explorer provides all seven canonical locale definitions', () => {
   for (const locale of ['en', 'fa', 'ar', "'zh-cn'", 'es', 'hi', 'fr']) {
@@ -44,6 +45,7 @@ test('explorer route is generated for every canonical locale and uses the existi
   assert.match(page, /PageHero/);
   assert.match(page, /BankingArchitectureExplorer/);
   assert.match(sitemap, /'architecture-explorer\//);
+  assert.match(siteIntegrity, /architecture-explorer\/index\.html/);
 });
 
 test('primary navigation includes a localized architecture explorer destination', () => {
