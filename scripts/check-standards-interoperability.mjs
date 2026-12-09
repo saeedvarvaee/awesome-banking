@@ -18,6 +18,7 @@ for (const item of standardsFrameworks) {
 for (const locale of locales) {
   const copy = getStandardsExplorerCopy(locale.code);
   assert.ok(copy.title && copy.description && copy.kicker, 'Page metadata missing for ' + locale.code);
+  assert.ok(copy.concernLabel && copy.referenceLabel && copy.statusLabel, 'Crosswalk labels missing for ' + locale.code);
   assert.equal(copy.rows.length, 4, 'Crosswalk rows missing for ' + locale.code);
   assert.equal(copy.steps.length, 6, 'Implementation sequence missing for ' + locale.code);
 }
@@ -28,7 +29,11 @@ assert.match(source, /not prescribe one universal API standard/);
 assert.match(source, /experimental prototype/);
 const base = new URL('../dist/', import.meta.url);
 for (const locale of locales) {
-  await access(new URL(locale.code + '/standards-interoperability/index.html', base));
+  const route = new URL(locale.code + '/standards-interoperability/index.html', base);
+  await access(route);
+  const html = await readFile(route, 'utf8');
+  assert.ok(html.includes('ISO 20022') && html.includes('BIAN 14.0'), 'Framework content missing from ' + locale.code);
+  assert.ok(html.includes('Project Aperta'), 'Aperta content missing from ' + locale.code);
 }
 const sitemap = await readFile(new URL('../dist/sitemap.xml', import.meta.url), 'utf8');
 for (const locale of locales) {
