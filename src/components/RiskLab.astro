@@ -86,7 +86,7 @@ if(root){
    }
    const capitalTotal=Math.max(1,r.capital.cet1Ratio+(r.capital.tier1Ratio-r.capital.cet1Ratio)+(r.capital.totalCapitalRatio-r.capital.tier1Ratio));
    const capitalBars={cet1:r.capital.cet1Ratio,at1:r.capital.tier1Ratio-r.capital.cet1Ratio,tier2:r.capital.totalCapitalRatio-r.capital.tier1Ratio};
-   for(const [key,value] of Object.entries(capitalBars)){const bar=root.querySelector('[data-chart="'+key+'"]');const output=root.querySelector('[data-chart-output="'+key+'"]');bar.max=capitalTotal;bar.value=Math.max(0,value);output.textContent=fmt(value);}
+   for(const [key,value] of Object.entries(capitalBars)){const bar=root.querySelector('[data-chart="'+key+'"]');const output=root.querySelector('[data-chart-output="'+key+'"]');bar.max=capitalTotal;bar.value=Math.max(0,value);output.textContent=(value*100).toFixed(2)+'%';}
    const liquidityMax=Math.max(1,r.liquidity.eligibleHqla,r.liquidity.netOutflows);
    for(const [key,value] of Object.entries({hqla:r.liquidity.eligibleHqla,outflows:r.liquidity.netOutflows})){const bar=root.querySelector('[data-chart="'+key+'"]');bar.max=liquidityMax;bar.value=value;root.querySelector('[data-chart-output="'+key+'"]').textContent=fmt(value);}
    const nsfrBar=root.querySelector('[data-chart="nsfr"]');nsfrBar.value=Math.min(2,r.funding.nsfr??0);root.querySelector('[data-chart-output="nsfr"]').textContent=r.funding.nsfr===null?'—':(r.funding.nsfr*100).toFixed(2)+'%';
