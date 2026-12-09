@@ -4,7 +4,7 @@ export interface FundingInput { availableStableFunding:number; requiredStableFun
 export interface CreditInput { pd:number; lgd:number; ead:number; }
 export interface RiskLabInput { capital:CapitalInput; liquidity:LiquidityInput; funding:FundingInput; credit:CreditInput; }
 export interface CapitalResult { cet1Ratio:number|null; tier1Ratio:number|null; totalCapitalRatio:number|null; targets:{cet1:number;tier1:number;total:number}; cet1Surplus:number; tier1Surplus:number; totalCapitalSurplus:number; reverseStressLossThreshold:number; }
-export interface LiquidityResult { cappedInflows:number; netOutflows:number; lcr:number|null; }
+export interface LiquidityResult { eligibleHqla:number; cappedInflows:number; netOutflows:number; lcr:number|null; }
 export interface FundingResult { nsfr:number|null; surplus:number; }
 export interface CreditResult { expectedLoss:number; pd:number; lgd:number; ead:number; }
 export interface StressScenario { name:string; pdMultiplier:number; lgdMultiplier:number; eadMultiplier:number; rwaIncrease:number; depositRunoff:number; liquidityLossShare:number; inflowRetention:number; }
