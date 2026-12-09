@@ -395,6 +395,7 @@ Virtual simulations are useful for testing whether you can apply concepts to a r
 These are job simulations, not academic courses or professional qualifications. The provider describes them as free and self-paced and lists a completion certificate. They are separate records because each has its own employer programme and destination page.
 
 - [Investment Banking — Citi](https://www.theforage.com/simulations/citi/investment-banking-9wcw) — company analysis, valuation, financial modelling and client recommendations.
+- [Finance — Citi](https://www.theforage.com/simulations/citi/finance-qt4o) — bank KPIs, balance-sheet trends, financial risks, credit-card sales forecasting, budgeting, Treasury, Tax, Controllers and FP&A. Free simulation with a completion certificate after CV-policy acknowledgement; not employment or internship experience.
 - [Banking & Finance — White & Case](https://www.theforage.com/simulations/white-case/banking-finance-qmbm) — bond issuance, debt programmes, equity-linked transactions and securities documentation.
 - [Private Equity and Finance — Weil](https://www.theforage.com/simulations/weil-uk/private-equity-finance-iekl) — private equity, banking and finance, restructuring and transaction analysis.
 - [Global Markets Sales and Trading Analyst — Bank of America](https://www.theforage.com/simulations/bank-of-america/sales-and-trading-analyst-i5jo) — market analysis, client strategy and sales-and-trading decisions.
