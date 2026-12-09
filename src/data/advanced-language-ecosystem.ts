@@ -7,7 +7,6 @@ export interface AdvancedLanguageTrack {
   name: string;
   group: AdvancedLanguageGroup;
   role: string;
-  trackCount: string;
   bankingFit: string;
   prerequisites: string;
   documentationUrl: string;
@@ -169,6 +168,7 @@ const copy: Record<LocaleCode, {
   eyebrow: string;
   groups: Record<AdvancedLanguageGroup, string>;
   role: string;
+  trackCount: string;
   bankingFit: string;
   prerequisites: string;
   docs: string;
