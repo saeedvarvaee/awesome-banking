@@ -179,6 +179,12 @@ if (!sitemapRouteArray) {
   console.error('Could not read canonical localizedRoutePaths from src/pages/sitemap.xml.ts.');
   process.exit(1);
 }
+const sitemapRouteSpreads = sitemapRouteArray.elements.filter(ts.isSpreadElement);
+if (sitemapRouteSpreads.length !== 1 ||
+    !sitemapRouteSpreads[0].expression.getText(sitemapAst).startsWith('researchSections.map')) {
+  console.error('Sitemap localizedRoutePaths must contain exactly one canonical research-section expansion.');
+  process.exit(1);
+}
 const sitemapRoutePaths = sitemapRouteArray.elements.flatMap((element) => {
   if (ts.isStringLiteral(element)) return [element.text];
   if (ts.isSpreadElement(element)) return sectionSlugs.map((slug) => 'research-practice/' + slug + '/');
