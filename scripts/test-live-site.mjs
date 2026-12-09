@@ -68,6 +68,7 @@ const totals = {
   screenshots: 0,
   searchBehaviorChecks: 0,
   courseFilterChecks: 0,
+  courseLocaleChecks: 0,
   pageErrors: 0,
   axeCritical: 0,
   axeSerious: 0,
@@ -329,6 +330,10 @@ async function checkCourseCatalogue(locale) {
       fail(url, 'course catalogue route did not return HTTP 200');
       return;
     }
+    const expectedTerm = ({ en: 'Structured course', fa: 'دوره ساختاریافته', ar: 'دورة منظمة', 'zh-cn': '结构化课程', es: 'Curso estructurado', hi: 'संरचित पाठ्यक्रम', fr: 'Cours structuré' })[locale];
+    const localizedTerm = await page.locator('.terminology-table tbody tr:first-child').innerText();
+    if (!expectedTerm || !localizedTerm.includes(expectedTerm)) fail(url, 'terminology table is not localized for ' + locale);
+    totals.courseLocaleChecks += 1;
     const cards = page.locator('[data-card]');
     const initialTotal = await cards.count();
     if (initialTotal < 200) fail(url, 'course catalogue has fewer than 20 individually listed learning records: ' + initialTotal);
