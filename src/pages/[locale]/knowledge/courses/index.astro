@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../../components/SiteHeader.astro';
-import { resources } from '../../../../data/knowledge';
+import DomainNavigation from '../../../../components/DomainNavigation.astro';
+import { categories, resources } from '../../../../data/knowledge';
+import courseDomainMarkdown from '../../../../docs/domains/29-courses.md?raw';
 import { additionalCourses } from '../../../../data/additional-courses';
 import { locales } from '../../../../data/locales';
 
@@ -12,6 +14,15 @@ export function getStaticPaths() {
 const locale = (Astro.params.locale ?? 'en') as string;
 const rtl = locale === 'fa' || locale === 'ar';
 const base = import.meta.env.BASE_URL;
+const courseCategoryIndex = categories.findIndex((category) => category.id === 'courses');
+const pageTranslationUrl = 'https://translate.google.com/translate?sl=en&tl=' + locale + '&u=' + encodeURIComponent('https://saeedvarvaee.github.io/awesome-banking/en/knowledge/courses/');
+const pageTranslationLabel = ({ en: 'Translate English source content', fa: 'ترجمه ماشینی متن انگلیسی مرجع', ar: 'ترجمة آلية للمحتوى الإنجليزي الأصلي', 'zh-cn': '自动翻译英文原始内容', es: 'Traducción automática del contenido original en inglés', hi: 'अंग्रेज़ी मूल सामग्री का स्वचालित अनुवाद', fr: 'Traduction automatique du contenu source en anglais' } as Record<string, string>)[locale] ?? 'Translate English source content';
+const courseTerms = [
+  { term: 'Structured course', definition: 'A sequenced learning programme with defined content, modules or learning outcomes.' },
+  { term: 'Job simulation', definition: 'A practical, employer-designed exercise that approximates selected workplace tasks.' },
+  { term: 'Professional credential', definition: 'A certificate, qualification or specialization with issuer-specific assessment and eligibility rules.' },
+  { term: 'Learning catalogue', definition: 'A discovery directory that aggregates multiple courses or learning programmes rather than one course.' },
+];
 const allCourses = [...resources.filter((resource) => resource.categories.includes('courses') && resource.type === 'learning' && !resource.categories.includes('books')), ...additionalCourses];
 const topics = [
   { id: 'banking', label: 'Banking & Central Banking', test: /bank|central bank|monetary|financial inclusion|financial sector/i },
@@ -101,9 +112,10 @@ const formatCounts = {
   catalogue: allCourses.filter((resource) => learningFormat(resource) === 'catalogue').length,
 };
 ---
-<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={t.title + ' | Awesome Banking'} description={t.intro} canonicalPath={base + locale + '/knowledge/courses/'}>
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} title={t.title + ' | Awesome Banking'} description={t.intro} canonicalPath={base + locale + '/knowledge/courses/'}>
   <SiteHeader locale={locale} homeLabel={locale === 'fa' ? 'خانه' : locale === 'ar' ? 'الرئيسية' : locale === 'zh-cn' ? '首页' : locale === 'es' ? 'Inicio' : locale === 'hi' ? 'होम' : locale === 'fr' ? 'Accueil' : 'Home'} aboutLabel={locale === 'fa' ? 'درباره پروژه' : locale === 'ar' ? 'حول المشروع' : locale === 'zh-cn' ? '关于项目' : locale === 'es' ? 'Acerca del proyecto' : locale === 'hi' ? 'परियोजना के बारे में' : locale === 'fr' ? 'À propos' : 'About'} languageLabel={locale === 'fa' ? 'زبان' : locale === 'ar' ? 'اللغة' : locale === 'zh-cn' ? '语言' : locale === 'es' ? 'Idioma' : locale === 'hi' ? 'भाषा' : locale === 'fr' ? 'Langue' : 'Language'} />
-  <main id="main-content" data-domain-source="29" class:list={['learning-center', rtl && 'is-rtl']} dir={rtl ? 'rtl' : 'ltr'}>
+  <main id="main-content" data-domain-source="29" data-domain={categories[courseCategoryIndex]?.id ?? 'courses'} class:list={['learning-center', rtl && 'is-rtl']} dir={rtl ? 'rtl' : 'ltr'}>
+    <DomainNavigation locale={locale} categoryId="courses" />
     <section class="learning-hero">
       <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
       <div class="hero-inner">
@@ -111,6 +123,7 @@ const formatCounts = {
         <p class="eyebrow">{t.kicker}</p>
         <h1>{t.title}</h1>
         <p class="hero-copy">{t.intro}</p>
+        {locale !== 'en' ? <a class="text-link auto-translate-link" href={pageTranslationUrl} target="_blank" rel="noopener noreferrer">{pageTranslationLabel} ↗</a> : null}
         <a class="source-document-link" href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md" target="_blank" rel="noopener noreferrer">{t.sourceNotes}</a>
         <div class="hero-stats">
           <div><strong>{allCourses.length}</strong><span>{t.count}</span></div>
@@ -122,6 +135,14 @@ const formatCounts = {
           <div class="format-stat"><strong>{formatCounts.simulation}</strong><span>{t.simulation}</span></div>
           <div class="format-stat"><strong>{formatCounts.credential}</strong><span>{t.credential}</span></div>
           <div class="format-stat"><strong>{formatCounts.catalogue}</strong><span>{t.catalogue}</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="terminology-section" aria-labelledby="course-terms-title">
+      <div class="terminology-inner">
+        <div class="terminology-heading"><div><p class="section-kicker">01 / KNOWLEDGE BASE</p><h2 id="course-terms-title">{locale === 'fa' ? 'واژگان و انواع منابع یادگیری' : locale === 'ar' ? 'مصطلحات وأنواع موارد التعلم' : locale === 'zh-cn' ? '学习资源术语与类型' : locale === 'es' ? 'Términos y tipos de recursos de aprendizaje' : locale === 'hi' ? 'शिक्षण संसाधनों की शब्दावली और प्रकार' : locale === 'fr' ? 'Terminologie et types de ressources pédagogiques' : 'Learning resource terminology'}</h2></div><div class="terminology-count"><strong>{courseTerms.length.toString().padStart(2, '0')}</strong><span>{locale === 'fa' ? 'اصطلاح کلیدی' : 'key terms'}</span></div></div>
+        <div class="terminology-table-shell" tabindex="0" role="region" aria-label="Learning resource terminology table">
+          <table class="terminology-table"><thead><tr><th scope="col">#</th><th scope="col">{locale === 'fa' ? 'اصطلاح' : 'Term'}</th><th scope="col">{locale === 'fa' ? 'تعریف' : 'Definition'}</th><th scope="col">{locale === 'fa' ? 'منبع' : 'Source'}</th></tr></thead><tbody>{courseTerms.map((item, index) => <tr><td class="term-index">{String(index + 1).padStart(2, '0')}</td><th scope="row">{item.term}</th><td>{item.definition}</td><td><span class="term-source">Domain 29</span></td></tr>)}</tbody></table>
         </div>
       </div>
     </section>
