@@ -1,0 +1,126 @@
+---
+interface Metric {
+  value: string | number;
+  label: string;
+}
+
+interface Props {
+  eyebrow: string;
+  title: string;
+  description: string;
+  tone?: 'navy' | 'gradient';
+  meta?: string;
+  backHref?: string;
+  backLabel?: string;
+  metrics?: Metric[];
+  className?: string;
+}
+
+const {
+  eyebrow,
+  title,
+  description,
+  tone = 'navy',
+  meta,
+  backHref,
+  backLabel,
+  metrics = [],
+  className,
+} = Astro.props;
+---
+<header class:list={['ab-page-hero', 'ab-page-hero--' + tone, className]}>
+  <div class="ab-page-hero__inner">
+    <div class="ab-page-hero__content">
+      {backHref && backLabel ? <a class="ab-page-hero__back" href={backHref}>{backLabel}</a> : null}
+      <p class="ab-page-hero__eyebrow">{eyebrow}</p>
+      <h1>{title}</h1>
+      <p class="ab-page-hero__description">{description}</p>
+      {meta ? <p class="ab-page-hero__meta">{meta}</p> : null}
+    </div>
+    {metrics.length ? <dl class="ab-page-hero__metrics">
+      {metrics.map((metric) => <div><dt>{metric.label}</dt><dd>{metric.value}</dd></div>)}
+    </dl> : null}
+  </div>
+</header>
+
+<style>
+  .ab-page-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(3rem, 8vw, 6rem) max(var(--page-gutter, 1.25rem), calc((100% - var(--content-width, 1160px)) / 2));
+    color: #f5f7fa;
+  }
+  .ab-page-hero--navy { background: #101b2c; }
+  .ab-page-hero--gradient {
+    background:
+      radial-gradient(ellipse at 80% 15%, rgb(214 179 106 / 18%), transparent 35%),
+      linear-gradient(125deg, #080d17, #17263a 68%, #20344c);
+  }
+  .ab-page-hero__inner { width: 100%; max-width: 1160px; margin-inline: auto; }
+  .ab-page-hero__content { max-width: 900px; }
+  .ab-page-hero__back {
+    display: inline-flex;
+    min-height: 36px;
+    align-items: center;
+    color: #e1c17d;
+    font-size: .85rem;
+    text-decoration: none;
+  }
+  .ab-page-hero__back:hover { text-decoration: underline; }
+  .ab-page-hero__eyebrow {
+    margin: .8rem 0;
+    color: #d6b36a;
+    font: 600 .7rem/1.5 var(--font-mono, monospace);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  .ab-page-hero__content h1 {
+    max-width: 950px;
+    margin: .6rem 0;
+    color: #f5f7fa;
+    font-size: clamp(2.35rem, 6vw, 5rem);
+    line-height: 1.08;
+    letter-spacing: -.035em;
+    text-wrap: balance;
+  }
+  .ab-page-hero__description {
+    max-width: 850px;
+    margin: .75rem 0 0;
+    color: #c6cfdb;
+    font-size: 1.05rem;
+    line-height: 1.85;
+  }
+  .ab-page-hero__meta {
+    display: inline-flex;
+    margin: 1.2rem 0 0;
+    padding: .6rem .85rem;
+    border: 1px solid rgb(214 179 106 / 55%);
+    color: #f0d69e;
+    font-size: .8rem;
+    line-height: 1.5;
+  }
+  .ab-page-hero__metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    margin: 2.5rem 0 0;
+    padding: 0;
+  }
+  .ab-page-hero__metrics > div { display: flex; align-items: center; gap: .65rem; }
+  .ab-page-hero__metrics dt { color: #c4ccda; font-size: .8rem; }
+  .ab-page-hero__metrics dd {
+    order: -1;
+    margin: 0;
+    color: #e1c17d;
+    font: 500 1.6rem/1.2 var(--font-mono, monospace);
+  }
+  [dir='rtl'] .ab-page-hero__content h1 { letter-spacing: 0; }
+  @media (max-width: 560px) {
+    .ab-page-hero__metrics { gap: .85rem 1rem; }
+    .ab-page-hero__metrics > div { align-items: flex-start; flex-direction: column; gap: .25rem; }
+    .ab-page-hero__metrics dd { order: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ab-page-hero * { scroll-behavior: auto; }
+  }
+</style>
