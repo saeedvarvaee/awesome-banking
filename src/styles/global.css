@@ -26,6 +26,45 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); o
 .brand-name { font-size: 1rem; }
 .primary-nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.25rem); margin-inline-start: auto; }
 .primary-nav a, .language-menu summary { color: #344054; font-size: .9rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+
+.more-navigation { position: relative; flex: 0 0 auto; }
+.more-navigation > summary {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  color: var(--color-text-secondary);
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.more-navigation > summary::-webkit-details-marker { display: none; }
+.more-navigation > summary::after { content: '⌄'; margin-inline-start: .35rem; color: var(--color-text-secondary); }
+.more-navigation > summary:focus-visible { outline: 3px solid var(--color-focus-ring); outline-offset: 3px; }
+.more-navigation__links {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + .6rem);
+  z-index: var(--z-dropdown, 120);
+  display: grid;
+  min-width: 220px;
+  padding: .45rem;
+  border: 1px solid var(--color-border-default);
+  background: var(--color-surface-primary);
+  box-shadow: var(--shadow-md);
+}
+.more-navigation__links a {
+  display: block;
+  padding: .6rem .7rem;
+  color: var(--color-text-primary);
+  font-size: .84rem;
+  text-decoration: none;
+}
+.more-navigation__links a:hover,
+.more-navigation__links a:focus-visible {
+  background: var(--color-surface-secondary);
+  color: var(--color-action-primary);
+}
 .primary-nav a:hover, .language-menu a:hover { color: var(--color-link); }
 .language-menu { position: relative; }
 .language-menu summary { list-style: none; border: 1px solid var(--color-border); padding: .45rem .75rem; }

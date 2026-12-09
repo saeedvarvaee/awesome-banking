@@ -22,6 +22,7 @@ const sampleSuffixes = new Set([
   'institution-registers/',
   'research/publications/',
   'knowledge/aml-kyc/field-guide/',
+  'architecture-explorer/',
   '__root__',
 ]);
 const screenshotDir = path.resolve('reports/browser-qa/screenshots');
@@ -42,7 +43,7 @@ const urls = [...sitemap.matchAll(/<loc>([\s\S]*?)<\/loc>/gi)]
 if (urls.length < 300) throw new Error('Unexpectedly small published sitemap: ' + urls.length + ' URLs');
 const uniqueUrls = [...new Set(urls)];
 if (uniqueUrls.length !== urls.length) throw new Error('Published sitemap contains duplicate <loc> URLs');
-const debugPaths = ['/en/', '/en/knowledge/', '/en/knowledge/banking-fundamentals/', '/en/knowledge/books/', '/en/datasets/', '/en/institution-registers/', '/fa/knowledge/books/', '/fa/knowledge/banking-fundamentals/'];
+const debugPaths = ['/en/', '/en/architecture-explorer/', '/fa/architecture-explorer/', '/en/knowledge/', '/en/knowledge/banking-fundamentals/', '/en/knowledge/books/', '/en/datasets/', '/en/institution-registers/', '/fa/knowledge/books/', '/fa/knowledge/banking-fundamentals/'];
 const testUrls = process.env.QA_SAMPLE_ONLY === 'true' ? uniqueUrls.filter(url => debugPaths.some(suffix => new URL(url).pathname.endsWith(suffix))) : uniqueUrls;
 if (!testUrls.length) throw new Error('No URLs selected for browser QA');
 

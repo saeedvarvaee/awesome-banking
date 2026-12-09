@@ -1,4 +1,4 @@
-import { access, readFile, readdir } from 'node:fs/promises';
+import { access, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { constants } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -40,6 +40,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/research/publications/index.html'),
   ...locales.map((locale) => locale + '/community/index.html'),
   ...locales.map((locale) => locale + '/api-guides/index.html'),
+  ...locales.map((locale) => locale + '/architecture-explorer/index.html'),
   ...locales.map((locale) => locale + '/books/index.html'),
   ...locales.map((locale) => locale + '/comparisons/index.html'),
   ...locales.map((locale) => locale + '/roadmap/index.html'),
@@ -173,16 +174,46 @@ for (const locale of locales) {
 }
 
 let checkedDomainNavigationPages = 0;
+const domainLocaleCoverage = [];
+const domainLocaleCoverageByKey = new Map();
 for (const locale of locales) {
   for (const [index, id] of categoryIds.entries()) {
     const pagePath = path.join(distRoot, locale, 'knowledge', id, 'index.html');
+    const localeDefinition = localeRegistry.find((item) => item.code === locale);
+    const coverage = {
+      locale,
+      domainId: id,
+      domainNumber: index + 1,
+      route: '/' + locale + '/knowledge/' + id + '/',
+      expectedHtmlLang: localeDefinition?.htmlLang ?? 'en',
+      expectedDirection: localeDefinition?.direction ?? 'ltr',
+      generated: false,
+      actualHtmlLang: null,
+      actualDirection: null,
+      domainNavigation: false,
+      navigationIndex: null,
+      navigationTotal: null,
+      domainSource: false,
+      terminologySection: false,
+      terminologyRows: 0,
+      resourceFilter: false,
+      bookFilter: false,
+    };
+    domainLocaleCoverage.push(coverage);
+    domainLocaleCoverageByKey.set(locale + '/' + id, coverage);
     if (!(await exists(pagePath))) continue;
+    coverage.generated = true;
     const html = await readFile(pagePath, 'utf8');
+    coverage.actualHtmlLang = html.match(/<html\b[^>]*\blang="([^"]+)"/i)?.[1] ?? null;
+    coverage.actualDirection = html.match(/<html\b[^>]*\bdir="([^"]+)"/i)?.[1] ?? null;
     const nav = html.match(/<nav\b[^>]*data-domain-navigation[^>]*>/i)?.[0];
+    coverage.domainNavigation = Boolean(nav);
     if (!nav) failures.push('Domain navigation is missing on ' + locale + '/knowledge/' + id + '/.');
     else {
       const current = Number(nav.match(/data-domain-index="(\d+)"/)?.[1] ?? 0);
       const total = Number(nav.match(/data-domain-total="(\d+)"/)?.[1] ?? 0);
+      coverage.navigationIndex = current;
+      coverage.navigationTotal = total;
       if (current !== index + 1 || total !== categoryIds.length) failures.push('Incorrect domain navigation position on ' + locale + '/knowledge/' + id + '/.');
       const select = html.match(/<select\b[^>]*data-domain-jump[^>]*>([\s\S]*?)<\/select>/i)?.[1] ?? '';
       if ((select.match(/<option\b/g) ?? []).length !== categoryIds.length + 1) failures.push('Domain selector on ' + locale + '/knowledge/' + id + '/ does not list all 35 domains.');
@@ -201,9 +232,15 @@ for (const locale of locales) {
     const pagePath = path.join(distRoot, locale, 'knowledge', id, 'index.html');
     if (!(await exists(pagePath))) continue;
     const html = await readFile(pagePath, 'utf8');
-    if (!html.includes('data-domain-source="' + number + '"')) failures.push('Domain ' + number + ' source document is not represented on ' + locale + '/knowledge/' + id + '/.');
-    if (!html.includes('class="terminology-section"')) failures.push('Domain ' + number + ' is missing its terminology table on ' + locale + '/knowledge/' + id + '/.');
-    const terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
+    const coverage = domainLocaleCoverageByKey.get(locale + '/' + id);
+    coverage.domainSource = html.includes('data-domain-source="' + number + '"');
+    coverage.terminologySection = html.includes('class="terminology-section"');
+    coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
+    coverage.resourceFilter = html.includes('data-resource-filter=');
+    coverage.bookFilter = html.includes('data-book-filter=');
+    if (!coverage.domainSource) failures.push('Domain ' + number + ' source document is not represented on ' + locale + '/knowledge/' + id + '/.');
+    if (!coverage.terminologySection) failures.push('Domain ' + number + ' is missing its terminology table on ' + locale + '/knowledge/' + id + '/.');
+    const terminologyRows = coverage.terminologyRows;
     if (terminologyRows < 4) failures.push('Domain ' + number + ' has fewer than four terminology rows on ' + locale + '/knowledge/' + id + '.');
     if (id !== 'books' && !html.includes('data-resource-filter=')) failures.push('Domain ' + number + ' is missing working resource filters on ' + locale + '/knowledge/' + id + '/.');
     if (id === 'books' && !html.includes('data-book-filter=')) failures.push('Domain ' + number + ' is missing book subject filters on ' + locale + '/knowledge/' + id + '/.');
@@ -287,7 +324,7 @@ if (await exists(sitemapPath)) {
   const locations = sitemap.split('<loc>').slice(1).map((entry) => entry.split('</loc>')[0]);
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const localizedRoutePaths = [
-    '', 'api-guides/', 'books/', 'comparisons/', 'community/', 'datasets/', 'governance/',
+    '', 'api-guides/', 'architecture-explorer/', 'books/', 'comparisons/', 'community/', 'datasets/', 'governance/',
     'institution-registers/', 'directory/', 'knowledge/', 'knowledge/aml-kyc/field-guide/', 'learning-paths/', 'localization-review/', 'research/',
     'research/publications/', 'research-practice/', ...sectionSlugs.map((slug) => 'research-practice/' + slug + '/'), 'resources/', 'roadmap/', 'software/',
     'specialist-banking/', 'updates/',
@@ -444,6 +481,60 @@ for (const filePath of htmlFiles) {
     }
   }
 }
+const domainLocaleCoverageReport = {
+  schemaVersion: 1,
+  repository: 'saeedvarvaee/awesome-banking',
+  commit: process.env.GITHUB_SHA ?? null,
+  basePath,
+  expectedDomains: categoryIds.length,
+  expectedLocales: locales.length,
+  expectedCombinations: categoryIds.length * locales.length,
+  generatedCombinations: domainLocaleCoverage.filter((item) => item.generated).length,
+  completeCombinations: domainLocaleCoverage.filter((item) =>
+    item.generated &&
+    item.actualHtmlLang === item.expectedHtmlLang &&
+    item.actualDirection === item.expectedDirection &&
+    item.domainNavigation &&
+    item.navigationIndex === item.domainNumber &&
+    item.navigationTotal === categoryIds.length &&
+    item.domainSource &&
+    item.terminologySection &&
+    item.terminologyRows >= 4 &&
+    (item.domainId === 'books' ? item.bookFilter : item.resourceFilter)
+  ).length,
+  summaryByLocale: locales.map((locale) => {
+    const entries = domainLocaleCoverage.filter((item) => item.locale === locale);
+    return {
+      locale,
+      expected: entries.length,
+      generated: entries.filter((item) => item.generated).length,
+      complete: entries.filter((item) =>
+        item.generated &&
+        item.actualHtmlLang === item.expectedHtmlLang &&
+        item.actualDirection === item.expectedDirection &&
+        item.domainNavigation &&
+        item.navigationIndex === item.domainNumber &&
+        item.navigationTotal === categoryIds.length &&
+        item.domainSource &&
+        item.terminologySection &&
+        item.terminologyRows >= 4 &&
+        (item.domainId === 'books' ? item.bookFilter : item.resourceFilter)
+      ).length,
+    };
+  }),
+  entries: domainLocaleCoverage,
+};
+domainLocaleCoverageReport.status =
+  domainLocaleCoverageReport.completeCombinations === domainLocaleCoverageReport.expectedCombinations
+    ? 'complete'
+    : 'incomplete';
+await mkdir(path.join(projectRoot, 'reports'), { recursive: true });
+await writeFile(
+  path.join(projectRoot, 'reports', 'domain-locale-coverage.json'),
+  JSON.stringify(domainLocaleCoverageReport, null, 2) + '\n',
+  'utf8',
+);
+
 if (failures.length) {
   console.error('Site output validation failed with ' + failures.length + ' issue(s):');
   for (const failure of failures) console.error('- ' + failure);

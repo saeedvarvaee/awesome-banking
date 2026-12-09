@@ -1,10 +1,11 @@
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
-const [responsiveCss, header, navigation, layout] = await Promise.all([
+const [responsiveCss, header, navigation, navigationCopy, layout] = await Promise.all([
   readFile(new URL('../src/styles/responsive.css', import.meta.url), 'utf8'),
   readFile(new URL('../src/components/SiteHeader.astro', import.meta.url), 'utf8'),
   readFile(new URL('../src/components/DomainNavigation.astro', import.meta.url), 'utf8'),
+  readFile(new URL('../src/data/navigation.ts', import.meta.url), 'utf8'),
   readFile(new URL('../src/layouts/BaseLayout.astro', import.meta.url), 'utf8'),
 ]);
 
@@ -30,8 +31,20 @@ assert.match(header, /<details class="mobile-navigation">/,
   'Header must expose a native, keyboard-operable mobile navigation disclosure.');
 assert.match(header, /class="mobile-nav-links"/,
   'Mobile navigation links are missing.');
-assert.match(header, /aria-label=\{menuLabel\}/,
-  'Mobile menu summary must have a localized accessible name.');
+assert.match(header, /aria-label=\{copy\.menu\}/,
+  'Mobile menu summary must use the centralized localized accessible name.');
+assert.match(header, /getNavigationCopy\(locale\)/,
+  'Site header must consume the centralized localized navigation registry.');
+assert.match(navigationCopy, /satisfies Record<LocaleCode, NavigationCopy>/,
+  'Navigation copy must cover every canonical locale.');
+assert.equal((navigationCopy.match(/menu: '/g) ?? []).length, 7,
+  'Mobile menu labels must be defined for all seven locales.');
+assert.equal((navigationCopy.match(/more: '/g) ?? []).length, 7,
+  'Desktop overflow labels must be defined for all seven locales.');
+assert.match(header, /class="more-navigation"/,
+  'Desktop navigation must group secondary links in an accessible overflow disclosure.');
+assert.match(header, /primaryNavigationItems/);
+assert.match(header, /secondaryNavigationItems/);
 assert.match(header, /class="language-menu"/,
   'Language switching must remain available in the compact header.');
 assert.match(navigation, /<select data-domain-jump aria-label=\{labels\.jump\}>/,

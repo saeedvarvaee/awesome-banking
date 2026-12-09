@@ -10,7 +10,14 @@
         "http://localhost:8080/fa/knowledge/books/",
         "http://localhost:8080/en/search/",
         "http://localhost:8080/fa/",
-        "http://localhost:8080/fa/search/"
+        "http://localhost:8080/fa/search/",
+        "http://localhost:8080/en/architecture-explorer/",
+        "http://localhost:8080/fa/architecture-explorer/",
+        "http://localhost:8080/ar/architecture-explorer/",
+        "http://localhost:8080/zh-cn/architecture-explorer/",
+        "http://localhost:8080/es/architecture-explorer/",
+        "http://localhost:8080/hi/architecture-explorer/",
+        "http://localhost:8080/fr/architecture-explorer/"
       ],
       "numberOfRuns": 3,
       "settings": {
