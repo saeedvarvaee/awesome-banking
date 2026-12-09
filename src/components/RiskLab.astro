@@ -1,5 +1,6 @@
 ---
 import { calculateRiskLab } from '../lib/risk-engine.mjs';
+import RiskLabVisuals from './RiskLabVisuals.astro';
 const { locale } = Astro.props;
 const translations: Record<string, Record<string, string>> = {
 en:{intro:'Edit the synthetic balance-sheet inputs. Calculations run locally in this browser.',capital:'Capital adequacy',liquidity:'Liquidity coverage',funding:'Stable funding',credit:'Credit risk',cet1:'CET1 capital',at1:'Additional Tier 1',tier2:'Tier 2 capital',rwa:'Risk-weighted assets',buffer:'Conservation buffer',hqla:'Eligible HQLA (pre-adjusted)',outflows:'30-day gross outflows',inflows:'Eligible 30-day inflows',asf:'Available stable funding (weighted)',rsf:'Required stable funding (weighted)',pd:'Probability of default (0–1)',lgd:'Loss given default (0–1)',ead:'Exposure at default',ratios:'Calculated ratios',cet1ratio:'CET1 ratio',tier1ratio:'Tier 1 ratio',totalratio:'Total capital ratio',lcr:'LCR',nsfr:'NSFR',ecl:'Simplified expected loss',scenarios:'Illustrative stress scenarios',scenario:'Scenario',loss:'Stressed credit loss',stressedCapital:'Stressed CET1 ratio',stressedLcr:'Stressed LCR',headroom:'CET1 surplus / shortfall',baseline:'Baseline',adverse:'Adverse',severe:'Severe',reset:'Reset sample values',export:'Download results CSV',method:'Methodology and limitations',note:'Educational approximation only. This is not a regulatory reporting engine, IFRS 9 model, supervisory stress test or production risk system. Basel minimums are compared with the user-selected conservation buffer; local requirements are not inferred.',hqlaNote:'Enter HQLA after applicable haircuts and composition caps. Asset eligibility is not classified here.',fundingNote:'Enter ASF and RSF after applying regulatory factors. Maturity buckets are not classified here.',creditNote:'PD × LGD × EAD is an undiscounted one-period approximation, not an IFRS 9 measurement.',error:'Check inputs: values must be finite and non-negative; PD and LGD must be between 0 and 1.',undefined:'Not defined',assumptions:'Scenario assumptions',reverse:'Reverse-stress loss threshold',adversePd:'Adverse PD multiplier',adverseRwa:'Adverse RWA increase',adverseRunoff:'Adverse deposit runoff',severePd:'Severe PD multiplier',severeRwa:'Severe RWA increase',severeRunoff:'Severe deposit runoff'},
@@ -51,6 +52,7 @@ const fmt=(n,p=false)=>n===null?t.undefined:p?(n*100).toFixed(2)+'%':n.toLocaleS
 </div>
 <div class="risk-actions"><button type="button" data-reset>{t.reset}</button><button type="button" data-export>{t.export}</button></div>
 <p class="risk-error" role="alert" data-error hidden>{t.error}</p>
+<RiskLabVisuals result={result} t={t}/>
 <section class="risk-results" aria-live="polite"><h2>{t.ratios}</h2><div class="risk-metrics">
 <article><span>{t.cet1ratio}</span><strong data-result="cet1Ratio">{fmt(result.capital.cet1Ratio,true)}</strong></article>
 <article><span>{t.tier1ratio}</span><strong data-result="tier1Ratio">{fmt(result.capital.tier1Ratio,true)}</strong></article>
@@ -82,6 +84,13 @@ if(root){
    for(const [key,val] of Object.entries({cet1Ratio:r.capital.cet1Ratio,tier1Ratio:r.capital.tier1Ratio,totalCapitalRatio:r.capital.totalCapitalRatio,lcr:r.liquidity.lcr,nsfr:r.funding.nsfr,expectedLoss:r.credit.expectedLoss,reverseStressLossThreshold:r.capital.reverseStressLossThreshold})){
     root.querySelector('[data-result="'+key+'"]').textContent=fmt(val,key!=='expectedLoss');
    }
+   const capitalTotal=Math.max(1,r.capital.cet1Ratio+(r.capital.tier1Ratio-r.capital.cet1Ratio)+(r.capital.totalCapitalRatio-r.capital.tier1Ratio));
+   const capitalBars={cet1:r.capital.cet1Ratio,at1:r.capital.tier1Ratio-r.capital.cet1Ratio,tier2:r.capital.totalCapitalRatio-r.capital.tier1Ratio};
+   for(const [key,value] of Object.entries(capitalBars)){const bar=root.querySelector('[data-chart="'+key+'"]');const output=root.querySelector('[data-chart-output="'+key+'"]');bar.max=capitalTotal;bar.value=Math.max(0,value);output.textContent=fmt(value);}
+   const liquidityMax=Math.max(1,r.liquidity.eligibleHqla,r.liquidity.netOutflows);
+   for(const [key,value] of Object.entries({hqla:r.liquidity.eligibleHqla,outflows:r.liquidity.netOutflows})){const bar=root.querySelector('[data-chart="'+key+'"]');bar.max=liquidityMax;bar.value=value;root.querySelector('[data-chart-output="'+key+'"]').textContent=fmt(value);}
+   const nsfrBar=root.querySelector('[data-chart="nsfr"]');nsfrBar.value=Math.min(2,r.funding.nsfr??0);root.querySelector('[data-chart-output="nsfr"]').textContent=r.funding.nsfr===null?'—':(r.funding.nsfr*100).toFixed(2)+'%';
+   r.scenarios.forEach((scenario,index)=>{root.querySelector('[data-chart-scenario="'+index+'"]').value=scenario.stressedCapitalRatio??0;root.querySelector('[data-chart-scenario-output="'+index+'"]').textContent=scenario.stressedCapitalRatio===null?'—':(scenario.stressedCapitalRatio*100).toFixed(2)+'%';});
    const body=root.querySelector('[data-scenarios]');
    body.replaceChildren(...r.scenarios.map((s,i)=>{
     const row=document.createElement('tr');
