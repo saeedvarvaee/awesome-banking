@@ -62,8 +62,8 @@ Official documentation and installation instructions can change. Check the upstr
 
 The localized page is generated at:
 
-- `/[locale]/advanced-language-ecosystem/`
+- Integrated section on `/[locale]/developer-lab/` (legacy URL redirects to Developer Lab)
 
-The source of truth is `src/data/advanced-language-ecosystem.ts`. The Astro component renders the same typed catalogue for all seven supported locales. Interface labels and category names are localized; canonical language names, commands, code samples and upstream technical descriptions remain in their original form.
+The source of truth is `src/data/advanced-language-ecosystem.ts`. The Astro component is embedded directly in Developer Lab and renders the same typed catalogue for all seven supported locales. The old standalone route is retained only as a noindex compatibility redirect and is excluded from navigation, sitemap and Lighthouse collection. Interface labels and category names are localized; canonical language names, commands, code samples and upstream technical descriptions remain in their original form.
 
 The contract test checks unique track IDs, separation from the core seven tracks, category coverage, HTTPS documentation references, localized interface metadata, generated route content and sitemap inclusion.
