@@ -1,7 +1,5 @@
 import sqlite3
 import unittest
-from pathlib import Path
-
 from polyglot_site_audit import LOCALES, MetadataParser, canonical_for_route, create_database
 
 
