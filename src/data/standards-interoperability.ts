@@ -29,6 +29,8 @@ export interface StandardsExplorerCopy {
   sourcesHeading: string;
   ownerLabel: string;
   roleLabel: string;
+  concernLabel: string;
+  referenceLabel: string;
   scopeLabel: string;
   contributionLabel: string;
   boundaryLabel: string;
@@ -117,6 +119,8 @@ const copy = {
     sourcesHeading: 'Primary institutional sources',
     ownerLabel: 'Maintainer',
     roleLabel: 'Architectural role',
+    concernLabel: 'Architecture concern',
+    referenceLabel: 'Relevant reference',
     scopeLabel: 'What it covers',
     contributionLabel: 'Where it helps',
     boundaryLabel: 'What it does not define',
@@ -152,6 +156,8 @@ const copy = {
     sourcesHeading: 'منابع اولیه و نهادی',
     ownerLabel: 'متولی',
     roleLabel: 'نقش معماری',
+    concernLabel: 'مسئله معماری',
+    referenceLabel: 'مرجع مرتبط',
     scopeLabel: 'چه چیزی را پوشش می‌دهد',
     contributionLabel: 'کاربرد',
     boundaryLabel: 'چه چیزی را تعیین نمی‌کند',
@@ -187,6 +193,8 @@ const copy = {
     sourcesHeading: 'المصادر المؤسسية الأولية',
     ownerLabel: 'الجهة المسؤولة',
     roleLabel: 'الدور المعماري',
+    concernLabel: 'المسألة المعمارية',
+    referenceLabel: 'المرجع المناسب',
     scopeLabel: 'النطاق',
     contributionLabel: 'الفائدة',
     boundaryLabel: 'ما لا يحدده',
@@ -222,6 +230,8 @@ const copy = {
     sourcesHeading: '机构一手资料',
     ownerLabel: '维护机构',
     roleLabel: '架构角色',
+    concernLabel: '架构问题',
+    referenceLabel: '相关参考',
     scopeLabel: '覆盖范围',
     contributionLabel: '用途',
     boundaryLabel: '不负责定义',
@@ -257,6 +267,8 @@ const copy = {
     sourcesHeading: 'Fuentes institucionales primarias',
     ownerLabel: 'Entidad responsable',
     roleLabel: 'Función arquitectónica',
+    concernLabel: 'Cuestión arquitectónica',
+    referenceLabel: 'Referencia pertinente',
     scopeLabel: 'Alcance',
     contributionLabel: 'Utilidad',
     boundaryLabel: 'Lo que no define',
@@ -292,6 +304,8 @@ const copy = {
     sourcesHeading: 'प्राथमिक संस्थागत स्रोत',
     ownerLabel: 'रखरखावकर्ता',
     roleLabel: 'वास्तु भूमिका',
+    concernLabel: 'वास्तु संबंधी प्रश्न',
+    referenceLabel: 'प्रासंगिक संदर्भ',
     scopeLabel: 'दायरा',
     contributionLabel: 'उपयोगिता',
     boundaryLabel: 'क्या परिभाषित नहीं करता',
@@ -327,6 +341,8 @@ const copy = {
     sourcesHeading: 'Sources institutionnelles primaires',
     ownerLabel: 'Organisme responsable',
     roleLabel: 'Rôle architectural',
+    concernLabel: 'Question d’architecture',
+    referenceLabel: 'Référence pertinente',
     scopeLabel: 'Périmètre',
     contributionLabel: 'Apport',
     boundaryLabel: 'Ce qui n’est pas défini',
