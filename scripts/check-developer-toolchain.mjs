@@ -21,7 +21,7 @@ for (const [command, args, expected] of checks) {
   const output = [result.stdout, result.stderr].filter(Boolean).join('\n').trim();
   if (result.error || result.status !== 0 || !expected.test(output)) {
     failures.push({ command, output, error: result.error?.message ?? null, status: result.status });
-    console.error('FAIL ' + command + ': ' + (result.error?.message ?? output || 'unexpected output'));
+    console.error('FAIL ' + command + ': ' + ((result.error?.message ?? output) || 'unexpected output'));
     continue;
   }
   console.log('PASS ' + command + ': ' + output.split('\n')[0]);
