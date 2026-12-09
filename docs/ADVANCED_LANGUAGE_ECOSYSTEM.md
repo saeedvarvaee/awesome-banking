@@ -40,14 +40,14 @@ The page links to first-party or project-maintained documentation:
 
 - Kotlin: [language documentation](https://kotlinlang.org/docs/home.html) and [command-line compiler](https://kotlinlang.org/docs/command-line.html).
 - C#/.NET: [C# documentation](https://learn.microsoft.com/dotnet/csharp/) and [.NET downloads](https://dotnet.microsoft.com/download).
-- Scala: [Scala documentation](https://docs.scala-lang.org/) and [Scala CLI installation](https://scala-cli.virtuslab.org/docs/install/).
+- Scala: [Scala documentation](https://docs.scala-lang.org/) and [Scala CLI installation](https://scala-cli.virtuslab.org/install/).
 - COBOL: [GnuCOBOL project](https://gnucobol.sourceforge.io/).
 - R: [R Project documentation](https://www.r-project.org/other-docs.html) and [CRAN](https://cran.r-project.org/).
 - Julia: [Julia documentation](https://docs.julialang.org/) and [official downloads](https://julialang.org/downloads/).
 - Solidity: [Solidity documentation](https://docs.solidity.org/) and [Foundry installation](https://book.getfoundry.sh/getting-started/installation).
 - Vyper: [stable documentation](https://docs.vyperlang.org/en/stable/) and [installation](https://docs.vyperlang.org/en/stable/installing-vyper.html).
 - Move: [Aptos smart-contract documentation](https://aptos.dev/build/smart-contracts), [Aptos CLI](https://aptos.dev/build/cli), and [Sui installation](https://docs.sui.io/getting-started/onboarding/sui-install).
-- Cairo: [The Cairo Book](https://book.cairo-lang.org/) and [Starknet quickstart](https://docs.starknet.io/build/quickstart/).
+- Cairo: [The Cairo Book](https://book.cairo-lang.org/) and [Starknet quickstart](https://docs.swmansion.com/scarb/download).
 
 Official documentation and installation instructions can change. Check the upstream project for supported operating systems, compiler versions, release status and security advisories before installing.
 
