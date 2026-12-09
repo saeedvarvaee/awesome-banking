@@ -15,11 +15,12 @@ const localePrefix = base + locale + '/';
 const currentPath = Astro.url.pathname;
 const routeSuffix = currentPath.startsWith(localePrefix) ? currentPath.slice(localePrefix.length) : '';
 const copy = getNavigationCopy(locale);
-const riskLabLabel = ({
+const riskLabLabels: Record<string, string> = {
   en: 'Risk Lab', fa: 'آزمایشگاه ریسک', ar: 'مختبر المخاطر',
   'zh-cn': '风险实验室', es: 'Laboratorio de riesgos',
   hi: 'जोखिम प्रयोगशाला', fr: 'Laboratoire des risques',
-}[locale] ?? 'Risk Lab');
+};
+const riskLabLabel = riskLabLabels[locale] ?? 'Risk Lab';
 const navigationItems = [
   { href: base + locale + '/', label: homeLabel },
   { href: base + locale + '/knowledge/', label: copy.knowledge },
