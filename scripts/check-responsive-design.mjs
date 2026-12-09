@@ -29,12 +29,12 @@ for (const rule of requiredResponsiveRules) {
 assert.match(layout, /import ['"]\.\.\/styles\/responsive\.css['"]/,
   'Every localized route must load the responsive layer after base styles.');
 const requiredMobileMenuRules = [
-  /@media\\s*\\(max-width:\\s*980px\\)[\\s\\S]*?\\.site-header \\.mobile-navigation \\{[\\s\\S]*?position:\\s*static/,
-  /\\.site-header \\.mobile-nav-links[\\s\\S]*?inset-inline-end:\\s*0/,
-  /\\.site-header \\.mobile-nav-links[\\s\\S]*?max-width:\\s*calc\\(100vw - 2rem\\)/,
-  /\\.site-header \\.mobile-nav-links[\\s\\S]*?overflow-x:\\s*hidden/,
-  /@media\\s*\\(max-width:\\s*560px\\)[\\s\\S]*?grid-template-columns:\\s*minmax\\(0, 1fr\\)/,
-  /\\.site-header \\.mobile-nav-links a[\\s\\S]*?min-height:\\s*49px/,
+  /@media\s*\(max-width:\s*980px\)[\s\S]*?\.site-header \.mobile-navigation \{[\s\S]*?position:\s*static/,
+  /\.site-header \.mobile-nav-links[\s\S]*?inset-inline-end:\s*0/,
+  /\.site-header \.mobile-nav-links[\s\S]*?max-width:\s*calc\(100vw - 2rem\)/,
+  /\.site-header \.mobile-nav-links[\s\S]*?overflow-x:\s*hidden/,
+  /@media\s*\(max-width:\s*560px\)[\s\S]*?grid-template-columns:\s*minmax\(0, 1fr\)/,
+  /\.site-header \.mobile-nav-links a[\s\S]*?min-height:\s*49px/,
 ];
 for (const rule of requiredMobileMenuRules) {
   assert.match(globalCss, rule, `Missing mobile navigation containment/accessibility rule: ${rule}`);
