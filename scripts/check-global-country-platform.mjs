@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 const read = (path) => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const page = read('src/pages/[locale]/comparisons/index.astro');
 const header = read('src/components/SiteHeader.astro');
+const navigation = read('src/data/navigation.ts');
 const component = read('src/components/GlobalCountryPlatform.astro');
 const docs = read('docs/GLOBAL_COUNTRY_INDICATORS_PLATFORM.md');
 const required = [
@@ -37,9 +38,10 @@ const titles = [
 ];
 for (const title of titles) {
   if (!page.includes("title: '" + title + "'")) throw new Error('Missing localized page title: ' + title);
-  if (!header.includes("'" + title + "'")) throw new Error('Missing localized navigation label: ' + title);
+  if (!navigation.includes("'" + title + "'")) throw new Error('Missing localized navigation label: ' + title);
 }
 if (component.includes('deldesierto/geo-countries') || component.includes('ISO_A3||')) {
   throw new Error('Globe boundary source or ISO property contract is inconsistent.');
 }
-console.log('Global country platform contracts passed: seven page titles and navigation labels, World Bank metadata/catalogue, aggregate exclusion, GeoJSON join, Frankfurter conversion, CSV export and documented coverage limits.');
+if (!header.includes("getNavigationCopy(locale)")) throw new Error('Site header must consume the centralized localized navigation registry.');
+console.log('Global country platform contracts passed: seven page titles and centralized navigation labels, World Bank metadata/catalogue, aggregate exclusion, GeoJSON join, Frankfurter conversion, CSV export and documented coverage limits.');
