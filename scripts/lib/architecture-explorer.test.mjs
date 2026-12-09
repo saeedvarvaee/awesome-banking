@@ -46,7 +46,7 @@ test('explorer route is generated for every canonical locale and uses the existi
   assert.match(page, /BankingArchitectureExplorer/);
   assert.match(sitemap, /'architecture-explorer\//);
   assert.match(siteIntegrity, /architecture-explorer\/index\.html/);
-  assert.match(siteIntegrity, /'architecture-explorer\\//);
+  assert.match(siteIntegrity, /'architecture-explorer\//);
 });
 
 test('primary navigation includes a localized architecture explorer destination', () => {
