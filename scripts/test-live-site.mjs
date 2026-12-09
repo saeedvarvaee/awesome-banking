@@ -411,7 +411,6 @@ async function checkCourseCatalogue(locale) {
   }
 }
 for (const locale of expectedLocales.keys()) await checkCourseCatalogue(locale);
-for (const locale of expectedLocales.keys()) await checkCourseCatalogue(locale);
 await browser.close();
 
 const report = {
