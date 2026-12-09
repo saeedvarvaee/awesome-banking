@@ -97,6 +97,6 @@ test('CSV export contains every displayed scenario metric and preserves quoted l
   assert.match(csv, /"Stressed LCR"/);
   assert.match(csv, /"CET1 surplus or shortfall"/);
   assert.match(csv, /"Custom, ""stress"""/);
-  assert.equal(csv.split('\\r\\n').length, 24);
+  assert.equal(csv.split('\r\n').length, 23);
   assert.throws(() => serializeRiskLabCsv({}));
 });
