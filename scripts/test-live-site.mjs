@@ -382,10 +382,20 @@ async function checkCourseCatalogue(locale) {
     await search.fill('no-such-course-term-xyz-94721');
     if ((await visibleCount()) !== 0) fail(url, 'course search did not return an empty result for a unique absent term');
     totals.courseFilterChecks += 1;
-    await search.fill('');
+    await controls.topic.selectOption('banking');
+    await controls.provider.selectOption((await options(controls.provider))[0]);
+    await controls.certificate.selectOption('free');
+    await controls.access.selectOption('free');
+    await controls.format.selectOption('simulation');
+    await search.fill('Citi');
+    await page.locator('[data-reset]').click();
+    const resetValues = await Promise.all(Object.values(controls).map(control => control.inputValue()));
+    if (resetValues.some(value => value !== 'all')) fail(url, 'reset button did not restore every filter to Any');
+    if (await search.inputValue() !== '') fail(url, 'reset button did not clear the search field');
     const restored = await visibleCount();
-    if (restored !== initialTotal) fail(url, 'resetting filters restored ' + restored + ' of ' + initialTotal + ' catalogue records');
+    if (restored !== initialTotal) fail(url, 'reset button restored ' + restored + ' of ' + initialTotal + ' catalogue records');
     if (!(await countLabel.innerText()).includes(String(initialTotal))) fail(url, 'live catalogue result count does not match the restored record count');
+    totals.courseFilterChecks += 1;
     const bookLeak = await cards.evaluateAll(nodes => nodes.some(node => /statistical learning|textbook|book companion/i.test(node.getAttribute('data-title') ?? '')));
     if (bookLeak) fail(url, 'book/reference record leaked into the course catalogue');
     const invalidImages = await page.locator('[data-card] img').evaluateAll(images =>
