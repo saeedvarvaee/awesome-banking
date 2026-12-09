@@ -182,7 +182,7 @@ for (const locale of locales) {
     if (id === 'courses') {
       const requiredLearningMarkers = ['data-domain-source="29"', 'data-search', 'data-topic', 'data-provider', 'data-certificate', 'data-access', 'data-format', 'data-reset', 'data-grid', 'data-count'];
       for (const marker of requiredLearningMarkers) if (!html.includes(marker)) failures.push('Learning centre is missing required control or source marker "' + marker + '" on ' + locale + '/knowledge/courses/.');
-      const learningCards = (html.match(/<article\\b[^>]*\\bdata-card\\b/g) ?? []).length;
+      const learningCards = (html.match(/<article[^>]*data-card/g) ?? []).length;
       if (learningCards < 200) failures.push('Learning centre has fewer than 200 independent records on ' + locale + '/knowledge/courses/: found ' + learningCards + '.');
       const formatStats = (html.match(/class="format-stat"/g) ?? []).length;
       if (formatStats !== 4) failures.push('Learning centre must expose four separate resource-format totals on ' + locale + '/knowledge/courses/.');
