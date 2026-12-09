@@ -6,6 +6,8 @@ on:
     types: [completed]
     branches: [main]
   workflow_dispatch:
+  push:
+    branches: [qa/learning-center-validation-v2]
   pull_request:
     branches: [main]
 
