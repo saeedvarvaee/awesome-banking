@@ -31,7 +31,14 @@
         "http://localhost:8080/zh-cn/developer-lab/",
         "http://localhost:8080/es/developer-lab/",
         "http://localhost:8080/hi/developer-lab/",
-        "http://localhost:8080/fr/developer-lab/"
+        "http://localhost:8080/fr/developer-lab/",
+        "http://localhost:8080/en/advanced-language-ecosystem/",
+        "http://localhost:8080/fa/advanced-language-ecosystem/",
+        "http://localhost:8080/ar/advanced-language-ecosystem/",
+        "http://localhost:8080/zh-cn/advanced-language-ecosystem/",
+        "http://localhost:8080/es/advanced-language-ecosystem/",
+        "http://localhost:8080/hi/advanced-language-ecosystem/",
+        "http://localhost:8080/fr/advanced-language-ecosystem/"
       ],
       "numberOfRuns": 3,
       "settings": {
