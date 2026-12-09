@@ -8,6 +8,37 @@ interface Props {
 const { locale } = Astro.props;
 const copy = getDeveloperLabCopy(locale);
 const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/awesome-banking';
+
+const practicalProjects = [
+  { id: 'python-credit-risk', track: 'python', title: 'Credit portfolio early-warning model', command: 'python examples/developer-lab/python/credit_risk.py', output: 'portfolio-risk-report.csv', sourcePath: 'examples/developer-lab/python/credit_risk.py' },
+  { id: 'java-payment-ledger', track: 'java', title: 'Payment posting and double-entry ledger', command: 'cd examples/developer-lab/java && javac PaymentLedger.java && java PaymentLedger', output: 'Balanced ledger validation report', sourcePath: 'examples/developer-lab/java/PaymentLedger.java' },
+  { id: 'javascript-operations-dashboard', track: 'javascript', title: 'Payments operations dashboard', command: 'node examples/developer-lab/javascript/payments_dashboard.mjs > payments-operations-dashboard.csv', output: 'payments-operations-dashboard.csv', sourcePath: 'examples/developer-lab/javascript/payments_dashboard.mjs' },
+  { id: 'typescript-open-banking-api', track: 'typescript', title: 'Typed Open Banking account API', command: 'npx --yes --package typescript tsc examples/developer-lab/typescript/open_banking.ts --target ES2022 --module commonjs --strict --outDir /tmp/awesome-banking-open-banking && node /tmp/awesome-banking-open-banking/open_banking.js > open-banking-api-contract.json', output: 'open-banking-api-contract.json', sourcePath: 'examples/developer-lab/typescript/open_banking.ts' },
+  { id: 'go-reconciliation-worker', track: 'go', title: 'Concurrent payment reconciliation worker', command: 'go run examples/developer-lab/go/reconciliation.go', output: 'reconciliation-exceptions.csv', sourcePath: 'examples/developer-lab/go/reconciliation.go' },
+  { id: 'rust-ledger-validator', track: 'rust', title: 'High-integrity ledger invariant validator', command: 'rustc examples/developer-lab/rust/ledger_validator.rs -o /tmp/ledger-validator && /tmp/ledger-validator', output: 'ledger-validation-summary.json', sourcePath: 'examples/developer-lab/rust/ledger_validator.rs' },
+  { id: 'sql-bank-performance-mart', track: 'sql', title: 'Bank profitability and credit-risk data mart', command: 'sqlite3 banking.db < examples/developer-lab/sql/bank_performance.sql', output: 'NIM, NPL and sector-concentration report', sourcePath: 'examples/developer-lab/sql/bank_performance.sql' },
+];
+const practiceCopy = {
+  en: { title: 'Build banking systems, not just syntax', intro: 'Seven portfolio-grade projects turn each language into a practical banking engineering skill. Use synthetic data only. Each project has a concrete deliverable and acceptance checklist.', goal: 'Project brief', output: 'Expected deliverable', command: 'Start command', tasks: 'Acceptance checklist', taskLabels: ['Define a synthetic dataset and document its fields.', 'Implement the core business rule and handle invalid input.', 'Add automated tests for normal, boundary and failure cases.', 'Document assumptions, limitations and how to reproduce the result.'], copy: 'Copy command', copied: 'Copied', progress: 'Projects completed', openTrack: 'Open learning track', openStarter: 'Open runnable starter file' },
+  fa: { title: 'سامانه بانکی بساز، نه فقط دستور زبان برنامه‌نویسی', intro: 'هفت پروژه عملی، هر زبان را به یک مهارت مهندسی بانکی تبدیل می‌کند. فقط از داده ساختگی استفاده کن. هر پروژه خروجی مشخص و معیار پذیرش دارد.', goal: 'شرح پروژه', output: 'خروجی مورد انتظار', command: 'دستور شروع', tasks: 'فهرست معیارهای پذیرش', taskLabels: ['یک مجموعه‌داده ساختگی تعریف و فیلدهای آن را مستند کن.', 'قاعده اصلی کسب‌وکار را پیاده‌سازی و ورودی نامعتبر را مدیریت کن.', 'برای حالت عادی، مرزی و خطا آزمون خودکار بنویس.', 'فرض‌ها، محدودیت‌ها و روش بازتولید نتیجه را مستند کن.'], copy: 'کپی دستور', copied: 'کپی شد', progress: 'پروژه تکمیل‌شده', openTrack: 'رفتن به مسیر یادگیری', openStarter: 'مشاهده کد آماده اجرا' },
+  ar: { title: 'ابنِ أنظمة مصرفية، لا تكتفِ بتعلّم الصياغة', intro: 'تحوّل سبعة مشاريع عملية كل لغة إلى مهارة هندسية مصرفية. استخدم بيانات اصطناعية فقط. لكل مشروع مخرج واضح ومعايير قبول.', goal: 'وصف المشروع', output: 'المخرج المتوقع', command: 'أمر البدء', tasks: 'قائمة معايير القبول', taskLabels: ['أنشئ مجموعة بيانات اصطناعية ووثّق حقولها.', 'نفّذ قاعدة العمل الأساسية وعالج المدخلات غير الصالحة.', 'أضف اختبارات آلية للحالات العادية والحدّية وحالات الفشل.', 'وثّق الافتراضات والقيود وطريقة إعادة إنتاج النتيجة.'], copy: 'نسخ الأمر', copied: 'تم النسخ', progress: 'المشاريع المكتملة', openTrack: 'افتح مسار التعلم', openStarter: 'افتح ملف البداية القابل للتشغيل' },
+  'zh-cn': { title: '构建银行系统，而不只是学习语法', intro: '七个实践项目将每种语言转化为银行工程技能。仅使用合成数据。每个项目都有明确交付物和验收清单。', goal: '项目说明', output: '预期交付物', command: '启动命令', tasks: '验收清单', taskLabels: ['定义合成数据集并记录字段。', '实现核心业务规则并处理无效输入。', '为正常、边界和失败场景添加自动化测试。', '记录假设、限制以及复现结果的方法。'], copy: '复制命令', copied: '已复制', progress: '已完成项目', openTrack: '打开学习路径', openStarter: '打开可运行的起始代码' },
+  es: { title: 'Construye sistemas bancarios, no solo aprendas sintaxis', intro: 'Siete proyectos prácticos convierten cada lenguaje en una habilidad de ingeniería bancaria. Usa únicamente datos sintéticos. Cada proyecto tiene un entregable y criterios de aceptación.', goal: 'Descripción del proyecto', output: 'Entregable esperado', command: 'Comando inicial', tasks: 'Lista de aceptación', taskLabels: ['Define un conjunto de datos sintéticos y documenta sus campos.', 'Implementa la regla de negocio principal y valida entradas incorrectas.', 'Añade pruebas automáticas para casos normales, límite y error.', 'Documenta supuestos, límites y cómo reproducir el resultado.'], copy: 'Copiar comando', copied: 'Copiado', progress: 'Proyectos completados', openTrack: 'Abrir ruta de aprendizaje', openStarter: 'Abrir código inicial ejecutable' },
+  hi: { title: 'सिर्फ सिंटैक्स नहीं, बैंकिंग सिस्टम बनाएं', intro: 'सात व्यावहारिक परियोजनाएँ हर भाषा को बैंकिंग इंजीनियरिंग कौशल में बदलती हैं। केवल कृत्रिम डेटा का उपयोग करें। हर परियोजना का स्पष्ट परिणाम और स्वीकृति सूची है।', goal: 'परियोजना विवरण', output: 'अपेक्षित परिणाम', command: 'शुरुआती कमांड', tasks: 'स्वीकृति सूची', taskLabels: ['कृत्रिम डेटासेट बनाएं और उसके फ़ील्ड दर्ज करें।', 'मुख्य व्यावसायिक नियम लागू करें और अमान्य इनपुट संभालें।', 'सामान्य, सीमा और विफलता स्थितियों के लिए स्वचालित परीक्षण जोड़ें।', 'मान्यताओं, सीमाओं और परिणाम दोहराने की विधि का दस्तावेज़ बनाएं।'], copy: 'कमांड कॉपी करें', copied: 'कॉपी हो गया', progress: 'पूर्ण परियोजनाएँ', openTrack: 'सीखने का ट्रैक खोलें', openStarter: 'चलने योग्य शुरुआती कोड खोलें' },
+  fr: { title: 'Construisez des systèmes bancaires, pas seulement de la syntaxe', intro: 'Sept projets pratiques transforment chaque langage en compétence d’ingénierie bancaire. Utilisez uniquement des données synthétiques. Chaque projet comporte un livrable et des critères d’acceptation.', goal: 'Présentation du projet', output: 'Livrable attendu', command: 'Commande de démarrage', tasks: 'Liste de validation', taskLabels: ['Définissez un jeu de données synthétiques et documentez ses champs.', 'Implémentez la règle métier principale et gérez les entrées invalides.', 'Ajoutez des tests automatisés pour les cas normaux, limites et erreurs.', 'Documentez les hypothèses, limites et étapes de reproduction.'], copy: 'Copier la commande', copied: 'Copié', progress: 'Projets terminés', openTrack: 'Ouvrir le parcours', openStarter: 'Ouvrir le code de démarrage exécutable' },
+};
+const practice = practiceCopy[locale as keyof typeof practiceCopy] ?? practiceCopy.en;
+const projectGoals = {
+  en: ['Build a synthetic loan portfolio, calculate arrears and risk indicators, and explain why a simple score is not a regulated credit decision.', 'Post a synthetic payment with exact decimal arithmetic, idempotency and balanced debit-credit entries.', 'Create a searchable operations view that groups synthetic payments by status, currency and settlement date.', 'Define typed account and transaction contracts, validate payloads and return explicit error states.', 'Process reconciliation batches concurrently while preserving deterministic exception reporting.', 'Validate ledger files against balancing, duplicate-reference and currency invariants.', 'Create relational banking tables and calculate net interest margin, non-performing loan ratio and concentration.'],
+  fa: ['یک پرتفوی وام ساختگی بساز، معوقات و شاخص‌های ریسک را محاسبه کن و توضیح بده چرا امتیاز ساده جای تصمیم اعتباری مقرراتی را نمی‌گیرد.', 'یک پرداخت ساختگی را با محاسبات اعشاری دقیق، شناسه یکتای درخواست و ثبت بدهکار و بستانکار متوازن ثبت کن.', 'نمای عملیاتی جست‌وجوپذیری بساز که پرداخت‌های ساختگی را بر اساس وضعیت، ارز و تاریخ تسویه گروه‌بندی کند.', 'قراردادهای نوع‌دار حساب و تراکنش را تعریف کن، داده ورودی را اعتبارسنجی و خطاها را شفاف برگردان.', 'بسته‌های تطبیق را هم‌زمان پردازش کن و گزارش مغایرت قطعی و قابل تکرار بساز.', 'فایل دفترکل را از نظر توازن، شناسه تکراری و سازگاری ارز اعتبارسنجی کن.', 'جداول رابطه‌ای بانکی بساز و حاشیه سود خالص، نسبت مطالبات غیرجاری و تمرکز تسهیلات را محاسبه کن.'],
+  ar: ['أنشئ محفظة قروض اصطناعية، واحسب التأخر ومؤشرات المخاطر، واشرح لماذا لا يمثل التقييم البسيط قراراً ائتمانياً تنظيمياً.', 'سجّل دفعة اصطناعية بحساب عشري دقيق ومعرّف طلب فريد وقيود مدينة ودائنة متوازنة.', 'أنشئ لوحة تشغيل قابلة للبحث تجمع المدفوعات الاصطناعية حسب الحالة والعملة وتاريخ التسوية.', 'عرّف عقوداً ذات أنواع للحسابات والمعاملات، وتحقق من البيانات وأعد حالات خطأ واضحة.', 'عالج دفعات المطابقة بالتوازي مع الحفاظ على تقارير استثناءات حتمية.', 'تحقق من ملفات دفتر الأستاذ وفق التوازن ومراجع التكرار وثوابت العملة.', 'أنشئ جداول مصرفية علائقية واحسب هامش صافي الفائدة ونسبة القروض المتعثرة والتركيز.'],
+  'zh-cn': ['建立合成贷款组合，计算逾期和风险指标，并解释简单评分为何不能替代受监管的信贷决策。', '使用精确十进制计算、幂等请求标识以及借贷平衡分录记录合成付款。', '创建可搜索的运营视图，按状态、币种和结算日期汇总合成付款。', '定义带类型的账户和交易契约，验证载荷并返回明确错误状态。', '并发处理对账批次，同时保持异常报告结果可重复。', '根据借贷平衡、重复引用和币种约束验证总账文件。', '建立银行关系表，计算净息差、不良贷款率和集中度。'],
+  es: ['Crea una cartera de préstamos sintética, calcula atrasos e indicadores de riesgo y explica por qué una puntuación simple no sustituye una decisión crediticia regulada.', 'Registra un pago sintético con aritmética decimal exacta, idempotencia y asientos de debe y haber equilibrados.', 'Crea una vista operativa con búsqueda que agrupe pagos sintéticos por estado, moneda y fecha de liquidación.', 'Define contratos tipados de cuentas y transacciones, valida los datos y devuelve errores explícitos.', 'Procesa lotes de conciliación en paralelo y conserva informes de excepciones deterministas.', 'Valida archivos del libro mayor según equilibrio, referencias duplicadas e invariantes de moneda.', 'Crea tablas bancarias relacionales y calcula margen de interés neto, ratio de préstamos dudosos y concentración.'],
+  hi: ['एक कृत्रिम ऋण पोर्टफोलियो बनाएं, बकाया और जोखिम संकेतक निकालें, और समझाएं कि साधारण स्कोर नियामकीय ऋण निर्णय का विकल्प क्यों नहीं है।', 'सटीक दशमलव गणना, idempotency और संतुलित debit-credit प्रविष्टियों के साथ कृत्रिम भुगतान दर्ज करें।', 'ऐसा खोज योग्य संचालन दृश्य बनाएं जो भुगतान को स्थिति, मुद्रा और निपटान तिथि से समूहित करे।', 'टाइप किए गए खाता और लेनदेन अनुबंध बनाएं, डेटा सत्यापित करें और स्पष्ट त्रुटि स्थिति लौटाएं।', 'मिलान बैच को समानांतर संसाधित करें और दोहराए जा सकने वाले अपवाद रिपोर्ट बनाए रखें।', 'लेजर फ़ाइलों को संतुलन, डुप्लिकेट संदर्भ और मुद्रा नियमों के विरुद्ध सत्यापित करें।', 'बैंकिंग संबंधपरक तालिकाएँ बनाएं और शुद्ध ब्याज मार्जिन, खराब ऋण अनुपात तथा एकाग्रता निकालें।'],
+  fr: ['Créez un portefeuille de prêts synthétique, calculez les retards et indicateurs de risque, et expliquez pourquoi un score simple ne remplace pas une décision de crédit réglementée.', 'Comptabilisez un paiement synthétique avec une arithmétique décimale exacte, une clé d’idempotence et des écritures équilibrées.', 'Créez une vue opérationnelle consultable qui regroupe les paiements synthétiques par statut, devise et date de règlement.', 'Définissez des contrats typés pour les comptes et transactions, validez les charges utiles et renvoyez des erreurs explicites.', 'Traitez des lots de rapprochement en parallèle tout en conservant des rapports d’exception déterministes.', 'Validez les fichiers du grand livre selon l’équilibre, les références dupliquées et les invariants de devise.', 'Créez des tables bancaires relationnelles et calculez la marge nette d’intérêt, le ratio de prêts non performants et la concentration.'],
+};
+const localizedProjectGoals = projectGoals[locale as keyof typeof projectGoals] ?? projectGoals.en;
+
 ---
 <section class="developer-lab" lang={locale}>
   <div class="developer-lab__environments">
@@ -56,19 +87,59 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
         </details>
         <div class="developer-track__command">
           <strong>{copy.verifyLabel}</strong>
-          <pre><code>{track.verify}</code></pre>
+          <pre tabindex="0"><code>{track.verify}</code></pre>
         </div>
         <div class="developer-track__command">
           <strong>{copy.exampleLabel}</strong>
-          <pre><code>{track.example}</code></pre>
+          <pre tabindex="0"><code>{track.example}</code></pre>
         </div>
         <div class="developer-track__sample">
           <strong>{copy.bankingLabel}: {copy.bankingUses[index]}</strong>
-          <pre><code>{track.code}</code></pre>
+          <pre tabindex="0"><code>{track.code}</code></pre>
         </div>
       </article>
     ))}
   </div>
+
+  <section class="developer-lab__practice" aria-labelledby="developer-practice-title">
+    <div class="developer-lab__practice-heading">
+      <p class="developer-lab__eyebrow">PRACTICAL BANKING ENGINEERING</p>
+      <h2 id="developer-practice-title">{practice.title}</h2>
+      <p>{practice.intro}</p>
+      <div class="developer-lab__progress" role="status" aria-live="polite">
+        <span>{practice.progress}</span>
+        <strong data-project-progress>0 / {practicalProjects.length}</strong>
+        <div class="developer-lab__progress-track"><span data-project-progress-bar></span></div>
+      </div>
+    </div>
+    <div class="developer-lab__projects">
+      {practicalProjects.map((project, index) => (
+        <article class="developer-project" data-project data-project-id={project.id}>
+          <div class="developer-project__topline">
+            <span>{String(index + 1).padStart(2, '0')} / {project.track.toUpperCase()}</span>
+            <a href={'#track-' + project.track}>{practice.openTrack}</a>
+            <a href={'https://github.com/saeedvarvaee/awesome-banking/blob/main/' + project.sourcePath} target="_blank" rel="noopener noreferrer">{practice.openStarter}</a>
+          </div>
+          <h3>{project.title}</h3>
+          <p>{localizedProjectGoals[index]}</p>
+          <div class="developer-project__deliverable"><span>{practice.output}</span><code>{project.output}</code></div>
+          <div class="developer-project__command">
+            <span>{practice.command}</span>
+            <code>{project.command}</code>
+            <button type="button" data-copy-command={project.id} data-copy-label={practice.copied}>{practice.copy}</button>
+          </div>
+          <details>
+            <summary>{practice.tasks}</summary>
+            <ol>
+              {practice.taskLabels.map((task, taskIndex) => (
+                <li><label><input type="checkbox" data-project-task={project.id + ':' + taskIndex} /> <span>{task}</span></label></li>
+              ))}
+            </ol>
+          </details>
+        </article>
+      ))}
+    </div>
+  </section>
 
   <section class="developer-lab__setup">
     <div>
@@ -77,7 +148,7 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
       <p>{copy.setupText}</p>
       <a class="developer-lab__cta" href={codespacesUrl} target="_blank" rel="noopener noreferrer">{copy.setupLink}</a>
     </div>
-    <pre class="developer-lab__config"><code>{'Python 3.13\nNode.js 24 + npm\nJava JDK 21 + Maven + Gradle\nGo (stable)\nRust (stable) + Cargo\nSQLite + PostgreSQL clients\nnpm ci + toolchain verification'}</code></pre>
+    <pre class="developer-lab__config" tabindex="0"><code>{'Python 3.13\nNode.js 24 + npm\nJava JDK 21 + Maven + Gradle\nGo (stable)\nRust (stable) + Cargo\nSQLite + PostgreSQL clients\nnpm ci + toolchain verification'}</code></pre>
   </section>
 
   <section class="developer-lab__limits">
@@ -102,7 +173,13 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
 </section>
 
 <style>
-  .developer-lab { --lab-ink: var(--color-text, #f5f7fa); --lab-muted: var(--color-muted, #aab4c3); --lab-line: rgba(165, 181, 204, .2); color: var(--lab-ink); display: grid; gap: 2rem; margin: 0 auto; max-width: 1180px; padding: 2rem clamp(1rem, 3vw, 2rem) 4rem; }
+  .developer-lab { --lab-ink: #ffffff; --lab-muted: #e2e8f0; --lab-line: rgba(196, 211, 232, .24); width: 100%; max-width: none; margin: 0; padding: clamp(2.5rem, 5vw, 4.5rem) max(1rem, calc((100% - 1180px) / 2)); color: #ffffff; background: radial-gradient(ellipse at 86% 4%, rgba(73,119,190,.2), transparent 34%), linear-gradient(145deg, #080e19, #101c2d 58%, #0a1321); display: grid; gap: 2.25rem; }
+  .developer-lab > * { width: 100%; max-width: 1180px; margin-inline: auto; }
+  .developer-lab h2, .developer-lab h3 { color: #ffffff; }
+  .developer-lab p, .developer-lab li, .developer-lab label { color: #e2e8f0; }
+  .developer-lab__environments article, .developer-track { background: rgba(15, 27, 44, .92); border-color: rgba(196, 211, 232, .28); }
+  .developer-track__details summary { color: #ffffff; }
+  .developer-track__command strong, .developer-track__sample strong { color: #f8fafc; }
   .developer-lab h2, .developer-lab h3 { color: inherit; line-height: 1.3; margin: 0; }
   .developer-lab h2 { font-size: clamp(1.35rem, 2.4vw, 1.9rem); }
   .developer-lab h3 { font-size: 1.12rem; }
@@ -115,18 +192,46 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
   .developer-track { background: rgba(16, 24, 39, .82); border: 1px solid var(--lab-line); border-radius: 16px; min-width: 0; padding: 1.25rem; }
   .developer-track__header { align-items: center; display: flex; gap: 1rem; justify-content: space-between; }
   .developer-track__header > div { align-items: center; display: flex; gap: .75rem; }
-  .developer-track__number { color: #d6a85f; font-size: .78rem; font-variant-numeric: tabular-nums; }
+  .developer-track__number { color: #f2cf8a; font-size: .78rem; font-variant-numeric: tabular-nums; }
   .developer-track__kind, .developer-lab__eyebrow { color: #d6a85f; font-size: .68rem; font-weight: 700; letter-spacing: .12em; }
   .developer-track__summary { min-height: 4.8em; }
   .developer-track__prerequisite { border-top: 1px solid var(--lab-line); margin-top: .9rem !important; padding-top: .8rem; }
   .developer-track__links, .developer-lab__runtime-links { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 1rem; }
-  .developer-track a, .developer-lab a { color: #e2bd7c; text-decoration: underline; text-underline-offset: 3px; }
+  .developer-track a, .developer-lab a { color: #f2cf8a; text-decoration: underline; text-underline-offset: 3px; }
   .developer-track__details { border-top: 1px solid var(--lab-line); margin-top: 1rem; padding-top: .85rem; }
   .developer-track__details summary { cursor: pointer; font-weight: 650; }
   .developer-track__details ol, .developer-lab__workflow ol { color: var(--lab-muted); line-height: 1.8; padding-inline-start: 1.4rem; }
   .developer-track__command, .developer-track__sample { margin-top: 1rem; }
   .developer-track__command strong, .developer-track__sample strong { display: block; font-size: .88rem; margin-bottom: .45rem; }
   .developer-track pre, .developer-lab__config { background: #080d16; border: 1px solid var(--lab-line); border-radius: 10px; color: #dce5f2; direction: ltr; font: .82rem/1.65 ui-monospace, SFMono-Regular, Consolas, monospace; margin: 0; overflow-x: auto; padding: .85rem; text-align: left; white-space: pre; }
+
+  .developer-lab__practice { border-top: 1px solid var(--lab-line); padding-top: 2rem; }
+  .developer-lab__practice-heading { max-width: 850px; margin-bottom: 1.4rem; }
+  .developer-lab__practice-heading > p:not(.developer-lab__eyebrow) { color: #e2e8f0; }
+  .developer-lab__progress { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .6rem 1rem; margin-top: 1.2rem; color: #e2e8f0; font-size: .82rem; }
+  .developer-lab__progress strong { color: #f0d39a; font-variant-numeric: tabular-nums; }
+  .developer-lab__progress-track { grid-column: 1 / -1; height: 7px; overflow: hidden; border-radius: 999px; background: #26364c; }
+  .developer-lab__progress-track span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #c99d54, #f0d39a); transition: width .2s ease; }
+  .developer-lab__projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .developer-project { min-width: 0; padding: 1.25rem; border: 1px solid var(--lab-line); border-radius: 15px; background: rgba(15, 27, 44, .94); }
+  .developer-project__topline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem; color: #e5c789; font-size: .7rem; font-weight: 750; letter-spacing: .08em; }
+  .developer-project__topline a { color: #f3d9a8; text-decoration: underline; text-underline-offset: .2em; }
+  .developer-project h3 { margin-top: 1rem; }
+  .developer-project > p { min-height: 5.2em; color: #e2e8f0; }
+  .developer-project__deliverable, .developer-project__command { display: grid; gap: .45rem; margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--lab-line); }
+  .developer-project__deliverable span, .developer-project__command > span { color: #cbd5e1; font-size: .76rem; font-weight: 700; }
+  .developer-project code { overflow-wrap: anywhere; color: #f8fafc; font: .78rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; }
+  .developer-project__command { grid-template-columns: 1fr auto; align-items: center; }
+  .developer-project__command > span, .developer-project__command > code { grid-column: 1 / -1; }
+  .developer-project__command button { justify-self: start; border: 1px solid rgba(229,199,137,.5); border-radius: 8px; padding: .45rem .7rem; color: #f8e3b8; background: rgba(214,168,95,.1); cursor: pointer; font: inherit; font-size: .76rem; }
+  .developer-project details { margin-top: 1rem; padding-top: .85rem; border-top: 1px solid var(--lab-line); }
+  .developer-project summary { color: #ffffff; cursor: pointer; font-weight: 700; }
+  .developer-project ol { display: grid; gap: .65rem; padding-inline-start: 1.25rem; color: #e2e8f0; line-height: 1.7; }
+  .developer-project li label { display: flex; align-items: flex-start; gap: .55rem; cursor: pointer; }
+  .developer-project input[type="checkbox"] { flex: 0 0 auto; margin-top: .35rem; accent-color: #d6a85f; }
+  .developer-project input:checked + span { color: #a7f3d0; text-decoration: line-through; text-decoration-color: rgba(167,243,208,.55); }
+  @media (max-width: 760px) { .developer-lab__projects { grid-template-columns: 1fr; } .developer-project > p { min-height: 0; } }
+
   .developer-lab__setup { align-items: center; background: linear-gradient(120deg, rgba(214,168,95,.12), rgba(20,31,48,.85)); border: 1px solid rgba(214,168,95,.35); border-radius: 18px; display: grid; gap: 1.5rem; grid-template-columns: 1.2fr .8fr; padding: clamp(1.2rem, 3vw, 2rem); }
   .developer-lab__setup p { margin-bottom: 1rem; }
   .developer-lab__cta { display: inline-flex; border: 1px solid rgba(214,168,95,.55); border-radius: 999px; padding: .65rem 1rem; text-decoration: none !important; }
@@ -134,5 +239,48 @@ const codespacesUrl = 'https://github.com/codespaces/new?repo=saeedvarvaee/aweso
   .developer-lab__security { background: rgba(165, 83, 54, .08); border: 1px solid rgba(214, 132, 95, .28); border-radius: 14px; padding: 1.25rem; }
   [dir="rtl"] .developer-lab__tracks, [dir="rtl"] .developer-lab__environments { text-align: right; }
   @media (max-width: 760px) { .developer-lab__environments, .developer-lab__tracks { grid-template-columns: 1fr; } .developer-lab__environments article:first-child { grid-column: auto; } .developer-lab__setup { grid-template-columns: 1fr; } .developer-track__summary { min-height: 0; } }
+  .developer-track pre:focus-visible, .developer-lab__config:focus-visible { outline: 3px solid #4d9de0; outline-offset: 3px; }
   @media (prefers-reduced-motion: reduce) { .developer-lab * { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 </style>
+
+<script>
+  const projectCards = Array.from(document.querySelectorAll<HTMLElement>('[data-project]'));
+  const progressLabel = document.querySelector<HTMLElement>('[data-project-progress]');
+  const progressBar = document.querySelector<HTMLElement>('[data-project-progress-bar]');
+  const progressKey = 'awesome-banking-developer-lab-progress-v1';
+  const allTasks = Array.from(document.querySelectorAll<HTMLInputElement>('[data-project-task]'));
+  const updateProjectProgress = () => {
+    const complete = projectCards.filter((card) =>
+      Array.from(card.querySelectorAll<HTMLInputElement>('[data-project-task]')).every((task) => task.checked)
+    ).length;
+    if (progressLabel) progressLabel.textContent = complete + ' / ' + projectCards.length;
+    if (progressBar) progressBar.style.width = (projectCards.length ? complete / projectCards.length * 100 : 0) + '%';
+  };
+  try {
+    const saved = JSON.parse(localStorage.getItem(progressKey) || '{}') as Record<string, boolean>;
+    for (const task of allTasks) task.checked = saved[task.dataset.projectTask || ''] === true;
+  } catch { /* Progress remains usable for this visit if storage is unavailable. */ }
+  for (const task of allTasks) task.addEventListener('change', () => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(progressKey) || '{}') as Record<string, boolean>;
+      saved[task.dataset.projectTask || ''] = task.checked;
+      localStorage.setItem(progressKey, JSON.stringify(saved));
+    } catch { /* Keep the checkbox interactive when storage is unavailable. */ }
+    updateProjectProgress();
+  });
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy-command]')) {
+    button.addEventListener('click', async () => {
+      const project = projectCards.find((card) => card.dataset.projectId === button.dataset.copyCommand);
+      const command = project?.querySelector('.developer-project__command code')?.textContent || '';
+      if (!command) return;
+      try {
+        await navigator.clipboard.writeText(command);
+        button.textContent = button.dataset.copyLabel || 'Copied';
+      } catch {
+        button.textContent = 'Copy unavailable';
+      }
+    });
+  }
+  updateProjectProgress();
+</script>
+
