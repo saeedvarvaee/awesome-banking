@@ -5,6 +5,7 @@ export interface NavigationCopy {
   architectureExplorer: string;
   standardsExplorer: string;
   developerLab: string;
+  advancedLanguageEcosystem: string;
   community: string;
   directory: string;
   resources: string;
@@ -25,6 +26,7 @@ const navigationCopy = {
     architectureExplorer: 'Architecture Explorer',
     standardsExplorer: 'Standards & Interoperability',
     developerLab: 'Developer Lab',
+    advancedLanguageEcosystem: 'Advanced Languages',
     community: 'Community',
     directory: 'Directory',
     resources: 'Resources',
@@ -43,6 +45,7 @@ const navigationCopy = {
     architectureExplorer: 'کاوشگر معماری بانکداری',
     standardsExplorer: 'استانداردها و تعامل‌پذیری',
     developerLab: 'آزمایشگاه توسعه‌دهندگان',
+    advancedLanguageEcosystem: 'زبان‌های پیشرفته',
     community: 'جامعه جهانی',
     directory: 'فهرست جهانی بانکداری',
     resources: 'منابع',
@@ -61,6 +64,7 @@ const navigationCopy = {
     architectureExplorer: 'مستكشف البنية المصرفية',
     standardsExplorer: 'المعايير والتشغيل البيني',
     developerLab: 'مختبر المطورين',
+    advancedLanguageEcosystem: 'اللغات المتقدمة',
     community: 'المجتمع العالمي',
     directory: 'الدليل المصرفي العالمي',
     resources: 'المصادر',
@@ -79,6 +83,7 @@ const navigationCopy = {
     architectureExplorer: '银行架构探索器',
     standardsExplorer: '银行标准与互操作性',
     developerLab: '开发者实验室',
+    advancedLanguageEcosystem: '高级语言生态',
     community: '全球社区',
     directory: '全球银行业目录',
     resources: '资源',
@@ -97,6 +102,7 @@ const navigationCopy = {
     architectureExplorer: 'Explorador de arquitectura bancaria',
     standardsExplorer: 'Estándares e interoperabilidad',
     developerLab: 'Laboratorio de desarrollo',
+    advancedLanguageEcosystem: 'Lenguajes avanzados',
     community: 'Comunidad global',
     directory: 'Directorio bancario',
     resources: 'Recursos',
@@ -115,6 +121,7 @@ const navigationCopy = {
     architectureExplorer: 'बैंकिंग आर्किटेक्चर एक्सप्लोरर',
     standardsExplorer: 'बैंकिंग मानक और इंटरऑपरेबिलिटी',
     developerLab: 'डेवलपर प्रयोगशाला',
+    advancedLanguageEcosystem: 'उन्नत भाषाएँ',
     community: 'वैश्विक समुदाय',
     directory: 'वैश्विक बैंकिंग निर्देशिका',
     resources: 'संसाधन',
@@ -133,6 +140,7 @@ const navigationCopy = {
     architectureExplorer: 'Explorateur d’architecture bancaire',
     standardsExplorer: 'Normes et interopérabilité',
     developerLab: 'Laboratoire développeur',
+    advancedLanguageEcosystem: 'Langages avancés',
     community: 'Communauté mondiale',
     directory: 'Répertoire bancaire',
     resources: 'Ressources',
