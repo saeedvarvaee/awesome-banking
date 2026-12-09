@@ -37,3 +37,15 @@ These sources provide context for payment messaging and operational resilience. 
 - The diagram has a responsive CSS layout and an accessible text explanation.
 - No backend, database, React hydration, Three.js runtime or paid API is required.
 - The first version uses a two-dimensional logical model. Three-dimensional rendering is deferred until it adds measurable explanatory value.
+
+## Transaction lifecycle boundaries
+
+A simplified payment journey may involve several distinct events:
+
+1. A customer channel captures an instruction and the integration layer authenticates, validates and routes it.
+2. The core banking platform evaluates account state, product rules, limits and available funds, then records the bank-side transaction according to its posting model.
+3. A payment message or instruction is sent to the relevant internal processor, domestic scheme, card network, correspondent or other external rail.
+4. The external arrangement performs its own acceptance, clearing and settlement steps. Timing, finality and failure handling depend on the scheme, instrument, jurisdiction and participant roles.
+5. The bank reconciles external confirmations and settlement positions against its own transaction and ledger records.
+
+This sequence is deliberately simplified. Not every product follows the same order, and some systems use asynchronous events, pending states, reversals, holds or separate ledgers. The explorer does not model those product-specific state machines.
