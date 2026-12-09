@@ -22,7 +22,7 @@ test('architecture explorer provides all seven canonical locale definitions', ()
 
 test('core banking reference model includes six distinct layers in all seven locales', () => {
   for (const id of ['channels', 'integration', 'core', 'payments', 'controls', 'data']) {
-    assert.equal((data.match(new RegExp("id: '" + id + "'", 'g')) ?? []).length, 7, 'Expected one localized layer for ' + id + ' in every locale');
+    assert.equal(data.split("id: '" + id + "'").length - 1, 7, 'Expected one localized layer for ' + id + ' in every locale');
   }
   assert.match(component, /copy\.layers\.slice\(0, 4\)/);
   assert.match(component, /copy\.layers\.slice\(4\)/);
