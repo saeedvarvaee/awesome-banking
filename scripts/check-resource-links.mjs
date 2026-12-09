@@ -44,14 +44,14 @@ let knowledgeIndex = 0;
 for (const match of knowledge.matchAll(/\burl:\s*(['"])(https?:\/\/[^'"]+)\1/g)) {
   entries.push({ id: 'knowledge-resource-' + (++knowledgeIndex), title: 'Knowledge resource ' + knowledgeIndex, url: match[2], catalogue: 'knowledge-resources', linkType: 'resource' });
 }
-const knowledgeResourceSection = knowledge.match(/export const resources[\\s\\S]*?(?=\\n\\];)/)?.[0] ?? '';
-for (const record of knowledgeResourceSection.split(/\\n\\s*\\{/).slice(1)) {
-  if (!/\\btype:\\s*'learning'/.test(record) || !/\\bcategories:\\s*\\[[^\\]]*'courses'/.test(record) || /\\bcategories:\\s*\\[[^\\]]*'books'/.test(record)) continue;
-  const id = record.match(/\\bid:\\s*'([^']+)'/)?.[1] ?? 'knowledge-learning-' + (++knowledgeIndex);
-  const title = record.match(/\\btitle:\\s*'([^']+)'/)?.[1] ?? id;
-  const url = record.match(/\\burl:\\s*'([^']+)'/)?.[1];
-  if (!url || !/^https:\\/\\//.test(url)) continue;
-  const image = record.match(/\\bimageUrl:\\s*'([^']+)'/);
+const knowledgeResourceSection = knowledge.match(/export const resources[\s\S]*?(?=\n\];)/)?.[0] ?? '';
+for (const record of knowledgeResourceSection.split(/\n\s*\{/).slice(1)) {
+  if (!/\btype:\s*'learning'/.test(record) || !/\bcategories:\s*\[[^\]]*'courses'/.test(record) || /\bcategories:\s*\[[^\]]*'books'/.test(record)) continue;
+  const id = record.match(/\bid:\s*'([^']+)'/)?.[1] ?? 'knowledge-learning-' + (++knowledgeIndex);
+  const title = record.match(/\btitle:\s*'([^']+)'/)?.[1] ?? id;
+  const url = record.match(/\burl:\s*'([^']+)'/)?.[1];
+  if (!url || !/^https:\/\//.test(url)) continue;
+  const image = record.match(/\bimageUrl:\s*'([^']+)'/);
   entries.push({ id: id + '::artwork', title: title + ' — provider artwork', url: image?.[1] ?? fallbackArtwork(url), catalogue: 'knowledge-learning-artwork', linkType: 'image' });
 }
 for (const match of additionalCourses.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?title:\s*'([^']+)'[\s\S]*?url:\s*'([^']+)'[\s\S]*?\}/g)) {
