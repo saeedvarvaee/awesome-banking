@@ -35,9 +35,9 @@ test('seven localized routes and sitemap entry are declared', async () => {
  const page = await readFile(new URL('../../src/pages/[locale]/risk-lab/index.astro', import.meta.url), 'utf8');
  const component = await readFile(new URL('../../src/components/RiskLab.astro', import.meta.url), 'utf8');
  const sitemap = await readFile(new URL('../../src/pages/sitemap.xml.ts', import.meta.url), 'utf8');
- for (const locale of ['en','fa','ar','zh-cn','es','hi','fr']) assert.match(page, new RegExp("(^|\\\\n)" + locale + ":|['\\\"]" + locale + "['\\\"]:"));
+ for (const locale of ['en','fa','ar','zh-cn','es','hi','fr']) assert.ok(page.includes(locale + ':{') || page.includes("'" + locale + "':{"));
  assert.match(page, /getStaticPaths/);
  assert.match(component, /data-field="cet1"/);
  assert.match(component, /data-export/);
- assert.match(sitemap, /'risk-lab\\/'/);
+ assert.ok(sitemap.includes("'risk-lab/'"));
 });
