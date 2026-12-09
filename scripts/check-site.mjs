@@ -364,7 +364,7 @@ if (await exists(sitemapPath)) {
   const expectedUrls = new Set([
     siteOrigin.origin + basePath + '/',
     ...locales.flatMap((locale) => [
-      ...localizedRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
+      ...sitemapRoutePaths.map((route) => siteOrigin.origin + basePath + '/' + locale + '/' + route),
       ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/knowledge/' + id + '/'),
       ...categoryIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/community/' + id + '/'),
       ...directoryProfileIds.map((id) => siteOrigin.origin + basePath + '/' + locale + '/directory/' + id + '/'),
