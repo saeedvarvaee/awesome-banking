@@ -68,46 +68,155 @@ const fmt=(n,p=false)=>n===null?t.undefined:p?(n*100).toFixed(2)+'%':n.toLocaleS
 <details class="risk-method"><summary>{t.method}</summary><p>{t.note}</p></details>
 </section>
 <script>
-import { calculateRiskLab } from '../lib/risk-engine.mjs';
-const root=document.querySelector('[data-risk-lab]');
-if(root){
- const sample={cet1:125,additionalTier1:18,tier2:22,rwa:1200,conservationBuffer:0.025,eligibleHqla:180,cashOutflows:240,cashInflows:70,availableStableFunding:760,requiredStableFunding:700,pd:0.025,lgd:0.42,ead:500,adversePdMultiplier:1.5,adverseRwaIncrease:0.08,adverseDepositRunoff:0.12,severePdMultiplier:2.2,severeRwaIncrease:0.16,severeDepositRunoff:0.25};
- const fields=[...root.querySelectorAll('[data-field]')];
- const get=(key)=>fields.find(x=>x.dataset.field===key)?.valueAsNumber ?? NaN;
- const collect=()=>({capital:{cet1:get('cet1'),additionalTier1:get('additionalTier1'),tier2:get('tier2'),rwa:get('rwa'),conservationBuffer:get('conservationBuffer')},liquidity:{eligibleHqla:get('eligibleHqla'),cashOutflows:get('cashOutflows'),cashInflows:get('cashInflows')},funding:{availableStableFunding:get('availableStableFunding'),requiredStableFunding:get('requiredStableFunding')},credit:{pd:get('pd'),lgd:get('lgd'),ead:get('ead')}});
- const fmt=(n,p=false)=>n===null?'—':p?(n*100).toFixed(2)+'%':n.toLocaleString(undefined,{maximumFractionDigits:2});
- const scenarios=()=>[{name:'Baseline',pdMultiplier:1,lgdMultiplier:1,eadMultiplier:1,rwaIncrease:0,depositRunoff:0,liquidityLossShare:0,inflowRetention:1},{name:'Adverse',pdMultiplier:get('adversePdMultiplier'),lgdMultiplier:1.15,eadMultiplier:1.02,rwaIncrease:get('adverseRwaIncrease'),depositRunoff:get('adverseDepositRunoff'),liquidityLossShare:0.2,inflowRetention:0.8},{name:'Severe',pdMultiplier:get('severePdMultiplier'),lgdMultiplier:1.35,eadMultiplier:1.05,rwaIncrease:get('severeRwaIncrease'),depositRunoff:get('severeDepositRunoff'),liquidityLossShare:0.35,inflowRetention:0.55}];
- const recalc=()=>{
-  const error=root.querySelector('[data-error]');
-  try{
-   const r=calculateRiskLab(collect(),scenarios());
-   for(const [key,val] of Object.entries({cet1Ratio:r.capital.cet1Ratio,tier1Ratio:r.capital.tier1Ratio,totalCapitalRatio:r.capital.totalCapitalRatio,lcr:r.liquidity.lcr,nsfr:r.funding.nsfr,expectedLoss:r.credit.expectedLoss,reverseStressLossThreshold:r.capital.reverseStressLossThreshold})){
-    root.querySelector('[data-result="'+key+'"]').textContent=fmt(val,key!=='expectedLoss');
-   }
-   const capitalSum=r.capital.totalCapitalRatio;const capitalTotal=capitalSum>0?capitalSum:1;
-   const capitalBars={cet1:r.capital.cet1Ratio,at1:r.capital.tier1Ratio-r.capital.cet1Ratio,tier2:r.capital.totalCapitalRatio-r.capital.tier1Ratio};
-   for(const [key,value] of Object.entries(capitalBars)){const bar=root.querySelector('[data-chart="'+key+'"]');const output=root.querySelector('[data-chart-output="'+key+'"]');bar.max=capitalTotal;bar.value=Math.max(0,value);output.textContent=(value*100).toFixed(2)+'%';}
-   const liquidityMax=Math.max(1,r.liquidity.eligibleHqla,r.liquidity.netOutflows);
-   for(const [key,value] of Object.entries({hqla:r.liquidity.eligibleHqla,outflows:r.liquidity.netOutflows})){const bar=root.querySelector('[data-chart="'+key+'"]');bar.max=liquidityMax;bar.value=value;root.querySelector('[data-chart-output="'+key+'"]').textContent=fmt(value);}
-   const nsfrBar=root.querySelector('[data-chart="nsfr"]');nsfrBar.value=Math.min(2,r.funding.nsfr??0);root.querySelector('[data-chart-output="nsfr"]').textContent=r.funding.nsfr===null?'—':(r.funding.nsfr*100).toFixed(2)+'%';
-   r.scenarios.forEach((scenario,index)=>{root.querySelector('[data-chart-scenario="'+index+'"]').value=scenario.stressedCapitalRatio??0;root.querySelector('[data-chart-scenario-output="'+index+'"]').textContent=scenario.stressedCapitalRatio===null?'—':(scenario.stressedCapitalRatio*100).toFixed(2)+'%';});
-   const body=root.querySelector('[data-scenarios]');
-   body.replaceChildren(...r.scenarios.map((s,i)=>{
-    const row=document.createElement('tr');
-    const values=[[root.dataset.baseline,root.dataset.adverse,root.dataset.severe][i],fmt(s.stressedLoss),fmt(s.stressedCapitalRatio,true),fmt(s.stressedLcr,true),fmt(s.capitalHeadroom)];
-    values.forEach((v,j)=>{const cell=document.createElement(j===0?'th':'td');if(j===0)cell.scope='row';cell.textContent=v;row.append(cell);});
-    return row;
-   }));
-   error.hidden=true;return r;
-  }catch{error.hidden=false;return null;}
- };
- fields.forEach(x=>x.addEventListener('input',recalc));
- root.querySelector('[data-reset]').addEventListener('click',()=>{fields.forEach(x=>x.value=sample[x.dataset.field]);recalc();});
- root.querySelector('[data-export]').addEventListener('click',()=>{
-  const r=recalc();if(!r)return;
-  const csv=serializeRiskLabCsv(r);
-  const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='awesome-banking-risk-lab.csv';a.click();URL.revokeObjectURL(url);
- });
+import { calculateRiskLab, serializeRiskLabCsv } from '../lib/risk-engine.mjs';
+
+const root = document.querySelector<HTMLElement>('[data-risk-lab]');
+if (root) {
+  const fields = Array.from(root.querySelectorAll<HTMLInputElement>('[data-field]'));
+  const sample: Record<string, number> = {
+    cet1: 125, additionalTier1: 18, tier2: 22, rwa: 1200, conservationBuffer: 0.025,
+    eligibleHqla: 180, cashOutflows: 240, cashInflows: 70,
+    availableStableFunding: 760, requiredStableFunding: 700,
+    pd: 0.025, lgd: 0.42, ead: 500,
+    adversePdMultiplier: 1.5, adverseRwaIncrease: 0.08, adverseDepositRunoff: 0.12,
+    severePdMultiplier: 2.2, severeRwaIncrease: 0.16, severeDepositRunoff: 0.25,
+  };
+  const required = <T extends Element>(selector: string): T => {
+    const element = root.querySelector<T>(selector);
+    if (!element) throw new Error('Required Risk Lab element is missing: ' + selector);
+    return element;
+  };
+  const errorElement = required<HTMLElement>('[data-error]');
+  const get = (key: string): number =>
+    fields.find((field) => field.dataset.field === key)?.valueAsNumber ?? Number.NaN;
+  const collect = () => ({
+    capital: {
+      cet1: get('cet1'),
+      additionalTier1: get('additionalTier1'),
+      tier2: get('tier2'),
+      rwa: get('rwa'),
+      conservationBuffer: get('conservationBuffer'),
+    },
+    liquidity: {
+      eligibleHqla: get('eligibleHqla'),
+      cashOutflows: get('cashOutflows'),
+      cashInflows: get('cashInflows'),
+    },
+    funding: {
+      availableStableFunding: get('availableStableFunding'),
+      requiredStableFunding: get('requiredStableFunding'),
+    },
+    credit: { pd: get('pd'), lgd: get('lgd'), ead: get('ead') },
+  });
+  const fmt = (value: number | null, percentage = false): string =>
+    value === null ? '—' : percentage
+      ? (value * 100).toFixed(2) + '%'
+      : value.toLocaleString(undefined, { maximumFractionDigits: 2 });
+  const scenarios = () => [
+    { name: 'Baseline', pdMultiplier: 1, lgdMultiplier: 1, eadMultiplier: 1, rwaIncrease: 0, depositRunoff: 0, liquidityLossShare: 0, inflowRetention: 1 },
+    { name: 'Adverse', pdMultiplier: get('adversePdMultiplier'), lgdMultiplier: 1.15, eadMultiplier: 1.02, rwaIncrease: get('adverseRwaIncrease'), depositRunoff: get('adverseDepositRunoff'), liquidityLossShare: 0.2, inflowRetention: 0.8 },
+    { name: 'Severe', pdMultiplier: get('severePdMultiplier'), lgdMultiplier: 1.35, eadMultiplier: 1.05, rwaIncrease: get('severeRwaIncrease'), depositRunoff: get('severeDepositRunoff'), liquidityLossShare: 0.35, inflowRetention: 0.55 },
+  ];
+  const recalculate = () => {
+    try {
+      const result = calculateRiskLab(collect(), scenarios());
+      const resultValues = {
+        cet1Ratio: result.capital.cet1Ratio,
+        tier1Ratio: result.capital.tier1Ratio,
+        totalCapitalRatio: result.capital.totalCapitalRatio,
+        lcr: result.liquidity.lcr,
+        nsfr: result.funding.nsfr,
+        expectedLoss: result.credit.expectedLoss,
+        reverseStressLossThreshold: result.capital.reverseStressLossThreshold,
+      };
+      for (const [key, value] of Object.entries(resultValues)) {
+        required<HTMLElement>('[data-result="' + key + '"]').textContent = fmt(value, key !== 'expectedLoss');
+      }
+
+      const cet1 = result.capital.cet1Ratio ?? 0;
+      const tier1 = result.capital.tier1Ratio ?? 0;
+      const totalCapital = result.capital.totalCapitalRatio ?? 0;
+      const capitalMaximum = totalCapital > 0 ? totalCapital : 1;
+      const capitalBars = {
+        cet1,
+        at1: Math.max(0, tier1 - cet1),
+        tier2: Math.max(0, totalCapital - tier1),
+      };
+      for (const [key, value] of Object.entries(capitalBars)) {
+        const bar = required<HTMLProgressElement>('[data-chart="' + key + '"]');
+        bar.max = capitalMaximum;
+        bar.value = value;
+        required<HTMLOutputElement>('[data-chart-output="' + key + '"]').textContent = (value * 100).toFixed(2) + '%';
+      }
+
+      const liquidityMaximum = Math.max(1, result.liquidity.eligibleHqla, result.liquidity.netOutflows);
+      for (const [key, value] of Object.entries({
+        hqla: result.liquidity.eligibleHqla,
+        outflows: result.liquidity.netOutflows,
+      })) {
+        const bar = required<HTMLProgressElement>('[data-chart="' + key + '"]');
+        bar.max = liquidityMaximum;
+        bar.value = value;
+        required<HTMLOutputElement>('[data-chart-output="' + key + '"]').textContent = fmt(value);
+      }
+
+      const nsfrBar = required<HTMLProgressElement>('[data-chart="nsfr"]');
+      nsfrBar.value = Math.min(2, result.funding.nsfr ?? 0);
+      required<HTMLOutputElement>('[data-chart-output="nsfr"]').textContent =
+        result.funding.nsfr === null ? '—' : (result.funding.nsfr * 100).toFixed(2) + '%';
+
+      result.scenarios.forEach((scenario, index) => {
+        required<HTMLProgressElement>('[data-chart-scenario="' + index + '"]').value = scenario.stressedCapitalRatio ?? 0;
+        required<HTMLOutputElement>('[data-chart-scenario-output="' + index + '"]').textContent =
+          scenario.stressedCapitalRatio === null ? '—' : (scenario.stressedCapitalRatio * 100).toFixed(2) + '%';
+      });
+
+      const scenarioBody = required<HTMLTableSectionElement>('[data-scenarios]');
+      scenarioBody.replaceChildren(...result.scenarios.map((scenario, index) => {
+        const row = document.createElement('tr');
+        const scenarioNames = [root.dataset.baseline, root.dataset.adverse, root.dataset.severe];
+        const values = [
+          scenarioNames[index] ?? scenario.name,
+          fmt(scenario.stressedLoss),
+          fmt(scenario.stressedCapitalRatio, true),
+          fmt(scenario.stressedLcr, true),
+          fmt(scenario.capitalHeadroom),
+        ];
+        values.forEach((value, cellIndex) => {
+          const cell = document.createElement(cellIndex === 0 ? 'th' : 'td');
+          if (cellIndex === 0 && cell instanceof HTMLTableCellElement) cell.scope = 'row';
+          cell.textContent = value;
+          row.append(cell);
+        });
+        return row;
+      }));
+      errorElement.hidden = true;
+      return result;
+    } catch {
+      errorElement.hidden = false;
+      return null;
+    }
+  };
+
+  fields.forEach((field) => field.addEventListener('input', recalculate));
+  required<HTMLButtonElement>('[data-reset]').addEventListener('click', () => {
+    fields.forEach((field) => {
+      const key = field.dataset.field;
+      if (key && key in sample) field.value = String(sample[key]);
+    });
+    recalculate();
+  });
+  required<HTMLButtonElement>('[data-export]').addEventListener('click', () => {
+    const result = recalculate();
+    if (!result) return;
+    const csv = serializeRiskLabCsv(result);
+    const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = 'awesome-banking-risk-lab.csv';
+    anchor.click();
+    URL.revokeObjectURL(url);
+  });
 }
 </script>
 <style>
