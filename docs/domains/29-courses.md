@@ -235,6 +235,19 @@ The UN SDG:Learn course pages explicitly identify price and certificate availabi
 - [CORE Econ](https://www.core-econ.org/) — open economics textbooks and teaching materials for economic reasoning and financial-system context.
 
 ### 12. Financial data, quantitative methods and programming for finance
+### 12.1 Excel, Power Query and Power BI
+
+- [Microsoft Excel training](https://support.microsoft.com/en-us/excel) — official self-paced documentation for formulas, PivotTables, charts, data import and spreadsheet workflows. Free.
+- [Power Query and Power Pivot in Excel](https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel) — Microsoft guidance for repeatable data transformation and data modelling in Excel. Free documentation.
+- [Excel Campus — Free Training](https://www.excelcampus.com/free-training/) — tutorials on advanced Excel, PivotTables, Power Query, Power Pivot and VBA. Free material alongside paid courses.
+- [Microsoft Learn — Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi) — official learning modules for preparing data, building semantic models, writing DAX and publishing reports. Free learning; certification exams may be paid.
+- [Power BI Learning Path Directory](https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory) — curated Microsoft learning routes by role and task. Free.
+- [SQLBI Training](https://www.sqlbi.com/training/) — structured DAX, data modelling and Power BI courses. Free articles and introductory material coexist with paid training.
+- [ExcelJet](https://exceljet.net/functions) — function reference and examples; use as a practical supplement, not a substitute for accounting or modelling fundamentals.
+- [DAX Guide](https://dax.guide/) — independent DAX reference for Power BI and Power Pivot. Pair with official Microsoft documentation.
+
+A course completion record is not equivalent to a Microsoft certification or a professional finance qualification. Check exam requirements and current pricing with the issuing provider.
+
 
 - [Kaggle Learn](https://www.kaggle.com/learn) — Python, pandas, data visualisation, machine learning and SQL. Free micro-courses; completion certificates are platform learning records, not finance qualifications.
 - [Microsoft Learn](https://learn.microsoft.com/training/) — Excel-adjacent data skills, Power BI, Azure data services, analytics and AI. Learning paths are free; role-based certifications may require paid exams.
