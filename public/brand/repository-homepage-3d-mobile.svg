@@ -25,9 +25,9 @@
  <path d="M208 360Q450 470 692 360M208 495Q450 380 692 495"/>
 </g>
 <g clip-path="url(#clip)" fill="none" stroke="#e5c47b" stroke-width="2">
- <path d="M235 345Q340 180 500 245T680 435" >/>
- <path d="M250 520Q390 370 520 435T665 535" >/>
- <path d="M350 205Q410 390 560 635" >/>
+ <path d="M235 345Q340 180 500 245T680 435"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+ <path d="M250 520Q390 370 520 435T665 535"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+ <path d="M350 205Q410 390 560 635"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
 </g>
 <g fill="#f3d48f" filter="url(#glow)"><circle cx="235" cy="345" r="6"/><circle cx="500" cy="245" r="6"/><circle cx="680" cy="435" r="6"/><circle cx="250" cy="520" r="5"/><circle cx="520" cy="435" r="6"/><circle cx="665" cy="535" r="5"/></g>
 <circle cx="450" cy="425" r="70" fill="#07192c" stroke="url(#gold)" stroke-width="3"/><circle cx="450" cy="425" r="60" fill="none" stroke="#a8d7ed" stroke-opacity=".5"/>
@@ -46,5 +46,5 @@
  <path d="M692 570l24-12 20 4 22-18 25 6" fill="none" stroke="#e2c47e" stroke-width="3"/>
 </g>
 <g fill="none" stroke="#d9b66d" stroke-opacity=".5"><path d="M450 675V740M275 710H625"/></g>
-<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle"></g>
+
 </svg>
