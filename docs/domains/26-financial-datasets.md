@@ -88,6 +88,23 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [ESMA Data](https://www.esma.europa.eu/esmas-activities/data/statistical-information) — EU securities, funds, derivatives and supervisory datasets.
 - [Euronext Market Data](https://www.euronext.com/en/market-data), [Deutsche Börse](https://www.deutsche-boerse.com/), [JPX](https://www.jpx.co.jp/english/), [HKEX](https://www.hkex.com.hk/Market-Data) and [B3](https://www.b3.com.br/en_us/market-data-and-indices/) — regional exchange data and statistics.
 
+
+**Market intelligence workspaces and screeners**
+
+- [Koyfin](https://www.koyfin.com/) — market dashboards, company financials, estimates, screening and macro research. Free and paid tiers differ in history and functionality.
+- [TradingView](https://www.tradingview.com/features/) — charting, screening, financial statements, fundamental metrics and economic calendars. Check exchange-specific data entitlements.
+- [Finviz](https://finviz.com/) — US equity screening, fundamental and technical filters, valuation ratios and market maps.
+
+**Official index and benchmark sources**
+
+- [S&P Dow Jones Indices](https://www.spglobal.com/spdji/en/) — benchmark profiles and methodologies across equity, fixed income and commodities.
+- [Nasdaq Indexes](https://indexes.nasdaq.com/) — index descriptions, performance, constituents and methodology for Nasdaq benchmark families.
+- [MSCI Indexes](https://www.msci.com/indexes) — global equity, fixed-income, factor, climate and thematic index information.
+- [FTSE Russell Indices](https://www.lseg.com/en/ftse-russell/indices) — equity, fixed-income, real-estate and multi-asset benchmark resources.
+- [Cboe VIX](https://www.cboe.com/tradable-products/vix) — official volatility-index information and methodology.
+
+Market-data displays are not necessarily exchange-authoritative or real time. Record source, timestamp, currency, instrument identifier, adjustment policy, market coverage and licence before using observations in research or production.
+
 ### 26.4 Company financials, filings, ownership and private markets
 
 - [Companies House](https://www.gov.uk/government/organisations/companies-house) and [API](https://developer.company-information.service.gov.uk/) — UK company registry, officers and filings.
