@@ -164,6 +164,7 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 
 **Analysis and data**
 - [Microsoft Excel](https://support.microsoft.com/excel) — reconciliations, Power Query, pivot tables and financial models.
+
 **Excel and financial reporting practice**
 - [Microsoft Excel training](https://support.microsoft.com/en-us/excel) — official learning and support for formulas, tables, PivotTables, charts and data workflows.
 - [Power Query and Power Pivot in Excel](https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel) — data preparation, reusable transformations, data models and DAX measures.
