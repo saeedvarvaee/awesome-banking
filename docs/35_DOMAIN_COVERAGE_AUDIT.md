@@ -26,7 +26,7 @@ This inventory covers all 35 canonical domains in `src/data/knowledge.ts` and th
 | 7 | Banking Regulation and Supervision | 44 | 68 | P3 |
 | 8 | Banking Risk Management | 37 | 69 | P3 |
 | 9 | Treasury, ALM and Liquidity Management | 6 | 48 | P1 |
-| 10 | Financial Markets and Capital Markets | 28 | 48 | P3 |
+| 10 | Financial Markets and Capital Markets | 28 | 59 | P3 |
 | 11 | Payments and Financial Infrastructure | 21 | 50 | P3 |
 | 12 | Digital Banking and Neobanks | 43 | 42 | P3 |
 | 13 | FinTech Ecosystem | 37 | 37 | P3 |
@@ -42,11 +42,11 @@ This inventory covers all 35 canonical domains in `src/data/knowledge.ts` and th
 | 23 | Financial Inclusion and Development Finance | 15 | 86 | P2 |
 | 24 | Banking Research and Publications | 36 | 174 | P3 |
 | 25 | Banking Technology and Software | 60 | 324 | P3 |
-| 26 | Financial Data and Datasets | 31 | 202 | P3 |
+| 26 | Financial Data and Datasets | 31 | 210 | P3 |
 | 27 | Developer Resources and APIs | 61 | 91 | P3 |
 | 28 | Books and Reading Lists | 9 | 482 | P1 |
 | 29 | Online Courses and Certifications | 53 | 379 | P3 |
-| 30 | YouTube Channels and Podcasts | 98 | 103 | P3 |
+| 30 | YouTube Channels and Podcasts | 98 | 106 | P3 |
 | 31 | Banking Associations and Professional Networks | 103 | 238 | P3 |
 | 32 | Banking Careers and Professional Development | 3 | 52 | P0 |
 | 33 | Global Banking Systems, Regulation and Country Directory | 18 | 464 | P2 |
