@@ -91,8 +91,6 @@ The country view uses exact indicator codes and displays the unit and frequency.
 
 **Market intelligence workspaces and screeners**
 
-- [Bloomberg Terminal](https://www.bloomberg.com/professional/solution/bloomberg-terminal/) — institutional market, security, company, estimates, news and analytics data. Commercial licensing and terminal entitlements apply.
-- [LSEG Workspace](https://www.lseg.com/en/data-analytics/products/workspace) — company financials, filings, estimates, deals, ownership, Datastream and professional market workflows.
 - [Koyfin](https://www.koyfin.com/) — market dashboards, company financials, estimates, screening and macro research. Free and paid tiers differ in history and functionality.
 - [TradingView](https://www.tradingview.com/features/) — charting, screening, financial statements, fundamental metrics and economic calendars. Check exchange-specific data entitlements.
 - [Finviz](https://finviz.com/) — US equity screening, fundamental and technical filters, valuation ratios and market maps.
