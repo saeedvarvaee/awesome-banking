@@ -51,7 +51,7 @@ const resourceItems = resources.map((resource) => ({
 }));
 const items = [...categoryItems, ...resourceItems];
 ---
-<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.description}>
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} dir={rtl ? 'rtl' : 'ltr'} title={copy.title + ' | Awesome Banking'} description={copy.description} noindex>
   <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={copy.about} languageLabel={copy.language} />
   <main id="main-content" class="global-search-page">
     <section class="search-hero">
