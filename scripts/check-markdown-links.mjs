@@ -52,6 +52,7 @@ async function check(entry) {
     const response = await fetchLinkResponse(entry.url);
     const status = response.status;
     const finalUrl = response.url;
+    await response.body?.cancel().catch(() => {});
     const outcome = classifyHttpStatus(status);
     try { await response.body?.cancel(); } catch {}
     return { ...entry, status, outcome, finalUrl, elapsedMs: Date.now() - started };
