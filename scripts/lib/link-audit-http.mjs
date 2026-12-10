@@ -34,3 +34,42 @@ export async function fetchLinkResponse(url, {
 
   return response;
 }
+
+
+export async function fetchResourceLinkResponse(url, {
+  fetchImpl = globalThis.fetch,
+  timeoutMs = 18_000,
+  isImage = false,
+} = {}) {
+  const headers = {
+    'User-Agent': 'Awesome-Banking-Link-Monitor/2.0 (+https://github.com/saeedvarvaee/awesome-banking)',
+  };
+  let response = await fetchImpl(url, {
+    method: 'HEAD',
+    redirect: 'follow',
+    signal: AbortSignal.timeout(timeoutMs),
+    headers,
+  });
+
+  if (FALLBACK_STATUSES.has(response.status)
+    || (isImage && !response.headers.get('content-type')?.startsWith('image/'))) {
+    response = await fetchImpl(url, {
+      method: 'GET',
+      redirect: 'follow',
+      signal: AbortSignal.timeout(timeoutMs),
+      headers: { ...headers, Range: 'bytes=0-1023' },
+    });
+
+    if (FALLBACK_STATUSES.has(response.status)) {
+      await response.body?.cancel().catch(() => {});
+      response = await fetchImpl(url, {
+        method: 'GET',
+        redirect: 'follow',
+        signal: AbortSignal.timeout(timeoutMs),
+        headers,
+      });
+    }
+  }
+
+  return response;
+}
