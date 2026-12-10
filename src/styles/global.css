@@ -12,10 +12,12 @@ body {
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); outline-offset: 4px; border-radius: 2px; }
 .skip-link {
-  position: absolute; z-index: 20; top: .75rem; inset-inline-start: .75rem;
-  padding: .65rem 1rem; color: var(--color-paper); background: var(--color-ink); transform: translateY(-160%);
+  position: fixed; z-index: 9999; top: max(.75rem, env(safe-area-inset-top)); inset-inline-start: .75rem;
+  display: inline-flex; min-height: 44px; align-items: center;
+  padding: .65rem 1rem; color: var(--color-paper); background: var(--color-ink);
+  transform: translateY(calc(-100% - 1rem)); transition: transform 120ms ease;
 }
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0); }
 .site-header { position: relative; z-index: 5; border-bottom: 1px solid var(--color-border); background: var(--color-surface-primary); }
 .header-inner, .footer-inner {
   width: min(100% - 2 * var(--page-gutter), var(--content-width)); min-height: 76px;
