@@ -19,7 +19,6 @@
 
 <a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-financial-architecture.svg" alt="Illustration isométrique de l’architecture financière interconnectée." width="100%" /></a>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/social-preview.png" alt="Awesome Banking linked project cover" width="100%" /></a>
 
 <p align="center">
 
