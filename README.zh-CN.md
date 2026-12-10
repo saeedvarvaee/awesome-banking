@@ -1,17 +1,27 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking A logo" width="88" height="88" />
+<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
 
 # AWESOME BANKING
-### 全球银行业知识与金融科技百科
 
-**面向全球银行与金融体系的精选、结构化、多语言知识地图**
+<div dir="auto">
 
-[中文网站](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/) · [资源库](https://saeedvarvaee.github.io/awesome-banking/zh-cn/resources/) · [GitHub 仓库](https://github.com/saeedvarvaee/awesome-banking)
+### 全球银行业知识与金融科技中心
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking 项目预览" width="100%" /></a>
+**一个开放的多语言知识体系，用于探索、研究和构建全球银行业与金融服务生态。**
 
-**Languages / اللغات / زبان‌ها:** [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · 简体中文 · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+</div>
+
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="全球金融智能网络三维视觉" width="100%" /></a>
+
+[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB)](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
+
+[进入中文知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [Repository](https://github.com/saeedvarvaee/awesome-banking) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/saeedvarvaee/awesome-banking/issues)
+
+[English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · **简体中文** · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+
 </div>
 
 ---
