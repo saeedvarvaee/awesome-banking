@@ -21,6 +21,7 @@ export async function fetchLinkResponse(url, {
   if (!isGitHubHtml && FALLBACK_STATUSES.has(response.status)) {
     // Use a normal GET. Range requests can be rejected independently of the
     // actual page, producing false 404s for otherwise accessible resources.
+    await response.body?.cancel().catch(() => {});
     response = await fetchImpl(url, {
       method: 'GET',
       redirect: 'follow',
@@ -30,6 +31,22 @@ export async function fetchLinkResponse(url, {
         Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
       },
     });
+
+    // A single 404 can be a transient edge/CDN response. Confirm it once more
+    // after a short pause before classifying a source as definitively broken.
+    if (response.status === 404 || response.status === 410) {
+      await response.body?.cancel().catch(() => {});
+      await new Promise(resolve => setTimeout(resolve, 750));
+      response = await fetchImpl(url, {
+        method: 'GET',
+        redirect: 'follow',
+        signal: AbortSignal.timeout(timeoutMs),
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; Awesome-Banking-Markdown-Link-Audit/1.0)',
+          Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+        },
+      });
+    }
   }
 
   return response;
