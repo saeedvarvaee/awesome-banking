@@ -284,8 +284,14 @@ async function checkPage(url) {
     }
 
     if (suffix === '' || suffix === '__root__') {
+      // Run the first-Tab assertion on a fresh document. Earlier mobile-menu
+      // interactions can leave browser focus state attached to a disclosure
+      // control even after blur(), which makes this check test the prior
+      // interaction sequence rather than the page's initial keyboard order.
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo(0, 0); });
+      await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'attached' });
+      await page.evaluate(() => window.scrollTo(0, 0));
       await page.keyboard.press('Tab');
       const focus = await page.evaluate(() => {
         const element = document.activeElement;
