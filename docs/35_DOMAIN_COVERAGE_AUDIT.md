@@ -1,6 +1,7 @@
 # Awesome Banking — 35-Domain Coverage Baseline
 
 **Snapshot date:** 2026-12-10  
+**Release note:** The market-intelligence expansion was merged in PR #340; this baseline includes those additions.  
 **Repository:** https://github.com/saeedvarvaee/awesome-banking  
 **Purpose:** Establish a measurable baseline for the phased content expansion.
 
