@@ -1,25 +1,26 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking logo" width="76" height="76" />
+<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
 
 # AWESOME BANKING
 
+<div dir="auto">
+
 ### The Global Banking Knowledge & Technology Hub
 
-**An open, multilingual reference system for exploring, researching and building across the global banking and financial-services ecosystem.**
+**An open, multilingual knowledge system for exploring, researching and building across the global banking and financial-services ecosystem.**
 
-[![Live website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=WEBSITE)](https://saeedvarvaee.github.io/awesome-banking/en/)
-[![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+</div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking project preview" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="Three-dimensional global financial intelligence network" width="100%" /></a>
 
-**35 knowledge domains** &nbsp;·&nbsp; **7 language editions** &nbsp;·&nbsp; **140 software records** &nbsp;·&nbsp; **132 distinct repositories**
+[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB)](https://saeedvarvaee.github.io/awesome-banking/en/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
-[Explore the website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open the knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse the repository](https://github.com/saeedvarvaee/awesome-banking) · [Contribute](CONTRIBUTING.md)
+**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
 
-[فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+[Explore the English knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/) · [Repository](https://github.com/saeedvarvaee/awesome-banking) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/saeedvarvaee/awesome-banking/issues)
+
+**English** · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 
