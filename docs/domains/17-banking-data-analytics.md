@@ -66,7 +66,9 @@ Feature availability, deployment options, licensing and security controls are ve
 
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
-### 17.6 Governance, Quality and Regulatory Data**Excel and Power BI for banking analytics**
+### 17.6 Governance, Quality and Regulatory Data
+
+#### Excel and Power BI for banking analytics
 
 - [Microsoft Excel training](https://support.microsoft.com/en-us/excel) — formulas, PivotTables, charts and spreadsheet workflows.
 - [Power Query and Power Pivot in Excel](https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel) — repeatable ingestion, transformation and dimensional data models.
