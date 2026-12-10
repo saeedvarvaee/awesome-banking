@@ -51,9 +51,9 @@
   <path d="M1242 390l40-19 35 23 7 37-41 21-38-25Z"/>
  </g>
  <g fill="none" stroke="#e5c47b" stroke-width="1.6" stroke-opacity=".72">
-  <path d="M1006 272Q1100 120 1248 163T1382 303">/>
-  <path d="M1014 385Q1130 270 1264 320T1380 405">/>
-  <path d="M1080 145Q1165 265 1304 463">/>
+  <path d="M1006 272Q1100 120 1248 163T1382 303"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+  <path d="M1014 385Q1130 270 1264 320T1380 405"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+  <path d="M1080 145Q1165 265 1304 463"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
  </g>
  <g fill="#f5d992" filter="url(#glow)">
   <circle cx="1006" cy="272" r="5"/><circle cx="1248" cy="163" r="5"/><circle cx="1382" cy="303" r="5"/><circle cx="1014" cy="385" r="4"/><circle cx="1264" cy="320" r="5"/><circle cx="1380" cy="405" r="4"/><circle cx="1080" cy="145" r="4"/><circle cx="1304" cy="463" r="5"/>
