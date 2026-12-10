@@ -36,6 +36,7 @@
 </div>
 
 ---
+
 ## Acerca del proyecto
 
 Awesome Banking es un proyecto independiente de conocimiento abierto que organiza información sobre banca, servicios financieros, economía monetaria, regulación, gestión de riesgos, infraestructuras financieras y tecnologías emergentes.
