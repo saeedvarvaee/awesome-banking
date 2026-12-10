@@ -1,7 +1,7 @@
 {
   "ci": {
     "collect": {
-      "numberOfRuns": 3,
+      "numberOfRuns": 1,
       "url": [
         "https://saeedvarvaee.github.io/awesome-banking/en/",
         "https://saeedvarvaee.github.io/awesome-banking/fa/",

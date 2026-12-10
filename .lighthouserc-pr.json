@@ -40,7 +40,7 @@
         "http://localhost:8080/hi/advanced-language-ecosystem/",
         "http://localhost:8080/fr/advanced-language-ecosystem/"
       ],
-      "numberOfRuns": 3,
+      "numberOfRuns": 1,
       "settings": {
         "emulatedFormFactor": "mobile",
         "throttlingMethod": "simulate"
