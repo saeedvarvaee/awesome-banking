@@ -18,7 +18,7 @@
 
 **٣٥ مجالاً معرفياً** · **٧ نسخ لغوية** · **١٤٠ سجلاً برمجياً** · **١٣٢ مستودعاً متميزاً**
 
-[استكشف مركز المعرفة العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [المستودع](https://github.com/saeedvarvaee/awesome-banking) · [المساهمة](CONTRIBUTING.md) · [الإبلاغ%20عن%20مشكلة](https://github.com/saeedvarvaee/awesome-banking/issues)
+[استكشف مركز المعرفة العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [المستودع](https://github.com/saeedvarvaee/awesome-banking) · [المساهمة](CONTRIBUTING.md) · [الإبلاغ عن مشكلة](https://github.com/saeedvarvaee/awesome-banking/issues)
 
 [English](README.md) · [فارسی](README.fa.md) · **العربية** · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
