@@ -18,7 +18,7 @@
 
 **۳۵ حوزه دانش** · **۷ نسخه زبانی** · **۱۴۰ رکورد نرم‌افزار** · **۱۳۲ مخزن یکتا**
 
-[ورود به مرکز دانش فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مخزن](https://github.com/saeedvarvaee/awesome-banking) · [مشارکت](CONTRIBUTING.md) · [گزارش%20مشکل](https://github.com/saeedvarvaee/awesome-banking/issues)
+[ورود به مرکز دانش فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مخزن](https://github.com/saeedvarvaee/awesome-banking) · [مشارکت](CONTRIBUTING.md) · [گزارش مشکل](https://github.com/saeedvarvaee/awesome-banking/issues)
 
 [English](README.md) · **فارسی** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
