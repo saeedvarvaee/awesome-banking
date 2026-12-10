@@ -1,4 +1,5 @@
 import { readFile, readdir, mkdir, writeFile, appendFile } from 'node:fs/promises';
+import { fetchLinkResponse } from './lib/link-audit-http.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { extractExternalUrlCandidates, normalizeExternalUrl, classifyHttpStatus } from './lib/markdown-processing.mjs';
@@ -48,24 +49,7 @@ const concurrency = 12;
 async function check(entry) {
   const started = Date.now();
   try {
-    const host = new URL(entry.url).hostname.toLowerCase();
-    const isGitHubHtml = host === 'github.com' || host === 'www.github.com';
-    // GitHub repository HTML pages can reject HEAD and ranged GET requests even
-    // when the normal page is public. Use a normal GET for those pages.
-    let response = await fetch(entry.url, {
-      method: isGitHubHtml ? 'GET' : 'HEAD',
-      redirect: 'follow',
-      signal: AbortSignal.timeout(12000),
-      headers: { 'User-Agent': 'Awesome-Banking-Markdown-Link-Audit/1.0 (+https://github.com/saeedvarvaee/awesome-banking)', Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8' },
-    });
-    if (!isGitHubHtml && [400, 403, 404, 405, 410, 429].includes(response.status)) {
-      response = await fetch(entry.url, {
-        method: 'GET',
-        redirect: 'follow',
-        signal: AbortSignal.timeout(12000),
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Awesome-Banking-Markdown-Link-Audit/1.0)', Range: 'bytes=0-0' },
-      });
-    }
+    const response = await fetchLinkResponse(entry.url);
     const status = response.status;
     const finalUrl = response.url;
     const outcome = classifyHttpStatus(status);
