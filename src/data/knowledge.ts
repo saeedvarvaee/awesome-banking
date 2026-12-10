@@ -98,6 +98,8 @@ export const categories: BankingCategory[] = [
   { id: 'open-source', title: 'Open-Source Communities', description: 'Open-source communities and maintained projects relevant to banking and financial infrastructure.', topics: ['Open-source core banking', 'Financial ledgers', 'Payment platforms', 'DLT frameworks', 'Community governance'] },
 ];
 
+// Keep this as a static array literal: localization and repository QA parse the canonical registry.
+// Add resources here with provenance and locale summaries so every route stays source-backed.
 export const resources: BankingResource[] = [
 { id: 'imf-online-learning', title: "IMF Online Learning", publisher: "International Monetary Fund", url: 'https://www.imf.org/en/Capacity-Development/online-learning', type: 'learning', description: "Free online learning; course certificates and eligibility vary. Macro-financial policy, central banking, public debt, fiscal policy and statistics.", categories: ['courses'], language: 'en', access: 'open', imageUrl: 'https://www.google.com/s2/favicons?domain=imf.org&sz=256', provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.imf.org/en/Capacity-Development/online-learning', claimScope: 'institutional-role' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'imf-fmax', title: "Financial Market Analysis (FMAx)", publisher: "IMF via UN SDG:Learn", url: 'https://www.unsdglearn.org/courses/financial-market-analysis-fmax/', type: 'learning', description: "Free course with certificate listed by UN SDG:Learn. Financial-instrument pricing, yield curves, portfolio allocation and risk management.", categories: ['courses'], language: 'en', access: 'open', imageUrl: 'https://www.unsdglearn.org/files/transforms/unsdglearn/image/_crop_500_280/FMAx-aspect-ratio-1920-1080-1.jpg', provenance: { sourceKind: 'publisher', basis: 'official-site', evidenceUrl: 'https://www.unsdglearn.org/courses/financial-market-analysis-fmax/', claimScope: 'publisher-identity' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
@@ -1562,6 +1564,338 @@ export const resources: BankingResource[] = [
   { id: 'eu-psr-procedure', title: 'Payment Services Regulation procedure', publisher: 'European Parliament', url: 'https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0210%28COD%29', type: 'research', description: 'Official procedure tracker for the EU Payment Services Regulation, including second-reading and final legislative steps.', categories: ['open-banking', 'regulation-supervision', 'payments-infrastructure'], language: 'en', access: 'open', jurisdiction: ['European Union'], audience: ['regulators', 'banks', 'researchers'], difficulty: 'advanced', maintenanceStatus: 'active', lastEditorialReview: '2026-12-06', lastVerified: '2026-12-06', provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0210%28COD%29', claimScope: 'regulatory-authority' }, provenanceReviewHistory: [{ date: '2026-12-06', action: 'metadata-added', note: 'Official European Parliament procedure tracker reviewed for legislative-stage metadata; final adoption remains subject to the live procedure record.', scope: 'source-origin', outcome: 'recorded' }] },
   { id: 'eu-fida-procedure', title: 'Financial Data Access legislative procedure', publisher: 'European Parliament', url: 'https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0205%28COD%29', type: 'research', description: 'Official EU procedure record for the proposed Financial Data Access framework. The proposal is not an enacted regulation; verify the current stage before legal or implementation decisions.', categories: ['open-banking', 'regulation-supervision', 'financial-markets'], language: 'en', access: 'open', jurisdiction: ['European Union'], audience: ['regulators', 'banks', 'researchers'], difficulty: 'advanced', maintenanceStatus: 'active', lastEditorialReview: '2026-12-06', lastVerified: '2026-12-06', provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0205%28COD%29', claimScope: 'regulatory-authority' }, provenanceReviewHistory: [{ date: '2026-12-06', action: 'metadata-added', note: 'Official European Parliament procedure tracker reviewed for legislative-stage metadata; proposal is not represented as enacted law.', scope: 'source-origin', outcome: 'recorded' }] },
   { id: 'bis-project-aperta-report', title: 'Project Aperta final report', publisher: 'Bank for International Settlements', url: 'https://www.bis.org/publications/project-aperta-enabling-cross-border-interconnectivity-through-open-finance-interoperability', type: 'research', description: 'BIS report on the completed Project Aperta prototype, published 29 May 2026; documents the interoperability approach and policy findings.', categories: ['open-banking', 'payments-infrastructure', 'trade-finance'], language: 'en', access: 'open', jurisdiction: ['United Kingdom', 'United Arab Emirates', 'Brazil', 'Hong Kong', 'India'], audience: ['central-banks', 'regulators', 'banks', 'researchers'], difficulty: 'advanced', maintenanceStatus: 'stable', lastEditorialReview: '2026-12-06', lastVerified: '2026-12-06', provenance: { sourceKind: 'research-institution', basis: 'official-documentation', evidenceUrl: 'https://www.bis.org/publications/project-aperta-enabling-cross-border-interconnectivity-through-open-finance-interoperability', claimScope: 'institutional-role' }, provenanceReviewHistory: [{ date: '2026-12-06', action: 'metadata-added', note: 'BIS publication page reviewed for publisher identity and publication metadata; this does not independently validate every technical finding.', scope: 'source-origin', outcome: 'recorded' }] },
+
+  {
+      id: 'tradingview',
+      title: 'TradingView',
+      publisher: 'TradingView',
+      url: 'https://www.tradingview.com/features/',
+      type: 'tool',
+      description: 'Market charting, screening and research platform with technical tools, company fundamentals, financial statements, economic calendars and macro dashboards. Data depth, real-time access and features vary by market and subscription.',
+      categories: ['financial-markets', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'investors'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.tradingview.com/features/',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official TradingView feature page reviewed for platform identity and stated charting, screening, fundamentals and market-research scope. Data entitlements and redistribution terms remain subject to the applicable plan and exchange rules.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'koyfin',
+      title: 'Koyfin',
+      publisher: 'Koyfin',
+      url: 'https://www.koyfin.com/',
+      type: 'tool',
+      description: 'Financial analytics platform for global equities, ETFs, funds, government yields, currencies, commodities, macroeconomics, news, company financials and portfolio dashboards. Free and paid tiers differ in history, estimates and functionality.',
+      categories: ['financial-markets', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'portfolio-managers', 'investors'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.koyfin.com/',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Koyfin website and product coverage reviewed. Pricing and data entitlements vary by plan; the listing does not imply that all datasets or features are free.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'finviz',
+      title: 'Finviz',
+      publisher: 'Finviz',
+      url: 'https://finviz.com/',
+      type: 'tool',
+      description: 'Equity screening and market-visualisation service combining fundamental, technical and descriptive filters, financial ratios, heatmaps and market snapshots. Coverage and export features differ between free and paid tiers.',
+      categories: ['financial-markets', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['United States'],
+      audience: ['students', 'analysts', 'researchers', 'investors'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-documentation',
+        evidenceUrl: 'https://finviz.com/help/screener',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Finviz screener documentation reviewed for fundamental and technical filters, market snapshots and screening scope. Coverage is primarily US-listed securities; paid features and data terms differ.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'bloomberg-markets',
+      title: 'Bloomberg Markets',
+      publisher: 'Bloomberg',
+      url: 'https://www.bloomberg.com/markets/',
+      type: 'research',
+      description: "Bloomberg's public markets news and data portal covering equities, fixed income, FX, commodities, ETFs, deals and global market developments. It is a news and market-information destination, not a substitute for licensed Bloomberg Terminal data.",
+      categories: ['financial-markets', 'media', 'banking-research'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'investors'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.bloomberg.com/markets/',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Bloomberg Markets page reviewed for editorial and market-information scope. Public article access may be limited by subscription; terminal data is a separate licensed product.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'reuters-news-lseg',
+      title: 'Reuters News for Financial Professionals',
+      publisher: 'Reuters / LSEG',
+      url: 'https://www.lseg.com/en/reuters-news',
+      type: 'research',
+      description: 'Reuters financial news service delivered through LSEG products and workflows, with breaking news, market-moving reporting, analysis and sector coverage. Professional access and redistribution rights depend on the applicable LSEG agreement.',
+      categories: ['financial-markets', 'media', 'banking-research'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['analysts', 'researchers', 'banks', 'portfolio-managers'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.lseg.com/en/reuters-news',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official LSEG Reuters News page reviewed for service identity and professional financial-news scope. Access, feed delivery and redistribution are governed by customer agreements.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'financial-times-markets',
+      title: 'Financial Times Markets',
+      publisher: 'Financial Times',
+      url: 'https://www.ft.com/markets',
+      type: 'research',
+      description: 'Financial Times markets coverage spanning global equities, bonds, currencies, commodities, indices, investment analysis and market-moving economic developments. Some journalism and data features require a subscription; quote timing and entitlements vary.',
+      categories: ['financial-markets', 'media', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'investors'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.ft.com/markets',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Financial Times markets destination reviewed for market-news and data coverage. Subscription, delayed-data and regional access conditions may vary.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'sp-dow-jones-indices',
+      title: 'S&P Dow Jones Indices',
+      publisher: 'S&P Dow Jones Indices',
+      url: 'https://www.spglobal.com/spdji/en/',
+      type: 'data',
+      description: 'Index administrator and provider covering equity, fixed-income, commodity and multi-asset benchmarks, including the S&P 500 and Dow Jones index families. Public pages provide index descriptions and methodologies; real-time or licensed data may require an agreement.',
+      categories: ['financial-markets', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'portfolio-managers'],
+      difficulty: 'reference',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.spglobal.com/spdji/en/',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official S&P Dow Jones Indices portal reviewed for benchmark families, index information and methodology resources. Index data licensing and redistribution restrictions must be checked separately.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'nasdaq-indexes',
+      title: 'Nasdaq Indexes',
+      publisher: 'Nasdaq',
+      url: 'https://indexes.nasdaq.com/',
+      type: 'data',
+      description: 'Official index information for Nasdaq benchmark families, including index descriptions, performance, constituent and sector information, methodology and index-linked products. Data entitlements and historical access may vary.',
+      categories: ['financial-markets', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'portfolio-managers'],
+      difficulty: 'reference',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://indexes.nasdaq.com/',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Nasdaq Indexes portal and NASDAQ-100 index overview reviewed for index-provider identity and public index information. Certain data products require entitlements.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'msci-indexes',
+      title: 'MSCI Indexes',
+      publisher: 'MSCI',
+      url: 'https://www.msci.com/indexes',
+      type: 'data',
+      description: 'Global index provider with equity, fixed-income, climate, factor, ESG, thematic and multi-asset benchmarks. Official pages provide index profiles, factsheets, methodology and performance information; licensing and data access are product-specific.',
+      categories: ['financial-markets', 'financial-datasets', 'sustainable-finance'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'portfolio-managers'],
+      difficulty: 'reference',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.msci.com/indexes',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official MSCI index portal reviewed for index families, index profiles, methodology and performance resources. Index licensing and data access vary by product and agreement.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'ftse-russell-indices',
+      title: 'FTSE Russell Indices',
+      publisher: 'FTSE Russell / LSEG',
+      url: 'https://www.lseg.com/en/ftse-russell/indices',
+      type: 'data',
+      description: 'Global index and benchmark provider offering equity, fixed-income, real-estate, infrastructure and thematic index families. Official resources include index search, methodologies, research and benchmark information; use and licensing terms apply.',
+      categories: ['financial-markets', 'financial-datasets'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'researchers', 'portfolio-managers'],
+      difficulty: 'reference',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.lseg.com/en/ftse-russell/indices',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official LSEG FTSE Russell index portal reviewed for benchmark families and index resources. Index use, licensing and data entitlements depend on product terms.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'cboe-vix-index',
+      title: 'Cboe Volatility Index (VIX)',
+      publisher: 'Cboe Global Markets',
+      url: 'https://www.cboe.com/tradable-products/vix',
+      type: 'data',
+      description: 'Official Cboe resources for the VIX Index, a measure derived from S&P 500 option prices that reflects market-implied expected volatility over a 30-day horizon. Consult the methodology and licensing details before reuse.',
+      categories: ['financial-markets', 'financial-datasets', 'risk-management'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['United States'],
+      audience: ['students', 'analysts', 'researchers', 'risk-managers'],
+      difficulty: 'advanced',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.cboe.com/tradable-products/vix',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Cboe VIX page and index methodology references reviewed. VIX is an index derived from S&P 500 option quotations, not a direct forecast or tradable spot asset; licensing applies to some uses.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    }
+
 ];
 
 export const resourceTypes = [
