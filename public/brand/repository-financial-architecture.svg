@@ -11,11 +11,6 @@
  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bc5db" stroke-opacity=".09"/></pattern>
 </defs>
-<style>
- .lift{animation:lift 6s ease-in-out infinite}.lift2{animation:lift 7.5s ease-in-out infinite;animation-delay:-2.5s}.dash{stroke-dasharray:8 12;animation:dash 12s linear infinite}
- @keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes dash{to{stroke-dashoffset:-240}}
- @media(prefers-reduced-motion:reduce){.lift,.lift2,.dash{animation:none!important}}
-</style>
 <rect width="1600" height="520" rx="22" fill="url(#bg)"/><rect width="1600" height="520" rx="22" fill="url(#grid)"/>
 <ellipse cx="820" cy="420" rx="600" ry="70" fill="#58a7cc" opacity=".14" filter="url(#shadow)"/>
 <!-- floor perspective -->
@@ -23,10 +18,10 @@
 <path d="M250 360 800 168 1350 360 800 475Z" fill="none" stroke="#80b8d5" stroke-opacity=".18"/>
 <path d="M390 360 800 217 1210 360 800 445Z" fill="none" stroke="#d7b66f" stroke-opacity=".18"/>
 <!-- connection backbone -->
-<g fill="none" stroke="#8dc9e7" stroke-opacity=".72" stroke-width="2.5"><path d="M800 180 470 265 275 342M800 180 1125 265 1325 342M470 265 800 355 1125 265" class="dash"/><path d="M800 180V355" stroke="#e0c17b" stroke-opacity=".65" class="dash"/></g>
+<g fill="none" stroke="#8dc9e7" stroke-opacity=".72" stroke-width="2.5"><path d="M800 180 470 265 275 342M800 180 1125 265 1325 342M470 265 800 355 1125 265" >/><path d="M800 180V355" stroke="#e0c17b" stroke-opacity=".65" >/></g>
 <g fill="#f3d48f" filter="url(#glow)"><circle cx="800" cy="180" r="6"/><circle cx="470" cy="265" r="5"/><circle cx="1125" cy="265" r="5"/><circle cx="275" cy="342" r="5"/><circle cx="1325" cy="342" r="5"/><circle cx="800" cy="355" r="6"/></g>
 <!-- left platform: banking -->
-<g class="lift">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="6s" repeatCount="indefinite"/>
  <path d="M170 300 470 195 760 300 460 410Z" fill="url(#top)" stroke="#b8d9e9" stroke-opacity=".55"/>
  <path d="M170 300V347L460 455V410Z" fill="url(#sideA)" stroke="#6d9bb5" stroke-opacity=".4"/>
  <path d="M460 410V455L760 347V300Z" fill="url(#sideB)" stroke="#6d9bb5" stroke-opacity=".4"/>
@@ -36,7 +31,7 @@
  <circle cx="385" cy="238" r="82" fill="none" stroke="#d9b66f" stroke-opacity=".16"/>
 </g>
 <!-- center platform: data and AI -->
-<g class="lift2">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7.5s" repeatCount="indefinite"/>
  <path d="M570 185 800 104 1030 185 800 270Z" fill="url(#top)" stroke="#c0e0ef" stroke-opacity=".62"/>
  <path d="M570 185V236L800 320V270Z" fill="url(#sideA)" stroke="#6d9bb5" stroke-opacity=".42"/>
  <path d="M800 270V320L1030 236V185Z" fill="url(#sideB)" stroke="#6d9bb5" stroke-opacity=".42"/>
@@ -48,7 +43,7 @@
  <g fill="#f1d48e"><circle cx="710" cy="132" r="5"/><circle cx="890" cy="132" r="5"/><circle cx="710" cy="233" r="5"/><circle cx="890" cy="233" r="5"/></g>
 </g>
 <!-- right platform: markets and risk -->
-<g class="lift">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="6s" repeatCount="indefinite"/>
  <path d="M840 300 1130 195 1430 300 1140 410Z" fill="url(#top)" stroke="#b8d9e9" stroke-opacity=".55"/>
  <path d="M840 300V347L1140 455V410Z" fill="url(#sideA)" stroke="#6d9bb5" stroke-opacity=".4"/>
  <path d="M1140 410V455L1430 347V300Z" fill="url(#sideB)" stroke="#6d9bb5" stroke-opacity=".4"/>
@@ -60,7 +55,7 @@
  </g>
 </g>
 <!-- upper floating panels -->
-<g class="lift2">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7.5s" repeatCount="indefinite"/>
  <path d="M655 40 800 -10 945 40 800 91Z" fill="url(#top)" stroke="#a9d6e9" stroke-opacity=".6"/>
  <path d="M655 40V86L800 137V91Z" fill="#153d5b" stroke="#6d9bb5" stroke-opacity=".4"/>
  <path d="M800 91V137L945 86V40Z" fill="#0b2035" stroke="#6d9bb5" stroke-opacity=".4"/>
