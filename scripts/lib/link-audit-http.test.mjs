@@ -69,3 +69,34 @@ test('retries a rejected ranged GET with a normal GET for resource links', async
   assert.equal(requests[1].range, 'bytes=0-1023');
   assert.equal(requests[2].range, undefined);
 });
+
+
+test('confirms a 404 with a second normal GET before declaring a Markdown link broken', async () => {
+  const statuses = [404, 404, 200];
+  const methods = [];
+  const response = await fetchLinkResponse('https://example.test/resource', {
+    fetchImpl: async (_url, options) => {
+      methods.push(options.method);
+      return new Response(null, { status: statuses.shift() });
+    },
+  });
+
+  assert.equal(response.status, 200);
+  assert.deepEqual(methods, ['HEAD', 'GET', 'GET']);
+  await response.body?.cancel();
+});
+
+test('retains a confirmed 404 after the final verification request', async () => {
+  const statuses = [404, 404, 404];
+  const methods = [];
+  const response = await fetchLinkResponse('https://example.test/missing', {
+    fetchImpl: async (_url, options) => {
+      methods.push(options.method);
+      return new Response(null, { status: statuses.shift() });
+    },
+  });
+
+  assert.equal(response.status, 404);
+  assert.deepEqual(methods, ['HEAD', 'GET', 'GET']);
+  await response.body?.cancel();
+});
