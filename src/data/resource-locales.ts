@@ -5436,6 +5436,94 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "29 मई 2026 को प्रकाशित Project Aperta के पूर्ण प्रोटोटाइप पर BIS की रिपोर्ट; यह सक्रिय उत्पादन नेटवर्क नहीं है।",
     fr: "Rapport de la BRI sur le prototype achevé de Project Aperta, publié le 29 mai 2026; il ne s’agit pas d’un réseau de production actif.",
   },
+  "tradingview": {
+    "fa": "پلتفرم نمودار، غربالگری و پژوهش بازار با ابزارهای تحلیل تکنیکال، اطلاعات بنیادی شرکت‌ها، صورت‌های مالی، تقویم اقتصادی و داشبوردهای کلان. پوشش داده و امکانات به بازار و نوع اشتراک بستگی دارد.",
+    "ar": "منصة للرسوم البيانية وفحص الأسواق والبحث المالي، تضم أدوات فنية وبيانات أساسية للشركات وقوائم مالية وتقويماً اقتصادياً ولوحات للمؤشرات الكلية. تختلف التغطية والميزات حسب السوق والاشتراك.",
+    "zh-cn": "提供市场图表、筛选与研究工具，包括技术分析、公司基本面、财务报表、经济日历和宏观仪表板。数据覆盖范围、实时权限和功能因市场及订阅方案而异。",
+    "es": "Plataforma de gráficos, filtros e investigación de mercados con herramientas técnicas, fundamentales empresariales, estados financieros, calendario económico y paneles macroeconómicos. La cobertura y las funciones dependen del mercado y del plan.",
+    "hi": "बाज़ार चार्ट, स्क्रीनिंग और शोध मंच, जिसमें तकनीकी विश्लेषण, कंपनी के मूलभूत आँकड़े, वित्तीय विवरण, आर्थिक कैलेंडर और व्यापक आर्थिक डैशबोर्ड शामिल हैं। डेटा कवरेज और सुविधाएँ बाज़ार तथा सदस्यता पर निर्भर करती हैं।",
+    "fr": "Plateforme de graphiques, de filtrage et de recherche de marché proposant des outils techniques, des fondamentaux d’entreprises, des états financiers, un calendrier économique et des tableaux de bord macroéconomiques. La couverture et les fonctions dépendent du marché et de l’abonnement."
+  },
+  "koyfin": {
+    "fa": "پلتفرم تحلیل مالی برای سهام جهانی، ETFها، صندوق‌ها، بازده اوراق دولتی، ارزها، کالاها، اقتصاد کلان، اخبار، صورت‌های مالی شرکت‌ها و داشبورد پرتفوی. امکانات نسخه رایگان و طرح‌های پولی از نظر سابقه داده، برآوردها و ابزارها متفاوت است.",
+    "ar": "منصة للتحليل المالي تشمل الأسهم العالمية والصناديق المتداولة والصناديق الاستثمارية وعوائد السندات الحكومية والعملات والسلع والاقتصاد الكلي والأخبار والبيانات المالية للشركات ولوحات المحافظ. تختلف الخطط المجانية والمدفوعة في التاريخ والتقديرات والوظائف.",
+    "zh-cn": "面向全球股票、ETF、基金、政府债券收益率、货币、大宗商品、宏观经济、新闻、公司财务和投资组合仪表板的金融分析平台。免费与付费方案在历史数据、预测和功能方面有所不同。",
+    "es": "Plataforma de análisis financiero para acciones globales, ETF, fondos, rendimientos soberanos, divisas, materias primas, macroeconomía, noticias, estados financieros y paneles de cartera. Los planes gratuitos y de pago difieren en historial, estimaciones y funciones.",
+    "hi": "वैश्विक शेयरों, ETF, फंड, सरकारी बॉन्ड यील्ड, मुद्राओं, कमोडिटी, व्यापक अर्थव्यवस्था, समाचार, कंपनी वित्तीय विवरणों और पोर्टफोलियो डैशबोर्ड के लिए वित्तीय विश्लेषण मंच। मुफ़्त और सशुल्क योजनाओं में डेटा इतिहास, अनुमान और सुविधाएँ अलग-अलग हैं।",
+    "fr": "Plateforme d’analyse financière couvrant les actions mondiales, ETF, fonds, rendements souverains, devises, matières premières, macroéconomie, actualités, états financiers et tableaux de bord de portefeuille. Les offres gratuites et payantes diffèrent par l’historique, les estimations et les fonctionnalités."
+  },
+  "finviz": {
+    "fa": "خدمات غربالگری سهام و نمایش تصویری بازار که فیلترهای بنیادی، تکنیکال و توصیفی، نسبت‌های مالی، نقشه‌های حرارتی و نماهای بازار را ترکیب می‌کند. پوشش و قابلیت خروجی‌گرفتن در طرح رایگان و پولی یکسان نیست.",
+    "ar": "خدمة لفحص الأسهم وعرض الأسواق بصرياً، تجمع بين المرشحات الأساسية والفنية والوصفية والنسب المالية والخرائط الحرارية وملخصات السوق. تختلف التغطية وإمكانات التصدير بين الخطة المجانية والمدفوعة.",
+    "zh-cn": "股票筛选与市场可视化服务，结合基本面、技术面和描述性筛选条件、财务比率、热力图及市场概览。免费与付费方案的覆盖范围和导出功能不同。",
+    "es": "Servicio de selección de acciones y visualización de mercados que combina filtros fundamentales, técnicos y descriptivos, ratios financieros, mapas de calor y resúmenes de mercado. La cobertura y las opciones de exportación varían según el plan.",
+    "hi": "शेयर स्क्रीनिंग और बाज़ार दृश्यांकन सेवा, जो मौलिक, तकनीकी और वर्णनात्मक फ़िल्टर, वित्तीय अनुपात, हीटमैप और बाज़ार सारांश को जोड़ती है। मुफ़्त और सशुल्क योजनाओं में कवरेज तथा निर्यात सुविधाएँ अलग हैं।",
+    "fr": "Service de sélection d’actions et de visualisation des marchés combinant filtres fondamentaux, techniques et descriptifs, ratios financiers, cartes thermiques et vues d’ensemble. La couverture et les fonctions d’export varient selon l’offre."
+  },
+  "bloomberg-markets": {
+    "fa": "درگاه عمومی اخبار و اطلاعات بازار بلومبرگ با پوشش سهام، درآمد ثابت، ارز، کالا، ETF، معاملات و تحولات بازارهای جهانی. این وب‌سایت جایگزین داده‌ها و خدمات دارای مجوز Bloomberg Terminal نیست.",
+    "ar": "بوابة بلومبرغ العامة لأخبار الأسواق ومعلوماتها، وتشمل الأسهم والدخل الثابت والعملات والسلع والصناديق المتداولة والصفقات وتطورات الأسواق العالمية. لا تحل هذه البوابة محل بيانات وخدمات Bloomberg Terminal المرخصة.",
+    "zh-cn": "彭博市场公开新闻与信息门户，覆盖股票、固定收益、外汇、大宗商品、ETF、交易及全球市场动态。该网站不能替代获得许可的 Bloomberg Terminal 数据与服务。",
+    "es": "Portal público de Bloomberg con noticias e información de mercados sobre renta variable, renta fija, divisas, materias primas, ETF, operaciones y evolución mundial. No sustituye los datos y servicios con licencia de Bloomberg Terminal.",
+    "hi": "ब्लूमबर्ग का सार्वजनिक बाज़ार समाचार और सूचना पोर्टल, जिसमें इक्विटी, फिक्स्ड इनकम, विदेशी मुद्रा, कमोडिटी, ETF, सौदे और वैश्विक बाज़ार घटनाएँ शामिल हैं। यह लाइसेंस प्राप्त Bloomberg Terminal डेटा और सेवाओं का विकल्प नहीं है।",
+    "fr": "Portail public de Bloomberg consacré aux actualités et informations de marché sur les actions, les titres à revenu fixe, les devises, les matières premières, les ETF, les transactions et les marchés mondiaux. Il ne remplace pas les données et services sous licence de Bloomberg Terminal."
+  },
+  "reuters-news-lseg": {
+    "fa": "خدمات خبری رویترز برای فعالان حرفه‌ای مالی که از طریق محصولات و سامانه‌های LSEG ارائه می‌شود و اخبار فوری، گزارش‌های اثرگذار بر بازار، تحلیل و پوشش بخش‌های مختلف را در بر می‌گیرد. دسترسی حرفه‌ای و حق بازنشر تابع قرارداد مشتری است.",
+    "ar": "خدمة رويترز الإخبارية للمتخصصين الماليين عبر منتجات وأنظمة LSEG، وتشمل الأخبار العاجلة والتقارير المؤثرة في الأسواق والتحليلات وتغطية القطاعات. يخضع الوصول المهني وحق إعادة النشر لاتفاقية العميل.",
+    "zh-cn": "通过 LSEG 产品和工作流程向金融专业人士提供的路透新闻服务，涵盖突发新闻、影响市场的报道、分析及行业新闻。专业访问权限和再分发权取决于客户协议。",
+    "es": "Servicio de noticias de Reuters para profesionales financieros, distribuido mediante productos y flujos de trabajo de LSEG. Incluye noticias de última hora, información con impacto en los mercados, análisis y cobertura sectorial. El acceso profesional y la redistribución dependen del contrato.",
+    "hi": "LSEG उत्पादों और कार्यप्रवाहों के माध्यम से वित्तीय पेशेवरों को दी जाने वाली Reuters समाचार सेवा। इसमें ताज़ा समाचार, बाज़ार को प्रभावित करने वाली रिपोर्ट, विश्लेषण और क्षेत्रीय कवरेज शामिल हैं। पेशेवर पहुँच और पुनर्वितरण अधिकार ग्राहक अनुबंध पर निर्भर हैं।",
+    "fr": "Service d’information Reuters destiné aux professionnels de la finance et distribué via les produits et flux de travail de LSEG. Il couvre les dernières nouvelles, les informations influençant les marchés, les analyses et les secteurs. L’accès professionnel et la redistribution dépendent du contrat."
+  },
+  "financial-times-markets": {
+    "fa": "پوشش بازارهای فایننشال تایمز شامل سهام جهانی، اوراق بدهی، ارزها، کالاها، شاخص‌ها، تحلیل سرمایه‌گذاری و تحولات اقتصادی اثرگذار بر بازار. بخشی از اخبار و داده‌ها نیازمند اشتراک است و زمان تأخیر و سطح دسترسی متفاوت است.",
+    "ar": "تغطية فايننشال تايمز للأسواق العالمية، بما فيها الأسهم والسندات والعملات والسلع والمؤشرات وتحليلات الاستثمار والتطورات الاقتصادية المؤثرة في الأسواق. تتطلب بعض المواد والبيانات اشتراكاً، وقد تختلف أوقات التأخير والصلاحيات.",
+    "zh-cn": "《金融时报》市场栏目涵盖全球股票、债券、货币、大宗商品、指数、投资分析及影响市场的经济动态。部分新闻和数据功能需要订阅，报价延迟和访问权限可能不同。",
+    "es": "Cobertura de mercados del Financial Times sobre acciones globales, bonos, divisas, materias primas, índices, análisis de inversión y acontecimientos económicos relevantes. Algunas noticias y funciones de datos requieren suscripción; los retrasos y permisos varían.",
+    "hi": "Financial Times का बाज़ार कवरेज, जिसमें वैश्विक शेयर, बॉन्ड, मुद्राएँ, कमोडिटी, सूचकांक, निवेश विश्लेषण और बाज़ार को प्रभावित करने वाली आर्थिक घटनाएँ शामिल हैं। कुछ समाचार और डेटा सुविधाओं के लिए सदस्यता आवश्यक है।",
+    "fr": "Couverture des marchés du Financial Times portant sur les actions mondiales, obligations, devises, matières premières, indices, analyses d’investissement et événements économiques. Certains articles et services de données nécessitent un abonnement; les délais et droits d’accès varient."
+  },
+  "sp-dow-jones-indices": {
+    "fa": "مدیر و ارائه‌دهنده شاخص‌های بازار در حوزه سهام، درآمد ثابت، کالا و دارایی‌های چندگانه، از جمله خانواده شاخص‌های S&P 500 و Dow Jones. توضیحات و روش‌شناسی شاخص‌ها عمومی است، اما داده‌های لحظه‌ای یا دارای مجوز ممکن است به قرارداد نیاز داشته باشند.",
+    "ar": "جهة إدارة وتوفير مؤشرات الأسهم والدخل الثابت والسلع والأصول متعددة الفئات، بما فيها عائلات مؤشرات S&P 500 وDow Jones. تتاح أوصاف المؤشرات ومنهجياتها علناً، بينما قد تتطلب البيانات الفورية أو المرخصة اتفاقية.",
+    "zh-cn": "指数管理与提供机构，覆盖股票、固定收益、商品及多资产基准，包括 S&P 500 和道琼斯指数系列。公开页面提供指数说明和方法论，实时或许可数据可能需要签订协议。",
+    "es": "Administrador y proveedor de índices de renta variable, renta fija, materias primas y múltiples activos, incluidas las familias S&P 500 y Dow Jones. Las descripciones y metodologías son públicas; los datos en tiempo real o bajo licencia pueden requerir un acuerdo.",
+    "hi": "इक्विटी, फिक्स्ड इनकम, कमोडिटी और बहु-परिसंपत्ति बेंचमार्क का सूचकांक प्रशासक और प्रदाता, जिसमें S&P 500 तथा Dow Jones सूचकांक परिवार शामिल हैं। सूचकांक विवरण और पद्धतियाँ सार्वजनिक हैं; रीयल-टाइम या लाइसेंस प्राप्त डेटा के लिए समझौता आवश्यक हो सकता है।",
+    "fr": "Administrateur et fournisseur d’indices actions, obligations, matières premières et multi-actifs, notamment les familles S&P 500 et Dow Jones. Les descriptions et méthodologies sont publiques; les données en temps réel ou sous licence peuvent nécessiter un accord."
+  },
+  "nasdaq-indexes": {
+    "fa": "منبع رسمی اطلاعات خانواده شاخص‌های نزدک شامل شرح شاخص، عملکرد، ترکیب و بخش‌بندی صنعتی، روش‌شناسی و محصولات مرتبط با شاخص. سطح دسترسی به داده‌ها و سوابق تاریخی ممکن است متفاوت باشد.",
+    "ar": "المصدر الرسمي لمعلومات عائلات مؤشرات ناسداك، بما في ذلك وصف المؤشر والأداء والمكونات والتوزيع القطاعي والمنهجية والمنتجات المرتبطة. قد تختلف صلاحيات البيانات والوصول إلى السجلات التاريخية.",
+    "zh-cn": "纳斯达克指数系列的官方信息来源，提供指数说明、表现、成分与行业构成、方法论及指数关联产品。数据权限和历史记录访问可能有所不同。",
+    "es": "Fuente oficial de información sobre las familias de índices Nasdaq, con descripciones, rendimiento, componentes, desglose sectorial, metodologías y productos vinculados. El acceso a datos e históricos puede variar.",
+    "hi": "Nasdaq सूचकांक परिवारों की आधिकारिक जानकारी, जिसमें सूचकांक विवरण, प्रदर्शन, घटक, उद्योग विभाजन, पद्धति और संबंधित उत्पाद शामिल हैं। डेटा अधिकार और ऐतिहासिक पहुँच अलग-अलग हो सकती है।",
+    "fr": "Source officielle d’informations sur les familles d’indices Nasdaq : descriptions, performances, composants, répartition sectorielle, méthodologies et produits liés. Les droits d’accès aux données et à l’historique peuvent varier."
+  },
+  "msci-indexes": {
+    "fa": "ارائه‌دهنده جهانی شاخص‌های سهام، درآمد ثابت، اقلیم، عوامل، ESG، موضوعی و چنددارایی. صفحات رسمی شامل نمایه شاخص، برگه اطلاعات، روش‌شناسی و عملکرد است؛ مجوز و دسترسی داده‌ها به محصول بستگی دارد.",
+    "ar": "مزود عالمي لمؤشرات الأسهم والدخل الثابت والمناخ والعوامل وESG والموضوعات والأصول المتعددة. توفر الصفحات الرسمية ملفات المؤشرات والحقائق والمنهجيات والأداء؛ ويختلف الترخيص والوصول حسب المنتج.",
+    "zh-cn": "全球指数提供商，涵盖股票、固定收益、气候、因子、ESG、主题及多资产基准。官方页面提供指数概况、事实表、方法论和表现信息；许可与数据访问取决于具体产品。",
+    "es": "Proveedor global de índices de renta variable, renta fija, clima, factores, ESG, temáticos y multiactivo. Sus páginas oficiales ofrecen perfiles, fichas, metodologías y datos de rendimiento; las licencias y el acceso dependen del producto.",
+    "hi": "इक्विटी, फिक्स्ड इनकम, जलवायु, फैक्टर, ESG, थीमैटिक और बहु-परिसंपत्ति सूचकांकों का वैश्विक प्रदाता। आधिकारिक पृष्ठों पर प्रोफ़ाइल, फैक्टशीट, पद्धति और प्रदर्शन की जानकारी मिलती है; लाइसेंस और डेटा पहुँच उत्पाद पर निर्भर हैं।",
+    "fr": "Fournisseur mondial d’indices actions, obligations, climat, facteurs, ESG, thématiques et multi-actifs. Les pages officielles proposent profils, fiches, méthodologies et performances; les licences et l’accès aux données dépendent du produit."
+  },
+  "ftse-russell-indices": {
+    "fa": "ارائه‌دهنده جهانی شاخص و معیار مرجع در حوزه سهام، درآمد ثابت، املاک، زیرساخت و شاخص‌های موضوعی. منابع رسمی شامل جست‌وجوی شاخص، روش‌شناسی، پژوهش و اطلاعات معیارهاست و استفاده از داده تابع شرایط مجوز است.",
+    "ar": "مزود عالمي للمؤشرات والمعايير المرجعية في الأسهم والدخل الثابت والعقارات والبنية التحتية والمؤشرات الموضوعية. تشمل الموارد الرسمية البحث عن المؤشرات والمنهجيات والأبحاث، ويخضع استخدام البيانات لشروط الترخيص.",
+    "zh-cn": "全球指数与基准提供商，覆盖股票、固定收益、房地产、基础设施及主题指数。官方资源包括指数搜索、方法论、研究和基准信息；数据使用须遵守许可条款。",
+    "es": "Proveedor global de índices y referencias para renta variable, renta fija, inmobiliario, infraestructuras e índices temáticos. Sus recursos oficiales incluyen buscador, metodologías e investigación; el uso de datos está sujeto a licencia.",
+    "hi": "इक्विटी, फिक्स्ड इनकम, रियल एस्टेट, अवसंरचना और थीमैटिक सूचकांकों का वैश्विक प्रदाता। आधिकारिक संसाधनों में इंडेक्स खोज, पद्धति और शोध शामिल हैं; डेटा उपयोग लाइसेंस शर्तों के अधीन है।",
+    "fr": "Fournisseur mondial d’indices et de références pour les actions, obligations, immobilier, infrastructures et indices thématiques. Les ressources officielles incluent recherche, méthodologies et études; l’utilisation des données est soumise à licence."
+  },
+  "cboe-vix-index": {
+    "fa": "منابع رسمی Cboe درباره شاخص VIX که از قیمت اختیار معامله‌های S&P 500 محاسبه می‌شود و انتظارات نوسان ضمنی بازار را در افق ۳۰روزه نشان می‌دهد. برای بازنشر یا استفاده حرفه‌ای، روش‌شناسی و شرایط مجوز را بررسی کنید.",
+    "ar": "مصادر Cboe الرسمية حول مؤشر VIX المحسوب من أسعار خيارات S&P 500، والذي يعكس التقلب المتوقع ضمناً في السوق على مدى 30 يوماً. راجع المنهجية وشروط الترخيص قبل إعادة الاستخدام.",
+    "zh-cn": "Cboe 关于 VIX 指数的官方资料。该指数根据 S&P 500 期权价格计算，反映市场对未来 30 天波动率的隐含预期。再次使用前应查阅方法论和许可条件。",
+    "es": "Recursos oficiales de Cboe sobre el índice VIX, calculado a partir de opciones del S&P 500 y representativo de la volatilidad esperada implícita a 30 días. Consulte la metodología y las condiciones de licencia antes de reutilizarlo.",
+    "hi": "VIX सूचकांक पर Cboe के आधिकारिक संसाधन। यह S&P 500 विकल्पों की कीमतों से निकाला जाता है और 30 दिनों की निहित बाज़ार अस्थिरता को दर्शाता है। पुनः उपयोग से पहले पद्धति और लाइसेंस शर्तें देखें।",
+    "fr": "Ressources officielles de Cboe sur l’indice VIX, calculé à partir des prix des options sur le S&P 500 et reflétant la volatilité anticipée implicite à 30 jours. Consultez la méthodologie et les conditions de licence avant toute réutilisation."
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
