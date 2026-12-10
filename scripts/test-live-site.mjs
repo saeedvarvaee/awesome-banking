@@ -235,7 +235,14 @@ async function checkPage(url) {
         const panel = menu.locator('.mobile-nav-links');
         const links = panel.locator('a');
         const linkCount = await links.count();
-        if (linkCount !== 16) fail(url, width + 'px mobile menu exposes ' + linkCount + ' links, expected 16');
+        const riskLabLinkCount = await panel.locator('a[href$="/risk-lab/"]').count();
+        const expectedLinkCount = 16 + (riskLabLinkCount === 1 ? 1 : 0);
+        if (riskLabLinkCount > 1) fail(url, width + 'px mobile menu exposes duplicate Risk Lab links');
+        if (linkCount !== expectedLinkCount) {
+          fail(url, width + 'px mobile menu exposes ' + linkCount + ' links, expected ' + expectedLinkCount);
+        }
+        const uniqueMenuLinks = await links.evaluateAll(nodes => new Set(nodes.map(node => node.getAttribute('href'))).size);
+        if (uniqueMenuLinks !== linkCount) fail(url, width + 'px mobile menu contains duplicate destinations');
         const panelBox = await panel.boundingBox();
         if (!panelBox || panelBox.x < -1 || panelBox.x + panelBox.width > width + 1) {
           fail(url, width + 'px mobile menu panel extends beyond the viewport');
@@ -284,23 +291,38 @@ async function checkPage(url) {
     }
 
     if (suffix === '' || suffix === '__root__') {
+      // Use a clean document and explicitly place focus at the document start.
+      await page.goto(url, { waitUntil: 'load', timeout: 25000 });
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo(0, 0); });
+      await page.bringToFront();
+      await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'visible' });
+      await page.locator('body').evaluate(node => {
+        node.setAttribute('tabindex', '-1');
+        node.focus();
+        window.scrollTo(0, 0);
+      });
       await page.keyboard.press('Tab');
       const focus = await page.evaluate(() => {
         const element = document.activeElement;
         const rect = element?.getBoundingClientRect();
+        const style = element ? getComputedStyle(element) : null;
         return {
           isSkipLink: element?.classList?.contains('skip-link') ?? false,
           href: element?.getAttribute?.('href') ?? '',
-          visible: Boolean(rect && rect.width > 0 && rect.height > 0 && rect.top >= 0 && rect.bottom <= window.innerHeight),
+          visible: Boolean(rect && rect.width > 0 && rect.height > 0
+            && rect.top >= 0 && rect.bottom <= window.innerHeight
+            && style?.visibility !== 'hidden' && style?.display !== 'none'),
+          tagName: element?.tagName ?? '',
+          className: typeof element?.className === 'string' ? element.className : '',
+          top: rect ? Math.round(rect.top) : null,
+          transform: style?.transform ?? '',
         };
       });
       totals.keyboardSkipLinkChecks += 1;
       if (!focus.isSkipLink || focus.href !== '#main-content' || !focus.visible) {
-        fail(url, 'first keyboard Tab does not reveal a visible skip-to-main-content link');
+        fail(url, 'first keyboard Tab does not reveal a visible skip-to-main-content link: ' + JSON.stringify(focus));
       }
-      let languageCount = 0;
+            let languageCount = 0;
       if (suffix === '__root__') {
         languageCount = await page.locator('.gateway-language').count();
       } else {
@@ -407,10 +429,22 @@ async function checkCourseCatalogue(locale) {
     const countLabel = page.locator('[data-count]');
     const visibleCount = async () => page.locator('[data-card]:visible').count();
     const verifyFilter = async (control, value, attribute, label, requireResults = false) => {
-      await Promise.all(Object.values(controls).filter(candidate => candidate !== control).map(candidate => candidate.selectOption('all')));
+      // Reset every other control before measuring the expected result set.
+      await Promise.all(
+        Object.values(controls)
+          .filter(candidate => candidate !== control)
+          .map(candidate => candidate.selectOption('all')),
+      );
+      const expected = await cards.evaluateAll((nodes, args) =>
+        nodes.filter(node => node.getAttribute(args.attribute) === args.value).length,
+        { attribute, value },
+      );
       await control.selectOption(value);
       const visible = await visibleCount();
-      if (requireResults && visible < 1) fail(url, label + ' filter returned no records for expected populated value "' + value + '"');
+      if (visible !== expected) {
+        fail(url, label + ' filter returned ' + visible + ' records for "' + value + '", expected ' + expected);
+      }
+      if (requireResults && expected < 1) fail(url, label + ' option "' + value + '" has no matching source records');
       const matches = await page.locator('[data-card]:visible').evaluateAll((nodes, args) =>
         nodes.every(node => node.getAttribute(args.attribute) === args.value),
         { attribute, value },
@@ -420,7 +454,7 @@ async function checkCourseCatalogue(locale) {
       if (!announced.includes(String(visible))) fail(url, label + ' filter live count does not match visible records');
       totals.courseFilterChecks += 1;
     };
-    const options = async control => control.locator('option').evaluateAll(nodes =>
+        const options = async control => control.locator('option').evaluateAll(nodes =>
       nodes.map(node => node.value).filter(value => value && value !== 'all'),
     );
     const formatOptions = await options(controls.format);
