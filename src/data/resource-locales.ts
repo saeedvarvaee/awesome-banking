@@ -5524,6 +5524,94 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "VIX सूचकांक पर Cboe के आधिकारिक संसाधन। यह S&P 500 विकल्पों की कीमतों से निकाला जाता है और 30 दिनों की निहित बाज़ार अस्थिरता को दर्शाता है। पुनः उपयोग से पहले पद्धति और लाइसेंस शर्तें देखें।",
     fr: "Ressources officielles de Cboe sur l’indice VIX, calculé à partir des prix des options sur le S&P 500 et reflétant la volatilité anticipée implicite à 30 jours. Consultez la méthodologie et les conditions de licence avant toute réutilisation."
   },
+  'microsoft-excel-training': {
+    "fa": "راهنمای رسمی مایکروسافت برای یادگیری Excel، شامل فرمول‌ها، قالب‌بندی، جدول‌های محوری، نمودارها، واردکردن داده و همکاری. این منبع مجموعه‌ای از مستندات و آموزش‌های خودآموز است، نه یک گواهینامه ارزیابی‌شده مستقل.",
+    "ar": "المصدر الرسمي من Microsoft لتعلّم Excel، ويشمل الصيغ والتنسيق والجداول المحورية والمخططات واستيراد البيانات والتعاون. وهو مجموعة من الوثائق والدروس الذاتية، وليس شهادة مستقلة قائمة على التقييم.",
+    "zh-cn": "微软官方 Excel 学习与支持资源，涵盖公式、格式设置、数据透视表、图表、数据导入和协作。该资源属于文档与自学教程集合，并非独立的考核型认证。",
+    "es": "Recursos oficiales de Microsoft para aprender Excel: fórmulas, formato, tablas dinámicas, gráficos, importación de datos y colaboración. Es una biblioteca de documentación y aprendizaje autónomo, no una certificación evaluada independiente.",
+    "hi": "Excel सीखने के लिए Microsoft के आधिकारिक संसाधन, जिनमें फ़ॉर्मूले, फ़ॉर्मेटिंग, PivotTables, चार्ट, डेटा आयात और सहयोग शामिल हैं। यह दस्तावेज़ों और स्व-अध्ययन ट्यूटोरियल का संग्रह है, स्वतंत्र मूल्यांकन-आधारित प्रमाणपत्र नहीं।",
+    "fr": "Ressources officielles Microsoft pour apprendre Excel : formules, mise en forme, tableaux croisés dynamiques, graphiques, importation de données et collaboration. Il s’agit d’une bibliothèque de documentation et d’autoformation, et non d’une certification évaluée."
+  },
+  'excel-power-query-power-pivot': {
+    "fa": "راهنمای رسمی مایکروسافت برای استفاده از Power Query و Power Pivot در Excel. اتصال به منابع داده، پاک‌سازی و ترکیب داده‌ها، ساخت مدل داده و ایجاد سنجه‌های DAX را پوشش می‌دهد. دسترسی به برخی قابلیت‌ها به نسخه و مجوز Office بستگی دارد.",
+    "ar": "دليل Microsoft الرسمي لاستخدام Power Query وPower Pivot في Excel. يغطي الاتصال بمصادر البيانات وتنظيفها ودمجها وبناء نماذج البيانات وإنشاء مقاييس DAX. يعتمد توفر بعض الوظائف على إصدار Office والترخيص.",
+    "zh-cn": "微软官方 Excel Power Query 与 Power Pivot 指南，介绍数据连接、清理与合并、数据模型构建及 DAX 度量值。部分功能取决于 Office 版本和许可证。",
+    "es": "Guía oficial de Microsoft para usar Power Query y Power Pivot en Excel. Cubre conexiones, limpieza y combinación de datos, modelos de datos y medidas DAX. Algunas funciones dependen de la versión y licencia de Office.",
+    "hi": "Excel में Power Query और Power Pivot के उपयोग पर Microsoft की आधिकारिक मार्गदर्शिका। इसमें डेटा कनेक्शन, सफ़ाई और संयोजन, डेटा मॉडल तथा DAX माप शामिल हैं। कुछ सुविधाएँ Office संस्करण और लाइसेंस पर निर्भर करती हैं।",
+    "fr": "Guide officiel Microsoft sur Power Query et Power Pivot dans Excel : connexions, nettoyage et combinaison des données, modèles de données et mesures DAX. Certaines fonctions dépendent de la version et de la licence Office."
+  },
+  'exceljet-functions': {
+    "fa": "مرجع مستقل توابع Excel با نحو، آرگومان‌ها، مثال‌ها و توضیح کاربرد. دسته‌بندی‌های مالی، آماری، تاریخ، جست‌وجو و آرایه‌های پویا برای ساخت مدل‌ها و گزارش‌های مالی کاربرد دارند.",
+    "ar": "مرجع مستقل لدوال Excel يتضمن الصياغة والوسائط والأمثلة وشرح الاستخدام. وتفيد الفئات المالية والإحصائية والتاريخ والبحث والمصفوفات الديناميكية في بناء النماذج والتقارير المالية.",
+    "zh-cn": "独立的 Excel 函数参考库，提供语法、参数、示例和用法说明。金融、统计、日期、查找及动态数组函数分类可用于财务模型与报告。",
+    "es": "Referencia independiente de funciones de Excel con sintaxis, argumentos, ejemplos y explicaciones. Sus categorías financieras, estadísticas, de fechas, búsqueda y matrices dinámicas son útiles para modelos e informes financieros.",
+    "hi": "Excel फ़ंक्शनों का स्वतंत्र संदर्भ, जिसमें सिंटैक्स, तर्क, उदाहरण और उपयोग की व्याख्या है। वित्तीय, सांख्यिकीय, दिनांक, लुकअप और डायनेमिक ऐरे श्रेणियाँ वित्तीय मॉडल और रिपोर्ट बनाने में उपयोगी हैं।",
+    "fr": "Référence indépendante des fonctions Excel avec syntaxe, arguments, exemples et explications. Les catégories financières, statistiques, dates, recherche et tableaux dynamiques sont utiles aux modèles et rapports financiers."
+  },
+  'excel-campus-training': {
+    "fa": "آموزش‌ها و دوره‌های Excel Campus درباره Excel پیشرفته، PivotTable، Power Query، Power Pivot، VBA و داشبوردسازی. بخشی از آموزش‌ها رایگان است و دوره‌های ساختاریافته یا پیشرفته ممکن است پولی باشند.",
+    "ar": "دروس ودورات Excel Campus حول Excel المتقدم والجداول المحورية وPower Query وPower Pivot وVBA ولوحات المعلومات. بعض المواد مجانية، بينما قد تكون الدورات المنظمة أو المتقدمة مدفوعة.",
+    "zh-cn": "Excel Campus 提供高级 Excel、数据透视表、Power Query、Power Pivot、VBA 和仪表板培训。部分内容免费，结构化或高级课程可能收费。",
+    "es": "Formación de Excel Campus sobre Excel avanzado, tablas dinámicas, Power Query, Power Pivot, VBA y paneles. Parte del material es gratuito; los cursos estructurados o avanzados pueden ser de pago.",
+    "hi": "Excel Campus के प्रशिक्षण में उन्नत Excel, PivotTables, Power Query, Power Pivot, VBA और डैशबोर्ड शामिल हैं। कुछ सामग्री मुफ़्त है, जबकि संरचित या उन्नत पाठ्यक्रम सशुल्क हो सकते हैं।",
+    "fr": "Formations Excel Campus sur Excel avancé, tableaux croisés dynamiques, Power Query, Power Pivot, VBA et tableaux de bord. Une partie du contenu est gratuite; les cours structurés ou avancés peuvent être payants."
+  },
+  'microsoft-power-bi-training': {
+    "fa": "مرکز رسمی آموزش Power BI در Microsoft Learn، با مسیرهایی برای اتصال و تبدیل داده، مدل‌سازی، ساخت گزارش و مصورسازی. محتوای خودآموز رایگان است و آزمون‌های گواهینامه ممکن است هزینه داشته باشند.",
+    "ar": "مركز التدريب الرسمي لـPower BI على Microsoft Learn، مع مسارات للاتصال بالبيانات وتحويلها ونمذجتها وبناء التقارير والتصورات. مواد التعلم الذاتي مجانية، وقد تتطلب اختبارات الشهادات رسوماً.",
+    "zh-cn": "Microsoft Learn 的 Power BI 官方培训中心，提供数据连接与转换、建模、报表制作和可视化学习路径。自学内容免费，认证考试可能收费。",
+    "es": "Centro oficial de formación de Power BI en Microsoft Learn, con itinerarios sobre conexión y transformación de datos, modelado, informes y visualización. El aprendizaje autónomo es gratuito; los exámenes de certificación pueden tener coste.",
+    "hi": "Microsoft Learn पर Power BI का आधिकारिक प्रशिक्षण केंद्र, जिसमें डेटा कनेक्शन और रूपांतरण, मॉडलिंग, रिपोर्ट तथा विज़ुअलाइज़ेशन के सीखने के मार्ग हैं। स्व-अध्ययन सामग्री मुफ़्त है; प्रमाणन परीक्षाओं का शुल्क हो सकता है।",
+    "fr": "Centre officiel de formation Power BI sur Microsoft Learn, avec des parcours sur la connexion et la transformation des données, la modélisation, les rapports et la visualisation. L’autoformation est gratuite; les examens de certification peuvent être payants."
+  },
+  'power-bi-learning-path-directory': {
+    "fa": "فهرست رسمی مسیرهای مرحله‌به‌مرحله Power BI برای کاربران تازه‌کار، کاربران Excel، تحلیلگران داده، سازندگان گزارش، مدیران و توسعه‌دهندگان. مسیرها از ورود به ابزار تا مدل‌سازی، DAX، انتشار و مدیریت را پوشش می‌دهند.",
+    "ar": "دليل Microsoft الرسمي للمسارات المتسلسلة في Power BI للمبتدئين ومستخدمي Excel ومحللي البيانات ومنشئي التقارير والمسؤولين والمطورين. تمتد المسارات من الأساسيات إلى النمذجة وDAX والنشر والإدارة.",
+    "zh-cn": "微软官方 Power BI 分阶段学习路径目录，面向初学者、Excel 用户、数据分析师、报表创建者、管理员和开发人员，涵盖入门、建模、DAX、发布与管理。",
+    "es": "Directorio oficial de itinerarios secuenciales de Power BI para principiantes, usuarios de Excel, analistas de datos, creadores de informes, administradores y desarrolladores. Abarca desde los fundamentos hasta modelado, DAX, publicación y administración.",
+    "hi": "Power BI के लिए Microsoft की आधिकारिक क्रमबद्ध सीखने की सूची, जो शुरुआती उपयोगकर्ताओं, Excel उपयोगकर्ताओं, डेटा विश्लेषकों, रिपोर्ट निर्माताओं, प्रशासकों और डेवलपर्स के लिए है। इसमें मूल बातें, मॉडलिंग, DAX, प्रकाशन और प्रबंधन शामिल हैं।",
+    "fr": "Répertoire officiel Microsoft de parcours Power BI progressifs pour débutants, utilisateurs d’Excel, analystes, créateurs de rapports, administrateurs et développeurs. Les parcours vont des bases à la modélisation, DAX, publication et administration."
+  },
+  'dax-guide': {
+    "fa": "مرجع مستقل DAX با نحو، پارامترها، مثال‌ها و رفتار توابع برای مدل‌های Power BI، Power Pivot و Analysis Services. برای درک زمینه فیلتر و ردیف و انتخاب تابع مناسب مفید است؛ مستندات رسمی Microsoft نیز باید بررسی شود.",
+    "ar": "مرجع مستقل للغة DAX يشرح الصياغة والمعاملات والأمثلة وسلوك الدوال في نماذج Power BI وPower Pivot وAnalysis Services. يفيد في فهم سياق التصفية والصف واختيار الدالة المناسبة، مع الرجوع أيضاً إلى وثائق Microsoft الرسمية.",
+    "zh-cn": "独立的 DAX 参考资料，说明 Power BI、Power Pivot 和 Analysis Services 模型中的语法、参数、示例及函数行为。可帮助理解筛选上下文与行上下文，并应结合微软官方文档使用。",
+    "es": "Referencia independiente de DAX con sintaxis, parámetros, ejemplos y comportamiento de funciones para modelos de Power BI, Power Pivot y Analysis Services. Ayuda a comprender los contextos de filtro y fila; debe complementarse con la documentación oficial de Microsoft.",
+    "hi": "DAX का स्वतंत्र संदर्भ, जिसमें Power BI, Power Pivot और Analysis Services मॉडल के लिए सिंटैक्स, पैरामीटर, उदाहरण और फ़ंक्शन व्यवहार दिए गए हैं। फ़िल्टर और रो संदर्भ समझने में उपयोगी है; Microsoft के आधिकारिक दस्तावेज़ भी देखें।",
+    "fr": "Référence indépendante du langage DAX présentant syntaxe, paramètres, exemples et comportement des fonctions pour Power BI, Power Pivot et Analysis Services. Elle aide à comprendre les contextes de filtre et de ligne et doit être complétée par la documentation Microsoft."
+  },
+  'sqlbi-training': {
+    "fa": "دوره‌ها و آموزش‌های SQLBI درباره DAX، مدل‌سازی داده، Power BI، Power Pivot و Analysis Services. برخی ویدئوهای مقدماتی رایگان‌اند و دوره‌های پیشرفته، کارگاه‌ها و اشتراک حرفه‌ای هزینه دارند.",
+    "ar": "دورات ومواد تدريبية من SQLBI حول DAX ونمذجة البيانات وPower BI وPower Pivot وAnalysis Services. تتوفر بعض الدروس التمهيدية مجاناً، بينما تكون الدورات المتقدمة والورش والاشتراك المهني مدفوعة.",
+    "zh-cn": "SQLBI 提供 DAX、数据建模、Power BI、Power Pivot 和 Analysis Services 培训。部分入门视频免费，高级课程、工作坊和专业订阅收费。",
+    "es": "Cursos y formación de SQLBI sobre DAX, modelado de datos, Power BI, Power Pivot y Analysis Services. Algunos vídeos introductorios son gratuitos; los cursos avanzados, talleres y suscripciones profesionales son de pago.",
+    "hi": "SQLBI के पाठ्यक्रम DAX, डेटा मॉडलिंग, Power BI, Power Pivot और Analysis Services पर केंद्रित हैं। कुछ शुरुआती वीडियो मुफ़्त हैं; उन्नत पाठ्यक्रम, कार्यशालाएँ और पेशेवर सदस्यता सशुल्क हैं।",
+    "fr": "Cours et formations SQLBI sur DAX, la modélisation des données, Power BI, Power Pivot et Analysis Services. Certaines vidéos d’introduction sont gratuites; les cours avancés, ateliers et abonnements professionnels sont payants."
+  },
+  'leila-gharani-youtube': {
+    "fa": "کانال آموزشی Leila Gharani با آموزش‌های کاربردی Excel، فرمول‌ها، PivotTable، Power Query، Power Pivot، Power BI، داشبورد و Python در Excel. ویدئوها رایگان‌اند و دوره‌های تخصصی جداگانه ممکن است پولی باشند.",
+    "ar": "قناة تعليمية تقدم شروحات عملية في Excel والصيغ والجداول المحورية وPower Query وPower Pivot وPower BI ولوحات المعلومات وPython داخل Excel. الفيديوهات مجانية، وقد تكون الدورات المتخصصة منفصلة ومدفوعة.",
+    "zh-cn": "Leila Gharani 的教学频道提供 Excel 公式、数据透视表、Power Query、Power Pivot、Power BI、仪表板及 Excel 中 Python 的实用教程。视频免费，独立专业课程可能收费。",
+    "es": "Canal educativo de Leila Gharani con tutoriales prácticos de Excel, fórmulas, tablas dinámicas, Power Query, Power Pivot, Power BI, paneles y Python en Excel. Los vídeos son gratuitos; los cursos especializados pueden ser de pago.",
+    "hi": "Leila Gharani का शिक्षण चैनल Excel, फ़ॉर्मूले, PivotTables, Power Query, Power Pivot, Power BI, डैशबोर्ड और Excel में Python पर व्यावहारिक ट्यूटोरियल देता है। वीडियो मुफ़्त हैं; अलग विशेषज्ञ पाठ्यक्रम सशुल्क हो सकते हैं।",
+    "fr": "Chaîne pédagogique de Leila Gharani proposant des tutoriels pratiques sur Excel, les formules, tableaux croisés dynamiques, Power Query, Power Pivot, Power BI, tableaux de bord et Python dans Excel. Les vidéos sont gratuites; les cours spécialisés peuvent être payants."
+  },
+  'excelisfun-youtube': {
+    "fa": "کانال رایگان excelisfun با مجموعه‌های آموزشی بلند و تمرین‌های قابل دانلود درباره Excel، تحلیل داده، حسابداری، مالی، آمار، Power Query، Power Pivot، DAX و Power BI.",
+    "ar": "قناة excelisfun المجانية التي تقدم سلاسل تعليمية مطولة وملفات تدريب قابلة للتنزيل حول Excel وتحليل البيانات والمحاسبة والتمويل والإحصاء وPower Query وPower Pivot وDAX وPower BI.",
+    "zh-cn": "excelisfun 免费教学频道，提供系统视频课程和可下载练习文件，主题涵盖 Excel、数据分析、会计、金融、统计、Power Query、Power Pivot、DAX 和 Power BI。",
+    "es": "Canal gratuito excelisfun con cursos extensos y archivos de práctica descargables sobre Excel, análisis de datos, contabilidad, finanzas, estadística, Power Query, Power Pivot, DAX y Power BI.",
+    "hi": "excelisfun का मुफ़्त शिक्षण चैनल, जिसमें Excel, डेटा विश्लेषण, लेखांकन, वित्त, सांख्यिकी, Power Query, Power Pivot, DAX और Power BI पर विस्तृत वीडियो पाठ्यक्रम तथा डाउनलोड योग्य अभ्यास फ़ाइलें हैं।",
+    "fr": "Chaîne gratuite excelisfun proposant des cours vidéo approfondis et des fichiers d’exercice téléchargeables sur Excel, l’analyse de données, la comptabilité, la finance, les statistiques, Power Query, Power Pivot, DAX et Power BI."
+  },
+  'guy-in-a-cube-youtube': {
+    "fa": "کانال مستقل Guy in a Cube درباره Power BI و Microsoft Fabric، با آموزش مدل‌سازی داده، DAX، Power Query، طراحی گزارش، بهینه‌سازی عملکرد، انتشار و مدیریت محیط کاری.",
+    "ar": "قناة مستقلة تركز على Power BI وMicrosoft Fabric، مع شروحات لنمذجة البيانات وDAX وPower Query وتصميم التقارير وتحسين الأداء والنشر وإدارة مساحات العمل.",
+    "zh-cn": "独立的 Guy in a Cube 频道专注于 Power BI 和 Microsoft Fabric，提供数据建模、DAX、Power Query、报表设计、性能优化、发布和工作区管理教程。",
+    "es": "Canal independiente centrado en Power BI y Microsoft Fabric, con tutoriales de modelado de datos, DAX, Power Query, diseño de informes, optimización del rendimiento, publicación y administración de espacios de trabajo.",
+    "hi": "Guy in a Cube एक स्वतंत्र चैनल है जो Power BI और Microsoft Fabric पर केंद्रित है। इसमें डेटा मॉडलिंग, DAX, Power Query, रिपोर्ट डिज़ाइन, प्रदर्शन अनुकूलन, प्रकाशन और वर्कस्पेस प्रबंधन के ट्यूटोरियल हैं।",
+    "fr": "Chaîne indépendante consacrée à Power BI et Microsoft Fabric, avec des tutoriels sur la modélisation des données, DAX, Power Query, la conception de rapports, l’optimisation des performances, la publication et la gestion des espaces de travail."
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
