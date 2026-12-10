@@ -293,6 +293,16 @@ async function checkPage(url) {
       await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'attached' });
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.keyboard.press('Tab');
+      // Wait until the focused skip link has completed its visual move into the viewport.
+      await page.waitForFunction(() => {
+        const element = document.activeElement;
+        if (!element?.classList?.contains('skip-link')) return false;
+        const rect = element.getBoundingClientRect();
+        const style = getComputedStyle(element);
+        return rect.width > 0 && rect.height > 0
+          && rect.top >= 0 && rect.bottom <= window.innerHeight
+          && style.visibility !== 'hidden' && style.display !== 'none';
+      }, null, { timeout: 5000 });
       const focus = await page.evaluate(() => {
         const element = document.activeElement;
         const rect = element?.getBoundingClientRect();
