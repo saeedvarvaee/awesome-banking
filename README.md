@@ -1,25 +1,37 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking logo" width="76" height="76" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-homepage-3d.svg" alt="A cinematic three-dimensional financial network with a glass globe, institutional nodes and connected infrastructure." width="100%" />
+</picture></a>
 
 # AWESOME BANKING
+
+<div dir="auto">
 
 ### The Global Banking Knowledge & Technology Hub
 
 **An open, multilingual reference system for exploring, researching and building across the global banking and financial-services ecosystem.**
 
-[![Live website](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=WEBSITE)](https://saeedvarvaee.github.io/awesome-banking/en/)
-[![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+</div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="Awesome Banking project preview" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-financial-architecture.svg" alt="Isometric illustration of the connected financial architecture." width="100%" /></a>
 
-**35 knowledge domains** &nbsp;·&nbsp; **7 language editions** &nbsp;·&nbsp; **140 software records** &nbsp;·&nbsp; **132 distinct repositories**
+<p align="center">
 
-[Explore the website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open the knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse the repository](https://github.com/saeedvarvaee/awesome-banking) · [Contribute](CONTRIBUTING.md)
+[![LIVE WEBSITE](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20WEBSITE&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/en/)
+[![BUILD](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=BUILD&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![LICENSE](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=LICENSE&style=for-the-badge)](LICENSE)
+[![STARS](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=STARS&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![LAST COMMIT](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=LAST%20COMMIT&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
-[فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+</p>
+
+**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
+
+[Explore the website](https://saeedvarvaee.github.io/awesome-banking/en/) · [Open the knowledge hub](https://saeedvarvaee.github.io/awesome-banking/en/knowledge/) · [Browse resources](https://saeedvarvaee.github.io/awesome-banking/en/resources/) · [Browse the repository](https://github.com/saeedvarvaee/awesome-banking) · [Contribute](CONTRIBUTING.md)
+
+**English** · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 
