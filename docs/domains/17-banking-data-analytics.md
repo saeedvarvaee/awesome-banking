@@ -67,6 +67,23 @@ Feature availability, deployment options, licensing and security controls are ve
 **Machine learning and MLOps:** [MLflow](https://mlflow.org/docs/latest/) · [Feast](https://docs.feast.dev/) · [Kubeflow](https://www.kubeflow.org/docs/) · [Evidently AI](https://docs.evidentlyai.com/) · [XGBoost](https://xgboost.readthedocs.io/) · [LightGBM](https://lightgbm.readthedocs.io/)
 
 ### 17.6 Governance, Quality and Regulatory Data
+
+#### Excel and Power BI for banking analytics
+
+- [Microsoft Excel training](https://support.microsoft.com/en-us/excel) — formulas, PivotTables, charts and spreadsheet workflows.
+- [Power Query and Power Pivot in Excel](https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel) — repeatable ingestion, transformation and dimensional data models.
+- [ExcelJet](https://exceljet.net/functions) — function reference and examples for financial and analytical formulas.
+- [Excel Campus](https://www.excelcampus.com/free-training/) — advanced spreadsheet workflows, Power Query, PivotTables and VBA.
+- [Microsoft Learn — Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi) — official training for data preparation, semantic models, DAX, reports and service deployment.
+- [Power BI learning path directory](https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory) — role-based progression from fundamentals to modelling, reporting and administration.
+- [DAX Guide](https://dax.guide/) — independent function reference for DAX; verify complex behaviour against Microsoft documentation.
+- [SQLBI training](https://www.sqlbi.com/training/) — deeper courses on DAX, data modelling and analytical engine behaviour.
+
+**Banking dashboard design priorities**
+
+Use a governed star schema with clearly defined fact grain and conformed dimensions. Separate actuals, budgets, forecasts and regulatory measures. Document KPI definitions such as net interest margin, cost-to-income ratio, non-performing loan ratio, liquidity coverage and deposit concentration. Apply row-level security, certified semantic models, refresh monitoring and data lineage. Never load identifiable customer or account data into public workspaces or personal accounts.
+
+
 - [BCBS 239 — Risk Data Aggregation and Risk Reporting](https://www.bis.org/committees/bcbs/publications)
 - [BCBS 239 implementation update, January 2026](https://www.bis.org/publications/implementation-principles-effective-risk-data-aggregation-and-risk-reporting-bcbs-239-principles)
 - [Basel Framework](https://www.bis.org/basel_framework/)
