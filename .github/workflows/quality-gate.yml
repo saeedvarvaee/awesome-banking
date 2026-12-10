@@ -52,7 +52,7 @@ jobs:
       - name: Install exact dependencies
         run: npm ci --no-audit --no-fund
 
-      - name: Audit the locked dependency tree for high and critical advisories
+      - name: Audit the locked dependency tree for moderate and higher advisories
         run: npm run security:audit
 
       - name: Run unit tests for Markdown and localization processors
