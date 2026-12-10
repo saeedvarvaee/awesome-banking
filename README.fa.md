@@ -1,17 +1,27 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking A logo" width="88" height="88" />
+<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
 
 # AWESOME BANKING
+
+<div dir="rtl">
+
 ### دانشنامه جهانی بانکداری و فناوری‌های مالی
 
-**نقشه‌ای گزینش‌شده، ساختاریافته و چندزبانه از اکوسیستم بانکداری و نظام مالی جهان**
+**سامانه‌ای دانش‌باز و چندزبانه برای شناخت، پژوهش و توسعه در اکوسیستم بانکداری و خدمات مالی جهان.**
 
-[وب‌سایت فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مرکز دانش](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/) · [کتابخانه منابع](https://saeedvarvaee.github.io/awesome-banking/fa/resources/) · [مخزن GitHub](https://github.com/saeedvarvaee/awesome-banking)
+</div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="پیش‌نمایش پروژه Awesome Banking" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="نمای سه‌بعدی شبکه هوشمندی مالی جهان" width="100%" /></a>
 
-**Languages / اللغات / زبان‌ها:** [English](README.md) · فارسی · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB)](https://saeedvarvaee.github.io/awesome-banking/fa/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
+
+[ورود به مرکز دانش فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [Repository](https://github.com/saeedvarvaee/awesome-banking) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/saeedvarvaee/awesome-banking/issues)
+
+[English](README.md) · **فارسی** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+
 </div>
 
 ---
