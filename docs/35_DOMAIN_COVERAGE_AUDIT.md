@@ -4,6 +4,8 @@
 **Repository:** https://github.com/saeedvarvaee/awesome-banking  
 **Purpose:** Establish a measurable baseline for the phased content expansion.
 
+**Current registry snapshot:** 688 unique structured resources across 35 domains, with 892 domain assignments. Resources may be cross-listed, so assignments exceed unique records.
+
 ## Scope and interpretation
 
 This inventory covers all 35 canonical domains in `src/data/knowledge.ts` and their corresponding `docs/domains/` pages.
