@@ -66,5 +66,5 @@ test('quality gate audits the exact lockfile dependency tree after npm ci', asyn
   const workflow = await read('.github/workflows/quality-gate.yml');
   assert.equal(pkg.scripts?.['security:audit'], 'npm audit --audit-level=moderate');
   assert.match(workflow, /npm ci --no-audit --no-fund/);
-  assert.match(workflow, /name: Audit the locked dependency tree for high and critical advisories[\s\S]*?run: npm run security:audit/);
+  assert.match(workflow, /name: Audit the locked dependency tree for moderate and higher advisories[\s\S]*?run: npm run security:audit/);
 });
