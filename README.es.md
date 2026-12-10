@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="public/brand/repository-homepage-3d.svg" alt="Red financiera tridimensional con globo de vidrio, nodos institucionales e infraestructura conectada." width="100%" />
+</picture></a>
 
 # AWESOME BANKING
 
@@ -8,24 +11,31 @@
 
 ### Centro global de conocimiento bancario y tecnología financiera
 
-**Un sistema de conocimiento abierto y multilingüe para explorar, investigar y desarrollar el ecosistema bancario y financiero mundial.**
+**Un mapa seleccionado, estructurado y multilingüe del ecosistema bancario y financiero mundial.**
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="Visualización tridimensional de la red de inteligencia financiera global" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-financial-architecture.svg" alt="Ilustración isométrica de la arquitectura financiera conectada." width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=CENTRO%20DE%20CONOCIMIENTO)](https://saeedvarvaee.github.io/awesome-banking/es/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=Compilaci%C3%B3n)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=Licencia)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=Último%20cambio)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+<p align="center">
+
+[![SITIO WEB](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fes%2F&label=SITIO%20WEB&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/es/)
+[![COMPILACIÓN](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=COMPILACI%C3%93N&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![LICENCIA](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=LICENCIA&style=for-the-badge)](LICENSE)
+[![ESTRELLAS](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=ESTRELLAS&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![ÚLTIMO COMMIT](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%C3%9ALTIMO%20COMMIT&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+</p>
 
 **35 áreas de conocimiento** · **7 ediciones lingüísticas** · **140 registros de software** · **132 repositorios únicos**
 
-[Explorar el centro de conocimiento en español](https://saeedvarvaee.github.io/awesome-banking/es/) · [Repositorio](https://github.com/saeedvarvaee/awesome-banking) · [Contribuir](CONTRIBUTING.md) · [Incidencias](https://github.com/saeedvarvaee/awesome-banking/issues)
+[Web en español](https://saeedvarvaee.github.io/awesome-banking/es/) · [Centro de conocimiento](https://saeedvarvaee.github.io/awesome-banking/es/knowledge/) · [Biblioteca de recursos](https://saeedvarvaee.github.io/awesome-banking/es/resources/) · [Repositorio GitHub](https://github.com/saeedvarvaee/awesome-banking) · [Contribuir al proyecto](CONTRIBUTING.md)
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · **Español** · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 
 ---
-
 ## Acerca del proyecto
 
 Awesome Banking es un proyecto independiente de conocimiento abierto que organiza información sobre banca, servicios financieros, economía monetaria, regulación, gestión de riesgos, infraestructuras financieras y tecnologías emergentes.
