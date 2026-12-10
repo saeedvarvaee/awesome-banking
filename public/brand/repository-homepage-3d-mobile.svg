@@ -17,7 +17,6 @@
 <rect width="900" height="920" rx="26" fill="url(#bg)"/>
 <path d="M0 760 450 650 900 760V920H0Z" fill="#061525"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
- <text x="450" y="88" fill="#e5c47d" font-size="17" letter-spacing="5">GLOBAL FINANCIAL KNOWLEDGE</text>
  <text x="450" y="158" fill="#fff" font-size="57" font-weight="700" letter-spacing="-2">AWESOME BANKING</text>
  <path d="M275 190H625" stroke="url(#gold)" stroke-width="2"/>
 </g>
@@ -52,5 +51,5 @@
  <path d="M692 570l24-12 20 4 22-18 25 6" fill="none" stroke="#e2c47e" stroke-width="3"/>
 </g>
 <g fill="none" stroke="#d9b66d" stroke-opacity=".5"><path d="M450 675V740M275 710H625"/></g>
-<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="450" y="790" fill="#e7c982" font-size="17" letter-spacing="4">THE FINANCIAL SYSTEM, CONNECTED</text><text x="450" y="835" fill="#91adbf" font-size="13" letter-spacing="2">BANKING · MARKETS · PAYMENTS · TECHNOLOGY</text></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle"></g>
 </svg>
