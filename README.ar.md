@@ -14,11 +14,11 @@
 
 <a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="تصور ثلاثي الأبعاد لشبكة المعلومات المالية العالمية" width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB)](https://saeedvarvaee.github.io/awesome-banking/ar/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=مركز%20المعرفة%20المباشر)](https://saeedvarvaee.github.io/awesome-banking/ar/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=آخر%20تحديث)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
-**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
+**٣٥ مجالاً معرفياً** · **٧ نسخ لغوية** · **١٤٠ سجلاً برمجياً** · **١٣٢ مستودعاً متميزاً**
 
-[استكشف مركز المعرفة العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [Repository](https://github.com/saeedvarvaee/awesome-banking) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/saeedvarvaee/awesome-banking/issues)
+[استكشف مركز المعرفة العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [المستودع](https://github.com/saeedvarvaee/awesome-banking) · [المساهمة](CONTRIBUTING.md) · [الإبلاغ%20عن%20مشكلة](https://github.com/saeedvarvaee/awesome-banking/issues)
 
 [English](README.md) · [فارسی](README.fa.md) · **العربية** · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
