@@ -150,7 +150,7 @@ This domain is not a trading-strategy list. It connects instrument mechanics, is
 - [Nasdaq Indexes](https://indexes.nasdaq.com/) — official index profiles, performance, composition, methodology and index-linked product information, including the Nasdaq-100.
 - [MSCI Indexes](https://www.msci.com/indexes) — global equity, fixed-income, factor, climate, ESG and thematic benchmarks, with index profiles, factsheets and methodology resources.
 - [FTSE Russell Indices](https://www.lseg.com/en/ftse-russell/indices) — global equity, fixed-income, real-estate, infrastructure and thematic index families and benchmark resources.
-- [Cboe Volatility Index (VIX)](https://www.cboe.com/tradable_products/vix/) — official VIX index resources and methodology. VIX is derived from S&P 500 option prices and represents market-implied expected volatility over a 30-day horizon.
+- [Cboe Volatility Index (VIX)](https://www.cboe.com/tradable-products/vix) — official VIX index resources and methodology. VIX is derived from S&P 500 option prices and represents market-implied expected volatility over a 30-day horizon.
 
 Use index-provider pages for definitions, methodology and benchmark governance. A public index page does not automatically grant rights to redistribute index levels, constituents or derived data.
 
