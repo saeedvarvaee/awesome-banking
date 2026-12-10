@@ -1868,7 +1868,7 @@ export const resources: BankingResource[] = [
       id: 'cboe-vix-index',
       title: 'Cboe Volatility Index (VIX)',
       publisher: 'Cboe Global Markets',
-      url: 'https://www.cboe.com/tradable_products/vix/',
+      url: 'https://www.cboe.com/tradable-products/vix',
       type: 'data',
       description: 'Official Cboe resources for the VIX Index, a measure derived from S&P 500 option prices that reflects market-implied expected volatility over a 30-day horizon. Consult the methodology and licensing details before reuse.',
       categories: ['financial-markets', 'financial-datasets', 'risk-management'],
@@ -1883,7 +1883,7 @@ export const resources: BankingResource[] = [
       provenance: {
         sourceKind: 'official-institution',
         basis: 'official-site',
-        evidenceUrl: 'https://www.cboe.com/tradable_products/vix/',
+        evidenceUrl: 'https://www.cboe.com/tradable-products/vix',
         claimScope: 'institutional-role'
       },
       provenanceReviewHistory: [{
