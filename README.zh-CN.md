@@ -14,11 +14,11 @@
 
 <a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="全球金融智能网络三维视觉" width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB)](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=实时知识中心)](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=%E6%9E%84%E5%BB%BA)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E8%AE%B8%E5%8F%AF%E8%AF%81)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=最近提交)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
-**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
+**35 个知识领域** · **7 种语言版本** · **140 条软件记录** · **132 个独立代码库**
 
-[进入中文知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [Repository](https://github.com/saeedvarvaee/awesome-banking) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/saeedvarvaee/awesome-banking/issues)
+[进入中文知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [代码仓库](https://github.com/saeedvarvaee/awesome-banking) · [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/saeedvarvaee/awesome-banking/issues)
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · **简体中文** · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
