@@ -101,7 +101,7 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [Nasdaq Indexes](https://indexes.nasdaq.com/) — index descriptions, performance, constituents and methodology for Nasdaq benchmark families.
 - [MSCI Indexes](https://www.msci.com/indexes) — global equity, fixed-income, factor, climate and thematic index information.
 - [FTSE Russell Indices](https://www.lseg.com/en/ftse-russell/indices) — equity, fixed-income, real-estate and multi-asset benchmark resources.
-- [Cboe VIX](https://www.cboe.com/tradable_products/vix/) — official volatility-index information and methodology.
+- [Cboe VIX](https://www.cboe.com/tradable-products/vix) — official volatility-index information and methodology.
 
 Market-data displays are not necessarily exchange-authoritative or real time. Record source, timestamp, currency, instrument identifier, adjustment policy, market coverage and licence before using observations in research or production.
 
