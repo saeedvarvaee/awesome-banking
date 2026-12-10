@@ -199,10 +199,31 @@ if (root) {
   };
 
   fields.forEach((field) => field.addEventListener('input', recalculate));
+  const sampleFields: Record<string, number> = {
+    cet1: sample.capital.cet1,
+    additionalTier1: sample.capital.additionalTier1,
+    tier2: sample.capital.tier2,
+    rwa: sample.capital.rwa,
+    conservationBuffer: sample.capital.conservationBuffer,
+    eligibleHqla: sample.liquidity.eligibleHqla,
+    cashOutflows: sample.liquidity.cashOutflows,
+    cashInflows: sample.liquidity.cashInflows,
+    availableStableFunding: sample.funding.availableStableFunding,
+    requiredStableFunding: sample.funding.requiredStableFunding,
+    pd: sample.credit.pd,
+    lgd: sample.credit.lgd,
+    ead: sample.credit.ead,
+    adversePdMultiplier: 1.5,
+    adverseRwaIncrease: 0.08,
+    adverseDepositRunoff: 0.12,
+    severePdMultiplier: 2.2,
+    severeRwaIncrease: 0.16,
+    severeDepositRunoff: 0.25,
+  };
   required<HTMLButtonElement>('[data-reset]').addEventListener('click', () => {
     fields.forEach((field) => {
       const key = field.dataset.field;
-      if (key && key in sample) field.value = String(sample[key]);
+      if (key && Object.hasOwn(sampleFields, key)) field.value = String(sampleFields[key]);
     });
     recalculate();
   });
