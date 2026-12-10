@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="t d">
+<title id="t">Awesome Banking — Layered Financial Infrastructure</title>
+<desc id="d">An original isometric 3D illustration of connected financial infrastructure, represented by floating glass platforms, institutional buildings, market charts, payment rails, security, data and digital asset nodes.</desc>
+<defs>
+ <linearGradient id="bg" x2="0.9" y2="1"><stop stop-color="#08182b"/><stop offset=".52" stop-color="#102e49"/><stop offset="1" stop-color="#050d19"/></linearGradient>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#d8effa" stop-opacity=".24"/><stop offset=".5" stop-color="#5a9bbd" stop-opacity=".16"/><stop offset="1" stop-color="#0b2035" stop-opacity=".85"/></linearGradient>
+ <linearGradient id="sideA" x2="0" y2="1"><stop stop-color="#245575"/><stop offset="1" stop-color="#071728"/></linearGradient>
+ <linearGradient id="sideB" x2="0" y2="1"><stop stop-color="#173d5b"/><stop offset="1" stop-color="#030b16"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".5" stop-color="#d5b36c"/><stop offset="1" stop-color="#85602d"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bc5db" stroke-opacity=".09"/></pattern>
+</defs>
+<style>
+ .lift{animation:lift 6s ease-in-out infinite}.lift2{animation:lift 7.5s ease-in-out infinite;animation-delay:-2.5s}.dash{stroke-dasharray:8 12;animation:dash 12s linear infinite}
+ @keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes dash{to{stroke-dashoffset:-240}}
+ @media(prefers-reduced-motion:reduce){.lift,.lift2,.dash{animation:none!important}}
+</style>
+<rect width="1600" height="520" rx="22" fill="url(#bg)"/><rect width="1600" height="520" rx="22" fill="url(#grid)"/>
+<ellipse cx="820" cy="420" rx="600" ry="70" fill="#58a7cc" opacity=".14" filter="url(#shadow)"/>
+<!-- floor perspective -->
+<path d="M130 360 800 125 1470 360 800 500Z" fill="#08182a" stroke="#79a9c5" stroke-opacity=".28"/>
+<path d="M250 360 800 168 1350 360 800 475Z" fill="none" stroke="#80b8d5" stroke-opacity=".18"/>
+<path d="M390 360 800 217 1210 360 800 445Z" fill="none" stroke="#d7b66f" stroke-opacity=".18"/>
+<!-- connection backbone -->
+<g fill="none" stroke="#8dc9e7" stroke-opacity=".72" stroke-width="2.5"><path d="M800 180 470 265 275 342M800 180 1125 265 1325 342M470 265 800 355 1125 265" class="dash"/><path d="M800 180V355" stroke="#e0c17b" stroke-opacity=".65" class="dash"/></g>
+<g fill="#f3d48f" filter="url(#glow)"><circle cx="800" cy="180" r="6"/><circle cx="470" cy="265" r="5"/><circle cx="1125" cy="265" r="5"/><circle cx="275" cy="342" r="5"/><circle cx="1325" cy="342" r="5"/><circle cx="800" cy="355" r="6"/></g>
+<!-- left platform: banking -->
+<g class="lift">
+ <path d="M170 300 470 195 760 300 460 410Z" fill="url(#top)" stroke="#b8d9e9" stroke-opacity=".55"/>
+ <path d="M170 300V347L460 455V410Z" fill="url(#sideA)" stroke="#6d9bb5" stroke-opacity=".4"/>
+ <path d="M460 410V455L760 347V300Z" fill="url(#sideB)" stroke="#6d9bb5" stroke-opacity=".4"/>
+ <g transform="translate(385 240)" stroke="url(#gold)" stroke-width="3" fill="none">
+  <path d="M-65 0 0-28 65 0 0 28Z" fill="#d8b66d" fill-opacity=".12"/><path d="M-52 4V42M-18-9V31M18-9V31M52 4V42M-70 45H70M-78 54H78"/><path d="M-65 0 0-28 65 0"/>
+ </g>
+ <circle cx="385" cy="238" r="82" fill="none" stroke="#d9b66f" stroke-opacity=".16"/>
+</g>
+<!-- center platform: data and AI -->
+<g class="lift2">
+ <path d="M570 185 800 104 1030 185 800 270Z" fill="url(#top)" stroke="#c0e0ef" stroke-opacity=".62"/>
+ <path d="M570 185V236L800 320V270Z" fill="url(#sideA)" stroke="#6d9bb5" stroke-opacity=".42"/>
+ <path d="M800 270V320L1030 236V185Z" fill="url(#sideB)" stroke="#6d9bb5" stroke-opacity=".42"/>
+ <g fill="none" stroke="#a8d7ed" stroke-width="2.5">
+  <path d="M800 132 755 158 755 207 800 233 845 207 845 158Z" fill="#70b7d8" fill-opacity=".12" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M755 158 800 184 845 158M800 184V233M755 207 800 184 845 207"/>
+  <path d="M755 158 710 132M845 158 890 132M755 207 710 233M845 207 890 233" stroke-opacity=".65"/>
+ </g>
+ <g fill="#f1d48e"><circle cx="710" cy="132" r="5"/><circle cx="890" cy="132" r="5"/><circle cx="710" cy="233" r="5"/><circle cx="890" cy="233" r="5"/></g>
+</g>
+<!-- right platform: markets and risk -->
+<g class="lift">
+ <path d="M840 300 1130 195 1430 300 1140 410Z" fill="url(#top)" stroke="#b8d9e9" stroke-opacity=".55"/>
+ <path d="M840 300V347L1140 455V410Z" fill="url(#sideA)" stroke="#6d9bb5" stroke-opacity=".4"/>
+ <path d="M1140 410V455L1430 347V300Z" fill="url(#sideB)" stroke="#6d9bb5" stroke-opacity=".4"/>
+ <g transform="translate(1135 267)" fill="none" stroke-width="3">
+  <path d="M-95 34  -60 7 -25 18 10-28 45-7 82-48" stroke="#e3c47c" stroke-width="4"/>
+  <path d="M-95 48H95M-95 48V-58" stroke="#94c6df" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M-60 7v36M-25 18v25M10-28v71M45-7v50M82-48v91" stroke="#8bc3df" stroke-opacity=".55"/>
+  <circle cx="82" cy="-48" r="7" fill="#e5c57f" stroke="none" filter="url(#glow)"/>
+ </g>
+</g>
+<!-- upper floating panels -->
+<g class="lift2">
+ <path d="M655 40 800 -10 945 40 800 91Z" fill="url(#top)" stroke="#a9d6e9" stroke-opacity=".6"/>
+ <path d="M655 40V86L800 137V91Z" fill="#153d5b" stroke="#6d9bb5" stroke-opacity=".4"/>
+ <path d="M800 91V137L945 86V40Z" fill="#0b2035" stroke="#6d9bb5" stroke-opacity=".4"/>
+ <circle cx="800" cy="53" r="26" fill="#07182a" stroke="url(#gold)" stroke-width="2"/>
+ <path d="M787 64V41h7v17h12v6Zm27 0V41h-7v17h-12v6Z" fill="url(#gold)"/>
+</g>
+<!-- lower chips -->
+<g fill="#d7ecf6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">
+ <text x="270" y="468">INSTITUTIONS</text><text x="735" y="390">DATA &amp; INTELLIGENCE</text><text x="1210" y="468">MARKETS &amp; RISK</text>
+</g>
+<path d="M70 485H1530" stroke="#d9b66d" stroke-opacity=".35"/>
+<text x="800" y="505" text-anchor="middle" fill="#8caabd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="3">A CONNECTED MAP OF GLOBAL FINANCE</text>
+</svg>
