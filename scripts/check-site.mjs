@@ -502,7 +502,7 @@ for (const filePath of htmlFiles) {
   const description = metaContent(html, 'description', 'name');
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
   const robots = metaContent(html, 'robots', 'name') ?? '';
-  const isNoindex = /\\bnoindex\\b/i.test(robots);
+  const isNoindex = /\bnoindex\b/i.test(robots);
   const canonicalIsLocal = canonical?.startsWith(siteOrigin.origin + basePath + '/');
   if (canonicalIsLocal && relative !== '404.html') {
     if (isNoindex && sitemapLocations.has(canonical)) failures.push('Noindex page must not appear in sitemap: ' + canonical);
