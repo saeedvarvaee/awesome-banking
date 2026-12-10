@@ -284,8 +284,14 @@ async function checkPage(url) {
     }
 
     if (suffix === '' || suffix === '__root__') {
+      // Run the first-Tab assertion on a fresh document. Earlier mobile-menu
+      // interactions can leave browser focus state attached to a disclosure
+      // control even after blur(), which makes this check test the prior
+      // interaction sequence rather than the page's initial keyboard order.
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo(0, 0); });
+      await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'attached' });
+      await page.evaluate(() => window.scrollTo(0, 0));
       await page.keyboard.press('Tab');
       const focus = await page.evaluate(() => {
         const element = document.activeElement;
@@ -407,9 +413,14 @@ async function checkCourseCatalogue(locale) {
     const countLabel = page.locator('[data-count]');
     const visibleCount = async () => page.locator('[data-card]:visible').count();
     const verifyFilter = async (control, value, attribute, label, requireResults = false) => {
+      const expected = await cards.evaluateAll((nodes, args) =>
+        nodes.filter(node => node.getAttribute(args.attribute) === args.value).length,
+        { attribute, value },
+      );
       await control.selectOption(value);
       const visible = await visibleCount();
-      if (requireResults && visible < 1) fail(url, label + ' filter returned no records for expected populated value "' + value + '"');
+      if (requireResults && expected < 1) fail(url, label + ' option "' + value + '" has no matching source records');
+      if (visible !== expected) fail(url, label + ' filter returned ' + visible + ' records for "' + value + '", expected ' + expected);
       const matches = await page.locator('[data-card]:visible').evaluateAll((nodes, args) =>
         nodes.every(node => node.getAttribute(args.attribute) === args.value),
         { attribute, value },
@@ -422,21 +433,32 @@ async function checkCourseCatalogue(locale) {
     const options = async control => control.locator('option').evaluateAll(nodes =>
       nodes.map(node => node.value).filter(value => value && value !== 'all'),
     );
+    const resetFilters = async () => {
+      await Promise.all([
+        ...Object.values(controls).map(control => control.selectOption('all')),
+        search.fill(''),
+      ]);
+    };
     const formatOptions = await options(controls.format);
     const formatSummary = await page.locator('.format-stat strong').allTextContents();
+    await resetFilters();
     for (const [index, value] of formatOptions.entries()) {
       await verifyFilter(controls.format, value, 'data-format', 'learning format', value === 'simulation' || value === 'course');
       if (Number(formatSummary[index]) !== await visibleCount()) fail(url, 'format summary count does not match records for "' + value + '"');
     }
+    await resetFilters();
     for (const value of await options(controls.topic)) {
       await verifyFilter(controls.topic, value, 'data-topic', 'subject');
     }
+    await resetFilters();
     for (const value of await options(controls.provider)) {
       await verifyFilter(controls.provider, value, 'data-provider', 'provider', true);
     }
+    await resetFilters();
     for (const value of await options(controls.certificate)) {
       await verifyFilter(controls.certificate, value, 'data-certificate', 'certificate status');
     }
+    await resetFilters();
     for (const value of await options(controls.access)) {
       await verifyFilter(controls.access, value, 'data-access', 'course access');
     }
