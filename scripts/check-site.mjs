@@ -12,6 +12,7 @@ const basePath = '/awesome-banking';
 const failures = [];
 let checkedLinks = 0;
 let checkedSeoDocuments = 0;
+let sitemapLocations = new Set();
 
 const localeRegistry = await loadLocaleRegistry();
 const locales = localeRegistry.map((locale) => locale.code);
@@ -389,6 +390,7 @@ const sitemapPath = path.join(distRoot, 'sitemap.xml');
 if (await exists(sitemapPath)) {
   const sitemap = await readFile(sitemapPath, 'utf8');
   const locations = sitemap.split('<loc>').slice(1).map((entry) => entry.split('</loc>')[0]);
+  sitemapLocations = new Set(locations);
   const sitemapEntries = sitemap.split('<url>').slice(1).map((entry) => entry.split('</url>')[0]);
   const expectedUrls = new Set([
     siteOrigin.origin + basePath + '/',
@@ -499,6 +501,13 @@ for (const filePath of htmlFiles) {
   if (!title) failures.push('Missing title in ' + relative);
   const description = metaContent(html, 'description', 'name');
   const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"[^>]*>/i)?.[1];
+  const robots = metaContent(html, 'robots', 'name') ?? '';
+  const isNoindex = /\\bnoindex\\b/i.test(robots);
+  const canonicalIsLocal = canonical?.startsWith(siteOrigin.origin + basePath + '/');
+  if (canonicalIsLocal && relative !== '404.html') {
+    if (isNoindex && sitemapLocations.has(canonical)) failures.push('Noindex page must not appear in sitemap: ' + canonical);
+    if (!isNoindex && !sitemapLocations.has(canonical)) failures.push('Indexable canonical page is missing from sitemap: ' + canonical);
+  }
   if (relative === '404.html') {
     if (canonical !== 'https://saeedvarvaee.github.io/awesome-banking/404.html') failures.push('404 fallback must use its real static-file canonical URL.');
     if (!/\bnoindex\b/i.test(metaContent(html, 'robots', 'name') ?? '')) failures.push('404 fallback must be excluded from search indexing.');
