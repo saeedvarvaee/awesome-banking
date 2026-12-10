@@ -4,7 +4,7 @@
   "reviewStatus": "pending-native-speaker-review",
   "sourceCategoryCount": 35,
   "sourceTopicCount": 659,
-  "sourceResourceCount": 677,
+  "sourceResourceCount": 688,
   "locales": {
     "fa": {
       "banking-fundamentals": {
@@ -5911,7 +5911,18 @@
       "eu-psd3-procedure": "فرایند قانون‌گذاری دستورالعمل PSD3",
       "eu-psr-procedure": "فرایند قانون‌گذاری مقررات خدمات پرداخت",
       "eu-fida-procedure": "فرایند قانون‌گذاری چارچوب دسترسی به داده‌های مالی",
-      "bis-project-aperta-report": "گزارش نهایی پروژه آپرتا"
+      "bis-project-aperta-report": "گزارش نهایی پروژه آپرتا",
+      "tradingview": "TradingView",
+      "koyfin": "Koyfin",
+      "finviz": "Finviz",
+      "bloomberg-markets": "Bloomberg Markets",
+      "reuters-news-lseg": "Reuters News for Financial Professionals",
+      "financial-times-markets": "Financial Times Markets",
+      "sp-dow-jones-indices": "S&P Dow Jones Indices",
+      "nasdaq-indexes": "Nasdaq Indexes",
+      "msci-indexes": "MSCI Indexes",
+      "ftse-russell-indices": "FTSE Russell Indices",
+      "cboe-vix-index": "Cboe Volatility Index (VIX)"
     },
     "ar": {
       "imf-online-learning": "التعلم عبر الإنترنت الخاص بصندوق النقد الدولي",
@@ -6590,7 +6601,18 @@
       "eu-psd3-procedure": "الإجراء التشريعي للتوجيه PSD3",
       "eu-psr-procedure": "الإجراء التشريعي للائحة خدمات الدفع",
       "eu-fida-procedure": "الإجراء التشريعي لإطار الوصول إلى البيانات المالية",
-      "bis-project-aperta-report": "التقرير النهائي لمشروع أبيرتا"
+      "bis-project-aperta-report": "التقرير النهائي لمشروع أبيرتا",
+      "tradingview": "TradingView",
+      "koyfin": "Koyfin",
+      "finviz": "Finviz",
+      "bloomberg-markets": "Bloomberg Markets",
+      "reuters-news-lseg": "Reuters News for Financial Professionals",
+      "financial-times-markets": "Financial Times Markets",
+      "sp-dow-jones-indices": "S&P Dow Jones Indices",
+      "nasdaq-indexes": "Nasdaq Indexes",
+      "msci-indexes": "MSCI Indexes",
+      "ftse-russell-indices": "FTSE Russell Indices",
+      "cboe-vix-index": "Cboe Volatility Index (VIX)"
     },
     "zh-cn": {
       "imf-online-learning": "国际货币基金组织在线学习",
@@ -7269,7 +7291,18 @@
       "eu-psd3-procedure": "PSD3 指令立法程序",
       "eu-psr-procedure": "支付服务条例立法程序",
       "eu-fida-procedure": "金融数据访问框架立法程序",
-      "bis-project-aperta-report": "Aperta 项目最终报告"
+      "bis-project-aperta-report": "Aperta 项目最终报告",
+      "tradingview": "TradingView",
+      "koyfin": "Koyfin",
+      "finviz": "Finviz",
+      "bloomberg-markets": "Bloomberg Markets",
+      "reuters-news-lseg": "Reuters News for Financial Professionals",
+      "financial-times-markets": "Financial Times Markets",
+      "sp-dow-jones-indices": "S&P Dow Jones Indices",
+      "nasdaq-indexes": "Nasdaq Indexes",
+      "msci-indexes": "MSCI Indexes",
+      "ftse-russell-indices": "FTSE Russell Indices",
+      "cboe-vix-index": "Cboe Volatility Index (VIX)"
     },
     "es": {
       "imf-online-learning": "Aprendizaje en línea del FMI",
@@ -7948,7 +7981,18 @@
       "eu-psd3-procedure": "Procedimiento legislativo de la Directiva PSD3",
       "eu-psr-procedure": "Procedimiento legislativo del Reglamento de Servicios de Pago",
       "eu-fida-procedure": "Procedimiento legislativo del marco de acceso a datos financieros",
-      "bis-project-aperta-report": "Informe final del proyecto Aperta"
+      "bis-project-aperta-report": "Informe final del proyecto Aperta",
+      "tradingview": "TradingView",
+      "koyfin": "Koyfin",
+      "finviz": "Finviz",
+      "bloomberg-markets": "Bloomberg Markets",
+      "reuters-news-lseg": "Reuters News for Financial Professionals",
+      "financial-times-markets": "Financial Times Markets",
+      "sp-dow-jones-indices": "S&P Dow Jones Indices",
+      "nasdaq-indexes": "Nasdaq Indexes",
+      "msci-indexes": "MSCI Indexes",
+      "ftse-russell-indices": "FTSE Russell Indices",
+      "cboe-vix-index": "Cboe Volatility Index (VIX)"
     },
     "hi": {
       "imf-online-learning": "आईएमएफ ऑनलाइन लर्निंग",
@@ -8627,7 +8671,18 @@
       "eu-psd3-procedure": "PSD3 निर्देश का विधायी प्रक्रिया रिकॉर्ड",
       "eu-psr-procedure": "भुगतान सेवा विनियमन की विधायी प्रक्रिया",
       "eu-fida-procedure": "वित्तीय डेटा पहुँच ढाँचे की विधायी प्रक्रिया",
-      "bis-project-aperta-report": "प्रोजेक्ट अपर्टा की अंतिम रिपोर्ट"
+      "bis-project-aperta-report": "प्रोजेक्ट अपर्टा की अंतिम रिपोर्ट",
+      "tradingview": "TradingView",
+      "koyfin": "Koyfin",
+      "finviz": "Finviz",
+      "bloomberg-markets": "Bloomberg Markets",
+      "reuters-news-lseg": "Reuters News for Financial Professionals",
+      "financial-times-markets": "Financial Times Markets",
+      "sp-dow-jones-indices": "S&P Dow Jones Indices",
+      "nasdaq-indexes": "Nasdaq Indexes",
+      "msci-indexes": "MSCI Indexes",
+      "ftse-russell-indices": "FTSE Russell Indices",
+      "cboe-vix-index": "Cboe Volatility Index (VIX)"
     },
     "fr": {
       "imf-online-learning": "Apprentissage en ligne du FMI",
@@ -9306,7 +9361,18 @@
       "eu-psd3-procedure": "Procédure législative de la directive PSD3",
       "eu-psr-procedure": "Procédure législative du règlement sur les services de paiement",
       "eu-fida-procedure": "Procédure législative du cadre d’accès aux données financières",
-      "bis-project-aperta-report": "Rapport final du projet Aperta"
+      "bis-project-aperta-report": "Rapport final du projet Aperta",
+      "tradingview": "TradingView",
+      "koyfin": "Koyfin",
+      "finviz": "Finviz",
+      "bloomberg-markets": "Bloomberg Markets",
+      "reuters-news-lseg": "Reuters News for Financial Professionals",
+      "financial-times-markets": "Financial Times Markets",
+      "sp-dow-jones-indices": "S&P Dow Jones Indices",
+      "nasdaq-indexes": "Nasdaq Indexes",
+      "msci-indexes": "MSCI Indexes",
+      "ftse-russell-indices": "FTSE Russell Indices",
+      "cboe-vix-index": "Cboe Volatility Index (VIX)"
     }
   },
   "sourceFingerprints": {
@@ -10024,7 +10090,18 @@
       "eu-psd3-procedure": "7f76570d02620bc9",
       "eu-psr-procedure": "bf4ce8fcb3179006",
       "eu-fida-procedure": "6dbc18de317f4030",
-      "bis-project-aperta-report": "d8b1444c9d08167b"
+      "bis-project-aperta-report": "d8b1444c9d08167b",
+      "tradingview": "cbee3760b9ab1db3",
+      "koyfin": "055243e2305a18a3",
+      "finviz": "981471cf8c038aef",
+      "bloomberg-markets": "5992e851f8fa8913",
+      "reuters-news-lseg": "4c51dc873e8811fc",
+      "financial-times-markets": "f58d7baf385854e7",
+      "sp-dow-jones-indices": "000af277790bf702",
+      "nasdaq-indexes": "a31f669720dde94d",
+      "msci-indexes": "a56993531bd232f9",
+      "ftse-russell-indices": "690a9d46f172cd4a",
+      "cboe-vix-index": "767290795ec0b99d"
     }
   }
 }
