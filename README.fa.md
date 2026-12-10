@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="public/brand/repository-homepage-3d.svg" alt="تصویر سه‌بعدی شبکه مالی با کره شیشه‌ای، نهادهای مالی و زیرساخت‌های به‌هم‌پیوسته." width="100%" />
+</picture></a>
 
 # AWESOME BANKING
 
@@ -8,24 +11,31 @@
 
 ### دانشنامه جهانی بانکداری و فناوری‌های مالی
 
-**سامانه‌ای دانش‌باز و چندزبانه برای شناخت، پژوهش و توسعه در اکوسیستم بانکداری و خدمات مالی جهان.**
+**نقشه‌ای گزینش‌شده، ساختاریافته و چندزبانه از اکوسیستم بانکداری و نظام مالی جهان.**
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="نمای سه‌بعدی شبکه هوشمندی مالی جهان" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-financial-architecture.svg" alt="تصویر ایزومتریک از معماری به‌هم‌پیوسته نظام مالی." width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=مرکز%20دانش%20زنده)](https://saeedvarvaee.github.io/awesome-banking/fa/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=%D8%B3%D8%A7%D8%AE%D8%AA)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%D9%85%D8%AC%D9%88%D8%B2)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=آخرین%20تغییر)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+<p align="center">
+
+[![وب‌سایت](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Ffa%2F&label=%D9%88%D8%A8%E2%80%8C%D8%B3%D8%A7%DB%8C%D8%AA&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/fa/)
+[![ساخت](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%D8%B3%D8%A7%D8%AE%D8%AA&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![مجوز](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%D9%85%D8%AC%D9%88%D8%B2&style=for-the-badge)](LICENSE)
+[![ستاره‌ها](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%D8%B3%D8%AA%D8%A7%D8%B1%D9%87%E2%80%8C%D9%87%D8%A7&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![آخرین تغییر](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%D8%A2%D8%AE%D8%B1%DB%8C%D9%86%20%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+</p>
 
 **۳۵ حوزه دانش** · **۷ نسخه زبانی** · **۱۴۰ رکورد نرم‌افزار** · **۱۳۲ مخزن یکتا**
 
-[ورود به مرکز دانش فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مخزن](https://github.com/saeedvarvaee/awesome-banking) · [مشارکت](CONTRIBUTING.md) · [گزارش مشکل](https://github.com/saeedvarvaee/awesome-banking/issues)
+[وب‌سایت فارسی](https://saeedvarvaee.github.io/awesome-banking/fa/) · [مرکز دانش](https://saeedvarvaee.github.io/awesome-banking/fa/knowledge/) · [کتابخانه منابع](https://saeedvarvaee.github.io/awesome-banking/fa/resources/) · [مخزن GitHub](https://github.com/saeedvarvaee/awesome-banking) · [مشارکت در پروژه](CONTRIBUTING.md)
 
 [English](README.md) · **فارسی** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 
 ---
-
 ## درباره پروژه
 
 Awesome Banking یک پروژه دانش‌باز و مستقل برای سازمان‌دهی دانش بانکداری، خدمات مالی، اقتصاد پولی، مقررات، مدیریت ریسک، زیرساخت‌های مالی و فناوری‌های نوظهور است.
