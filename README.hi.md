@@ -14,11 +14,11 @@
 
 <a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="वैश्विक वित्तीय इंटेलिजेंस नेटवर्क का त्रि-आयामी दृश्य" width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20KNOWLEDGE%20HUB)](https://saeedvarvaee.github.io/awesome-banking/hi/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=लाइव%20ज्ञान%20केंद्र)](https://saeedvarvaee.github.io/awesome-banking/hi/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%A1)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=अंतिम%20कमिट)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
-**35 knowledge domains** · **7 language editions** · **140 software records** · **132 distinct repositories**
+**35 ज्ञान क्षेत्र** · **7 भाषा संस्करण** · **140 सॉफ़्टवेयर रिकॉर्ड** · **132 अलग-अलग रिपॉज़िटरी**
 
-[हिन्दी ज्ञान केंद्र देखें](https://saeedvarvaee.github.io/awesome-banking/hi/) · [Repository](https://github.com/saeedvarvaee/awesome-banking) · [Contributing](CONTRIBUTING.md) · [Issues](https://github.com/saeedvarvaee/awesome-banking/issues)
+[हिन्दी ज्ञान केंद्र देखें](https://saeedvarvaee.github.io/awesome-banking/hi/) · [रिपॉज़िटरी](https://github.com/saeedvarvaee/awesome-banking) · [योगदान](CONTRIBUTING.md) · [समस्या रिपोर्ट](https://github.com/saeedvarvaee/awesome-banking/issues)
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · **हिन्दी** · [Français](README.fr.md)
 
