@@ -36,6 +36,7 @@
 </div>
 
 ---
+
 ## What this project is
 
 Awesome Banking is an independently maintained, open-source knowledge hub for the institutions, markets, rules, operations, technologies and research that shape banking.
