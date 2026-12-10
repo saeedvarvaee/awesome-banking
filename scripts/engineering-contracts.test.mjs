@@ -64,7 +64,7 @@ test('workflow sources avoid pull_request_target and broad write-all permissions
 test('quality gate audits the exact lockfile dependency tree after npm ci', async () => {
   const pkg = await readJson('package.json');
   const workflow = await read('.github/workflows/quality-gate.yml');
-  assert.equal(pkg.scripts?.['security:audit'], 'npm audit --audit-level=high');
+  assert.equal(pkg.scripts?.['security:audit'], 'npm audit --audit-level=moderate');
   assert.match(workflow, /npm ci --no-audit --no-fund/);
   assert.match(workflow, /name: Audit the locked dependency tree for high and critical advisories[\s\S]*?run: npm run security:audit/);
 });
