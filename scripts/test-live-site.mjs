@@ -349,6 +349,7 @@ async function checkCourseCatalogue(locale) {
     const countLabel = page.locator('[data-count]');
     const visibleCount = async () => page.locator('[data-card]:visible').count();
     const verifyFilter = async (control, value, attribute, label, requireResults = false) => {
+      await Promise.all(Object.values(controls).filter(candidate => candidate !== control).map(candidate => candidate.selectOption('all')));
       await control.selectOption(value);
       const visible = await visibleCount();
       if (requireResults && visible < 1) fail(url, label + ' filter returned no records for expected populated value "' + value + '"');
