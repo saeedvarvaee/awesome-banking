@@ -290,6 +290,48 @@ async function checkPage(url) {
       }
     }
 
+    if (locale === 'en' && suffix === 'risk-lab/') {
+      const editable = {
+        cet1: '150',
+        additionalTier1: '30',
+        tier2: '25',
+        rwa: '1400',
+        conservationBuffer: '0.03',
+        eligibleHqla: '210',
+        cashOutflows: '260',
+        cashInflows: '80',
+        availableStableFunding: '800',
+        requiredStableFunding: '720',
+        pd: '0.04',
+        lgd: '0.5',
+        ead: '600',
+        adversePdMultiplier: '2',
+        adverseRwaIncrease: '0.1',
+        adverseDepositRunoff: '0.2',
+        severePdMultiplier: '3',
+        severeRwaIncrease: '0.2',
+        severeDepositRunoff: '0.35',
+      };
+      for (const [field, value] of Object.entries(editable)) {
+        await page.locator('[data-field="' + field + '"]').fill(value);
+      }
+      await page.locator('[data-reset]').click();
+      const expected = {
+        cet1: '125', additionalTier1: '18', tier2: '22', rwa: '1200',
+        conservationBuffer: '0.025', eligibleHqla: '180', cashOutflows: '240',
+        cashInflows: '70', availableStableFunding: '760', requiredStableFunding: '700',
+        pd: '0.025', lgd: '0.42', ead: '500', adversePdMultiplier: '1.5',
+        adverseRwaIncrease: '0.08', adverseDepositRunoff: '0.12',
+        severePdMultiplier: '2.2', severeRwaIncrease: '0.16', severeDepositRunoff: '0.25',
+      };
+      for (const [field, value] of Object.entries(expected)) {
+        const actual = await page.locator('[data-field="' + field + '"]').inputValue();
+        if (actual !== value) fail(url, 'Risk Lab reset did not restore ' + field + ': expected ' + value + ', received ' + actual);
+      }
+      const cet1Ratio = await page.locator('[data-result="cet1Ratio"]').textContent();
+      if (!cet1Ratio?.includes('10.42')) fail(url, 'Risk Lab reset did not restore the baseline CET1 ratio: ' + cet1Ratio);
+    }
+
     if (suffix === '' || suffix === '__root__') {
       // Use a clean document and explicitly place focus at the document start.
       await page.goto(url, { waitUntil: 'load', timeout: 25000 });
