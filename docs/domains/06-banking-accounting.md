@@ -164,6 +164,14 @@ A bank-specific learning and research domain covering transaction-level bookkeep
 
 **Analysis and data**
 - [Microsoft Excel](https://support.microsoft.com/excel) — reconciliations, Power Query, pivot tables and financial models.
+**Excel and financial reporting practice**
+- [Microsoft Excel training](https://support.microsoft.com/en-us/excel) — official learning and support for formulas, tables, PivotTables, charts and data workflows.
+- [Power Query and Power Pivot in Excel](https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel) — data preparation, reusable transformations, data models and DAX measures.
+- [ExcelJet function reference](https://exceljet.net/functions) — concise syntax and worked examples for financial, statistical, date and lookup functions.
+- [Excel Campus](https://www.excelcampus.com/free-training/) — practical Excel, PivotTable, Power Query, Power Pivot and VBA tutorials; some structured courses are paid.
+
+For bank analysis, keep source data, assumptions, calculations and presentation outputs separate. Reconcile totals to audited or regulatory statements, document units and sign conventions, and test formulas with independent checks before using a workbook for decisions.
+
 - [Power BI](https://learn.microsoft.com/power-bi/) — KPI dashboards and management reporting.
 - [Python](https://www.python.org/) and [pandas](https://pandas.pydata.org/) — reproducible financial-data analysis.
 - [SQLBolt](https://sqlbolt.com/) — interactive SQL foundations.
