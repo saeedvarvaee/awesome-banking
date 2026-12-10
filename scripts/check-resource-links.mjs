@@ -1,4 +1,5 @@
 import { readFile, mkdir, writeFile, appendFile } from 'node:fs/promises';
+import { fetchResourceLinkResponse } from './lib/link-audit-http.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -97,10 +98,7 @@ const queue = [...unique], results = []; const concurrency = 8;
 async function check(entry) {
   const started = Date.now();
   try {
-    let response = await fetch(entry.url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(18000), headers: { 'User-Agent': 'Awesome-Banking-Link-Monitor/2.0 (+https://github.com/saeedvarvaee/awesome-banking)' } });
-    if ([400,403,404,405,410,429].includes(response.status) || (entry.linkType === 'image' && !response.headers.get('content-type')?.startsWith('image/'))) {
-      response = await fetch(entry.url, { method: 'GET', redirect: 'follow', signal: AbortSignal.timeout(18000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; Awesome-Banking-Link-Monitor/2.0)', Range: 'bytes=0-1023' } });
-    }
+    const response = await fetchResourceLinkResponse(entry.url, { isImage: entry.linkType === 'image' });
     const status = response.status, contentType = response.headers.get('content-type') ?? '';
     const outcome = status >= 200 && status < 400 && (entry.linkType !== 'image' || !contentType || contentType.startsWith('image/')) ? 'ok'
       : [404,410].includes(status) ? 'broken' : status >= 500 ? 'transient'
