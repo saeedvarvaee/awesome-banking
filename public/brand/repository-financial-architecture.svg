@@ -18,7 +18,7 @@
 <path d="M250 360 800 168 1350 360 800 475Z" fill="none" stroke="#80b8d5" stroke-opacity=".18"/>
 <path d="M390 360 800 217 1210 360 800 445Z" fill="none" stroke="#d7b66f" stroke-opacity=".18"/>
 <!-- connection backbone -->
-<g fill="none" stroke="#8dc9e7" stroke-opacity=".72" stroke-width="2.5"><path d="M800 180 470 265 275 342M800 180 1125 265 1325 342M470 265 800 355 1125 265" >/><path d="M800 180V355" stroke="#e0c17b" stroke-opacity=".65" >/></g>
+<g fill="none" stroke="#8dc9e7" stroke-opacity=".72" stroke-width="2.5"><path d="M800 180 470 265 275 342M800 180 1125 265 1325 342M470 265 800 355 1125 265"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path><path d="M800 180V355" stroke="#e0c17b" stroke-opacity=".65"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path></g>
 <g fill="#f3d48f" filter="url(#glow)"><circle cx="800" cy="180" r="6"/><circle cx="470" cy="265" r="5"/><circle cx="1125" cy="265" r="5"/><circle cx="275" cy="342" r="5"/><circle cx="1325" cy="342" r="5"/><circle cx="800" cy="355" r="6"/></g>
 <!-- left platform: banking -->
 <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="6s" repeatCount="indefinite"/>
