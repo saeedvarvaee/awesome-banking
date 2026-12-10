@@ -5612,6 +5612,14 @@ const summaries: Record<string, ResourceSummary> = {
     "hi": "Guy in a Cube एक स्वतंत्र चैनल है जो Power BI और Microsoft Fabric पर केंद्रित है। इसमें डेटा मॉडलिंग, DAX, Power Query, रिपोर्ट डिज़ाइन, प्रदर्शन अनुकूलन, प्रकाशन और वर्कस्पेस प्रबंधन के ट्यूटोरियल हैं।",
     "fr": "Chaîne indépendante consacrée à Power BI et Microsoft Fabric, avec des tutoriels sur la modélisation des données, DAX, Power Query, la conception de rapports, l’optimisation des performances, la publication et la gestion des espaces de travail."
   },
+  'sqlbi-youtube': {
+    fa: "کانال رسمی SQLBI با آموزش‌های DAX، مدل‌سازی داده و Power BI، شامل ویدئوهای مقدماتی رایگان، تحلیل‌های پیشرفته و توضیح رفتار موتور تحلیلی.",
+    ar: "القناة الرسمية لـSQLBI التي تقدم شروحات في DAX ونمذجة البيانات وPower BI، بما في ذلك فيديوهات تمهيدية مجانية وتحليلات متقدمة وشرح سلوك محرك التحليل.",
+    'zh-cn': "SQLBI 官方频道，提供 DAX、数据建模和 Power BI 教程，包括免费的入门视频、高级分析以及分析引擎行为讲解。",
+    es: "Canal oficial de SQLBI con tutoriales de DAX, modelado de datos y Power BI, incluidos vídeos introductorios gratuitos, análisis avanzados y explicaciones del motor analítico.",
+    hi: "SQLBI का आधिकारिक चैनल, जिसमें DAX, डेटा मॉडलिंग और Power BI के ट्यूटोरियल, मुफ़्त शुरुआती वीडियो, उन्नत विश्लेषण तथा एनालिटिक्स इंजन के व्यवहार की व्याख्या शामिल है।",
+    fr: "Chaîne officielle SQLBI proposant des tutoriels sur DAX, la modélisation des données et Power BI, avec vidéos d’introduction gratuites, analyses avancées et explications du moteur analytique."
+  },
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
