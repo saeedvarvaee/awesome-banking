@@ -130,6 +130,30 @@ This domain is not a trading-strategy list. It connects instrument mechanics, is
 | Bloomberg / LSEG / FactSet | Professional market data, analytics and workflow | Commercial licences and entitlements apply |
 | Exchange feeds | Executable venue data and reference information | Exchange-specific licensing, latency and coverage apply |
 
+### 10.10.1 Professional market intelligence, news and benchmark sources
+
+**Market workspaces and screening**
+
+- [TradingView](https://www.tradingview.com/features/) — charting, market screeners, company fundamentals, financial statements, economic calendars and macro dashboards. Real-time data, exchange coverage and advanced features depend on the market and subscription.
+- [Koyfin](https://www.koyfin.com/) — global market dashboards, company financials, estimates, equity and ETF screening, yields, currencies, commodities, macro data and portfolio analytics. Free and paid plans have different data depth and limits.
+- [Finviz](https://finviz.com/) — equity screening with fundamental, technical and descriptive filters, financial ratios, heatmaps and market snapshots. Its strongest coverage is US-listed securities; paid features differ from the free service.
+
+**Financial news and market context**
+
+- [Bloomberg Markets](https://www.bloomberg.com/markets/) — public market news and coverage of equities, fixed income, FX, commodities, ETFs and deals. This is distinct from the licensed Bloomberg Terminal service.
+- [Reuters News for Financial Professionals](https://www.lseg.com/en/reuters-news) — Reuters financial-news service distributed through LSEG products and professional workflows. Access and redistribution are governed by customer agreements.
+- [Financial Times Markets](https://www.ft.com/markets) — global market reporting and analysis across equities, bonds, currencies, commodities and investment themes. Subscription and data entitlements vary.
+
+**Index administrators and benchmark methodology**
+
+- [S&P Dow Jones Indices](https://www.spglobal.com/spdji/en/) — official index information and methodologies for the S&P 500, Dow Jones and other equity, fixed-income and commodity benchmarks.
+- [Nasdaq Indexes](https://indexes.nasdaq.com/) — official index profiles, performance, composition, methodology and index-linked product information, including the Nasdaq-100.
+- [MSCI Indexes](https://www.msci.com/indexes) — global equity, fixed-income, factor, climate, ESG and thematic benchmarks, with index profiles, factsheets and methodology resources.
+- [FTSE Russell Indices](https://www.lseg.com/en/ftse-russell/indices) — global equity, fixed-income, real-estate, infrastructure and thematic index families and benchmark resources.
+- [Cboe Volatility Index (VIX)](https://www.cboe.com/tradable_products/vix/) — official VIX index resources and methodology. VIX is derived from S&P 500 option prices and represents market-implied expected volatility over a 30-day horizon.
+
+Use index-provider pages for definitions, methodology and benchmark governance. A public index page does not automatically grant rights to redistribute index levels, constituents or derived data.
+
 ### 10.11 Books, courses and learning resources
 
 **Core textbooks**
