@@ -38,7 +38,7 @@
     "check:action-pins": "node scripts/check-action-pins.mjs",
     "check:translation-bridge": "node scripts/check-translation-bridge.mjs",
     "resolve:book-covers": "python scripts/resolve-book-covers.py",
-    "security:audit": "npm audit --audit-level=high",
+    "security:audit": "npm audit --audit-level=moderate",
     "test:browser": "node scripts/test-live-site.mjs",
     "check:capabilities": "node scripts/check-capability-status.mjs"
   },
@@ -52,5 +52,8 @@
     "typescript": "5.9.3",
     "@axe-core/playwright": "4.10.2",
     "playwright-core": "1.56.1"
+  },
+  "overrides": {
+    "css-what": "8.1.0"
   }
 }
