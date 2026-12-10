@@ -1,31 +1,41 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="public/brand/repository-homepage-3d.svg" alt="三维金融网络视觉，包含玻璃质感地球、金融机构节点和互联基础设施。" width="100%" />
+</picture></a>
 
 # AWESOME BANKING
 
 <div dir="auto">
 
-### 全球银行业知识与金融科技中心
+### 全球银行业知识与金融科技百科
 
-**一个开放的多语言知识体系，用于探索、研究和构建全球银行业与金融服务生态。**
+**面向全球银行与金融体系的精选、结构化、多语言知识地图。**
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="全球金融智能网络三维视觉" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-financial-architecture.svg" alt="互联金融基础设施的等距三维插图。" width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=实时知识中心)](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=%E6%9E%84%E5%BB%BA)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E8%AE%B8%E5%8F%AF%E8%AF%81)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=最近提交)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+<p align="center">
+
+[![网站](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fzh-cn%2F&label=%E7%BD%91%E7%AB%99&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/zh-cn/)
+[![构建](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%E6%9E%84%E5%BB%BA&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![许可证](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E8%AE%B8%E5%8F%AF%E8%AF%81&style=for-the-badge)](LICENSE)
+[![星标](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%E6%98%9F%E6%A0%87&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![最近提交](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+</p>
 
 **35 个知识领域** · **7 种语言版本** · **140 条软件记录** · **132 个独立代码库**
 
-[进入中文知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [代码仓库](https://github.com/saeedvarvaee/awesome-banking) · [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/saeedvarvaee/awesome-banking/issues)
+[中文网站](https://saeedvarvaee.github.io/awesome-banking/zh-cn/) · [知识中心](https://saeedvarvaee.github.io/awesome-banking/zh-cn/knowledge/) · [资源库](https://saeedvarvaee.github.io/awesome-banking/zh-cn/resources/) · [GitHub 仓库](https://github.com/saeedvarvaee/awesome-banking) · [参与贡献](CONTRIBUTING.md)
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · **简体中文** · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
 
 </div>
 
 ---
-
 ## 项目简介
 
 Awesome Banking 是一个独立的开放知识项目，旨在系统整理银行业务、金融服务、货币经济学、监管、风险管理、金融基础设施及新兴技术领域的知识。
