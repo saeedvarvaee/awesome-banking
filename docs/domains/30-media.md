@@ -38,6 +38,12 @@ A curated international media directory for banking, central banking, financial 
 - [Brookings Institution](https://www.youtube.com/@BrookingsInstitution) — Economic policy, financial regulation, development, central banking and public-policy debates.
 - [Institute of International Finance](https://www.iif.com/) — Global banking, capital markets, sovereign risk, sustainable finance and financial-industry research.
 
+### Financial news desks and market coverage
+
+- [Bloomberg Markets](https://www.bloomberg.com/markets/) — market news and reporting across equities, fixed income, currencies, commodities, ETFs and deals. Some content requires a subscription.
+- [Reuters News for Financial Professionals](https://www.lseg.com/en/reuters-news) — Reuters reporting and financial-news services delivered through LSEG professional products; access and redistribution are contract-dependent.
+- [Financial Times Markets](https://www.ft.com/markets) — global market reporting, analysis and coverage of equities, bonds, currencies, commodities and investment themes. Subscription conditions apply.
+
 ### Banking and Financial Industry Media
 
 - [The Banker](https://www.thebanker.com/) — International banking, bank rankings, financial institutions, regulation, technology and executive interviews.
