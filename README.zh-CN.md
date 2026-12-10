@@ -1,8 +1,8 @@
 <div align="center">
 
 <a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-homepage-3d-mobile.svg" />
-  <img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-homepage-3d.svg" alt="三维金融网络视觉，包含玻璃质感地球、金融机构节点和互联基础设施。" width="100%" />
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-homepage-3d.svg" alt="三维金融网络视觉，包含玻璃质感地球、金融机构节点和互联基础设施。" width="100%" />
 </picture></a>
 
 # AWESOME BANKING
@@ -15,7 +15,7 @@
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-financial-architecture.svg" alt="互联金融基础设施的等距三维插图。" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-financial-architecture.svg" alt="互联金融基础设施的等距三维插图。" width="100%" /></a>
 
 <p align="center">
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
-  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-homepage-3d-mobile.svg" />
-  <img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-homepage-3d.svg" alt="कांच जैसे ग्लोब, वित्तीय संस्थानों के नोड और जुड़े हुए बुनियादी ढांचे वाला त्रि-आयामी वित्तीय नेटवर्क।" width="100%" />
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-homepage-3d.svg" alt="कांच जैसे ग्लोब, वित्तीय संस्थानों के नोड और जुड़े हुए बुनियादी ढांचे वाला त्रि-आयामी वित्तीय नेटवर्क।" width="100%" />
 </picture></a>
 
 # AWESOME BANKING
@@ -15,7 +15,7 @@
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/c7ab901dabe436cccc178c2e3178af2e92ffa08c/public/brand/repository-financial-architecture.svg" alt="परस्पर जुड़े वित्तीय ढांचे का आइसोमेट्रिक चित्रण।" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-financial-architecture.svg" alt="परस्पर जुड़े वित्तीय ढांचे का आइसोमेट्रिक चित्रण।" width="100%" /></a>
 
 <p align="center">
 
