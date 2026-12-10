@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="public/brand/repository-homepage-3d.svg" alt="कांच जैसे ग्लोब, वित्तीय संस्थानों के नोड और जुड़े हुए बुनियादी ढांचे वाला त्रि-आयामी वित्तीय नेटवर्क।" width="100%" />
+</picture></a>
 
 # AWESOME BANKING
 
@@ -8,24 +11,31 @@
 
 ### वैश्विक बैंकिंग ज्ञान और वित्तीय प्रौद्योगिकी केंद्र
 
-**वैश्विक बैंकिंग और वित्तीय सेवा पारिस्थितिकी तंत्र को समझने, शोध करने और विकसित करने के लिए एक खुली, बहुभाषी ज्ञान प्रणाली।**
+**वैश्विक बैंकिंग और वित्तीय पारिस्थितिकी तंत्र का चयनित, व्यवस्थित और बहुभाषी ज्ञान-मानचित्र।**
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="वैश्विक वित्तीय इंटेलिजेंस नेटवर्क का त्रि-आयामी दृश्य" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-financial-architecture.svg" alt="परस्पर जुड़े वित्तीय ढांचे का आइसोमेट्रिक चित्रण।" width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=लाइव%20ज्ञान%20केंद्र)](https://saeedvarvaee.github.io/awesome-banking/hi/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%A1)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=अंतिम%20कमिट)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+<p align="center">
+
+[![वेबसाइट](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fhi%2F&label=%E0%A4%B5%E0%A5%87%E0%A4%AC%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/hi/)
+[![बिल्ड](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%A1&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![लाइसेंस](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8&style=for-the-badge)](LICENSE)
+[![स्टार](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%B0&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![अंतिम कमिट](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE%20%E0%A4%95%E0%A4%AE%E0%A4%BF%E0%A4%9F&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+</p>
 
 **35 ज्ञान क्षेत्र** · **7 भाषा संस्करण** · **140 सॉफ़्टवेयर रिकॉर्ड** · **132 अलग-अलग रिपॉज़िटरी**
 
-[हिन्दी ज्ञान केंद्र देखें](https://saeedvarvaee.github.io/awesome-banking/hi/) · [रिपॉज़िटरी](https://github.com/saeedvarvaee/awesome-banking) · [योगदान](CONTRIBUTING.md) · [समस्या रिपोर्ट](https://github.com/saeedvarvaee/awesome-banking/issues)
+[हिन्दी वेबसाइट](https://saeedvarvaee.github.io/awesome-banking/hi/) · [ज्ञान केंद्र](https://saeedvarvaee.github.io/awesome-banking/hi/knowledge/) · [संसाधन पुस्तकालय](https://saeedvarvaee.github.io/awesome-banking/hi/resources/) · [GitHub रिपॉज़िटरी](https://github.com/saeedvarvaee/awesome-banking) · [परियोजना में योगदान](CONTRIBUTING.md)
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · **हिन्दी** · [Français](README.fr.md)
 
 </div>
 
 ---
-
 ## परियोजना के बारे में
 
 Awesome Banking एक स्वतंत्र ओपन-नॉलेज परियोजना है, जिसका उद्देश्य बैंकिंग, वित्तीय सेवाओं, मौद्रिक अर्थशास्त्र, विनियमन, जोखिम प्रबंधन, वित्तीय अवसंरचना और उभरती प्रौद्योगिकियों से संबंधित ज्ञान को व्यवस्थित करना है।
