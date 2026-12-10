@@ -100,6 +100,7 @@ async function check(entry) {
   try {
     const response = await fetchResourceLinkResponse(entry.url, { isImage: entry.linkType === 'image' });
     const status = response.status, contentType = response.headers.get('content-type') ?? '';
+    await response.body?.cancel().catch(() => {});
     const outcome = status >= 200 && status < 400 && (entry.linkType !== 'image' || !contentType || contentType.startsWith('image/')) ? 'ok'
       : [404,410].includes(status) ? 'broken' : status >= 500 ? 'transient'
       : [401,403,405,408,429].includes(status) ? 'inconclusive' : 'review';
