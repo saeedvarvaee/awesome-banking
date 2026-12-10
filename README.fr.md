@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking" width="72" height="72" />
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="public/brand/repository-homepage-3d.svg" alt="Réseau financier tridimensionnel avec globe de verre, nœuds institutionnels et infrastructure connectée." width="100%" />
+</picture></a>
 
 # AWESOME BANKING
 
@@ -8,24 +11,31 @@
 
 ### Centre mondial de connaissances bancaires et de technologies financières
 
-**Un système de connaissances ouvert et multilingue pour explorer, étudier et développer l’écosystème bancaire et financier mondial.**
+**Une cartographie sélectionnée, structurée et multilingue de l’écosystème bancaire et financier mondial.**
 
 </div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-homepage-3d.svg" alt="Visualisation tridimensionnelle du réseau mondial d’intelligence financière" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="public/brand/repository-financial-architecture.svg" alt="Illustration isométrique de l’architecture financière interconnectée." width="100%" /></a>
 
-[![Live knowledge hub](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=CENTRE%20DE%20CONNAISSANCES)](https://saeedvarvaee.github.io/awesome-banking/fr/) [![Build](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml/badge.svg?label=Build)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=Licence)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=Dernière%20mise%20à%20jour)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+<p align="center">
+
+[![SITE WEB](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Ffr%2F&label=SITE%20WEB&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/fr/)
+[![BUILD](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=BUILD&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![LICENCE](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=LICENCE&style=for-the-badge)](LICENSE)
+[![ÉTOILES](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%C3%89TOILES&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![DERNIER COMMIT](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=DERNIER%20COMMIT&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+</p>
 
 **35 domaines de connaissance** · **7 éditions linguistiques** · **140 fiches logicielles** · **132 dépôts distincts**
 
-[Explorer le centre de connaissances en français](https://saeedvarvaee.github.io/awesome-banking/fr/) · [Dépôt](https://github.com/saeedvarvaee/awesome-banking) · [Contribuer](CONTRIBUTING.md) · [Signaler un problème](https://github.com/saeedvarvaee/awesome-banking/issues)
+[Site en français](https://saeedvarvaee.github.io/awesome-banking/fr/) · [Centre de connaissances](https://saeedvarvaee.github.io/awesome-banking/fr/knowledge/) · [Bibliothèque de ressources](https://saeedvarvaee.github.io/awesome-banking/fr/resources/) · [Dépôt GitHub](https://github.com/saeedvarvaee/awesome-banking) · [Contribuer au projet](CONTRIBUTING.md)
 
 [English](README.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · **Français**
 
 </div>
 
 ---
-
 ## À propos du projet
 
 Awesome Banking est un projet indépendant de connaissance ouverte consacré à l’organisation des savoirs sur les banques, les services financiers, l’économie monétaire, la réglementation, la gestion des risques, les infrastructures financières et les technologies émergentes.
