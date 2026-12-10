@@ -1896,8 +1896,7 @@ export const resources: BankingResource[] = [
         scope: 'editorial-content',
         outcome: 'confirmed'
       }]
-    }
-
+    },
   {
       id: 'microsoft-excel-training',
       title: 'Microsoft Excel Training',
