@@ -9,11 +9,6 @@
  <filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
  <clipPath id="clip"><circle cx="450" cy="425" r="248"/></clipPath>
 </defs>
-<style>
- .orbit{transform-origin:450px 425px;animation:spin 48s linear infinite}.float{animation:float 7s ease-in-out infinite}.dash{stroke-dasharray:10 16;animation:dash 10s linear infinite}
- @keyframes spin{to{transform:rotate(360deg)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes dash{to{stroke-dashoffset:-260}}
- @media(prefers-reduced-motion:reduce){.orbit,.float,.dash{animation:none!important}}
-</style>
 <rect width="900" height="920" rx="26" fill="url(#bg)"/>
 <path d="M0 760 450 650 900 760V920H0Z" fill="#061525"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
@@ -30,21 +25,21 @@
  <path d="M208 360Q450 470 692 360M208 495Q450 380 692 495"/>
 </g>
 <g clip-path="url(#clip)" fill="none" stroke="#e5c47b" stroke-width="2">
- <path d="M235 345Q340 180 500 245T680 435" class="dash"/>
- <path d="M250 520Q390 370 520 435T665 535" class="dash"/>
- <path d="M350 205Q410 390 560 635" class="dash"/>
+ <path d="M235 345Q340 180 500 245T680 435" >/>
+ <path d="M250 520Q390 370 520 435T665 535" >/>
+ <path d="M350 205Q410 390 560 635" >/>
 </g>
 <g fill="#f3d48f" filter="url(#glow)"><circle cx="235" cy="345" r="6"/><circle cx="500" cy="245" r="6"/><circle cx="680" cy="435" r="6"/><circle cx="250" cy="520" r="5"/><circle cx="520" cy="435" r="6"/><circle cx="665" cy="535" r="5"/></g>
 <circle cx="450" cy="425" r="70" fill="#07192c" stroke="url(#gold)" stroke-width="3"/><circle cx="450" cy="425" r="60" fill="none" stroke="#a8d7ed" stroke-opacity=".5"/>
 <path d="M417 460V389h16v55h27v16Zm67 0V389h-16v55h-27v16Z" fill="url(#gold)"/>
-<g class="orbit" fill="none" stroke-width="2"><ellipse cx="450" cy="425" rx="385" ry="125" transform="rotate(-20 450 425)" stroke="#d9b66d" stroke-opacity=".7"/><ellipse cx="450" cy="425" rx="395" ry="152" transform="rotate(32 450 425)" stroke="#8bc7e5" stroke-opacity=".62"/></g>
-<g class="float">
+<g fill="none" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0 450 425" to="360 450 425" dur="48s" repeatCount="indefinite"/><ellipse cx="450" cy="425" rx="385" ry="125" transform="rotate(-20 450 425)" stroke="#d9b66d" stroke-opacity=".7"/><ellipse cx="450" cy="425" rx="395" ry="152" transform="rotate(32 450 425)" stroke="#8bc7e5" stroke-opacity=".62"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="7s" repeatCount="indefinite"/>
  <path d="M80 240 235 198 280 224 125 270Z" fill="url(#glass)" stroke="#a9d4e9" stroke-opacity=".7"/>
  <path d="M125 270 280 224V310L125 355Z" fill="#091d32" stroke="#a9d4e9" stroke-opacity=".4"/>
  <path d="M80 240V325L125 355V270Z" fill="#163a55" stroke="#a9d4e9" stroke-opacity=".4"/>
  <path d="M155 285h85M155 302h58M155 319h73" stroke="#91c5df" stroke-width="3" opacity=".7"/>
 </g>
-<g class="float" style="animation-delay:-2.8s">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="7s" repeatCount="indefinite"/>
  <path d="M620 520 775 478 820 505 665 550Z" fill="url(#glass)" stroke="#a9d4e9" stroke-opacity=".7"/>
  <path d="M665 550 820 505V590L665 635Z" fill="#091d32" stroke="#a9d4e9" stroke-opacity=".4"/>
  <path d="M620 520V605L665 635V550Z" fill="#163a55" stroke="#a9d4e9" stroke-opacity=".4"/>
