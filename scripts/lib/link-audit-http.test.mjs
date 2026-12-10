@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { test } from 'node:test';
-import { fetchLinkResponse } from './link-audit-http.mjs';
+import { fetchLinkResponse, fetchResourceLinkResponse } from './link-audit-http.mjs';
 
 test('retries a failed HEAD with a normal GET rather than a ranged GET', async (t) => {
   const requests = [];
