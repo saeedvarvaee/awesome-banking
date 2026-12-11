@@ -25,7 +25,7 @@
 [![网站](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fzh-cn%2F&label=%E7%BD%91%E7%AB%99&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/zh-cn/)
 [![构建](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%E6%9E%84%E5%BB%BA&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
 [![许可证](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E8%AE%B8%E5%8F%AF%E8%AF%81&style=for-the-badge)](LICENSE)
-[![星标](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%E6%98%9F%E6%A0%87&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![星标](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%E6%98%9F%E6%A0%87&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking)
 [![最近提交](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%E6%9C%80%E8%BF%91%E6%8F%90%E4%BA%A4&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
 </p>
