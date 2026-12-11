@@ -11,7 +11,8 @@ permissions:
 
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  # Never cancel an active production deployment; serialize releases instead.
+  cancel-in-progress: false
 
 jobs:
   quality-gate:
