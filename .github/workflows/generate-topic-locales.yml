@@ -13,10 +13,11 @@ on:
 permissions:
   contents: write
 
-# Each run is independent. A previous slow translation run must not block a corrected generator.
+# Serialize translation writes across all refs. Never cancel a generator while it is
+# writing the shared generated registry; newer runs wait for the active writer.
 concurrency:
-  group: topic-localization-${{ github.ref }}
-  cancel-in-progress: true
+  group: topic-localization-generator
+  cancel-in-progress: false
 
 jobs:
   generate:
