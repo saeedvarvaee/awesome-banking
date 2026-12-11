@@ -13,19 +13,64 @@ let cursor = 0;
 const now = Date.now();
 const day = 24 * 60 * 60 * 1000;
 
+async function fetchRepository(repo) {
+  const url = 'https://api.github.com/repos/' + repo;
+  let response;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      response = await fetch(url, {
+        headers: {
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
+          'User-Agent': 'Awesome-Banking-Project-Maintenance/1.1',
+          ...(token ? { Authorization: 'Bearer ' + token } : {}),
+        },
+        cache: 'no-store',
+        signal: AbortSignal.timeout(20000),
+      });
+    } catch (error) {
+      if (attempt === 2) throw error;
+      await new Promise(resolve => setTimeout(resolve, 500 * (2 ** attempt)));
+      continue;
+    }
+    if (response.status === 404) {
+      if (attempt === 0) {
+        await response.body?.cancel().catch(() => {});
+        await new Promise(resolve => setTimeout(resolve, 750));
+        continue;
+      }
+      // Confirm API 404 on the independent public repository HTML surface.
+      const page = await fetch('https://github.com/' + repo, {
+        method: 'GET',
+        redirect: 'follow',
+        cache: 'no-store',
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; Awesome-Banking-Project-Maintenance/1.1)',
+          'Cache-Control': 'no-cache, no-store, max-age=0',
+        },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (page.status === 404) return response;
+      await page.body?.cancel().catch(() => {});
+      await response.body?.cancel().catch(() => {});
+      // API/HTML disagreement, access controls, or an unavailable confirmation
+      // must remain inconclusive instead of becoming a false deletion finding.
+      return new Response(null, { status: 503, statusText: 'Repository 404 could not be independently confirmed' });
+    }
+    if (![408, 429].includes(response.status) && response.status < 500) return response;
+    if (attempt < 2) {
+      await response.body?.cancel().catch(() => {});
+      await new Promise(resolve => setTimeout(resolve, 500 * (2 ** attempt)));
+    }
+  }
+  return response;
+}
+
 async function worker() {
   while (cursor < repositories.length) {
     const repo = repositories[cursor++];
     try {
-      const response = await fetch('https://api.github.com/repos/' + repo, {
-        headers: {
-          Accept: 'application/vnd.github+json',
-          'X-GitHub-Api-Version': '2022-11-28',
-          'User-Agent': 'Awesome-Banking-Project-Maintenance/1.0',
-          ...(token ? { Authorization: 'Bearer ' + token } : {}),
-        },
-        signal: AbortSignal.timeout(20000),
-      });
+      const response = await fetchRepository(repo);
       if (!response.ok) {
         const status = response.status;
         const message = repo + ': GitHub API returned HTTP ' + status;

@@ -3303,7 +3303,7 @@ This guide is an educational and analytical reference, not a substitute for lega
 
 **Practical banking use:** Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.
 
-**Editorial status:** Deprecated by upstream maintainer
+**Editorial status:** Archived
 
 </details>
 

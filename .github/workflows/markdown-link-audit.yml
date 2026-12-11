@@ -14,6 +14,8 @@ on:
       - 'src/pages/**/datasets/**'
       - 'scripts/check-markdown-links.mjs'
       - 'scripts/check-resource-links.mjs'
+      - 'scripts/lib/link-audit-http.test.mjs'
+      - 'scripts/lib/link-audit-http.mjs'
       - 'scripts/create-link-health-issue.mjs'
       - '.github/workflows/markdown-link-audit.yml'
   pull_request:
@@ -28,6 +30,8 @@ on:
       - 'src/pages/**/datasets/**'
       - 'scripts/check-markdown-links.mjs'
       - 'scripts/check-resource-links.mjs'
+      - 'scripts/lib/link-audit-http.mjs'
+      - 'scripts/lib/link-audit-http.test.mjs'
       - 'scripts/create-link-health-issue.mjs'
       - '.github/workflows/markdown-link-audit.yml'
   schedule:
@@ -40,7 +44,7 @@ permissions:
 
 concurrency:
   group: markdown-link-audit-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   audit:
@@ -62,22 +66,24 @@ jobs:
       - name: Check documentation, README, book and data-source URLs
         id: links
         continue-on-error: true
-        run: node scripts/check-markdown-links.mjs
+        run: |
+          mkdir -p reports
+          node scripts/check-markdown-links.mjs 2>&1 | tee reports/markdown-link-audit.log
 
       - name: Check structured resource, dataset, institution and book-cover URLs
         id: resources
         continue-on-error: true
-        run: node scripts/check-resource-links.mjs
+        run: |
+          mkdir -p reports
+          node scripts/check-resource-links.mjs 2>&1 | tee reports/resource-link-audit.log
 
       - name: Upload Markdown and structured resource audit reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: awesome-banking-source-link-audits
-          path: |
-            reports/markdown-link-health.json
-            reports/resource-link-health.json
-          if-no-files-found: error
+          path: reports/
+          if-no-files-found: warn
           retention-days: 90
 
       - name: Open or update issue for confirmed broken links
