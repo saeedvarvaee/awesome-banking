@@ -49,6 +49,16 @@ test('production deployment depends on quality gate and targets main only', asyn
   assert.match(workflow, /id-token:\s*write/);
 });
 
+test('pull-request freshness and browser release audits validate the exact candidate revision', async () => {
+  const ci = await read('.github/workflows/ci.yml');
+  const browser = await read('.github/workflows/live-browser-qa.yml');
+  assert.match(ci, /EXPECTED_BASE_SHA:[\\s\\S]*?git fetch --no-tags origin main[\\s\\S]*?CURRENT_BASE_SHA/);
+  assert.match(ci, /merge-base --is-ancestor/);
+  assert.match(browser, /workflow_call:/);
+  assert.match(browser, /github.event_name == 'merge_group'/);
+  assert.match(browser, /http:\/\/127\.0\.0\.1:4321\/awesome-banking\//);
+});
+
 test('deployment and localization writers are serialized without cancelling active releases', async () => {
   const deploy = await read('.github/workflows/deploy.yml');
   const localization = await read('.github/workflows/generate-topic-locales.yml');
