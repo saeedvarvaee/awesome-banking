@@ -57,7 +57,7 @@ test('deployment and localization writers are serialized without cancelling acti
 });
 
 test('required GitHub Actions checks support merge queue candidates', async () => {
-  for (const name of ['ci.yml', 'codeql.yml', 'validate-citation.yml', 'engineering-contracts.yml', 'community-contracts.yml', 'lighthouse.yml']) {
+  for (const name of ['ci.yml', 'codeql.yml', 'validate-citation.yml', 'engineering-contracts.yml', 'community-contracts.yml', 'lighthouse.yml', 'live-browser-qa.yml']) {
     const workflow = await read('.github/workflows/' + name);
     assert.match(workflow, /merge_group:\s*\n\s+types:\s*\[checks_requested\]/, name + ' must report checks for merge_group commits');
   }
