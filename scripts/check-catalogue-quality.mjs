@@ -133,7 +133,7 @@ if (publications.some(item=>!item.lastVerified)) warnings.push('Research publica
 const openSourceMetadataCoverage={
   total:openSourceProjects.length,
   withLifecycleStatus:openSourceProjects.filter(item=>typeof item.status==='string'&&item.status.trim()).length,
-  withLastVerified:openSourceProjects.filter(item=>/^\\d{4}-\\d{2}-\\d{2}$/.test(item.lastVerified??'')).length,
+  withLastVerified:openSourceProjects.filter(item=>/^\d{4}-\d{2}-\d{2}$/.test(item.lastVerified??'')).length,
   withProvenance:openSourceProjects.filter(item=>item.provenance&&item.provenance.evidenceUrl).length,
   withProvenanceReviewHistory:openSourceProjects.filter(item=>Array.isArray(item.provenanceReviewHistory)&&item.provenanceReviewHistory.length>0).length,
 };
