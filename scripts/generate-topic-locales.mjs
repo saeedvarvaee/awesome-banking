@@ -166,6 +166,25 @@ for (const [locale, target] of Object.entries(localeTargets)) {
     await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
     console.log('Saved ' + Math.min(start + batch.length, missingResources.length) + '/' + missingResources.length + ' resource titles for ' + locale + '.');
   }
+  // Reconcile source fingerprints only after every translation for this locale is present.
+  // This keeps the registry validator in sync when a branch adds or changes canonical resources.
+  for (const category of categories) {
+    const item = localized[category.id];
+    if (item?.title?.trim() && item?.description?.trim()
+      && Array.isArray(item.topics) && item.topics.length === category.topics.length
+      && item.topics.every((topic) => typeof topic === 'string' && topic.trim())) {
+      result.sourceFingerprints.categories[category.id] = fingerprint({
+        title: category.title, description: category.description, topics: category.topics,
+      });
+    }
+  }
+  for (const resource of resources) {
+    const title = titles[resource.id];
+    if (typeof title === 'string' && title.trim()) {
+      result.sourceFingerprints.resourceTitles[resource.id] = fingerprint(resource.title);
+    }
+  }
+
   result.locales[locale] = localized;
   result.resourceTitles[locale] = titles;
   await writeFile(outputPath, JSON.stringify(result, null, 2) + '\n', 'utf8');
