@@ -7,7 +7,11 @@ on:
     paths:
       - '.github/workflows/monitor-resources.yml'
       - 'scripts/check-resource-links.mjs'
+      - 'scripts/lib/link-audit-http.test.mjs'
+      - 'scripts/lib/link-audit-http.mjs'
       - 'scripts/check-repository-health.mjs'
+      - 'scripts/check-catalogue-quality.mjs'
+      - 'scripts/check-open-source-projects.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
       - 'src/data/research-publications.json'
@@ -93,7 +97,7 @@ jobs:
           retention-days: 30
 
       - name: Open or update an issue for confirmed broken links
-        if: always() && steps.links.outcome == 'failure'
+        if: always() && steps.links.outcome == 'failure' && github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/create-link-health-issue.mjs
