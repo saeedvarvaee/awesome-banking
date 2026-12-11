@@ -209,6 +209,29 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      - name: Capture quality-gate execution context
+        if: always()
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REF: ${{ github.ref }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_WORKFLOW: ${{ github.workflow }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          mkdir -p reports
+          node --input-type=module -e "import { writeFile } from 'node:fs/promises'; const keys = ['GITHUB_REPOSITORY','GITHUB_SHA','GITHUB_REF','GITHUB_EVENT_NAME','GITHUB_WORKFLOW','GITHUB_RUN_ID','GITHUB_RUN_ATTEMPT','JOB_STATUS']; const data = Object.fromEntries(keys.map(key => [key, process.env[key] ?? null])); data.capturedAt = new Date().toISOString(); await writeFile('reports/quality-gate-run-context.json', JSON.stringify(data, null, 2) + '\\n');"
+      - name: Upload quality-gate diagnostics and machine-readable reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: awesome-banking-quality-gate-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 30
+
       - name: Upload verified GitHub Pages artifact
         if: inputs.upload_pages_artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5

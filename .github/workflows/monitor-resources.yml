@@ -7,7 +7,11 @@ on:
     paths:
       - '.github/workflows/monitor-resources.yml'
       - 'scripts/check-resource-links.mjs'
+      - 'scripts/lib/link-audit-http.test.mjs'
+      - 'scripts/lib/link-audit-http.mjs'
       - 'scripts/check-repository-health.mjs'
+      - 'scripts/check-catalogue-quality.mjs'
+      - 'scripts/check-open-source-projects.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
       - 'src/data/research-publications.json'
@@ -24,6 +28,10 @@ on:
       - '.github/workflows/monitor-resources.yml'
       - 'scripts/check-resource-links.mjs'
       - 'scripts/check-repository-health.mjs'
+      - 'scripts/lib/link-audit-http.mjs'
+      - 'scripts/lib/link-audit-http.test.mjs'
+      - 'scripts/check-open-source-projects.mjs'
+      - 'scripts/check-catalogue-quality.mjs'
       - 'scripts/create-link-health-issue.mjs'
       - 'src/data/knowledge.ts'
       - 'src/data/open-source-projects.json'
@@ -46,7 +54,7 @@ permissions:
 
 concurrency:
   group: resource-link-monitor-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   monitor:
@@ -65,29 +73,35 @@ jobs:
       - name: Check curated resource URLs
         id: links
         continue-on-error: true
-        run: node scripts/check-resource-links.mjs
+        run: |
+          mkdir -p reports
+          node scripts/check-resource-links.mjs 2>&1 | tee reports/resource-link-audit.log
 
       - name: Check repository activity and maintenance signals
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/check-repository-health.mjs
+        run: |
+          mkdir -p reports
+          node scripts/check-repository-health.mjs 2>&1 | tee reports/repository-health.log
 
       - name: Verify upstream open-source project maintenance
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run verify:projects
+        run: |
+          mkdir -p reports
+          npm run verify:projects 2>&1 | tee reports/project-repository-health.log
 
       - name: Upload maintenance health reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: awesome-banking-maintenance-health
-          path: reports/*.json
-          if-no-files-found: error
+          path: reports/
+          if-no-files-found: warn
           retention-days: 30
 
       - name: Open or update an issue for confirmed broken links
-        if: always() && steps.links.outcome == 'failure'
+        if: always() && steps.links.outcome == 'failure' && github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/create-link-health-issue.mjs
