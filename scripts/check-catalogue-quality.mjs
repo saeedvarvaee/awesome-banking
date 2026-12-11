@@ -61,15 +61,15 @@ for (const item of publications.filter(item => item.doi && item.metadataUrl?.inc
       if (response.status !== 429) break;
       if (attempt < 2) await new Promise(resolve => setTimeout(resolve, 4000 * (attempt + 1)));
     }
-    if (response.status === 404) { failures.push('Crossref does not resolve DOI for '+item.id+': '+item.doi); crossrefResults.push({ id:item.id, status:404, outcome:'unregistered' }); continue; }
-    if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+': HTTP '+response.status); crossrefResults.push({ id:item.id, status:response.status, outcome:'inconclusive' }); continue; }
+    if (response.status === 404) { failures.push('Crossref does not resolve DOI for '+item.id+': '+item.doi); crossrefResults.push({ id:item.id, outcome:'unregistered' }); continue; }
+    if (!response.ok) { warnings.push('Crossref verification inconclusive for '+item.id+' (non-success response).'); crossrefResults.push({ id:item.id, outcome:'inconclusive' }); continue; }
     const payload = await response.json(), message = payload.message ?? {}, registeredTitle = message.title?.[0] ?? '';
     const titleMatches = normalizeTitle(registeredTitle) === normalizeTitle(item.title);
     if (!titleMatches) warnings.push('Crossref title differs from catalogue title for '+item.id);
-    crossrefResults.push({ id:item.id, status:response.status, outcome:titleMatches?'verified':'metadata-mismatch' });
+    crossrefResults.push({ id:item.id, outcome:titleMatches?'verified':'metadata-mismatch' });
   } catch (error) {
-    warnings.push('Crossref verification unavailable for '+item.id+': '+String(error?.message ?? error));
-    crossrefResults.push({ id:item.id, status:null, outcome:'inconclusive' });
+    warnings.push('Crossref verification unavailable for '+item.id+' (request or response could not be validated).');
+    crossrefResults.push({ id:item.id, outcome:'inconclusive' });
   }
 }
 const staleAfterDays=365;
