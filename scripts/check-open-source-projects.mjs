@@ -17,16 +17,22 @@ async function fetchRepository(repo) {
   const url = 'https://api.github.com/repos/' + repo;
   let response;
   for (let attempt = 0; attempt < 3; attempt += 1) {
-    response = await fetch(url, {
-      headers: {
-        Accept: 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-        'User-Agent': 'Awesome-Banking-Project-Maintenance/1.1',
-        ...(token ? { Authorization: 'Bearer ' + token } : {}),
-      },
-      cache: 'no-store',
-      signal: AbortSignal.timeout(20000),
-    });
+    try {
+      response = await fetch(url, {
+        headers: {
+          Accept: 'application/vnd.github+json',
+          'X-GitHub-Api-Version': '2022-11-28',
+          'User-Agent': 'Awesome-Banking-Project-Maintenance/1.1',
+          ...(token ? { Authorization: 'Bearer ' + token } : {}),
+        },
+        cache: 'no-store',
+        signal: AbortSignal.timeout(20000),
+      });
+    } catch (error) {
+      if (attempt === 2) throw error;
+      await new Promise(resolve => setTimeout(resolve, 500 * (2 ** attempt)));
+      continue;
+    }
     if (response.status === 404) {
       if (attempt === 0) {
         await response.body?.cancel().catch(() => {});
