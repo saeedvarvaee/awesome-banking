@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}
+  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
 
 jobs:
