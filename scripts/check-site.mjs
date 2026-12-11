@@ -53,6 +53,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/directory/index.html'),
   ...locales.map((locale) => locale + '/governance/index.html'),
   ...locales.map((locale) => locale + '/updates/index.html'),
+  ...locales.map((locale) => locale + '/risk-lab/index.html'),
   ...locales.map((locale) => locale + '/institute/index.html'),
   ...locales.flatMap((locale) => ['about','governance','research-council','research-agenda','publications','professional-development','cooperation','country-chapters','events','membership','ethics','transparency','legal-readiness','funding','contact'].map((section) => locale + '/institute/' + section + '/index.html')),
 ];

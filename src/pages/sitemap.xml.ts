@@ -36,6 +36,7 @@ export const localizedRoutePaths = [
   'software/',
   'specialist-banking/',
   'updates/',
+  'risk-lab/',
 ] as const;
 
 const urls = [
