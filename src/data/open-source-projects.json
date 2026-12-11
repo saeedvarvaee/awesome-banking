@@ -1715,7 +1715,7 @@
     ],
     "summary": "A deprecated Moov library for Fedwire ISO 20022 XML; its own repository directs users to fedwire20022.",
     "useCase": "Use it only to understand migration history. For current Fedwire ISO 20022 work, prefer the fedwire20022 repository listed as item 29.",
-    "status": "deprecated",
+    "status": "archived",
     "preview": true,
     "kind": "repository",
     "summaryFa": "کتابخانه منسوخ‌شده پیام XML استاندارد ISO 20022 برای Fedwire.",

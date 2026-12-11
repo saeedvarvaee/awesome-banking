@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="680" viewBox="0 0 1800 680" role="img" aria-labelledby="title desc">
+<title id="title">Awesome Banking — Global Financial Intelligence Network</title>
+<desc id="desc">An original animated three-dimensional financial world: a luminous glass globe, connected banking and market nodes, floating institutional data panels and an isometric infrastructure foundation in midnight blue, silver and gold.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030916"/><stop offset=".48" stop-color="#0a2340"/><stop offset="1" stop-color="#030914"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#1b5b83" stop-opacity=".48"/><stop offset=".58" stop-color="#0c3152" stop-opacity=".18"/><stop offset="1" stop-color="#071426" stop-opacity="0"/></radialGradient>
+ <radialGradient id="sphere" cx="34%" cy="24%" r="76%"><stop stop-color="#e7f6ff" stop-opacity=".9"/><stop offset=".12" stop-color="#78b8d5" stop-opacity=".8"/><stop offset=".38" stop-color="#1c5277" stop-opacity=".96"/><stop offset=".72" stop-color="#0b2947"/><stop offset="1" stop-color="#020b18"/></radialGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1c8"/><stop offset=".24" stop-color="#d8b46c"/><stop offset=".58" stop-color="#8ec4e0"/><stop offset="1" stop-color="#d7b46b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4cc"/><stop offset=".4" stop-color="#dfbd77"/><stop offset="1" stop-color="#8b642e"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#c5edff" stop-opacity=".28"/><stop offset=".5" stop-color="#4386ad" stop-opacity=".12"/><stop offset="1" stop-color="#0a1e35" stop-opacity=".58"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5f5ff" stop-opacity=".2"/><stop offset=".45" stop-color="#39769b" stop-opacity=".14"/><stop offset="1" stop-color="#071629" stop-opacity=".88"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#153d5d" stop-opacity=".9"/><stop offset="1" stop-color="#030a15"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="15"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="microgrid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9dc6dd" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <clipPath id="globeClip"><circle cx="1195" cy="315" r="224"/></clipPath>
+</defs>
+<rect width="1800" height="680" rx="26" fill="url(#bg)"/>
+<rect width="1800" height="680" rx="26" fill="url(#microgrid)"/>
+<ellipse cx="1170" cy="330" rx="610" ry="410" fill="url(#nebula)"/>
+<ellipse cx="1190" cy="610" rx="650" ry="85" fill="#28719b" opacity=".14" filter="url(#soft)"/>
+<path d="M0 536 360 485 700 535 1000 465 1320 520 1800 438V680H0Z" fill="url(#floor)" opacity=".72"/>
+<path d="M0 536 360 485 700 535 1000 465 1320 520 1800 438" fill="none" stroke="#8abbd4" stroke-opacity=".24"/>
+<!-- left identity field -->
+<g transform="translate(104 116)">
+ <path d="M0 0H76" stroke="url(#gold)" stroke-width="3"/>
+ <text x="-3" y="119" fill="#f7fbff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">AWESOME</text>
+ <text x="-3" y="190" fill="#f7fbff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="-2">BANKING</text>
+</g>
+<!-- globe halo and dimensional sphere -->
+<circle cx="1195" cy="315" r="280" fill="#56b5df" opacity=".1" filter="url(#soft)"/>
+<circle cx="1195" cy="315" r="238" fill="none" stroke="url(#rim)" stroke-opacity=".45" stroke-width="1.5"/>
+<circle cx="1195" cy="315" r="224" fill="url(#sphere)" stroke="url(#rim)" stroke-width="2.5" filter="url(#shadow)"/>
+<g clip-path="url(#globeClip)">
+ <ellipse cx="1125" cy="215" rx="175" ry="105" fill="#bce9ff" opacity=".12" filter="url(#soft)"/>
+ <path d="M960 315H1430M1195 91V539" stroke="#b9e2f5" stroke-opacity=".22"/>
+ <g fill="none" stroke="#a9d8ee" stroke-opacity=".3">
+  <ellipse cx="1195" cy="315" rx="220" ry="72"/>
+  <ellipse cx="1195" cy="315" rx="220" ry="142"/>
+  <ellipse cx="1195" cy="315" rx="220" ry="190"/>
+  <ellipse cx="1195" cy="315" rx="92" ry="220"/>
+  <ellipse cx="1195" cy="315" rx="162" ry="220"/>
+  <path d="M982 250Q1195 355 1408 250M982 380Q1195 275 1408 380"/>
+ </g>
+ <g fill="#4c91b4" fill-opacity=".25" stroke="#a9d8ee" stroke-opacity=".16">
+  <path d="M1034 205l28-30 45 7 28 28-17 26-44 5-23 32-35-12-8-29Z"/>
+  <path d="M1162 151l35-22 40 14 17 33-27 21-42-9-24 20-20-27Z"/>
+  <path d="M1256 250l41-19 42 17 18 42-25 34-48-5-25-30Z"/>
+  <path d="M1092 343l31-22 38 16 15 42-22 32-48-6-27-31Z"/>
+  <path d="M1242 390l40-19 35 23 7 37-41 21-38-25Z"/>
+ </g>
+ <g fill="none" stroke="#e5c47b" stroke-width="1.6" stroke-opacity=".72">
+  <path d="M1006 272Q1100 120 1248 163T1382 303"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+  <path d="M1014 385Q1130 270 1264 320T1380 405"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+  <path d="M1080 145Q1165 265 1304 463"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+ </g>
+ <g fill="#f5d992" filter="url(#glow)">
+  <circle cx="1006" cy="272" r="5"/><circle cx="1248" cy="163" r="5"/><circle cx="1382" cy="303" r="5"/><circle cx="1014" cy="385" r="4"/><circle cx="1264" cy="320" r="5"/><circle cx="1380" cy="405" r="4"/><circle cx="1080" cy="145" r="4"/><circle cx="1304" cy="463" r="5"/>
+ </g>
+ <circle cx="1195" cy="315" r="62" fill="#07192c" fill-opacity=".9" stroke="url(#gold)" stroke-width="2.5"/>
+ <circle cx="1195" cy="315" r="53" fill="none" stroke="#a8d7ed" stroke-opacity=".55"/>
+ <path d="M1165 349V281h16v52h25v16Zm61 0V281h-16v52h-25v16Z" fill="url(#gold)"/>
+ <path d="M1179 298h32" stroke="#fff0bd" stroke-width="2" opacity=".8"/>
+</g>
+<!-- orbital rings and satellites -->
+<g fill="none" stroke-width="2">
+ <ellipse cx="1195" cy="315" rx="370" ry="122" transform="rotate(-19 1195 315)" stroke="#d9b66d" stroke-opacity=".62"/>
+ <ellipse cx="1195" cy="315" rx="410" ry="152" transform="rotate(26 1195 315)" stroke="#8bc7e5" stroke-opacity=".48"/>
+ <ellipse cx="1195" cy="315" rx="330" ry="206" transform="rotate(70 1195 315)" stroke="#d9b66d" stroke-opacity=".28"/>
+</g>
+<g><animateTransform attributeName="transform" type="rotate" from="0 1195 315" to="360 1195 315" dur="46s" repeatCount="indefinite"/><circle cx="1560" cy="193" r="9" fill="#f5d992" filter="url(#glow)"/><circle cx="1560" cy="193" r="19" fill="none" stroke="#f5d992" stroke-opacity=".35"/></g>
+<g><animateTransform attributeName="transform" type="rotate" from="360 1195 315" to="0 1195 315" dur="62s" repeatCount="indefinite"/><circle cx="829" cy="401" r="7" fill="#91d3f0" filter="url(#glow)"/><circle cx="829" cy="401" r="17" fill="none" stroke="#91d3f0" stroke-opacity=".38"/></g>
+<!-- isometric financial infrastructure plinth -->
+<g filter="url(#shadow)">
+ <path d="M850 522 1198 423 1544 521 1196 633Z" fill="#0b2944" stroke="#8ebbd2" stroke-opacity=".42" stroke-width="2"/>
+ <path d="M850 522 1196 633V656L850 546Z" fill="#061525" stroke="#5d8aa6" stroke-opacity=".35"/>
+ <path d="M1196 633 1544 521V545L1196 656Z" fill="#0a2037" stroke="#5d8aa6" stroke-opacity=".35"/>
+ <path d="M910 522 1197 440 1485 522 1197 615Z" fill="none" stroke="#d5b36c" stroke-opacity=".42"/>
+ <path d="M970 522 1197 457 1425 522 1197 590Z" fill="none" stroke="#8bc8e6" stroke-opacity=".34"/>
+</g>
+<!-- glass data panels -->
+<g filter="url(#shadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="7s" repeatCount="indefinite"/>
+ <path d="M1430 82 1648 22 1714 60 1495 122Z" fill="url(#panel)" stroke="#a9d4e9" stroke-opacity=".58"/>
+ <path d="M1495 122 1714 60V183L1495 246Z" fill="#0a1d31" fill-opacity=".88" stroke="#a9d4e9" stroke-opacity=".38"/>
+ <path d="M1430 82V205L1495 246V122Z" fill="#173b56" fill-opacity=".8" stroke="#a9d4e9" stroke-opacity=".35"/>
+ <path d="M1525 143h142" stroke="#5f94b2" stroke-opacity=".45"/>
+ <path d="M1525 164l25-9 22 5 25-18 25 4 24-19 22 4" fill="none" stroke="#e2c47e" stroke-width="3"/>
+ <circle cx="1668" cy="127" r="4" fill="#f1d38c"/>
+ </g>
+<g filter="url(#shadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="8s" repeatCount="indefinite"/>
+ <path d="M755 126 918 80 974 112 811 159Z" fill="url(#panel)" stroke="#9bc9e1" stroke-opacity=".58"/>
+ <path d="M811 159 974 112V225L811 273Z" fill="#0a1e33" fill-opacity=".9" stroke="#9bc9e1" stroke-opacity=".36"/>
+ <path d="M755 126V240L811 273V159Z" fill="#153b58" fill-opacity=".8" stroke="#9bc9e1" stroke-opacity=".34"/>
+ <g stroke="#86b9d4" stroke-opacity=".6" fill="none">
+  <path d="M832 180h112M832 195h82M832 210h98M832 225h68"/>
+ </g>
+ <circle cx="946" cy="180" r="4" fill="#e7c77f"/>
+</g>
+<g filter="url(#shadow)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="7s" repeatCount="indefinite"/>
+ <path d="M1398 437 1535 398 1586 428 1449 468Z" fill="url(#panel)" stroke="#a9d4e9" stroke-opacity=".55"/>
+ <path d="M1449 468 1586 428V510L1449 550Z" fill="#0a1d31" fill-opacity=".9" stroke="#a9d4e9" stroke-opacity=".36"/>
+ <path d="M1398 437V518L1449 550V468Z" fill="#163a55" fill-opacity=".8" stroke="#a9d4e9" stroke-opacity=".34"/>
+ <path d="M1465 492l19-9 17 3 19-16 17 5 18-13" fill="none" stroke="#9bd1e8" stroke-width="2.5"/>
+</g>
+<!-- lower glowing nodes -->
+<g filter="url(#glow)"><animate attributeName="opacity" values=".55;1;.55" dur="3.8s" repeatCount="indefinite"/><circle cx="1002" cy="555" r="5" fill="#f1d18b"/><circle cx="1350" cy="565" r="5" fill="#8ed1ef"/><circle cx="1196" cy="628" r="4" fill="#f1d18b"/></g>
+<path d="M0 1H1800" stroke="#e1c27d" stroke-opacity=".48"/>
+</svg>

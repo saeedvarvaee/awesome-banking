@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Banking financial intelligence network</title>
+  <desc id="desc">An original abstract diagram connecting banking institutions, markets, payments, data, risk and financial infrastructure around a central knowledge hub.</desc>
+  <defs>
+    <radialGradient id="core" cx="34%" cy="28%" r="76%">
+      <stop offset="0" stop-color="#294d73"/>
+      <stop offset=".58" stop-color="#102b49"/>
+      <stop offset="1" stop-color="#08182b"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0d79f"/>
+      <stop offset="1" stop-color="#b88c49"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#82c7ed"/>
+      <stop offset="1" stop-color="#3976b5"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#9bb6d2" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <circle cx="320" cy="320" r="294" fill="url(#grid)" opacity=".55"/>
+  <circle cx="320" cy="320" r="260" stroke="#9bb6d2" stroke-opacity=".16" stroke-dasharray="2 9"/>
+  <circle cx="320" cy="320" r="208" stroke="#d7b875" stroke-opacity=".32" stroke-dasharray="3 9"/>
+  <circle cx="320" cy="320" r="154" stroke="#82b8dc" stroke-opacity=".22"/>
+  <g stroke-linecap="round">
+    <path d="M320 320 320 92M320 320 516 204M320 320 526 430M320 320 320 548M320 320 112 430M320 320 124 196" stroke="#8eb8d9" stroke-opacity=".38" stroke-width="1.5"/>
+    <path d="M320 92 516 204 526 430 320 548 112 430 124 196Z" stroke="#d7b875" stroke-opacity=".35" stroke-width="1.2"/>
+    <path d="M124 196 516 204M112 430 526 430M320 92 320 548" stroke="#8eb8d9" stroke-opacity=".13" stroke-dasharray="4 8"/>
+    <path d="M320 320Q220 205 124 196M320 320Q425 190 516 204M320 320Q445 390 526 430M320 320Q210 435 112 430M320 320Q320 440 320 548" stroke="url(#blue)" stroke-opacity=".45" stroke-width="2"/>
+  </g>
+  <g fill="#0d2037" stroke="#8eb8d9" stroke-opacity=".6">
+    <circle cx="320" cy="92" r="37"/><circle cx="516" cy="204" r="37"/><circle cx="526" cy="430" r="37"/>
+    <circle cx="320" cy="548" r="37"/><circle cx="112" cy="430" r="37"/><circle cx="124" cy="196" r="37"/>
+  </g>
+  <g stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M302 100h36M307 91h26M311 82h18M307 100V87M333 100V87"/>
+    <path d="M500 215v-23h32v23M496 192l20-13 20 13M507 215v-12h8v12M520 215v-12h8v12"/>
+    <path d="M511 439v-20h29v20M507 419l18-12 18 12M518 439v-9h9v9"/>
+    <path d="M300 554h40M306 544h28M311 534h18M309 554v-12M331 554v-12"/>
+    <path d="M96 438h32M100 438v-19h24v19M105 419v-7h14v7M106 426h4M118 426h3"/>
+    <path d="M107 203h34M111 203v-17l13-8 13 8v17M119 203v-13h10v13"/>
+  </g>
+  <g fill="#e7c783" filter="url(#glow)">
+    <circle cx="320" cy="92" r="3.5"/><circle cx="516" cy="204" r="3.5"/><circle cx="526" cy="430" r="3.5"/>
+    <circle cx="320" cy="548" r="3.5"/><circle cx="112" cy="430" r="3.5"/><circle cx="124" cy="196" r="3.5"/>
+  </g>
+  <circle cx="320" cy="320" r="105" fill="#07182b" fill-opacity=".72" stroke="#d7b875" stroke-opacity=".6" stroke-width="1.5"/>
+  <circle cx="320" cy="320" r="91" fill="url(#core)" stroke="#8eb8d9" stroke-opacity=".5"/>
+  <circle cx="320" cy="320" r="77" stroke="#d7b875" stroke-opacity=".28" stroke-dasharray="2 7"/>
+  <path d="M273 352 297 288h15l24 64h-17l-5-14h-20l-5 14h-16Zm26-27h11l-5.5-16-5.5 16Z" fill="url(#gold)"/>
+  <path d="M339 288h18c15 0 23 7 23 19 0 8-4 13-11 16 9 2 14 8 14 17 0 13-10 21-26 21h-18v-73Zm16 30c7 0 10-3 10-9s-3-8-10-8h-1v17h1Zm2 30c7 0 11-3 11-9s-4-9-11-9h-3v18h3Z" fill="#f4f6fa"/>
+  <circle cx="320" cy="320" r="117" stroke="#d7b875" stroke-opacity=".13"/>
+  <g fill="#9db4cd" fill-opacity=".8">
+    <circle cx="224" cy="266" r="2"/><circle cx="415" cy="268" r="2"/><circle cx="420" cy="366" r="2"/><circle cx="220" cy="370" r="2"/>
+  </g>
+</svg>
