@@ -25,7 +25,7 @@
 [![الموقع](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Far%2F&label=%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/ar/)
 [![البناء](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
 [![الترخيص](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5&style=for-the-badge)](LICENSE)
-[![النجوم](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![النجوم](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking)
 [![آخر تحديث](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%D8%A2%D8%AE%D8%B1%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
 </p>
