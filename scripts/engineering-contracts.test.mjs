@@ -52,7 +52,7 @@ test('production deployment depends on quality gate and targets main only', asyn
 test('pull-request freshness and browser release audits validate the exact candidate revision', async () => {
   const ci = await read('.github/workflows/ci.yml');
   const browser = await read('.github/workflows/live-browser-qa.yml');
-  assert.match(ci, /EXPECTED_BASE_SHA:[\\s\\S]*?git fetch --no-tags origin main[\\s\\S]*?CURRENT_BASE_SHA/);
+  assert.match(ci, /EXPECTED_BASE_SHA:[\s\S]*?git fetch --no-tags origin main[\s\S]*?CURRENT_BASE_SHA/);
   assert.match(ci, /merge-base --is-ancestor/);
   assert.match(browser, /workflow_call:/);
   assert.match(browser, /github.event_name == 'merge_group'/);
