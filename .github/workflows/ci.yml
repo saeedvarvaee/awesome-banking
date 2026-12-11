@@ -32,6 +32,7 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           EXPECTED_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           git fetch --no-tags origin main
           CURRENT_BASE_SHA="$(git rev-parse origin/main)"
@@ -39,6 +40,10 @@ jobs:
             echo "This PR was tested against an outdated main revision. Update the branch and rerun CI."
             echo "Expected base: $EXPECTED_BASE_SHA"
             echo "Current main: $CURRENT_BASE_SHA"
+            exit 1
+          fi
+          if ! git merge-base --is-ancestor "$CURRENT_BASE_SHA" "$PR_HEAD_SHA"; then
+            echo "The PR head does not contain the current main commit. Update or rebase the PR branch before merging."
             exit 1
           fi
       - name: Set up Node.js
