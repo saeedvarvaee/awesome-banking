@@ -47,7 +47,23 @@ jobs:
             echo "Generated translations are already current."
           else
             git commit -m "chore: generate six-language banking topic and resource titles"
-            git push
+            # Rebase the generated-only commit onto the latest branch tip before pushing.
+            # Never force-push: concurrent author commits must remain intact.
+            for attempt in 1 2 3; do
+              git fetch origin "$GITHUB_REF_NAME"
+              if ! git rebase "origin/$GITHUB_REF_NAME"; then
+                git rebase --abort || true
+                echo "Could not safely rebase generated translations onto the latest branch."
+                exit 1
+              fi
+              if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then
+                exit 0
+              fi
+              echo "Branch advanced during translation push (attempt $attempt/3); retrying."
+              sleep $((attempt * 2))
+            done
+            echo "Could not push generated translations after three safe attempts."
+            exit 1
           fi
       - name: Validate generated localization coverage
         run: npm run check:topic-locales
