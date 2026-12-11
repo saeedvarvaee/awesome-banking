@@ -25,7 +25,7 @@
 [![LIVE WEBSITE](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fen%2F&label=LIVE%20WEBSITE&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/en/)
 [![BUILD](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=BUILD&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
 [![LICENSE](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=LICENSE&style=for-the-badge)](LICENSE)
-[![STARS](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=STARS&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![STARS](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=STARS&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking)
 [![LAST COMMIT](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=LAST%20COMMIT&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
 </p>
