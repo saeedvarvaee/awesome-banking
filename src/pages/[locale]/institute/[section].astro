@@ -6,7 +6,7 @@ export function getStaticPaths(){return locales.flatMap((locale)=>instituteSecti
 const locale=Astro.params.locale??'en';const slug=Astro.props.slug as string;const section=instituteSections.find((item)=>item.slug===slug);if(!section)throw new Error('Unknown institutional section: '+slug);
 const copy=getInstituteCopy(locale);const title=getInstituteSectionTitle(locale,section.key);const rtl=locale==='fa'||locale==='ar';const base=import.meta.env.BASE_URL;const route=(path:string)=>base+locale+'/institute/'+path+'/';
 ---
-<BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} dir={rtl?'rtl':'ltr'} title={title+' | '+copy.institute} description={copy.overview}>
+<BaseLayout lang={locale==='zh-cn'?'zh-CN':locale} dir={rtl?'rtl':'ltr'} title={title+' | '+copy.institute} description={copy.overview} noindex>
 <SiteHeader locale={locale} homeLabel={copy.home} aboutLabel={locale==='fa'?'درباره پروژه':'About'} languageLabel={locale==='fa'?'زبان':'Language'}/>
 <main id="main-content" class="institution-page"><header class="institution-hero"><a href={base+locale+'/institute/'}>{copy.all}</a><p class="eyebrow">AWESOME BANKING / INSTITUTIONAL FRAMEWORK</p><h1>{title}</h1><p class="intro">{copy.overview}</p><span class="status">{copy.status}</span></header>
 <section class="notice" aria-label="Institutional status"><strong>{copy.notice}</strong></section>
