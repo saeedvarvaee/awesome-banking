@@ -111,6 +111,7 @@ if (invalidLearningArtwork.length) failures.push('Learning-centre artwork contai
 
 const missingVerification=resourceRecords.filter(record=>!record.includes('lastVerified:')).length;
 const missingLifecycleStatus=resourceRecords.filter(record=>!record.includes('maintenanceStatus:')).length;
+const missingProvenance=resourceRecords.filter(record=>!record.includes('sourceKind:')).length;
 const missingProvenanceReviewHistory=resourceRecords.filter(record=>!record.includes('provenanceReviewHistory:')).length;
 const sourceMetadataCoverage={
   total:resourceRecords.length,
@@ -128,7 +129,6 @@ if(missingLifecycleStatus) warnings.push('Source metadata backlog: '+missingLife
 if(missingProvenanceReviewHistory) warnings.push('Source metadata backlog: '+missingProvenanceReviewHistory+'/'+resourceRecords.length+' canonical resources lack a provenanceReviewHistory entry.');
 const provenanceCount=(resourceRecords.filter(record=>record.includes('evidenceUrl:')).length);
 const missingPrimaryEvidence=resourceRecords.filter(record=>record.includes("sourceKind:")&&!record.includes('evidenceUrl:')).length;
-const missingProvenance=resourceRecords.filter(record=>!record.includes('sourceKind:')).length;
 if (publications.some(item=>!item.lastVerified)) warnings.push('Research publication records do not yet carry per-record lastVerified dates; publication date is not a metadata verification date.');
 const openSourceMetadataCoverage={
   total:openSourceProjects.length,
