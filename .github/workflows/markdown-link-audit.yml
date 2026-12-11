@@ -30,6 +30,8 @@ on:
       - 'src/pages/**/datasets/**'
       - 'scripts/check-markdown-links.mjs'
       - 'scripts/check-resource-links.mjs'
+      - 'scripts/lib/link-audit-http.mjs'
+      - 'scripts/lib/link-audit-http.test.mjs'
       - 'scripts/create-link-health-issue.mjs'
       - '.github/workflows/markdown-link-audit.yml'
   schedule:
