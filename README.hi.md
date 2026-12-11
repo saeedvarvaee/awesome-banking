@@ -25,7 +25,7 @@
 [![वेबसाइट](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Fhi%2F&label=%E0%A4%B5%E0%A5%87%E0%A4%AC%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9F&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/hi/)
 [![बिल्ड](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%A1&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
 [![लाइसेंस](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8&style=for-the-badge)](LICENSE)
-[![स्टार](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%B0&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/stargazers)
+[![स्टार](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%B0&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking)
 [![अंतिम कमिट](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE%20%E0%A4%95%E0%A4%AE%E0%A4%BF%E0%A4%9F&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
 
 </p>
