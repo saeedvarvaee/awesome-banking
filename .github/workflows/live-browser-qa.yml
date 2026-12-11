@@ -64,7 +64,7 @@ jobs:
 
       - name: Test every sitemap route at mobile and desktop widths
         env:
-          BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'workflow_call') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
+          BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'workflow_call' || github.event_name == 'merge_group') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
         run: npm run test:browser
 
       - name: Upload browser report and responsive screenshots
