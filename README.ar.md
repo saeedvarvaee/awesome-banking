@@ -1,17 +1,41 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="Awesome Banking A logo" width="88" height="88" />
+<img src="public/favicon.svg" alt="Awesome Banking vector A brand mark" width="72" height="72" />
+
+<a href="https://github.com/saeedvarvaee/awesome-banking"><picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-homepage-3d-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-homepage-3d.svg" alt="تصور ثلاثي الأبعاد لشبكة مالية تضم كرة زجاجية ومؤسسات مالية وبنية تحتية مترابطة." width="100%" />
+</picture></a>
 
 # AWESOME BANKING
+
+<div dir="rtl">
+
 ### موسوعة المعرفة المصرفية والتكنولوجيا المالية
 
-**دليل منظم ومنتقّى ومتعدد اللغات للنظام المصرفي والمالي العالمي**
+**دليل منظم ومنتقّى ومتعدد اللغات للنظام المصرفي والمالي العالمي.**
 
-[الموقع العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [مركز المعرفة](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/) · [مكتبة المصادر](https://saeedvarvaee.github.io/awesome-banking/ar/resources/) · [مستودع GitHub](https://github.com/saeedvarvaee/awesome-banking)
+</div>
 
-<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://saeedvarvaee.github.io/awesome-banking/social-preview.png" alt="معاينة مشروع Awesome Banking" width="100%" /></a>
+<a href="https://github.com/saeedvarvaee/awesome-banking"><img src="https://raw.githubusercontent.com/saeedvarvaee/awesome-banking/d834eaa1d027cf73873319d85994af59454bfd95/public/brand/repository-financial-architecture.svg" alt="رسم متساوي القياس للبنية المالية المترابطة." width="100%" /></a>
 
-**Languages / اللغات / زبان‌ها:** [English](README.md) · [فارسی](README.fa.md) · العربية · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+
+<p align="center">
+
+[![الموقع](https://img.shields.io/website?url=https%3A%2F%2Fsaeedvarvaee.github.io%2Fawesome-banking%2Far%2F&label=%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9&style=for-the-badge)](https://saeedvarvaee.github.io/awesome-banking/ar/)
+[![البناء](https://img.shields.io/github/actions/workflow/status/saeedvarvaee/awesome-banking/ci.yml?label=%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/actions/workflows/ci.yml)
+[![الترخيص](https://img.shields.io/github/license/saeedvarvaee/awesome-banking?label=%D8%A7%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5&style=for-the-badge)](LICENSE)
+[![النجوم](https://img.shields.io/github/stars/saeedvarvaee/awesome-banking?label=%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking)
+[![آخر تحديث](https://img.shields.io/github/last-commit/saeedvarvaee/awesome-banking?label=%D8%A2%D8%AE%D8%B1%20%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB&style=for-the-badge)](https://github.com/saeedvarvaee/awesome-banking/commits/main)
+
+</p>
+
+**٣٥ مجالاً معرفياً** · **٧ نسخ لغوية** · **١٤٠ سجلاً برمجياً** · **١٣٢ مستودعاً متميزاً**
+
+[الموقع العربي](https://saeedvarvaee.github.io/awesome-banking/ar/) · [مركز المعرفة](https://saeedvarvaee.github.io/awesome-banking/ar/knowledge/) · [مكتبة المصادر](https://saeedvarvaee.github.io/awesome-banking/ar/resources/) · [مستودع GitHub](https://github.com/saeedvarvaee/awesome-banking) · [المساهمة في المشروع](CONTRIBUTING.md)
+
+[English](README.md) · [فارسی](README.fa.md) · **العربية** · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md)
+
 </div>
 
 ---
