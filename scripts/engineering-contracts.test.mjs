@@ -41,10 +41,27 @@ test('pull-request CI delegates to the reusable quality gate', async () => {
 test('production deployment depends on quality gate and targets main only', async () => {
   const workflow = await read('.github/workflows/deploy.yml');
   assert.match(workflow, /push:\s*\n\s+branches:\s*\n\s+- main/);
-  assert.match(workflow, /needs:\s*quality-gate/);
+  assert.match(workflow, /needs:\s*\[quality-gate,\s*lighthouse-release-audit\]/);
+  assert.match(workflow, /name: Required Lighthouse release audit[\s\S]*?uses:\s*\.\/\.github\/workflows\/lighthouse\.yml/);
   assert.match(workflow, /if:\s*github\.ref == 'refs\/heads\/main'/);
   assert.match(workflow, /pages:\s*write/);
   assert.match(workflow, /id-token:\s*write/);
+});
+
+test('deployment and localization writers are serialized without cancelling active releases', async () => {
+  const deploy = await read('.github/workflows/deploy.yml');
+  const localization = await read('.github/workflows/generate-topic-locales.yml');
+  assert.match(deploy, /group:\s*github-pages[\s\S]*?cancel-in-progress:\s*false/);
+  assert.match(localization, /group:\s*topic-localization-generator[\s\S]*?cancel-in-progress:\s*false/);
+});
+
+test('required GitHub Actions checks support merge queue candidates', async () => {
+  for (const name of ['ci.yml', 'codeql.yml', 'validate-citation.yml', 'engineering-contracts.yml', 'community-contracts.yml', 'lighthouse.yml']) {
+    const workflow = await read('.github/workflows/' + name);
+    assert.match(workflow, /merge_group:\s*\n\s+types:\s*\[checks_requested\]/, name + ' must report checks for merge_group commits');
+  }
+  const lighthouse = await read('.github/workflows/lighthouse.yml');
+  assert.match(lighthouse, /workflow_call:/);
 });
 
 test('workflow sources avoid pull_request_target and broad write-all permissions', async () => {
