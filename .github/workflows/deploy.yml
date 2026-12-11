@@ -24,9 +24,13 @@ jobs:
     name: Required Lighthouse release audit
     uses: ./.github/workflows/lighthouse.yml
 
+  browser-release-audit:
+    name: Required full-route browser release audit
+    uses: ./.github/workflows/live-browser-qa.yml
+
   deploy:
     name: Publish verified GitHub Pages artifact
-    needs: [quality-gate, lighthouse-release-audit]
+    needs: [quality-gate, lighthouse-release-audit, browser-release-audit]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
