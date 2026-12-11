@@ -1,6 +1,9 @@
 name: Full-route browser accessibility QA
 
 on:
+  workflow_call:
+  merge_group:
+    types: [checks_requested]
   workflow_run:
     workflows: ["Verify and deploy GitHub Pages"]
     types: [completed]
@@ -43,11 +46,11 @@ jobs:
         run: node --check scripts/test-live-site.mjs
 
       - name: Build pull-request version
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_call' || github.event_name == 'merge_group'
         run: npm run build
 
       - name: Start local preview for pull-request validation
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_call' || github.event_name == 'merge_group'
         run: |
           npm run preview -- --host 127.0.0.1 --port 4321 > /tmp/astro-preview.log 2>&1 &
           for attempt in $(seq 1 30); do
@@ -61,7 +64,7 @@ jobs:
 
       - name: Test every sitemap route at mobile and desktop widths
         env:
-          BASE_URL: ${{ github.event_name == 'pull_request' && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
+          BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'workflow_call' || github.event_name == 'merge_group') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
         run: npm run test:browser
 
       - name: Upload browser report and responsive screenshots
