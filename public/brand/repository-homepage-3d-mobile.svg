@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="920" viewBox="0 0 900 920" role="img" aria-labelledby="t d">
+<title id="t">Awesome Banking — Three-dimensional financial network</title><desc id="d">A mobile composition of a luminous dimensional financial globe, connected banking nodes and floating glass infrastructure panels.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030916"/><stop offset=".5" stop-color="#0b2947"/><stop offset="1" stop-color="#030914"/></linearGradient>
+ <radialGradient id="sphere" cx="30%" cy="20%" r="80%"><stop stop-color="#c5edff"/><stop offset=".16" stop-color="#5a9dbd"/><stop offset=".5" stop-color="#174b70"/><stop offset="1" stop-color="#020b18"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff1c8"/><stop offset=".5" stop-color="#d8b46c"/><stop offset="1" stop-color="#8b642e"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#c5edff" stop-opacity=".28"/><stop offset="1" stop-color="#0a1e35" stop-opacity=".86"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
+ <clipPath id="clip"><circle cx="450" cy="425" r="248"/></clipPath>
+</defs>
+<rect width="900" height="920" rx="26" fill="url(#bg)"/>
+<path d="M0 760 450 650 900 760V920H0Z" fill="#061525"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+ <text x="450" y="158" fill="#fff" font-size="57" font-weight="700" letter-spacing="-2">AWESOME BANKING</text>
+ <path d="M275 190H625" stroke="url(#gold)" stroke-width="2"/>
+</g>
+<circle cx="450" cy="425" r="300" fill="#58b5df" opacity=".14" filter="url(#blur)"/>
+<circle cx="450" cy="425" r="260" fill="none" stroke="url(#gold)" stroke-opacity=".48" stroke-width="2"/>
+<circle cx="450" cy="425" r="248" fill="url(#sphere)" stroke="url(#gold)" stroke-width="2.5"/>
+<g clip-path="url(#clip)" fill="none" stroke="#b7e0f2" stroke-opacity=".3">
+ <path d="M202 425H698M450 177V673"/>
+ <ellipse cx="450" cy="425" rx="245" ry="78"/><ellipse cx="450" cy="425" rx="245" ry="150"/><ellipse cx="450" cy="425" rx="245" ry="210"/>
+ <ellipse cx="450" cy="425" rx="100" ry="245"/><ellipse cx="450" cy="425" rx="175" ry="245"/>
+ <path d="M208 360Q450 470 692 360M208 495Q450 380 692 495"/>
+</g>
+<g clip-path="url(#clip)" fill="none" stroke="#e5c47b" stroke-width="2">
+ <path d="M235 345Q340 180 500 245T680 435"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+ <path d="M250 520Q390 370 520 435T665 535"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+ <path d="M350 205Q410 390 560 635"><animate attributeName="stroke-dashoffset" values="0;-320" dur="12s" repeatCount="indefinite"/></path>
+</g>
+<g fill="#f3d48f" filter="url(#glow)"><circle cx="235" cy="345" r="6"/><circle cx="500" cy="245" r="6"/><circle cx="680" cy="435" r="6"/><circle cx="250" cy="520" r="5"/><circle cx="520" cy="435" r="6"/><circle cx="665" cy="535" r="5"/></g>
+<circle cx="450" cy="425" r="70" fill="#07192c" stroke="url(#gold)" stroke-width="3"/><circle cx="450" cy="425" r="60" fill="none" stroke="#a8d7ed" stroke-opacity=".5"/>
+<path d="M417 460V389h16v55h27v16Zm67 0V389h-16v55h-27v16Z" fill="url(#gold)"/>
+<g fill="none" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="0 450 425" to="360 450 425" dur="48s" repeatCount="indefinite"/><ellipse cx="450" cy="425" rx="385" ry="125" transform="rotate(-20 450 425)" stroke="#d9b66d" stroke-opacity=".7"/><ellipse cx="450" cy="425" rx="395" ry="152" transform="rotate(32 450 425)" stroke="#8bc7e5" stroke-opacity=".62"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="7s" repeatCount="indefinite"/>
+ <path d="M80 240 235 198 280 224 125 270Z" fill="url(#glass)" stroke="#a9d4e9" stroke-opacity=".7"/>
+ <path d="M125 270 280 224V310L125 355Z" fill="#091d32" stroke="#a9d4e9" stroke-opacity=".4"/>
+ <path d="M80 240V325L125 355V270Z" fill="#163a55" stroke="#a9d4e9" stroke-opacity=".4"/>
+ <path d="M155 285h85M155 302h58M155 319h73" stroke="#91c5df" stroke-width="3" opacity=".7"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="7s" repeatCount="indefinite"/>
+ <path d="M620 520 775 478 820 505 665 550Z" fill="url(#glass)" stroke="#a9d4e9" stroke-opacity=".7"/>
+ <path d="M665 550 820 505V590L665 635Z" fill="#091d32" stroke="#a9d4e9" stroke-opacity=".4"/>
+ <path d="M620 520V605L665 635V550Z" fill="#163a55" stroke="#a9d4e9" stroke-opacity=".4"/>
+ <path d="M692 570l24-12 20 4 22-18 25 6" fill="none" stroke="#e2c47e" stroke-width="3"/>
+</g>
+<g fill="none" stroke="#d9b66d" stroke-opacity=".5"><path d="M450 675V740M275 710H625"/></g>
+
+</svg>
