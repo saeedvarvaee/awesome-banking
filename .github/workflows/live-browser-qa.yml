@@ -1,6 +1,7 @@
 name: Full-route browser accessibility QA
 
 on:
+  workflow_call:
   workflow_run:
     workflows: ["Verify and deploy GitHub Pages"]
     types: [completed]
@@ -43,7 +44,7 @@ jobs:
         run: node --check scripts/test-live-site.mjs
 
       - name: Build pull-request version
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_call'
         run: npm run build
 
       - name: Start local preview for pull-request validation
@@ -61,7 +62,7 @@ jobs:
 
       - name: Test every sitemap route at mobile and desktop widths
         env:
-          BASE_URL: ${{ github.event_name == 'pull_request' && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
+          BASE_URL: ${{ (github.event_name == 'pull_request' || github.event_name == 'workflow_call') && 'http://127.0.0.1:4321/awesome-banking/' || 'https://saeedvarvaee.github.io/awesome-banking/' }}
         run: npm run test:browser
 
       - name: Upload browser report and responsive screenshots
