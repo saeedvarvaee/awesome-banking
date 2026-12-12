@@ -41,7 +41,8 @@ for (const edition of editions) {
   const source = await readFile(path.join(root, edition.file), 'utf8');
   if (!source.includes('# AWESOME BANKING')) failures.push(edition.file + ': missing project heading.');
   if (/translate\.google\.com/i.test(source)) failures.push(edition.file + ': language navigation still relies on machine-translation URLs.');
-  if (!source.includes('social-preview.png')) failures.push(edition.file + ': missing linked project cover image.');
+  const hasProjectCover = source.includes('repository-homepage-3d.svg') || source.includes('social-preview.png');
+  if (!hasProjectCover) failures.push(edition.file + ': missing a committed project-cover image (3D repository hero or social preview).');
   if (!source.includes('src="public/favicon.svg"')) failures.push(edition.file + ': missing the vector A brand mark (public/favicon.svg).');
   for (const section of semanticSections[edition.code]) {
     if (!source.toLocaleLowerCase().includes(section.toLocaleLowerCase())) failures.push(edition.file + ': missing semantic section heading/content marker: ' + section + '.');

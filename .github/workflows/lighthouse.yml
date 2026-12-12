@@ -1,6 +1,9 @@
 name: Lighthouse release audit
 
 on:
+  workflow_call:
+  merge_group:
+    types: [checks_requested]
   pull_request:
     branches: [main]
   push:
@@ -11,25 +14,21 @@ permissions:
   contents: read
 
 concurrency:
-  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}
+  group: lighthouse-pr-${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
 
 jobs:
-  pr-status:
-    name: lighthouse
-    if: github.event_name == 'pull_request'
+  lighthouse-audit:
     runs-on: ubuntu-latest
-    steps:
-      - name: Record deferred Lighthouse collection
-        run: echo "Lighthouse collection is deferred from pull requests; the release audit runs on main pushes and manual dispatch."
-
-  lighthouse-release:
-    if: github.event_name != 'pull_request'
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Prepare durable Lighthouse report directory
+        if: always()
+        run: |
+          mkdir -p reports/lighthouse-pr
+          printf 'run_id=%s\nsha=%s\nevent=%s\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" "$GITHUB_EVENT_NAME" > reports/lighthouse-pr/run-metadata.txt
       - name: Install Python image validation dependency
         run: python -m pip install --disable-pip-version-check -r requirements-build.txt
       - name: Set up Node.js
@@ -51,11 +50,12 @@ jobs:
             reports/book-cover-contact-sheet.jpg
             src/data/book-cover-manifest.json
             public/images/book-covers/banking-fundamentals/
-          if-no-files-found: warn
+          if-no-files-found: ignore
           retention-days: 14
-      - name: Build pull-request version
+      - name: Build site for Lighthouse
         run: npm run build -- --config astro.config.lighthouse.mjs
-      - name: Run Lighthouse against the pull-request build
+      - name: Run Lighthouse against the built site
+        timeout-minutes: 30
         run: npx --yes @lhci/cli@0.15.1 autorun --config=.lighthouserc-pr.json
       - name: Upload Lighthouse reports
         if: always()
@@ -63,5 +63,5 @@ jobs:
         with:
           name: lighthouse-pr-reports
           path: reports/lighthouse-pr/
-          if-no-files-found: warn
+          if-no-files-found: ignore
           retention-days: 14
