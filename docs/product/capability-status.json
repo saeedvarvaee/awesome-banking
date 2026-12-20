@@ -153,6 +153,19 @@
         "docs/architecture/decisions/0001-static-public-core-and-modular-backend-boundary.md",
         "docs/community/SECURITY-PRIVACY-AND-OPERATIONS.md"
       ]
+    },
+    {
+      "id": "prudential-risk-simulation-lab",
+      "area": "risk-and-analytics",
+      "status": "implemented-static",
+      "description": "Seven-locale browser-side educational simulation for capital ratios, simplified LCR and NSFR, one-period expected credit loss and deterministic synthetic stress scenarios; no server processing or persistence.",
+      "evidence": [
+        "src/pages/[locale]/risk-lab/index.astro",
+        "src/components/RiskLab.astro",
+        "src/lib/risk-engine.mjs",
+        "scripts/lib/risk-engine.test.mjs",
+        "docs/architecture/RISK_SIMULATION_LAB.md"
+      ]
     }
   ]
 }
