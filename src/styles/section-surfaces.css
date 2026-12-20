@@ -311,3 +311,99 @@
   .home-v2 .featured-card,.home-v2 .scope-item-v2,.knowledge-page .knowledge-card,.knowledge-page .audience-pathway-card,.category-page .open-source-section{border-color:#526174}
   .home-v2 .featured-card,.knowledge-page .knowledge-card{backdrop-filter:none;-webkit-backdrop-filter:none}
 }
+
+/* FIELD GUIDES — every editorial block and its data cards gets a distinct surface. */
+.category-page .field-guide .field-guide-inner>.domain-library,
+.category-page .field-guide .field-guide-inner>.learning-sequence,
+.category-page .field-guide .field-guide-inner>.learning-library,
+.category-page .field-guide .field-guide-inner>.practical-exercises,
+.category-page .field-guide .field-guide-inner>.monetary-directory{
+  --field-rgb:59 130 246;margin-block:1.15rem!important;padding:1.25rem!important;
+  border:1px solid rgb(var(--field-rgb)/.24)!important;border-radius:16px;
+  background:linear-gradient(145deg,rgb(var(--field-rgb)/.11),rgb(255 255 255/.96) 68%)!important;
+  box-shadow:var(--ab-glass-shadow);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)
+}
+.category-page .field-guide .field-guide-inner>.domain-library:nth-of-type(7n+2){--field-rgb:var(--ab-section-teal)}
+.category-page .field-guide .field-guide-inner>.domain-library:nth-of-type(7n+3){--field-rgb:var(--ab-section-violet)}
+.category-page .field-guide .field-guide-inner>.domain-library:nth-of-type(7n+4){--field-rgb:var(--ab-section-amber)}
+.category-page .field-guide .field-guide-inner>.domain-library:nth-of-type(7n+5){--field-rgb:var(--ab-section-rose)}
+.category-page .field-guide .field-guide-inner>.domain-library:nth-of-type(7n+6){--field-rgb:var(--ab-section-cyan)}
+.category-page .field-guide .field-guide-inner>.domain-library:nth-of-type(7n){--field-rgb:var(--ab-section-green)}
+.category-page .field-guide .field-guide-inner>.learning-sequence{--field-rgb:var(--ab-section-indigo)}
+.category-page .field-guide .field-guide-inner>.learning-library{--field-rgb:var(--ab-section-teal)}
+.category-page .field-guide .field-guide-inner>.practical-exercises{--field-rgb:var(--ab-section-amber)}
+.category-page .field-guide .field-guide-inner>.monetary-directory{--field-rgb:var(--ab-section-cyan)}
+.category-page .field-guide .domain-card-grid>article,
+.category-page .field-guide .guide-grid>article,
+.category-page .field-guide .learning-sequence-grid>article,
+.category-page .field-guide .learning-resource-card,
+.category-page .field-guide .practical-exercises-grid>article,
+.category-page .field-guide .directory-grid>article{
+  --card-rgb:59 130 246;min-width:0;border:1px solid rgb(var(--card-rgb)/.2);
+  border-radius:12px;background:linear-gradient(145deg,rgb(var(--card-rgb)/.09),rgb(255 255 255/.96) 72%);
+  box-shadow:0 8px 20px rgb(11 18 32/.045),inset 0 1px rgb(255 255 255/.9)
+}
+.category-page .field-guide .domain-card-grid>article:nth-child(6n+2),
+.category-page .field-guide .guide-grid>article:nth-child(6n+2),
+.category-page .field-guide .learning-sequence-grid>article:nth-child(6n+2),
+.category-page .field-guide .learning-library-grid>article:nth-child(6n+2),
+.category-page .field-guide .practical-exercises-grid>article:nth-child(6n+2),
+.category-page .field-guide .directory-grid>article:nth-child(6n+2){--card-rgb:var(--ab-section-teal)}
+.category-page .field-guide .domain-card-grid>article:nth-child(6n+3),
+.category-page .field-guide .guide-grid>article:nth-child(6n+3),
+.category-page .field-guide .learning-sequence-grid>article:nth-child(6n+3),
+.category-page .field-guide .learning-library-grid>article:nth-child(6n+3),
+.category-page .field-guide .practical-exercises-grid>article:nth-child(6n+3),
+.category-page .field-guide .directory-grid>article:nth-child(6n+3){--card-rgb:var(--ab-section-violet)}
+.category-page .field-guide .domain-card-grid>article:nth-child(6n+4),
+.category-page .field-guide .guide-grid>article:nth-child(6n+4),
+.category-page .field-guide .learning-sequence-grid>article:nth-child(6n+4),
+.category-page .field-guide .learning-library-grid>article:nth-child(6n+4),
+.category-page .field-guide .practical-exercises-grid>article:nth-child(6n+4),
+.category-page .field-guide .directory-grid>article:nth-child(6n+4){--card-rgb:var(--ab-section-amber)}
+.category-page .field-guide .domain-card-grid>article:nth-child(6n+5),
+.category-page .field-guide .guide-grid>article:nth-child(6n+5),
+.category-page .field-guide .learning-sequence-grid>article:nth-child(6n+5),
+.category-page .field-guide .learning-library-grid>article:nth-child(6n+5),
+.category-page .field-guide .practical-exercises-grid>article:nth-child(6n+5),
+.category-page .field-guide .directory-grid>article:nth-child(6n+5){--card-rgb:var(--ab-section-rose)}
+.category-page .field-guide .domain-card-grid>article:nth-child(6n),
+.category-page .field-guide .guide-grid>article:nth-child(6n),
+.category-page .field-guide .learning-sequence-grid>article:nth-child(6n),
+.category-page .field-guide .learning-library-grid>article:nth-child(6n),
+.category-page .field-guide .practical-exercises-grid>article:nth-child(6n),
+.category-page .field-guide .directory-grid>article:nth-child(6n){--card-rgb:var(--ab-section-cyan)}
+.category-page .field-guide .domain-card-grid>article h4,
+.category-page .field-guide .guide-grid>article h3,
+.category-page .field-guide .learning-sequence-grid>article h4,
+.category-page .field-guide .learning-resource-card h4,
+.category-page .field-guide .practical-exercises-grid>article h4{color:#172b43}
+.category-page .field-guide .guide-focus,.category-page .field-guide .guide-example{
+  border:1px solid rgb(197 138 39/.22);border-radius:13px;
+  background:linear-gradient(145deg,rgb(197 138 39/.1),rgb(255 255 255/.96));box-shadow:var(--ab-glass-shadow)
+}
+.category-page .field-guide .domain-library>h3,
+.category-page .field-guide .learning-sequence>h3,
+.category-page .field-guide .learning-library>h3,
+.category-page .field-guide .practical-exercises>h3{color:#172b43}
+.category-page .field-guide .domain-library .section-kicker{color:#6b5b39}
+
+/* Glossaries and career references use the same section separation without changing source text. */
+.category-page .glossary-markdown-content{display:grid;gap:1rem}
+.category-page .glossary-section{
+  margin:0!important;padding:1.2rem!important;border:1px solid rgb(59 130 246/.2)!important;border-radius:15px;
+  background:linear-gradient(145deg,rgb(59 130 246/.08),rgb(255 255 255/.96) 70%)!important;
+  box-shadow:var(--ab-glass-shadow)
+}
+.category-page .glossary-section:nth-child(6n+2){border-color:rgb(15 159 146/.22)!important;background:linear-gradient(145deg,rgb(15 159 146/.1),#fff 70%)!important}
+.category-page .glossary-section:nth-child(6n+3){border-color:rgb(139 92 246/.22)!important;background:linear-gradient(145deg,rgb(139 92 246/.09),#fff 70%)!important}
+.category-page .glossary-section:nth-child(6n+4){border-color:rgb(197 138 39/.24)!important;background:linear-gradient(145deg,rgb(197 138 39/.1),#fff 70%)!important}
+.category-page .glossary-section:nth-child(6n+5){border-color:rgb(214 91 120/.22)!important;background:linear-gradient(145deg,rgb(214 91 120/.08),#fff 70%)!important}
+.category-page .glossary-section:nth-child(6n){border-color:rgb(8 145 178/.22)!important;background:linear-gradient(145deg,rgb(8 145 178/.08),#fff 70%)!important}
+.category-page .glossary-resource-card{border-radius:10px;background:rgb(255 255 255/.78);box-shadow:0 6px 16px rgb(11 18 32/.035)}
+.category-page .careers-markdown-content h3{
+  padding:.8rem 1rem;border:1px solid rgb(59 130 246/.2);border-inline-start:4px solid #3b82f6;border-radius:10px;
+  background:linear-gradient(120deg,rgb(59 130 246/.1),rgb(255 255 255/.88));color:#1b3551
+}
+.category-page .careers-markdown-content h3:nth-of-type(6n+2){border-inline-start-color:#0f9f92;background:linear-gradient(120deg,rgb(15 159 146/.1),#fff)}
+.category-page .careers-markdown-content h3:nth-of-type(6n+3){border-inline-start-color:#8b5cf6;background:linear-gradient(120deg,rgb(139 92 246/.1),#fff)}
