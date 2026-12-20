@@ -34,6 +34,7 @@ const requiredPages = [
   '404.html',
   ...locales.map((locale) => locale + '/index.html'),
   ...locales.map((locale) => locale + '/knowledge/index.html'),
+  ...locales.map((locale) => locale + '/knowledge/standards/index.html'),
   ...locales.map((locale) => locale + '/search/index.html'),
   ...locales.map((locale) => locale + '/knowledge/aml-kyc/field-guide/index.html'),
   ...locales.map((locale) => locale + '/resources/index.html'),
