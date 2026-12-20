@@ -28,7 +28,7 @@ assert.match(categories, /open-source/);
 const numberedOpenSourceSections = [...openSource.matchAll(/^##\s+\d+\.\s+/gm)].length;
 assert.ok(numberedOpenSourceSections >= 15, 'Open-source guide should retain its complete numbered section set.');
 
-for (const selector of ['.featured-card:nth-child(8n+1)', '.scope-item-v2:nth-child(4)', '.knowledge-card:nth-child(8n)', '.audience-pathway-card:nth-child(6n)', '.open-source-section:nth-of-type(8n)', '@media(max-width:560px)', 'prefers-reduced-motion', '[dir="rtl"]']) {
+for (const selector of ['.featured-card:nth-child(8n+1)', '.scope-item-v2:nth-child(4)', '.knowledge-card:nth-child(8n)', '.audience-pathway-card:nth-child(6n)', '.open-source-section:nth-of-type(8n)', '.domain-library:nth-of-type(7n+2)', '.glossary-section:nth-child(6n+2)', '@media(max-width:560px)', 'prefers-reduced-motion', '[dir="rtl"]']) {
   assert.ok(css.includes(selector), 'Missing visual/responsive contract: ' + selector);
 }
 assert.match(css, /backdrop-filter/);
