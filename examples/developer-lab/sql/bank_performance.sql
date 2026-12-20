@@ -2,7 +2,7 @@
 .mode column
 
 PRAGMA foreign_keys = ON;
-DROP TABLE IF EXISTS loans; // Demo-only schema in an in-memory database.
+DROP TABLE IF EXISTS loans; -- Demo-only schema; run with sqlite3 :memory: to avoid touching user databases.
 DROP TABLE IF EXISTS interest_income;
 DROP TABLE IF EXISTS interest_expense;
 DROP TABLE IF EXISTS earning_assets;
