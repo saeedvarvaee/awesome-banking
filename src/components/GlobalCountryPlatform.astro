@@ -211,7 +211,7 @@ if (root) {
       globe.controls().autoRotate=false;globe.controls().enableDamping=true;
       el('[data-globe]').querySelector('.gcp-globe-fallback')?.remove();
       loadButton.hidden=true;resetButton.hidden=false;
-      resetButton.addEventListener('click',()=>{globe.pointOfView({lat:18,lng:0,altitude:2.4},900)},{once:true});
+      resetButton.addEventListener('click',()=>{globe.pointOfView({lat:18,lng:0,altitude:2.4},900)});
       new ResizeObserver(()=>globe.width(host.clientWidth).height(host.clientHeight)).observe(host);
     }catch(e){const fallback=el('[data-globe] .gcp-globe-fallback');if(fallback)fallback.textContent='Globe unavailable. The country directory and comparisons remain usable. Select retry to try again.';loadButton.disabled=false;loadButton.textContent='Retry interactive globe';console.warn('Globe load failed',e)}
   }
