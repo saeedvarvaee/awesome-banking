@@ -71,7 +71,7 @@ const terminologyRows = (() => {
 })();
 const resourceKind = (resource: (typeof resources)[number]) => {
   const value = (resource.id + ' ' + resource.title + ' ' + resource.publisher + ' ' + resource.url).toLowerCase();
-  if (/\b(book|books|isbn|monograph)\b/.test(value)) return 'book';
+  if (resource.categories.includes('books') || /\b(book|books|handbook|textbook|isbn|monograph)\b|\b\d+(st|nd|rd|th)\s+edition\b/.test(value)) return 'book';
   if (resource.type === 'learning' || /\b(course|training|academy|mooc|curriculum)\b/.test(value)) return 'course';
   if (resource.type === 'institution' && !resource.provenance) return 'website';
   return resource.type;
@@ -759,8 +759,8 @@ const accessLabels = {
         {guide.bankArchetypes?.length ? (
           <section class="domain-library">
             <p class="section-kicker">04 / INSTITUTION LANDSCAPE</p>
-            <h3>Types of commercial and retail banks</h3>
-            <p class="domain-intro">These are overlapping business and ownership archetypes, not mutually exclusive legal categories. A universal bank may also be digital, cooperative, specialist or retail-focused.</p>
+            <h3>{category.id === 'banking-fundamentals' ? 'Banking institution archetypes' : 'Types of commercial and retail banks'}</h3>
+            <p class="domain-intro">These are overlapping business, mandate and ownership archetypes, not mutually exclusive legal categories. A universal bank may also be digital, cooperative, specialist or retail-focused.</p>
             <div class="domain-card-grid">{guide.bankArchetypes.map((item) => <article><h4>{item.title}</h4><p>{item.description}</p><small>{item.examples}</small></article>)}</div>
           </section>
         ) : null}
