@@ -84,7 +84,7 @@ const metrics = {
   uniqueResourceIds: new Set(ids).size,
   resourcesWithProvenanceAndEvidence: records.filter((r) => r.provenance && r.provenance.evidenceUrl).length,
   resourcesWithReviewHistory: records.filter((r) => Array.isArray(r.provenanceReviewHistory) && r.provenanceReviewHistory.length > 0).length,
-  resourcesWithLastVerified: records.filter((r) => /\blastVerified:/.test(r)).length,
+  resourcesWithLastVerified: records.filter((r) => Boolean(r.lastVerified)).length,
   researchPublications: publications.length,
   researchWithDoi: publications.filter((x) => x.doi).length,
   researchWithLastVerified: publications.filter((x) => x.lastVerified).length,
