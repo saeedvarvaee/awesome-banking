@@ -5707,7 +5707,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Datos semanales agregados de activos y pasivos de bancos comerciales de EE. UU., con notas metodológicas y revisiones.",
     'hi': "अमेरिकी वाणिज्यिक बैंकों की परिसंपत्तियों और देनदारियों के साप्ताहिक समेकित आँकड़े और पद्धति नोट्स।",
     'fr': "Données hebdomadaires agrégées sur les actifs et passifs des banques commerciales américaines, avec notes méthodologiques et révisions."
-  }
+  },
   'ifrs-7-financial-instruments-disclosures': {
     'fa': "الزامات افشای اهمیت ابزارهای مالی و ماهیت و میزان ریسک‌های مرتبط در صورت‌های مالی.",
     'ar': "متطلبات الإفصاح عن أهمية الأدوات المالية وطبيعة المخاطر المرتبطة بها ومدى التعرض لها.",
