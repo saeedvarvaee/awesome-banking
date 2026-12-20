@@ -6,17 +6,17 @@
 
 ## Baseline and result
 
-The 2026-12-07 repository coverage snapshot identified Banking Fundamentals as a critical gap with only two tagged canonical resources. The updated registry now contains **33 resources** tagged to this domain.
+The 2026-12-07 repository coverage snapshot identified Banking Fundamentals as a critical gap with only two tagged canonical resources. The updated registry now contains **34 resources** tagged to this domain.
 
 | Resource type | Records |
 |---|---:|
 | Institutions | 2 |
 | Standards | 4 |
 | Research | 4 |
-| Data | 7 |
+| Data | 8 |
 | Tools | 3 |
 | Learning, books and courses | 13 |
-| **Total** | **33** |
+| **Total** | **34** |
 
 Counts describe catalogue coverage, not source quality, completeness of the discipline or endorsement of a publisher.
 
