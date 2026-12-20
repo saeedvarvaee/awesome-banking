@@ -65,7 +65,7 @@ for (let index = 0; index < section.length; index += 1) {
     }
   }
 }
-const property = (record, name) => new RegExp('(?:\b' + name + '\s*:|["\']' + name + '["\']\s*:)').test(record);
+const property = (record, name) => record.includes(name + ':') || record.includes('"' + name + '":') || record.includes("'" + name + "':");
 const ids = records.map((record) => record.match(/(?:\bid\s*:|["']id["']\s*:)\s*["']([^"']+)["']/)?.[1]).filter(Boolean);
 const categoryCounts = {};
 for (const record of records) {
