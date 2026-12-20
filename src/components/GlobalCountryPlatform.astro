@@ -111,7 +111,7 @@ if (root) {
   function renderProfile(c:any){
     active=c;el('[data-profile-flag]').textContent=flag(c);el('[data-profile-name]').textContent=localized(c);
     const extra=countryExtraByIso2.get(c.iso2Code),official=extra?.translations?.[translationKey[locale]]?.official||extra?.name?.official||c.name,classification=extra?.independent===false?m.nonIndependent:extra?.independent===true?m.independent:m.statusUnknown;el('[data-profile-region]').textContent=m.official+': '+official+' · '+classification;
-    if(c.iso2Code&&!extra){fetch('https://restcountries.com/v3.1/alpha/'+encodeURIComponent(c.iso2Code)+'?fields=cca2,name,translations,currencies,subregion,independent,status').then(r=>r.ok?r.json():null).then(payload=>{const x=Array.isArray(payload)?payload[0]:payload;if(x?.cca2){countryExtraByIso2.set(x.cca2,x);if(active?.id===c.id)renderProfile(c)}}).catch(()=>{});}
+    if(c.iso2Code&&!extra){fetch('https://restcountries.com/v3.1/alpha/'+encodeURIComponent(c.iso2Code)+'?fields=cca2,name,translations,currencies,subregion,independent,status',{signal:AbortSignal.timeout(10000)}).then(r=>r.ok?r.json():null).then(payload=>{const x=Array.isArray(payload)?payload[0]:payload;if(x?.cca2){countryExtraByIso2.set(x.cca2,x);if(active?.id===c.id)renderProfile(c)}}).catch(()=>{});}
     el('[data-profile-capital]').textContent=c.capitalCity||'—';el('[data-profile-subregion]').textContent=[c.region?.value,countryExtraByIso2.get(c.iso2Code)?.subregion].filter(Boolean).join(' / ')||'—';
     el('[data-profile-income]').textContent=c.incomeLevel?.value||'—';el('[data-profile-population]').textContent='—';
     el('[data-profile-currency]').textContent='—';el('[data-profile-iso]').textContent=(c.iso2Code||'—')+' / '+(c.id||'—');
@@ -205,7 +205,7 @@ if (root) {
     const host=el<HTMLElement>('[data-globe]'),loadButton=el<HTMLButtonElement>('[data-load-globe]'),resetButton=el<HTMLButtonElement>('[data-reset-globe]');
     try{
       const globeModuleUrl: string = 'https://esm.sh/globe.gl@2.45.0';
-      const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ globeModuleUrl),fetch('https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson')]);
+      const [mod,geoRes]=await Promise.all([import(/* @vite-ignore */ globeModuleUrl),fetch('https://raw.githubusercontent.com/datasets/geo-countries/master/data/countries.geojson',{signal:AbortSignal.timeout(20000)})]);
       if(!geoRes.ok)throw Error('Country boundaries unavailable');const geo=await geoRes.json();const Globe=(mod as any).default||mod;
       const globe=Globe()(host).width(host.clientWidth).height(host.clientHeight).backgroundColor('rgba(0,0,0,0)').showAtmosphere(true).atmosphereColor('#6faeea').atmosphereAltitude(.17).polygonsData(geo.features||[]).polygonAltitude(.008) .polygonCapColor((d:any)=>{const c=countryForFeature(d);return c&&selected.has(c.id)?'rgba(214,173,104,.78)':regionColors[c?.region?.id||'']||'rgba(83,150,210,.20)'}).polygonLabel((d:any)=>{const c=countryForFeature(d);return c?'<b>'+safe(localized(c))+'</b><br/>'+safe(c.region?.value||''):'<b>'+safe(d.properties?.name||'')+'</b>'}).polygonSideColor(()=>'rgba(90,145,200,.12)').polygonStrokeColor(()=>'rgba(177,204,232,.55)') .onPolygonClick((d:any)=>{const c=countryForFeature(d);if(c){renderProfile(c);addCountry(c)}}).onPolygonHover((d:any)=>{host.style.cursor=d?'pointer':'grab'});
       globe.controls().autoRotate=false;globe.controls().enableDamping=true;
@@ -217,14 +217,14 @@ if (root) {
   }
   async function loadCurrencies(){
     if(currenciesLoaded)return;currenciesLoaded=true;
-    try{const res=await fetch('https://api.frankfurter.dev/v2/currencies');if(!res.ok)throw Error('Currency list unavailable');const data=await res.json();const currencies=(Array.isArray(data)?data:[]).filter((x:any)=>x.iso_code).sort((a:any,b:any)=>a.iso_code.localeCompare(b.iso_code));for(const selector of ['[data-fx-from]','[data-fx-to]']){const s=el<HTMLSelectElement>(selector);s.innerHTML='';currencies.forEach((currency:any)=>{const o=document.createElement('option');o.value=currency.iso_code;o.textContent=currency.iso_code+' · '+(currency.name||currency.iso_code);s.append(o)})}el<HTMLSelectElement>('[data-fx-from]').value='USD';el<HTMLSelectElement>('[data-fx-to]').value='EUR';await convert()}
+    try{const res=await fetch('https://api.frankfurter.dev/v2/currencies',{signal:AbortSignal.timeout(12000)});if(!res.ok)throw Error('Currency list unavailable');const data=await res.json();const currencies=(Array.isArray(data)?data:[]).filter((x:any)=>x.iso_code).sort((a:any,b:any)=>a.iso_code.localeCompare(b.iso_code));for(const selector of ['[data-fx-from]','[data-fx-to]']){const s=el<HTMLSelectElement>(selector);s.innerHTML='';currencies.forEach((currency:any)=>{const o=document.createElement('option');o.value=currency.iso_code;o.textContent=currency.iso_code+' · '+(currency.name||currency.iso_code);s.append(o)})}el<HTMLSelectElement>('[data-fx-from]').value='USD';el<HTMLSelectElement>('[data-fx-to]').value='EUR';await convert()}
     catch(e){currenciesLoaded=false;el('[data-fx-result]').textContent=m.currencyError+': '+String(e)}
   }
   async function convert(){
     const amount=Number(el<HTMLInputElement>('[data-fx-amount]').value),from=el<HTMLSelectElement>('[data-fx-from]').value,to=el<HTMLSelectElement>('[data-fx-to]').value;
     if(!Number.isFinite(amount)||amount<0){el('[data-fx-result]').textContent=m.amountError;return}
     if(from===to){el('[data-fx-result]').textContent=fmt(amount)+' '+to+' · same currency';return}
-    try{const res=await fetch('https://api.frankfurter.dev/v2/rate/'+encodeURIComponent(from)+'/'+encodeURIComponent(to));if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const rate=d.rate;const value=rate==null?null:amount*rate;el('[data-fx-result]').textContent=value==null?m.noRate:fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter blended reference rate (rate '+fmt(rate)+')'}
+    try{const res=await fetch('https://api.frankfurter.dev/v2/rate/'+encodeURIComponent(from)+'/'+encodeURIComponent(to),{signal:AbortSignal.timeout(12000)});if(!res.ok)throw Error('Rate unavailable for this pair');const d=await res.json();const rate=d.rate;const value=rate==null?null:amount*rate;el('[data-fx-result]').textContent=value==null?m.noRate:fmt(amount)+' '+from+' = '+fmt(value)+' '+to+' · '+d.date+' · Frankfurter blended reference rate (rate '+fmt(rate)+')'}
     catch(e){el('[data-fx-result]').textContent='Reference rate unavailable: '+String(e)}
   }
   const indicatorMore=el<HTMLButtonElement>('[data-indicator-more]');
