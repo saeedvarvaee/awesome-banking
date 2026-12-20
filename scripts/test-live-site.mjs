@@ -87,6 +87,23 @@ function relativeRoute(urlString) {
   if (!url.pathname.startsWith(basePath)) return null;
   return url.pathname.slice(basePath.length);
 }
+async function gotoWithTransientRetry(page, url, options = { waitUntil: 'domcontentloaded', timeout: 25000 }) {
+  let response;
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      response = await page.goto(url, options);
+      if (!response || ![429, 500, 502, 503, 504].includes(response.status()) || attempt === 2) return response;
+    } catch (error) {
+      lastError = error;
+      if (attempt === 2) throw error;
+    }
+    await page.waitForTimeout(750 * (attempt + 1));
+  }
+  if (lastError) throw lastError;
+  return response;
+}
+
 function screenshotName(route, width) {
   const clean = route.replaceAll('/', '-').replace(/^-|-$/g, '') || 'home';
   return path.join(screenshotDir, clean + '-' + width + '.png');
@@ -164,9 +181,15 @@ async function checkPage(url) {
 
   try {
     await page.setViewportSize({ width: 390, height: 844 });
-    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
-    if (!response) fail(url, 'navigation returned no HTTP response');
-    else if (response.status() !== 200) fail(url, 'published page returned HTTP ' + response.status());
+    const response = await gotoWithTransientRetry(page, url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!response) {
+      fail(url, 'navigation returned no HTTP response after transient-error retries');
+      return;
+    }
+    if (response.status() !== 200) {
+      fail(url, 'published page returned HTTP ' + response.status() + ' after transient-error retries');
+      return;
+    }
 
     await inspectLayout(page, url, 390, 844);
     totals.mobileLayoutChecks += 1;
@@ -208,7 +231,7 @@ async function checkPage(url) {
     const suffix = route === '' ? '__root__' : route?.slice(locale.length + 1) ?? '';
     if (sampleSuffixes.has(suffix)) {
       const isHome = suffix === '' || suffix === '__root__';
-      const widths = isHome ? [320, 390, 768, 1440, 1920] : [320, 390, 768, 1024, 1440, 1920];
+      const widths = isHome ? [320, 360, 375, 390, 414, 430, 768, 1440, 1920] : [320, 360, 375, 390, 414, 430, 768, 1024, 1440, 1920];
       for (const width of widths) {
         const height = width < 600 ? 844 : 1000;
         await inspectLayout(page, url, width, height);
@@ -227,7 +250,7 @@ async function checkPage(url) {
 
     if (suffix === '') {
       const originalHomeUrl = url;
-      for (const width of [320, 390]) {
+      for (const width of [320, 360, 375, 390, 414, 430]) {
         await page.setViewportSize({ width, height: 844 });
         const menu = page.locator('.mobile-navigation');
         const trigger = menu.locator(':scope > summary');
@@ -283,7 +306,7 @@ async function checkPage(url) {
           if (!new URL(page.url()).pathname.endsWith('/api-guides/')) {
             fail(url, 'tapping API Guides did not navigate to the API Guides route at 320px');
           }
-          await page.goto(originalHomeUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+          await gotoWithTransientRetry(page, originalHomeUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
         } else {
           await trigger.click();
         }
@@ -292,7 +315,7 @@ async function checkPage(url) {
 
     if (suffix === '' || suffix === '__root__') {
       // Use a clean document and explicitly place focus at the document start.
-      await page.goto(url, { waitUntil: 'load', timeout: 25000 });
+      await gotoWithTransientRetry(page, url, { waitUntil: 'load', timeout: 25000 });
       await page.setViewportSize({ width: 390, height: 844 });
       await page.bringToFront();
       await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'visible' });
@@ -370,7 +393,7 @@ async function checkSearchBehavior(locale, queries) {
   const page = await context.newPage();
   const url = new URL(locale + '/search/', base).toString();
   try {
-    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const response = await gotoWithTransientRetry(page, url, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!response || response.status() !== 200) {
       fail(url, 'search route did not return HTTP 200');
       return;
@@ -386,7 +409,7 @@ async function checkSearchBehavior(locale, queries) {
       if (!announced.includes(String(visible))) fail(url, 'live result count does not match visible search results for "' + query.value + '"');
       totals.searchBehaviorChecks += 1;
     }
-    await page.goto(url + '?q=' + encodeURIComponent(queries[0].value), { waitUntil: 'domcontentloaded', timeout: 25000 });
+    await gotoWithTransientRetry(page, url + '?q=' + encodeURIComponent(queries[0].value), { waitUntil: 'domcontentloaded', timeout: 25000 });
     const prefilled = await page.locator('#global-search-input').inputValue();
     if (prefilled !== queries[0].value) fail(url, 'search query parameter was not restored into the search field');
     const visibleAfterReload = await visibleCount();
@@ -413,10 +436,10 @@ async function checkCourseCatalogue(locale) {
   const page = await context.newPage();
   try {
     const hubUrl = new URL(locale + '/knowledge/', base).toString();
-    const hubResponse = await page.goto(hubUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const hubResponse = await gotoWithTransientRetry(page, hubUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!hubResponse || hubResponse.status() !== 200) fail(hubUrl, 'knowledge hub route did not return HTTP 200');
     if (await page.locator('a[href$="' + locale + '/knowledge/courses/"]').count() < 1) fail(hubUrl, 'knowledge hub does not expose a learning-centre link for this locale');
-    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const response = await gotoWithTransientRetry(page, url, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!response || response.status() !== 200) {
       fail(url, 'course catalogue route did not return HTTP 200');
       return;
