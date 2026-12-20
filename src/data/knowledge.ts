@@ -239,7 +239,7 @@ export const resources: BankingResource[] = [
 { id: 'bis-data-portal', title: 'BIS Data Portal', publisher: 'Bank for International Settlements', url: 'https://data.bis.org/', type: 'data', description: 'Official cross-border banking, global liquidity, debt securities, credit and other international financial statistics, with series metadata and downloadable observations.', categories: ['financial-datasets', 'central-banking', 'financial-markets', 'banking-research'], language: 'en', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data.bis.org/', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'imf-financial-access-survey', title: 'IMF Financial Access Survey', publisher: 'International Monetary Fund', url: 'https://data.imf.org/en/datasets/IMF.STA:FAS', type: 'data', description: 'Annual supply-side statistics on access to and use of financial services, including banks, non-bank providers, digital finance and selected customer segments.', categories: ['financial-datasets', 'financial-inclusion', 'digital-banking', 'banking-research'], language: 'en', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data.imf.org/en/datasets/IMF.STA:FAS', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'imf-data-explorer', title: 'IMF Data Explorer', publisher: 'International Monetary Fund', url: 'https://data.imf.org/en/Data-Explorer', type: 'data', description: 'The IMF data discovery portal for financial soundness indicators, financial access, financial development, macroeconomic statistics and related datasets.', categories: ['financial-datasets', 'central-banking', 'risk-management', 'banking-research'], language: 'en', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data.imf.org/en/Data-Explorer', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
-{ id: 'world-bank-findata', title: 'World Bank Financial Development Data', publisher: 'World Bank Group', url: 'https://data.worldbank.org/collections/findata', type: 'data', description: 'A harmonized annual dataset for comparing financial-system depth, access, efficiency and stability across banks, non-bank institutions and capital markets.', categories: ['financial-datasets', 'financial-inclusion', 'financial-markets', 'banking-research'], language: 'en', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data.worldbank.org/collections/findata', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
+{ id: 'world-bank-findata', title: 'World Bank Financial Development Data', publisher: 'World Bank Group', url: 'https://data.worldbank.org/collections/findata', type: 'data', description: 'A harmonized annual dataset for comparing financial-system depth, access, efficiency and stability across banks, non-bank institutions and capital markets.', categories: ['banking-fundamentals', 'financial-datasets', 'financial-inclusion', 'financial-markets', 'banking-research'], language: 'en', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data.worldbank.org/collections/findata', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'fsb-nbfi-monitoring', title: 'Global Monitoring of Non-Bank Financial Intermediation', publisher: 'Financial Stability Board', url: 'https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/non-bank-financial-intermediation/', type: 'research', description: 'Annual monitoring reports and analysis of non-bank financial intermediation, interconnectedness, vulnerabilities and systemic-risk channels.', categories: ['risk-management', 'financial-markets', 'regulation-supervision', 'banking-research'], language: 'en', access: 'open', provenance: { sourceKind: 'publisher', basis: 'official-site', evidenceUrl: 'https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/non-bank-financial-intermediation/', claimScope: 'publisher-identity' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'fdic-bankfind', title: 'FDIC BankFind Suite', publisher: 'Federal Deposit Insurance Corporation', url: 'https://banks.data.fdic.gov/bankfind-suite/', type: 'data', description: 'Search and download information about US FDIC-insured institutions, branches, financial performance and historical institution records.', categories: ['financial-datasets', 'commercial-retail-banking', 'banking-research', 'regional-banking'], language: 'en', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://banks.data.fdic.gov/bankfind-suite/', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'oecd-data', title: 'OECD Data Explorer', publisher: 'Organisation for Economic Co-operation and Development', url: 'https://data-explorer.oecd.org/', type: 'data', description: 'Cross-country economic, financial, productivity and policy datasets with metadata and machine-readable access options.', categories: ['financial-datasets', 'central-banking', 'financial-markets', 'banking-research'], language: 'multilingual', access: 'open', provenance: { sourceKind: 'official-data', basis: 'official-data-portal', evidenceUrl: 'https://data-explorer.oecd.org/', claimScope: 'official-data-publication' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
@@ -2274,7 +2274,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -2308,7 +2307,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -2341,7 +2339,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "European Union",
       "Euro area"
@@ -2375,7 +2372,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -2408,7 +2404,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -2441,7 +2436,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States"
     ],
@@ -2474,7 +2468,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States"
     ],
@@ -2507,7 +2500,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States"
     ],
@@ -2541,7 +2533,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States"
     ],
@@ -2574,7 +2565,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Primarily United States; international series vary"
     ],
@@ -2607,7 +2597,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States"
     ],
@@ -2640,7 +2629,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global standard; domestic implementation varies"
     ],
@@ -2674,7 +2662,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Jurisdictions adopting IFRS"
     ],
@@ -2708,7 +2695,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Jurisdictions adopting IFRS"
     ],
@@ -2742,7 +2728,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -2776,7 +2761,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global; examples and regulatory references vary"
     ],
@@ -2809,7 +2793,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States"
     ],
@@ -2842,7 +2825,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Primarily United States"
     ],
@@ -2873,7 +2855,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global; examples vary"
     ],
@@ -2905,7 +2886,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -2938,7 +2918,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global research"
     ],
@@ -2970,7 +2949,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global research"
     ],
@@ -3003,7 +2981,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "mixed",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United States empirical sample; broader theory"
     ],
@@ -3036,7 +3013,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "United Kingdom institutional explanation; general monetary mechanism"
     ],
@@ -3070,7 +3046,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
