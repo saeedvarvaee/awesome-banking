@@ -2257,6 +2257,872 @@ export const resources: BankingResource[] = [
         outcome: 'confirmed'
       }]
     }
+,
+[
+  {
+    "id": "imf-fsi-guide",
+    "title": "Financial Soundness Indicators Compilation Guide (2019)",
+    "publisher": "International Monetary Fund",
+    "url": "https://www.imf.org/en/data/statistics/fsi-guide",
+    "type": "standard",
+    "description": "The IMF's methodological guide to concepts, definitions, source data and compilation of financial soundness indicators. Essential for understanding the limits and comparability of bank-sector ratios.",
+    "categories": [
+      "banking-fundamentals",
+      "risk-management",
+      "financial-datasets"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "supervisors",
+      "policy-makers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "stable",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-documentation",
+      "evidenceUrl": "https://www.imf.org/en/data/statistics/fsi-guide",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "imf-fsi-dataset",
+    "title": "Financial Soundness Indicators (FSI) Database",
+    "publisher": "International Monetary Fund",
+    "url": "https://data.imf.org/en/Datasets/FSIC",
+    "type": "data",
+    "description": "Cross-country prudential indicators for deposit takers and other sectors. Use the accompanying metadata, reporting frequency and compilation guide; country coverage and series availability vary.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "supervisors"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://data.imf.org/en/Datasets/FSIC",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "ecb-prudential-statistics",
+    "title": "Supervisory and Prudential Statistics",
+    "publisher": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/stats/supervisory_prudential_statistics/html/index.en.html",
+    "type": "data",
+    "description": "ECB supervisory and macroprudential statistics on bank balance sheets, profitability, capital, asset quality, funding and liquidity. Supervisory data cover significant institutions under the stated reporting perimeter.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-data-analytics",
+      "regulation-supervision"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "European Union",
+      "Euro area"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "supervisors"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://www.ecb.europa.eu/stats/supervisory_prudential_statistics/html/index.en.html",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "bis-locational-banking-statistics",
+    "title": "Locational Banking Statistics (LBS)",
+    "publisher": "Bank for International Settlements",
+    "url": "https://data.bis.org/topics/LBS",
+    "type": "data",
+    "description": "International banking claims and liabilities by residence of the booking office, counterparty country and currency. Includes intragroup positions; do not confuse it with consolidated nationality-based exposures.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "financial-markets"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "policy-makers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://data.bis.org/topics/LBS",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "bis-consolidated-banking-statistics",
+    "title": "Consolidated Banking Statistics (CBS)",
+    "publisher": "Bank for International Settlements",
+    "url": "https://data.bis.org/topics/CBS",
+    "type": "data",
+    "description": "Worldwide claims of banking groups from the nationality perspective, excluding intragroup positions. Useful for country-risk and cross-border banking analysis; select the exposure measure that fits the question.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "financial-markets"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "policy-makers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://data.bis.org/topics/CBS",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "fdic-quarterly-banking-profile",
+    "title": "Quarterly Banking Profile",
+    "publisher": "Federal Deposit Insurance Corporation",
+    "url": "https://www.fdic.gov/quarterly-banking-profile",
+    "type": "data",
+    "description": "Quarterly U.S. banking-industry analysis covering earnings, loans, deposits, capital, asset quality and failures. Aggregate sector evidence, not a substitute for an individual bank's audited statements.",
+    "categories": [
+      "banking-fundamentals",
+      "commercial-retail-banking",
+      "financial-datasets"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States"
+    ],
+    "audience": [
+      "students",
+      "analysts",
+      "researchers"
+    ],
+    "difficulty": "intermediate",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://www.fdic.gov/quarterly-banking-profile",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "fdic-bankfind-api",
+    "title": "BankFind Suite API Documentation",
+    "publisher": "Federal Deposit Insurance Corporation",
+    "url": "https://api.fdic.gov/banks/docs",
+    "type": "tool",
+    "description": "Official API documentation for querying public FDIC institution, location, financial and historical bank data. Read the endpoint schemas, filters and field definitions before building comparisons.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "developer-resources"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States"
+    ],
+    "audience": [
+      "developers",
+      "analysts",
+      "researchers"
+    ],
+    "difficulty": "intermediate",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-documentation",
+      "evidenceUrl": "https://api.fdic.gov/banks/docs",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "ffiec-uniform-bank-performance-report",
+    "title": "Uniform Bank Performance Report (UBPR)",
+    "publisher": "Federal Financial Institutions Examination Council",
+    "url": "https://www.ffiec.gov/data/ubpr/uniform-bank-performance-report",
+    "type": "tool",
+    "description": "Supervisory and management analytical report that relates bank performance to balance-sheet composition, earnings, liquidity, capital and asset-liability management. U.S. institution coverage and reporting definitions apply.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-accounting",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States"
+    ],
+    "audience": [
+      "analysts",
+      "bankers",
+      "supervisors",
+      "students"
+    ],
+    "difficulty": "intermediate",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-documentation",
+      "evidenceUrl": "https://www.ffiec.gov/data/ubpr/uniform-bank-performance-report",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "ffiec-call-report-bulk-data",
+    "title": "Call Report Bulk Data Download",
+    "publisher": "Federal Financial Institutions Examination Council",
+    "url": "https://cdr.ffiec.gov/Public/PWS/DownloadBulkData.aspx",
+    "type": "data",
+    "description": "Downloadable U.S. bank Reports of Condition and Income in tabular or XBRL formats. Inspect reporting period, form version, taxonomy and validation notes before using the data.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-accounting",
+      "financial-datasets"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "developers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://cdr.ffiec.gov/Public/PWS/DownloadBulkData.aspx",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "fred-api-documentation",
+    "title": "FRED API Documentation",
+    "publisher": "Federal Reserve Bank of St. Louis",
+    "url": "https://fred.stlouisfed.org/docs/api/fred/",
+    "type": "tool",
+    "description": "REST API for retrieving FRED and ALFRED economic time series. Many API requests require a key. Preserve series IDs, units, frequency, seasonal adjustment and vintage information in reproducible analysis.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "developer-resources"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Primarily United States; international series vary"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "developers"
+    ],
+    "difficulty": "intermediate",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-documentation",
+      "evidenceUrl": "https://fred.stlouisfed.org/docs/api/fred/",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "federal-reserve-h8",
+    "title": "Assets and Liabilities of Commercial Banks (H.8)",
+    "publisher": "Board of Governors of the Federal Reserve System",
+    "url": "https://www.federalreserve.gov/releases/h8/current/",
+    "type": "data",
+    "description": "Weekly aggregate estimates of U.S. commercial-bank assets and liabilities. Read the H.8 notes for sampling, benchmark revisions, coverage and the distinction between aggregate estimates and bank-level Call Reports.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "central-banking"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "students"
+    ],
+    "difficulty": "intermediate",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-data",
+      "basis": "official-data-portal",
+      "evidenceUrl": "https://www.federalreserve.gov/releases/h8/about.htm",
+      "claimScope": "official-data-publication"
+    }
+  },
+  {
+    "id": "basel-core-principles-2024",
+    "title": "Core Principles for Effective Banking Supervision (2024)",
+    "publisher": "Basel Committee on Banking Supervision / BIS",
+    "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp",
+    "type": "standard",
+    "description": "The 29 global minimum principles for effective prudential supervision of banks. This international standard is a benchmark, not automatically domestic legislation; check local implementation and effective dates.",
+    "categories": [
+      "banking-fundamentals",
+      "regulation-supervision",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global standard; domestic implementation varies"
+    ],
+    "audience": [
+      "supervisors",
+      "bankers",
+      "analysts",
+      "researchers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "standards-body",
+      "basis": "official-standard-page",
+      "evidenceUrl": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp",
+      "claimScope": "standard-setting-authority"
+    }
+  },
+  {
+    "id": "ifrs-7-financial-instruments-disclosures",
+    "title": "IFRS 7 — Financial Instruments: Disclosures",
+    "publisher": "IFRS Foundation",
+    "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/",
+    "type": "standard",
+    "description": "Disclosure requirements for the significance of financial instruments and the nature and extent of related risks. Access to the full licensed standard may be restricted; local adoption and amendments must be checked.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-accounting",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Jurisdictions adopting IFRS"
+    ],
+    "audience": [
+      "accountants",
+      "analysts",
+      "auditors",
+      "students"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "standards-body",
+      "basis": "official-standard-page",
+      "evidenceUrl": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/",
+      "claimScope": "standard-setting-authority"
+    }
+  },
+  {
+    "id": "ifrs-9-financial-instruments",
+    "title": "IFRS 9 — Financial Instruments",
+    "publisher": "IFRS Foundation",
+    "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+    "type": "standard",
+    "description": "Classification, measurement and impairment requirements for financial assets and liabilities, including expected credit losses. Applicability depends on the reporting framework adopted in the jurisdiction.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-accounting",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Jurisdictions adopting IFRS"
+    ],
+    "audience": [
+      "accountants",
+      "analysts",
+      "auditors",
+      "students"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "standards-body",
+      "basis": "official-standard-page",
+      "evidenceUrl": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
+      "claimScope": "standard-setting-authority"
+    }
+  },
+  {
+    "id": "oxford-handbook-banking-4e",
+    "title": "The Oxford Handbook of Banking (4th edition)",
+    "publisher": "Oxford University Press",
+    "url": "https://academic.oup.com/edited-volume/59905",
+    "type": "learning",
+    "description": "Research handbook published in March 2025, covering banking fundamentals, bank models, governance, competition, risk, liquidity, regulation and regional systems. Advanced reference; access may require purchase or an institutional subscription.",
+    "categories": [
+      "banking-fundamentals",
+      "books",
+      "banking-research"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "students",
+      "researchers",
+      "bankers",
+      "policy-makers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://academic.oup.com/edited-volume/59905",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "wiley-principles-banking-2e",
+    "title": "The Principles of Banking (2nd edition)",
+    "publisher": "Moorad Choudhry / Wiley",
+    "url": "https://www.wiley.com/en-be/the-principles-of-banking-2nd-edition-p-9781119755685",
+    "type": "learning",
+    "description": "Practitioner textbook on bank business, financial statements, capital, asset-liability management, liquidity, governance and risk. Published in 2022; publisher access is paid or institutional.",
+    "categories": [
+      "banking-fundamentals",
+      "books",
+      "banking-research"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global; examples and regulatory references vary"
+    ],
+    "audience": [
+      "students",
+      "bankers",
+      "analysts"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.wiley.com/en-be/the-principles-of-banking-2nd-edition-p-9781119755685",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "aba-principles-banking-13e",
+    "title": "Principles of Banking (13th edition)",
+    "publisher": "American Bankers Association",
+    "url": "https://www.aba.com/training-events/books/principles-of-banking",
+    "type": "learning",
+    "description": "Industry-oriented introduction to bank operations, products, financial statements, safe-and-sound banking, risk and current industry developments. The framework is U.S.-focused and the textbook is paid.",
+    "categories": [
+      "banking-fundamentals",
+      "books",
+      "courses"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States"
+    ],
+    "audience": [
+      "students",
+      "bankers",
+      "new-entrants"
+    ],
+    "difficulty": "introductory",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "professional-association",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.aba.com/training-events/books/principles-of-banking",
+      "claimScope": "professional-association-identity"
+    }
+  },
+  {
+    "id": "openstax-financial-institutions",
+    "title": "Understanding Money and Financial Institutions",
+    "publisher": "OpenStax",
+    "url": "https://openstax.org/books/introduction-business-2e/pages/15-introduction",
+    "type": "learning",
+    "description": "Free open-textbook chapter introducing money, financial institutions, the Federal Reserve, deposit insurance and international banking. Examples are introductory and substantially U.S.-oriented.",
+    "categories": [
+      "banking-fundamentals",
+      "books",
+      "courses"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Primarily United States"
+    ],
+    "audience": [
+      "students",
+      "new-entrants"
+    ],
+    "difficulty": "introductory",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://openstax.org/books/introduction-business-2e/pages/15-introduction",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "khan-money-banking",
+    "title": "Money, Banking and Central Banks",
+    "publisher": "Khan Academy",
+    "url": "https://www.khanacademy.org/economics-finance/money-and-banking",
+    "type": "learning",
+    "description": "Free self-paced lessons and practice covering bank balance sheets, bank lending, deposits, reserves and central-bank tools. Introductory rather than a professional banking qualification.",
+    "categories": [
+      "banking-fundamentals",
+      "courses"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global; examples vary"
+    ],
+    "audience": [
+      "students",
+      "new-entrants"
+    ],
+    "difficulty": "introductory",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.khanacademy.org/economics-finance/money-and-banking",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "imf-fsi-course",
+    "title": "Financial Soundness Indicators (FSI) Course",
+    "publisher": "International Monetary Fund",
+    "url": "https://www.imf.org/en/capacity-development/training/icdtc/courses/fsi",
+    "type": "learning",
+    "description": "Specialist course on preparing and interpreting financial soundness indicators, sectoral financial statements, consolidation bases and metadata. Designed mainly for central-bank and supervisory officials; eligibility and schedule apply.",
+    "categories": [
+      "banking-fundamentals",
+      "courses",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "supervisors",
+      "researchers",
+      "policy-makers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.imf.org/en/capacity-development/training/icdtc/courses/fsi",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "diamond-dybvig-bank-runs-1983",
+    "title": "Bank Runs, Deposit Insurance, and Liquidity (1983)",
+    "publisher": "Douglas W. Diamond and Philip H. Dybvig / Journal of Political Economy",
+    "url": "https://doi.org/10.1086/261155",
+    "type": "research",
+    "description": "Foundational peer-reviewed model of demand-deposit contracts, liquidity provision, multiple equilibria and bank runs. Essential theoretical context; journal access may be restricted.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-research",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global research"
+    ],
+    "audience": [
+      "students",
+      "researchers",
+      "economists"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "stable",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/261155",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "diamond-financial-intermediation-1984",
+    "title": "Financial Intermediation and Delegated Monitoring (1984)",
+    "publisher": "Douglas W. Diamond / Review of Economic Studies",
+    "url": "https://doi.org/10.2307/2297430",
+    "type": "research",
+    "description": "Foundational theoretical paper on why financial intermediaries monitor borrowers and how delegated monitoring and diversification shape intermediation.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-research"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global research"
+    ],
+    "audience": [
+      "students",
+      "researchers",
+      "economists"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "stable",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://academic.oup.com/restud/article-abstract/51/3/393/1545858",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "berger-bouwman-liquidity-creation-2009",
+    "title": "Bank Liquidity Creation (2009)",
+    "publisher": "Allen N. Berger and Christa H. S. Bouwman / Review of Financial Studies",
+    "url": "https://doi.org/10.1093/rfs/hhn104",
+    "type": "research",
+    "description": "Peer-reviewed empirical and methodological study proposing measures of bank liquidity creation and examining their relationship with bank characteristics and value.",
+    "categories": [
+      "banking-fundamentals",
+      "banking-research",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "mixed",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United States empirical sample; broader theory"
+    ],
+    "audience": [
+      "researchers",
+      "analysts",
+      "students"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "stable",
+    "provenance": {
+      "sourceKind": "publisher",
+      "basis": "official-site",
+      "evidenceUrl": "https://academic.oup.com/rfs/article-abstract/22/9/3779/1571440",
+      "claimScope": "publisher-identity"
+    }
+  },
+  {
+    "id": "bank-england-money-creation-modern-economy",
+    "title": "Money Creation in the Modern Economy (2014)",
+    "publisher": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+    "type": "research",
+    "description": "Central-bank article explaining how commercial-bank lending creates deposits and how monetary policy, prudential rules, profitability and borrower demand constrain money creation.",
+    "categories": [
+      "banking-fundamentals",
+      "central-banking",
+      "banking-research"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "United Kingdom institutional explanation; general monetary mechanism"
+    ],
+    "audience": [
+      "students",
+      "bankers",
+      "analysts",
+      "researchers"
+    ],
+    "difficulty": "intermediate",
+    "maintenanceStatus": "stable",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-documentation",
+      "evidenceUrl": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "imf-financial-sector-assessment-program",
+    "title": "Financial Sector Assessment Program (FSAP)",
+    "publisher": "International Monetary Fund and World Bank Group",
+    "url": "https://www.imf.org/en/publications/fssa",
+    "type": "institution",
+    "description": "Country-level assessments of financial-sector resilience, supervisory and regulatory frameworks, stress testing and crisis-management capacity. Coverage, scope and participating institutions vary by jurisdiction.",
+    "categories": [
+      "banking-fundamentals",
+      "regulation-supervision",
+      "risk-management"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "policy-makers",
+      "supervisors",
+      "researchers",
+      "analysts"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.imf.org/en/publications/fssa",
+      "claimScope": "institutional-role"
+    }
+  },
+  {
+    "id": "bis-international-banking-statistics",
+    "title": "BIS International Banking Statistics",
+    "publisher": "Bank for International Settlements",
+    "url": "https://www.bis.org/statistics",
+    "type": "institution",
+    "description": "Official statistical programme covering international banking, credit, global liquidity and financial-market indicators, compiled with central banks and national authorities. Consult each dataset's methodology and metadata.",
+    "categories": [
+      "banking-fundamentals",
+      "financial-datasets",
+      "banking-research"
+    ],
+    "language": "en",
+    "access": "open",
+    "lastEditorialReview": "2026-12-21",
+    "lastVerified": "2026-12-21",
+    "jurisdiction": [
+      "Global"
+    ],
+    "audience": [
+      "analysts",
+      "researchers",
+      "policy-makers"
+    ],
+    "difficulty": "advanced",
+    "maintenanceStatus": "active",
+    "provenance": {
+      "sourceKind": "official-institution",
+      "basis": "official-site",
+      "evidenceUrl": "https://www.bis.org/statistics",
+      "claimScope": "institutional-role"
+    }
+  }
+]
 
 ];
 
