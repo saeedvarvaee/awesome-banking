@@ -5707,15 +5707,7 @@ const summaries: Record<string, ResourceSummary> = {
     'es': "Datos semanales agregados de activos y pasivos de bancos comerciales de EE. UU., con notas metodológicas y revisiones.",
     'hi': "अमेरिकी वाणिज्यिक बैंकों की परिसंपत्तियों और देनदारियों के साप्ताहिक समेकित आँकड़े और पद्धति नोट्स।",
     'fr': "Données hebdomadaires agrégées sur les actifs et passifs des banques commerciales américaines, avec notes méthodologiques et révisions."
-  },
-  'basel-core-principles-2024': {
-    'fa': "۲۹ اصل حداقلی بین‌المللی برای نظارت مؤثر بانکی. اجرای حقوقی آن به قوانین هر کشور وابسته است.",
-    'ar': "29 مبدأً دولياً أدنى للإشراف المصرفي الفعال. يعتمد الأثر القانوني على تطبيق كل ولاية قضائية.",
-    'zh-cn': "有效银行监管的 29 项国际最低原则；其法律效力取决于各司法辖区的实施。",
-    'es': "Los 29 principios mínimos internacionales para una supervisión bancaria eficaz. Su efecto jurídico depende de la aplicación nacional.",
-    'hi': "प्रभावी बैंकिंग पर्यवेक्षण के 29 न्यूनतम अंतरराष्ट्रीय सिद्धांत। कानूनी प्रभाव राष्ट्रीय कार्यान्वयन पर निर्भर है।",
-    'fr': "Les 29 principes minimaux internationaux pour une supervision bancaire efficace. Leur effet juridique dépend de la mise en œuvre nationale."
-  },
+  }
   'ifrs-7-financial-instruments-disclosures': {
     'fa': "الزامات افشای اهمیت ابزارهای مالی و ماهیت و میزان ریسک‌های مرتبط در صورت‌های مالی.",
     'ar': "متطلبات الإفصاح عن أهمية الأدوات المالية وطبيعة المخاطر المرتبطة بها ومدى التعرض لها.",
