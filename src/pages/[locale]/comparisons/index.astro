@@ -26,7 +26,7 @@ const copy = {
     bankResults: 'Matching institutions', bankNoResults: 'No institutions matched this search.', bankFinancialNoData: 'No financial records were returned for the selected banks.', bankPartialData: 'Some banks have no latest record or report on different dates. Compare with caution.', add: 'Select for comparison', compareBanks: 'Compare selected banks', bankLoading: 'Retrieving FDIC financial records…',
     bankEmpty: 'Search for institutions and select at least two banks.', bankLimit: 'Select no more than four banks.', bankError: 'The FDIC API could not be reached. Check your connection and try again.',
     metric: 'Financial item', reportingDate: 'Reporting date', assets: 'Total assets', liabilities: 'Total liabilities', deposits: 'Total deposits', equity: 'Total equity capital',
-    bankUnit: 'USD thousands, as reported', bankNote: 'Financial values are taken from FDIC quarterly financial records. Reporting dates are shown for each institution. If dates differ, do not treat the columns as a same-period peer comparison. Field definitions and Call Report instructions control interpretation.',
+    bankChartTitle: 'Balance-sheet metrics · USD thousands', bankUnit: 'USD thousands, as reported', bankNote: 'Financial values are taken from FDIC quarterly financial records. Reporting dates are shown for each institution. If dates differ, do not treat the columns as a same-period peer comparison. Field definitions and Call Report instructions control interpretation.',
     registersTitle: 'Compare official institution registers', registersIntro: 'Compare the coverage and access characteristics of official supervisory and institution-register sources. This is a comparison of source directories, not a determination of an institution’s licence or current legal status.',
     registerSelect: 'Choose up to three registers', authority: 'Publishing authority', region: 'Region', jurisdiction: 'Jurisdiction', registerType: 'Register type', institutionTypes: 'Institution classes', coverage: 'Documented coverage', limitations: 'Source limitations', access: 'Data access', cadence: 'Published update cadence', sourceDate: 'Publication date', checked: 'Source checked', official: 'Official source',
     registerEmpty: 'Select at least two registers to compare.', registerLimit: 'Select no more than three registers.',
@@ -48,7 +48,7 @@ const copy = {
     bankResults: 'نهادهای منطبق', bankNoResults: 'نهادی با این نام پیدا نشد.', bankFinancialNoData: 'برای بانک‌های انتخاب‌شده رکورد مالی دریافت نشد.', bankPartialData: 'برای بعضی بانک‌ها رکوردی موجود نیست یا تاریخ گزارش‌ها متفاوت است. با احتیاط مقایسه کنید.', add: 'انتخاب برای مقایسه', compareBanks: 'مقایسه بانک‌های انتخاب‌شده', bankLoading: 'دریافت داده‌های مالی FDIC…',
     bankEmpty: 'نهادها را جست‌وجو و دست‌کم دو بانک انتخاب کنید.', bankLimit: 'حداکثر چهار بانک انتخاب کنید.', bankError: 'دسترسی به API اداره بیمه سپرده‌های آمریکا ممکن نشد. اتصال را بررسی کنید.',
     metric: 'قلم مالی', reportingDate: 'تاریخ گزارش', assets: 'کل دارایی‌ها', liabilities: 'کل بدهی‌ها', deposits: 'کل سپرده‌ها', equity: 'کل سرمایه', 
-    bankUnit: 'هزار دلار آمریکا، مطابق گزارش ناشر', bankNote: 'مقادیر مالی از رکوردهای فصلی FDIC دریافت می‌شوند. تاریخ گزارش هر نهاد جداگانه نمایش داده می‌شود. اگر تاریخ‌ها متفاوت باشند، ستون‌ها را مقایسه هم‌دوره تلقی نکنید. تعریف متغیرها و دستورالعمل گزارش‌دهی مبنای تفسیر است.',
+    bankChartTitle: 'شاخص‌های ترازنامه · هزار دلار آمریکا', bankUnit: 'هزار دلار آمریکا، مطابق گزارش ناشر', bankNote: 'مقادیر مالی از رکوردهای فصلی FDIC دریافت می‌شوند. تاریخ گزارش هر نهاد جداگانه نمایش داده می‌شود. اگر تاریخ‌ها متفاوت باشند، ستون‌ها را مقایسه هم‌دوره تلقی نکنید. تعریف متغیرها و دستورالعمل گزارش‌دهی مبنای تفسیر است.',
     registersTitle: 'مقایسه فهرست‌های رسمی نهادهای مالی', registersIntro: 'دامنه پوشش و شیوه دسترسی فهرست‌های رسمی نهادهای ناظر و پایگاه‌های ثبت مؤسسات را مقایسه کنید. این مقایسه درباره مشخصات منابع است، نه تأیید مجوز یا وضعیت حقوقی فعلی یک مؤسسه.',
     registerSelect: 'حداکثر سه فهرست انتخاب کنید', authority: 'نهاد منتشرکننده', region: 'منطقه', jurisdiction: 'حوزه قضایی', registerType: 'نوع فهرست', institutionTypes: 'طبقه مؤسسات', coverage: 'دامنه پوشش مستند', limitations: 'محدودیت‌های منبع', access: 'روش دسترسی به داده', cadence: 'تناوب به‌روزرسانی اعلام‌شده', sourceDate: 'تاریخ انتشار منبع', checked: 'تاریخ بررسی منبع', official: 'منبع رسمی',
     registerEmpty: 'برای مقایسه حداقل دو فهرست انتخاب کنید.', registerLimit: 'بیش از سه فهرست انتخاب نکنید.',
@@ -70,7 +70,7 @@ const copy = {
     bankResults: 'المؤسسات المطابقة', bankNoResults: 'لم يتم العثور على مؤسسات مطابقة لهذا البحث.', bankFinancialNoData: 'لم تُرجع البنوك المحددة أي سجلات مالية.', bankPartialData: 'بعض البنوك بلا سجل حديث أو لها تواريخ تقارير مختلفة. قارن بحذر.', add: 'اختر للمقارنة', compareBanks: 'قارن البنوك المحددة', bankLoading: 'جارٍ استرجاع البيانات المالية من FDIC…',
     bankEmpty: 'ابحث عن المؤسسات واختر بنكين على الأقل.', bankLimit: 'اختر أربعة بنوك كحد أقصى.', bankError: 'تعذر الوصول إلى واجهة FDIC. تحقق من الاتصال وحاول مجدداً.',
     metric: 'البند المالي', reportingDate: 'تاريخ التقرير', assets: 'إجمالي الأصول', liabilities: 'إجمالي الالتزامات', deposits: 'إجمالي الودائع', equity: 'إجمالي رأس المال',
-    bankUnit: 'آلاف الدولارات الأمريكية وفق تقرير الناشر', bankNote: 'تُسترجع القيم المالية من السجلات الفصلية لـ FDIC. يُعرض تاريخ التقرير لكل مؤسسة. إذا اختلفت التواريخ فلا تعتبر الأعمدة مقارنة بين فترات متماثلة. تُعد تعريفات الحقول وتعليمات التقارير المرجع للتفسير.',
+    bankChartTitle: 'مؤشرات الميزانية · آلاف الدولارات الأمريكية', bankUnit: 'آلاف الدولارات الأمريكية وفق تقرير الناشر', bankNote: 'تُسترجع القيم المالية من السجلات الفصلية لـ FDIC. يُعرض تاريخ التقرير لكل مؤسسة. إذا اختلفت التواريخ فلا تعتبر الأعمدة مقارنة بين فترات متماثلة. تُعد تعريفات الحقول وتعليمات التقارير المرجع للتفسير.',
     registersTitle: 'مقارنة السجلات الرسمية للمؤسسات', registersIntro: 'قارن نطاق التغطية وطرق الوصول إلى سجلات الجهات الرقابية والمؤسسات الرسمية. هذه مقارنة لخصائص مصادر البيانات وليست حكماً على ترخيص مؤسسة أو وضعها القانوني الحالي.',
     registerSelect: 'اختر حتى ثلاثة سجلات', authority: 'الجهة الناشرة', region: 'المنطقة', jurisdiction: 'الولاية القضائية', registerType: 'نوع السجل', institutionTypes: 'فئات المؤسسات', coverage: 'التغطية الموثقة', limitations: 'قيود المصدر', access: 'الوصول إلى البيانات', cadence: 'دورية التحديث المعلنة', sourceDate: 'تاريخ النشر', checked: 'تاريخ التحقق', official: 'المصدر الرسمي',
     registerEmpty: 'اختر سجلين على الأقل للمقارنة.', registerLimit: 'لا تختر أكثر من ثلاثة سجلات.',
@@ -263,7 +263,7 @@ if (root) {
     node.dataset.state = kind || 'idle';
   };
   const apiJson = async (url: string): Promise<any> => {
-    const response = await fetch(url, { headers: { Accept: 'application/json' } });
+    const response = await fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(15000) });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     return response.json();
   };
@@ -539,6 +539,41 @@ if (root) {
       });
       table.appendChild(tbody);
       output.appendChild(table);
+      const metricDefinitions: Array<[string,string]> = [['ASSET',labels.assets],['DEP',labels.deposits],['EQTOT',labels.equity]];
+      const chart = document.createElement('div');
+      chart.className = 'comparison-bars comparison-bank-chart';
+      const chartTitle = document.createElement('h3');
+      chartTitle.textContent = labels.bankChartTitle || 'Balance-sheet comparison';
+      chart.appendChild(chartTitle);
+      metricDefinitions.forEach(([field,title]) => {
+        const available = rows.filter(item => item.record?.[field] !== null && item.record?.[field] !== undefined && Number.isFinite(Number(item.record[field])));
+        if (!available.length) return;
+        const max = Math.max(...available.map(item => Math.abs(Number(item.record[field])))) || 1;
+        const group = document.createElement('section');
+        group.className = 'comparison-bank-metric';
+        const heading = document.createElement('h4');
+        heading.textContent = title;
+        group.appendChild(heading);
+        available.forEach(item => {
+          const line = document.createElement('div');
+          line.className = 'comparison-bar-row';
+          const name = document.createElement('span');
+          name.className = 'comparison-bar-name';
+          name.textContent = item.bank.NAME;
+          const track = document.createElement('span');
+          track.className = 'comparison-bar-track';
+          const fill = document.createElement('span');
+          fill.className = 'comparison-bar-fill';
+          fill.style.width = Math.max(1,Math.abs(Number(item.record[field]))/max*100)+'%';
+          track.appendChild(fill);
+          const value = document.createElement('strong');
+          value.textContent = numberFormat(item.record[field],{notation:'compact',maximumFractionDigits:2});
+          line.append(name,track,value);
+          group.appendChild(line);
+        });
+        chart.appendChild(group);
+      });
+      if (chart.querySelector('.comparison-bank-metric')) output.appendChild(chart);
       const dates = rows.map((item) => item.record?.REPDTE).filter(Boolean).map(String);
       const uniqueDates = new Set(dates);
       const missingRecords = rows.filter((item) => !item.record).length;
