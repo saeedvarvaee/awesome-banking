@@ -75,6 +75,28 @@ requireText('src/styles/comparison.css', [
   '.terminology-section .terminology-table tbody th{color:#111827!important',
   '.comparison-table thead th{background:#eaf0f7;color:#1e3554'
 ]);
+requireText('src/components/GlobalCountryPlatform.astro', [
+  'data-load-globe',
+  'data-indicator-more',
+  'per_page=1000&page=',
+  'AbortSignal.timeout(15000)',
+  'gcp-chart',
+  'globeLoad.addEventListener'
+]);
+requireText('src/pages/[locale]/comparisons/index.astro', [
+  'comparison-bank-chart',
+  'bankChartTitle',
+  'AbortSignal.timeout(15000)'
+]);
+requireText('src/styles/comparison.css', [
+  '.gcp-chart-row',
+  '.comparison-bank-metric',
+  '@media(max-width:640px)'
+]);
+const comparisonRuntime = read('src/components/GlobalCountryPlatform.astro');
+for (const eagerLoad of ['per_page=20000', 'loadGlobe();', 'restcountries.com/v3.1/all']) {
+  if (comparisonRuntime.includes(eagerLoad)) checks.push('src/components/GlobalCountryPlatform.astro: eager-load regression: ' + eagerLoad);
+}
 requireText('docs/domains/26-financial-datasets.md', [
   'country and institution comparison workspace',
   'https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/COUNTRY_INSTITUTION_COMPARISONS.md'
