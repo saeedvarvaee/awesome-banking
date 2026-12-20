@@ -463,7 +463,7 @@ const accessLabels = {
         <div class="open-source-markdown-content" dir="ltr" lang="en">
           <div class="open-source-introduction" set:html={openSourceData.introHtml} />
           {openSourceData.sections.map((section) => (
-            <section class="open-source-section" id={section.id}>
+            <section class="open-source-section" data-section-index={section.number || 'appendix'} id={section.id}>
               <header><span>{section.number || '↗'}</span><h3>{section.title}</h3></header>
               <div class="open-source-section-content" set:html={section.blocks.join('')} />
             </section>

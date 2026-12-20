@@ -1,6 +1,6 @@
 # Bookshelf Route and Catalogue Audit
 
-Audit date: 2026-12-06
+Audit date: 2026-12-11
 
 ## Route and implementation
 
@@ -20,16 +20,16 @@ The route is statically generated for all seven configured locales: English, Per
 
 ## Catalogue model
 
-- The canonical Markdown source contains 376 illustrated catalogue entries.
-- There are 361 unique normalized titles and 362 unique title-author pairs.
-- The catalogue source and Domain 28 mirror contain the same 376 illustrated rows in the same order.
-- The route adds eight featured titles separately, producing 384 visible book cards before filtering.
+- The canonical Markdown source contains 418 illustrated catalogue entries.
+- There are 403 unique normalized titles and 404 unique title-author pairs.
+- The catalogue source and Domain 28 mirror contain the same 418 illustrated rows in the same order.
+- The route adds eight featured titles separately, producing 426 visible book cards before filtering.
 - Subject headings and book records remain in their original editorial language. The localized interface does not claim that every bibliographic title, author or note has been natively translated.
 - Cross-listing across subject sections is preserved. Repeated ISBNs are reported for editorial review, not blindly deleted.
 
 ## Section 04 completion
 
-The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 376-row catalogue.
+The **04. Bank executives, founders and financial leadership biographies** collection contains exactly 50 records in both canonical files. A focused check confirms 50 unique titles, 50 unique ISBN-13 identifiers, valid check digits and a publisher, author, title link and ISBN-keyed cover URL for every record. These 50 records are part of the 418-row catalogue.
 
 ## Route capabilities
 
@@ -72,11 +72,11 @@ The same quality gate runs the Astro type check, production build and `npm run t
 
 ## Latest verified execution
 
-The following evidence was checked against GitHub Actions for the current `main` head on 2026-12-06:
+The following evidence was checked against GitHub Actions for the current `main` head on 2026-12-11:
 
-- **Commit:** [`020753c0f162bd18a38ddd032189149386262032`](https://github.com/saeedvarvaee/awesome-banking/commit/020753c0f162bd18a38ddd032189149386262032)
+- **Commit:** [`3cbfc1b0bf77d7a12653932aaf7df2b3c70b3926`](https://github.com/saeedvarvaee/awesome-banking/commit/3cbfc1b0bf77d7a12653932aaf7df2b3c70b3926)
 - **Workflow:** Verify and deploy GitHub Pages
-- **Run:** [`47647055084`](https://github.com/saeedvarvaee/awesome-banking/actions/runs/47647055084), run number 157
+- **Run:** [`48655715181`](https://github.com/saeedvarvaee/awesome-banking/actions/runs/48655715181), current main deployment run
 - **Quality-gate job:** passed
 - **Bookshelf validation step:** passed
 - **Astro type-check step:** passed

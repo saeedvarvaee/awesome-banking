@@ -100,6 +100,8 @@ export const categories: BankingCategory[] = [
 
 // Keep this as a static array literal: localization and repository QA parse the canonical registry.
 // Add resources here with provenance and locale summaries so every route stays source-backed.
+// Keep primary categories aligned with the 35-domain taxonomy; use secondary categories sparingly.
+// Learning resources should connect tools, skill outcomes and practical financial use cases.
 export const resources: BankingResource[] = [
 { id: 'imf-online-learning', title: "IMF Online Learning", publisher: "International Monetary Fund", url: 'https://www.imf.org/en/Capacity-Development/online-learning', type: 'learning', description: "Free online learning; course certificates and eligibility vary. Macro-financial policy, central banking, public debt, fiscal policy and statistics.", categories: ['courses'], language: 'en', access: 'open', imageUrl: 'https://www.google.com/s2/favicons?domain=imf.org&sz=256', provenance: { sourceKind: 'official-institution', basis: 'official-site', evidenceUrl: 'https://www.imf.org/en/Capacity-Development/online-learning', claimScope: 'institutional-role' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
 { id: 'imf-fmax', title: "Financial Market Analysis (FMAx)", publisher: "IMF via UN SDG:Learn", url: 'https://www.unsdglearn.org/courses/financial-market-analysis-fmax/', type: 'learning', description: "Free course with certificate listed by UN SDG:Learn. Financial-instrument pricing, yield curves, portfolio allocation and risk management.", categories: ['courses'], language: 'en', access: 'open', imageUrl: 'https://www.unsdglearn.org/files/transforms/unsdglearn/image/_crop_500_280/FMAx-aspect-ratio-1920-1080-1.jpg', provenance: { sourceKind: 'publisher', basis: 'official-site', evidenceUrl: 'https://www.unsdglearn.org/courses/financial-market-analysis-fmax/', claimScope: 'publisher-identity' }, provenanceReviewHistory: [{ date: '2026-12-05', action: 'metadata-added', note: 'Source-origin classification recorded from the listed publisher or institution destination. This entry documents metadata work, not an independent audit of every claim or current legal status.', scope: 'source-origin', outcome: 'recorded' }] },
@@ -1891,6 +1893,366 @@ export const resources: BankingResource[] = [
         date: '2026-12-10',
         action: 'record-reviewed',
         note: 'Official Cboe VIX page and index methodology references reviewed. VIX is an index derived from S&P 500 option quotations, not a direct forecast or tradable spot asset; licensing applies to some uses.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'microsoft-excel-training',
+      title: 'Microsoft Excel Training',
+      publisher: 'Microsoft',
+      url: 'https://support.microsoft.com/en-us/excel',
+      type: 'learning',
+      description: "Microsoft's official Excel learning and support library covering formulas, formatting, tables, PivotTables, charts, data import and spreadsheet workflows. The documentation and self-paced guidance are open; feature availability depends on the Excel edition and licence.",
+      categories: ['courses', 'banking-data-analytics', 'banking-accounting'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'bankers', 'analysts', 'finance-professionals'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://support.microsoft.com/en-us/excel',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Microsoft Excel support and training destination reviewed for product identity and learning scope. Specific features can vary by platform, edition and licence.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'excel-power-query-power-pivot',
+      title: 'Power Query and Power Pivot in Excel',
+      publisher: 'Microsoft',
+      url: 'https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel',
+      type: 'learning',
+      description: 'Microsoft guidance for using Power Query and Power Pivot in Excel, including data connections, repeatable transformations, data models and DAX measures. Documentation is open; feature availability varies by Excel edition and platform.',
+      categories: ['courses', 'banking-data-analytics', 'banking-accounting'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'bankers', 'analysts', 'finance-professionals'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-documentation',
+        evidenceUrl: 'https://support.microsoft.com/en-us/excel/learn-to-use-power-query-and-power-pivot-in-excel',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Microsoft documentation reviewed for Power Query and Power Pivot capabilities in Excel. Availability and feature parity depend on platform and licence.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'exceljet-functions',
+      title: 'ExcelJet Function Reference',
+      publisher: 'ExcelJet',
+      url: 'https://exceljet.net/functions',
+      type: 'tool',
+      description: 'Independent Excel function reference with syntax, arguments, worked examples and usage explanations. Financial, statistical, date, lookup and dynamic-array function categories are useful for spreadsheet modelling and analysis.',
+      categories: ['banking-data-analytics', 'banking-accounting'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'bankers', 'finance-professionals'],
+      difficulty: 'reference',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://exceljet.net/functions',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official ExcelJet function reference reviewed for scope and examples. Use it as a supplementary reference and validate material model logic independently.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'excel-campus-training',
+      title: 'Excel Campus Free Training',
+      publisher: 'Excel Campus',
+      url: 'https://www.excelcampus.com/free-training/',
+      type: 'learning',
+      description: 'Practical Excel Campus tutorials and training on advanced Excel, PivotTables, Power Query, Power Pivot, VBA and dashboard workflows. Free material is available alongside paid structured courses and training products.',
+      categories: ['courses', 'banking-data-analytics', 'banking-accounting'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'bankers', 'finance-professionals'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.excelcampus.com/free-training/',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Excel Campus free-training directory reviewed for Excel, PivotTable, Power Query, Power Pivot and VBA scope. The publisher also offers paid courses.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'microsoft-power-bi-training',
+      title: 'Microsoft Learn: Power BI Training',
+      publisher: 'Microsoft Learn',
+      url: 'https://learn.microsoft.com/en-us/training/powerplatform/power-bi',
+      type: 'learning',
+      description: 'Official Microsoft Learn training for Power BI, including data preparation, semantic modelling, DAX, report authoring and service workflows. Self-paced learning content is free; certification exams and some related services may be paid.',
+      categories: ['courses', 'banking-data-analytics'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'bankers', 'data-analysts', 'developers'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-documentation',
+        evidenceUrl: 'https://learn.microsoft.com/en-us/training/powerplatform/power-bi',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Microsoft Learn Power BI training destination reviewed for module and learning-path coverage. Certification exam costs are separate from free learning content.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'power-bi-learning-path-directory',
+      title: 'Power BI Learning Path Directory',
+      publisher: 'Microsoft',
+      url: 'https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory',
+      type: 'learning',
+      description: "Microsoft's official directory of Power BI learning paths, organised around roles and tasks from fundamentals and data preparation to modelling, report creation, publishing and administration. The learning paths are self-paced and openly accessible.",
+      categories: ['courses', 'banking-data-analytics'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'bankers', 'data-analysts', 'developers'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'official-institution',
+        basis: 'official-site',
+        evidenceUrl: 'https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-learning-path-directory',
+        claimScope: 'institutional-role'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Microsoft Power BI learning-path directory reviewed for role-based progression and learning topics.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'dax-guide',
+      title: 'DAX Guide',
+      publisher: 'SQLBI',
+      url: 'https://dax.guide/',
+      type: 'tool',
+      description: "Independent DAX language reference with function syntax, parameters, examples and behavioural notes for Power BI, Power Pivot and Analysis Services models. Use it alongside Microsoft's official documentation, especially for context-sensitive calculations.",
+      categories: ['banking-data-analytics', 'developer-resources'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['analysts', 'data-analysts', 'developers', 'researchers'],
+      difficulty: 'reference',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://dax.guide/',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official DAX Guide maintained by SQLBI reviewed for function reference scope. It is an independent technical reference, not Microsoft documentation.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'sqlbi-training',
+      title: 'SQLBI Training',
+      publisher: 'SQLBI',
+      url: 'https://www.sqlbi.com/training/',
+      type: 'learning',
+      description: 'Structured SQLBI courses and learning resources for DAX, data modelling, Power BI, Power Pivot and Analysis Services. Free introductory video courses and articles coexist with paid advanced courses, workshops and subscriptions.',
+      categories: ['courses', 'banking-data-analytics'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['analysts', 'data-analysts', 'developers', 'researchers'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.sqlbi.com/training/',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official SQLBI training catalogue reviewed for DAX, data modelling and Power BI courses. The catalogue includes both free and paid material.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'leila-gharani-youtube',
+      title: 'Leila Gharani — YouTube',
+      publisher: 'Leila Gharani / XelPlus',
+      url: 'https://www.youtube.com/@LeilaGharani',
+      type: 'research',
+      description: 'Educational video channel with practical Excel formulas, PivotTables, Power Query, Power Pivot, Power BI, dashboards and Python-in-Excel tutorials. Videos are free; separate specialist courses and training products may be paid.',
+      categories: ['media', 'banking-data-analytics'],
+      language: 'en',
+      access: 'mixed',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'bankers', 'finance-professionals'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.youtube.com/@LeilaGharani',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official YouTube channel reviewed for Excel, Power Query, Power BI and spreadsheet education. Paid courses are separate from free channel videos.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'excelisfun-youtube',
+      title: 'ExcelIsFun — YouTube',
+      publisher: 'ExcelIsFun',
+      url: 'https://www.youtube.com/@excelisfun',
+      type: 'research',
+      description: 'Free educational channel with extensive video courses and practice files covering Excel, data analysis, accounting, finance, statistics, Power Query, Power Pivot, DAX and Power BI.',
+      categories: ['media', 'banking-data-analytics'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['students', 'analysts', 'bankers', 'finance-professionals'],
+      difficulty: 'introductory',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.youtube.com/@excelisfun',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official ExcelIsFun channel reviewed for free Excel, financial analysis, statistics and Power BI learning materials.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'guy-in-a-cube-youtube',
+      title: 'Guy in a Cube — YouTube',
+      publisher: 'Guy in a Cube',
+      url: 'https://www.youtube.com/@GuyInACube',
+      type: 'research',
+      description: 'Independent video channel focused on Power BI and Microsoft Fabric, with tutorials on data modelling, DAX, Power Query, report design, performance, publishing and workspace administration.',
+      categories: ['media', 'banking-data-analytics'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['analysts', 'data-analysts', 'developers', 'bankers'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.youtube.com/@GuyInACube',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official Guy in a Cube channel reviewed for Power BI and Microsoft Fabric tutorials. The channel is independent and is not presented as an official Microsoft channel.',
+        scope: 'editorial-content',
+        outcome: 'confirmed'
+      }]
+    },
+  {
+      id: 'sqlbi-youtube',
+      title: 'SQLBI — YouTube',
+      publisher: 'SQLBI',
+      url: 'https://www.youtube.com/@SQLBI',
+      type: 'research',
+      description: 'Official SQLBI video channel covering DAX, data modelling, Power BI, Power Pivot and Analysis Services. It includes free introductory video courses and advanced technical explanations; some extended training is offered separately on paid plans.',
+      categories: ['media', 'banking-data-analytics'],
+      language: 'en',
+      access: 'open',
+      lastEditorialReview: '2026-12-10',
+      lastVerified: '2026-12-10',
+      jurisdiction: ['Global'],
+      audience: ['analysts', 'data-analysts', 'developers', 'researchers'],
+      difficulty: 'intermediate',
+      maintenanceStatus: 'active',
+      provenance: {
+        sourceKind: 'publisher',
+        basis: 'official-site',
+        evidenceUrl: 'https://www.youtube.com/@SQLBI',
+        claimScope: 'publisher-identity'
+      },
+      provenanceReviewHistory: [{
+        date: '2026-12-10',
+        action: 'record-reviewed',
+        note: 'Official SQLBI YouTube channel reviewed for DAX, Power BI and data-modelling videos. Paid courses are distinct from the free channel content.',
         scope: 'editorial-content',
         outcome: 'confirmed'
       }]

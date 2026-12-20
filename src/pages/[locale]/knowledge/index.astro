@@ -123,7 +123,7 @@ const editorialNotice = {
       </div>
       <div class="audience-pathways-grid">
         {audienceRoutes.cards.map((card, index) => (
-          <a class="audience-pathway-card" href={base + locale + '/' + card.href}>
+          <a class="audience-pathway-card" data-pathway-index={index + 1} href={base + locale + '/' + card.href}>
             <span class="audience-pathway-index">{String(index + 1).padStart(2, '0')}</span>
             <h3>{card.title}</h3>
             <p>{card.text}</p>
@@ -143,7 +143,7 @@ const editorialNotice = {
       </div>
       <div class="knowledge-grid" id="category-grid">
         {categories.map((category, index) => (
-          <a class="knowledge-card" href={base + locale + '/knowledge/' + category.id + '/'} data-domain={category.id} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
+          <a class="knowledge-card" data-field-index={index + 1} href={base + locale + '/knowledge/' + category.id + '/'} data-domain={category.id} data-search={(localizedCategoryTitle(category, locale) + ' ' + localizedCategoryDescription(category, locale) + ' ' + localizedCategoryTopics(category, locale).join(' ')).toLowerCase()}>
             <span class="knowledge-card-index"><span class="knowledge-card-symbol" aria-hidden="true">✦</span>{String(index + 1).padStart(2, '0')}</span>
             <h3>{localizedCategoryTitle(category, locale)}</h3>
             <p>{localizedCategoryDescription(category, locale)}</p>

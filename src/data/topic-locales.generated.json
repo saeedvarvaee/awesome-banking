@@ -4,7 +4,7 @@
   "reviewStatus": "pending-native-speaker-review",
   "sourceCategoryCount": 35,
   "sourceTopicCount": 659,
-  "sourceResourceCount": 688,
+  "sourceResourceCount": 700,
   "locales": {
     "fa": {
       "banking-fundamentals": {
@@ -5922,7 +5922,19 @@
       "nasdaq-indexes": "Nasdaq Indexes",
       "msci-indexes": "MSCI Indexes",
       "ftse-russell-indices": "FTSE Russell Indices",
-      "cboe-vix-index": "Cboe Volatility Index (VIX)"
+      "cboe-vix-index": "Cboe Volatility Index (VIX)",
+      "microsoft-excel-training": "Microsoft Excel Training",
+      "excel-power-query-power-pivot": "Power Query and Power Pivot in Excel",
+      "exceljet-functions": "ExcelJet Function Reference",
+      "excel-campus-training": "Excel Campus Free Training",
+      "microsoft-power-bi-training": "Microsoft Learn: Power BI Training",
+      "power-bi-learning-path-directory": "Power BI Learning Path Directory",
+      "dax-guide": "DAX Guide",
+      "sqlbi-training": "SQLBI Training",
+      "leila-gharani-youtube": "Leila Gharani — YouTube",
+      "excelisfun-youtube": "ExcelIsFun — YouTube",
+      "guy-in-a-cube-youtube": "Guy in a Cube — YouTube",
+      "sqlbi-youtube": "SQLBI — YouTube"
     },
     "ar": {
       "imf-online-learning": "التعلم عبر الإنترنت الخاص بصندوق النقد الدولي",
@@ -6612,7 +6624,19 @@
       "nasdaq-indexes": "Nasdaq Indexes",
       "msci-indexes": "MSCI Indexes",
       "ftse-russell-indices": "FTSE Russell Indices",
-      "cboe-vix-index": "Cboe Volatility Index (VIX)"
+      "cboe-vix-index": "Cboe Volatility Index (VIX)",
+      "microsoft-excel-training": "Microsoft Excel Training",
+      "excel-power-query-power-pivot": "Power Query and Power Pivot in Excel",
+      "exceljet-functions": "ExcelJet Function Reference",
+      "excel-campus-training": "Excel Campus Free Training",
+      "microsoft-power-bi-training": "Microsoft Learn: Power BI Training",
+      "power-bi-learning-path-directory": "Power BI Learning Path Directory",
+      "dax-guide": "DAX Guide",
+      "sqlbi-training": "SQLBI Training",
+      "leila-gharani-youtube": "Leila Gharani — YouTube",
+      "excelisfun-youtube": "ExcelIsFun — YouTube",
+      "guy-in-a-cube-youtube": "Guy in a Cube — YouTube",
+      "sqlbi-youtube": "SQLBI — YouTube"
     },
     "zh-cn": {
       "imf-online-learning": "国际货币基金组织在线学习",
@@ -7302,7 +7326,19 @@
       "nasdaq-indexes": "Nasdaq Indexes",
       "msci-indexes": "MSCI Indexes",
       "ftse-russell-indices": "FTSE Russell Indices",
-      "cboe-vix-index": "Cboe Volatility Index (VIX)"
+      "cboe-vix-index": "Cboe Volatility Index (VIX)",
+      "microsoft-excel-training": "Microsoft Excel Training",
+      "excel-power-query-power-pivot": "Power Query and Power Pivot in Excel",
+      "exceljet-functions": "ExcelJet Function Reference",
+      "excel-campus-training": "Excel Campus Free Training",
+      "microsoft-power-bi-training": "Microsoft Learn: Power BI Training",
+      "power-bi-learning-path-directory": "Power BI Learning Path Directory",
+      "dax-guide": "DAX Guide",
+      "sqlbi-training": "SQLBI Training",
+      "leila-gharani-youtube": "Leila Gharani — YouTube",
+      "excelisfun-youtube": "ExcelIsFun — YouTube",
+      "guy-in-a-cube-youtube": "Guy in a Cube — YouTube",
+      "sqlbi-youtube": "SQLBI — YouTube"
     },
     "es": {
       "imf-online-learning": "Aprendizaje en línea del FMI",
@@ -7992,7 +8028,19 @@
       "nasdaq-indexes": "Nasdaq Indexes",
       "msci-indexes": "MSCI Indexes",
       "ftse-russell-indices": "FTSE Russell Indices",
-      "cboe-vix-index": "Cboe Volatility Index (VIX)"
+      "cboe-vix-index": "Cboe Volatility Index (VIX)",
+      "microsoft-excel-training": "Microsoft Excel Training",
+      "excel-power-query-power-pivot": "Power Query and Power Pivot in Excel",
+      "exceljet-functions": "ExcelJet Function Reference",
+      "excel-campus-training": "Excel Campus Free Training",
+      "microsoft-power-bi-training": "Microsoft Learn: Power BI Training",
+      "power-bi-learning-path-directory": "Power BI Learning Path Directory",
+      "dax-guide": "DAX Guide",
+      "sqlbi-training": "SQLBI Training",
+      "leila-gharani-youtube": "Leila Gharani — YouTube",
+      "excelisfun-youtube": "ExcelIsFun — YouTube",
+      "guy-in-a-cube-youtube": "Guy in a Cube — YouTube",
+      "sqlbi-youtube": "SQLBI — YouTube"
     },
     "hi": {
       "imf-online-learning": "आईएमएफ ऑनलाइन लर्निंग",
@@ -8682,7 +8730,19 @@
       "nasdaq-indexes": "Nasdaq Indexes",
       "msci-indexes": "MSCI Indexes",
       "ftse-russell-indices": "FTSE Russell Indices",
-      "cboe-vix-index": "Cboe Volatility Index (VIX)"
+      "cboe-vix-index": "Cboe Volatility Index (VIX)",
+      "microsoft-excel-training": "Microsoft Excel Training",
+      "excel-power-query-power-pivot": "Power Query and Power Pivot in Excel",
+      "exceljet-functions": "ExcelJet Function Reference",
+      "excel-campus-training": "Excel Campus Free Training",
+      "microsoft-power-bi-training": "Microsoft Learn: Power BI Training",
+      "power-bi-learning-path-directory": "Power BI Learning Path Directory",
+      "dax-guide": "DAX Guide",
+      "sqlbi-training": "SQLBI Training",
+      "leila-gharani-youtube": "Leila Gharani — YouTube",
+      "excelisfun-youtube": "ExcelIsFun — YouTube",
+      "guy-in-a-cube-youtube": "Guy in a Cube — YouTube",
+      "sqlbi-youtube": "SQLBI — YouTube"
     },
     "fr": {
       "imf-online-learning": "Apprentissage en ligne du FMI",
@@ -9372,7 +9432,19 @@
       "nasdaq-indexes": "Nasdaq Indexes",
       "msci-indexes": "MSCI Indexes",
       "ftse-russell-indices": "FTSE Russell Indices",
-      "cboe-vix-index": "Cboe Volatility Index (VIX)"
+      "cboe-vix-index": "Cboe Volatility Index (VIX)",
+      "microsoft-excel-training": "Microsoft Excel Training",
+      "excel-power-query-power-pivot": "Power Query and Power Pivot in Excel",
+      "exceljet-functions": "ExcelJet Function Reference",
+      "excel-campus-training": "Excel Campus Free Training",
+      "microsoft-power-bi-training": "Microsoft Learn: Power BI Training",
+      "power-bi-learning-path-directory": "Power BI Learning Path Directory",
+      "dax-guide": "DAX Guide",
+      "sqlbi-training": "SQLBI Training",
+      "leila-gharani-youtube": "Leila Gharani — YouTube",
+      "excelisfun-youtube": "ExcelIsFun — YouTube",
+      "guy-in-a-cube-youtube": "Guy in a Cube — YouTube",
+      "sqlbi-youtube": "SQLBI — YouTube"
     }
   },
   "sourceFingerprints": {
@@ -10101,7 +10173,19 @@
       "nasdaq-indexes": "a31f669720dde94d",
       "msci-indexes": "a56993531bd232f9",
       "ftse-russell-indices": "690a9d46f172cd4a",
-      "cboe-vix-index": "767290795ec0b99d"
+      "cboe-vix-index": "767290795ec0b99d",
+      "microsoft-excel-training": "341d9c0479f0d5d4",
+      "excel-power-query-power-pivot": "561201d7b5f446b8",
+      "exceljet-functions": "55570f69156db3be",
+      "excel-campus-training": "260c60a5ac796bdd",
+      "microsoft-power-bi-training": "f0e8ce42af2a0939",
+      "power-bi-learning-path-directory": "b9bdd086ae1eff61",
+      "dax-guide": "60b6746ac69f2a2c",
+      "sqlbi-training": "47e8bbf251712802",
+      "leila-gharani-youtube": "ebf23589b710c115",
+      "excelisfun-youtube": "610e719ce859a832",
+      "guy-in-a-cube-youtube": "04d5f8a1564c0cda",
+      "sqlbi-youtube": "fcdbd885719692b7"
     }
   }
 }

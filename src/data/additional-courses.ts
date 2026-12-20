@@ -559,7 +559,7 @@ export const additionalCourses: BankingResource[] = [
     categories: ['courses'],
     language: 'en',
     access: 'open',
-    imageUrl: 'https://www.google.com/s2/favicons?domain=www.theforage.com&sz=256',
+    imageUrl: 'https://www.theforage.com/favicon.ico',
     lastEditorialReview: '2026-12-09',
     maintenanceStatus: 'active',
   },

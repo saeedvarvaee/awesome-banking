@@ -11,7 +11,8 @@ permissions:
 
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  # Never cancel an active production deployment; serialize releases instead.
+  cancel-in-progress: false
 
 jobs:
   quality-gate:
@@ -19,9 +20,17 @@ jobs:
     with:
       upload_pages_artifact: true
 
+  lighthouse-release-audit:
+    name: Required Lighthouse release audit
+    uses: ./.github/workflows/lighthouse.yml
+
+  browser-release-audit:
+    name: Required full-route browser release audit
+    uses: ./.github/workflows/live-browser-qa.yml
+
   deploy:
     name: Publish verified GitHub Pages artifact
-    needs: quality-gate
+    needs: [quality-gate, lighthouse-release-audit, browser-release-audit]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:

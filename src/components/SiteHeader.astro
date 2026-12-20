@@ -15,6 +15,11 @@ const localePrefix = base + locale + '/';
 const currentPath = Astro.url.pathname;
 const routeSuffix = currentPath.startsWith(localePrefix) ? currentPath.slice(localePrefix.length) : '';
 const copy = getNavigationCopy(locale);
+const riskLabLabels: Record<string, string> = {
+  en: 'Risk Lab', fa: 'آزمایشگاه ریسک', ar: 'مختبر المخاطر',
+  'zh-cn': '风险实验室', es: 'Laboratorio de riesgos',
+  hi: 'जोखिम प्रयोगशाला', fr: 'Laboratoire des risques',
+};
 const navigationItems = [
   { href: base + locale + '/', label: homeLabel },
   { href: base + locale + '/knowledge/', label: copy.knowledge },
@@ -31,6 +36,7 @@ const navigationItems = [
   { href: base + locale + '/roadmap/', label: copy.roadmap },
   { href: base + locale + '/comparisons/', label: copy.comparisons },
   { href: base + locale + '/api-guides/', label: copy.apiGuides },
+  { href: base + locale + '/risk-lab/', label: riskLabLabels[locale] ?? 'Risk Lab' },
   { href: base + locale + '/#about', label: aboutLabel },
 ];
 const primaryNavigationItems = navigationItems.slice(0, 7);
@@ -38,7 +44,7 @@ const secondaryNavigationItems = navigationItems.slice(7);
 ---
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href={base + locale + '/'} aria-label="AB Awesome Banking">
+    <a class="brand" href={base + locale + '/'} aria-label="Awesome Banking">
       <span class="brand-mark" aria-hidden="true">AB</span>
       <span class="brand-name">Awesome Banking</span>
     </a>

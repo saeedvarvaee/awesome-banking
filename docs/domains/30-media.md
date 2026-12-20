@@ -87,6 +87,13 @@ A curated international media directory for banking, central banking, financial 
 - [Digital Banking Report](https://www.digitalbankingreport.com/) — Banking strategy, digital transformation, customer experience, leadership and operating-model change.
 
 ### Investment and Financial Education
+#### Excel, Power BI and Financial Analytics
+
+- [Leila Gharani](https://www.youtube.com/@LeilaGharani) — practical Excel, formulas, PivotTables, Power Query, Power Pivot, Power BI, dashboards and Python-in-Excel tutorials. Specialist courses may be paid.
+- [ExcelIsFun](https://www.youtube.com/@excelisfun) — extensive free video courses and exercise files covering Excel, financial analysis, accounting, statistics, Power Query, DAX and Power BI.
+- [Guy in a Cube](https://www.youtube.com/@GuyInACube) — independent Power BI and Microsoft Fabric tutorials on data modelling, DAX, Power Query, report design, performance and deployment.
+- [SQLBI](https://www.youtube.com/@SQLBI) — advanced DAX, tabular modelling, Power BI and Analysis Services explanations from the SQLBI authors.
+
 
 - [CFA Institute — YouTube](https://www.youtube.com/@cfainstitute) — Investment analysis, ethics, portfolio management, capital markets, financial research and professional practice.
 - [Corporate Finance Institute — YouTube](https://www.youtube.com/@CorporateFinanceInstitute) — Financial modelling, valuation, accounting, Excel, corporate finance and investment-banking fundamentals.

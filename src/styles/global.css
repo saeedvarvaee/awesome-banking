@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./tokens.css";
 @import "./comparison.css";
+@import "./section-surfaces.css";
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: var(--color-surface-canvas); }
@@ -12,10 +13,12 @@ body {
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 a:focus-visible, summary:focus-visible { outline: 3px solid var(--color-link); outline-offset: 4px; border-radius: 2px; }
 .skip-link {
-  position: absolute; z-index: 20; top: .75rem; inset-inline-start: .75rem;
-  padding: .65rem 1rem; color: var(--color-paper); background: var(--color-ink); transform: translateY(-160%);
+  position: fixed; z-index: 9999; top: max(.75rem, env(safe-area-inset-top)); inset-inline-start: .75rem;
+  display: inline-flex; min-height: 44px; align-items: center;
+  padding: .65rem 1rem; color: var(--color-paper); background: var(--color-ink);
+  transform: translateY(calc(-100% - 1rem)); transition: transform 120ms ease;
 }
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus, .skip-link:focus-visible { transform: translateY(0); }
 .site-header { position: relative; z-index: 5; border-bottom: 1px solid var(--color-border); background: var(--color-surface-primary); }
 .header-inner, .footer-inner {
   width: min(100% - 2 * var(--page-gutter), var(--content-width)); min-height: 76px;
@@ -1255,5 +1258,34 @@ dark enough for WCAG 2.2 AA even when older scoped component rules load later. *
 @media (prefers-reduced-motion: reduce) {
   .site-header .mobile-nav-links a {
     transition: none;
+  }
+}
+
+
+/* Shared component contract from the project-owned DESIGN.md. */
+:where(.home-v2,.knowledge-page,.category-page,.library-page,.research-page,.directory-page,.institute-page) {
+  color: var(--color-text-primary);
+  text-rendering: optimizeLegibility;
+}
+:where(.home-v2 a,.knowledge-page a,.category-page a,.library-page a,.research-page a,.directory-page a,.institute-page a):focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 3px;
+  border-radius: var(--ab-radius-control, 8px);
+}
+:where(.home-v2 .featured-card,.knowledge-card,.resource-card,.directory-card,.dataset,.book-card,.project-card,.compare-tool-card) {
+  border-color: var(--ab-border-subtle, var(--color-border-default));
+}
+:where(.home-v2 .featured-card,.knowledge-card,.resource-card,.directory-card,.dataset,.book-card,.project-card,.compare-tool-card) {
+  box-shadow: var(--ab-shadow-card, 0 8px 24px rgb(11 18 32 / .06));
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  :where(.home-v2 .featured-card,.knowledge-card,.resource-card,.directory-card,.dataset,.book-card,.project-card,.compare-tool-card):hover {
+    box-shadow: var(--ab-shadow-card-hover, 0 16px 36px rgb(11 18 32 / .12));
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  :where(.home-v2 .featured-card,.knowledge-card,.resource-card,.directory-card,.dataset,.book-card,.project-card,.compare-tool-card) {
+    transition: none !important;
+    transform: none !important;
   }
 }

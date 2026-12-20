@@ -1,10 +1,11 @@
 # Awesome Banking — 35-Domain Coverage Baseline
 
 **Snapshot date:** 2026-12-10  
+**Release note:** The market-intelligence expansion was merged in PR #340; this baseline includes those additions.  
 **Repository:** https://github.com/saeedvarvaee/awesome-banking  
 **Purpose:** Establish a measurable baseline for the phased content expansion.
 
-**Current registry snapshot:** 688 unique structured resources across 35 domains, with 892 domain assignments. Resources may be cross-listed, so assignments exceed unique records.
+**Current registry snapshot:** 700 unique structured resources across 35 domains, with 919 domain assignments. Resources may be cross-listed, so assignments exceed unique records.
 
 ## Scope and interpretation
 
@@ -24,7 +25,7 @@ This inventory covers all 35 canonical domains in `src/data/knowledge.ts` and th
 | 3 | Commercial and Retail Banking | 5 | 59 | P1 |
 | 4 | Corporate and Investment Banking | 10 | 24 | P2 |
 | 5 | Islamic Banking and Finance | 19 | 46 | P2 |
-| 6 | Banking Accounting and Financial Analysis | 4 | 57 | P1 |
+| 6 | Banking Accounting and Financial Analysis | 8 | 61 | P1 |
 | 7 | Banking Regulation and Supervision | 44 | 68 | P3 |
 | 8 | Banking Risk Management | 37 | 69 | P3 |
 | 9 | Treasury, ALM and Liquidity Management | 6 | 48 | P1 |
@@ -35,7 +36,7 @@ This inventory covers all 35 canonical domains in `src/data/knowledge.ts` and th
 | 14 | Open Banking and Open Finance | 9 | 41 | P1 |
 | 15 | Core Banking Systems | 15 | 48 | P2 |
 | 16 | Artificial Intelligence in Banking | 32 | 86 | P3 |
-| 17 | Banking Data and Analytics | 23 | 116 | P3 |
+| 17 | Banking Data and Analytics | 35 | 124 | P3 |
 | 18 | Blockchain, Digital Assets and Tokenization | 5 | 49 | P1 |
 | 19 | Financial Crime, Banking Integrity and Anti-Corruption | 7 | 42 | P1 |
 | 20 | Cybersecurity and Operational Resilience | 18 | 73 | P2 |
@@ -45,10 +46,10 @@ This inventory covers all 35 canonical domains in `src/data/knowledge.ts` and th
 | 24 | Banking Research and Publications | 36 | 174 | P3 |
 | 25 | Banking Technology and Software | 60 | 324 | P3 |
 | 26 | Financial Data and Datasets | 31 | 210 | P3 |
-| 27 | Developer Resources and APIs | 61 | 91 | P3 |
+| 27 | Developer Resources and APIs | 62 | 91 | P3 |
 | 28 | Books and Reading Lists | 9 | 482 | P1 |
-| 29 | Online Courses and Certifications | 53 | 379 | P3 |
-| 30 | YouTube Channels and Podcasts | 98 | 106 | P3 |
+| 29 | Online Courses and Certifications | 59 | 387 | P3 |
+| 30 | YouTube Channels and Podcasts | 102 | 110 | P3 |
 | 31 | Banking Associations and Professional Networks | 103 | 238 | P3 |
 | 32 | Banking Careers and Professional Development | 3 | 52 | P0 |
 | 33 | Global Banking Systems, Regulation and Country Directory | 18 | 464 | P2 |

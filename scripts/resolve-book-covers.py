@@ -48,6 +48,9 @@ IMAGE_SIGNATURES = (
     (b"RIFF", ".webp"),
 )
 CURATED_OVERRIDES = {
+    # Verified exact-edition covers from publisher and Google Books records.
+    "9781119115892": ("https://books.google.com/books/content?id=RyTMzwEACAAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books / Wiley, second edition"),
+    "9780262062701": ("https://mit-press-new-us.imgix.net/covers/9780262062701.jpg?fm=jpg&w=600", "The MIT Press, second edition"),
     # Cambridge University Press paperback cover, matched to ISBN 9781108447973.
     "9781108447973": ("https://books.google.com/books/content?id=vtjZvQEACAAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api", "Google Books / Cambridge University Press"),
     # Publisher-hosted covers verified against the exact title/author record.

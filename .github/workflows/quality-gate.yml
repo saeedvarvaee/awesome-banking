@@ -70,6 +70,9 @@ jobs:
       - name: Audit identifiers, metadata freshness, provenance and catalogue duplication
         run: npm run check:catalogue-quality
 
+      - name: Audit explicit book metadata, cover provenance and rights status
+        run: npm run check:book-metadata-governance
+
       - name: Validate editorial governance and public update logs
         run: npm run check:governance
 
@@ -87,6 +90,22 @@ jobs:
 
       - name: Build static site
         run: npm run build
+
+      - name: Test Python and SQLite site-audit contracts
+        run: python -m unittest discover -s scripts -p 'test_polyglot_site_audit.py' -v
+
+      - name: Audit rendered pages with Python and SQLite
+        run: python scripts/polyglot_site_audit.py
+
+      - name: Upload polyglot site quality evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: polyglot-site-audit-${{ github.run_id }}
+          path: reports/polyglot-site-audit.json
+          if-no-files-found: warn
+          retention-days: 90
+
 
       - name: Validate institutional governance, source policies and all localized routes
         run: npm run check:institutional
@@ -128,10 +147,11 @@ jobs:
 
       - name: Validate maintenance scripts
         run: >-
-          python -m py_compile scripts/resolve-book-covers.py &&
+          python -m py_compile scripts/resolve-book-covers.py scripts/polyglot_site_audit.py scripts/test_polyglot_site_audit.py &&
           node --check scripts/check-responsive-design.mjs &&
           node --check scripts/check-bookshelf.mjs &&
           node --check scripts/check-catalogue-quality.mjs &&
+          node --check scripts/check-book-metadata-governance.mjs &&
           node --check scripts/check-topic-locales.mjs &&
           node --check scripts/check-category-locales.mjs &&
           node --check scripts/generate-topic-locales.mjs &&
@@ -200,6 +220,14 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
+      - name: Upload book metadata governance audit
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: awesome-banking-book-metadata-governance-${{ github.run_id }}
+          path: reports/book-metadata-governance.json
+          if-no-files-found: error
+          retention-days: 90
+
       - name: Upload social preview for repository settings
         if: inputs.upload_pages_artifact
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
@@ -207,6 +235,29 @@ jobs:
           name: awesome-banking-social-preview-1200x630
           path: public/social-preview.png
           if-no-files-found: error
+          retention-days: 30
+
+      - name: Capture quality-gate execution context
+        if: always()
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_SHA: ${{ github.sha }}
+          GITHUB_REF: ${{ github.ref }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_WORKFLOW: ${{ github.workflow }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          mkdir -p reports
+          node --input-type=module -e "import { writeFile } from 'node:fs/promises'; const keys = ['GITHUB_REPOSITORY','GITHUB_SHA','GITHUB_REF','GITHUB_EVENT_NAME','GITHUB_WORKFLOW','GITHUB_RUN_ID','GITHUB_RUN_ATTEMPT','JOB_STATUS']; const data = Object.fromEntries(keys.map(key => [key, process.env[key] ?? null])); data.capturedAt = new Date().toISOString(); await writeFile('reports/quality-gate-run-context.json', JSON.stringify(data, null, 2) + '\\n');"
+      - name: Upload quality-gate diagnostics and machine-readable reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: awesome-banking-quality-gate-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          if-no-files-found: warn
           retention-days: 30
 
       - name: Upload verified GitHub Pages artifact

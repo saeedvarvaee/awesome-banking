@@ -97,3 +97,31 @@
 .compare-tool-card a:hover{text-decoration:underline;text-underline-offset:.2em}
 .primary-nav{flex-wrap:wrap;gap:clamp(.55rem,1.6vw,1.35rem)}
 @media(max-width:700px){.primary-nav{flex-wrap:wrap;gap:.45rem .9rem}.compare-tools-grid{grid-template-columns:1fr}}
+
+/* Comparison workspace: analytical charts and safe, responsive controls */
+.gcp-globe-actions{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.gcp-globe-actions button,.gcp-secondary{min-height:38px;padding:.55rem .8rem;border:1px solid rgba(214,173,104,.45);border-radius:9px;background:rgba(214,173,104,.08);color:#f0d5a6;font:inherit;font-size:.74rem;font-weight:700;cursor:pointer}
+.gcp-globe-actions button:disabled,.gcp-secondary:disabled{opacity:.55;cursor:wait}
+.gcp-secondary{margin-top:.55rem}
+.gcp-chart{display:grid;gap:.7rem;margin-top:1rem;padding:1rem;border:1px solid var(--gcp-line);border-radius:12px;background:rgba(5,13,24,.55)}
+.gcp-chart-row{display:grid;grid-template-columns:minmax(90px,180px) minmax(80px,1fr) minmax(70px,110px);align-items:center;gap:.7rem;font-size:.76rem}
+.gcp-chart-row>span:first-child{color:#d8e3f1;overflow-wrap:anywhere}
+.gcp-chart-row strong{color:#f1d39e;text-align:end;font-variant-numeric:tabular-nums}
+.gcp-chart-track{height:12px;overflow:hidden;border-radius:99px;background:rgba(160,180,205,.18)}
+.gcp-chart-fill{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4c83d8,#49b9c3)}
+.gcp-chart-fill.is-negative{background:linear-gradient(90deg,#c76a5b,#e4a06a)}
+.gcp-results{min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+.gcp-results table{min-width:620px}
+.gcp-globe-actions [hidden],.gcp-globe-foot [hidden]{display:none!important}
+.comparison-bank-chart h3{margin:0 0 .4rem;color:#1b3554;font-size:.95rem}
+.comparison-bank-metric{display:grid;gap:.5rem;padding-top:.7rem;border-top:1px solid #e5ebf2}
+.comparison-bank-metric h4{margin:0;color:#526176;font-size:.78rem}
+.comparison-bank-chart .comparison-bar-row{grid-template-columns:minmax(100px,190px) minmax(80px,1fr) minmax(75px,110px)}
+.comparison-output{overscroll-behavior-inline:contain}
+.comparison-page button:focus-visible,.comparison-page input:focus-visible,.comparison-page select:focus-visible,.global-country-platform button:focus-visible,.global-country-platform input:focus-visible,.global-country-platform select:focus-visible{outline:3px solid #356ae6;outline-offset:3px}
+@media(max-width:640px){
+ .gcp-chart-row{grid-template-columns:minmax(76px,105px) minmax(50px,1fr) minmax(58px,82px);gap:.45rem;font-size:.69rem}
+ .gcp-globe-actions{width:100%}.gcp-globe-actions button{flex:1}
+ .comparison-bank-chart .comparison-bar-row{grid-template-columns:minmax(78px,110px) minmax(45px,1fr) minmax(60px,78px);gap:.45rem;font-size:.7rem}
+}
+@media(prefers-reduced-motion:reduce){.gcp-chart-fill,.comparison-bar-fill{transition:none!important}}

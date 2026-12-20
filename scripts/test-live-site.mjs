@@ -87,6 +87,23 @@ function relativeRoute(urlString) {
   if (!url.pathname.startsWith(basePath)) return null;
   return url.pathname.slice(basePath.length);
 }
+async function gotoWithTransientRetry(page, url, options = { waitUntil: 'domcontentloaded', timeout: 25000 }) {
+  let response;
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      response = await page.goto(url, options);
+      if (!response || ![429, 500, 502, 503, 504].includes(response.status()) || attempt === 2) return response;
+    } catch (error) {
+      lastError = error;
+      if (attempt === 2) throw error;
+    }
+    await page.waitForTimeout(750 * (attempt + 1));
+  }
+  if (lastError) throw lastError;
+  return response;
+}
+
 function screenshotName(route, width) {
   const clean = route.replaceAll('/', '-').replace(/^-|-$/g, '') || 'home';
   return path.join(screenshotDir, clean + '-' + width + '.png');
@@ -164,9 +181,15 @@ async function checkPage(url) {
 
   try {
     await page.setViewportSize({ width: 390, height: 844 });
-    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
-    if (!response) fail(url, 'navigation returned no HTTP response');
-    else if (response.status() !== 200) fail(url, 'published page returned HTTP ' + response.status());
+    const response = await gotoWithTransientRetry(page, url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    if (!response) {
+      fail(url, 'navigation returned no HTTP response after transient-error retries');
+      return;
+    }
+    if (response.status() !== 200) {
+      fail(url, 'published page returned HTTP ' + response.status() + ' after transient-error retries');
+      return;
+    }
 
     await inspectLayout(page, url, 390, 844);
     totals.mobileLayoutChecks += 1;
@@ -208,7 +231,7 @@ async function checkPage(url) {
     const suffix = route === '' ? '__root__' : route?.slice(locale.length + 1) ?? '';
     if (sampleSuffixes.has(suffix)) {
       const isHome = suffix === '' || suffix === '__root__';
-      const widths = isHome ? [320, 390, 768, 1440, 1920] : [320, 390, 768, 1024, 1440, 1920];
+      const widths = isHome ? [320, 360, 375, 390, 414, 430, 768, 1440, 1920] : [320, 360, 375, 390, 414, 430, 768, 1024, 1440, 1920];
       for (const width of widths) {
         const height = width < 600 ? 844 : 1000;
         await inspectLayout(page, url, width, height);
@@ -227,7 +250,7 @@ async function checkPage(url) {
 
     if (suffix === '') {
       const originalHomeUrl = url;
-      for (const width of [320, 390]) {
+      for (const width of [320, 360, 375, 390, 414, 430]) {
         await page.setViewportSize({ width, height: 844 });
         const menu = page.locator('.mobile-navigation');
         const trigger = menu.locator(':scope > summary');
@@ -235,7 +258,14 @@ async function checkPage(url) {
         const panel = menu.locator('.mobile-nav-links');
         const links = panel.locator('a');
         const linkCount = await links.count();
-        if (linkCount !== 16) fail(url, width + 'px mobile menu exposes ' + linkCount + ' links, expected 16');
+        const riskLabLinkCount = await panel.locator('a[href$="/risk-lab/"]').count();
+        const expectedLinkCount = 16 + (riskLabLinkCount === 1 ? 1 : 0);
+        if (riskLabLinkCount > 1) fail(url, width + 'px mobile menu exposes duplicate Risk Lab links');
+        if (linkCount !== expectedLinkCount) {
+          fail(url, width + 'px mobile menu exposes ' + linkCount + ' links, expected ' + expectedLinkCount);
+        }
+        const uniqueMenuLinks = await links.evaluateAll(nodes => new Set(nodes.map(node => node.getAttribute('href'))).size);
+        if (uniqueMenuLinks !== linkCount) fail(url, width + 'px mobile menu contains duplicate destinations');
         const panelBox = await panel.boundingBox();
         if (!panelBox || panelBox.x < -1 || panelBox.x + panelBox.width > width + 1) {
           fail(url, width + 'px mobile menu panel extends beyond the viewport');
@@ -276,22 +306,66 @@ async function checkPage(url) {
           if (!new URL(page.url()).pathname.endsWith('/api-guides/')) {
             fail(url, 'tapping API Guides did not navigate to the API Guides route at 320px');
           }
-          await page.goto(originalHomeUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+          await gotoWithTransientRetry(page, originalHomeUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
         } else {
           await trigger.click();
         }
       }
     }
 
+    if (locale === 'en' && suffix === 'risk-lab/') {
+      const editable = {
+        cet1: '150',
+        additionalTier1: '30',
+        tier2: '25',
+        rwa: '1400',
+        conservationBuffer: '0.03',
+        eligibleHqla: '210',
+        cashOutflows: '260',
+        cashInflows: '80',
+        availableStableFunding: '800',
+        requiredStableFunding: '720',
+        pd: '0.04',
+        lgd: '0.5',
+        ead: '600',
+        adversePdMultiplier: '2',
+        adverseRwaIncrease: '0.1',
+        adverseDepositRunoff: '0.2',
+        severePdMultiplier: '3',
+        severeRwaIncrease: '0.2',
+        severeDepositRunoff: '0.35',
+      };
+      for (const [field, value] of Object.entries(editable)) {
+        await page.locator('[data-field="' + field + '"]').fill(value);
+      }
+      await page.locator('[data-reset]').click();
+      const expected = {
+        cet1: '125', additionalTier1: '18', tier2: '22', rwa: '1200',
+        conservationBuffer: '0.025', eligibleHqla: '180', cashOutflows: '240',
+        cashInflows: '70', availableStableFunding: '760', requiredStableFunding: '700',
+        pd: '0.025', lgd: '0.42', ead: '500', adversePdMultiplier: '1.5',
+        adverseRwaIncrease: '0.08', adverseDepositRunoff: '0.12',
+        severePdMultiplier: '2.2', severeRwaIncrease: '0.16', severeDepositRunoff: '0.25',
+      };
+      for (const [field, value] of Object.entries(expected)) {
+        const actual = await page.locator('[data-field="' + field + '"]').inputValue();
+        if (actual !== value) fail(url, 'Risk Lab reset did not restore ' + field + ': expected ' + value + ', received ' + actual);
+      }
+      const cet1Ratio = await page.locator('[data-result="cet1Ratio"]').textContent();
+      if (!cet1Ratio?.includes('10.42')) fail(url, 'Risk Lab reset did not restore the baseline CET1 ratio: ' + cet1Ratio);
+    }
+
     if (suffix === '' || suffix === '__root__') {
-      // Run the first-Tab assertion on a fresh document. Earlier mobile-menu
-      // interactions can leave browser focus state attached to a disclosure
-      // control even after blur(), which makes this check test the prior
-      // interaction sequence rather than the page's initial keyboard order.
-      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+      // Use a clean document and explicitly place focus at the document start.
+      await gotoWithTransientRetry(page, url, { waitUntil: 'load', timeout: 25000 });
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'attached' });
-      await page.evaluate(() => window.scrollTo(0, 0));
+      await page.bringToFront();
+      await page.locator('a.skip-link[href="#main-content"]').waitFor({ state: 'visible' });
+      await page.locator('body').evaluate(node => {
+        node.setAttribute('tabindex', '-1');
+        node.focus();
+        window.scrollTo(0, 0);
+      });
       await page.keyboard.press('Tab');
       // Wait until the focused skip link has completed its visual move into the viewport.
       await page.waitForFunction(() => {
@@ -306,17 +380,24 @@ async function checkPage(url) {
       const focus = await page.evaluate(() => {
         const element = document.activeElement;
         const rect = element?.getBoundingClientRect();
+        const style = element ? getComputedStyle(element) : null;
         return {
           isSkipLink: element?.classList?.contains('skip-link') ?? false,
           href: element?.getAttribute?.('href') ?? '',
-          visible: Boolean(rect && rect.width > 0 && rect.height > 0 && rect.top >= 0 && rect.bottom <= window.innerHeight),
+          visible: Boolean(rect && rect.width > 0 && rect.height > 0
+            && rect.top >= 0 && rect.bottom <= window.innerHeight
+            && style?.visibility !== 'hidden' && style?.display !== 'none'),
+          tagName: element?.tagName ?? '',
+          className: typeof element?.className === 'string' ? element.className : '',
+          top: rect ? Math.round(rect.top) : null,
+          transform: style?.transform ?? '',
         };
       });
       totals.keyboardSkipLinkChecks += 1;
       if (!focus.isSkipLink || focus.href !== '#main-content' || !focus.visible) {
-        fail(url, 'first keyboard Tab does not reveal a visible skip-to-main-content link');
+        fail(url, 'first keyboard Tab does not reveal a visible skip-to-main-content link: ' + JSON.stringify(focus));
       }
-      let languageCount = 0;
+            let languageCount = 0;
       if (suffix === '__root__') {
         languageCount = await page.locator('.gateway-language').count();
       } else {
@@ -354,7 +435,7 @@ async function checkSearchBehavior(locale, queries) {
   const page = await context.newPage();
   const url = new URL(locale + '/search/', base).toString();
   try {
-    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const response = await gotoWithTransientRetry(page, url, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!response || response.status() !== 200) {
       fail(url, 'search route did not return HTTP 200');
       return;
@@ -370,7 +451,7 @@ async function checkSearchBehavior(locale, queries) {
       if (!announced.includes(String(visible))) fail(url, 'live result count does not match visible search results for "' + query.value + '"');
       totals.searchBehaviorChecks += 1;
     }
-    await page.goto(url + '?q=' + encodeURIComponent(queries[0].value), { waitUntil: 'domcontentloaded', timeout: 25000 });
+    await gotoWithTransientRetry(page, url + '?q=' + encodeURIComponent(queries[0].value), { waitUntil: 'domcontentloaded', timeout: 25000 });
     const prefilled = await page.locator('#global-search-input').inputValue();
     if (prefilled !== queries[0].value) fail(url, 'search query parameter was not restored into the search field');
     const visibleAfterReload = await visibleCount();
@@ -397,10 +478,10 @@ async function checkCourseCatalogue(locale) {
   const page = await context.newPage();
   try {
     const hubUrl = new URL(locale + '/knowledge/', base).toString();
-    const hubResponse = await page.goto(hubUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const hubResponse = await gotoWithTransientRetry(page, hubUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!hubResponse || hubResponse.status() !== 200) fail(hubUrl, 'knowledge hub route did not return HTTP 200');
     if (await page.locator('a[href$="' + locale + '/knowledge/courses/"]').count() < 1) fail(hubUrl, 'knowledge hub does not expose a learning-centre link for this locale');
-    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 25000 });
+    const response = await gotoWithTransientRetry(page, url, { waitUntil: 'domcontentloaded', timeout: 25000 });
     if (!response || response.status() !== 200) {
       fail(url, 'course catalogue route did not return HTTP 200');
       return;
@@ -423,14 +504,22 @@ async function checkCourseCatalogue(locale) {
     const countLabel = page.locator('[data-count]');
     const visibleCount = async () => page.locator('[data-card]:visible').count();
     const verifyFilter = async (control, value, attribute, label, requireResults = false) => {
+      // Reset every other control before measuring the expected result set.
+      await Promise.all(
+        Object.values(controls)
+          .filter(candidate => candidate !== control)
+          .map(candidate => candidate.selectOption('all')),
+      );
       const expected = await cards.evaluateAll((nodes, args) =>
         nodes.filter(node => node.getAttribute(args.attribute) === args.value).length,
         { attribute, value },
       );
       await control.selectOption(value);
       const visible = await visibleCount();
+      if (visible !== expected) {
+        fail(url, label + ' filter returned ' + visible + ' records for "' + value + '", expected ' + expected);
+      }
       if (requireResults && expected < 1) fail(url, label + ' option "' + value + '" has no matching source records');
-      if (visible !== expected) fail(url, label + ' filter returned ' + visible + ' records for "' + value + '", expected ' + expected);
       const matches = await page.locator('[data-card]:visible').evaluateAll((nodes, args) =>
         nodes.every(node => node.getAttribute(args.attribute) === args.value),
         { attribute, value },
@@ -440,35 +529,24 @@ async function checkCourseCatalogue(locale) {
       if (!announced.includes(String(visible))) fail(url, label + ' filter live count does not match visible records');
       totals.courseFilterChecks += 1;
     };
-    const options = async control => control.locator('option').evaluateAll(nodes =>
+        const options = async control => control.locator('option').evaluateAll(nodes =>
       nodes.map(node => node.value).filter(value => value && value !== 'all'),
     );
-    const resetFilters = async () => {
-      await Promise.all([
-        ...Object.values(controls).map(control => control.selectOption('all')),
-        search.fill(''),
-      ]);
-    };
     const formatOptions = await options(controls.format);
     const formatSummary = await page.locator('.format-stat strong').allTextContents();
-    await resetFilters();
     for (const [index, value] of formatOptions.entries()) {
       await verifyFilter(controls.format, value, 'data-format', 'learning format', value === 'simulation' || value === 'course');
       if (Number(formatSummary[index]) !== await visibleCount()) fail(url, 'format summary count does not match records for "' + value + '"');
     }
-    await resetFilters();
     for (const value of await options(controls.topic)) {
       await verifyFilter(controls.topic, value, 'data-topic', 'subject');
     }
-    await resetFilters();
     for (const value of await options(controls.provider)) {
       await verifyFilter(controls.provider, value, 'data-provider', 'provider', true);
     }
-    await resetFilters();
     for (const value of await options(controls.certificate)) {
       await verifyFilter(controls.certificate, value, 'data-certificate', 'certificate status');
     }
-    await resetFilters();
     for (const value of await options(controls.access)) {
       await verifyFilter(controls.access, value, 'data-access', 'course access');
     }
