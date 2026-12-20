@@ -22,8 +22,7 @@ const {
   exploreLabel, libraryLabel, featuredLabel, allFieldsLabel, resourceLabel, pathwaysLabel, pathways,
 } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const featuredIds = ['banking-fundamentals','central-banking','commercial-retail-banking','regulation-supervision','risk-management','treasury-alm','payments-infrastructure','digital-banking','fintech','ai-banking','banking-data-analytics','blockchain-tokenization','trade-finance'];
-const featuredCategories = featuredIds.map((id) => categories.find((category) => category.id === id)).filter((category) => category !== undefined);
+const featuredCategories = categories;
 const provenanceCount = resources.filter((resource) => resource.provenance !== undefined).length;
 const provenanceCopy = {
   en: { kicker: 'SOURCE TRANSPARENCY', title: 'Know where each source comes from', body: 'Selected resource records disclose their institutional origin, the type of first-party evidence used for classification and a direct evidence page. Provenance documents traceability, not endorsement or a guarantee of every claim.', origin: 'Origin classification', basis: 'Evidence basis', url: 'First-party evidence', link: 'Explore documented sources' },
@@ -127,7 +126,7 @@ const creatorCreditCopy = {
         <p class="section-lead compact-lead">{intro}</p>
         <div class="featured-grid" id="featured-grid">
           {featuredCategories.map((category, index) => (
-            <a class="featured-card" href={base + locale + '/knowledge/' + category.id + '/'} data-search={(category.title + ' ' + category.description + ' ' + category.topics.join(' ')).toLowerCase()}>
+            <a class="featured-card" data-field-index={index + 1} href={base + locale + '/knowledge/' + category.id + '/'} data-search={(category.title + ' ' + category.description + ' ' + category.topics.join(' ')).toLowerCase()}>
               <span class="card-index">{String(index + 1).padStart(2, '0')}</span>
               <span class="card-arrow" aria-hidden="true">↗</span>
               <h3>{localizedCategoryTitle(category, locale)}</h3>
@@ -167,7 +166,7 @@ const creatorCreditCopy = {
 
     <section class="home-section scope-v2">
       <div class="section-aside"><span>{scopeKicker}</span><span class="aside-rule"></span><span>THE SYSTEM</span></div>
-      <div class="section-main"><p class="section-overline">CONNECTED DISCIPLINES</p><h2>{scopeTitle}</h2><div class="scope-grid-v2">{scopeItems.map((item) => <article class="scope-item-v2"><span>{item.index}</span><div><h3>{item.title}</h3><p>{item.description}</p></div></article>)}</div></div>
+      <div class="section-main"><p class="section-overline">CONNECTED DISCIPLINES</p><h2>{scopeTitle}</h2><div class="scope-grid-v2">{scopeItems.map((item, index) => <article class="scope-item-v2" data-discipline-index={index + 1}><span>{item.index}</span><div><h3>{item.title}</h3><p>{item.description}</p></div></article>)}</div></div>
     </section>
 
     <section class="bookshelf-cta">
