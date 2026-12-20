@@ -117,6 +117,26 @@ unique(resources.map((resource) => resource.id), 'resource id');
 unique(localizedResourceIds, 'localized resource id');
 
 const categorySet = new Set(categoryIds);
+const fundamentals = resources.filter((resource) => resource.categories?.includes('banking-fundamentals'));
+const requiredFundamentalsTypes = ['institution', 'standard', 'research', 'data', 'tool', 'learning'];
+const missingFundamentalsTypes = requiredFundamentalsTypes.filter((type) => !fundamentals.some((resource) => resource.type === type));
+if (fundamentals.length < 25) failures.push('Banking Fundamentals must have at least 25 curated resources; found ' + fundamentals.length + '.');
+if (missingFundamentalsTypes.length) failures.push('Banking Fundamentals is missing resource types: ' + missingFundamentalsTypes.join(', '));
+const expectedFundamentalsIds = [
+  'imf-fsi-guide', 'imf-fsi-dataset', 'ecb-prudential-statistics', 'bis-locational-banking-statistics',
+  'bis-consolidated-banking-statistics', 'fdic-quarterly-banking-profile', 'fdic-bankfind-api',
+  'ffiec-uniform-bank-performance-report', 'ffiec-call-report-bulk-data', 'fred-api-documentation',
+  'federal-reserve-h8', 'basel-core-principles-2024', 'ifrs-7-financial-instruments-disclosures',
+  'ifrs-9-financial-instruments', 'oxford-handbook-banking-4e', 'wiley-principles-banking-2e',
+  'aba-principles-banking-13e', 'openstax-financial-institutions', 'khan-money-banking', 'imf-fsi-course',
+  'diamond-dybvig-bank-runs-1983', 'diamond-financial-intermediation-1984',
+  'berger-bouwman-liquidity-creation-2009', 'bank-england-money-creation-modern-economy',
+  'imf-financial-sector-assessment-program', 'bis-international-banking-statistics'
+];
+for (const id of expectedFundamentalsIds) {
+  if (!fundamentals.some((resource) => resource.id === id)) failures.push('Missing Banking Fundamentals source: ' + id);
+  if (!localizedResourceIds.includes(id)) failures.push('Missing six-locale resource summaries for Banking Fundamentals source: ' + id);
+}
 for (const resource of resources) {
   // Missing locale blocks use localizedResourceDescription's English fallback.
   if (!resource.id || !resource.title?.trim() || !resource.publisher?.trim()) failures.push('Missing ID, title or publisher: ' + (resource.id ?? '(unknown)'));

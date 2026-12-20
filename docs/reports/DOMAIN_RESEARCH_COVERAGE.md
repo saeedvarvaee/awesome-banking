@@ -1,9 +1,9 @@
 # Domain Research Coverage
 
-**Snapshot date:** 2026-12-07  
+**Historical snapshot date:** 2026-12-07  
 **Source:** Category tags on the 482 canonical records in `src/data/knowledge.ts`
 
-The tagged-record count is a discovery measure only. Records may be assigned to multiple domains, and several domains also have separate catalogues or Markdown guides. Counts are not quality scores.
+This is a historical baseline, not a current inventory. Domain 01 was re-audited on 2026-12-21 and now has 33 tagged canonical resources across all six resource types. See [Domain 01 research audit](DOMAIN_01_BANKING_FUNDAMENTALS_RESEARCH_AUDIT.md). The other rows retain the original 2026-12-07 snapshot and must not be interpreted as current counts. Tagged-record counts are discovery measures only, not quality scores.
 
 | # | Domain | Tagged records | Initial assessment |
 |---:|---|---:|---|
