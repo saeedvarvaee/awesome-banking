@@ -203,7 +203,7 @@ const formatCounts = {
           const accessLabel = accessStatus === 'free' ? t.free : accessStatus === 'open' ? t.openAccess : t.mixedAccess;
           const format = learningFormat(resource);
           const image = resource.imageUrl || '';
-          return <article class="course-card" data-card data-title={(resource.title + ' ' + resource.description + ' ' + resource.publisher).toLowerCase()} data-topic={topic} data-provider={resource.publisher} data-certificate={status} data-access={accessStatus} data-format={format}>
+          return <article class="course-card" data-card data-resource-id={resource.id} data-title={(resource.title + ' ' + resource.description + ' ' + resource.publisher).toLowerCase()} data-topic={topic} data-provider={resource.publisher} data-certificate={status} data-access={accessStatus} data-format={format}>
             <div class="course-image-wrap">
               {image ? <img src={image} alt={resource.title + ' — ' + resource.publisher} width="320" height="180" loading="lazy" decoding="async" referrerpolicy="no-referrer" /> : <span>{resource.publisher.slice(0,2).toUpperCase()}</span>}
               <span class:list={['credential-pill', status]}>{certificateLabel(status)}</span>

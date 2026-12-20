@@ -33,6 +33,7 @@ const requiredPages = [
   '404.html',
   ...locales.map((locale) => locale + '/index.html'),
   ...locales.map((locale) => locale + '/knowledge/index.html'),
+  ...locales.map((locale) => locale + '/knowledge/standards/index.html'),
   ...locales.map((locale) => locale + '/search/index.html'),
   ...locales.map((locale) => locale + '/knowledge/aml-kyc/field-guide/index.html'),
   ...locales.map((locale) => locale + '/resources/index.html'),
@@ -256,8 +257,16 @@ for (const locale of locales) {
       const missing = controls.filter((attribute) => !html.includes(attribute));
       if (missing.length) failures.push('Learning-centre controls are missing on ' + locale + ': ' + missing.join(', '));
       const cards = html.match(/<article\b[^>]*\bdata-card\b/g) ?? [];
+      const resourceIds = [...html.matchAll(/data-resource-id="([^"]+)"/g)].map((match) => match[1]);
       learningCentreRecords = Math.max(learningCentreRecords, cards.length);
-      if (cards.length < 200) failures.push('Learning centre has fewer than 200 records on ' + locale + ': ' + cards.length);
+      if (cards.length !== 223 || resourceIds.length !== 223 || new Set(resourceIds).size !== 223) {
+        failures.push('Learning centre must render exactly 223 uniquely identified catalogue records on ' + locale + ': cards=' + cards.length + ', IDs=' + resourceIds.length + ', unique=' + new Set(resourceIds).size);
+      }
+      const formatExpected = { course: 135, simulation: 40, credential: 28, catalogue: 20 };
+      for (const [format, expected] of Object.entries(formatExpected)) {
+        const actual = (html.match(new RegExp('data-format="' + format + '"', 'g')) ?? []).length;
+        if (actual !== expected) failures.push('Learning-centre ' + format + ' count on ' + locale + ' must be ' + expected + ', received ' + actual + '.');
+      }
       const formatStats = html.match(/class="format-stat"/g) ?? [];
       if (formatStats.length !== 4) failures.push('Learning centre does not separate all four resource formats on ' + locale + '.');
       if (!html.includes('docs/domains/29-courses.md')) failures.push('Learning centre is missing its Domain 29 source-document link on ' + locale + '.');
