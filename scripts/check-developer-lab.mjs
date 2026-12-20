@@ -100,7 +100,7 @@ for (const [file, markerOne, markerTwo] of runnableProjects) {
     'Runnable banking project starter is incomplete: ' + file);
 }
 const projectGuide = await readFile(new URL('../examples/developer-lab/README.md', import.meta.url), 'utf8');
-assert.equal((projectGuide.match(/\\| \\[(?:credit_risk|PaymentLedger|payments_dashboard|open_banking|reconciliation|ledger_validator|bank_performance)/g) ?? []).length, 7,
+assert.equal((projectGuide.match(/\| \[(?:credit_risk|PaymentLedger|payments_dashboard|open_banking|reconciliation|ledger_validator|bank_performance)/g) ?? []).length, 7,
   'The runnable project guide must document all seven starter files.');
 
 const base = new URL('../dist/', import.meta.url);
