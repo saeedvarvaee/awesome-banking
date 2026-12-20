@@ -208,7 +208,7 @@ async function checkPage(url) {
     const suffix = route === '' ? '__root__' : route?.slice(locale.length + 1) ?? '';
     if (sampleSuffixes.has(suffix)) {
       const isHome = suffix === '' || suffix === '__root__';
-      const widths = isHome ? [320, 390, 768, 1440, 1920] : [320, 390, 768, 1024, 1440, 1920];
+      const widths = isHome ? [320, 360, 375, 390, 414, 430, 768, 1440, 1920] : [320, 360, 375, 390, 414, 430, 768, 1024, 1440, 1920];
       for (const width of widths) {
         const height = width < 600 ? 844 : 1000;
         await inspectLayout(page, url, width, height);
@@ -227,7 +227,7 @@ async function checkPage(url) {
 
     if (suffix === '') {
       const originalHomeUrl = url;
-      for (const width of [320, 390]) {
+      for (const width of [320, 360, 375, 390, 414, 430]) {
         await page.setViewportSize({ width, height: 844 });
         const menu = page.locator('.mobile-navigation');
         const trigger = menu.locator(':scope > summary');
