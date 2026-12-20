@@ -539,7 +539,7 @@ if (root) {
       });
       table.appendChild(tbody);
       output.appendChild(table);
-      const metricDefinitions: Array<[string,string]> = [['ASSET',labels.assets],['DEP',labels.deposits],['EQTOT',labels.equity]];
+      const metricDefinitions: Array<[string,string]> = [['ASSET',labels.assets],['LIAB',labels.liabilities],['DEP',labels.deposits],['EQTOT',labels.equity]];
       const chart = document.createElement('div');
       chart.className = 'comparison-bars comparison-bank-chart';
       const chartTitle = document.createElement('h3');
