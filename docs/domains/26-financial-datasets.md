@@ -75,7 +75,7 @@ The country view uses exact indicator codes and displays the unit and frequency.
 - [Nasdaq Data Link](https://data.nasdaq.com/) — financial, economic and alternative datasets with API delivery.
 - [Nasdaq Market Data](https://www.nasdaq.com/solutions/data) — exchange prices, quotes, trades and historical products.
 - [NYSE Market Data](https://www.nyse.com/market-data) — US exchange data products.
-- [Cboe DataShop](https://datashop.cboe.com/) — options, volatility, equities and historical market data.
+- [Cboe DataShop](https://datashop.cboe.com/data-products) — options, volatility, equities and historical market data.
 - [FINRA Data](https://www.finra.org/finra-data) — TRACE fixed-income, OTC transparency and market activity.
 - [SEC EDGAR](https://www.sec.gov/edgar/search/) — primary company filings and issuer disclosures.
 - [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) — submissions and XBRL company facts in JSON, plus bulk archives.
