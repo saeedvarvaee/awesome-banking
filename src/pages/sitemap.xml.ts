@@ -24,6 +24,7 @@ export const localizedRoutePaths = [
   'governance/',
   'institution-registers/',
   'knowledge/',
+  'knowledge/standards/',
   'knowledge/aml-kyc/field-guide/',
   'learning-paths/',
   'localization-review/',
@@ -36,6 +37,7 @@ export const localizedRoutePaths = [
   'software/',
   'specialist-banking/',
   'updates/',
+  'risk-lab/',
 ] as const;
 
 const urls = [

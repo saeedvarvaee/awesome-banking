@@ -34,6 +34,7 @@ const requiredPages = [
   '404.html',
   ...locales.map((locale) => locale + '/index.html'),
   ...locales.map((locale) => locale + '/knowledge/index.html'),
+  ...locales.map((locale) => locale + '/knowledge/standards/index.html'),
   ...locales.map((locale) => locale + '/search/index.html'),
   ...locales.map((locale) => locale + '/knowledge/aml-kyc/field-guide/index.html'),
   ...locales.map((locale) => locale + '/resources/index.html'),
@@ -54,6 +55,7 @@ const requiredPages = [
   ...locales.map((locale) => locale + '/directory/index.html'),
   ...locales.map((locale) => locale + '/governance/index.html'),
   ...locales.map((locale) => locale + '/updates/index.html'),
+  ...locales.map((locale) => locale + '/risk-lab/index.html'),
   ...locales.map((locale) => locale + '/institute/index.html'),
   ...locales.flatMap((locale) => ['about','governance','research-council','research-agenda','publications','professional-development','cooperation','country-chapters','events','membership','ethics','transparency','legal-readiness','funding','contact'].map((section) => locale + '/institute/' + section + '/index.html')),
 ];
