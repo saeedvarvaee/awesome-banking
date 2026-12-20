@@ -2258,7 +2258,6 @@ export const resources: BankingResource[] = [
       }]
     }
 ,
-[
   {
     "id": "imf-fsi-guide",
     "title": "Financial Soundness Indicators Compilation Guide (2019)",
@@ -3079,7 +3078,6 @@ export const resources: BankingResource[] = [
     "language": "en",
     "access": "open",
     "lastEditorialReview": "2026-12-21",
-    "lastVerified": "2026-12-21",
     "jurisdiction": [
       "Global"
     ],
@@ -3097,7 +3095,6 @@ export const resources: BankingResource[] = [
       "claimScope": "institutional-role"
     }
   }
-]
 
 ];
 
