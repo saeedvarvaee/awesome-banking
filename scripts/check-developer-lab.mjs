@@ -85,6 +85,24 @@ for (const topic of ['Python', 'Java', 'JavaScript', 'TypeScript', 'Go', 'Rust',
   assert.ok(handbook.includes(topic), 'Toolchain handbook is missing: ' + topic);
 }
 
+const runnableProjects = [
+  ['python/credit_risk.py', 'expected_loss', 'portfolio-risk-report.csv'],
+  ['java/PaymentLedger.java', 'BigDecimal', 'debits.compareTo(credits)'],
+  ['javascript/payments_dashboard.mjs', 'console.log(csv.trimEnd())', 'payments-operations-dashboard.csv'],
+  ['typescript/open_banking.ts', 'validateAccount', 'interface Transaction'],
+  ['go/reconciliation.go', 'reconciliation-exceptions.csv', 'amount-or-currency-mismatch'],
+  ['rust/ledger_validator.rs', 'checked_add', 'ledger-validation-summary.json'],
+  ['sql/bank_performance.sql', 'Non-performing loan ratio (NPL)', 'portfolio_share_percent'],
+];
+for (const [file, markerOne, markerTwo] of runnableProjects) {
+  const source = await readFile(new URL('../examples/developer-lab/' + file, import.meta.url), 'utf8');
+  assert.ok(source.includes(markerOne) && source.includes(markerTwo),
+    'Runnable banking project starter is incomplete: ' + file);
+}
+const projectGuide = await readFile(new URL('../examples/developer-lab/README.md', import.meta.url), 'utf8');
+assert.equal((projectGuide.match(/\\| \\[(?:credit_risk|PaymentLedger|payments_dashboard|open_banking|reconciliation|ledger_validator|bank_performance)/g) ?? []).length, 7,
+  'The runnable project guide must document all seven starter files.');
+
 const base = new URL('../dist/', import.meta.url);
 for (const locale of locales) {
   const route = new URL(locale.code + '/developer-lab/index.html', base);
