@@ -1,6 +1,7 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import ts from 'typescript';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (file) => readFile(path.join(root, file), 'utf8');
 const requiredFiles = [
@@ -39,16 +40,40 @@ const [knowledge, publicationsText, projectsText, institutions, bookshelf, cover
   read('docs/reports/DOMAIN_RESEARCH_COVERAGE.md'),read('docs/reports/SOURCE_QUALITY_SCORECARD.md'),
   read('docs/reports/INITIAL_SOURCE_QUALITY_AUDIT.md'),read('docs/reports/SOURCE_LINK_HEALTH_REPORT.md')
 ]);
-const start = knowledge.indexOf('export const resources');
-const end = knowledge.lastIndexOf('\n];');
-if (start < 0 || end <= start) throw new Error('Cannot locate canonical resources array in src/data/knowledge.ts.');
-const section = knowledge.slice(start, end);
-const records = section.split(/\n\{(?=\s*id:)/).slice(1);
-const ids = records.map((r) => r.match(/\bid:\s*['"]([^'"]+)['"]/)?.[1]).filter(Boolean);
+const knowledgeAst = ts.createSourceFile('knowledge.ts', knowledge, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
+if (knowledgeAst.parseDiagnostics.length) throw new Error('TypeScript parser reported syntax errors in knowledge.ts.');
+function readStaticValue(node) {
+  if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
+  if (ts.isNumericLiteral(node)) return Number(node.text);
+  if (node.kind === ts.SyntaxKind.TrueKeyword) return true;
+  if (node.kind === ts.SyntaxKind.FalseKeyword) return false;
+  if (node.kind === ts.SyntaxKind.NullKeyword) return null;
+  if (ts.isArrayLiteralExpression(node)) return node.elements.map(readStaticValue);
+  if (ts.isObjectLiteralExpression(node)) {
+    const result = {};
+    for (const property of node.properties) {
+      if (!ts.isPropertyAssignment(property)) continue;
+      const key = ts.isIdentifier(property.name) || ts.isStringLiteral(property.name) ? property.name.text : null;
+      if (key !== null) result[key] = readStaticValue(property.initializer);
+    }
+    return result;
+  }
+  return undefined;
+}
+let resources;
+function visit(node) {
+  if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === 'resources' && node.initializer && ts.isArrayLiteralExpression(node.initializer)) {
+    resources = readStaticValue(node.initializer);
+  }
+  ts.forEachChild(node, visit);
+}
+visit(knowledgeAst);
+if (!Array.isArray(resources)) throw new Error('Cannot parse the canonical resources array from src/data/knowledge.ts.');
+const records = resources;
+const ids = records.map((record) => record.id).filter(Boolean);
 const categoryCounts = {};
 for (const record of records) {
-  const match = record.match(/categories:\s*\[([^\]]*)\]/);
-  if (match) for (const value of match[1].matchAll(/['"]([^'"]+)['"]/g)) categoryCounts[value[1]] = (categoryCounts[value[1]] ?? 0) + 1;
+  for (const category of record.categories ?? []) categoryCounts[category] = (categoryCounts[category] ?? 0) + 1;
 }
 const publications = JSON.parse(publicationsText);
 const projects = JSON.parse(projectsText);
@@ -57,9 +82,9 @@ const repoNames = projects.map((item) => item.repo).filter(Boolean);
 const metrics = {
   resourceRecords: records.length,
   uniqueResourceIds: new Set(ids).size,
-  resourcesWithProvenanceAndEvidence: records.filter((r) => /provenance:\s*\{/.test(r) && /evidenceUrl:/.test(r)).length,
-  resourcesWithReviewHistory: records.filter((r) => /provenanceReviewHistory:/.test(r)).length,
-  resourcesWithLastVerified: records.filter((r) => /\blastVerified:/.test(r)).length,
+  resourcesWithProvenanceAndEvidence: records.filter((r) => r.provenance && r.provenance.evidenceUrl).length,
+  resourcesWithReviewHistory: records.filter((r) => Array.isArray(r.provenanceReviewHistory) && r.provenanceReviewHistory.length > 0).length,
+  resourcesWithLastVerified: records.filter((r) => Boolean(r.lastVerified)).length,
   researchPublications: publications.length,
   researchWithDoi: publications.filter((x) => x.doi).length,
   researchWithLastVerified: publications.filter((x) => x.lastVerified).length,
