@@ -71,7 +71,7 @@ const terminologyRows = (() => {
 })();
 const resourceKind = (resource: (typeof resources)[number]) => {
   const value = (resource.id + ' ' + resource.title + ' ' + resource.publisher + ' ' + resource.url).toLowerCase();
-  if (/\b(book|books|handbook|textbook|isbn|monograph)\b|\b\d+(st|nd|rd|th)\s+edition\b/.test(value)) return 'book';
+  if (resource.categories.includes('books') || /\b(book|books|handbook|textbook|isbn|monograph)\b|\b\d+(st|nd|rd|th)\s+edition\b/.test(value)) return 'book';
   if (resource.type === 'learning' || /\b(course|training|academy|mooc|curriculum)\b/.test(value)) return 'course';
   if (resource.type === 'institution' && !resource.provenance) return 'website';
   return resource.type;
