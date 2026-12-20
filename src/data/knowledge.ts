@@ -2289,7 +2289,16 @@ export const resources: BankingResource[] = [
       "basis": "official-documentation",
       "evidenceUrl": "https://www.imf.org/en/data/statistics/fsi-guide",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "imf-fsi-dataset",
@@ -2321,7 +2330,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://data.imf.org/en/Datasets/FSIC",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "ecb-prudential-statistics",
@@ -2354,7 +2372,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://www.ecb.europa.eu/stats/supervisory_prudential_statistics/html/index.en.html",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "bis-locational-banking-statistics",
@@ -2386,7 +2413,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://data.bis.org/topics/LBS",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "bis-consolidated-banking-statistics",
@@ -2418,7 +2454,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://data.bis.org/topics/CBS",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "fdic-quarterly-banking-profile",
@@ -2450,7 +2495,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://www.fdic.gov/quarterly-banking-profile",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "fdic-bankfind-api",
@@ -2482,7 +2536,16 @@ export const resources: BankingResource[] = [
       "basis": "official-documentation",
       "evidenceUrl": "https://api.fdic.gov/banks/docs",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "ffiec-uniform-bank-performance-report",
@@ -2515,7 +2578,16 @@ export const resources: BankingResource[] = [
       "basis": "official-documentation",
       "evidenceUrl": "https://www.ffiec.gov/data/ubpr/uniform-bank-performance-report",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "ffiec-call-report-bulk-data",
@@ -2547,7 +2619,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://cdr.ffiec.gov/Public/PWS/DownloadBulkData.aspx",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "fred-api-documentation",
@@ -2579,7 +2660,16 @@ export const resources: BankingResource[] = [
       "basis": "official-documentation",
       "evidenceUrl": "https://fred.stlouisfed.org/docs/api/fred/",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "federal-reserve-h8",
@@ -2611,7 +2701,16 @@ export const resources: BankingResource[] = [
       "basis": "official-data-portal",
       "evidenceUrl": "https://www.federalreserve.gov/releases/h8/about.htm",
       "claimScope": "official-data-publication"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "basel-core-principles-2024",
@@ -2644,7 +2743,16 @@ export const resources: BankingResource[] = [
       "basis": "official-standard-page",
       "evidenceUrl": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp",
       "claimScope": "standard-setting-authority"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "ifrs-7-financial-instruments-disclosures",
@@ -2677,7 +2785,16 @@ export const resources: BankingResource[] = [
       "basis": "official-standard-page",
       "evidenceUrl": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/",
       "claimScope": "standard-setting-authority"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "ifrs-9-financial-instruments",
@@ -2710,7 +2827,16 @@ export const resources: BankingResource[] = [
       "basis": "official-standard-page",
       "evidenceUrl": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/",
       "claimScope": "standard-setting-authority"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "oxford-handbook-banking-4e",
@@ -2743,7 +2869,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://academic.oup.com/edited-volume/59905",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "wiley-principles-banking-2e",
@@ -2775,7 +2910,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.wiley.com/en-be/the-principles-of-banking-2nd-edition-p-9781119755685",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "aba-principles-banking-13e",
@@ -2807,7 +2951,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.aba.com/training-events/books/principles-of-banking",
       "claimScope": "professional-association-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "openstax-financial-institutions",
@@ -2838,7 +2991,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://openstax.org/books/introduction-business-2e/pages/15-introduction",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "khan-money-banking",
@@ -2868,7 +3030,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.khanacademy.org/economics-finance/money-and-banking",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "imf-fsi-course",
@@ -2900,7 +3071,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.imf.org/en/capacity-development/training/icdtc/courses/fsi",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "diamond-dybvig-bank-runs-1983",
@@ -2932,7 +3112,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/261155",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "diamond-financial-intermediation-1984",
@@ -2963,7 +3152,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://academic.oup.com/restud/article-abstract/51/3/393/1545858",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "berger-bouwman-liquidity-creation-2009",
@@ -2995,7 +3193,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://academic.oup.com/rfs/article-abstract/22/9/3779/1571440",
       "claimScope": "publisher-identity"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "bank-england-money-creation-modern-economy",
@@ -3028,7 +3235,16 @@ export const resources: BankingResource[] = [
       "basis": "official-documentation",
       "evidenceUrl": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "imf-financial-sector-assessment-program",
@@ -3061,7 +3277,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.imf.org/en/publications/fssa",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   },
   {
     "id": "bis-international-banking-statistics",
@@ -3093,7 +3318,16 @@ export const resources: BankingResource[] = [
       "basis": "official-site",
       "evidenceUrl": "https://www.bis.org/statistics",
       "claimScope": "institutional-role"
-    }
+    },
+    "provenanceReviewHistory": [
+      {
+        "date": "2026-12-21",
+        "action": "record-reviewed",
+        "note": "Resource metadata and the publisher's first-party source role were reviewed for this catalogue entry. External URL health and full-content access remain subject to the automated link audit.",
+        "scope": "resource-metadata",
+        "outcome": "confirmed"
+      }
+    ]
   }
 
 ];
