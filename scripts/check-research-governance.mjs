@@ -65,13 +65,14 @@ for (let index = 0; index < section.length; index += 1) {
     }
   }
 }
-const property = (record, name) => new RegExp('(?:\\\\b' + name + '\\\\s*:|["\\']' + name + '["\\']\\\\s*:)').test(record);
-const ids = records.map((record) => record.match(/(?:\\bid\\s*:|["']id["']\\s*:)\\s*["']([^"']+)["']/)?.[1]).filter(Boolean);
+const property = (record, name) => new RegExp('(?:\b' + name + '\s*:|["\']' + name + '["\']\s*:)').test(record);
+const ids = records.map((record) => record.match(/(?:\bid\s*:|["']id["']\s*:)\s*["']([^"']+)["']/)?.[1]).filter(Boolean);
 const categoryCounts = {};
 for (const record of records) {
-  const match = record.match(/(?:\\bcategories\\s*:|["']categories["']\\s*:)\\s*\\[([^\\]]*)\\]/);
+  const match = record.match(/(?:\bcategories\s*:|["']categories["']\s*:)\s*\[([^\]]*)\]/);
   if (match) for (const value of match[1].matchAll(/["']([^"']+)["']/g)) categoryCounts[value[1]] = (categoryCounts[value[1]] ?? 0) + 1;
-}const publications = JSON.parse(publicationsText);
+}
+const publications = JSON.parse(publicationsText);
 const projects = JSON.parse(projectsText);
 const bookRows = bookshelf.split('\n').filter((line) => line.startsWith('| <img src='));
 const repoNames = projects.map((item) => item.repo).filter(Boolean);
