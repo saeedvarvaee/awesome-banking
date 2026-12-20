@@ -66,8 +66,8 @@ The canonical Markdown guide now includes a structured source catalogue and an e
 
 ## Files changed
 
-- `src/data/knowledge.ts` — 26 additional structured resources with domain tags, source type, provenance, audience, jurisdiction and editorial metadata.
-- `src/data/resource-locales.ts` — six-locale summaries for all 26 additions.
+- `src/data/knowledge.ts` — 25 new structured resources plus the existing Basel Core Principles record's domain tag, with source type, provenance, audience, jurisdiction and editorial metadata.
+- `src/data/resource-locales.ts` — six-locale summaries for all 25 new records; the existing Basel record retains its established translations.
 - `src/data/category-guides.ts` — expanded structured field guide and exercises.
 - `docs/domains/01-banking-fundamentals.md` — expanded source catalogue, methodology and evidence-use guidance.
 - `src/pages/[locale]/knowledge/[slug].astro` — book-filter classification based on the canonical taxonomy and accurate heading for domain archetypes.
