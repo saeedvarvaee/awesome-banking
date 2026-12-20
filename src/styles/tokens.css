@@ -142,3 +142,30 @@
   --font-sans: var(--font-family-latin);
   --font-mono: var(--font-family-mono);
 }
+
+
+/* Awesome Banking design-system refinements — inspired by DESIGN.md research.
+   Preserve the navy / gold identity while standardizing semantic surfaces. */
+:root {
+  --ab-color-brand-950: #080f1c;
+  --ab-color-brand-900: #0b1628;
+  --ab-color-brand-800: #14243a;
+  --ab-color-brand-700: #1d3554;
+  --ab-color-gold-500: #c9a96b;
+  --ab-color-gold-400: #dfc58e;
+  --ab-color-blue-600: #2457c5;
+  --ab-color-success-600: #237a57;
+  --ab-color-warning-600: #a76516;
+  --ab-color-danger-600: #b42318;
+  --ab-surface-glass: rgb(255 255 255 / 0.76);
+  --ab-surface-glass-dark: rgb(11 22 40 / 0.88);
+  --ab-border-subtle: rgb(148 163 184 / 0.22);
+  --ab-border-strong: rgb(148 163 184 / 0.42);
+  --ab-shadow-card: 0 12px 32px rgb(11 18 32 / 0.07);
+  --ab-shadow-card-hover: 0 20px 48px rgb(11 18 32 / 0.13);
+  --ab-radius-control: 8px;
+  --ab-radius-card: 14px;
+  --ab-radius-panel: 20px;
+  --ab-content-max: 1200px;
+  --ab-reading-max: 72ch;
+}
