@@ -10,7 +10,7 @@ const required = [
   ['page', page, "import GlobalCountryPlatform from '../../../components/GlobalCountryPlatform.astro'"],
   ['page', page, '<GlobalCountryPlatform locale={locale} />'],
   ['component', component, "api+'/country?format=json&per_page=400'"],
-  ['component', component, "per_page=1000&page=' + nextPage"],
+  ['component', component, "per_page=1000&page='+nextPage"],
   ['component', component, 'data-load-globe'],
   ['component', component, 'data-indicator-more'],
   ['component', component, "api+'/country?format=json&per_page=400'"],
