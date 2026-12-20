@@ -24,6 +24,7 @@ export const localizedRoutePaths = [
   'governance/',
   'institution-registers/',
   'knowledge/',
+  'knowledge/standards/',
   'knowledge/aml-kyc/field-guide/',
   'learning-paths/',
   'localization-review/',
