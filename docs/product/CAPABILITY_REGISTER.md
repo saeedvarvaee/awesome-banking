@@ -40,3 +40,10 @@ The backend is deferred. The project does not currently evidence a production AP
 Run `npm run check:capabilities` after the static build. The validator checks manifest structure, unique IDs, evidence paths, static output mode, seven-locale Community and Institute routes, and the explicit unavailable/proposed status disclosures.
 
 This is a repository consistency control. It does not independently establish legal status, verify external services or replace security, privacy or human editorial review.
+
+
+## Banking Risk & Prudential Simulation Lab
+
+The Risk Lab is an educational static capability. It calculates simplified capital ratios, liquidity and stable-funding ratios, one-period expected credit loss and deterministic synthetic stress scenarios in the browser. Inputs are not transmitted or persisted.
+
+Its calculations require user-supplied aggregate values after relevant regulatory adjustments. It does not classify HQLA, ASF or RSF, implement jurisdiction-specific requirements, measure IFRS 9 allowances, or provide supervisory stress testing. It must not be described as a production risk system or regulatory calculator. See [the methodology and limitations](../architecture/RISK_SIMULATION_LAB.md).
