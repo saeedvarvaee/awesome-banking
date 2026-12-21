@@ -4,15 +4,13 @@
   "private": true,
   "description": "A multilingual knowledge platform for banking, financial systems, regulation, risk, and financial technology.",
   "type": "module",
-  "engines": {
-    "node": ">=22.23.4"
-  },
+  "engines": { "node": ">=22.23.4" },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "test:site": "node scripts/check-site.mjs && node scripts/check-accessibility.mjs && node scripts/check-fragment-links.mjs && node scripts/check-standards-interoperability.mjs && node scripts/check-developer-lab.mjs && node scripts/check-advanced-language-ecosystem.mjs",
+    "test:site": "node scripts/check-site.mjs && node scripts/check-accessibility.mjs && node scripts/check-fragment-links.mjs && node scripts/check-standards-interoperability.mjs && node scripts/check-developer-lab.mjs && node scripts/check-advanced-language-ecosystem.mjs && node scripts/check-design-foundations.mjs",
     "check:readmes": "node scripts/check-readme-parity.mjs",
     "test:data": "node scripts/check-data.mjs",
     "test:institutions": "node scripts/check-institution-directories.mjs",
@@ -43,9 +41,7 @@
     "test:browser": "node scripts/test-live-site.mjs",
     "check:capabilities": "node scripts/check-capability-status.mjs"
   },
-  "dependencies": {
-    "astro": "7.5.2"
-  },
+  "dependencies": { "astro": "7.5.2" },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@tailwindcss/vite": "4.3.5",
@@ -56,7 +52,5 @@
     "css-what": "8.1.0",
     "css-select": "7.0.0"
   },
-  "overrides": {
-    "css-what": "8.1.0"
-  }
+  "overrides": { "css-what": "8.1.0" }
 }
