@@ -22,11 +22,11 @@ test('reference architecture library defines twelve unique models', () => {
 });
 
 test('each model includes responsibilities, controls, trade-offs, scope and HTTPS references', () => {
-  assert.equal((models.match(/responsibilities:/g) ?? []).length, 12);
-  assert.equal((models.match(/controls:/g) ?? []).length, 12);
-  assert.equal((models.match(/tradeoffs:/g) ?? []).length, 12);
-  assert.equal((models.match(/boundary:/g) ?? []).length, 12);
-  assert.equal((models.match(/references:/g) ?? []).length, 12);
+  assert.equal((models.match(/, responsibilities:/g) ?? []).length, 12);
+  assert.equal((models.match(/, controls:/g) ?? []).length, 12);
+  assert.equal((models.match(/, tradeoffs:/g) ?? []).length, 12);
+  assert.equal((models.match(/, boundary:/g) ?? []).length, 12);
+  assert.equal((models.match(/, references:/g) ?? []).length, 12);
   assert.doesNotMatch(models, /http:\/\//);
 });
 
