@@ -24,12 +24,6 @@ if (!Number.isFinite(maxDiffRatio) || maxDiffRatio < 0 || maxDiffRatio > 1) {
 
 await mkdir(outputDir, { recursive: true });
 
-function toLocalUrl(source, targetBase) {
-  const parsed = new URL(source);
-  if (!parsed.pathname.startsWith('/awesome-banking/')) return null;
-  return new URL(parsed.pathname.slice('/awesome-banking/'.length) + parsed.search, targetBase).toString();
-}
-
 async function sitemapRoutes() {
   const response = await fetch(new URL('sitemap.xml', candidateUrl), { signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error('Candidate sitemap returned HTTP ' + response.status);
@@ -80,6 +74,12 @@ async function waitForStablePage(page, url) {
   }
   await page.evaluate(async () => {
     if (document.fonts?.ready) await document.fonts.ready;
+    const pageHeight = document.documentElement.scrollHeight;
+    for (let offset = 0; offset < pageHeight; offset += Math.max(500, window.innerHeight * 0.8)) {
+      window.scrollTo(0, offset);
+      await new Promise(resolve => requestAnimationFrame(resolve));
+    }
+    window.scrollTo(0, 0);
     const images = [...document.images];
     await Promise.race([
       Promise.all(images.map(image => {
