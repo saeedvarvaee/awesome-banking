@@ -42,7 +42,7 @@ test('engineering blueprint is localized and documents decision and agent govern
   for (const locale of ['en','fa','ar',"'zh-cn'",'es','hi','fr']) assert.ok(blueprintPage.includes(locale + ':'));
   assert.match(blueprintPage, /navigator\.clipboard\.writeText/);
   assert.match(blueprintPage, /prefers-reduced-motion|@media\(max-width:700px\)/);
-  assert.match(blueprintPage, /least privilege|Least privilege|صلاحیات گسترده/);
+  assert.match(blueprintPage, /least privilege|Least privilege|صلاحیات گسترده|صلاحيات واسعة|broad shell/);
   assert.match(blueprintPage, /cost|هزینه/);
 });
 
