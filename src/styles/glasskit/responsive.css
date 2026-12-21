@@ -1,0 +1,129 @@
+/*
+ * DS-02 — responsive and capability-aware glass fallbacks.
+ * Existing responsive.css remains authoritative for layout and breakpoints.
+ */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :where(
+    .knowledge-card,
+    .featured-card,
+    .resource-card,
+    .dataset,
+    .directory-card,
+    .book-card,
+    .project-card,
+    .learning-resource-card,
+    .compare-tool-card,
+    .library-card,
+    .guide-grid article,
+    .resource-type-grid a
+  ) {
+    background: #fff;
+  }
+
+  .site-header,
+  .site-header .more-navigation__links,
+  .site-header .language-menu ul,
+  .site-header .mobile-nav-links {
+    background: #fff;
+  }
+}
+
+@media (max-width: 760px) {
+  :where(
+    .knowledge-card,
+    .featured-card,
+    .resource-card,
+    .dataset,
+    .directory-card,
+    .book-card,
+    .project-card,
+    .learning-resource-card,
+    .compare-tool-card,
+    .library-card,
+    .guide-grid article,
+    .resource-type-grid a
+  ) {
+    -webkit-backdrop-filter: blur(10px) saturate(135%);
+    backdrop-filter: blur(10px) saturate(135%);
+  }
+}
+
+@media (max-width: 560px) {
+  :where(.knowledge-card, .resource-card, .directory-card, .book-card) {
+    border-radius: 12px;
+  }
+
+  .site-header .mobile-nav-links {
+    max-width: calc(100vw - 2rem);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :where(
+    .knowledge-card,
+    .featured-card,
+    .resource-card,
+    .dataset,
+    .directory-card,
+    .book-card,
+    .project-card,
+    .learning-resource-card,
+    .compare-tool-card,
+    .library-card,
+    .guide-grid article,
+    .resource-type-grid a
+  ) {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .site-header {
+    background: #fff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    .knowledge-card,
+    .featured-card,
+    .resource-card,
+    .dataset,
+    .directory-card,
+    .book-card,
+    .project-card,
+    .learning-resource-card,
+    .compare-tool-card,
+    .library-card,
+    .guide-grid article,
+    .resource-type-grid a
+  ) {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(
+    .knowledge-card,
+    .featured-card,
+    .resource-card,
+    .dataset,
+    .directory-card,
+    .book-card,
+    .project-card,
+    .learning-resource-card,
+    .compare-tool-card,
+    .library-card,
+    .guide-grid article,
+    .resource-type-grid a
+  ) {
+    border: 1px solid CanvasText;
+    background: Canvas;
+    color: CanvasText;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
