@@ -2,7 +2,7 @@
  * DS-02 — Glass component treatments.
  * No typography, content, dimensions, or navigation behavior is redefined.
  */
-:where(
+:is(
   .knowledge-card,
   .featured-card,
   .resource-card,
@@ -20,20 +20,20 @@
   border-radius: var(--ab-gk-glass-radius);
 }
 
-:where(.button-primary, .button-secondary, .resource-filter, .directory-controls button) {
+:is(.button-primary, .button-secondary, .resource-filter, .directory-controls button) {
   border: 1px solid rgb(148 163 184 / .38);
   border-radius: 10px;
   box-shadow: 0 4px 14px rgb(11 18 32 / .08), inset 0 1px rgb(255 255 255 / .3);
 }
 
-:where(.button-secondary, .resource-filter) {
+:is(.button-secondary, .resource-filter) {
   color: var(--color-text-primary, #0b1220);
   background: rgb(255 255 255 / .78);
   -webkit-backdrop-filter: blur(10px) saturate(140%);
   backdrop-filter: blur(10px) saturate(140%);
 }
 
-:where(
+:is(
   .knowledge-search,
   .resource-search,
   .resource-sort-label,
@@ -47,7 +47,7 @@
   box-shadow: inset 0 1px 2px rgb(11 18 32 / .035);
 }
 
-:where(
+:is(
   .knowledge-search input,
   .resource-search input,
   .resource-sort-label select,
@@ -59,17 +59,17 @@
   color: var(--color-text-primary, #0b1220);
 }
 
-:where(.knowledge-search, .resource-search, .resource-sort-label, .library-controls label):focus-within {
+:is(.knowledge-search, .resource-search, .resource-sort-label, .library-controls label):focus-within {
   border-color: var(--color-focus-ring, #2457c5);
   box-shadow: 0 0 0 3px rgb(36 87 197 / .12);
 }
 
-:where(.terminology-table-shell, .careers-table-wrap) {
+:is(.terminology-table-shell, .careers-table-wrap) {
   border-radius: 14px;
   scrollbar-color: #9aa8bb transparent;
   scrollbar-width: thin;
 }
 
-:where(.terminology-table, .careers-table) th {
+:is(.terminology-table, .careers-table) th {
   text-align: start;
 }
