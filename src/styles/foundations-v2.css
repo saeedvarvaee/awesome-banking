@@ -1,1 +1,127 @@
-/* DS01 */
+/*
+ * Awesome Banking — DS-01 foundations.
+ * Additive token layer only. Deliberately not imported until DS-02.
+ * Existing tokens.css and DESIGN.md remain the source of truth.
+ */
+@layer ab-foundations {
+  :root {
+    /* Brand primitives */
+    --ab-ds-brand-navy-950: #080f1c;
+    --ab-ds-brand-navy-900: #0b1628;
+    --ab-ds-brand-navy-800: #14243a;
+    --ab-ds-brand-navy-700: #1d3554;
+    --ab-ds-brand-gold-500: #c9a96b;
+    --ab-ds-brand-gold-400: #dfc58e;
+    --ab-ds-brand-blue-600: #2457c5;
+
+    /* Semantic roles alias current project tokens */
+    --ab-ds-color-canvas: var(--color-surface-canvas, #f5f7fa);
+    --ab-ds-color-surface: var(--color-surface-primary, #fff);
+    --ab-ds-color-surface-raised: var(--color-surface-elevated, #fff);
+    --ab-ds-color-text: var(--color-text-primary, #0b1220);
+    --ab-ds-color-text-secondary: var(--color-text-secondary, #475467);
+    --ab-ds-color-text-muted: var(--color-text-muted, #667085);
+    --ab-ds-color-text-inverse: #fff;
+    --ab-ds-color-border: var(--color-border-default, #d9dee7);
+    --ab-ds-color-link: var(--color-action-primary, #2457c5);
+    --ab-ds-color-focus: var(--color-focus-ring, #2457c5);
+
+    /* Optional glass materials; no component consumes them in DS-01 */
+    --ab-ds-glass-light-bg: rgb(255 255 255 / .74);
+    --ab-ds-glass-light-bg-strong: rgb(255 255 255 / .88);
+    --ab-ds-glass-light-border: rgb(255 255 255 / .68);
+    --ab-ds-glass-light-edge: rgb(148 163 184 / .28);
+    --ab-ds-glass-dark-bg: rgb(11 22 40 / .78);
+    --ab-ds-glass-dark-bg-strong: rgb(11 22 40 / .90);
+    --ab-ds-glass-dark-border: rgb(255 255 255 / .16);
+    --ab-ds-glass-blur-sm: 8px;
+    --ab-ds-glass-blur-md: 14px;
+    --ab-ds-glass-blur-lg: 22px;
+    --ab-ds-glass-saturation: 145%;
+    --ab-ds-glass-shadow: 0 12px 32px rgb(11 18 32 / .08), inset 0 1px rgb(255 255 255 / .68);
+    --ab-ds-glass-shadow-hover: 0 18px 42px rgb(11 18 32 / .13), inset 0 1px rgb(255 255 255 / .82);
+
+    /* System-first multilingual typography; no font downloads */
+    --ab-ds-font-latin: var(--font-family-latin, Inter, "Segoe UI", "Noto Sans", Arial, sans-serif);
+    --ab-ds-font-rtl: var(--font-family-rtl, "Vazirmatn", "Noto Sans Arabic", Tahoma, sans-serif);
+    --ab-ds-font-cjk: var(--font-family-cjk, "Noto Sans SC", "Microsoft YaHei", sans-serif);
+    --ab-ds-font-devanagari: "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+    --ab-ds-font-mono: var(--font-family-mono, "JetBrains Mono", "SFMono-Regular", Consolas, monospace);
+    --ab-ds-text-xs: .75rem;
+    --ab-ds-text-sm: .875rem;
+    --ab-ds-text-md: 1rem;
+    --ab-ds-text-lg: 1.125rem;
+    --ab-ds-leading-tight: 1.2;
+    --ab-ds-leading-heading: 1.3;
+    --ab-ds-leading-reading: 1.7;
+    --ab-ds-reading-measure: 70ch;
+
+    /* Four-pixel spacing rhythm */
+    --ab-ds-space-1: .25rem;
+    --ab-ds-space-2: .5rem;
+    --ab-ds-space-3: .75rem;
+    --ab-ds-space-4: 1rem;
+    --ab-ds-space-5: 1.25rem;
+    --ab-ds-space-6: 1.5rem;
+    --ab-ds-space-8: 2rem;
+    --ab-ds-space-10: 2.5rem;
+    --ab-ds-space-12: 3rem;
+    --ab-ds-space-16: 4rem;
+
+    /* Geometry, elevation and motion */
+    --ab-ds-radius-sm: .375rem;
+    --ab-ds-radius-md: .625rem;
+    --ab-ds-radius-lg: .875rem;
+    --ab-ds-radius-xl: 1.25rem;
+    --ab-ds-radius-pill: 999px;
+    --ab-ds-border-thin: 1px;
+    --ab-ds-shadow-1: 0 1px 2px rgb(11 18 32 / .06);
+    --ab-ds-shadow-2: 0 4px 12px rgb(11 18 32 / .08);
+    --ab-ds-shadow-3: 0 12px 28px rgb(11 18 32 / .12);
+    --ab-ds-motion-fast: 120ms;
+    --ab-ds-motion-standard: 180ms;
+    --ab-ds-motion-slow: 240ms;
+    --ab-ds-ease-standard: cubic-bezier(.2, 0, 0, 1);
+
+    /* Existing project layout contract */
+    --ab-ds-content-max: 1200px;
+    --ab-ds-reading-max: 760px;
+    --ab-ds-touch-target: 44px;
+    --ab-ds-breakpoint-mobile: 560px;
+    --ab-ds-breakpoint-large-mobile: 760px;
+    --ab-ds-breakpoint-navigation: 980px;
+    --ab-ds-breakpoint-compact-desktop: 1100px;
+
+    /* Eight accent families; domain assignment remains canonical elsewhere */
+    --ab-ds-domain-blue: 59 130 246;
+    --ab-ds-domain-teal: 15 159 146;
+    --ab-ds-domain-violet: 139 92 246;
+    --ab-ds-domain-amber: 197 138 39;
+    --ab-ds-domain-rose: 214 91 120;
+    --ab-ds-domain-cyan: 8 145 178;
+    --ab-ds-domain-green: 38 150 111;
+    --ab-ds-domain-indigo: 89 101 204;
+  }
+
+  /* Explicit dark-surface opt-in; no global theme switch */
+  [data-ab-ds-surface="dark"] {
+    color-scheme: dark;
+    --ab-ds-color-canvas: var(--ab-ds-brand-navy-950);
+    --ab-ds-color-surface: var(--ab-ds-brand-navy-900);
+    --ab-ds-color-surface-raised: var(--ab-ds-brand-navy-800);
+    --ab-ds-color-text: #f8fafc;
+    --ab-ds-color-text-secondary: #d5deea;
+    --ab-ds-color-text-muted: #aab7c8;
+    --ab-ds-color-border: rgb(255 255 255 / .16);
+    --ab-ds-color-link: var(--ab-ds-brand-gold-400);
+    --ab-ds-color-focus: #9fc1ff;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :root {
+      --ab-ds-motion-fast: 0ms;
+      --ab-ds-motion-standard: 0ms;
+      --ab-ds-motion-slow: 0ms;
+    }
+  }
+}
