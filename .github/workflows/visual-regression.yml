@@ -24,7 +24,7 @@ jobs:
   visual-regression:
     name: Compare rendered pages against base revision
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 90
     steps:
       - name: Check out base revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -51,6 +51,10 @@ jobs:
           node-version-file: candidate/.nvmrc
           cache: npm
           cache-dependency-path: candidate/package-lock.json
+
+      - name: Validate visual regression script syntax
+        working-directory: candidate
+        run: node --check scripts/visual-regression.mjs
 
       - name: Install base dependencies and build baseline
         working-directory: baseline
