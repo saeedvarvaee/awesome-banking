@@ -33,6 +33,8 @@ for (const token of [
 ]) {
   assert.ok(surfaces.includes(token), `GlassKit must consume the DS-01 token: ${token}`);
 }
+assert.match(surfaces, /:is\\(\\s*\\.knowledge-card/, 'Component selectors must retain class-level cascade specificity.');
+assert.doesNotMatch(surfaces, /background-image/, 'GlassKit must not replace existing card or media backgrounds.');
 assert.match(components, /:focus-within/);
 assert.match(components, /terminology-table-shell/);
 assert.match(effects, /prefers-reduced-motion/);
