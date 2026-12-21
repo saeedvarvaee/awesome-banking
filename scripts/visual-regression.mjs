@@ -54,13 +54,12 @@ function selectRoutes(urls) {
   if (fullMatrix) {
     for (const value of topicRoutes) selected.add(value);
   } else {
-    const english = topicRoutes.filter(value => value.startsWith('/awesome-banking/en/'));
-    const sampleCount = Math.min(8, english.length);
-    for (let index = 0; index < sampleCount; index += 1) {
-      selected.add(english[Math.floor(index * english.length / sampleCount)]);
-    }
-    for (const value of topicRoutes.filter(value => value.startsWith('/awesome-banking/fa/')).slice(0, 4)) {
-      selected.add(value);
+    for (const locale of locales) {
+      const localized = topicRoutes.filter(value => value.startsWith('/awesome-banking/' + locale + '/'));
+      const sampleCount = Math.min(2, localized.length);
+      for (let index = 0; index < sampleCount; index += 1) {
+        selected.add(localized[Math.floor(index * localized.length / sampleCount)]);
+      }
     }
   }
 
