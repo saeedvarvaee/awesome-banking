@@ -13,6 +13,15 @@ function validDate(value) {
   const parsed = new Date(value + 'T00:00:00Z');
   return !Number.isNaN(parsed.valueOf()) && parsed.toISOString().slice(0, 10) === value;
 }
+function validSourceDate(value) {
+  if (typeof value !== 'string') return false;
+  if (/^\d{4}$/.test(value)) return Number(value) >= 1800 && Number(value) <= new Date().getUTCFullYear() + 1;
+  if (/^\d{4}-\d{2}$/.test(value)) {
+    const [year, month] = value.split('-').map(Number);
+    return year >= 1800 && year <= new Date().getUTCFullYear() + 1 && month >= 1 && month <= 12;
+  }
+  return validDate(value);
+}
 function validHttps(value) {
   try {
     const url = new URL(value);
@@ -149,7 +158,7 @@ for (const entry of registers) {
   if (!registerTypes.has(entry?.registerType)) failures.push(label + ': unsupported registerType.');
   if (!updateCadences.has(entry?.updateCadence)) failures.push(label + ': unsupported updateCadence.');
   if (!apiAccessTypes.has(entry?.apiAccess)) failures.push(label + ': unsupported apiAccess.');
-  if (entry?.sourceDate) requiredDate(entry.sourceDate, label + ' sourceDate');
+  if (entry?.sourceDate && !validSourceDate(entry.sourceDate)) failures.push(label + ' sourceDate: expected YYYY, YYYY-MM or a real YYYY-MM-DD publication date.');
   if (entry?.apiUrl) requiredHttps(entry.apiUrl, label + ' API URL');
 }
 
