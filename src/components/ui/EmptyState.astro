@@ -1,0 +1,21 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  className?: string;
+}
+const { title, description, className } = Astro.props;
+---
+<div class:list={['ab-ui-empty-state', className]}>
+  <div class="ab-ui-empty-state__mark" aria-hidden="true">—</div>
+  <h3>{title}</h3>
+  {description ? <p>{description}</p> : null}
+  <div class="ab-ui-empty-state__action"><slot /></div>
+</div>
+<style>
+  .ab-ui-empty-state{display:grid;justify-items:center;gap:.5rem;padding:clamp(1.5rem,4vw,2.5rem);border:1px dashed var(--ab-ds-color-border,#cbd5e1);border-radius:14px;background:var(--ab-ds-color-surface,#fff);text-align:center}
+  .ab-ui-empty-state__mark{display:grid;width:40px;height:40px;place-items:center;border-radius:50%;background:#eef2f6;color:#475467;font-size:1.2rem;font-weight:800}
+  .ab-ui-empty-state h3{margin:.25rem 0 0;color:var(--ab-ds-color-text,#0b1220);font-size:1.05rem}
+  .ab-ui-empty-state p{max-width:55ch;margin:0;color:var(--ab-ds-color-text-secondary,#475467);line-height:1.7}
+  .ab-ui-empty-state__action{margin-top:.5rem}
+</style>

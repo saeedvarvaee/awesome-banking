@@ -1,0 +1,21 @@
+---
+interface Props {
+  label: string;
+  language?: string;
+  title?: string;
+  className?: string;
+}
+const { label, language, title, className } = Astro.props;
+---
+<section class:list={['ab-ui-code-panel', className]} aria-label={label}>
+  {title || language ? <header><span>{title ?? label}</span>{language ? <span class="ab-ui-code-panel__language">{language}</span> : null}</header> : null}
+  <pre tabindex="0"><code><slot /></code></pre>
+</section>
+<style>
+  .ab-ui-code-panel{min-width:0;overflow:hidden;border:1px solid #26384f;border-radius:12px;background:#0b1628;color:#f5f7fa}
+  .ab-ui-code-panel header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:.65rem .9rem;border-bottom:1px solid rgb(255 255 255/.14);color:#e8edf5;font-size:.78rem}
+  .ab-ui-code-panel__language{color:#dfc58e;font-family:var(--ab-ds-font-mono,monospace)}
+  .ab-ui-code-panel pre{max-width:100%;margin:0;padding:1rem;overflow:auto;overscroll-behavior-inline:contain;font:400 .85rem/1.7 var(--ab-ds-font-mono,Consolas,monospace);tab-size:2}
+  .ab-ui-code-panel code{font:inherit;white-space:pre}
+  .ab-ui-code-panel pre:focus-visible{outline:3px solid #9fc1ff;outline-offset:-3px}
+</style>
