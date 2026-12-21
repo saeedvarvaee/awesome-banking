@@ -3,7 +3,7 @@
  * Motion is limited to fine pointers and disabled by reduced-motion settings.
  */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  :where(
+  :is(
     .knowledge-card,
     .featured-card,
     .resource-card,
@@ -24,7 +24,7 @@
       background-color 180ms ease;
   }
 
-  :where(
+  :is(
     .knowledge-card,
     .featured-card,
     .resource-card,
@@ -43,12 +43,12 @@
     box-shadow: var(--ab-gk-glass-shadow-hover);
   }
 
-  :where(.button-primary, .button-secondary, .resource-filter, .directory-controls button):hover {
+  :is(.button-primary, .button-secondary, .resource-filter, .directory-controls button):hover {
     box-shadow: 0 8px 20px rgb(11 18 32 / .12), inset 0 1px rgb(255 255 255 / .38);
   }
 }
 
-:where(a, button, summary, input, select, textarea, [role="button"]):focus-visible {
+:is(a, button, summary, input, select, textarea, [role="button"]):focus-visible {
   outline: 3px solid var(--color-focus-ring, #2457c5);
   outline-offset: 3px;
 }
