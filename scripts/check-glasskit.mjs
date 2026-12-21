@@ -46,6 +46,9 @@ assert.match(existingResponsive, /max-width:\s*560px/);
 assert.match(existingResponsive, /overflow-x:\s*clip/);
 assert.match(header, /class="mobile-navigation"/);
 assert.match(header, /class="language-menu"/);
+assert.match(locales, /code: 'fa'[^}]*direction: 'rtl'/, 'Persian must remain RTL.');
+assert.match(locales, /code: 'ar'[^}]*direction: 'rtl'/, 'Arabic must remain RTL.');
+assert.doesNotMatch(surfaces + components + effects + responsive, /font-family|font-size|line-height/, 'GlassKit must not alter existing typography or font readability.');
 for (const locale of ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr']) {
   assert.match(locales, new RegExp(`code: ['"]${locale}['"]`), `Missing locale: ${locale}`);
 }
