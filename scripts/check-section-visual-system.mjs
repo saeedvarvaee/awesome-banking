@@ -22,6 +22,10 @@ assert.match(hub, /data-field-index=\{index \+ 1\}/, 'Knowledge Hub cards need o
 assert.match(detail, /data-section-index=\{section\.number \|\| 'appendix'\}/, 'Open-source guide sections must be individually addressable.');
 assert.match(detail, /openSourceData\.sections\.map\(/, 'Open-source page must render every parsed section.');
 assert.match(detail, /locales\.flatMap\(/, 'Category detail pages must be generated for every locale.');
+assert.match(detail, /data-domain-index=\{categoryNumber\}/, 'Every category detail page must expose its canonical 1–35 index.');
+assert.match(detail, /data-domain-total=\{categories\.length\}/, 'Every category detail page must expose the canonical domain total.');
+const detailHueMappings = [...globalCss.matchAll(/\.category-page\[data-domain=/g)].length;
+assert.ok(detailHueMappings >= 35, 'All 35 canonical detail pages need their own domain accent mapping.');
 assert.match(locales, /zh-cn/);
 assert.match(locales, /fa/);
 assert.match(categories, /banking-fundamentals/);
@@ -34,6 +38,6 @@ for (const selector of ['.category-page .field-guide .field-guide-inner > sectio
 }
 assert.match(css, /backdrop-filter/);
 assert.match(css, /color:#172438/);
-assert.match(css, /grid-template-columns:repeat\\(2,minmax\\(0,1fr\\)\\)/);
+assert.match(css, /grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
 assert.match(css, /grid-template-columns:minmax\(0,1fr\)/);
 console.log('Section visual system contract passed: homepage 35 fields, four disciplines, six Knowledge Hub routes, all locale routes, complete Open Source sections, RTL and responsive glass surfaces.');
