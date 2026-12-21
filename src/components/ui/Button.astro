@@ -1,0 +1,32 @@
+---
+interface Props {
+  type?: 'button' | 'submit' | 'reset';
+  variant?: 'primary' | 'secondary' | 'quiet' | 'danger';
+  size?: 'sm' | 'md' | 'lg';
+  disabled?: boolean;
+  className?: string;
+  name?: string;
+  value?: string;
+}
+const { type = 'button', variant = 'primary', size = 'md', disabled = false, className, name, value } = Astro.props;
+---
+<button type={type} class:list={['ab-ui-button', 'ab-ui-button--' + variant, 'ab-ui-button--' + size, className]} disabled={disabled} name={name} value={value}>
+  <slot />
+</button>
+<style>
+  .ab-ui-button{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.5rem;padding:.65rem 1rem;border:1px solid transparent;border-radius:var(--ab-ds-radius-md,10px);font:600 .92rem/1.35 var(--ab-ds-font-latin,var(--font-sans,system-ui));text-align:center;text-decoration:none;cursor:pointer;transition:background-color var(--ab-ds-motion-fast,120ms) ease,border-color var(--ab-ds-motion-fast,120ms) ease,box-shadow var(--ab-ds-motion-fast,120ms) ease}
+  .ab-ui-button:focus-visible{outline:3px solid var(--ab-ds-color-focus,var(--color-focus-ring,#2457c5));outline-offset:3px}
+  .ab-ui-button:disabled{opacity:.55;cursor:not-allowed;box-shadow:none}
+  .ab-ui-button--primary{color:#fff;background:var(--ab-ds-brand-blue-600,#2457c5);border-color:var(--ab-ds-brand-blue-600,#2457c5)}
+  .ab-ui-button--primary:hover:not(:disabled){background:#1d469f;border-color:#1d469f}
+  .ab-ui-button--secondary{color:var(--ab-ds-color-text,#0b1220);background:var(--ab-gk-glass-light,rgba(255,255,255,.86));border-color:var(--ab-gk-glass-border,#cbd5e1);box-shadow:var(--ab-gk-glass-shadow,0 4px 14px rgb(11 18 32/.06))}
+  .ab-ui-button--secondary:hover:not(:disabled){border-color:var(--ab-ds-brand-blue-600,#2457c5);background:#fff}
+  .ab-ui-button--quiet{color:var(--ab-ds-color-link,#2457c5);background:transparent;border-color:transparent}
+  .ab-ui-button--quiet:hover:not(:disabled){background:rgb(36 87 197/.08)}
+  .ab-ui-button--danger{color:#fff;background:#b42318;border-color:#b42318}
+  .ab-ui-button--danger:hover:not(:disabled){background:#8f1d14}
+  .ab-ui-button--sm{min-height:44px;padding:.45rem .75rem;font-size:.84rem}
+  .ab-ui-button--lg{min-height:48px;padding:.8rem 1.2rem;font-size:1rem}
+  @media(prefers-reduced-motion:reduce){.ab-ui-button{transition:none}}
+  @media(forced-colors:active){.ab-ui-button{border:1px solid ButtonText}.ab-ui-button:focus-visible{outline:2px solid Highlight}}
+</style>
