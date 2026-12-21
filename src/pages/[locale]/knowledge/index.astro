@@ -20,6 +20,16 @@ const copy = {
   hi: { title: 'बैंकिंग ज्ञान केंद्र', kicker: 'बैंकिंग ज्ञान सूची', intro: 'बैंकिंग, वित्तीय अवसंरचना, विनियमन, जोखिम, शोध और प्रौद्योगिकी के 35 परस्पर जुड़े क्षेत्रों को देखें।', search: 'क्षेत्र और विषय खोजें', all: 'सभी क्षेत्र', resources: 'चयनित संसाधन', categories: 'ज्ञान के क्षेत्र', view: 'क्षेत्र देखें', home: 'मुखपृष्ठ', about: 'परियोजना के बारे में', language: 'भाषा', sourceNote: 'यह सूची संपादकीय चयन के आधार पर लगातार विकसित होती है। हर संसाधन अपने मूल प्रकाशक से जुड़ा है।' },
   fr: { title: 'Centre de connaissances bancaires', kicker: 'INDEX DES CONNAISSANCES BANCAIRES', intro: 'Explorez 35 domaines liés aux banques, aux infrastructures financières, à la réglementation, aux risques, à la recherche et aux technologies.', search: 'Rechercher des domaines et des sujets', all: 'Tous les domaines', resources: 'Ressources sélectionnées', categories: 'Domaines de connaissance', view: 'Explorer le domaine', home: 'Accueil', about: 'À propos', language: 'Langue', sourceNote: 'Le catalogue est sélectionné et enrichi en continu. Chaque ressource renvoie à son éditeur d’origine.' },
 }[locale] ?? { title: 'Knowledge Hub', kicker: 'THE BANKING KNOWLEDGE INDEX', intro: 'Explore 35 connected fields across banking, financial infrastructure, regulation, risk, research and technology.', search: 'Search categories and topics', all: 'All fields', resources: 'Curated resources', categories: 'Knowledge areas', view: 'Explore field', home: 'Home', about: 'About', language: 'Language', sourceNote: 'The catalogue is curated and evolving.' };
+const globalSearchLabel = {
+  en: 'Search all knowledge and resources',
+  fa: 'جست‌وجو در همه حوزه‌ها و منابع',
+  ar: 'ابحث في جميع المجالات والمصادر',
+  'zh-cn': '搜索全部知识与资源',
+  es: 'Buscar en todos los conocimientos y recursos',
+  hi: 'सभी ज्ञान और संसाधन खोजें',
+  fr: 'Rechercher dans toutes les connaissances et ressources',
+}[locale] ?? 'Search all knowledge and resources';
+
 const booksCopy = {
   en: { kicker: '03 / BOOKS & FINANCIAL HISTORY', title: 'The banking bookshelf', text: 'A specialist reading collection covering banking practice, financial history, central-bank leaders, financial dynasties, political economy, Islamic finance, risk, regulation and financial technology.', link: 'Explore books and biographies' },
   fa: { kicker: '۰۳ / کتاب‌ها و تاریخ مالی', title: 'کتابخانه تخصصی بانکداری', text: 'مجموعه‌ای تخصصی از کتاب‌های بانکداری، تاریخ مالی، مدیران بانک مرکزی، خاندان‌های بانکی، اقتصاد سیاسی، مالی اسلامی، ریسک، مقررات و فناوری مالی.', link: 'مشاهده کتاب‌ها و زندگی‌نامه‌ها' },
@@ -140,6 +150,7 @@ const editorialNotice = {
       <div class="knowledge-toolbar">
         <div><p class="section-kicker">01 / DISCOVER</p><h2>{copy.all}</h2></div>
         <label class="knowledge-search"><span class="sr-only">{copy.search}</span><input id="category-search" type="search" placeholder={copy.search} autocomplete="off" /><span aria-hidden="true">⌕</span></label>
+        <a class="knowledge-global-search" href={base + locale + '/search/'}>{globalSearchLabel}<span aria-hidden="true">↗</span></a>
       </div>
       <div class="knowledge-grid" id="category-grid">
         {categories.map((category, index) => (
@@ -183,8 +194,8 @@ const editorialNotice = {
     const empty = document.querySelector<HTMLElement>('#search-empty');
     const results = document.querySelector<HTMLElement>('#search-results');
     const normalize = (value: string) => value.toLocaleLowerCase().normalize('NFKD').replace(/[\u0622\u0623\u0625\u0671]/g, 'ا').replace(/[\u064a\u0649\u06cc]/g, 'ی').replace(/[\u0643\u06a9]/g, 'ک').replace(/[\u064b-\u065f\u0670\u0640\u0300-\u036f]/g, '').replace(/[\u200c\u200d]/g, '').replace(/\s+/g, ' ').trim();
-    search?.addEventListener('input', () => {
-      const query = normalize(search.value);
+    const applyCategorySearch = () => {
+      const query = normalize(search?.value ?? '');
       let visible = 0;
       for (const card of cards) {
         const match = normalize(card.dataset.search ?? '').includes(query);
@@ -193,7 +204,13 @@ const editorialNotice = {
       }
       if (empty) empty.hidden = visible > 0;
       if (results) results.textContent = `${visible} / ${cards.length} ${results.dataset.resultsLabel ?? 'fields'}`;
-    });
+    };
+    search?.addEventListener('input', applyCategorySearch);
+    const initialQuery = new URLSearchParams(window.location.search).get('q');
+    if (search && initialQuery) {
+      search.value = initialQuery;
+      applyCategorySearch();
+    }
   </script>
   <style>
     .knowledge-bookshelf{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:2.5rem;margin:0;padding:4rem max(var(--page-gutter),calc((100% - var(--content-width))/2));background:linear-gradient(120deg,#0b1422,#1c3049);color:#f7f8fb}
@@ -226,5 +243,12 @@ const editorialNotice = {
     @media(max-width:680px){.audience-pathways{padding-block:2rem}.audience-pathways-grid{grid-template-columns:1fr 1fr}.audience-pathway-card{padding:1rem}}
     @media(max-width:420px){.audience-pathways-grid{grid-template-columns:1fr}}
     @media(prefers-reduced-motion:reduce){.audience-pathway-card{transition:none}.audience-pathway-card:hover{transform:none}}
-  </style>
+  
+/* DS-04: keep the fast field filter local and expose the full indexed search. */
+.knowledge-global-search{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.65rem;padding:.65rem .9rem;border:1px solid #c9a96b;border-radius:8px;background:#fff;color:#654b22;font-size:.82rem;font-weight:700;text-decoration:none}
+.knowledge-global-search:hover{background:#fbf6e9;border-color:#a88443}
+.knowledge-global-search:focus-visible{outline:3px solid #2457c5;outline-offset:3px}
+.knowledge-toolbar{flex-wrap:wrap}
+@media(max-width:760px){.knowledge-global-search{width:100%}}
+</style>
 </BaseLayout>
