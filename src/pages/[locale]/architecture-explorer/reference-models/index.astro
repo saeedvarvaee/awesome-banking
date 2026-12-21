@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../../components/SiteHeader.astro';
+import PageHero from '../../../../components/primitives/PageHero.astro';
+import ArchitectureReferenceModels from '../../../../components/ArchitectureReferenceModels.astro';
+import { locales } from '../../../../data/locales';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale: locale.code } }));
+}
+
+const locale = Astro.params.locale ?? 'en';
+const pageCopy = {
+  en:{title:'Reference Architecture Library',description:'Explore twelve banking, fintech, SaaS, AI, backend, mobile, data, cloud, blockchain, payments and open banking reference architectures.',home:'Home',about:'About',language:'Language'},
+  fa:{title:'کتابخانه معماری‌های مرجع',description:'دوازده معماری مرجع در بانکداری، فین‌تک، SaaS، هوش مصنوعی، بک‌اند، موبایل، داده، ابر، بلاکچین، پرداخت و بانکداری باز.',home:'خانه',about:'درباره پروژه',language:'زبان'},
+  ar:{title:'مكتبة البنى المرجعية',description:'استكشف اثني عشر نموذجاً مرجعياً للمصارف والتقنية المالية والبرمجيات والذكاء الاصطناعي والبيانات والمدفوعات.',home:'الرئيسية',about:'عن المشروع',language:'اللغة'},
+  'zh-cn':{title:'参考架构库',description:'探索银行、金融科技、SaaS、人工智能、后端、移动、数据、云、区块链、支付和开放银行的十二种参考架构。',home:'首页',about:'关于项目',language:'语言'},
+  es:{title:'Biblioteca de arquitecturas de referencia',description:'Explora doce arquitecturas de referencia para banca, fintech, SaaS, IA, backend, móvil, datos, nube, blockchain, pagos y banca abierta.',home:'Inicio',about:'Acerca del proyecto',language:'Idioma'},
+  hi:{title:'रेफरेंस आर्किटेक्चर लाइब्रेरी',description:'बैंकिंग, फिनटेक, SaaS, AI, बैकएंड, मोबाइल, डेटा, क्लाउड, ब्लॉकचेन, भुगतान और ओपन बैंकिंग के बारह मॉडल।',home:'मुखपृष्ठ',about:'परियोजना के बारे में',language:'भाषा'},
+  fr:{title:'Bibliothèque d’architectures de référence',description:'Découvrez douze architectures de référence pour la banque, la fintech, le SaaS, l’IA, les données, le cloud et les paiements.',home:'Accueil',about:'À propos',language:'Langue'}
+}[locale] ?? {title:'Reference Architecture Library',description:'Twelve technology reference architectures.',home:'Home',about:'About',language:'Language'};
+---
+<BaseLayout lang={locale === 'zh-cn' ? 'zh-CN' : locale} title={pageCopy.title + ' | Awesome Banking'} description={pageCopy.description} canonicalPath={import.meta.env.BASE_URL + locale + '/architecture-explorer/reference-models/'}>
+  <SiteHeader locale={locale} homeLabel={pageCopy.home} aboutLabel={pageCopy.about} languageLabel={pageCopy.language} />
+  <main id="main-content">
+    <PageHero eyebrow="ARCHITECTURE / REFERENCE MODELS" title={pageCopy.title} description={pageCopy.description} tone="gradient" />
+    <ArchitectureReferenceModels locale={locale} />
+  </main>
+</BaseLayout>

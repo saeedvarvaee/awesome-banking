@@ -1,0 +1,70 @@
+---
+import { architectureFamilies, architectureReferenceModels, getArchitectureReferenceLabels } from '../data/architecture-reference-models';
+
+interface Props { locale: string; }
+const { locale } = Astro.props;
+const labels = getArchitectureReferenceLabels(locale);
+const rtl = locale === 'fa' || locale === 'ar';
+---
+<section class="reference-library" aria-labelledby="reference-library-title" dir={rtl ? 'rtl' : 'ltr'}>
+  <header class="reference-library__header">
+    <p class="reference-library__eyebrow">{labels.eyebrow}</p>
+    <h2 id="reference-library-title">{labels.eyebrow}</h2>
+    <p>{labels.intro}</p>
+    <p class="reference-library__count"><strong>{architectureReferenceModels.length}</strong> {labels.count}</p>
+  </header>
+  <div class="reference-library__grid">
+    {architectureReferenceModels.map((model, index) => (
+      <article class="reference-card" id={'architecture-' + model.id}>
+        <div class="reference-card__meta"><span>{String(index + 1).padStart(2, '0')}</span><span>{model.family}</span></div>
+        <h3>{model.name}</h3>
+        <p class="reference-card__purpose"><strong>{labels.purpose}:</strong> {model.purpose}</p>
+        <details>
+          <summary>{labels.flow}</summary>
+          <ol class="reference-flow">{model.flow.map((step) => <li>{step}</li>)}</ol>
+        </details>
+        <details>
+          <summary>{labels.responsibilities}</summary>
+          <ul>{model.responsibilities.map((item) => <li>{item}</li>)}</ul>
+        </details>
+        <details>
+          <summary>{labels.controls}</summary>
+          <ul>{model.controls.map((item) => <li>{item}</li>)}</ul>
+        </details>
+        <details>
+          <summary>{labels.tradeoffs}</summary>
+          <ul>{model.tradeoffs.map((item) => <li>{item}</li>)}</ul>
+        </details>
+        <aside><strong>{labels.boundary}:</strong> {model.boundary}</aside>
+        <footer><strong>{labels.sources}:</strong> {model.references.map((source) => <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>)}</footer>
+      </article>
+    ))}
+  </div>
+</section>
+<style>
+.reference-library{width:min(1200px,calc(100% - 2 * var(--page-gutter,1.25rem)));margin:0 auto;padding:clamp(2rem,5vw,4rem) 0;color:var(--color-text-primary,#0b1220)}
+.reference-library__header{max-width:820px;margin-bottom:1.75rem}
+.reference-library__eyebrow{font:700 .72rem/1.5 var(--font-mono,monospace);letter-spacing:.08em;color:var(--color-text-secondary,#475467)}
+.reference-library__header h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.35rem 0 .65rem}
+.reference-library__header>p:not(.reference-library__eyebrow){line-height:1.8;color:var(--color-text-secondary,#475467)}
+.reference-library__count{font-size:.85rem}
+.reference-library__count strong{font-variant-numeric:tabular-nums;color:var(--color-text-primary,#0b1220)}
+.reference-library__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.reference-card{min-width:0;padding:1.15rem;border:1px solid var(--color-border-default,#d9dee7);border-radius:14px;background:var(--color-surface-primary,#fff);box-shadow:var(--shadow-sm,0 1px 2px rgb(11 18 32 / 5%))}
+.reference-card__meta{display:flex;justify-content:space-between;gap:.75rem;color:var(--color-text-secondary,#475467);font:650 .72rem var(--font-mono,monospace)}
+.reference-card h3{margin:.65rem 0;font-size:1.2rem;line-height:1.35}
+.reference-card__purpose{line-height:1.75;color:var(--color-text-secondary,#475467);font-size:.9rem}
+.reference-card details{border-top:1px solid var(--color-border-default,#d9dee7);padding:.65rem 0}
+.reference-card summary{cursor:pointer;font-weight:650;font-size:.88rem;min-height:32px}
+.reference-card summary:focus-visible{outline:3px solid var(--color-focus-ring,#2457c5);outline-offset:3px}
+.reference-card ul,.reference-flow{padding-inline-start:1.2rem;margin:.6rem 0;color:var(--color-text-secondary,#475467);font-size:.85rem;line-height:1.7}
+.reference-card li+li{margin-top:.3rem}
+.reference-flow{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0}
+.reference-flow li{padding:.35rem .55rem;border:1px solid var(--color-border-default,#d9dee7);border-radius:6px;background:var(--color-surface-secondary,#f5f7fa)}
+.reference-card aside{margin-top:.7rem;padding:.75rem;border-inline-start:3px solid var(--color-accent-gold,#c9a96b);background:var(--color-surface-secondary,#f5f7fa);font-size:.82rem;line-height:1.7}
+.reference-card footer{display:flex;flex-wrap:wrap;gap:.5rem .85rem;margin-top:.85rem;padding-top:.7rem;border-top:1px solid var(--color-border-default,#d9dee7);font-size:.78rem}
+.reference-card footer strong{width:100%}
+.reference-card a{color:var(--color-action-primary,#2457c5);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:760px){.reference-library__grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.reference-library *{scroll-behavior:auto}}
+</style>
