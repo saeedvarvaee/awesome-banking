@@ -43,12 +43,34 @@ const start = knowledge.indexOf('export const resources');
 const end = knowledge.lastIndexOf('\n];');
 if (start < 0 || end <= start) throw new Error('Cannot locate canonical resources array in src/data/knowledge.ts.');
 const section = knowledge.slice(start, end);
-const records = section.split(/\n\{(?=\s*id:)/).slice(1);
-const ids = records.map((r) => r.match(/\bid:\s*['"]([^'"]+)['"]/)?.[1]).filter(Boolean);
+const records = [];
+let objectDepth = 0, quote = null, escaped = false, objectStart = -1;
+for (let index = 0; index < section.length; index += 1) {
+  const character = section[index];
+  if (quote !== null) {
+    if (escaped) { escaped = false; continue; }
+    if (character === '\\') { escaped = true; continue; }
+    if (character === quote) quote = null;
+    continue;
+  }
+  if (character === "'" || character === '"' || character === '`') { quote = character; continue; }
+  if (character === '{') {
+    if (objectDepth === 0) objectStart = index;
+    objectDepth += 1;
+  } else if (character === '}') {
+    objectDepth -= 1;
+    if (objectDepth === 0 && objectStart >= 0) {
+      records.push(section.slice(objectStart, index + 1));
+      objectStart = -1;
+    }
+  }
+}
+const property = (record, name) => record.includes(name + ':') || record.includes('"' + name + '":') || record.includes("'" + name + "':");
+const ids = records.map((record) => record.match(/(?:\bid\s*:|["']id["']\s*:)\s*["']([^"']+)["']/)?.[1]).filter(Boolean);
 const categoryCounts = {};
 for (const record of records) {
-  const match = record.match(/categories:\s*\[([^\]]*)\]/);
-  if (match) for (const value of match[1].matchAll(/['"]([^'"]+)['"]/g)) categoryCounts[value[1]] = (categoryCounts[value[1]] ?? 0) + 1;
+  const match = record.match(/(?:\bcategories\s*:|["']categories["']\s*:)\s*\[([^\]]*)\]/);
+  if (match) for (const value of match[1].matchAll(/["']([^"']+)["']/g)) categoryCounts[value[1]] = (categoryCounts[value[1]] ?? 0) + 1;
 }
 const publications = JSON.parse(publicationsText);
 const projects = JSON.parse(projectsText);
@@ -57,9 +79,9 @@ const repoNames = projects.map((item) => item.repo).filter(Boolean);
 const metrics = {
   resourceRecords: records.length,
   uniqueResourceIds: new Set(ids).size,
-  resourcesWithProvenanceAndEvidence: records.filter((r) => /provenance:\s*\{/.test(r) && /evidenceUrl:/.test(r)).length,
-  resourcesWithReviewHistory: records.filter((r) => /provenanceReviewHistory:/.test(r)).length,
-  resourcesWithLastVerified: records.filter((r) => /\blastVerified:/.test(r)).length,
+  resourcesWithProvenanceAndEvidence: records.filter((r) => property(r, 'provenance') && property(r, 'evidenceUrl')).length,
+  resourcesWithReviewHistory: records.filter((r) => property(r, 'provenanceReviewHistory')).length,
+  resourcesWithLastVerified: records.filter((r) => property(r, 'lastVerified')).length,
   researchPublications: publications.length,
   researchWithDoi: publications.filter((x) => x.doi).length,
   researchWithLastVerified: publications.filter((x) => x.lastVerified).length,

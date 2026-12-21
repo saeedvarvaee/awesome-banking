@@ -145,6 +145,68 @@ The Bank of England's article *Money creation in the modern economy* (McLeay, Ra
 
 The FDIC's *Quarterly Banking Profile* provides a recurring U.S. sector-level evidence base for earnings, deposits, loans, capital and asset quality. It is an aggregate industry publication, not a substitute for an individual bank's audited statements: [official profile](https://www.fdic.gov/quarterly-banking-profile).
 
+
+### Expanded source catalogue: books, standards, research, data and tools
+
+The sources below are grouped by the evidence they provide. A publisher's authority is not a universal quality guarantee: use each source only for the jurisdiction, population, reporting period and claim it actually covers.
+
+#### Books and structured learning
+
+- [The Oxford Handbook of Banking, 4th edition](https://academic.oup.com/edited-volume/59905) — Oxford University Press, published 27 March 2025. Advanced research handbook spanning bank fundamentals, business models, governance, competition, liquidity, risk, regulation and regional banking systems. Publisher or institutional access may be required.
+- [The Principles of Banking, 2nd edition](https://www.wiley.com/en-be/the-principles-of-banking-2nd-edition-p-9781119755685) — Moorad Choudhry, Wiley, 2022. Practitioner-level treatment of financial statements, capital, ALM, liquidity, governance and risk. Paid or institutional access.
+- [Principles of Banking, 13th edition](https://www.aba.com/training-events/books/principles-of-banking) — American Bankers Association. Industry-oriented introductory textbook and related courses. Its regulatory and institutional examples are U.S.-focused; paid access.
+- [Money, Banking and Central Banks](https://www.khanacademy.org/economics-finance/money-and-banking) — Khan Academy. Free introductory lessons and practice on bank balance sheets, lending, deposits and central-bank tools.
+- [Understanding Money and Financial Institutions](https://openstax.org/books/introduction-business-2e/pages/15-introduction) — OpenStax. Free open-textbook chapter covering money, financial institutions, the Federal Reserve, deposit insurance and international banking. Examples are substantially U.S.-oriented.
+- [Financial Soundness Indicators course](https://www.imf.org/en/capacity-development/training/icdtc/courses/fsi) — IMF specialist training on financial statements, prudential indicators, consolidation and metadata. Audience and enrollment eligibility are limited.
+
+#### Global standards and accounting references
+
+- [Basel Core Principles for Effective Banking Supervision](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp) — 29 minimum principles for effective banking supervision. The 2024 revision is incorporated into the consolidated Basel Framework. It is an international benchmark, not automatically domestic legislation.
+- [Basel Framework](https://www.bis.org/basel_framework/) — consolidated, versioned prudential standards of the Basel Committee. Check the chapter version and effective date rather than relying on a generic summary.
+- [IFRS 7 — Financial Instruments: Disclosures](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-7-financial-instruments-disclosures/) — disclosure requirements for financial-instrument significance and related risks.
+- [IFRS 9 — Financial Instruments](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/) — classification, measurement and impairment, including expected credit losses. IFRS applicability depends on local adoption. Full standards may be subject to licensing.
+
+#### Peer-reviewed research and central-bank analysis
+
+- [Diamond and Dybvig, Bank Runs, Deposit Insurance, and Liquidity (1983)](https://doi.org/10.1086/261155) — foundational model of demand deposits, liquidity insurance and bank-run equilibria. Journal access may be restricted; an author-institution repository copy is available through the [University of Chicago Knowledge Repository](https://knowledge.uchicago.edu/records/3sa4m-hvw53).
+- [Diamond, Financial Intermediation and Delegated Monitoring (1984)](https://doi.org/10.2307/2297430) — foundational theory of delegated monitoring, intermediation costs and diversification.
+- [Berger and Bouwman, Bank Liquidity Creation (2009)](https://doi.org/10.1093/rfs/hhn104) — peer-reviewed measures and empirical analysis of bank liquidity creation. Its empirical sample is U.S. banks; do not assume the measured magnitudes generalise to every banking system.
+- [Money Creation in the Modern Economy (2014)](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) — Bank of England analysis of deposit creation through bank lending and the constraints on that process. Read it as an explanatory account of modern monetary operations, not a complete legal description of every reserve regime.
+
+#### Official cross-country and supervisory data
+
+- [World Bank Financial Development Data (FinData)](https://data.worldbank.org/collections/findata) — harmonised financial-system development data covering banks, non-bank institutions and markets. The portal documents indicator definitions, coverage and reproducibility. Use the current metadata rather than copying headline counts into an analysis.
+- [IMF Financial Soundness Indicators](https://data.imf.org/en/Datasets/FSIC) and the [2019 Compilation Guide](https://www.imf.org/en/data/statistics/fsi-guide) — prudential indicators and the definitions, source methods and compilation rules needed to interpret them.
+- [ECB Supervisory and Prudential Statistics](https://www.ecb.europa.eu/stats/supervisory_prudential_statistics/html/index.en.html) — balance-sheet composition, profitability, capital, asset quality, funding and macroprudential indicators. The supervisory dataset has a defined significant-institution reporting perimeter.
+- [BIS Locational Banking Statistics](https://data.bis.org/topics/LBS) — international banking positions from the residence perspective, including intragroup positions.
+- [BIS Consolidated Banking Statistics](https://data.bis.org/topics/CBS) — worldwide banking-group exposures from the nationality perspective, excluding intragroup positions. LBS and CBS are complementary, not interchangeable.
+- [FDIC Quarterly Banking Profile](https://www.fdic.gov/quarterly-banking-profile) — U.S. quarterly sector-level earnings, balance-sheet and asset-quality analysis.
+- [Federal Reserve H.8](https://www.federalreserve.gov/releases/h8/current/) — weekly aggregate U.S. commercial-bank assets and liabilities. Review the [H.8 methodology and notes](https://www.federalreserve.gov/releases/h8/about.htm) for sample coverage and benchmark revisions.
+- [FFIEC Uniform Bank Performance Report](https://www.ffiec.gov/data/ubpr/uniform-bank-performance-report) — U.S. supervisory and management tool for comparing earnings, liquidity, capital and balance-sheet composition.
+- [FFIEC Call Report bulk downloads](https://cdr.ffiec.gov/Public/PWS/DownloadBulkData.aspx) — downloadable U.S. Reports of Condition and Income in tabular or XBRL formats. Confirm the form version, taxonomy and reporting period.
+
+#### Tools and machine-readable data access
+
+- [FDIC BankFind API](https://api.fdic.gov/banks/docs) — official API for querying U.S. bank institution, location, financial and historical records. Review field definitions and query filters.
+- [FRED API](https://fred.stlouisfed.org/docs/api/fred/) — programmatic access to FRED and ALFRED time series. Many API calls require an API key; preserve series identifiers, units, frequency and vintage.
+- [BIS Data Portal](https://data.bis.org/) — data exploration, metadata and exports for international banking and financial statistics.
+- [IMF Data](https://data.imf.org/) — official macro-financial datasets and metadata. Availability, frequency and reporting periods vary by series and country.
+
+#### Country assessments and supervisory context
+
+- [IMF Financial Sector Assessment Program](https://www.imf.org/en/publications/fssa) — in-depth country assessments of financial-sector resilience, supervisory frameworks, stress testing and crisis-management capacity. The IMF and World Bank have distinct responsibilities depending on the country and assessment module.
+- [OCC Comptroller's Handbook](https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/index-comptrollers-handbook.html) — detailed examination guidance for institutions within the OCC's U.S. supervisory remit. It is not a global rulebook.
+
+#### How to use the evidence responsibly
+
+1. **Start with the legal entity.** Verify the institution's licence, regulator, deposit-protection status and reporting perimeter in the relevant jurisdiction. A fintech brand, wallet or digital-bank label is not proof of a bank licence.
+2. **Reconcile the statements.** Record accounting basis, consolidation perimeter, currency, reporting date and whether balances are average or period-end. Reconcile assets to liabilities plus equity.
+3. **Separate accounting from prudential measures.** Accounting equity is not automatically regulatory capital. IFRS impairment, non-performing exposure definitions and regulatory capital deductions may differ.
+4. **Compare like with like.** A U.S. Call Report, an ECB supervisory aggregate and an IMF FSI series do not have identical populations, definitions or frequency. Never rank banks or countries before documenting those differences.
+5. **Preserve provenance.** For every downloaded series, retain its provider, series identifier, units, frequency, observation period, release/vintage, retrieval date and metadata URL.
+6. **Distinguish standards from law.** Basel standards and IFRS materials do not become domestic requirements without the applicable adoption or legal mechanism.
+7. **Separate evidence from interpretation.** Official data establish reported observations; they do not by themselves prove causality, management quality or future resilience.
+
 ### Related domains and professional progression
 
 - **02 Central Banking:** reserve money, monetary policy and the settlement asset underpinning the banking system.

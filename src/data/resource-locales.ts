@@ -5620,6 +5620,207 @@ const summaries: Record<string, ResourceSummary> = {
     hi: "SQLBI का आधिकारिक चैनल, जिसमें DAX, डेटा मॉडलिंग और Power BI के ट्यूटोरियल, मुफ़्त शुरुआती वीडियो, उन्नत विश्लेषण तथा एनालिटिक्स इंजन के व्यवहार की व्याख्या शामिल है।",
     fr: "Chaîne officielle SQLBI proposant des tutoriels sur DAX, la modélisation des données et Power BI, avec vidéos d’introduction gratuites, analyses avancées et explications du moteur analytique."
   },
+  'imf-fsi-guide': {
+    'fa': "روش‌شناسی صندوق بین‌المللی پول برای تعریف، گردآوری و تفسیر شاخص‌های سلامت مالی.",
+    'ar': "منهجية صندوق النقد الدولي لتعريف مؤشرات السلامة المالية وتجميعها وتفسيرها.",
+    'zh-cn': "国际货币基金组织关于金融稳健性指标定义、编制和解读的方法指南。",
+    'es': "Guía metodológica del FMI para definir, compilar e interpretar indicadores de solidez financiera.",
+    'hi': "वित्तीय सुदृढ़ता संकेतकों की परिभाषा, संकलन और व्याख्या के लिए IMF की पद्धति मार्गदर्शिका।",
+    'fr': "Guide méthodologique du FMI pour définir, compiler et interpréter les indicateurs de solidité financière."
+  },
+  'imf-fsi-dataset': {
+    'fa': "داده‌های بین‌کشوری شاخص‌های سلامت مالی بانک‌ها و سایر بخش‌های مالی، همراه با فراداده.",
+    'ar': "بيانات دولية لمؤشرات السلامة المالية للبنوك والقطاعات المالية الأخرى مع بيانات وصفية.",
+    'zh-cn': "涵盖银行及其他金融部门稳健性指标的跨国数据集，并提供元数据。",
+    'es': "Datos comparables entre países sobre indicadores de solidez bancaria y de otros sectores financieros, con metadatos.",
+    'hi': "बैंकों और अन्य वित्तीय क्षेत्रों के सुदृढ़ता संकेतकों का तुलनीय अंतरराष्ट्रीय डेटा और मेटाडेटा।",
+    'fr': "Données internationales comparables sur la solidité des banques et d’autres secteurs financiers, avec métadonnées."
+  },
+  'ecb-prudential-statistics': {
+    'fa': "آمار نظارتی بانک مرکزی اروپا درباره ترازنامه، سودآوری، سرمایه، کیفیت دارایی و نقدینگی بانک‌ها.",
+    'ar': "إحصاءات رقابية للبنك المركزي الأوروبي عن الميزانيات والربحية ورأس المال وجودة الأصول والسيولة.",
+    'zh-cn': "欧洲央行关于银行资产负债表、盈利能力、资本、资产质量和流动性的监管统计。",
+    'es': "Estadísticas supervisoras del BCE sobre balances, rentabilidad, capital, calidad de activos y liquidez bancaria.",
+    'hi': "बैंक बैलेंस शीट, लाभप्रदता, पूँजी, परिसंपत्ति गुणवत्ता और तरलता पर ECB के पर्यवेक्षी आँकड़े।",
+    'fr': "Statistiques prudentielles de la BCE sur les bilans, la rentabilité, les fonds propres, la qualité des actifs et la liquidité."
+  },
+  'bis-locational-banking-statistics': {
+    'fa': "آمار فعالیت بین‌المللی بانک‌ها بر مبنای محل ثبت دفتر، کشور طرف مقابل و ارز، با احتساب برخی مطالبات درون‌گروهی.",
+    'ar': "إحصاءات النشاط المصرفي الدولي حسب موقع المكتب وبلد الطرف المقابل والعملة، بما يشمل بعض المراكز داخل المجموعة.",
+    'zh-cn': "按银行机构所在地、交易对手国家和币种统计国际银行业务，并包含部分集团内部头寸。",
+    'es': "Estadísticas bancarias internacionales por residencia de la oficina, país de contraparte y moneda, incluidos ciertos saldos intragrupo.",
+    'hi': "कार्यालय के निवास, प्रतिपक्ष देश और मुद्रा के आधार पर अंतरराष्ट्रीय बैंकिंग आँकड़े; कुछ समूह-अंतर्गत स्थितियाँ शामिल हैं।",
+    'fr': "Statistiques bancaires internationales par résidence du bureau, pays de contrepartie et devise, y compris certaines positions intragroupe."
+  },
+  'bis-consolidated-banking-statistics': {
+    'fa': "آمار مواجهه گروه‌های بانکی بین‌المللی بر مبنای کشور محل استقرار شرکت مادر و پس از حذف موقعیت‌های درون‌گروهی.",
+    'ar': "إحصاءات تعرضات المجموعات المصرفية الدولية حسب جنسية الشركة الأم وبعد استبعاد المراكز داخل المجموعة.",
+    'zh-cn': "按母银行集团国籍统计全球风险敞口，并剔除集团内部头寸。",
+    'es': "Exposiciones mundiales de grupos bancarios según la nacionalidad de la matriz, excluidas las posiciones intragrupo.",
+    'hi': "मूल बैंकिंग समूह की राष्ट्रीयता के आधार पर वैश्विक जोखिम आँकड़े; समूह-अंतर्गत स्थितियाँ शामिल नहीं हैं।",
+    'fr': "Expositions mondiales des groupes bancaires selon la nationalité de leur maison mère, hors positions intragroupe."
+  },
+  'fdic-quarterly-banking-profile': {
+    'fa': "گزارش فصلی صنعت بانکداری آمریکا درباره درآمد، وام، سپرده، سرمایه و کیفیت دارایی.",
+    'ar': "تقرير فصلي عن القطاع المصرفي الأمريكي يشمل الأرباح والقروض والودائع ورأس المال وجودة الأصول.",
+    'zh-cn': "美国银行业季度报告，涵盖收益、贷款、存款、资本和资产质量。",
+    'es': "Informe trimestral del sector bancario estadounidense sobre beneficios, préstamos, depósitos, capital y calidad de activos.",
+    'hi': "अमेरिकी बैंकिंग उद्योग की तिमाही रिपोर्ट: आय, ऋण, जमा, पूँजी और परिसंपत्ति गुणवत्ता।",
+    'fr': "Rapport trimestriel du secteur bancaire américain sur les résultats, prêts, dépôts, fonds propres et qualité des actifs."
+  },
+  'fdic-bankfind-api': {
+    'fa': "مستندات API رسمی برای دریافت داده‌های عمومی مؤسسات، شعب، اطلاعات مالی و سوابق بانک‌های آمریکا.",
+    'ar': "وثائق واجهة API الرسمية لبيانات المؤسسات والفروع والبيانات المالية والسجلات المصرفية الأمريكية.",
+    'zh-cn': "FDIC 官方 API 文档，可查询美国银行机构、网点、财务数据和历史记录。",
+    'es': "Documentación de la API oficial de la FDIC para consultar entidades, sucursales, datos financieros e historiales bancarios de EE. UU.",
+    'hi': "अमेरिकी बैंक संस्थानों, शाखाओं, वित्तीय आँकड़ों और इतिहास के लिए FDIC की आधिकारिक API दस्तावेज़ीकरण।",
+    'fr': "Documentation de l’API officielle de la FDIC pour interroger les établissements, agences, données financières et historiques bancaires américains."
+  },
+  'ffiec-uniform-bank-performance-report': {
+    'fa': "گزارش تحلیلی نظارتی برای بررسی سودآوری، نقدینگی، سرمایه و ترکیب ترازنامه بانک‌های آمریکا.",
+    'ar': "تقرير رقابي تحليلي لتقييم الربحية والسيولة ورأس المال وتركيب الميزانية للبنوك الأمريكية.",
+    'zh-cn': "用于分析美国银行盈利能力、流动性、资本和资产负债表结构的监管报告。",
+    'es': "Informe analítico supervisor para evaluar rentabilidad, liquidez, capital y composición del balance de bancos estadounidenses.",
+    'hi': "अमेरिकी बैंकों की लाभप्रदता, तरलता, पूँजी और बैलेंस शीट का विश्लेषण करने वाली पर्यवेक्षी रिपोर्ट।",
+    'fr': "Rapport prudentiel analytique sur la rentabilité, la liquidité, les fonds propres et la structure du bilan des banques américaines."
+  },
+  'ffiec-call-report-bulk-data': {
+    'fa': "دریافت انبوه گزارش‌های وضعیت و درآمد بانک‌های آمریکا در قالب داده جدولی یا XBRL.",
+    'ar': "تنزيل جماعي لتقارير الحالة والدخل للبنوك الأمريكية بصيغ جدولية أو XBRL.",
+    'zh-cn': "批量下载美国银行状况与收入报告，支持表格或 XBRL 格式。",
+    'es': "Descarga masiva de informes de situación e ingresos de bancos estadounidenses en formatos tabulares o XBRL.",
+    'hi': "अमेरिकी बैंकों की स्थिति और आय रिपोर्ट का टेबलर या XBRL प्रारूप में सामूहिक डाउनलोड।",
+    'fr': "Téléchargement en masse des rapports de situation et de résultat des banques américaines en formats tabulaire ou XBRL."
+  },
+  'fred-api-documentation': {
+    'fa': "مستندات API سری‌های زمانی اقتصادی FRED و ALFRED؛ بسیاری از درخواست‌ها به کلید API نیاز دارند.",
+    'ar': "وثائق API للسلاسل الاقتصادية في FRED وALFRED؛ تتطلب طلبات كثيرة مفتاح API.",
+    'zh-cn': "FRED 和 ALFRED 经济时间序列 API 文档；许多请求需要 API 密钥。",
+    'es': "Documentación de la API de series económicas FRED y ALFRED; muchas solicitudes requieren una clave API.",
+    'hi': "FRED और ALFRED आर्थिक समय-श्रृंखला API दस्तावेज़; कई अनुरोधों के लिए API कुंजी चाहिए।",
+    'fr': "Documentation de l’API des séries économiques FRED et ALFRED ; de nombreuses requêtes nécessitent une clé API."
+  },
+  'federal-reserve-h8': {
+    'fa': "آمار هفتگی تجمیعی دارایی‌ها و بدهی‌های بانک‌های تجاری آمریکا، همراه با یادداشت‌های روش‌شناسی و بازنگری.",
+    'ar': "بيانات أسبوعية مجمعة لأصول وخصوم البنوك التجارية الأمريكية مع ملاحظات المنهجية والمراجعات.",
+    'zh-cn': "美国商业银行资产与负债的每周汇总数据，并附方法说明和修订信息。",
+    'es': "Datos semanales agregados de activos y pasivos de bancos comerciales de EE. UU., con notas metodológicas y revisiones.",
+    'hi': "अमेरिकी वाणिज्यिक बैंकों की परिसंपत्तियों और देनदारियों के साप्ताहिक समेकित आँकड़े और पद्धति नोट्स।",
+    'fr': "Données hebdomadaires agrégées sur les actifs et passifs des banques commerciales américaines, avec notes méthodologiques et révisions."
+  },
+  'ifrs-7-financial-instruments-disclosures': {
+    'fa': "الزامات افشای اهمیت ابزارهای مالی و ماهیت و میزان ریسک‌های مرتبط در صورت‌های مالی.",
+    'ar': "متطلبات الإفصاح عن أهمية الأدوات المالية وطبيعة المخاطر المرتبطة بها ومدى التعرض لها.",
+    'zh-cn': "关于金融工具重要性及相关风险性质和风险敞口的披露要求。",
+    'es': "Requisitos de información sobre la importancia de los instrumentos financieros y la naturaleza y alcance de sus riesgos.",
+    'hi': "वित्तीय साधनों के महत्व और उनसे जुड़े जोखिमों की प्रकृति तथा सीमा के प्रकटीकरण नियम।",
+    'fr': "Exigences d’information sur l’importance des instruments financiers et la nature et l’étendue des risques associés."
+  },
+  'ifrs-9-financial-instruments': {
+    'fa': "استاندارد طبقه‌بندی، اندازه‌گیری و کاهش ارزش ابزارهای مالی، از جمله زیان اعتباری مورد انتظار.",
+    'ar': "معيار تصنيف وقياس وانخفاض قيمة الأدوات المالية، بما في ذلك خسائر الائتمان المتوقعة.",
+    'zh-cn': "金融工具分类、计量和减值标准，包括预期信用损失。",
+    'es': "Norma de clasificación, valoración y deterioro de instrumentos financieros, incluidas las pérdidas crediticias esperadas.",
+    'hi': "वित्तीय साधनों के वर्गीकरण, मापन और हानि-मान्यता का मानक, जिसमें अपेक्षित ऋण हानि शामिल है।",
+    'fr': "Norme de classification, d’évaluation et de dépréciation des instruments financiers, y compris les pertes de crédit attendues."
+  },
+  'oxford-handbook-banking-4e': {
+    'fa': "مرجع پژوهشی پیشرفته درباره مبانی بانکداری، مدل‌های کسب‌وکار، حاکمیت، ریسک، نقدینگی و مقررات.",
+    'ar': "مرجع بحثي متقدم حول أساسيات المصارف ونماذج الأعمال والحوكمة والمخاطر والسيولة والتنظيم.",
+    'zh-cn': "关于银行基础、商业模式、治理、风险、流动性和监管的高级研究手册。",
+    'es': "Manual avanzado de investigación sobre fundamentos bancarios, modelos de negocio, gobierno, riesgos, liquidez y regulación.",
+    'hi': "बैंकिंग मूल सिद्धांतों, व्यवसाय मॉडल, शासन, जोखिम, तरलता और विनियमन पर उन्नत शोध संदर्भ।",
+    'fr': "Ouvrage de recherche avancé sur les fondamentaux bancaires, les modèles économiques, la gouvernance, les risques et la réglementation."
+  },
+  'wiley-principles-banking-2e': {
+    'fa': "کتاب حرفه‌ای درباره صورت‌های مالی بانک، سرمایه، مدیریت دارایی و بدهی، نقدینگی و ریسک.",
+    'ar': "كتاب مهني عن البيانات المالية المصرفية ورأس المال وإدارة الأصول والخصوم والسيولة والمخاطر.",
+    'zh-cn': "关于银行财务报表、资本、资产负债管理、流动性和风险的专业教材。",
+    'es': "Libro profesional sobre estados financieros bancarios, capital, gestión de activos y pasivos, liquidez y riesgos.",
+    'hi': "बैंक वित्तीय विवरण, पूँजी, परिसंपत्ति-दायित्व प्रबंधन, तरलता और जोखिम पर व्यावसायिक पुस्तक।",
+    'fr': "Ouvrage professionnel sur les états financiers bancaires, les fonds propres, l’ALM, la liquidité et les risques."
+  },
+  'aba-principles-banking-13e': {
+    'fa': "کتاب مقدماتی صنعت بانکداری آمریکا درباره عملیات، محصولات، صورت‌های مالی و بانکداری ایمن.",
+    'ar': "كتاب تمهيدي عن الصناعة المصرفية الأمريكية وعملياتها ومنتجاتها وبياناتها المالية.",
+    'zh-cn': "介绍美国银行业运营、产品、财务报表和稳健经营的入门教材。",
+    'es': "Libro introductorio sobre operaciones, productos, estados financieros y banca prudente en Estados Unidos.",
+    'hi': "अमेरिकी बैंकिंग संचालन, उत्पादों, वित्तीय विवरण और सुरक्षित बैंकिंग पर परिचयात्मक पुस्तक।",
+    'fr': "Manuel introductif sur les opérations, produits, états financiers et pratiques bancaires prudentes aux États-Unis."
+  },
+  'openstax-financial-institutions': {
+    'fa': "فصل رایگان کتاب درسی درباره پول، نهادهای مالی، فدرال رزرو، بیمه سپرده و بانکداری بین‌المللی.",
+    'ar': "فصل مجاني من كتاب دراسي عن النقود والمؤسسات المالية والاحتياطي الفيدرالي وتأمين الودائع.",
+    'zh-cn': "免费教材章节，介绍货币、金融机构、美联储、存款保险和国际银行业务。",
+    'es': "Capítulo gratuito de texto abierto sobre dinero, instituciones financieras, Reserva Federal y seguro de depósitos.",
+    'hi': "धन, वित्तीय संस्थानों, फेडरल रिज़र्व और जमा बीमा पर निःशुल्क खुला पाठ्यपुस्तक अध्याय।",
+    'fr': "Chapitre gratuit de manuel ouvert sur la monnaie, les institutions financières, la Réserve fédérale et l’assurance des dépôts."
+  },
+  'khan-money-banking': {
+    'fa': "درس‌های رایگان مقدماتی درباره ترازنامه بانک، وام‌دهی، سپرده‌ها، ذخایر و ابزارهای بانک مرکزی.",
+    'ar': "دروس مجانية تمهيدية عن ميزانية البنك والإقراض والودائع والاحتياطيات وأدوات البنك المركزي.",
+    'zh-cn': "关于银行资产负债表、贷款、存款、准备金和央行工具的免费入门课程。",
+    'es': "Lecciones gratuitas sobre balances bancarios, crédito, depósitos, reservas y herramientas de los bancos centrales.",
+    'hi': "बैंक बैलेंस शीट, ऋण, जमा, रिज़र्व और केंद्रीय बैंक के साधनों पर निःशुल्क शुरुआती पाठ।",
+    'fr': "Cours gratuits d’introduction sur les bilans bancaires, les prêts, les dépôts, les réserves et les outils des banques centrales."
+  },
+  'imf-fsi-course': {
+    'fa': "دوره تخصصی شاخص‌های سلامت مالی درباره صورت‌های مالی بخشی، نسبت‌های نظارتی، تلفیق و فراداده.",
+    'ar': "دورة متخصصة في مؤشرات السلامة المالية والبيانات القطاعية والنسب الرقابية والتوحيد والبيانات الوصفية.",
+    'zh-cn': "关于金融稳健性指标、部门财务报表、审慎比率、合并和元数据的专业课程。",
+    'es': "Curso especializado sobre indicadores de solidez financiera, estados sectoriales, ratios prudenciales y metadatos.",
+    'hi': "वित्तीय सुदृढ़ता संकेतकों, क्षेत्रीय वित्तीय विवरणों, पर्यवेक्षी अनुपात और मेटाडेटा पर विशेषज्ञ पाठ्यक्रम।",
+    'fr': "Formation spécialisée sur les indicateurs de solidité financière, les états sectoriels, les ratios prudentiels et les métadonnées."
+  },
+  'diamond-dybvig-bank-runs-1983': {
+    'fa': "مقاله بنیادین درباره قرارداد سپرده، تأمین نقدشوندگی، بیمه سپرده و تعادل‌های هجوم بانکی.",
+    'ar': "بحث تأسيسي عن عقود الودائع وتوفير السيولة وتأمين الودائع وتوازنات سحب الودائع.",
+    'zh-cn': "关于存款合约、流动性供给、存款保险和银行挤兑均衡的经典论文。",
+    'es': "Artículo fundacional sobre contratos de depósito, provisión de liquidez, seguro de depósitos y pánicos bancarios.",
+    'hi': "जमा अनुबंध, तरलता प्रावधान, जमा बीमा और बैंक रन संतुलन पर आधारभूत शोधपत्र।",
+    'fr': "Article fondateur sur les contrats de dépôt, la fourniture de liquidité, l’assurance des dépôts et les paniques bancaires."
+  },
+  'diamond-financial-intermediation-1984': {
+    'fa': "مقاله بنیادین درباره واسطه‌گری مالی، نظارت واگذارشده بر وام‌گیرندگان و نقش تنوع‌بخشی.",
+    'ar': "بحث تأسيسي عن الوساطة المالية والرقابة المفوضة على المقترضين ودور التنويع.",
+    'zh-cn': "关于金融中介、委托监督借款人和多元化作用的经典论文。",
+    'es': "Artículo fundacional sobre intermediación financiera, supervisión delegada y diversificación.",
+    'hi': "वित्तीय मध्यस्थता, उधारकर्ता की प्रत्यायोजित निगरानी और विविधीकरण पर आधारभूत शोधपत्र।",
+    'fr': "Article fondateur sur l’intermédiation financière, le contrôle délégué des emprunteurs et la diversification."
+  },
+  'berger-bouwman-liquidity-creation-2009': {
+    'fa': "پژوهش تجربی داوری‌شده درباره سنجش خلق نقدینگی توسط بانک‌ها و عوامل مؤثر بر آن.",
+    'ar': "دراسة تجريبية محكمة لقياس خلق السيولة المصرفية والعوامل المرتبطة به.",
+    'zh-cn': "衡量银行流动性创造及其影响因素的同行评审实证研究。",
+    'es': "Estudio empírico revisado por pares sobre la medición de la creación de liquidez bancaria y sus factores.",
+    'hi': "बैंक तरलता सृजन और उसके कारकों को मापने वाला सहकर्मी-समीक्षित अनुभवजन्य अध्ययन।",
+    'fr': "Étude empirique évaluée par les pairs sur la mesure de la création de liquidité bancaire et ses déterminants."
+  },
+  'bank-england-money-creation-modern-economy': {
+    'fa': "تحلیل بانک انگلستان درباره خلق سپرده از مسیر وام‌دهی و محدودیت‌های پول‌آفرینی بانکی.",
+    'ar': "تحليل بنك إنجلترا لخلق الودائع عبر الإقراض والقيود المفروضة على خلق النقود المصرفية.",
+    'zh-cn': "英格兰银行关于贷款创造存款及银行货币创造约束的分析。",
+    'es': "Análisis del Banco de Inglaterra sobre la creación de depósitos mediante préstamos y sus restricciones.",
+    'hi': "ऋण के माध्यम से जमा सृजन और बैंक मुद्रा निर्माण की सीमाओं पर बैंक ऑफ इंग्लैंड का विश्लेषण।",
+    'fr': "Analyse de la Banque d’Angleterre sur la création de dépôts par le crédit et ses contraintes."
+  },
+  'imf-financial-sector-assessment-program': {
+    'fa': "ارزیابی کشوری تاب‌آوری نظام مالی، کیفیت نظارت، آزمون تنش و چارچوب مدیریت بحران.",
+    'ar': "تقييمات قطرية لمتانة القطاع المالي وجودة الرقابة واختبارات الضغط وإدارة الأزمات.",
+    'zh-cn': "评估各国金融体系韧性、监管质量、压力测试和危机管理框架。",
+    'es': "Evaluaciones nacionales de resiliencia financiera, supervisión, pruebas de estrés y gestión de crisis.",
+    'hi': "वित्तीय प्रणाली की मजबूती, पर्यवेक्षण, तनाव परीक्षण और संकट प्रबंधन के देश-स्तरीय आकलन।",
+    'fr': "Évaluations nationales de la résilience financière, de la supervision, des tests de résistance et de la gestion des crises."
+  },
+  'bis-international-banking-statistics': {
+    'fa': "برنامه آماری بانک تسویه‌های بین‌المللی درباره بانکداری فرامرزی، اعتبار و نقدینگی جهانی.",
+    'ar': "برنامج إحصائي لبنك التسويات الدولية عن المصارف عبر الحدود والائتمان والسيولة العالمية.",
+    'zh-cn': "国际清算银行关于跨境银行业务、信贷和全球流动性的统计项目。",
+    'es': "Programa estadístico del BPI sobre banca transfronteriza, crédito y liquidez mundial.",
+    'hi': "सीमापार बैंकिंग, ऋण और वैश्विक तरलता पर BIS का आधिकारिक सांख्यिकीय कार्यक्रम।",
+    'fr': "Programme statistique de la BRI sur les banques transfrontalières, le crédit et la liquidité mondiale."
+  },
+
 };
 
 export function localizedResourceDescription(resource: BankingResource, locale: string): string {
