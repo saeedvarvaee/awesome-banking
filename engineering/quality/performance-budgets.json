@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "scope": "static-site",
+  "principles": {
+    "fieldMetricsAreAuthoritativeForCoreWebVitals": true,
+    "lighthouseLabMetricsAreRegressionSignalsNotFieldGuarantees": true,
+    "doNotRelaxExistingAssertionsWithoutEvidence": true,
+    "hostControlledHeadersMustBeSeparatedFromApplicationOwnedIssues": true
+  },
+  "coreWebVitals": {
+    "lcpMsP75": 2500,
+    "inpMsP75": 200,
+    "clsP75": 0.1
+  },
+  "laboratory": {
+    "lighthousePerformanceScore": 0.9,
+    "lighthouseAccessibilityScore": 0.95,
+    "lighthouseBestPracticesScore": 0.95,
+    "lighthouseSeoScore": 0.95,
+    "totalBlockingTimeMs": 200
+  },
+  "policy": {
+    "mode": "ratchet",
+    "note": "Targets are engineering objectives. Existing repository Lighthouse assertions remain authoritative until repeated measurements establish that tighter thresholds are stable and representative.",
+    "changeRequires": [
+      "baseline report",
+      "representative route coverage",
+      "mobile and desktop evidence",
+      "review of false positives and environmental variance"
+    ]
+  }
+}
