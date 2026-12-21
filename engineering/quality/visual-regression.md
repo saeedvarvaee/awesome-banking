@@ -20,10 +20,10 @@ Script: `scripts/visual-regression.mjs`
 Pull requests use a representative smoke matrix:
 - All seven localized homepages.
 - Existing localized architecture, standards, developer-lab, advanced-language, books, and search routes.
-- A deterministic sample of English knowledge-domain routes and available Persian equivalents.
+- A deterministic sample of up to two knowledge-domain routes per locale across all seven languages.
 - 390px mobile and 1440px desktop viewports.
 
-Scheduled and manually dispatched full runs discover English and Persian knowledge-domain routes from the generated sitemap and test five viewport widths: 320, 390, 768, 1024, and 1440 pixels.
+Scheduled and manually dispatched full runs discover knowledge-domain routes in all seven locales from the generated sitemap and test five viewport widths: 320, 390, 768, 1024, and 1440 pixels.
 
 The script waits for document fonts and image completion, disables animation during capture, compares decoded PNG pixels in Chromium, and writes JSON and Markdown reports. Failed screenshot pairs are retained as workflow artifacts.
 
