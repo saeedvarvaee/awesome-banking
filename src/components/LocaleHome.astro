@@ -52,6 +52,16 @@ const researchToolsCopyByLocale = {
   fr: { kicker: '07 / OUTILS DE RECHERCHE', title: 'Comparer les systèmes financiers et mettre en œuvre les normes', intro: 'Comparez les indicateurs publics des pays, les bilans bancaires et la couverture des registres officiels. Consultez ensuite les guides versionnés des API et des normes d’infrastructure financière.', compare: 'Comparaison des indicateurs des pays', compareText: 'Explorez le répertoire mondial des pays, les indicateurs de la Banque mondiale, les comparaisons multi-pays et les taux de change de référence.', compareLink: 'Ouvrir l’espace de comparaison', guides: 'Guides de mise en œuvre des API et des normes', guidesText: 'Références versionnées et étapes pratiques pour OpenAPI, SDMX, OAuth, FAPI et ISO 20022.', guidesLink: 'Consulter les guides de mise en œuvre' }
 };
 const researchToolsCopy = researchToolsCopyByLocale[locale as keyof typeof researchToolsCopyByLocale] ?? researchToolsCopyByLocale.en;
+const discoverySearchCopy = {
+  en: { label: 'Search the knowledge base', placeholder: 'Search payments, liquidity, Basel, AI, tokenization…', submit: 'Search' },
+  fa: { label: 'جست‌وجو در پایگاه دانش', placeholder: 'پرداخت، نقدینگی، بازل، هوش مصنوعی، توکن‌سازی...', submit: 'جست‌وجو' },
+  ar: { label: 'ابحث في قاعدة المعرفة', placeholder: 'المدفوعات، السيولة، بازل، الذكاء الاصطناعي...', submit: 'بحث' },
+  'zh-cn': { label: '搜索知识库', placeholder: '搜索支付、流动性、巴塞尔、人工智能……', submit: '搜索' },
+  es: { label: 'Buscar en la base de conocimiento', placeholder: 'Pagos, liquidez, Basilea, IA, tokenización…', submit: 'Buscar' },
+  hi: { label: 'ज्ञान आधार में खोजें', placeholder: 'भुगतान, तरलता, बेसल, AI, टोकनीकरण…', submit: 'खोजें' },
+  fr: { label: 'Rechercher dans la base de connaissances', placeholder: 'Paiements, liquidité, Bâle, IA, tokenisation…', submit: 'Rechercher' },
+}[locale] ?? { label: 'Search the knowledge base', placeholder: 'Search banking knowledge…', submit: 'Search' };
+
 const creatorCreditCopy = {
   en: 'Designed and curated by',
   fa: 'طراحی و گردآوری توسط',
@@ -73,6 +83,11 @@ const creatorCreditCopy = {
         <h1>{title}</h1>
         <p class="hero-credit">{creatorCreditCopy} <a href="https://www.instagram.com/saeed_varvaee/" target="_blank" rel="me noopener noreferrer" aria-label="Saeed Varvaee on Instagram">Saeed Varvaee</a></p>
         <p class="hero-copy">{intro}</p>
+        <form class="home-discovery" role="search" action={base + locale + '/search/'} method="get">
+          <label class="sr-only" for="home-discovery-query">{discoverySearchCopy.label}</label>
+          <input id="home-discovery-query" name="q" type="search" placeholder={discoverySearchCopy.placeholder} autocomplete="off" />
+          <button type="submit">{discoverySearchCopy.submit}<span aria-hidden="true">↗</span></button>
+        </form>
         <div class="hero-actions">
           <a class="button-primary" href={base + locale + '/knowledge/'}>{exploreLabel}<span aria-hidden="true">↗</span></a>
           <a class="button-secondary" href={base + locale + '/resources/'}>{libraryLabel}<span aria-hidden="true">↗</span></a>
@@ -296,4 +311,16 @@ const creatorCreditCopy = {
 @media(max-width:1100px){.hero-visual{right:-5%;width:40vw;opacity:.32}}
 @media(max-width:850px){.hero-visual{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-network-art{animation:none}}
+
+/* DS-04: keyboard-first entry to the existing localized global search. */
+.home-discovery{display:flex;align-items:stretch;gap:.55rem;width:min(100%,620px);margin:1.55rem 0 0;padding:.4rem;border:1px solid rgba(255,255,255,.24);border-radius:12px;background:rgba(255,255,255,.075);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.home-discovery input{flex:1;min-width:0;min-height:48px;padding:.7rem .9rem;border:0;border-radius:8px;outline:none;background:transparent;color:#fff;font:inherit}
+.home-discovery input::placeholder{color:#c0cad8;opacity:1}
+.home-discovery button{display:inline-flex;min-width:108px;min-height:48px;align-items:center;justify-content:center;gap:.65rem;padding:.65rem 1rem;border:1px solid #dfc58e;border-radius:8px;background:#dfc58e;color:#101827;font-family:inherit;font-size:.88rem;font-weight:700;line-height:1.2;cursor:pointer}
+.home-discovery button:hover{background:#ead7ad}
+.home-discovery input:focus-visible,.home-discovery button:focus-visible{outline:3px solid #9fc1ff;outline-offset:3px}
+[dir="rtl"] .home-discovery button span{transform:scaleX(-1)}
+@media(max-width:560px){.home-discovery{flex-direction:column}.home-discovery button{width:100%}}
+@media(prefers-reduced-motion:reduce){.home-discovery *{scroll-behavior:auto;transition:none}}
+@media(forced-colors:active){.home-discovery{border:1px solid CanvasText;background:Canvas}.home-discovery input{color:CanvasText}.home-discovery button{border:1px solid ButtonText;background:ButtonFace;color:ButtonText}}
 </style>
