@@ -158,9 +158,18 @@ try {
     const page = await context.newPage();
     page.setDefaultTimeout(15000);
     try {
-      await waitForStablePage(page, baseRoute);
-      const baselineAvailable = true;
+      const baselineResponse = await page.goto(baseRoute, { waitUntil: 'domcontentloaded', timeout: 30000 });
+      if (!baselineResponse) throw new Error('Baseline navigation returned no HTTP response: ' + baseRoute);
+      if (baselineResponse.status() === 404) {
+        await waitForStablePage(page, candidateRoute);
+        results.push({ route: routePath, skipped: true, reason: 'Route does not exist in the base revision; candidate route was verified separately.' });
+        continue;
+      }
+      if (baselineResponse.status() !== 200) {
+        throw new Error('Baseline route returned HTTP ' + baselineResponse.status() + ': ' + baseRoute);
+      }
       for (const viewport of viewports) {
+        await waitForStablePage(page, baseRoute);
         await page.setViewportSize(viewport);
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         const baseline = await page.screenshot({ fullPage: true, animations: 'disabled', caret: 'hide' });
