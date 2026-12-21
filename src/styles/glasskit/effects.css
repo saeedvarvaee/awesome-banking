@@ -52,8 +52,3 @@
   outline: 3px solid var(--color-focus-ring, #2457c5);
   outline-offset: 3px;
 }
-
-::selection {
-  color: #0b1220;
-  background: rgb(214 179 106 / .36);
-}
