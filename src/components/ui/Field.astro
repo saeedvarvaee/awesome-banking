@@ -1,0 +1,29 @@
+---
+interface Props {
+  label: string;
+  forId: string;
+  hint?: string;
+  error?: string;
+  required?: boolean;
+  className?: string;
+}
+const { label, forId, hint, error, required = false, className } = Astro.props;
+const hintId = hint ? forId + '-hint' : undefined;
+const errorId = error ? forId + '-error' : undefined;
+---
+<div class:list={['ab-ui-field', className]}>
+  <label for={forId}>{label}{required ? <span aria-hidden="true"> *</span> : null}</label>
+  <slot />
+  {hint ? <p class="ab-ui-field__hint" id={hintId}>{hint}</p> : null}
+  {error ? <p class="ab-ui-field__error" id={errorId}>{error}</p> : null}
+</div>
+<style>
+  .ab-ui-field{display:grid;min-width:0;gap:.4rem}
+  .ab-ui-field>label{color:var(--ab-ds-color-text,#0b1220);font-size:.88rem;font-weight:700}
+  .ab-ui-field>label span,.ab-ui-field__error{color:#b42318}
+  .ab-ui-field__hint,.ab-ui-field__error{margin:0;font-size:.8rem;line-height:1.55}
+  .ab-ui-field__hint{color:var(--ab-ds-color-text-muted,#667085)}
+  .ab-ui-field__error{color:#b42318}
+  .ab-ui-field :global(input),.ab-ui-field :global(select),.ab-ui-field :global(textarea){width:100%;min-height:44px;padding:.65rem .75rem;border:1px solid var(--ab-ds-color-border,#cbd5e1);border-radius:8px;color:var(--ab-ds-color-text,#0b1220);background:var(--ab-ds-color-surface,#fff);font:inherit}
+  .ab-ui-field :global(input:focus-visible),.ab-ui-field :global(select:focus-visible),.ab-ui-field :global(textarea:focus-visible){outline:3px solid rgb(36 87 197/.2);border-color:var(--ab-ds-color-focus,#2457c5)}
+</style>

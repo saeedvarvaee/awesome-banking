@@ -1,0 +1,26 @@
+---
+interface Props {
+  title?: string;
+  id?: string;
+  eyebrow?: string;
+  description?: string;
+  className?: string;
+}
+const { title, id, eyebrow, description, className } = Astro.props;
+---
+<section class:list={['ab-ui-section', className]} aria-labelledby={title && id ? id : undefined}>
+  {(eyebrow || title || description) ? <header class="ab-ui-section__header">
+    {eyebrow ? <p class="ab-ui-section__eyebrow">{eyebrow}</p> : null}
+    {title ? <h2 id={id}>{title}</h2> : null}
+    {description ? <p class="ab-ui-section__description">{description}</p> : null}
+  </header> : null}
+  <slot />
+</section>
+<style>
+  .ab-ui-section{min-width:0;margin-block:clamp(2rem,5vw,4rem)}
+  .ab-ui-section__header{max-width:var(--ab-ds-reading-max,760px);margin-bottom:1.25rem}
+  .ab-ui-section__eyebrow{margin:0 0 .4rem;color:var(--ab-ds-color-text-muted,#667085);font-size:.75rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+  .ab-ui-section h2{margin:0;color:var(--ab-ds-color-text,#0b1220);font-size:clamp(1.45rem,3vw,2rem);line-height:1.3;text-wrap:balance}
+  .ab-ui-section__description{margin:.55rem 0 0;color:var(--ab-ds-color-text-secondary,#475467);line-height:1.75}
+  :global([dir='rtl']) .ab-ui-section__eyebrow{letter-spacing:0}
+</style>

@@ -1,0 +1,25 @@
+---
+interface Props {
+  label: string;
+  value: string | number;
+  detail?: string;
+  tone?: 'default' | 'gold' | 'blue';
+  className?: string;
+}
+const { label, value, detail, tone = 'default', className } = Astro.props;
+---
+<figure class:list={['ab-ui-stat', 'ab-ui-stat--' + tone, className]}>
+  <figcaption>{label}</figcaption>
+  <p class="ab-ui-stat__value">{value}</p>
+  {detail ? <p class="ab-ui-stat__detail">{detail}</p> : null}
+</figure>
+<style>
+  .ab-ui-stat{min-width:0;margin:0;padding:1rem;border:1px solid var(--ab-ds-color-border,#d9dee7);border-radius:12px;background:var(--ab-ds-color-surface,#fff)}
+  .ab-ui-stat figcaption{color:var(--ab-ds-color-text-secondary,#475467);font-size:.82rem;font-weight:650}
+  .ab-ui-stat__value{margin:.45rem 0;color:var(--ab-ds-color-text,#0b1220);font:750 clamp(1.35rem,3vw,2rem)/1.2 var(--ab-ds-font-mono,monospace);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+  .ab-ui-stat__detail{margin:0;color:var(--ab-ds-color-text-muted,#667085);font-size:.78rem;line-height:1.55}
+  .ab-ui-stat--gold{border-color:#e8d7ad;background:linear-gradient(145deg,#fbf6e9,#fff 78%)}
+  .ab-ui-stat--gold .ab-ui-stat__value{color:#604719}
+  .ab-ui-stat--blue{border-color:#b2ddff;background:linear-gradient(145deg,#eff8ff,#fff 78%)}
+  .ab-ui-stat--blue .ab-ui-stat__value{color:#1849a9}
+</style>

@@ -1,0 +1,17 @@
+---
+interface Props {
+  width?: string;
+  height?: string;
+  radius?: 'sm' | 'md' | 'lg' | 'pill';
+  className?: string;
+}
+const { width = '100%', height = '1rem', radius = 'md', className } = Astro.props;
+---
+<span class:list={['ab-ui-skeleton', 'ab-ui-skeleton--' + radius, className]} style={'--ab-ui-skeleton-width:' + width + ';--ab-ui-skeleton-height:' + height} aria-hidden="true"></span>
+<style>
+  .ab-ui-skeleton{display:block;width:min(100%,var(--ab-ui-skeleton-width));height:var(--ab-ui-skeleton-height);background:linear-gradient(90deg,#e9edf2 25%,#f5f7fa 50%,#e9edf2 75%);background-size:200% 100%;animation:ab-ui-skeleton-shimmer 1.5s ease-in-out infinite}
+  .ab-ui-skeleton--sm{border-radius:4px}.ab-ui-skeleton--md{border-radius:8px}.ab-ui-skeleton--lg{border-radius:14px}.ab-ui-skeleton--pill{border-radius:999px}
+  @keyframes ab-ui-skeleton-shimmer{to{background-position:-200% 0}}
+  @media(prefers-reduced-motion:reduce){.ab-ui-skeleton{animation:none;background:#e9edf2}}
+  @media(forced-colors:active){.ab-ui-skeleton{border:1px solid CanvasText;background:Canvas}}
+</style>
