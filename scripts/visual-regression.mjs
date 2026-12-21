@@ -47,8 +47,14 @@ function selectRoutes(urls) {
   }
 
   const topicRoutes = paths
-    .filter(value => new RegExp('^/awesome-banking/(' + locales.join('|') + ')/knowledge/[^/]+/
-    .filter(value => !/\/(books|courses|glossaries|resources)\/$/.test(value))
+    .filter(value => {
+      const segments = value.split('/').filter(Boolean);
+      return segments.length === 4
+        && segments[0] === 'awesome-banking'
+        && locales.includes(segments[1])
+        && segments[2] === 'knowledge'
+        && !['books', 'courses', 'glossaries', 'resources'].includes(segments[3]);
+    })
     .sort();
 
   if (fullMatrix) {
