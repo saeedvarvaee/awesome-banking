@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       full_matrix:
-        description: Compare all discovered English and Persian knowledge-domain routes across five viewports.
+        description: Compare all discovered knowledge-domain routes in all seven locales across five viewports.
         required: false
         type: boolean
         default: true
