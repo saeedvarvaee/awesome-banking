@@ -29,7 +29,7 @@ jobs:
       - name: Check out base revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: ${{ github.event.pull_request.base.sha || format('{0}^', github.sha) }}
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
           path: baseline
           persist-credentials: false
 
@@ -38,6 +38,11 @@ jobs:
         with:
           path: candidate
           persist-credentials: false
+
+      - name: Use the preceding commit as the scheduled/manual baseline
+        if: github.event_name != 'pull_request'
+        working-directory: baseline
+        run: git checkout HEAD^
 
       - name: Set up Node.js
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
