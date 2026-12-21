@@ -11,10 +11,10 @@ on:
       - "src/data/institution-directories.ts"
       - "src/data/global-banking-directory.ts"
       - "src/data/locales.ts"
-      - "src/pages/[locale]/research/**"
-      - "src/pages/[locale]/datasets/**"
-      - "src/pages/[locale]/directory/**"
-      - "src/pages/[locale]/institution-registers/**"
+      - 'src/pages/\\[locale\\]/research/**'
+      - 'src/pages/\\[locale\\]/datasets/**'
+      - 'src/pages/\\[locale\\]/directory/**'
+      - 'src/pages/\\[locale\\]/institution-registers/**'
       - "src/components/ResearchDesk.astro"
       - "src/components/GlobalCountryPlatform.astro"
       - "src/data/knowledge.ts"
