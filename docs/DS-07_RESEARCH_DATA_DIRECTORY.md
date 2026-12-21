@@ -1,7 +1,7 @@
 # DS-07 — Research, Data and Global Directory
 
 **Status:** additive governance and integrity layer  
-**Branch:** \`ds-07/research-data-directory-2026-12-21\`  
+**Branch:** `ds-07/research-data-directory-2026-12-21`  
 **Scope:** research publications, researcher profiles, financial dataset records, institutional registers and the existing global banking directory.
 
 ## Objective
@@ -14,13 +14,13 @@ This document is an implementation contract, not a claim that the directory is e
 
 | Capability | Canonical source | Existing route / component |
 |---|---|---|
-| Research discovery and domain resources | \`src/data/knowledge.ts\` | \`src/pages/[locale]/research/\`, \`ResearchDesk.astro\` |
-| Structured publications | \`src/data/research-publications.json\` | \`src/pages/[locale]/research/publications/\` |
-| Researcher profiles | \`src/data/researchers.ts\` | Research Desk researcher tab |
-| Dataset examples | Dataset route frontmatter in \`src/pages/[locale]/datasets/index.astro\` | \`/[locale]/datasets/\` |
-| Official institutional registers | \`src/data/institution-directories.ts\` | Research Desk and \`/[locale]/institution-registers/\` |
-| Country and institution entities | \`src/data/global-banking-directory.ts\` | \`/[locale]/directory/\` |
-| Country indicators and comparison experience | \`src/components/GlobalCountryPlatform.astro\` | \`/[locale]/comparisons/\` |
+| Research discovery and domain resources | `src/data/knowledge.ts` | `src/pages/[locale]/research/`, `ResearchDesk.astro` |
+| Structured publications | `src/data/research-publications.json` | `src/pages/[locale]/research/publications/` |
+| Researcher profiles | `src/data/researchers.ts` | Research Desk researcher tab |
+| Dataset examples | Dataset route frontmatter in `src/pages/[locale]/datasets/index.astro` | `/[locale]/datasets/` |
+| Official institutional registers | `src/data/institution-directories.ts` | Research Desk and `/[locale]/institution-registers/` |
+| Country and institution entities | `src/data/global-banking-directory.ts` | `/[locale]/directory/` |
+| Country indicators and comparison experience | `src/components/GlobalCountryPlatform.astro` | `/[locale]/comparisons/` |
 
 The ownership map is deliberate. Do not copy records from one catalogue into another simply to make a page appear fuller. A page may present a filtered view of a canonical dataset, but it must not become a competing source of truth.
 
@@ -40,7 +40,7 @@ The ownership map is deliberate. Do not copy records from one catalogue into ano
 - Use a stable, language-independent identifier for each person.
 - Verify identity and each displayed role against a first-party institutional or scholarly source.
 - Role dates matter. Former roles must not be rendered as current appointments.
-- Keep source provenance at field level through the \`sources[].fields\` array.
+- Keep source provenance at field level through the `sources[].fields` array.
 - Do not infer missing country, affiliation, identifiers, citation counts or portrait rights.
 - A portrait requires an attributable source and explicit licence information.
 - The researcher set is evidence-gated. A small verified set is preferable to a larger speculative list.
@@ -62,7 +62,7 @@ A series-level record should expose, when the publisher supplies them:
 
 Unknown values must remain unknown. Never infer a series unit, update schedule, historical coverage or API capability from a portal landing page or chart.
 
-Use \`verified\` only for records with a publisher-backed series identifier and sufficiently specific series metadata. Use \`partial\` for dataset-level records where the exact series key or series-specific metadata still requires selection. Do not upgrade a record solely because its portal is official.
+Use `verified` only for records with a publisher-backed series identifier and sufficiently specific series metadata. Use `partial` for dataset-level records where the exact series key or series-specific metadata still requires selection. Do not upgrade a record solely because its portal is official.
 
 ### Institution registers and directory entities
 
@@ -78,12 +78,12 @@ Use \`verified\` only for records with a publisher-backed series identifier and 
 
 Run:
 
-\`\`\`sh
+```sh
 node scripts/check-research-data-integrity.mjs
 node scripts/check-institution-directories.mjs
 node scripts/check-global-banking-directory.mjs
 node scripts/check-global-country-platform.mjs
-\`\`\`
+```
 
 The DS-07 checker validates:
 
@@ -98,20 +98,17 @@ The existing institution, global-directory and country-platform checkers remain 
 
 ## Route and design constraints
 
-- Preserve all seven locale codes: \`en\`, \`fa\`, \`ar\`, \`zh-cn\`, \`es\`, \`hi\`, \`fr\`.
+- Preserve all seven locale codes: `en`, `fa`, `ar`, `zh-cn`, `es`, `hi`, `fr`.
 - Preserve current route paths, canonical metadata, sitemap behavior and the existing navigation registry.
 - Preserve RTL direction for Persian and Arabic. Use logical CSS properties for any future page styling.
-- Follow root \`DESIGN.md\`: navy, warm white and muted gold; light reading surfaces for dense data; visible focus; semantic tables; reduced motion.
+- Follow root `DESIGN.md`: navy, warm white and muted gold; light reading surfaces for dense data; visible focus; semantic tables; reduced motion.
 - Do not add a globe dependency or map tiles solely for decoration. A geographic visualization requires verified coordinates or a documented country-code join and a list/table alternative.
 - Do not add remote fonts, paid services, API keys, a backend or a client-side framework for static catalogues.
 - Keep large catalogues static-first and lazy-load any optional visualization.
 
 ## Change isolation
 
-This DS-07 slice adds only:
-- \`docs/DS-07_RESEARCH_DATA_DIRECTORY.md\`
-- \`scripts/check-research-data-integrity.mjs\`
-- \`.github/workflows/research-data-integrity.yml\`
+This DS-07 slice adds the integrity contract, checker and focused workflow, and adds one explicit checker invocation to the existing reusable quality gate. The quality-gate change is a single additive step; it does not change application code or shared UI.
 
 It does not rewrite shared navigation, global CSS, the 35-domain taxonomy, the Research Desk component, existing datasets, locale files, package manifests or other design-system workstreams. Follow-up UI changes must be scoped to the existing owner component and reviewed against concurrent DS branches before editing.
 
@@ -121,7 +118,7 @@ A passing integrity checker proves structural contracts only. It does not prove 
 
 Before a release, additionally run:
 
-\`\`\`sh
+```sh
 npm ci
 npm run check
 npm run build
@@ -133,6 +130,6 @@ npm run check:global-country-platform
 npm run check:catalogues
 npm run check:responsive
 npm run test:unit
-\`\`\`
+```
 
 For user-facing changes, run browser QA for all seven locales at mobile and desktop widths. Report the actual workflow results and keep pending or unavailable checks explicit.

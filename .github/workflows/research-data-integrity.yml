@@ -24,7 +24,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: research-data-integrity-\${{ github.event.pull_request.number || github.ref }}
+  group: research-data-integrity-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
