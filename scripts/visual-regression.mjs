@@ -8,6 +8,7 @@ const fullMatrix = process.env.VISUAL_FULL_MATRIX === 'true';
 const maxDiffRatio = Number(process.env.VISUAL_MAX_DIFF_RATIO ?? '0.003');
 const outputDir = path.resolve('reports/visual-regression');
 const locales = ['en', 'fa', 'ar', 'zh-cn', 'es', 'hi', 'fr'];
+const browserLocales = { en: 'en-US', fa: 'fa-IR', ar: 'ar', 'zh-cn': 'zh-CN', es: 'es-ES', hi: 'hi-IN', fr: 'fr-FR' };
 const featureSegments = [
   'architecture-explorer/',
   'standards-interoperability/',
@@ -153,7 +154,7 @@ try {
       reducedMotion: 'reduce',
       viewport: viewports[0],
       deviceScaleFactor: 1,
-      locale: routePath.includes('/fa/') ? 'fa-IR' : routePath.includes('/ar/') ? 'ar' : 'en-US',
+      locale: browserLocales[routePath.split('/')[2]] ?? 'en-US',
     });
     const page = await context.newPage();
     page.setDefaultTimeout(15000);
