@@ -16,9 +16,8 @@
   .guide-grid article,
   .resource-type-grid a
 ) {
-  border-style: solid;
-  border-width: 1px;
-  text-decoration-color: transparent;
+  border-color: var(--ab-gk-glass-border);
+  border-radius: var(--ab-gk-glass-radius);
 }
 
 :where(.button-primary, .button-secondary, .resource-filter, .directory-controls button) {
