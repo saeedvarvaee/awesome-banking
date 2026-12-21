@@ -407,3 +407,137 @@
 }
 .category-page .careers-markdown-content h3:nth-of-type(6n+2){border-inline-start-color:#0f9f92;background:linear-gradient(120deg,rgb(15 159 146/.1),#fff)}
 .category-page .careers-markdown-content h3:nth-of-type(6n+3){border-inline-start-color:#8b5cf6;background:linear-gradient(120deg,rgb(139 92 246/.1),#fff)}
+
+
+/* DOMAIN DETAIL — apply the glass language consistently to every one of the 35 field guides. */
+.category-page .category-topics,
+.category-page .category-resources,
+.category-page .field-guide .field-guide-inner,
+.category-page .glossary-guide-inner,
+.category-page .open-source-guide-inner{
+  color:#172438;
+}
+.category-page .category-topics h2,
+.category-page .category-resources h2,
+.category-page .field-guide .field-guide-inner h2,
+.category-page .field-guide .field-guide-inner h3,
+.category-page .field-guide .field-guide-inner h4,
+.category-page .field-guide .field-guide-inner h5{
+  color:#172438;
+}
+.category-page .category-topics p,
+.category-page .category-topics li,
+.category-page .category-resources p,
+.category-page .field-guide .field-guide-inner :is(p,li,td,dd,small),
+.category-page .glossary-guide-inner :is(p,li,td,dd,small),
+.category-page .open-source-guide-inner :is(p,li,td,dd,small){
+  color:#334155;
+}
+.category-page .field-guide .field-guide-inner > section,
+.category-page .field-guide .field-guide-inner > .domain-library,
+.category-page .field-guide .field-guide-inner > .learning-sequence,
+.category-page .field-guide .field-guide-inner > .learning-library,
+.category-page .field-guide .field-guide-inner > .practical-exercises,
+.category-page .field-guide .field-guide-inner > .monetary-directory,
+.category-page .field-guide .field-guide-inner > .blockchain-library,
+.category-page .field-guide .field-guide-inner > .supervisory-directory{
+  --field-rgb:var(--ab-section-blue);
+  min-width:0;
+  border:1px solid rgb(var(--field-rgb)/.25);
+  border-radius:16px;
+  background:linear-gradient(145deg,rgb(var(--field-rgb)/.12),rgb(255 255 255/.97) 70%);
+  box-shadow:var(--ab-glass-shadow);
+  color:#172438;
+}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n+2),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n+2),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n+2){--field-rgb:var(--ab-section-teal)}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n+3),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n+3),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n+3){--field-rgb:var(--ab-section-violet)}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n+4),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n+4),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n+4){--field-rgb:var(--ab-section-amber)}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n+5),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n+5),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n+5){--field-rgb:var(--ab-section-rose)}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n+6),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n+6),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n+6){--field-rgb:var(--ab-section-cyan)}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n+7),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n+7),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n+7){--field-rgb:var(--ab-section-green)}
+.category-page .field-guide .field-guide-inner > section:nth-of-type(8n),
+.category-page .field-guide .field-guide-inner > .domain-library:nth-of-type(8n),
+.category-page .field-guide .field-guide-inner > .blockchain-library:nth-of-type(8n){--field-rgb:var(--ab-section-indigo)}
+.category-page .field-guide .field-guide-inner :is(.guide-focus,.guide-example,.guide-grid article,.domain-card-grid article,.learning-sequence-grid article,.learning-resource-card,.practical-exercises-grid article,.directory-grid article){
+  min-width:0;
+  border:1px solid rgb(var(--card-rgb,59 130 246)/.22);
+  border-radius:13px;
+  background:linear-gradient(145deg,rgb(var(--card-rgb,59 130 246)/.1),rgb(255 255 255/.97) 72%);
+  box-shadow:0 8px 22px rgb(11 18 32/.05),inset 0 1px rgb(255 255 255/.9);
+  color:#263445;
+}
+.category-page .field-guide .field-guide-inner :is(.domain-card-grid,.guide-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid,.directory-grid){
+  min-width:0;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+.category-page .field-guide .field-guide-inner :is(table,.careers-table){
+  width:100%;
+  max-width:100%;
+  border-collapse:collapse;
+  color:#172438;
+}
+.category-page .field-guide .field-guide-inner :is(th,td){
+  border:1px solid #dce4ed;
+  color:#263445;
+  background:rgb(255 255 255/.88);
+  text-align:start;
+  vertical-align:top;
+}
+.category-page .field-guide .field-guide-inner :is(th){
+  background:#eaf0f7;
+  color:#172438;
+  font-weight:750;
+}
+.category-page .field-guide .field-guide-inner a,
+.category-page .glossary-guide-inner a,
+.category-page .open-source-guide-inner a{
+  color:#76551f;
+  text-underline-offset:.2em;
+  overflow-wrap:anywhere;
+}
+.category-page .source-domain-content{
+  color:#172438;
+  background:#fff;
+}
+.category-page .source-domain-content :is(p,li,td,dd,small){
+  color:#334155;
+}
+.category-page .source-domain-content :is(h2,h3,h4,h5,strong,th){
+  color:#172438;
+}
+.category-page .source-domain-content table{
+  width:100%;
+  max-width:100%;
+  color:#172438;
+}
+.category-page .source-domain-content :is(th,td){
+  background:#fff;
+  color:#263445;
+  border-color:#dce4ed;
+}
+@media(max-width:760px){
+  .category-page .field-guide .field-guide-inner :is(.domain-card-grid,.guide-grid,.learning-sequence-grid,.learning-library-grid,.practical-exercises-grid,.directory-grid){
+    grid-template-columns:minmax(0,1fr);
+  }
+  .category-page .field-guide .field-guide-inner > section,
+  .category-page .field-guide .field-guide-inner > .domain-library,
+  .category-page .field-guide .field-guide-inner > .blockchain-library{
+    padding:1rem;
+    border-radius:13px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .category-page .field-guide .field-guide-inner :is(a,button){scroll-behavior:auto;transition:none}
+}
