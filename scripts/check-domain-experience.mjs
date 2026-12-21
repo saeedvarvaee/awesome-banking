@@ -16,18 +16,18 @@ const [knowledge, categoryLocales, guides, domainPage, locales] = await Promise.
   loadLocaleRegistry(),
 ]);
 
-const categoryBlock = knowledge.match(/export const categories: BankingCategory\\[\\] = \\[([\\s\\S]*?)\\n\\];/)?.[1] ?? '';
-const ids = [...categoryBlock.matchAll(/\\{\\s*id:\\s*'([^']+)'/g)].map((match) => match[1]);
+const categoryBlock = knowledge.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
+const ids = [...categoryBlock.matchAll(/\{\s*id:\s*'([^']+)'/g)].map((match) => match[1]);
 if (ids.length !== 35) fail('Expected 35 canonical knowledge domains; found ' + ids.length + '.');
 if (new Set(ids).size !== ids.length) fail('Canonical knowledge domain IDs must be unique.');
 
-const localizedBlock = categoryLocales.match(/const ids = \\[([\\s\\S]*?)\\] as const;/)?.[1] ?? '';
+const localizedBlock = categoryLocales.match(/const ids = \[([\s\S]*?)\] as const;/)?.[1] ?? '';
 const localizedIds = [...localizedBlock.matchAll(/'([^']+)'/g)].map((match) => match[1]);
 if (ids.length !== localizedIds.length || ids.some((id, index) => id !== localizedIds[index])) {
   fail('Localized category IDs must match the canonical 35-domain order.');
 }
 
-const guideIds = [...guides.matchAll(/^  '([^']+)': \\{/gm)].map((match) => match[1]);
+const guideIds = [...guides.matchAll(/^  '([^']+)': \{/gm)].map((match) => match[1]);
 const dedicatedIds = new Set(['books', 'courses', 'media', 'associations', 'careers', 'glossaries']);
 const expectedGuideIds = ids.filter((id) => !dedicatedIds.has(id));
 if (guideIds.length !== expectedGuideIds.length || expectedGuideIds.some((id) => !guideIds.includes(id))) {
@@ -38,7 +38,7 @@ for (const id of dedicatedIds) {
 }
 
 const domainDirectory = path.join(root, 'docs', 'domains');
-const files = (await readdir(domainDirectory)).filter((name) => /^\\d{2}-.+\\.md$/.test(name)).sort();
+const files = (await readdir(domainDirectory)).filter((name) => /^\d{2}-.+\.md$/.test(name)).sort();
 if (files.length !== 35) fail('Expected 35 numbered domain source documents; found ' + files.length + '.');
 
 for (let index = 0; index < ids.length; index += 1) {
@@ -50,7 +50,7 @@ for (let index = 0; index < ids.length; index += 1) {
   }
   const content = await readFile(path.join(domainDirectory, expected), 'utf8');
   if (content.trim().length < 1000) fail(expected + ' is too short to function as a substantive domain reference.');
-  if (!new RegExp('^#{1,2}\\s+' + number + '\\\\.\\s+', 'm').test(content)) {
+  if (!new RegExp('^#{1,2}\\s+' + number + '\\.\\s+', 'm').test(content)) {
     fail(expected + ' must contain its matching numbered domain heading.');
   }
   if (!content.includes('GOOGLE_TRANSLATE:START') || !content.includes('English source remains authoritative')) {
