@@ -4,10 +4,11 @@ interface Props {
   padding?: 'sm' | 'md' | 'lg';
   className?: string;
   labelledBy?: string;
+  id?: string;
 }
-const { variant = 'plain', padding = 'md', className, labelledBy } = Astro.props;
+const { variant = 'plain', padding = 'md', className, labelledBy, id } = Astro.props;
 ---
-<article class:list={['ab-ui-card', 'ab-ui-card--' + variant, 'ab-ui-card--' + padding, className]} aria-labelledby={labelledBy}>
+<article id={id} class:list={['ab-ui-card', 'ab-ui-card--' + variant, 'ab-ui-card--' + padding, className]} aria-labelledby={labelledBy}>
   <slot />
 </article>
 <style>

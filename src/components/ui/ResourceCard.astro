@@ -5,30 +5,64 @@ interface Props {
   actionLabel: string;
   description?: string;
   category?: string;
-  metadata?: string;
+  languageLabel?: string;
+  metadata?: string[];
+  summaryNote?: string;
+  canonicalTitle?: string;
+  imageUrl?: string;
+  imageAlt?: string;
+  dataKind?: string;
+  dataTitle?: string;
+  dataPublisher?: string;
+  dataSearch?: string;
   external?: boolean;
   className?: string;
 }
-const { href, title, actionLabel, description, category, metadata, external = false, className } = Astro.props;
+const {
+  href, title, actionLabel, description, category, languageLabel, metadata = [],
+  summaryNote, canonicalTitle, imageUrl, imageAlt = '', dataKind, dataTitle,
+  dataPublisher, dataSearch, external = false, className,
+} = Astro.props;
 ---
-<article class:list={['ab-ui-resource-card', className]}>
+<article
+  class:list={['ab-ui-resource-card', className]}
+  data-resource-card
+  data-kind={dataKind}
+  data-title={dataTitle}
+  data-publisher={dataPublisher}
+  data-search={dataSearch}
+>
   <a class="ab-ui-resource-card__link" href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined}>
-    {category ? <span class="ab-ui-resource-card__category">{category}</span> : null}
-    <h3>{title}</h3>
+    <div class="resource-card-heading">
+      {imageUrl ? <img class="resource-card-image" src={imageUrl} alt={imageAlt} loading="lazy" /> : null}
+      <div class="resource-card-copy">
+        <div class="resource-card-top">
+          {category ? <span>{category}</span> : null}
+          {languageLabel ? <span>{languageLabel}</span> : null}
+        </div>
+        <h3>{title}</h3>
+        {canonicalTitle && canonicalTitle !== title ? <small class="canonical-topic" lang="en">{canonicalTitle}</small> : null}
+      </div>
+    </div>
     {description ? <p>{description}</p> : null}
-    {metadata ? <span class="ab-ui-resource-card__metadata">{metadata}</span> : null}
-    <span class="ab-ui-resource-card__action"><slot name="action">{actionLabel}</slot></span>
+    {summaryNote ? <small class="summary-language">{summaryNote}</small> : null}
+    {metadata.length ? <div class="resource-meta">{metadata.map((item) => <span>{item}</span>)}</div> : null}
+    <span class="ab-ui-resource-card__action text-link">{actionLabel} ↗</span>
   </a>
 </article>
 <style>
   .ab-ui-resource-card{min-width:0;height:100%;border:1px solid var(--ab-gk-glass-border,rgba(148,163,184,.3));border-radius:var(--ab-gk-glass-radius,14px);background:var(--ab-gk-glass-light,rgba(255,255,255,.82));box-shadow:var(--ab-gk-glass-shadow,0 8px 24px rgb(11 18 32/.06));color:var(--ab-ds-color-text,#0b1220);transition:transform var(--ab-ds-motion-fast,120ms) ease,border-color var(--ab-ds-motion-fast,120ms) ease,box-shadow var(--ab-ds-motion-fast,120ms) ease}
-  .ab-ui-resource-card__link{display:flex;height:100%;min-height:100%;flex-direction:column;align-items:flex-start;padding:1.15rem;color:inherit;text-decoration:none}
+  .ab-ui-resource-card__link{display:flex;height:100%;min-height:100%;flex-direction:column;padding:1.15rem;color:inherit;text-decoration:none}
   .ab-ui-resource-card__link:focus-visible{outline:3px solid var(--ab-ds-color-focus,#2457c5);outline-offset:3px;border-radius:var(--ab-gk-glass-radius,14px)}
-  .ab-ui-resource-card__category{color:#76551f;font-size:.72rem;font-weight:750;letter-spacing:.04em}
-  .ab-ui-resource-card h3{margin:.5rem 0;color:var(--ab-ds-color-text,#0b1220);font-size:1.05rem;line-height:1.4;overflow-wrap:anywhere}
+  .ab-ui-resource-card .resource-card-heading{display:flex;align-items:center;gap:1rem;margin:.75rem 0}
+  .ab-ui-resource-card .resource-card-image{width:96px;height:64px;flex:0 0 96px;object-fit:contain;border:1px solid #e1e6ed;border-radius:12px;background:#fff;padding:.25rem}
+  .ab-ui-resource-card .resource-card-copy{min-width:0}
+  .ab-ui-resource-card .resource-card-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;color:#596579;font-size:.72rem}
+  .ab-ui-resource-card .resource-card-top span:first-child{color:#76551f;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+  .ab-ui-resource-card h3{margin:.65rem 0;color:var(--ab-ds-color-text,#0b1220);font-size:1.05rem;line-height:1.4;overflow-wrap:anywhere}
   .ab-ui-resource-card p{margin:.25rem 0 .8rem;color:var(--ab-ds-color-text-secondary,#475467);line-height:1.7}
-  .ab-ui-resource-card__metadata{margin-top:auto;color:var(--ab-ds-color-text-muted,#667085);font-size:.8rem}
-  .ab-ui-resource-card__action{margin-top:.8rem;color:var(--ab-ds-color-link,#2457c5);font-size:.88rem;font-weight:700}
+  .ab-ui-resource-card .resource-meta{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-top:auto;color:var(--ab-ds-color-text-muted,#667085);font-size:.76rem}
+  .ab-ui-resource-card__action{display:inline-block;margin-top:.8rem;color:var(--ab-ds-color-link,#2457c5);font-size:.88rem;font-weight:700}
   .ab-ui-resource-card:hover{transform:translateY(-2px);border-color:var(--ab-ds-brand-blue-600,#2457c5);box-shadow:var(--ab-gk-glass-shadow-hover,0 16px 36px rgb(11 18 32/.12))}
   @media(prefers-reduced-motion:reduce){.ab-ui-resource-card{transition:none}.ab-ui-resource-card:hover{transform:none}}
   @media(prefers-reduced-transparency:reduce){.ab-ui-resource-card{background:#fff}}

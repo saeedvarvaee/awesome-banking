@@ -541,3 +541,16 @@
 @media(prefers-reduced-motion:reduce){
   .category-page .field-guide .field-guide-inner :is(a,button){scroll-behavior:auto;transition:none}
 }
+
+
+/* DS-03 component integration in the shared 35-domain template. */
+.category-page>.terminology-section{margin-block:0}
+.category-page .terminology-section>.ab-ui-section__header{position:relative;z-index:1;max-width:var(--content-width);margin:0 auto 1.7rem}
+.category-page .terminology-section .ab-ui-section__eyebrow{color:#d6b36a;letter-spacing:.12em}
+.category-page .terminology-section .ab-ui-section__header h2{color:#f7f8fb;font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;letter-spacing:-.04em}
+.category-page .terminology-section .ab-ui-section__description{max-width:720px;color:#bdc8d6;font-size:.9rem;line-height:1.8}
+.category-page .terminology-section .terminology-table-shell{overflow-x:auto;border:1px solid rgba(230,205,157,.25);border-radius:16px;background:linear-gradient(150deg,rgba(255,255,255,.095),rgba(255,255,255,.025));box-shadow:0 24px 60px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.12);backdrop-filter:blur(14px)}
+.category-page .terminology-section .terminology-table-shell .terminology-table thead th{background:transparent}
+.category-page .resource-card .ab-ui-resource-card__link{padding:0}
+.category-page .project-card{padding:0;background:#172438;color:#f7f8fb;border-color:rgba(255,255,255,.13)}
+.category-page .project-card .project-card-content{color:#f7f8fb}
