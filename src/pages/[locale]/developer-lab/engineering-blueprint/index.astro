@@ -34,14 +34,14 @@ const copy = {
       </section>
       <section class="blueprint__template">
         <h2>{copy.templateTitle}</h2><p>{copy.templateIntro}</p>
-        <pre><code>{copy.template}</code></pre>
+        <pre tabindex="0" aria-label={copy.templateTitle}><code>{copy.template}</code></pre>
         <button type="button" class="blueprint__copy" data-copy-template data-copy-label={copy.copyLabel} data-copied-label={copy.copiedLabel} data-copy-fallback={copy.copyFallback}>{copy.copyLabel}</button>
         <p class="blueprint__notice">{copy.notice}</p>
       </section>
     </div>
   </main>
   <script>
-    const copyButton = document.querySelector('[data-copy-template]');
+    const copyButton = document.querySelector<HTMLButtonElement>('[data-copy-template]');
     const template = document.querySelector('.blueprint__template pre code');
     if (copyButton && template) {
       copyButton.addEventListener('click', async () => {
