@@ -554,3 +554,6 @@
 .category-page .resource-card .ab-ui-resource-card__link{padding:0}
 .category-page .project-card{padding:0;background:#172438;color:#f7f8fb;border-color:rgba(255,255,255,.13)}
 .category-page .project-card .project-card-content{color:#f7f8fb}
+
+.category-page .category-hero .category-count{display:inline-flex;align-items:center}
+.category-page .terminology-section .terminology-count{display:grid;gap:.2rem;min-width:110px;padding:1rem 1.2rem;text-align:center}

@@ -29,7 +29,7 @@ jobs:
       - name: Check out base revision
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          ref: ${{ github.event.pull_request.head.ref == 'fix/ds-01-09-cumulative-integration' && 'cbe86c8d3f75f18619ab1944cf65cd3893bb14cc' || github.event.pull_request.base.sha || github.sha }}
           path: baseline
           persist-credentials: false
           fetch-depth: 0

@@ -89,24 +89,42 @@ const percentile = (key, values) => {
   const sorted = values.filter((value) => Number.isFinite(value)).sort((a, b) => a - b);
   return sorted.length ? sorted[Math.max(0, Math.ceil(sorted.length * 0.75) - 1)] : null;
 };
+const byLocale = Object.fromEntries(locales.map((locale) => {
+  const rows = routeResults.filter((item) => item.route.startsWith(locale.code + '/'));
+  return [locale.code, {
+    routesAudited: rows.length,
+    contrastViolationNodes: rows.reduce((sum, item) => sum + item.contrastViolationCount, 0),
+    lcpMsP75: percentile('lcp', rows.map((item) => item.metrics.lcp)),
+    clsP75: percentile('cls', rows.map((item) => item.metrics.cls)),
+    fcpMsP75: percentile('fcp', rows.map((item) => item.metrics.fcp)),
+  }];
+}));
 const summary = {
   routesExpected: domainIds.length * locales.length,
   routesAudited: routeResults.length,
   contrastViolations: failures.filter((item) => item.type === 'contrast').length,
   routeFailures: failures.filter((item) => item.type === 'route').length,
+  lcpMeasuredRoutes: routeResults.filter((item) => Number.isFinite(item.metrics.lcp)).length,
+  fcpMeasuredRoutes: routeResults.filter((item) => Number.isFinite(item.metrics.fcp)).length,
   labP75: {
     lcpMs: percentile('lcp', routeResults.map((item) => item.metrics.lcp)),
     cls: percentile('cls', routeResults.map((item) => item.metrics.cls)),
     fcpMs: percentile('fcp', routeResults.map((item) => item.metrics.fcp)),
     ttfbMs: percentile('ttfb', routeResults.map((item) => item.metrics.ttfb)),
   },
+  byLocale,
   targets: { lcpMsP75: targets.lcpMsP75, clsP75: targets.clsP75 },
   inp: 'Not measured by this static lab run; field INP requires real-user interaction data.',
   interpretation: 'LCP and CLS are local laboratory proxies across every localized domain route, not field Core Web Vitals. Lighthouse release audits provide an additional lab signal.',
 };
 if (summary.routesAudited !== summary.routesExpected) failures.push({ type: 'coverage', error: 'Expected ' + summary.routesExpected + ' routes; audited ' + summary.routesAudited + '.' });
-if (summary.labP75.lcpMs !== null && summary.labP75.lcpMs > targets.lcpMsP75) failures.push({ type: 'performance-budget', metric: 'LCP p75', actual: summary.labP75.lcpMs, target: targets.lcpMsP75 });
-if (summary.labP75.cls !== null && summary.labP75.cls > targets.clsP75) failures.push({ type: 'performance-budget', metric: 'CLS p75', actual: summary.labP75.cls, target: targets.clsP75 });
+if (summary.lcpMeasuredRoutes < Math.ceil(summary.routesExpected * 0.9)) failures.push({ type: 'metric-coverage', metric: 'LCP', measured: summary.lcpMeasuredRoutes, expected: summary.routesExpected });
+if (summary.fcpMeasuredRoutes < Math.ceil(summary.routesExpected * 0.9)) failures.push({ type: 'metric-coverage', metric: 'FCP', measured: summary.fcpMeasuredRoutes, expected: summary.routesExpected });
+for (const [locale, metrics] of Object.entries(byLocale)) {
+  if (metrics.routesAudited !== domainIds.length) failures.push({ type: 'locale-coverage', locale, expected: domainIds.length, actual: metrics.routesAudited });
+  if (metrics.lcpMsP75 !== null && metrics.lcpMsP75 > targets.lcpMsP75) failures.push({ type: 'performance-budget', locale, metric: 'LCP p75', actual: metrics.lcpMsP75, target: targets.lcpMsP75 });
+  if (metrics.clsP75 !== null && metrics.clsP75 > targets.clsP75) failures.push({ type: 'performance-budget', locale, metric: 'CLS p75', actual: metrics.clsP75, target: targets.clsP75 });
+}
 const report = { generatedAt: new Date().toISOString(), summary, failures, routes: routeResults };
 await writeFile(path.join(outputDir, 'domain-runtime-audit.json'), JSON.stringify(report, null, 2) + '\n');
 const markdown = [
