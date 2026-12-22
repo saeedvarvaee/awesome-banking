@@ -565,3 +565,7 @@
 .category-page .terminology-section .terminology-table-shell .terminology-table thead th{color:#f0d8a7;background:transparent}
 .category-page .terminology-section .terminology-table-shell .terminology-table tbody th{color:#fff;background:transparent}
 .category-page .terminology-section .terminology-table-shell .terminology-table td{color:#c5d0de;background:transparent}
+
+/* Dark glass treatment for project cards: keep every foreground token above WCAG AA on the card surface. */
+.category-page .project-card.ab-ui-card--glass{background:rgba(13,25,42,.96);color:#f7f8fb;border-color:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(14px) saturate(145%);backdrop-filter:blur(14px) saturate(145%)}
+@media(prefers-reduced-transparency:reduce){.category-page .project-card.ab-ui-card--glass{background:#14263e;-webkit-backdrop-filter:none;backdrop-filter:none}}
