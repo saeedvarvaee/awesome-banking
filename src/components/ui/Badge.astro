@@ -1,0 +1,21 @@
+---
+interface Props {
+  tone?: 'neutral' | 'info' | 'success' | 'warning' | 'danger' | 'gold';
+  size?: 'sm' | 'md';
+  className?: string;
+}
+const { tone = 'neutral', size = 'md', className } = Astro.props;
+---
+<span class:list={['ab-ui-badge', 'ab-ui-badge--' + tone, 'ab-ui-badge--' + size, className]}><slot /></span>
+<style>
+  .ab-ui-badge{display:inline-flex;max-width:100%;align-items:center;gap:.35rem;border:1px solid transparent;border-radius:6px;font:650 .76rem/1.35 var(--ab-ds-font-latin,var(--font-sans,system-ui));overflow-wrap:anywhere}
+  .ab-ui-badge--sm{padding:.18rem .42rem;font-size:.7rem}
+  .ab-ui-badge--md{padding:.28rem .55rem}
+  .ab-ui-badge--neutral{color:#344054;background:#f2f4f7;border-color:#e4e7ec}
+  .ab-ui-badge--info{color:#1849a9;background:#eff8ff;border-color:#b2ddff}
+  .ab-ui-badge--success{color:#05603a;background:#ecfdf3;border-color:#abefc6}
+  .ab-ui-badge--warning{color:#854a0e;background:#fffaeb;border-color:#fedf89}
+  .ab-ui-badge--danger{color:#912018;background:#fef3f2;border-color:#fecdca}
+  .ab-ui-badge--gold{color:#604719;background:#fbf6e9;border-color:#e8d7ad}
+  @media(forced-colors:active){.ab-ui-badge{border-color:CanvasText;color:CanvasText;background:Canvas}}
+</style>

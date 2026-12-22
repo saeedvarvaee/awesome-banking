@@ -1,0 +1,71 @@
+/*
+ * DS-02 — Glass surfaces.
+ * Consume DS-01 semantic glass tokens when available; retain safe fallbacks
+ * so this layer remains resilient during staged branch integration.
+ */
+:root {
+  --ab-gk-glass-light: var(--ab-ds-glass-light-bg, var(--ab-surface-glass, rgb(255 255 255 / .78)));
+  --ab-gk-glass-light-strong: var(--ab-ds-glass-light-bg-strong, rgb(255 255 255 / .9));
+  --ab-gk-glass-dark: var(--ab-ds-glass-dark-bg, var(--ab-surface-glass-dark, rgb(11 22 40 / .86)));
+  --ab-gk-glass-border: var(--ab-ds-glass-light-edge, rgb(148 163 184 / .3));
+  --ab-gk-glass-blur: var(--ab-ds-glass-blur-md, 14px);
+  --ab-gk-glass-shadow: var(--ab-ds-glass-shadow, 0 12px 32px rgb(11 18 32 / .08), inset 0 1px rgb(255 255 255 / .68));
+  --ab-gk-glass-shadow-hover: var(--ab-ds-glass-shadow-hover, 0 18px 42px rgb(11 18 32 / .13), inset 0 1px rgb(255 255 255 / .82));
+  --ab-gk-glass-radius: var(--ab-ds-radius-lg, var(--ab-radius-card, 14px));
+}
+
+/* Light content surfaces: keep foreground colors explicit for predictable contrast. */
+:is(
+  .knowledge-card,
+  .featured-card,
+  .resource-card,
+  .dataset,
+  .directory-card,
+  .book-card,
+  .project-card,
+  .learning-resource-card,
+  .compare-tool-card,
+  .library-card,
+  .guide-grid article,
+  .resource-type-grid a
+) {
+  color: var(--color-text-primary, #0b1220);
+  border-color: var(--ab-gk-glass-border);
+  border-radius: var(--ab-gk-glass-radius);
+  background-color: var(--ab-gk-glass-light);
+  box-shadow: var(--ab-gk-glass-shadow);
+  -webkit-backdrop-filter: blur(var(--ab-gk-glass-blur)) saturate(145%);
+  backdrop-filter: blur(var(--ab-gk-glass-blur)) saturate(145%);
+}
+
+/* Existing dark editorial panels remain dark; only refine their glass boundary. */
+:is(.terminology-count, .terminology-table-shell) {
+  border-color: rgb(230 205 157 / .3);
+  box-shadow: 0 18px 44px rgb(0 0 0 / .2), inset 0 1px rgb(255 255 255 / .14);
+  -webkit-backdrop-filter: blur(var(--ab-gk-glass-blur)) saturate(135%);
+  backdrop-filter: blur(var(--ab-gk-glass-blur)) saturate(135%);
+}
+
+/* Header and disclosure surfaces preserve the existing navigation geometry. */
+.site-header {
+  background: rgb(255 255 255 / .88);
+  border-bottom-color: rgb(148 163 184 / .3);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+}
+.site-header .more-navigation__links,
+.site-header .language-menu ul,
+.site-header .mobile-nav-links {
+  color: #172438;
+  background: rgb(255 255 255 / .96);
+  border-color: rgb(148 163 184 / .34);
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgb(11 18 32 / .14), inset 0 1px rgb(255 255 255 / .9);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+}
+.site-header .more-navigation__links a,
+.site-header .language-menu ul a,
+.site-header .mobile-nav-links a {
+  color: #172438;
+}

@@ -2,6 +2,7 @@
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../../components/SiteHeader.astro';
 import DomainNavigation from '../../../../components/DomainNavigation.astro';
+import { Badge } from '../../../../components/ui';
 import { categories, resources } from '../../../../data/knowledge';
 import { additionalCourses } from '../../../../data/additional-courses';
 import { locales } from '../../../../data/locales';
@@ -160,6 +161,7 @@ const formatCounts = {
         <p class="eyebrow">{t.kicker}</p>
         <h1>{t.title}</h1>
         <p class="hero-copy">{t.intro}</p>
+        <Badge tone="gold" className="course-hero-badge">{allCourses.length} {t.count}</Badge>
         {locale !== 'en' ? <a class="text-link auto-translate-link" href={pageTranslationUrl} target="_blank" rel="noopener noreferrer">{pageTranslationLabel} ↗</a> : null}
         <a class="source-document-link" href="https://github.com/saeedvarvaee/awesome-banking/blob/main/docs/domains/29-courses.md" target="_blank" rel="noopener noreferrer">{t.sourceNotes}</a>
         <div class="hero-stats">

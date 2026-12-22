@@ -1,0 +1,20 @@
+---
+interface Props {
+  label: string;
+  className?: string;
+}
+const { label, className } = Astro.props;
+---
+<div class:list={['ab-ui-table-frame', className]} role="region" aria-label={label} tabindex="0">
+  <slot />
+</div>
+<style>
+  .ab-ui-table-frame{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;border:1px solid var(--ab-ds-color-border,#d9dee7);border-radius:12px;background:var(--ab-ds-color-surface,#fff);scrollbar-width:thin}
+  .ab-ui-table-frame:focus-visible{outline:3px solid var(--ab-ds-color-focus,#2457c5);outline-offset:3px}
+  .ab-ui-table-frame :global(table){width:100%;min-width:36rem;border-collapse:collapse;text-align:start}
+  .ab-ui-table-frame :global(caption){padding:.75rem 1rem;color:var(--ab-ds-color-text-secondary,#475467);font-size:.85rem;text-align:start}
+  .ab-ui-table-frame :global(th),.ab-ui-table-frame :global(td){padding:.75rem 1rem;border-bottom:1px solid var(--ab-ds-color-border,#d9dee7);text-align:start;vertical-align:top}
+  .ab-ui-table-frame :global(th){color:var(--ab-ds-color-text,#0b1220);background:#f2f5f9;font-weight:750}
+  .ab-ui-table-frame :global(td){color:var(--ab-ds-color-text-secondary,#475467)}
+  .ab-ui-table-frame :global(tr:last-child td){border-bottom:0}
+</style>
