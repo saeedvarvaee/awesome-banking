@@ -182,8 +182,8 @@ jobs:
           node --check scripts/check-translation-bridge.mjs &&
           node --check scripts/check-design-system-adoption.mjs &&
           node --check scripts/check-domain-runtime.mjs &&
-          node --check scripts/check-glasskit.mjs
-          node --check scripts/check-capability-status.mjs
+          node --check scripts/check-glasskit.mjs &&
+          node --check scripts/check-capability-status.mjs &&
           node --check scripts/lib/locale-registry.mjs
 
       - name: Validate every generated route, sitemap URL and internal asset/link
