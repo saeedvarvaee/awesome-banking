@@ -36,7 +36,21 @@
         "http://localhost:8080/zh-cn/advanced-language-ecosystem/",
         "http://localhost:8080/es/advanced-language-ecosystem/",
         "http://localhost:8080/hi/advanced-language-ecosystem/",
-        "http://localhost:8080/fr/advanced-language-ecosystem/"
+        "http://localhost:8080/fr/advanced-language-ecosystem/",
+        "http://localhost:8080/en/architecture-explorer/reference-models/",
+        "http://localhost:8080/en/developer-lab/engineering-blueprint/",
+        "http://localhost:8080/fa/architecture-explorer/reference-models/",
+        "http://localhost:8080/fa/developer-lab/engineering-blueprint/",
+        "http://localhost:8080/ar/architecture-explorer/reference-models/",
+        "http://localhost:8080/ar/developer-lab/engineering-blueprint/",
+        "http://localhost:8080/zh-cn/architecture-explorer/reference-models/",
+        "http://localhost:8080/zh-cn/developer-lab/engineering-blueprint/",
+        "http://localhost:8080/es/architecture-explorer/reference-models/",
+        "http://localhost:8080/es/developer-lab/engineering-blueprint/",
+        "http://localhost:8080/hi/architecture-explorer/reference-models/",
+        "http://localhost:8080/hi/developer-lab/engineering-blueprint/",
+        "http://localhost:8080/fr/architecture-explorer/reference-models/",
+        "http://localhost:8080/fr/developer-lab/engineering-blueprint/"
       ],
       "numberOfRuns": 1,
       "settings": {

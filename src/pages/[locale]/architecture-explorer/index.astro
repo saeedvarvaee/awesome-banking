@@ -32,5 +32,6 @@ const chrome = {
   <main id="main-content">
     <PageHero eyebrow={copy.kicker} title={copy.title} description={copy.description} tone="gradient" />
     <BankingArchitectureExplorer locale={locale} />
+    <p class="architecture-library-link"><a href={import.meta.env.BASE_URL + locale + '/architecture-explorer/reference-models/'}>{({en:'Explore reference architecture models',fa:'مشاهده معماری‌های مرجع',ar:'استكشف النماذج المرجعية','zh-cn':'浏览参考架构模型',es:'Explorar modelos de referencia',hi:'रेफरेंस मॉडल देखें',fr:'Explorer les modèles de référence'})[locale] ?? 'Explore reference architecture models'}</a></p>
   </main>
 </BaseLayout>

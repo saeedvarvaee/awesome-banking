@@ -32,5 +32,6 @@ const chrome = {
   <main id="main-content">
     <PageHero eyebrow={copy.kicker} title={copy.title} description={copy.description} tone="gradient" />
     <DeveloperLab locale={locale} />
+    <p class="developer-blueprint-link"><a href={import.meta.env.BASE_URL + locale + '/developer-lab/engineering-blueprint/'}>{({en:'Open Engineering Blueprint Workbench',fa:'ورود به کارگاه نقشه مهندسی',ar:'افتح ورشة المخطط الهندسي','zh-cn':'打开工程蓝图工作台',es:'Abrir el banco de trabajo de ingeniería',hi:'इंजीनियरिंग ब्लूप्रिंट खोलें',fr:'Ouvrir l’atelier de plan d’ingénierie'})[locale] ?? 'Open Engineering Blueprint Workbench'}</a></p>
   </main>
 </BaseLayout>
