@@ -1,0 +1,110 @@
+name: Visual regression
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '41 7 * * 1'
+  workflow_dispatch:
+    inputs:
+      full_matrix:
+        description: Compare all discovered knowledge-domain routes in all seven locales across five viewports.
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: visual-regression-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  visual-regression:
+    name: Compare rendered pages against base revision
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Check out base revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          path: baseline
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Check out candidate revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: candidate
+          persist-credentials: false
+
+      - name: Use the preceding commit as the scheduled/manual baseline
+        if: github.event_name != 'pull_request'
+        working-directory: baseline
+        run: git checkout HEAD^
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version-file: candidate/.nvmrc
+          cache: npm
+          cache-dependency-path: candidate/package-lock.json
+
+      - name: Validate visual regression script syntax
+        working-directory: candidate
+        run: node --check scripts/visual-regression.mjs
+
+      - name: Install base dependencies and build baseline
+        working-directory: baseline
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Install candidate dependencies and build candidate
+        working-directory: candidate
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          npx playwright-core install --with-deps chromium
+
+      - name: Start baseline preview
+        run: |
+          cd baseline
+          npm run preview -- --host 127.0.0.1 --port 4321 > /tmp/visual-baseline.log 2>&1 &
+          for attempt in $(seq 1 40); do
+            if curl -fsS http://127.0.0.1:4321/awesome-banking/sitemap.xml > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          cat /tmp/visual-baseline.log
+          exit 1
+
+      - name: Start candidate preview
+        run: |
+          cd candidate
+          npm run preview -- --host 127.0.0.1 --port 4322 > /tmp/visual-candidate.log 2>&1 &
+          for attempt in $(seq 1 40); do
+            if curl -fsS http://127.0.0.1:4322/awesome-banking/sitemap.xml > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          cat /tmp/visual-candidate.log
+          exit 1
+
+      - name: Run visual regression comparison
+        working-directory: candidate
+        env:
+          VISUAL_BASE_URL: http://127.0.0.1:4321/awesome-banking/
+          VISUAL_CANDIDATE_URL: http://127.0.0.1:4322/awesome-banking/
+          VISUAL_FULL_MATRIX: ${{ github.event_name == 'schedule' || inputs.full_matrix == true }}
+          VISUAL_MAX_DIFF_RATIO: '0.003'
+        run: node scripts/visual-regression.mjs
+
+      - name: Upload visual regression report and failed screenshot pairs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: awesome-banking-visual-regression-${{ github.run_id }}
+          path: candidate/reports/visual-regression/
+          if-no-files-found: warn
+          retention-days: 30
