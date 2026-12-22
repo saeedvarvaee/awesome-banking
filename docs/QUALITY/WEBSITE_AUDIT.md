@@ -1,57 +1,71 @@
-# Website Audit — Pre-Redesign Baseline
+# Website Audit — Current Implementation and Remaining QA
 
-Date: 2026-12-05
-
+Audit date: 2026-12-05
 Repository: https://github.com/saeedvarvaee/awesome-banking
-
-Production branch: main
-
-Baseline commit: 0e36baa323212c7d53367071b171edd38581e5f6
+Production branch: `main`
+Current production release commit: `fc019d1c8d1bdc413af6c28cd81685d78a8a0c2b`
+Pre-redesign baseline commit: `0e36baa323212c7d53367071b171edd38581e5f6`
 
 ## Confirmed architecture
 
-- Astro 7.4.14.
-- TypeScript.
-- Tailwind CSS 4 through the Vite plugin.
-- Static output.
-- GitHub Pages base path: /awesome-banking.
-- Seven locale codes: en, fa, ar, zh-cn, es, hi, fr.
-- Shared homepage component: src/components/LocaleHome.astro.
-- Shared navigation: src/components/SiteHeader.astro.
-- Shared layout: src/layouts/BaseLayout.astro.
-- Existing centralized knowledge data and localized category/resource registries.
-- Existing scripts for site, data, domain, README parity, institution, resource-link and open-source project checks.
-- Existing CI and GitHub Pages workflows.
+- Astro 7.4.14, TypeScript 5.9.3 and Tailwind CSS 4.3.5.
+- Static output and GitHub Pages base path `/awesome-banking`.
+- Seven configured locales: `en`, `fa`, `ar`, `zh-cn`, `es`, `hi`, `fr`.
+- Persian and Arabic are configured RTL.
+- Shared homepage: `src/components/LocaleHome.astro`.
+- Shared navigation: `src/components/SiteHeader.astro`.
+- Shared document shell: `src/layouts/BaseLayout.astro`.
+- Canonical banking taxonomy and resources: `src/data/knowledge.ts`.
+- Localized category titles/descriptions and resource descriptions are held in dedicated registries.
+- Domain content is maintained in `docs/domains/` and rendered through generated routes.
+- CI includes Astro checks/build, README parity, domain document checks, data checks, institution directory checks, open-source project checks, and route/metadata/internal-link validation.
 
-## Confirmed strengths
+## Confirmed implementation in production
 
-1. Shared LocaleHome architecture allows a common homepage feature to be delivered consistently across all locale routes.
-2. Locale definitions already distinguish RTL Persian and Arabic from LTR locales.
-3. Astro is configured for static deployment and the GitHub Pages subpath.
-4. Existing resource, domain and institutional data are centralized and must remain the source of truth.
-5. The repository already has substantial validation scripts and CI workflows.
+PR #134 was merged to main as commit `fc019d1c8d1bdc413af6c28cd81685d78a8a0c2b`.
 
-## Confirmed risks to validate in CI/browser
+The merged change includes:
+- Shared premium glass styling across several existing page families.
+- Updated navigation and locale switching that carries the current route suffix.
+- Homepage creator profile and social/contact links.
+- Bookshelf control labels, subject display labels, empty-state text and image fallback for all seven configured locales.
+- Design-system and quality/preservation documentation.
 
-1. Changes to shared homepage markup can affect all seven localized pages.
-2. External avatar and social destinations require network availability; the site must remain usable if an image host is unavailable.
-3. Clipboard access requires a secure context and must provide graceful failure feedback.
-4. WhatsApp username deep links depend on account username activation and rollout/link resolution.
-5. Visual glass effects must not reduce contrast or cause mobile performance regressions.
-6. Existing routes and filter behavior must be regression-tested after styling changes.
+The merged PR changed 11 files. This is a limited redesign tranche, not a bespoke redesign of every route.
 
-## Execution limitations
+## CI evidence from the production release
 
-The current execution environment could read and write repository files through the connected GitHub integration, but outbound DNS access from the local build container failed. Therefore npm installation, Astro type-check, production build and browser automation were not executed locally in this session. These checks must be completed by the repository CI workflow after the redesign pull request is opened.
+The following GitHub Actions runs completed successfully for the release commit:
+- Astro type-check and production build: https://github.com/saeedvarvaee/awesome-banking/actions/runs/47513939058
+- Citation metadata validation: https://github.com/saeedvarvaee/awesome-banking/actions/runs/47513939036
+- GitHub Pages deployment: https://github.com/saeedvarvaee/awesome-banking/actions/runs/47513939035
 
-## Not claimed
+These results verify the workflows that ran. They do not prove browser rendering, accessibility, performance scores or complete localization.
 
-No Lighthouse score, browser test, production deployment, full seven-language content audit or full route crawl is claimed by this document. Those require executed test evidence.
+## Confirmed gaps and limitations
 
-## Redesign implementation update
+1. No screenshot evidence is recorded for the requested 360, 390, 768, 1024, 1440 and 1920 px viewports.
+2. No browser-based visual regression or full production browser-console review is recorded.
+3. No Lighthouse report is recorded.
+4. No complete route-by-route audit across all seven locales is recorded.
+5. The bookshelf's underlying catalogue remains an English Markdown source. Its controls and subject labels are localized, but the full catalogue body is not natively translated.
+6. The existing glass layer uses shared CSS selectors and does not establish that each page family has a separately designed composition.
+7. Accessibility checks beyond source-level focus/reduced-motion provisions are not evidenced as complete.
 
-The shared navigation now preserves the current route suffix when changing locale. The shared stylesheet now applies a consistent premium glass and responsive treatment to the main existing page families: knowledge, resources, research, datasets, institutional registers, learning paths, specialist banking, roadmap and books.
+## Audit classification
 
-The dedicated bookshelf route has a separate implementation audit in `docs/QUALITY/BOOKSHELF_AUDIT.md`.
+- Confirmed: architecture, configured locales, route-generation/data registries, merged changes and the listed CI results.
+- Partial: shared design treatment, homepage, bookshelf localization, knowledge/resource localization and reusable styling.
+- Not verified: production screenshots, live browser behavior, complete external-link reachability, keyboard/screen-reader review, contrast audit, Lighthouse and all-locale route-by-route visual review.
 
-This is a partial implementation update, not a declaration that all page templates have been individually redesigned or that the full site has passed browser QA. Route-by-route visual review, seven-locale content review, responsive screenshot comparison, production build and Lighthouse remain outstanding.
+## Required next audit steps
+
+1. Generate a route inventory from the built `dist/` tree and compare it with expected route families for each locale.
+2. Inspect production and local preview routes at all six viewport widths.
+3. Record screenshots and console errors for representative pages in every page family.
+4. Test language switching on both matching and non-matching route suffixes.
+5. Run keyboard-only interaction checks and reduced-motion review.
+6. Run Lighthouse on representative locale/page-family combinations.
+7. Update `docs/QUALITY/ISSUE_REGISTER.md` only with reproducible findings and verification evidence.
+
+See `docs/QUALITY/MASTER_PROMPT_ACCEPTANCE.md` for the complete requirement mapping and acceptance gate.

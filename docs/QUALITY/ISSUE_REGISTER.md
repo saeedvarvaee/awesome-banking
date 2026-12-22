@@ -1,26 +1,35 @@
-# Issue Register — Liquid Glass Redesign
+# Issue Register — Awesome Banking Redesign and QA
 
-Baseline: 0e36baa323212c7d53367071b171edd38581e5f6
+Assessment base: production release `fc019d1c8d1bdc413af6c28cd81685d78a8a0c2b`
+Pre-redesign baseline: `0e36baa323212c7d53367071b171edd38581e5f6`
 
 | ID | Priority | Area | Finding / risk | Status |
 |---|---|---|---|---|
-| AB-001 | P1 | Preservation | Production branch must remain unchanged during redesign | Mitigated: independent backup and redesign branches created |
-| AB-002 | P1 | Localization | Shared homepage component must render creator details consistently in all seven locales | Implemented; CI verification pending |
-| AB-003 | P1 | Contact links | WhatsApp username deep link may depend on username activation and regional rollout | Implemented with visible handle; live resolution unverified |
-| AB-004 | P2 | Accessibility | Copy controls need accessible names and feedback | Implemented; automated/manual audit pending |
-| AB-005 | P2 | Performance | Glass blur and profile avatar are external/visual enhancements | CSS effects limited; runtime testing pending |
-| AB-006 | P1 | Build | Astro type-check and production build must pass after changes | Pending CI |
-| AB-007 | P1 | Regression | Existing routes, filters, data and language switching must remain functional | Partial: books route filters and locale path switching updated; full-site regression pending |
-| AB-008 | P1 | Bookshelf | Locale switch previously reset the reader to the locale homepage | Fixed in redesign branch; browser verification pending |
-| AB-009 | P2 | Bookshelf | Search/filter interface contained English-only labels and no empty result state | Fixed for seven locales; browser verification pending |
-| AB-010 | P2 | Bookshelf | Remote book-cover failures could leave broken image elements | Fallback implemented for book-card images; live host verification pending |
-| AB-011 | P2 | Bookshelf | Subject headings were not localized | Display labels localized for seven locales; source taxonomy preserved |
+| AB-001 | P1 | Preservation | Formal pre-redesign tag was not created | Open: backup branch and original SHA exist; tag remains outstanding |
+| AB-002 | P1 | Localization | Full page-family and resource-content localization across seven locales is not verified | Open: category and resource registries exist; all-route audit outstanding |
+| AB-003 | P2 | Contact links | WhatsApp username deep link depends on account username activation and link resolution | Implemented; live resolution unverified |
+| AB-004 | P2 | Accessibility | Copy controls and interactive controls need keyboard/screen-reader audit | Source-level provisions exist; manual audit outstanding |
+| AB-005 | P1 | Performance | Glass blur, image loading and CSS cost need runtime measurement | CSS implementation exists; Lighthouse/runtime measurement outstanding |
+| AB-006 | P1 | Visual QA | No screenshot-based regression evidence at six requested viewport widths | Open |
+| AB-007 | P1 | Regression | All route families and interactions need cross-locale regression testing | Partial: build/route validators exist; browser coverage outstanding |
+| AB-008 | P1 | Language switching | Locale switch must preserve the route suffix and avoid linking to nonexistent translations | Route suffix preservation implemented; destination parity needs route-by-route verification |
+| AB-009 | P2 | Bookshelf | Search/filter interface and subject headings were not fully localized | UI controls and subject display labels localized; catalogue body remains source-language content |
+| AB-010 | P2 | Bookshelf images | Remote cover images may fail | Styled fallback implemented for book-card images; live host checks outstanding |
+| AB-011 | P1 | Domain pages | All 35 domain pages across seven locales need route/content verification | Static route/data checks exist; browser and content parity review outstanding |
+| AB-012 | P1 | Research and datasets | Dataset metadata completeness must not be inferred from catalogue presence | Open: verify coverage, frequency, units, series IDs, cadence, API access and verification dates per dataset |
+| AB-013 | P2 | Media directory | Existence and completeness of a dedicated media/podcast experience is not verified | Open |
+| AB-014 | P1 | Careers and regional banking | Dedicated route coverage and seven-locale parity require confirmation | Open |
+| AB-015 | P1 | Glossary | Dedicated glossary route, multilingual equivalents and search behavior require confirmation | Open |
+| AB-016 | P2 | Footer and contribution | Footer destinations, contribution path and language links require all-route verification | Open |
+| AB-017 | P1 | Technical SEO | Canonical, hreflang, sitemap and metadata need generated-output validation for every route | Shared metadata and CI route checks exist; complete SEO audit outstanding |
 
 ## Severity policy
 
-P0 = critical outage or destructive data loss.
-P1 = major functionality, deployment, routing or localization failure.
-P2 = significant usability, accessibility or performance issue.
-P3 = cosmetic or low-impact issue.
+- P0: critical outage or destructive data loss.
+- P1: major functionality, deployment, routing, data-integrity or localization failure.
+- P2: significant usability, accessibility, performance or content-quality issue.
+- P3: cosmetic or low-impact issue.
 
-Do not mark an item resolved without an executed verification step.
+Do not mark an item resolved solely because source code exists. Record the exact test, route, viewport, tool/run and outcome that verifies the correction.
+
+The evidence-based master requirement mapping is maintained in `docs/QUALITY/MASTER_PROMPT_ACCEPTANCE.md`.

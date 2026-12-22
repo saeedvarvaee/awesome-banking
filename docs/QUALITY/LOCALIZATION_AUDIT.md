@@ -1,28 +1,50 @@
-# Localization Audit — Redesign Branch
+# Localization Audit — Seven-Language Coverage
 
-Configured locales: `en`, `fa`, `ar`, `zh-cn`, `es`, `hi`, `fr`.
+Configured locale codes:
+- `en` — English
+- `fa` — Persian
+- `ar` — Arabic
+- `zh-cn` — Simplified Chinese
+- `es` — Spanish
+- `hi` — Hindi
+- `fr` — French
 
-## Verified in source
+Persian and Arabic are configured with RTL document direction. The remaining locales use LTR.
+
+## Source-level evidence currently confirmed
 
 | Area | en | fa | ar | zh-CN | es | hi | fr |
 |---|---|---|---|---|---|---|---|
-| Creator profile copy | Present | Present | Present | Present | Present | Present | Present |
+| Locale configuration | Present | Present | Present | Present | Present | Present | Present |
+| Homepage route/component | Present | Present | Present | Present | Present | Present | Present |
+| Knowledge Hub page labels | Present | Present | Present | Present | Present | Present | Present |
+| Category titles/descriptions | Source | Localized registry | Localized registry | Localized registry | Localized registry | Localized registry | Localized registry |
+| Resource descriptions | Source | Localized registry, coverage varies | Localized registry, coverage varies | Localized registry, coverage varies | Localized registry, coverage varies | Localized registry, coverage varies | Localized registry, coverage varies |
 | Bookshelf controls and section labels | Present | Present | Present | Present | Present | Present | Present |
-| Bookshelf subject-group display labels | Source labels | Translated | Translated | Translated | Translated | Translated | Translated |
+| Bookshelf subject display labels | Source labels | Translated | Translated | Translated | Translated | Translated | Translated |
 | Bookshelf empty-state copy | Present | Present | Present | Present | Present | Present | Present |
-| Bookshelf copyright guidance | Present | Present | Present | Present | Present | Present | Present |
-| RTL document direction | LTR | RTL | RTL | LTR | LTR | LTR | LTR |
+| RTL/LTR direction | LTR | RTL | RTL | LTR | LTR | LTR | LTR |
+| Route-preserving language switcher | Present | Present | Present | Present | Present | Present | Present |
 
-## Route switching
+## Important limitations
 
-The shared navigation now preserves the current route suffix when changing locale. This corrects the prior behavior that sent every language selection to the locale homepage.
+- The bookshelf catalogue is still a shared English Markdown source. Its controls and subject display labels are localized, but its full book descriptions and editorial body are not natively translated into six additional languages.
+- The existence of a localized registry does not prove that every resource has a reviewed, natural translation in every locale. Coverage and quality must be measured per record.
+- A Google Translate link is only an optional machine-translation convenience. It is not native localization and must not be reported as such.
+- A route generated for a locale does not prove that all page-specific content on that route is translated.
+- A language switcher preserving a suffix does not prove the target route exists. Each target URL must be checked against the generated route inventory.
 
-## Important content limitation
+## Required completion audit
 
-The underlying bookshelf catalogue remains a single English Markdown source. Book titles, author names and source bibliographic notes are intentionally preserved in their original/source language. A Google Translate link is available on non-English bookshelf routes as an optional convenience for translating the full English catalogue. It is not a substitute for professionally reviewed native translations.
+For every generated route and every locale, verify:
+1. Page title and description.
+2. Navigation, breadcrumbs and footer.
+3. Category/resource names and summaries.
+4. Search, sort, filter and pagination labels.
+5. Empty, error and status messages.
+6. Metadata, canonical URL and hreflang.
+7. Language switch target existence.
+8. Correct font rendering, direction, alignment and mixed-script handling.
+9. Keyboard focus order and mobile navigation.
 
-The rest of the website has not yet received a complete route-by-route localization audit. The table above reports source-level implementation for the creator profile and bookshelf route only.
-
-## Verification limitations
-
-These checks establish that locale-specific source strings and RTL configuration are present. They do not prove visual correctness in a browser. Production build, all-locale route crawl, screenshot review, keyboard testing and language-switch browser testing remain pending.
+The current state is **partial localization**, not complete seven-language synchronization. See `docs/QUALITY/MASTER_PROMPT_ACCEPTANCE.md` for the route-family acceptance matrix.
