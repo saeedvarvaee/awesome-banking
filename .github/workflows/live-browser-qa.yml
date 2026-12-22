@@ -43,7 +43,7 @@ jobs:
         run: npx playwright-core install --with-deps chromium
 
       - name: Validate browser test script syntax
-        run: node --check scripts/test-live-site.mjs
+        run: node --check scripts/test-live-site.mjs && node --check scripts/check-domain-runtime.mjs
 
       - name: Build pull-request version
         if: github.event_name == 'pull_request' || github.event_name == 'push' || github.event_name == 'workflow_call' || github.event_name == 'merge_group'

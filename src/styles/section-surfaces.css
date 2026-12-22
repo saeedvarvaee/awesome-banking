@@ -557,3 +557,11 @@
 
 .category-page .category-hero .category-count{display:inline-flex;align-items:center}
 .category-page .terminology-section .terminology-count{display:grid;gap:.2rem;min-width:110px;padding:1rem 1.2rem;text-align:center}
+
+.category-page .category-hero .back-link ol{color:#f0d69f}
+.category-page .category-hero .back-link a{color:#f0d69f}
+.category-page .category-hero .back-link [aria-current="page"]{color:#fff}
+.category-page .terminology-section .terminology-table-shell .terminology-table{min-width:720px}
+.category-page .terminology-section .terminology-table-shell .terminology-table thead th{color:#f0d8a7;background:transparent}
+.category-page .terminology-section .terminology-table-shell .terminology-table tbody th{color:#fff;background:transparent}
+.category-page .terminology-section .terminology-table-shell .terminology-table td{color:#c5d0de;background:transparent}
