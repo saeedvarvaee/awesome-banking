@@ -2,6 +2,7 @@
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SiteHeader from '../../../../components/SiteHeader.astro';
 import DomainNavigation from '../../../../components/DomainNavigation.astro';
+import { Badge } from '../../../../components/ui';
 import { locales } from '../../../../data/locales';
 import { Content as BookshelfResources } from '../../../../content/bookshelf-resources.md';
 import bookshelfSource from '../../../../content/bookshelf.md?raw';
@@ -135,7 +136,7 @@ const bookUI = {
       </div>
     </section>
     <section class="books-featured" data-domain-source="28" id="selected-books">
-      <div class="section-head"><p class="eyebrow">01 / COMPLETE ILLUSTRATED BOOKSHELF</p><h2>{bookUI.sectionTitle}</h2><p class="books-count">{catalogueBookCount} {bookUI.sectionIntro}</p></div>
+      <div class="section-head"><p class="eyebrow">01 / COMPLETE ILLUSTRATED BOOKSHELF</p><h2>{bookUI.sectionTitle}</h2><p class="books-count"><Badge tone="gold">{catalogueBookCount}</Badge> {bookUI.sectionIntro}</p></div>
       <div class="book-library-controls">
         <label class="resource-search"><span class="sr-only">{bookUI.searchLabel}</span><input type="search" data-book-search placeholder={bookUI.searchPlaceholder} autocomplete="off" /></label>
         <label class="resource-sort-label"><span>{bookUI.sort}</span><select data-book-sort><option value="asc">A–Z</option><option value="desc">Z–A</option></select></label>

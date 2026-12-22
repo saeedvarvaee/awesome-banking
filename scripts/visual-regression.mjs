@@ -53,11 +53,17 @@ function selectRoutes(urls) {
         && segments[0] === 'awesome-banking'
         && locales.includes(segments[1])
         && segments[2] === 'knowledge'
-        && !['books', 'courses', 'glossaries', 'resources'].includes(segments[3]);
+        && segments[3] !== 'resources';
     })
     .sort();
 
   if (fullMatrix) {
+    for (const locale of locales) {
+      const localized = topicRoutes.filter(value => value.startsWith('/awesome-banking/' + locale + '/'));
+      if (localized.length !== 35) {
+        throw new Error('Expected all 35 domain routes for ' + locale + '; found ' + localized.length + '.');
+      }
+    }
     for (const value of topicRoutes) selected.add(value);
   } else {
     for (const locale of locales) {
