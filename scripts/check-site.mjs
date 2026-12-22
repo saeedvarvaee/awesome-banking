@@ -297,7 +297,7 @@ for (const locale of locales) {
     const coverage = domainLocaleCoverageByKey.get(locale + '/' + id);
     coverage.domainSource = html.includes('data-domain-source="' + number + '"');
     if (id === 'courses') {
-      coverage.terminologySection = html.includes('class="terminology-section"');
+      coverage.terminologySection = /class="[^"]*\\bterminology-section\\b[^"]*"/.test(html);
       coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
       coverage.resourceFilter = ['data-search', 'data-topic', 'data-provider', 'data-certificate', 'data-access', 'data-format', 'data-reset'].every((attribute) => html.includes(attribute));
       if (!coverage.domainSource) failures.push('Domain 29 source document is not represented on ' + locale + '/knowledge/courses/.');
@@ -306,7 +306,7 @@ for (const locale of locales) {
       checkedDomainSourcePages += 1;
       continue;
     }
-    coverage.terminologySection = html.includes('class="terminology-section"');
+    coverage.terminologySection = /class="[^"]*\\bterminology-section\\b[^"]*"/.test(html);
     coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
     coverage.resourceFilter = html.includes('data-resource-filter=');
     coverage.bookFilter = html.includes('data-book-filter=');
