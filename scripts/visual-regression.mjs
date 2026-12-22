@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { chromium } from 'playwright-core';
 
@@ -23,6 +23,13 @@ if (!Number.isFinite(maxDiffRatio) || maxDiffRatio < 0 || maxDiffRatio > 1) {
 }
 
 await mkdir(outputDir, { recursive: true });
+
+const knowledgeSource = await readFile('src/data/knowledge.ts', 'utf8');
+const categoryBlock = knowledgeSource.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
+const domainIds = [...categoryBlock.matchAll(/\{\s*id:\s*'([^']+)'/g)].map((match) => match[1]);
+if (domainIds.length !== 35 || new Set(domainIds).size !== 35) {
+  throw new Error('Visual matrix requires exactly 35 unique canonical domain IDs; found ' + domainIds.length + '.');
+}
 
 async function sitemapRoutes() {
   const response = await fetch(new URL('sitemap.xml', candidateUrl), { signal: AbortSignal.timeout(20000) });
@@ -53,7 +60,7 @@ function selectRoutes(urls) {
         && segments[0] === 'awesome-banking'
         && locales.includes(segments[1])
         && segments[2] === 'knowledge'
-        && segments[3] !== 'resources';
+        && domainIds.includes(segments[3]);
     })
     .sort();
 
