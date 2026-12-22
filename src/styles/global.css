@@ -1289,3 +1289,20 @@ dark enough for WCAG 2.2 AA even when older scoped component rules load later. *
     transform: none !important;
   }
 }
+
+
+/* DS-08: isolate mixed-direction fragments without reversing technical values. */
+:where(bdi, .bidi-isolate, [data-bidi-isolate]) {
+  unicode-bidi: isolate;
+}
+
+:where(.numeric-value, .technical-identifier, [data-direction="ltr"]) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:where([dir="rtl"]) :where(pre, code, kbd, samp) {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: start;
+}
