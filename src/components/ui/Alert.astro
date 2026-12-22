@@ -1,0 +1,24 @@
+---
+interface Props {
+  tone?: 'info' | 'success' | 'warning' | 'danger';
+  role?: 'status' | 'alert' | 'note';
+  title?: string;
+  className?: string;
+}
+const { tone = 'info', role = tone === 'danger' ? 'alert' : 'status', title, className } = Astro.props;
+---
+<aside class:list={['ab-ui-alert', 'ab-ui-alert--' + tone, className]} role={role}>
+  {title ? <p class="ab-ui-alert__title">{title}</p> : null}
+  <div class="ab-ui-alert__body"><slot /></div>
+</aside>
+<style>
+  .ab-ui-alert{min-width:0;padding:1rem 1.1rem;border:1px solid;border-inline-start-width:4px;border-radius:10px;background:#fff;color:#263445}
+  .ab-ui-alert__title{margin:0 0 .35rem;font-weight:750}
+  .ab-ui-alert__body :global(p:first-child){margin-top:0}
+  .ab-ui-alert__body :global(p:last-child){margin-bottom:0}
+  .ab-ui-alert--info{border-color:#84caff;background:#f5faff}
+  .ab-ui-alert--success{border-color:#75e0a7;background:#f2fcf6}
+  .ab-ui-alert--warning{border-color:#fec84b;background:#fffcf2}
+  .ab-ui-alert--danger{border-color:#fda29b;background:#fff7f6}
+  @media(forced-colors:active){.ab-ui-alert{border-color:CanvasText;background:Canvas;color:CanvasText}}
+</style>
