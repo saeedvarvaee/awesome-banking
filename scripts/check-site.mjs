@@ -297,7 +297,7 @@ for (const locale of locales) {
     const coverage = domainLocaleCoverageByKey.get(locale + '/' + id);
     coverage.domainSource = html.includes('data-domain-source="' + number + '"');
     if (id === 'courses') {
-      coverage.terminologySection = /class="[^"]*\\bterminology-section\\b[^"]*"/.test(html);
+      coverage.terminologySection = /class="[^"]*\bterminology-section\b[^"]*"/.test(html);
       coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
       coverage.resourceFilter = ['data-search', 'data-topic', 'data-provider', 'data-certificate', 'data-access', 'data-format', 'data-reset'].every((attribute) => html.includes(attribute));
       if (!coverage.domainSource) failures.push('Domain 29 source document is not represented on ' + locale + '/knowledge/courses/.');
@@ -306,7 +306,7 @@ for (const locale of locales) {
       checkedDomainSourcePages += 1;
       continue;
     }
-    coverage.terminologySection = /class="[^"]*\\bterminology-section\\b[^"]*"/.test(html);
+    coverage.terminologySection = /class="[^"]*\bterminology-section\b[^"]*"/.test(html);
     coverage.terminologyRows = (html.match(/class="term-index"/g) ?? []).length;
     coverage.resourceFilter = html.includes('data-resource-filter=');
     coverage.bookFilter = html.includes('data-book-filter=');
@@ -325,13 +325,13 @@ async function exists(filePath) {
 }
 function metaContent(html, key, attributeName) {
   for (const tag of html.match(/<meta\b[^>]*>/gi) ?? []) {
-    const attribute = tag.match(new RegExp('\\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
+    const attribute = tag.match(new RegExp('\b' + attributeName + '="([^"]*)"', 'i'))?.[1];
     if (attribute === key) return tag.match(/\bcontent="([^"]*)"/i)?.[1] ?? null;
   }
   return null;
 }
 function allAttributes(html, name) {
-  const expression = new RegExp('\\b' + name + '="([^"]*)"', 'gi');
+  const expression = new RegExp('\b' + name + '="([^"]*)"', 'gi');
   return [...html.matchAll(expression)].map((match) => match[1]);
 }
 async function resolveLocalTarget(rawValue, sourceFile) {
