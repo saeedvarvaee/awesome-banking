@@ -7,8 +7,8 @@ const dist = path.join(root, 'dist');
 const failures = [];
 const locales = await loadLocaleRegistry();
 const knowledge = await readFile(path.join(root, 'src/data/knowledge.ts'), 'utf8');
-const categoryBlock = knowledge.match(/export const categories: BankingCategory\\[\\] = \\[([\\s\\S]*?)\\n\\];/)?.[1] ?? '';
-const ids = [...categoryBlock.matchAll(/\\{\\s*id:\\s*'([^']+)'/g)].map((match) => match[1]);
+const categoryBlock = knowledge.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
+const ids = [...categoryBlock.matchAll(/\{\s*id:\s*'([^']+)'/g)].map((match) => match[1]);
 if (ids.length !== 35 || new Set(ids).size !== 35) {
   throw new Error('DS-03 adoption audit requires 35 unique canonical domain IDs; found ' + ids.length + '.');
 }
@@ -41,7 +41,7 @@ if (totals.resourceCardRoutes < Math.floor(genericExpected * 0.9)) {
 }
 await mkdir(path.join(root, 'reports'), { recursive: true });
 const report = { generatedAt: new Date().toISOString(), totals, failures };
-await writeFile(path.join(root, 'reports/design-system-adoption.json'), JSON.stringify(report, null, 2) + '\\n');
+await writeFile(path.join(root, 'reports/design-system-adoption.json'), JSON.stringify(report, null, 2) + '\n');
 console.log('DS-03 adoption audit: ' + totals.auditedRoutes + '/' + totals.expectedRoutes + ' domain routes; ' + totals.resourceCardRoutes + ' routes render reusable ResourceCard components.');
 if (failures.length) {
   for (const failure of failures.slice(0, 100)) console.error('FAIL ' + failure);

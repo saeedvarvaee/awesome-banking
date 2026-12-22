@@ -7,8 +7,8 @@ import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 const root = path.resolve('.');
 const repo = path.join(root, 'src/data/knowledge.ts');
 const knowledge = await readFile(repo, 'utf8');
-const categoryBlock = knowledge.match(/export const categories: BankingCategory\\[\\] = \\[([\\s\\S]*?)\\n\\];/)?.[1] ?? '';
-const domainIds = [...categoryBlock.matchAll(/\\{\\s*id:\\s*'([^']+)'/g)].map((match) => match[1]);
+const categoryBlock = knowledge.match(/export const categories: BankingCategory\[\] = \[([\s\S]*?)\n\];/)?.[1] ?? '';
+const domainIds = [...categoryBlock.matchAll(/\{\s*id:\s*'([^']+)'/g)].map((match) => match[1]);
 const locales = await loadLocaleRegistry();
 if (domainIds.length !== 35 || new Set(domainIds).size !== 35) throw new Error('Runtime audit requires exactly 35 unique domains.');
 
@@ -108,7 +108,7 @@ if (summary.routesAudited !== summary.routesExpected) failures.push({ type: 'cov
 if (summary.labP75.lcpMs !== null && summary.labP75.lcpMs > targets.lcpMsP75) failures.push({ type: 'performance-budget', metric: 'LCP p75', actual: summary.labP75.lcpMs, target: targets.lcpMsP75 });
 if (summary.labP75.cls !== null && summary.labP75.cls > targets.clsP75) failures.push({ type: 'performance-budget', metric: 'CLS p75', actual: summary.labP75.cls, target: targets.clsP75 });
 const report = { generatedAt: new Date().toISOString(), summary, failures, routes: routeResults };
-await writeFile(path.join(outputDir, 'domain-runtime-audit.json'), JSON.stringify(report, null, 2) + '\\n');
+await writeFile(path.join(outputDir, 'domain-runtime-audit.json'), JSON.stringify(report, null, 2) + '\n');
 const markdown = [
   '# Domain runtime audit',
   '',
