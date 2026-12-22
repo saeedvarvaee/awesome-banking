@@ -64,6 +64,9 @@ jobs:
       - name: Validate research and software catalogues
         run: npm run check:catalogues
 
+      - name: Validate Research, Data and Directory integrity contracts
+        run: node scripts/check-research-data-integrity.mjs
+
       - name: Validate bookshelf catalogue parity, metadata and cover fallbacks
         run: npm run check:bookshelf
 
