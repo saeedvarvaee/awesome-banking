@@ -1,4 +1,4 @@
-import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { loadLocaleRegistry } from './lib/locale-registry.mjs';
 
@@ -18,9 +18,9 @@ const requiredGenericMarkers = ['ab-ui-breadcrumbs', 'ab-ui-badge', 'ab-ui-secti
 for (const locale of locales) {
   for (const id of ids) {
     const file = path.join(dist, locale.code, 'knowledge', id, 'index.html');
-    try { await stat(file); }
+    let html;
+    try { html = await readFile(file, 'utf8'); }
     catch { failures.push('Missing generated domain route: ' + locale.code + '/knowledge/' + id + '/'); continue; }
-    const html = await readFile(file, 'utf8');
     totals.auditedRoutes += 1;
     if (id === 'books' || id === 'courses') {
       totals.dedicatedRoutes += 1;
