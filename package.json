@@ -47,7 +47,7 @@
     "check:domain-runtime": "node scripts/check-domain-runtime.mjs"
   },
   "dependencies": {
-    "astro": "7.5.2"
+    "astro": "7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
