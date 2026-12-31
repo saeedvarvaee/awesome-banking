@@ -139,6 +139,7 @@ Market-data displays are not necessarily exchange-authoritative or real time. Re
 - [EODHD](https://eodhd.com/financial-apis/) — historical prices, fundamentals, exchange symbols and macro data.
 - [Intrinio](https://intrinio.com/) — market, fundamentals, options and alternative datasets.
 - [Marketstack](https://marketstack.com/) — end-of-day and intraday stock data.
+- [AI K-Stock Data](https://aikstockdata.com) — keyless JSON/CSV API and hosted MCP server for Korean listed companies (KOSPI, KOSDAQ, KONEX): T+1 closing prices, daily history, DART filing receipt times and earnings; non-commercial use with attribution.
 - [Trading Economics API](https://docs.tradingeconomics.com/) — indicators, forecasts, calendars, bonds, stocks and commodities.
 - [FRED API](https://fred.stlouisfed.org/docs/api/fred/), [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392), [Eurostat API](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction), [ECB API](https://data.ecb.europa.eu/help/api/overview) and [IMF SDMX API](https://data.imf.org/en/Resource-Pages/IMF-API) — official statistical APIs.
 - [OpenBB](https://openbb.co/) — open-source investment research and data access environment; provider availability and licenses differ.
